@@ -1,0 +1,82 @@
+{
+  "id": "RARE-10",
+  "title": "Steiner tree DP",
+  "aliases": [
+    "Steiner tree",
+    "connect the k special vertices",
+    "Dreyfus-Wagner",
+    "dp over subsets of terminals",
+    "cheapest network for a few customers",
+    "Steiner forest",
+    "k at most 10 with a large graph"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "dp",
+    "bitmasks",
+    "graphs"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-10.01"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "193–194",
+      "pages": [
+        193,
+        194
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "622",
+      "pages": [
+        622,
+        622
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:152/E",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:minimum_steiner_tree",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc364_g",
+      "order": 3
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Dijkstra (the growth step)",
+      "url": "https://cp-algorithms.com/graph/dijkstra.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-04",
+    "GR-05",
+    "DP-05"
+  ]
+}

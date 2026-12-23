@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Books stacked over a table edge">
+<title>Books stacked over a table edge</title>
+<desc>Four books of length one stacked so each overhangs by one half, one quarter, one sixth and one eighth. The top book sticks out furthest. The total overhang is one half times the harmonic number, about one book length for four books.</desc>
+<text x="320" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">book k from the top sticks out 1/(2k) more than the one below</text>
+<rect x="20" y="232" width="190" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="262.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">table</text>
+<line x1="210" y1="232" x2="210" y2="282" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="216.25" y="60" width="150" height="36" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="291.25" y="84" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">book 1</text>
+<text x="374.25" y="84" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">+1/2</text>
+<rect x="141.25" y="102" width="150" height="36" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="216.25" y="126" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">book 2</text>
+<text x="299.25" y="126" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">+1/4</text>
+<rect x="103.75" y="144" width="150" height="36" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="178.75" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">book 3</text>
+<text x="261.75" y="168" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">+1/6</text>
+<rect x="78.75" y="186" width="150" height="36" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="153.75" y="210" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">book 4</text>
+<text x="236.75" y="210" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">+1/8</text>
+<line x1="210" y1="50" x2="210" y2="232" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="320" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4 books reach 1/2 x (1 + 1/2 + 1/3 + 1/4) = 1.04 book lengths past the edge</text>
+</svg>

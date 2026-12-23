@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Reading a million numbers, five ways">
+<title>Reading a million numbers, five ways</title>
+<desc>Seconds: cin as it starts 1.19, scanf 0.39, getchar reader 0.20, cin with the fast line 0.11, fread reader 0.04.</desc>
+<text x="150" y="38" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--dg-text)">cin as it starts</text>
+<rect x="164" y="18" width="392.7" height="28" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="568.7" y="38" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-bad)">1.19 s</text>
+<text x="150" y="80" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--dg-text)">scanf</text>
+<rect x="164" y="60" width="128.7" height="28" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="304.7" y="80" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">0.39 s</text>
+<text x="150" y="122" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--dg-text)">getchar reader</text>
+<rect x="164" y="102" width="66" height="28" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="242" y="122" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">0.20 s</text>
+<text x="150" y="164" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--dg-text)">cin, fast line</text>
+<rect x="164" y="144" width="36.3" height="28" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="212.3" y="164" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-ok)">0.11 s</text>
+<text x="150" y="206" font-size="14.5" font-weight="600" text-anchor="end" fill="var(--dg-text)">fread reader</text>
+<rect x="164" y="186" width="13.2" height="28" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="189.2" y="206" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">0.04 s</text>
+<text x="320" y="254" font-size="14" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">One line of code moves you from the first bar to the fourth.</text>
+</svg>

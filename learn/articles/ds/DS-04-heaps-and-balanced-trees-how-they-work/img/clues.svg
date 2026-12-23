@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" role="img" aria-label="A linked list is a treasure hunt: each clue says where the next one is">
+<title>A linked list is a treasure hunt: each clue says where the next one is</title>
+<desc>Four clue cards in a row with next and previous arrows. To insert a card after the second, two arrows on each side are redirected. To remove a card, its neighbours are linked to each other.</desc>
+<text x="350" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">to splice a card in or out, change a few arrows: nothing else moves</text>
+<rect x="40" y="60" width="110" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="95" y="80" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start</text>
+<text x="95" y="99" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 0</text>
+<line x1="152" y1="74" x2="200" y2="74" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="194,68 200,74 194,80" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="200" y1="92" x2="152" y2="92" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<polyline points="158,86 152,92 158,98" fill="none" stroke="var(--dg-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="205" y="60" width="110" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="80" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<text x="260" y="99" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 1</text>
+<line x1="317" y1="74" x2="365" y2="74" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="359,68 365,74 359,80" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="365" y1="92" x2="317" y2="92" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<polyline points="323,86 317,92 323,98" fill="none" stroke="var(--dg-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="370" y="60" width="110" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="425" y="80" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<text x="425" y="99" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 2</text>
+<line x1="482" y1="74" x2="530" y2="74" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="524,68 530,74 524,80" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="530" y1="92" x2="482" y2="92" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<polyline points="488,86 482,92 488,98" fill="none" stroke="var(--dg-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="535" y="60" width="110" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="590" y="80" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<text x="590" y="99" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 3</text>
+<text x="350" y="134" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">upper arrows: next    lower arrows: prev    the start card also closes the ring</text>
+<line x1="30" y1="156" x2="670" y2="156" stroke="var(--dg-muted)" stroke-width="1"/>
+<rect x="40" y="180" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="205" y="180" width="110" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="260" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">15 (new)</text>
+<rect x="370" y="180" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="425" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<line x1="152" y1="194" x2="203" y2="194" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="197,188 203,194 197,200" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="317" y1="194" x2="368" y2="194" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="362,188 368,194 362,200" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="192" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">insert: 4 links change</text>
+<text x="350" y="252" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a vector would shift every later element; the list only touches the neighbours, but needs the position first</text>
+</svg>

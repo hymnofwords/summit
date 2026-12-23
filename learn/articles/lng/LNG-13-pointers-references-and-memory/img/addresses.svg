@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="An int array occupies four bytes per element">
+<title>An int array occupies four bytes per element</title>
+<desc>Four ints at addresses 1000, 1004, 1008 and 1012. A pointer stored elsewhere holds the value 1008, the address of a[2].</desc>
+<rect x="120" y="50" width="110" height="46" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="175" y="78.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">10</text>
+<text x="175" y="38" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">a[0]</text>
+<text x="175" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1000</text>
+<rect x="230" y="50" width="110" height="46" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="285" y="78.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">20</text>
+<text x="285" y="38" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">a[1]</text>
+<text x="285" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1004</text>
+<rect x="340" y="50" width="110" height="46" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="395" y="78.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">30</text>
+<text x="395" y="38" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">a[2]</text>
+<text x="395" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1008</text>
+<rect x="450" y="50" width="110" height="46" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="505" y="78.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">40</text>
+<text x="505" y="38" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">a[3]</text>
+<text x="505" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1012</text>
+<text x="60" y="116" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">address</text>
+<rect x="340" y="160" width="110" height="40" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="395" y="185.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">1008</text>
+<line x1="395" y1="160" x2="395" y2="124" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="389,130 395,124 401,130" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="325" y="185" font-size="13" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">int* p = &amp;a[2]</text>
+<text x="320" y="222" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Here each int uses 4 bytes. The starting address may change between runs.</text>
+</svg>

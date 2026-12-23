@@ -1,0 +1,20 @@
+result: PASS
+tests: 4000
+edgeCases: 26
+seed: 20261227
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: counter.cpp=sha256:42b26036ab9ad9b190a0c2db2ac9916d4dea2f5806d58d281ee6f02185ce3c42 fuel.brute.cpp=sha256:305ec8fe8eb7d1f8b0da60493fcc30e4ef4198b981f9b7f52778dfa246d47f85 fuel.contest.cpp=sha256:7de493b08180c7360d2c03cfd45dddb7fb332d6c80410c3f0e87208f6d170748 fuel.edge.txt=sha256:53a5805fdaf5dc963f31b2deab958ac665b0ad571e8d20d70811f8ec3940bb39 fuel.gen.cpp=sha256:644b3066cd6553dd016b7fa7745d4c7f6f00435b001110f5b379ef1e60a03ad9 fuel.teach.cpp=sha256:07d033a5f37e5ecb49bf84d6bcf234e78336849aa7b8af47e53a12d8d61c5ee3 greedy.cpp=sha256:e872be61bfb62f7071ae934fa6fa06d2533b174760f1eb4af86d44dafdfd856d jobs.brute.cpp=sha256:5b9486a46258d7fd6bc8e81029ac7e2d503b4543349ca6a833ca3ab7a6c86b3e jobs.contest.cpp=sha256:ae3bc8aa9592b8996ece35f4403c4e5569e2102e727b63a552c6dd1b00814f79 jobs.edge.txt=sha256:c3730be5231140b5aee40b82e62e71c6aaf73b2bdae8225ce4e397a6f0ff8070 jobs.gen.cpp=sha256:22fec9c28dc5bfa2a511d91d07c22f2faead37219e0acfc6c819547a13a7f033 jobs.teach.cpp=sha256:cf108abc1665f65fe799f89e7e0b4549aa46936d40844645c37740d1cf6e906b keys.cpp=sha256:1ca56399957c95fdd2e821cbadedeb830f51fba00d8b823f6fb72afb6cfc1c44 matching.cpp=sha256:70c023b6ca8eab960fc99013f07bad8acfd4f937dab431f372cb5887da90a167 pairs.brute.cpp=sha256:f4e901603b6ac302abdacf39ffad8ad5cd7a45242e3d8e940880d02a9aa5bc27 pairs.contest.cpp=sha256:ae8c001b22f8e134a47f7d03a5528bb5de9f454fe0e8832a883bdc60679697a4 pairs.edge.txt=sha256:e9afcff10cba4d7960c5a5ef98474070114791b69b61d2fbdd9ba6a402371eec pairs.gen.cpp=sha256:90c55ece2df10573f8b1139c56872598080e902c7f4b1a2310e86cc711f80020 pairs.teach.cpp=sha256:69a7f188b0b85b3c6c3e6f8c996feb51f09f4eb32e137c52e08f68614f024eb1 ranges.brute.cpp=sha256:11f67e7ddc9abddf8dcd8795315f8209e717b6daa67a8f44f3fb1ea812213f8b ranges.contest.cpp=sha256:cd59a454933f062b8f12b89367852c86638398b897558b8f924116832c86eed6 ranges.edge.txt=sha256:3cb9077a0aaf2835e78492769d67e7313ef574e3f864fe2a8290a792e7944796 ranges.gen.cpp=sha256:e52929c95a9a4c80144b8a49f997662419c7b8db93539a62d0b1e0e3d0d3a462 ranges.teach.cpp=sha256:252d83ed68241beb962065a081c6036eb2f169943e9e4d5ca8182d51bbc3e509 snippets.cpp=sha256:b85f7ed1a264651e5ab0c459c5a8f844651e241281ae3d0f905689831cd7a937 sortfirst.cpp=sha256:b27f5bab9e6ffda5fe49424a27299c9ced9a798d2613f08a2e475dfbedb83a8e swap.cpp=sha256:42be317c3a043c33eb122f0c6cf0d29f6cb83b6874804823087ccffd86870a05
+testedAt: 2026-12-20T22:43:20Z
+# suite jobs: 1000 random + 6 edge, targets jobs.teach.cpp, jobs.contest.cpp vs jobs.brute.cpp
+# suite fuel: 1000 random + 7 edge, targets fuel.teach.cpp, fuel.contest.cpp vs fuel.brute.cpp
+# suite pairs: 1000 random + 6 edge, targets pairs.teach.cpp, pairs.contest.cpp vs pairs.brute.cpp
+# suite ranges: 1000 random + 7 edge, targets ranges.teach.cpp, ranges.contest.cpp vs ranges.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace sortfirst.trace.md regenerated from sortfirst.cpp
+# trace greedy.trace.md regenerated from greedy.cpp
+# trace matching.trace.md regenerated from matching.cpp
+# trace keys.trace.md regenerated from keys.cpp
+# trace swap.trace.md regenerated from swap.cpp
+# trace counter.trace.md regenerated from counter.cpp

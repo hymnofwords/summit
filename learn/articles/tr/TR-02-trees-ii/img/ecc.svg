@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Farthest distance from every town">
+<title>Farthest distance from every town</title>
+<desc>The same tree with a number beside each town: the distance to its farthest town. Town one has 3, towns two and three 4, towns four, five and eight 5, towns six, seven and nine 6. Town one has the smallest number and is the centre.</desc>
+<text x="320" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">number beside a town = distance to its farthest town = larger of (to 6, to 9)</text>
+<line x1="310" y1="60" x2="180" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="310" y1="60" x2="440" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="180" y1="140" x2="100" y2="230" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="180" y1="140" x2="260" y2="230" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="260" y1="230" x2="200" y2="320" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="260" y1="230" x2="330" y2="320" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="440" y1="140" x2="440" y2="230" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="440" y1="230" x2="440" y2="320" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<rect x="293" y="43" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="310" y="65.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="336" y="46" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">3</text>
+<rect x="163" y="123" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="156" y="126" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-accent)">4</text>
+<rect x="423" y="123" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="466" y="126" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">4</text>
+<rect x="83" y="213" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="126" y="216" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">5</text>
+<rect x="243" y="213" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="286" y="216" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">5</text>
+<rect x="423" y="213" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="466" y="216" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">5</text>
+<rect x="183" y="303" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="325.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="226" y="306" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">6</text>
+<rect x="313" y="303" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="325.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="356" y="306" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">6</text>
+<rect x="423" y="303" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="325.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="466" y="306" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">6</text>
+<text x="30" y="372" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">longest path ends at 6 and 9. Smallest number (3) = centre; largest (6) = the ends and their twin 7.</text>
+</svg>

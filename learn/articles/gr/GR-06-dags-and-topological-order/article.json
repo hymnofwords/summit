@@ -1,0 +1,256 @@
+{
+  "id": "GR-06",
+  "title": "DAGs and topological order",
+  "aliases": [
+    "topological sort",
+    "topological sorting",
+    "topological order",
+    "topological ordering",
+    "Kahn's algorithm",
+    "Kahn",
+    "in-degree",
+    "indegree counters",
+    "DAG",
+    "directed acyclic graph",
+    "DFS finishing order",
+    "reverse postorder",
+    "DP on a DAG",
+    "longest path in a DAG",
+    "critical path",
+    "critical path method",
+    "slack",
+    "earliest finish time",
+    "latest finish time",
+    "counting paths in a DAG",
+    "number of paths modulo",
+    "paths through a vertex",
+    "cycle detection in a directed graph",
+    "three colours DFS",
+    "back edge",
+    "blocked tasks",
+    "unique topological order",
+    "rounds of a topological sort",
+    "parallel scheduling",
+    "first prefix with a cycle",
+    "remove one edge to make acyclic"
+  ],
+  "summaryLine": "Kahn's algorithm and rounds, DFS finishing order, DP on a DAG (earliest and latest times, slack, counting routes through a vertex), finding a cycle, the first clashing rule and one-edge repair",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "graphs",
+    "dfs and similar"
+  ],
+  "ladderBlocks": [
+    57
+  ],
+  "modules": [
+    "C09"
+  ],
+  "sectionOrder": [
+    "GR-06.01",
+    "GR-06.02",
+    "GR-06.03",
+    "GR-06.04"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.16 \"Topological sorting\", \"Dynamic programming\" (159–163)",
+      "pages": [
+        159,
+        163
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Topological Sort\", \"Dynamic Programming in Dags\" (250–254)",
+      "pages": [
+        250,
+        254
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "7.4 (114–116)",
+      "pages": [
+        114,
+        116
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "10.5 (439–446)",
+      "pages": [
+        439,
+        446
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "161–163",
+      "pages": [
+        161,
+        163
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "230, 279–284",
+      "pages": [
+        230,
+        230
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "CP4-1 continuation",
+      "pages": [
+        279,
+        284
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "746–749, 800–803",
+      "pages": [
+        746,
+        749
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        800,
+        803
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "125–132",
+      "pages": [
+        125,
+        132
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "439–452",
+      "pages": [
+        439,
+        452
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:915/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:721/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:919/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1100/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:645/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1572/A",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:909/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1131/D",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:374/C",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1679/D",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Topological sorting",
+      "url": "https://en.wikipedia.org/wiki/Topological_sorting",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Directed acyclic graph",
+      "url": "https://en.wikipedia.org/wiki/Directed_acyclic_graph",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Critical path method",
+      "url": "https://en.wikipedia.org/wiki/Critical_path_method",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Program evaluation and review technique",
+      "url": "https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Depth-first search",
+      "url": "https://en.wikipedia.org/wiki/Depth-first_search",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Cycle (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Cycle_(graph_theory)",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "GR-02",
+    "GR-03",
+    "GR-04",
+    "GR-07",
+    "DP-02",
+    "TR-02"
+  ]
+}

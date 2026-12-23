@@ -1,0 +1,151 @@
+{
+  "id": "GR-14",
+  "title": "Hard graph patterns",
+  "aliases": [
+    "state-space Dijkstra",
+    "layered graph",
+    "one free edge",
+    "shortest path with constraints",
+    "BFS with parity",
+    "min cut modelling",
+    "project selection",
+    "max flow",
+    "closure problem",
+    "binary choice with constraints",
+    "bipartite matching",
+    "Konig theorem",
+    "minimum vertex cover",
+    "maximum independent set",
+    "augmenting path",
+    "strongly connected components",
+    "condensation DAG",
+    "longest path on DAG",
+    "Tarjan",
+    "collect coins directed graph",
+    "bridges",
+    "articulation points",
+    "block-cut tree",
+    "2-edge-connected components",
+    "augmenting connectivity",
+    "Euler circuit",
+    "Hierholzer",
+    "lexicographically smallest tour",
+    "de Bruijn",
+    "degree balance",
+    "2-SAT",
+    "implication graph",
+    "either or constraints",
+    "Boolean satisfiability",
+    "SCC ordering",
+    "offline dynamic connectivity",
+    "DSU rollback",
+    "segment tree on time",
+    "edge deletion",
+    "union by size",
+    "graph construction",
+    "Havel-Hakimi",
+    "degree sequence",
+    "constructive problems",
+    "Erdos-Gallai"
+  ],
+  "summaryLine": "shortest paths with extra state, flow and min-cut modelling, matching and König, SCC plus DP, bridges and block-cut trees, Euler tours and constructions, 2-SAT modelling, DSU tricks (rollback, offline), graph c…, edge colouring of bipartite graphs and densest groups",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "graphs",
+    "shortest paths",
+    "2-sat"
+  ],
+  "ladderBlocks": [
+    141
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "GR-14.01",
+    "GR-14.02",
+    "GR-14.03",
+    "GR-14.04",
+    "GR-14.05",
+    "GR-14.06",
+    "GR-14.07",
+    "GR-14.08",
+    "GR-14.09",
+    "GR-14.10"
+  ],
+  "sources": [
+    {
+      "book": "ADM",
+      "section": "ch.18–19 Graph problems catalogue (550–628)",
+      "pages": [
+        550,
+        628
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "KT",
+      "section": "ch.7 (363–440)",
+      "pages": [
+        363,
+        440
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.11 (371–396)",
+      "pages": [
+        371,
+        396
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1137/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:776/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1239/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:858/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1361/E",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - 2-SAT",
+      "url": "https://cp-algorithms.com/graph/2SAT.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Finding bridges",
+      "url": "https://cp-algorithms.com/graph/bridge-searching.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-02",
+    "GR-04"
+  ]
+}

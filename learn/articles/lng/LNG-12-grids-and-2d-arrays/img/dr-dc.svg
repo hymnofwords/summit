@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="dr / dc direction compass — one loop replaces four if-blocks">
+<title>dr / dc direction compass — one loop replaces four if-blocks</title>
+<desc>A 3 by 3 compass grid centred on (r, c) showing four cardinal offsets U, R, D, L and turning right modulo 4.</desc>
+<rect x="200" y="94" width="94" height="48" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="247" y="123.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">(r, c)</text>
+<rect x="200" y="36" width="94" height="48" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="247" y="55" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">U (-1,0)</text>
+<text x="247" y="73" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">d=0</text>
+<rect x="304" y="94" width="94" height="48" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="351" y="113" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">R (0,+1)</text>
+<text x="351" y="131" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">d=1</text>
+<rect x="200" y="152" width="94" height="48" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="247" y="171" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">D (+1,0)</text>
+<text x="247" y="189" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">d=2</text>
+<rect x="96" y="94" width="94" height="48" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="143" y="113" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">L (0,-1)</text>
+<text x="143" y="131" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">d=3</text>
+<line x1="247" y1="94" x2="247" y2="84" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="241,90 247,84 253,90" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="294" y1="118" x2="304" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="298,112 304,118 298,124" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="247" y1="142" x2="247" y2="152" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="241,146 247,152 253,146" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="200" y1="118" x2="190" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="196,112 190,118 196,124" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="424" y="40" width="194" height="156" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="521" y="66" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">dr = {-1, 0, 1, 0}</text>
+<text x="521" y="88" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">dc = { 0, 1, 0,-1}</text>
+<text x="521" y="118" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">Turn right: (d+1) % 4</text>
+<text x="521" y="142" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">Reverse:    (d+2) % 4</text>
+<text x="521" y="166" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">Turn left:  (d+3) % 4</text>
+<text x="320" y="224" font-size="11.5" font-weight="500" text-anchor="middle" fill="var(--dg-bad)">Never write (d - 1) % 4 in C++: when d == 0, it evaluates to -1.</text>
+</svg>

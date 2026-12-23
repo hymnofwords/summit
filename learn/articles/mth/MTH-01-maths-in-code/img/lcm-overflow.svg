@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Divide before you multiply: the big product never appears">
+<title>Divide before you multiply: the big product never appears</title>
+<desc>Computing a times b first reaches a number too big for 64 bits, while a divided by gcd then times b stays small. Dividing first gives 15 billion.</desc>
+<text x="320" y="26" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">lcm(5000000000, 3000000000), gcd = 1000000000</text>
+<text x="320" y="65" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">Multiply first: 5,000,000,000 × 3,000,000,000</text>
+<text x="320" y="91" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">15,000,000,000,000,000,000  &gt;  64-bit signed limit</text>
+<text x="320" y="126" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">Divide first: 5 × 3,000,000,000</text>
+<text x="320" y="152" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">15,000,000,000  fits in long long</text>
+<text x="320" y="190" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">when gcd is 1 the answer really is a * b, so test the size, do not hope</text>
+<rect x="60" y="204" width="520" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="226" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">safe: g = gcd(a, b); if (a / g &gt; LIMIT / b) too big; else a / g * b</text>
+</svg>

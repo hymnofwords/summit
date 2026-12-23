@@ -1,0 +1,223 @@
+{
+  "id": "DS-02",
+  "title": "Prefix sums and difference arrays",
+  "aliases": [
+    "prefix sums",
+    "prefix sum",
+    "cumulative sum",
+    "running total",
+    "range sum query",
+    "static array queries",
+    "O(1) range sum",
+    "P[r]-P[l]",
+    "difference array",
+    "imos method",
+    "range add",
+    "range update",
+    "add x to a range",
+    "sweep line counts",
+    "busiest moment",
+    "overlapping intervals",
+    "prefix count",
+    "count in a range",
+    "prefix xor",
+    "running balance",
+    "maximum subarray",
+    "Kadane's algorithm",
+    "best stretch",
+    "largest sum of consecutive elements",
+    "maximum subarray with one deletion"
+  ],
+  "summaryLine": "Range questions on a static array: prefix sums for O(1) range sums (sum, xor, counts; half-open ranges; long long), counting a property or a letter in any range with prefix counts, running balances and binary search on prefix sums, difference arrays for many range additions read once (including interval overlap and a ramp), and Kadane's scan for the best stretch with positions, the prefix-minimum view and one deletion.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    26
+  ],
+  "modules": [
+    "B05"
+  ],
+  "sectionOrder": [
+    "DS-02.01",
+    "DS-02.02",
+    "DS-02.03",
+    "DS-02.04"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Static array queries\" (93–95)",
+      "pages": [
+        93,
+        95
+      ],
+      "role": "required",
+      "note": "Prefix sums and the O(1) range query, the two-dimensional table, and the sum-of-values idea behind difference arrays"
+    },
+    {
+      "book": "CPH",
+      "section": "\"Maximum subarray sum\" (31–34)",
+      "pages": [
+        31,
+        34
+      ],
+      "role": "required",
+      "note": "From the O(n^3) and O(n^2) approaches to the one-pass scan for the best stretch, with the all-negative caveat"
+    },
+    {
+      "book": "GCP",
+      "section": "Prefix sums and range queries (140)",
+      "pages": [
+        140,
+        140
+      ],
+      "role": "also",
+      "note": "Prefix sums in contest programming, and the table built once for many queries"
+    },
+    {
+      "book": "GCP",
+      "section": "Counting and sums over ranges (48)",
+      "pages": [
+        48,
+        48
+      ],
+      "role": "also",
+      "note": "Counting elements and summing quickly over a range"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Prefix Precomputation\" (207)",
+      "pages": [
+        207,
+        207
+      ],
+      "role": "also",
+      "note": "Precomputing prefix results so that a range answer is a combination of two stored values"
+    },
+    {
+      "book": "PEARLS",
+      "section": "Column 8, \"Aha! Algorithms\" and the maximum-subarray column (90–99)",
+      "pages": [
+        90,
+        99
+      ],
+      "role": "also",
+      "note": "The classic account of the best-stretch problem: cubic, quadratic, divide-and-conquer and the linear scan"
+    },
+    {
+      "book": "CP4-1",
+      "section": "Prefix sums and the maximum range sum (85)",
+      "pages": [
+        85,
+        85
+      ],
+      "role": "also",
+      "note": "Maximum range sum and cumulative-sum tables for static queries"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc035_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc183_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc188_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc014_3",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc017_3",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc098_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc105_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc164_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Prefix sum",
+      "url": "https://en.wikipedia.org/wiki/Prefix_sum",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Summed-area table",
+      "url": "https://en.wikipedia.org/wiki/Summed-area_table",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Maximum subarray problem",
+      "url": "https://en.wikipedia.org/wiki/Maximum_subarray_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Cumulative sum",
+      "url": "https://en.wikipedia.org/wiki/Cumulative_sum",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Sweep line algorithm",
+      "url": "https://en.wikipedia.org/wiki/Sweep_line_algorithm",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Telescoping series",
+      "url": "https://en.wikipedia.org/wiki/Telescoping_series",
+      "kind": "reading"
+    },
+    {
+      "title": "cppreference — std::partial_sum",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/partial_sum",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::adjacent_difference",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/adjacent_difference",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::inclusive_scan",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/inclusive_scan",
+      "kind": "reference"
+    },
+    {
+      "title": "CP-Algorithms — Fenwick tree",
+      "url": "https://cp-algorithms.com/data_structures/fenwick.html",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-03",
+    "MTH-03",
+    "DS-01",
+    "DS-05",
+    "DS-07",
+    "SRC-02",
+    "SRC-03",
+    "CON-03"
+  ]
+}

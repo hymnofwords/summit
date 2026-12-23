@@ -1,0 +1,53 @@
+{
+  "id": "LNG-01",
+  "title": "Toolchain",
+  "aliases": ["toolchain", "compiler", "g++", "gcc", "clang", "install g++", "MSYS2", "MinGW", "WSL", "VS Code", "editor", "terminal", "command line", "shell", "PowerShell", "bash", "compile", "compiling", "compile error", "warnings", "-Wall", "-O2", "-std=c++20", "flags", "sanitizer", "_GLIBCXX_DEBUG", "checking build", "stack size", "redirection", "input file", "diff", "exit code", "executable", "PATH"],
+  "summaryLine": "Install g++ and an editor, find your way around the terminal, compile with the release line and read every error and warning, test with the checking build that turns silent mistakes into loud ones, and run programs with input files, comparisons and timings.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": ["CON-01"],
+  "cfTags": ["implementation"],
+  "ladderBlocks": [1],
+  "modules": ["A01"],
+  "sources": [
+    { "book": "GCP", "section": "17.2.3–17.3 Flexibility, contest website, technical skills: command line, keyboard layouts, debugging tools", "pages": [332, 337], "role": "required", "note": "Contest machines, the command-line commands, redirection, pipes, time, ulimit, setxkbmap, Valgrind and gdb" },
+    { "book": "PAPS", "section": "2 Programming in C++: 2.1 Development Environments, 2.2 Hello World!", "pages": [29, 33], "role": "also", "note": "Installing a compiler and VS Code on Windows, Ubuntu and macOS; Code Runner; the first program" },
+    { "book": "MC", "section": "1.2 Compiling and running", "pages": [16, 20], "role": "also", "note": "What a compiler does, platforms and portability, the compile command, diagnostics, -Werror, compile cleanly" },
+    { "book": "TOUR", "chapter": "ch01.xhtml", "section": "1.2 Programs and 1.2.1 Hello, World!", "role": "also", "note": "Source files, object files, the linker, the standard, main and its return value, import std" }
+  ],
+  "exercises": [
+    { "book": "PAPS", "ref": "Kattis exercise \"hello\": submit Hello World and get Accepted", "page": 32 },
+    { "book": "MC", "ref": "Exercises 6 and 7 of section 1.2: fix a flawed program one diagnostic at a time", "page": 19 }
+  ],
+  "practice": [
+    {
+      "id": "CodeChef:FLOW001",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:aplusb",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1532/A",
+      "order": 3
+    },
+    {
+      "id": "Kattis:r2",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc306_a",
+      "order": 5
+    }
+  ],
+  "external": [
+    { "title": "MSYS2: installation guide", "url": "https://www.msys2.org/" },
+    { "title": "VS Code: using GCC with MinGW", "url": "https://code.visualstudio.com/docs/cpp/config-mingw" },
+    { "title": "GCC manual: options to request or suppress warnings", "url": "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html" }
+  ],
+  "related": ["CON-01"],
+  "sectionOrder": null
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A wardrobe with three states for each garment">
+<title>A wardrobe with three states for each garment</title>
+<desc>Four garments, each in one of three states: not in the outfit, in the outfit but left at home, or in the outfit and worn. Each garment has three choices, so the pairs of an outfit and one of its sub-outfits number three to the power four, eighty-one.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">pairs (outfit, sub-outfit): each garment has 3 states</text>
+<rect x="60" y="56" width="130" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="125" y="89" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">coat</text>
+<text x="125" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">packed and worn</text>
+<rect x="220" y="56" width="130" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="285" y="89" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">scarf</text>
+<text x="285" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">packed, left at home</text>
+<rect x="380" y="56" width="130" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="445" y="89" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">boots</text>
+<text x="445" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">not in the outfit</text>
+<rect x="540" y="56" width="130" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="605" y="89" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">hat</text>
+<text x="605" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">packed and worn</text>
+<text x="360" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">outfit = the garments packed: coat, scarf, hat  -&gt;  1101</text>
+<text x="360" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sub-outfit = the packed garments that are worn: coat, hat  -&gt;  1001  (a submask)</text>
+<text x="360" y="236" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3 x 3 x 3 x 3 = 81 pairs  =  3^4</text>
+<text x="360" y="266" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">so looping over every mask and all its submasks does 3^n steps in total, not 4^n</text>
+</svg>

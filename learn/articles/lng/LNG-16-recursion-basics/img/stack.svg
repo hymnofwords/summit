@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="The call stack while factorial(4) runs">
+<title>The call stack while factorial(4) runs</title>
+<desc>Four frames pile up: factorial(4) at the bottom, factorial(1) on top. The top one runs; the others wait.</desc>
+<rect x="60" y="214" width="250" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="185" y="234" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">factorial(4)</text>
+<text x="185" y="252" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">waits for factorial(3)</text>
+<rect x="60" y="162" width="250" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="185" y="182" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">factorial(3)</text>
+<text x="185" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">waits for factorial(2)</text>
+<rect x="60" y="110" width="250" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="185" y="130" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">factorial(2)</text>
+<text x="185" y="148" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">waits for factorial(1)</text>
+<rect x="60" y="58" width="250" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="185" y="78" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">factorial(1)</text>
+<text x="185" y="96" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">running now</text>
+<text x="185" y="28" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">top of the stack</text>
+<line x1="185" y1="34" x2="185" y2="62" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="179,56 185,62 191,56" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="276" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">bottom: started first, finishes last</text>
+<text x="350" y="90" font-size="13" font-weight="500" text-anchor="start" fill="var(--dg-text)">1. a call puts a new frame on top</text>
+<text x="350" y="130" font-size="13" font-weight="500" text-anchor="start" fill="var(--dg-ok)">2. each frame keeps its own variables</text>
+<text x="350" y="170" font-size="13" font-weight="500" text-anchor="start" fill="var(--dg-text)">3. a return removes the top frame</text>
+<text x="350" y="210" font-size="13" font-weight="500" text-anchor="start" fill="var(--dg-text)">4. the caller continues where it stopped</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "seed": 20270104,
+  "suites": [
+    {"name": "prizes", "targets": ["prizes.teach.cpp", "prizes.contest.cpp"], "brute": "prizes.brute.cpp", "gen": "prizes.gen.cpp", "edge": "prizes.edge.txt", "tests": 1000},
+    {"name": "tiles", "targets": ["tiles.teach.cpp", "tiles.contest.cpp"], "brute": "tiles.brute.cpp", "gen": "tiles.gen.cpp", "edge": "tiles.edge.txt", "tests": 1000},
+    {"name": "flips", "targets": ["flips.teach.cpp", "flips.contest.cpp"], "brute": "flips.brute.cpp", "gen": "flips.gen.cpp", "edge": "flips.edge.txt", "tests": 1000},
+    {"name": "climbs", "targets": ["climbs.teach.cpp", "climbs.contest.cpp"], "brute": "climbs.brute.cpp", "gen": "climbs.gen.cpp", "edge": "climbs.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "any.cpp", "out": "any.trace.md", "build": "release"},
+    {"src": "smallcases.cpp", "out": "smallcases.trace.md", "build": "release"},
+    {"src": "pattern.cpp", "out": "pattern.trace.md", "build": "release"},
+    {"src": "impossible.cpp", "out": "impossible.trace.md", "build": "release"},
+    {"src": "perm.cpp", "out": "perm.trace.md", "build": "release"}
+  ]
+}

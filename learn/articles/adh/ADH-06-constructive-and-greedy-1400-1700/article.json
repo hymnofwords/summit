@@ -1,0 +1,115 @@
+{
+  "id": "ADH-06",
+  "title": "Constructive and greedy (1400–1700)",
+  "aliases": [],
+  "summaryLine": "Build answers backwards, decide possibility by counting, prove greedy orders by exchange, construct on graphs and trees, and use pictures, recasting, viewpoints and symmetry.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "greedy",
+    "constructive algorithms"
+  ],
+  "ladderBlocks": [
+    69
+  ],
+  "modules": [
+    "E12"
+  ],
+  "sectionOrder": [
+    "ADH-06.01",
+    "ADH-06.02",
+    "ADH-06.03",
+    "ADH-06.04",
+    "ADH-06.05",
+    "ADH-06.06",
+    "ADH-06.07",
+    "ADH-06.08",
+    "ADH-06.09"
+  ],
+  "sources": [
+    {
+      "book": "ZTZ",
+      "section": "2.4 Other important strategies (65–73) and 3.1 Symmetry (75–85)",
+      "pages": [
+        65,
+        73
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "ZTZ continuation",
+      "pages": [
+        75,
+        85
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ch.3 The Extremal Principle (53–72)",
+      "pages": [
+        53,
+        72
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ch.8 The Induction Principle (219–234)",
+      "pages": [
+        219,
+        234
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "65–85",
+      "pages": [
+        65,
+        85
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:330/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1463/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:417/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1270/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1400/C",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:22/C",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

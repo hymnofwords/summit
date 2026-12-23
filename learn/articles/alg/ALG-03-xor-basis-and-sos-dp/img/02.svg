@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Greedy from the highest bit">
+<title>Greedy from the highest bit</title>
+<desc>Start 5 is 00101. XOR with 10110 gives 19, then with 01001 gives 26. The third kept number 00010 would lower it to 24 and is refused.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">start 5: decide from the most valuable lamp down</text>
+<text x="100" y="64" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+<rect x="210" y="42" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="62.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="246" y="42" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="261" y="62.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="282" y="42" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="297" y="62.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="318" y="42" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="333" y="62.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="354" y="42" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="369" y="62.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="450" y="63" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">= 5</text>
+<text x="100" y="110" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">bit 4: take 10110</text>
+<rect x="210" y="88" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="225" y="108.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="246" y="88" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="261" y="108.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="282" y="88" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="297" y="108.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="318" y="88" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="333" y="108.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="354" y="88" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="369" y="108.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="450" y="109" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">= 19</text>
+<text x="100" y="156" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">bit 3: take 01001</text>
+<rect x="210" y="134" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="225" y="154.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="246" y="134" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="261" y="154.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="282" y="134" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="297" y="154.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="318" y="134" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="333" y="154.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="354" y="134" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="369" y="154.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="450" y="155" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">= 26</text>
+<text x="100" y="202" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">bit 1: refuse 00010</text>
+<rect x="210" y="180" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="225" y="200.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="246" y="180" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="261" y="200.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="282" y="180" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="297" y="200.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="318" y="180" width="30" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="333" y="200.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="354" y="180" width="30" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="369" y="200.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="450" y="201" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">= 26</text>
+</svg>

@@ -1,0 +1,22 @@
+result: PASS
+tests: 8000
+edgeCases: 34
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: distinct.brute.cpp=sha256:6431e06d2126ab0ecfe978212232b91c6d3bfeba5e2528b1d9e6261d574ee63a distinct.main.cpp=sha256:579cd4bb4bc5f7fbe6995be08fbaa42dc938fe0b999e5cf9aa6b62555f075fca grid.brute.cpp=sha256:1620a6c743cef799231af735c7c158dee842b25f6a846a456fb91592155bbb10 grid.edge.txt=sha256:41ed7f52eeb042dc77792e4170fb7e6457b4cc28c88d59ecb73869faa3f462df grid.gen.cpp=sha256:c6dbf79e73bd225ac9218d4c56e6144f87307c4872ac74da62eb36b9d7c018a8 grid.main.cpp=sha256:47c2915c81d79ab583b619e30e1a6275ea992130f27ffd27723d2fdccd9fffb1 lamps.brute.cpp=sha256:7ce4c832d3d22c956f9e4e96fb644666542b13ac7b56f14b0a9cfa736857dd25 lamps.edge.txt=sha256:cd30b8d351706abea1307cca9fad1bb1675574abf95cc4d566b6aa897db48406 lamps.gen.cpp=sha256:77e2808b2a4e85d6919707c03cb2294fdb27c4bad9055e66981fd3194d80d998 lamps.main.cpp=sha256:78e877d363f9bf7b6b4ec8c4896585896a05b6b7c393eaeacc94742f4a8a1460 moupd.edge.txt=sha256:cb5620891e54e0ea40e945f8f11fa86975c58ac068e6168e4e4fd0770d3797cb moupd.gen.cpp=sha256:aa46df03462333dc55fad3fce29c12fb776b35926220fe2f9b76c630c39d44b3 pairs.brute.cpp=sha256:ccb9258350def032744bc05366f3adf3dbe61b218e3f27d67033ea87341d2b5a pairs.main.cpp=sha256:6ef9163e22a83bf9bce2e3fb848380e04d25d73a0deae30e328a30d944e4b4a2 reach.brute.cpp=sha256:d4bccacb5141af419a13e1b46f9138a5d8e4c7195f09599a6e10185d771683f0 reach.edge.txt=sha256:10c3dd09b113dbc2c1134faf5bce6feeec6cb9498e1c522a87966a3f41416548 reach.gen.cpp=sha256:8b7f8f05ca796c630f56079b3dff4bd2bf7c390df9dec3d8687a6fa65e427b0a reach.main.cpp=sha256:ca34942bd348b17c5f371cd6a35a075570f6500820e81d9425842b71df00fc74 rollback.brute.cpp=sha256:a76716c1a041bd71ead42a888380f83609ec79ae2506346ba84a6b886600af29 rollback.edge.txt=sha256:7f8be2eebe07fa0443c1f8f24b8802f504f9e716cc2f18b1db55cc3b57fe174b rollback.gen.cpp=sha256:c10c92d407914a56ca7e3919c4aebe11611014cf608da97e1c3df9fa4c315f37 rollback.main.cpp=sha256:60910d1e1506a193362f1ab1428919aecd2eaa16dc2a3a16207cd3bed74c07c9 sums.brute.cpp=sha256:9c4f7ddf983fedcba53fd69c485c208203f696aab5a7728c383e804a2581927b sums.edge.txt=sha256:026bf7d607b073ed3b83fe03089074c38b368fb2673f5f7b9bf1cfef72fb5ba3 sums.gen.cpp=sha256:ad8376164f6ca440b9679079c00df34e749300a8c44880362ce2fb5013bb9e56 sums.main.cpp=sha256:19822e8fd44ae2020494b5fd0acc236900614239f10c960b239aa679a3a6d71a t01.trace.cpp=sha256:bce4c6c0cd202adbab281f41096d6549cc4d65d472c7ad796965b667189af478 t02.trace.cpp=sha256:be0b7db311e0d7610f106fcf5ed7982edf2f1204e6231521d254e3ae212fdf6c t03.trace.cpp=sha256:9c4cb7e3aafb1443863c38c8c25e33173bf43a3cac7cc77cc40aaa7f14776691 t04.trace.cpp=sha256:51517e1d307b21680bcccaf804e333659b78cbd7116dbf235dab0553960ea95d t05.trace.cpp=sha256:2d0e2a6f9189dc9694886be54f525e94837196065dac288dda7efd7a536dcdac tree.brute.cpp=sha256:2b273994634c62895694d55e70b785c88694fc3bee855d66150ef377832582d8 tree.edge.txt=sha256:ab320b98f62ae2fc1344d0c5e63284b2fecaecc9dbbaafa6cc05cc11b7f44539 tree.gen.cpp=sha256:432f4fc0487eb309c2c3adf9d78e72d83d69365d070d95864e37fc4a21a98d0b tree.main.cpp=sha256:d3d86fe7303315bdaf819cd8fcb007f5d5b0524cd72133c84344fbfafb565b41
+testedAt: 2026-12-23T04:15:25Z
+# suite distinct: 1000 random + 4 edge, targets distinct.main.cpp vs distinct.brute.cpp
+# suite pairs: 1000 random + 4 edge, targets pairs.main.cpp vs pairs.brute.cpp
+# suite tree: 1000 random + 4 edge, targets tree.main.cpp vs tree.brute.cpp
+# suite reach: 1000 random + 4 edge, targets reach.main.cpp vs reach.brute.cpp
+# suite sums: 1000 random + 5 edge, targets sums.main.cpp vs sums.brute.cpp
+# suite grid: 1000 random + 6 edge, targets grid.main.cpp vs grid.brute.cpp
+# suite lamps: 1000 random + 4 edge, targets lamps.main.cpp vs lamps.brute.cpp
+# suite rollback: 1000 random + 3 edge, targets rollback.main.cpp vs rollback.brute.cpp
+# trace 01.trace.md regenerated from t01.trace.cpp
+# trace 02.trace.md regenerated from t02.trace.cpp
+# trace 03.trace.md regenerated from t03.trace.cpp
+# trace 04.trace.md regenerated from t04.trace.cpp
+# trace 05.trace.md regenerated from t05.trace.cpp

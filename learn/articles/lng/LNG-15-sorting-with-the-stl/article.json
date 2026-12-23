@@ -1,0 +1,207 @@
+{
+  "id": "LNG-15",
+  "title": "Sorting with the STL",
+  "aliases": [
+    "sort",
+    "std::sort",
+    "stable_sort",
+    "ranges::sort",
+    "sort descending",
+    "greater",
+    "rbegin rend",
+    "reverse",
+    "comparator",
+    "lambda",
+    "capture",
+    "sort by key",
+    "sort indices",
+    "projection",
+    "strict weak ordering",
+    "invalid comparison function",
+    "stability",
+    "stable sort",
+    "multi-key sort",
+    "sort then scan",
+    "unique",
+    "erase unique",
+    "distinct values",
+    "count duplicates",
+    "closest pair",
+    "smallest difference",
+    "anagram groups",
+    "coordinate compression",
+    "lower_bound rank",
+    "is_sorted",
+    "partial_sort"
+  ],
+  "summaryLine": "`std::sort` and its half-open range, decreasing order, comparator lambdas with captures, the strict-weak-ordering rules and why `<=` crashes a sort, `stable_sort` and two-pass multi-key sorting, and the sort-then-scan pattern for duplicates, closest pairs, groups and rank compression.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-10",
+    "LNG-14"
+  ],
+  "cfTags": [
+    "sortings",
+    "implementation"
+  ],
+  "ladderBlocks": [
+    14,
+    36
+  ],
+  "modules": [
+    "B01"
+  ],
+  "sectionOrder": [
+    "LNG-15.01",
+    "LNG-15.02",
+    "LNG-15.03",
+    "LNG-15.04",
+    "LNG-15.05",
+    "LNG-15.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "3.2 Sorting in C++",
+      "pages": [
+        39,
+        40
+      ],
+      "role": "required",
+      "note": "sort, reverse order, pairs and tuples, comparison operators for structs"
+    },
+    {
+      "book": "PAPS",
+      "section": "3.7.1 Sorting",
+      "pages": [
+        73,
+        73
+      ],
+      "role": "also",
+      "note": "sort with iterators, half-open interval, custom comparator"
+    },
+    {
+      "book": "PAPS",
+      "section": "2.4 Structures",
+      "pages": [
+        55,
+        58
+      ],
+      "role": "also",
+      "note": "Structs and comparison, used for the sort keys"
+    },
+    {
+      "book": "GCP",
+      "section": "4.1.5 Sorting in Practice",
+      "pages": [
+        62,
+        63
+      ],
+      "role": "also",
+      "note": "Library sort, reverse order, comparison operators, complexity guarantee"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2.1 Sorting",
+      "pages": [
+        89,
+        89
+      ],
+      "role": "also",
+      "note": "Library sorting with a comparator, decreasing order, rbegin and rend"
+    },
+    {
+      "book": "TOUR",
+      "section": "13 Algorithms",
+      "chapter": "OEBPS/xhtml/ch13.xhtml",
+      "role": "also",
+      "note": "Sequences, sort and unique_copy, predicates and iterators"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc088_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc121_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc132_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc137_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc155_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc219_c",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1692/B",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:977/C",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::stable_sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/stable_sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unique",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/unique",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — Compare (named requirement)",
+      "url": "https://en.cppreference.com/w/cpp/named_req/Compare",
+      "kind": "reference"
+    },
+    {
+      "title": "learncpp — Introduction to lambdas",
+      "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-lambdas-anonymous-functions/",
+      "kind": "reading"
+    },
+    {
+      "title": "USACO Guide — Introduction to sorting",
+      "url": "https://usaco.guide/bronze/intro-sorting",
+      "kind": "reading"
+    },
+    {
+      "title": "USACO Guide — Custom comparators and coordinate compression",
+      "url": "https://usaco.guide/silver/sorting-custom",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "LNG-10",
+    "LNG-14",
+    "LNG-16",
+    "LNG-17",
+    "SRC-02",
+    "SRC-03",
+    "DS-07"
+  ]
+}

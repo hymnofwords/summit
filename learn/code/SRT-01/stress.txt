@@ -1,0 +1,22 @@
+result: PASS
+tests: 4000
+edgeCases: 30
+seed: 20261226
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: baskets.brute.cpp=sha256:d4ddab7155330d93cc4e77977f54f27fc2f4bc9b9f7550af31da58488f7aafb0 baskets.contest.cpp=sha256:a1e659914e8f145ab34061e756b8ded8b2bf8e550c67b8ad2e7d326c18508fa5 baskets.edge.txt=sha256:d8ee1777a2a5925ca26b5176c6900b6c5e9953d552c799729b9f3bae3b188feb baskets.gen.cpp=sha256:e36896a2132a9224041afda52712aae9e6ef7788a068ff74054d46c93cf4e145 baskets.teach.cpp=sha256:e08a4d5554bb1b63ae86febf64fd149a857e78f12d0958a8a437f601daeaa19a bubble.cpp=sha256:ec98de5fb974f1a3dc2a780a11191f59cf10dc56720d197eb1383e59c7aa1e37 chooser.cpp=sha256:554c269b1d658ba4ffadfba6ce379f1a2a2efe2355559ca12540a2483bdaf754 counting.cpp=sha256:531966421dfe8a3c3a42e42a6acb7ef2893d6fd3efea2a1a5208f79eba5ec4ef dutch.cpp=sha256:05a708a698733f2ac24849479fa7cf8422371d77deff174aedb714de56e49fbe insertion.cpp=sha256:1f2cbc78c0064cbbd082e8fcc11003bc80cd8ad6a2d43780d350131bd778b1a1 inv.brute.cpp=sha256:b6ca4c397735c06db58fd3b9e23edfdb93a64855c751ce3355e28f64dbcf2f5c inv.contest.cpp=sha256:43f22ea854faefc209c68f4469e7eb672988e7c16ba2b7cda74be7576207de02 inv.edge.txt=sha256:3fbeaf9edab848950b6f149016422d36d775c6c5dbddc6a1ecec31ac0517ef6d inv.gen.cpp=sha256:2b8684c2cdebd73d362c08172310aa7a8b86d91f98b2a5109b1b5e4682af270c inv.teach.cpp=sha256:255daec48723c02ff8eeff62d3db29374e9c3eeef972ebd3a5ab78604d782236 kth.brute.cpp=sha256:aea3be7824ba06e27f1575105fae27871153b9173c99771a7f2cd474e3bf6300 kth.contest.cpp=sha256:639cfd214fdaf5b1c6c71e2b5621e19349f20ad3140a8122af991d7e615656fa kth.edge.txt=sha256:3f4f44d9916f81ada5c7f3a139d75973ba916a3e3b50af20c6b8788654f185bb kth.gen.cpp=sha256:e29cf2e326aa798d9f77064916e5b8a3b542b1cec24be987e9ec3fd837822b24 kth.teach.cpp=sha256:08afe786e7659a9ffaea408a6cc4df01625ac859273928493b7d7894bd95f58b lowerbound.cpp=sha256:afa3101f5e63c2329b93e90c48648155de3dab62dbaf79fa7440b7fa4959ea53 merge.cpp=sha256:c1ea98d0dfaf414a234f2a9a724bc381a8ef817ab958502749ec4596ebf66fe5 quick.cpp=sha256:e149e2e92de033e07ce44566f1765f1eda6d28387f2ad2b0b88cd9b8069ba47b rank.brute.cpp=sha256:089845416756c80e499535c52c45902e90e224691e3e24464ec59282a26f976c rank.contest.cpp=sha256:9204122d115e04a6403de32e51b438197c341838d03c746e71914557d0ddeacc rank.edge.txt=sha256:71cee16174493870ddd1006620613985926c52fa64c4010ea88e7b74b3f72b6c rank.gen.cpp=sha256:2dde6105ec58bb19058219cbe1ccf74b920c5be11008ca0355b1257de353672a rank.teach.cpp=sha256:0fe9c03bc980aff6a468b8623d6b00f977988c52cf178b05bd0036efc22297d4 snippets.cpp=sha256:306a237ed94babeec95fdba06920b70da6f3baa809d1a5afd0ee5bbbc0597288
+testedAt: 2026-12-20T22:39:47Z
+# suite inv: 1000 random + 8 edge, targets inv.teach.cpp, inv.contest.cpp vs inv.brute.cpp
+# suite rank: 1000 random + 6 edge, targets rank.teach.cpp, rank.contest.cpp vs rank.brute.cpp
+# suite kth: 1000 random + 8 edge, targets kth.teach.cpp, kth.contest.cpp vs kth.brute.cpp
+# suite baskets: 1000 random + 8 edge, targets baskets.teach.cpp, baskets.contest.cpp vs baskets.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace bubble.trace.md regenerated from bubble.cpp
+# trace insertion.trace.md regenerated from insertion.cpp
+# trace merge.trace.md regenerated from merge.cpp
+# trace quick.trace.md regenerated from quick.cpp
+# trace counting.trace.md regenerated from counting.cpp
+# trace lowerbound.trace.md regenerated from lowerbound.cpp
+# trace chooser.trace.md regenerated from chooser.cpp
+# trace dutch.trace.md regenerated from dutch.cpp

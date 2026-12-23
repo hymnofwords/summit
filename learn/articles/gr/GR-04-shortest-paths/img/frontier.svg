@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Dijkstra settles towns in order of distance">
+<title>Dijkstra settles towns in order of distance</title>
+<desc>Five towns on a line of increasing distance from the start. Town one is at zero, town three at one, town two at three, town four at four and town five at seven. Towns already settled are filled, and the next town to settle is the one with the smallest number among those not yet settled.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the settled set grows outwards, always by the nearest unsettled town</text>
+<line x1="60" y1="150" x2="660" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="38" y="128" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="60" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="60" y="205" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">distance 0</text>
+<rect x="124" y="128" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="146" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<text x="146" y="205" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">distance 1</text>
+<rect x="296" y="128" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="318" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<text x="318" y="205" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">distance 3</text>
+<rect x="382" y="128" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="404" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="404" y="205" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">distance 4</text>
+<rect x="640" y="128" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="662" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="662" y="205" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">distance 7</text>
+<text x="318" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">settled: final</text>
+<rect x="334" y="238" width="140" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="404" y="262" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">next: town 4</text>
+<text x="404" y="280" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">smallest heap entry: 4</text>
+<text x="360" y="318" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">once a town is settled, no later route can beat it, because every later route starts with a road of cost at least 0</text>
+</svg>

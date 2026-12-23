@@ -1,0 +1,134 @@
+{
+  "id": "GAM-01",
+  "title": "Game theory I",
+  "aliases": [],
+  "summaryLine": "winning and losing positions, solving small games by DP, game trees and minimax, Nim (XOR of piles), symmetry and pairing strategies",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "games"
+  ],
+  "ladderBlocks": [
+    68
+  ],
+  "modules": [
+    "E08"
+  ],
+  "sectionOrder": [
+    "GAM-01.01",
+    "GAM-01.02",
+    "GAM-01.03",
+    "GAM-01.04",
+    "GAM-01.05"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.25 \"Game states\", \"Nim game\" (245–247)",
+      "pages": [
+        245,
+        247
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.5.1–11.5.2 (197–199)",
+      "pages": [
+        197,
+        199
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Game Trees\" (91–93)",
+      "pages": [
+        91,
+        93
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ch.13 Games (375–386)",
+      "pages": [
+        375,
+        386
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "4.4 (154–158)",
+      "pages": [
+        154,
+        158
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "48–50",
+      "pages": [
+        48,
+        50
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "240–245",
+      "pages": [
+        240,
+        245
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1270/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1370/C",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc354_e",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1033/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:346/A",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1451/D",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc349_e",
+      "order": 7
+    }
+  ],
+  "external": [],
+  "related": []
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Seven gates, eight fences, three regions">
+<title>Seven gates, eight fences, three regions</title>
+<desc>Two square fields share the fence from gate 2 to gate 3. A short dead-end fence runs from gate 4 into the left field to gate 7. Everything round the outside is the third region.</desc>
+<line x1="120" y1="290" x2="320" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="320" y1="290" x2="320" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="320" y1="90" x2="120" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="320" y1="290" x2="520" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="520" y1="290" x2="520" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="520" y1="90" x2="320" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="120" y1="90" x2="220" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="105" y="275" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="120" y="295.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="305" y="275" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="295.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="305" y="75" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="95.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="105" y="75" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="120" y="95.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="505" y="275" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="520" y="295.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="505" y="75" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="520" y="95.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="205" y="175" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="195.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="250" y="225" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">field A</text>
+<text x="420" y="195" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">field B</text>
+<text x="320" y="50" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">outside: it counts as a region too</text>
+<text x="320" y="340" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">V = 7 gates, E = 8 fences, F = 3 regions, and 7 - 8 + 3 = 2</text>
+<text x="195" y="140" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">dead end</text>
+</svg>

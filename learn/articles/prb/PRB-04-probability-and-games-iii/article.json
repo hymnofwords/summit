@@ -1,0 +1,132 @@
+{
+  "id": "PRB-04",
+  "title": "Probability and games III",
+  "aliases": [
+    "linearity of expectation",
+    "contribution technique",
+    "indicator variables",
+    "symmetry in random permutations",
+    "expected number of distinct values",
+    "random walk",
+    "gambler's ruin",
+    "first step analysis",
+    "absorbing barriers",
+    "linear recurrence",
+    "hitting time",
+    "linear system",
+    "Gaussian elimination",
+    "Markov chain",
+    "random walk on a graph",
+    "Sprague-Grundy theorem",
+    "mex",
+    "nim sum",
+    "retrograde analysis",
+    "games on graphs with cycles",
+    "pairing strategy",
+    "symmetry strategy",
+    "strategy stealing",
+    "mirroring",
+    "second player wins"
+  ],
+  "summaryLine": "hard expected values by contributions and symmetry, random walks on graphs and gambler's ruin, hitting times by linear systems, games on graphs with Grundy values, pairing strategies and strategy stealing",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "probabilities",
+    "games"
+  ],
+  "ladderBlocks": [
+    132
+  ],
+  "modules": [
+    "F11",
+    "E08"
+  ],
+  "sectionOrder": [
+    "PRB-04.01",
+    "PRB-04.02",
+    "PRB-04.03",
+    "PRB-04.04",
+    "PRB-04.05"
+  ],
+  "sources": [
+    {
+      "book": "MCS",
+      "section": "ch.21 Random Walks (973–998)",
+      "pages": [
+        973,
+        998
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CM",
+      "section": "8.4 Flipping coins (414–423)",
+      "pages": [
+        414,
+        423
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "414–451",
+      "pages": [
+        414,
+        451
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:696/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:280/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1042/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1151/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:255/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:317/D",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Sprague-Grundy theorem and Nim",
+      "url": "https://cp-algorithms.com/game_theory/sprague-grundy-nim.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Games on arbitrary graphs",
+      "url": "https://cp-algorithms.com/game_theory/games_on_graphs.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "PRB-01",
+    "PRB-02"
+  ]
+}

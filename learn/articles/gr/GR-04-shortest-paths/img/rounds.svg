@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" role="img" aria-label="Bellman-Ford round by round">
+<title>Bellman-Ford round by round</title>
+<desc>A table with rows for round zero to round three and columns for towns one to four. Round zero shows zero and three unknowns. Round one shows zero, four, two and unknown. Round two shows zero, four, one and three. Round three shows zero, four, one and two. Changed cells are highlighted.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">round r knows the best route that uses at most r roads</text>
+<text x="140" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round</text>
+<text x="250" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">town 1</text>
+<text x="350" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">town 2</text>
+<text x="450" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">town 3</text>
+<text x="550" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">town 4</text>
+<text x="140" y="124" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="212" y="96" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="123.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="312" y="96" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="123.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<rect x="412" y="96" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="450" y="123.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<rect x="512" y="96" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="123.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="140" y="182" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="212" y="154" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="312" y="154" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="350" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<rect x="412" y="154" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="450" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="512" y="154" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="140" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="212" y="212" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="312" y="212" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="412" y="212" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="450" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="512" y="212" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<text x="140" y="298" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="212" y="270" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="297.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="312" y="270" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="297.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="412" y="270" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="450" y="297.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="512" y="270" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="297.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<text x="360" y="352" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">highlighted = changed in this round. Round 4 finds no change, so the search stops</text>
+</svg>

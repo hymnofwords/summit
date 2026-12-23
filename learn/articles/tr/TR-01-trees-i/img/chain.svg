@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Parent arrows from node seven up to the root">
+<title>Parent arrows from node seven up to the root</title>
+<desc>A tree of seven nodes. Every node has an arrow pointing to its parent. The arrows from seven to three and from three to one are highlighted, showing the ancestors of seven.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a parent array: one arrow up from every node, none from the root</text>
+<line x1="238.506" y1="158.103" x2="339.812" y2="92.9782" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="333.812,86.9782 339.812,92.9782 333.812,98.9782" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="481.494" y1="158.103" x2="380.188" y2="92.9782" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="386.188,86.9782 380.188,92.9782 386.188,98.9782" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="153.743" y1="252.821" x2="205.007" y2="188.741" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="199.007,194.741 205.007,188.741 211.007,194.741" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="286.257" y1="252.821" x2="234.993" y2="188.741" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="228.993,194.741 234.993,188.741 240.993,194.741" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="451.319" y1="251.135" x2="487.652" y2="190.58" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="481.652,196.58 487.652,190.58 493.652,196.58" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="566.257" y1="252.821" x2="514.993" y2="188.741" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="508.993,194.741 514.993,188.741 520.993,194.741" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="340" y="60" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="200" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="480" y="150" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="500" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="120" y="250" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="275.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="280" y="250" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="300" y="275.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="420" y="250" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="275.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="560" y="250" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="580" y="275.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="360" y="322" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">parent of 2..7:  1 1 2 2 3 3     ancestors of 7:  7, 3, 1</text>
+</svg>

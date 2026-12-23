@@ -1,0 +1,297 @@
+{
+  "id": "PRB-01",
+  "title": "Probability and expected value",
+  "aliases": [
+    "probability",
+    "sample space",
+    "event",
+    "equally likely outcomes",
+    "dice sum probability",
+    "at least one",
+    "complement",
+    "favourable over total",
+    "tree diagram",
+    "four step method",
+    "draw without replacement",
+    "take turns until",
+    "Monty Hall",
+    "multiply along the path",
+    "game with random draws",
+    "given that",
+    "conditional probability",
+    "independent events",
+    "knowing that",
+    "at least one six given",
+    "false positive",
+    "without replacement dependence",
+    "split into cases",
+    "total probability",
+    "Bayes rule",
+    "which machine",
+    "posterior",
+    "overall defect rate",
+    "condition on the first step",
+    "random variable",
+    "distribution",
+    "maximum of dice",
+    "probability that the maximum is",
+    "indicator",
+    "binomial",
+    "geometric",
+    "expected value",
+    "expected number of",
+    "linearity of expectation",
+    "indicator trick",
+    "average over all permutations",
+    "sum over all arrangements",
+    "expected number of pairs",
+    "contribution technique",
+    "expected number of steps",
+    "expected number of rolls",
+    "until the total reaches",
+    "random process DP",
+    "coupon collector",
+    "expected moves to finish",
+    "print the answer modulo 998244353",
+    "probability modulo p",
+    "P times Q inverse",
+    "modular probability",
+    "fraction modulo prime",
+    "expected number of distinct values",
+    "expected maximum",
+    "draw n numbers from 1 to m",
+    "sum of tail probabilities",
+    "expected number of different"
+  ],
+  "summaryLine": "sample spaces and events, the four-step method, conditional probability, total probability and Bayes, random variables, linearity of expectation, expected-value DP, probabilities modulo p, distinct values and expected maximum",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "probabilities"
+  ],
+  "ladderBlocks": [
+    63
+  ],
+  "modules": [
+    "D09"
+  ],
+  "sectionOrder": [
+    "PRB-01.01",
+    "PRB-01.02",
+    "PRB-01.03",
+    "PRB-01.04",
+    "PRB-01.05",
+    "PRB-01.06",
+    "PRB-01.07",
+    "PRB-01.08",
+    "PRB-01.09"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.24 Probability (235–240)",
+      "pages": [
+        235,
+        240
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.17–19 (781–922)",
+      "pages": [
+        781,
+        922
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.4.1–11.4.2 (190–193)",
+      "pages": [
+        190,
+        193
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "8.1–8.2 (394–406)",
+      "pages": [
+        394,
+        406
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "41–43",
+      "pages": [
+        41,
+        43
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "189–193, 1522–1556",
+      "pages": [
+        189,
+        193
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        1522,
+        1556
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "745–749, 795–807",
+      "pages": [
+        745,
+        749
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "KT continuation",
+      "pages": [
+        795,
+        807
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "394–413",
+      "pages": [
+        394,
+        413
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "225–262",
+      "pages": [
+        225,
+        262
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "187–196",
+      "pages": [
+        187,
+        196
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:312/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:476/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:453/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:518/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:148/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:540/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:235/B",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:768/D",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia - Sample space",
+      "url": "https://en.wikipedia.org/wiki/Sample_space",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Conditional probability",
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Law of total probability",
+      "url": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Monty Hall problem",
+      "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Expected value",
+      "url": "https://en.wikipedia.org/wiki/Expected_value",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Coupon collector's problem",
+      "url": "https://en.wikipedia.org/wiki/Coupon_collector%27s_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "cp-algorithms - Modular inverse",
+      "url": "https://cp-algorithms.com/algebra/module-inverse.html",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "CMB-01",
+    "CMB-02",
+    "NT-03",
+    "NT-04",
+    "DP-01",
+    "PRB-02",
+    "GAM-01"
+  ]
+}

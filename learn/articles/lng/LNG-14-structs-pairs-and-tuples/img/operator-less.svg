@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="One question per rule, and only equal players go on">
+<title>One question per rule, and only equal players go on</title>
+<desc>A chain: solved differs, more is first; penalty differs, less is first; otherwise the name decides.</desc>
+<rect x="60" y="24" width="220" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="50.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">solved different?</text>
+<line x1="284" y1="45" x2="346" y2="45" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="340,39 346,45 340,51" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="24" width="230" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="50.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">more solved is first</text>
+<text x="314" y="36" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">yes</text>
+<line x1="170" y1="68" x2="170" y2="86" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="164,80 170,86 176,80" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="82" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">no, equal</text>
+<rect x="60" y="90" width="220" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="116.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">penalty different?</text>
+<line x1="284" y1="111" x2="346" y2="111" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="340,105 346,111 340,117" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="90" width="230" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="116.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">less penalty is first</text>
+<text x="314" y="102" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">yes</text>
+<line x1="170" y1="134" x2="170" y2="152" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="164,146 170,152 176,146" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="148" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">no, equal</text>
+<rect x="60" y="156" width="220" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="182.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">otherwise</text>
+<line x1="284" y1="177" x2="346" y2="177" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="340,171 346,177 340,183" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="156" width="230" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="182.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">alphabet decides</text>
+<text x="320" y="232" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">a &lt; b means: a comes before b. When the two are equal, the answer must be false.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="One round of ternary search">
+<title>One round of ternary search</title>
+<desc>A hill of twelve bars with probes at places 4 and 9. The height at 4 is lower than at 9, so places 1 to 4 are dropped.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">h(4) = 22 and h(9) = 26: h(4) &lt; h(9), so the peak is right of place 4</text>
+<rect x="55" y="176.4" width="32" height="13.6" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="71" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="100" y="159.4" width="32" height="30.6" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="116" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="145" y="139" width="32" height="51" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="161" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="190" y="115.2" width="32" height="74.8" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="206" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="235" y="88" width="32" height="102" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="251" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="280" y="50.6" width="32" height="139.4" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="296" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<rect x="325" y="57.4" width="32" height="132.6" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="341" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<rect x="370" y="77.8" width="32" height="112.2" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="386" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<rect x="415" y="101.6" width="32" height="88.4" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="431" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="460" y="128.8" width="32" height="61.2" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="476" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<rect x="505" y="152.6" width="32" height="37.4" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="521" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">11</text>
+<rect x="550" y="169.6" width="32" height="20.4" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="566" y="207" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<line x1="55" y1="218" x2="222" y2="218" stroke="var(--dg-bad)" stroke-width="4"/>
+<text x="143" y="234" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">dropped: 1..4</text>
+<line x1="235" y1="218" x2="582" y2="218" stroke="var(--dg-ok)" stroke-width="4"/>
+<text x="420" y="234" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">still possible: 5..12</text>
+</svg>

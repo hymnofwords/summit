@@ -1,0 +1,195 @@
+{
+  "seed": 20270126,
+  "suites": [
+    {
+      "name": "reach",
+      "targets": [
+        "reach.teach.cpp",
+        "reach.contest.cpp"
+      ],
+      "brute": "reach.brute.cpp",
+      "gen": "reach.gen.cpp",
+      "edge": "reach.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "order",
+      "targets": [
+        "order.teach.cpp",
+        "order.contest.cpp"
+      ],
+      "brute": "order.brute.cpp",
+      "gen": "order.gen.cpp",
+      "edge": "order.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "groups",
+      "targets": [
+        "groups.teach.cpp",
+        "groups.contest.cpp"
+      ],
+      "brute": "groups.brute.cpp",
+      "gen": "groups.gen.cpp",
+      "edge": "groups.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "samegroup",
+      "targets": [
+        "samegroup.teach.cpp",
+        "samegroup.contest.cpp"
+      ],
+      "brute": "samegroup.brute.cpp",
+      "gen": "samegroup.gen.cpp",
+      "edge": "samegroup.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lake",
+      "targets": [
+        "lake.teach.cpp",
+        "lake.contest.cpp"
+      ],
+      "brute": "lake.brute.cpp",
+      "gen": "lake.gen.cpp",
+      "edge": "lake.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "enclosed",
+      "targets": [
+        "enclosed.teach.cpp",
+        "enclosed.contest.cpp"
+      ],
+      "brute": "enclosed.brute.cpp",
+      "gen": "enclosed.gen.cpp",
+      "edge": "enclosed.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "dist",
+      "targets": [
+        "dist.teach.cpp",
+        "dist.contest.cpp"
+      ],
+      "brute": "dist.brute.cpp",
+      "gen": "dist.gen.cpp",
+      "edge": "dist.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lift",
+      "targets": [
+        "lift.teach.cpp",
+        "lift.contest.cpp"
+      ],
+      "brute": "lift.brute.cpp",
+      "gen": "lift.gen.cpp",
+      "edge": "lift.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "route",
+      "targets": [
+        "route.teach.cpp",
+        "route.contest.cpp"
+      ],
+      "brute": "route.brute.cpp",
+      "gen": "route.gen.cpp",
+      "edge": "route.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "treepath",
+      "targets": [
+        "treepath.teach.cpp",
+        "treepath.contest.cpp"
+      ],
+      "brute": "treepath.brute.cpp",
+      "gen": "treepath.gen.cpp",
+      "edge": "treepath.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "colourings",
+      "targets": [
+        "colourings.teach.cpp",
+        "colourings.contest.cpp"
+      ],
+      "brute": "colourings.brute.cpp",
+      "gen": "colourings.gen.cpp",
+      "edge": "colourings.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "parity",
+      "targets": [
+        "parity.teach.cpp",
+        "parity.contest.cpp"
+      ],
+      "brute": "parity.brute.cpp",
+      "gen": "parity.gen.cpp",
+      "edge": "parity.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "dfs.trace.cpp",
+      "out": "dfs.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "comps.trace.cpp",
+      "out": "comps.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "flood.trace.cpp",
+      "out": "flood.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "bfs.trace.cpp",
+      "out": "bfs.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "path.trace.cpp",
+      "out": "path.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "colour.trace.cpp",
+      "out": "colour.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "depth.run.cpp",
+      "build": "release",
+      "out": "depth.run.md"
+    },
+    {
+      "src": "flood.run.cpp",
+      "build": "release",
+      "out": "flood.run.md"
+    },
+    {
+      "src": "search.run.cpp",
+      "build": "release",
+      "out": "search.run.md"
+    },
+    {
+      "src": "giant.run.cpp",
+      "build": "release",
+      "out": "giant.run.md"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330">
+  <title>Counting inversions with a tally board: step j = 3</title>
+  <desc>Top: the line of values 3 1 4 0 2 1 at positions 0 to 5. Positions 0, 1 and 2 are already done and position 3, value 0, is the current one. Bottom: the tally board, one box per value from 0 to 4, holding the marks of the values seen so far: box 1 has 1 mark, box 3 has 1, box 4 has 1, boxes 0 and 2 are empty. The boxes 1 to 4, above the current value 0, are bracketed: they hold 3 marks, so 3 earlier elements are bigger than 0.</desc>
+  <text x="20" y="26" font-size="14" font-weight="700">Step j = 3: before marking 0, count the marks in the boxes above 0</text>
+  <text x="20" y="62" font-size="12" fill="var(--dg-muted)">the line</text>
+  <rect x="140" y="44" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="175" y="70" text-anchor="middle" font-size="15" font-weight="700">3</text>
+  <rect x="220" y="44" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="255" y="70" text-anchor="middle" font-size="15" font-weight="700">1</text>
+  <rect x="300" y="44" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="335" y="70" text-anchor="middle" font-size="15" font-weight="700">4</text>
+  <rect x="380" y="44" width="70" height="40" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="415" y="70" text-anchor="middle" font-size="15" font-weight="700">0</text>
+  <rect x="460" y="44" width="70" height="40" fill="none" stroke="var(--dg-node-line)" stroke-dasharray="4 3"/>
+  <text x="495" y="70" text-anchor="middle" font-size="15" fill="var(--dg-muted)">2</text>
+  <rect x="540" y="44" width="70" height="40" fill="none" stroke="var(--dg-node-line)" stroke-dasharray="4 3"/>
+  <text x="575" y="70" text-anchor="middle" font-size="15" fill="var(--dg-muted)">1</text>
+  <text x="175" y="100" text-anchor="middle" font-size="11" fill="var(--dg-muted)">position 0</text>
+  <text x="255" y="100" text-anchor="middle" font-size="11" fill="var(--dg-muted)">position 1</text>
+  <text x="335" y="100" text-anchor="middle" font-size="11" fill="var(--dg-muted)">position 2</text>
+  <text x="415" y="100" text-anchor="middle" font-size="11" fill="var(--dg-accent)">current, j = 3</text>
+  <text x="495" y="100" text-anchor="middle" font-size="11" fill="var(--dg-muted)">not yet seen</text>
+  <text x="575" y="100" text-anchor="middle" font-size="11" fill="var(--dg-muted)">not yet seen</text>
+  <text x="255" y="124" text-anchor="middle" font-size="12" fill="var(--dg-muted)">already on the board: 3, 1, 4</text>
+  <text x="20" y="196" font-size="12" fill="var(--dg-muted)">tally board</text>
+  <text x="20" y="212" font-size="12" fill="var(--dg-muted)">(box = value)</text>
+  <rect x="140" y="176" width="90" height="48" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="185" y="206" text-anchor="middle" font-size="15" font-weight="700">0</text>
+  <rect x="240" y="176" width="90" height="48" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)"/>
+  <text x="285" y="206" text-anchor="middle" font-size="15" font-weight="700">1</text>
+  <rect x="340" y="176" width="90" height="48" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)"/>
+  <text x="385" y="206" text-anchor="middle" font-size="15" font-weight="700">0</text>
+  <rect x="440" y="176" width="90" height="48" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)"/>
+  <text x="485" y="206" text-anchor="middle" font-size="15" font-weight="700">1</text>
+  <rect x="540" y="176" width="90" height="48" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)"/>
+  <text x="585" y="206" text-anchor="middle" font-size="15" font-weight="700">1</text>
+  <text x="185" y="242" text-anchor="middle" font-size="11" fill="var(--dg-muted)">box 0</text>
+  <text x="285" y="242" text-anchor="middle" font-size="11" fill="var(--dg-muted)">box 1</text>
+  <text x="385" y="242" text-anchor="middle" font-size="11" fill="var(--dg-muted)">box 2</text>
+  <text x="485" y="242" text-anchor="middle" font-size="11" fill="var(--dg-muted)">box 3</text>
+  <text x="585" y="242" text-anchor="middle" font-size="11" fill="var(--dg-muted)">box 4</text>
+  <path d="M 415 110 L 415 132 L 185 132 L 185 174" fill="none" stroke="var(--dg-edge)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="210" y="151" font-size="11" fill="var(--dg-muted)">its own box, marked after counting</text>
+  <path d="M 243 256 L 243 264 L 627 264 L 627 256" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+  <text x="435" y="286" text-anchor="middle" font-size="13" fill="var(--dg-accent)">boxes 1 to 4 hold 1 + 0 + 1 + 1 = 3 marks: 3 earlier elements are bigger than 0</text>
+  <text x="435" y="310" text-anchor="middle" font-size="12" fill="var(--dg-muted)">a sum tree over the boxes answers this count in O(log V)</text>
+</svg>

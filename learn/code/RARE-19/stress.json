@@ -1,0 +1,75 @@
+{
+ "seed": 20272219,
+ "suites": [
+  {
+   "name": "chordal",
+   "targets": [
+    "chordal.teach.cpp",
+    "chordal.contest.cpp"
+   ],
+   "brute": "chordal.brute.cpp",
+   "gen": "chordal.gen.cpp",
+   "edge": "chordal.edge.txt",
+   "tests": 1200,
+   "compare": "tokens"
+  },
+  {
+   "name": "colour",
+   "targets": [
+    "colour.teach.cpp",
+    "colour.contest.cpp"
+   ],
+   "brute": "colour.brute.cpp",
+   "gen": "colour.gen.cpp",
+   "edge": "colour.edge.txt",
+   "tests": 1200,
+   "compare": "tokens"
+  },
+  {
+   "name": "independent",
+   "targets": [
+    "independent.teach.cpp",
+    "independent.contest.cpp"
+   ],
+   "brute": "independent.brute.cpp",
+   "gen": "independent.gen.cpp",
+   "edge": "independent.edge.txt",
+   "tests": 1200,
+   "compare": "tokens"
+  },
+  {
+   "name": "cliques",
+   "targets": [
+    "cliques.teach.cpp",
+    "cliques.contest.cpp"
+   ],
+   "brute": "cliques.brute.cpp",
+   "gen": "cliques.gen.cpp",
+   "edge": "cliques.edge.txt",
+   "tests": 1200,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "chordal.trace.cpp",
+   "out": "chordal.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "colour.trace.cpp",
+   "out": "colour.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "independent.trace.cpp",
+   "out": "independent.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cliques.trace.cpp",
+   "out": "cliques.trace.md",
+   "build": "release"
+  }
+ ]
+}

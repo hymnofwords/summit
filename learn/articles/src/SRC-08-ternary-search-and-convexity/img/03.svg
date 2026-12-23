@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="One old probe is used again">
+<title>One old probe is used again</title>
+<desc>Interval 0 to 10 with probes at 3.82 and 6.18. After dropping 0 to 3.82 the new interval has probes at 6.18, already measured, and 7.64, new.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">One old probe is used again</text>
+<line x1="80" y1="80" x2="560" y2="80" stroke="var(--dg-text)" stroke-width="3"/>
+<line x1="80" y1="71" x2="80" y2="89" stroke="var(--dg-text)" stroke-width="2"/>
+<text x="80" y="108" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="560" y1="71" x2="560" y2="89" stroke="var(--dg-text)" stroke-width="2"/>
+<text x="560" y="108" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<circle cx="263.36" cy="80" r="7" fill="var(--dg-bad)" stroke="none"/>
+<text x="263.36" y="66" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3.82</text>
+<circle cx="376.64" cy="80" r="7" fill="var(--dg-ok)" stroke="none"/>
+<text x="376.64" y="66" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6.18</text>
+<line x1="263.36" y1="165" x2="560" y2="165" stroke="var(--dg-text)" stroke-width="3"/>
+<line x1="263.36" y1="156" x2="263.36" y2="174" stroke="var(--dg-text)" stroke-width="2"/>
+<text x="263.36" y="193" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3.82</text>
+<line x1="560" y1="156" x2="560" y2="174" stroke="var(--dg-text)" stroke-width="2"/>
+<text x="560" y="193" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<circle cx="376.64" cy="165" r="7" fill="var(--dg-ok)" stroke="none"/>
+<text x="376.64" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6.18</text>
+<circle cx="446.72" cy="165" r="7" fill="var(--dg-accent)" stroke="none"/>
+<text x="446.72" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">7.64</text>
+<line x1="376.64" y1="90" x2="376.64" y2="140" stroke="var(--dg-ok)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="384.64" y="122" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">same point: no new measurement</text>
+<text x="171.2" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">dropped</text>
+<text x="476.72" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">only new probe</text>
+<text x="320" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each round keeps 0.618 of the length and costs one measurement</text>
+</svg>

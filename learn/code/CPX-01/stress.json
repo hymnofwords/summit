@@ -1,0 +1,179 @@
+{
+  "seed": 20261220,
+  "suites": [
+    {
+      "name": "gap",
+      "targets": [
+        "gap.teach.cpp",
+        "gap.contest.cpp"
+      ],
+      "brute": "gap.brute.cpp",
+      "gen": "gap.gen.cpp",
+      "edge": "gap.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "pairsmod",
+      "targets": [
+        "pairsmod.teach.cpp",
+        "pairsmod.contest.cpp"
+      ],
+      "brute": "pairsmod.brute.cpp",
+      "gen": "pairsmod.gen.cpp",
+      "edge": "pairsmod.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "looper",
+      "targets": [
+        "looper.teach.cpp",
+        "looper.contest.cpp"
+      ],
+      "brute": "looper.brute.cpp",
+      "gen": "looper.gen.cpp",
+      "edge": "looper.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "closepairs",
+      "targets": [
+        "closepairs.teach.cpp",
+        "closepairs.contest.cpp"
+      ],
+      "brute": "closepairs.brute.cpp",
+      "gen": "closepairs.gen.cpp",
+      "edge": "closepairs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "fitlimit",
+      "targets": [
+        "fitlimit.teach.cpp",
+        "fitlimit.contest.cpp"
+      ],
+      "brute": "fitlimit.brute.cpp",
+      "gen": "fitlimit.gen.cpp",
+      "edge": "fitlimit.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "diagnostics": [],
+  "runs": [
+    {
+      "src": "scaling.cpp",
+      "build": "release",
+      "out": "scaling.run.md"
+    },
+    {
+      "src": "speed.cpp",
+      "build": "release",
+      "out": "speed.run.md"
+    },
+    {
+      "src": "closest.cpp",
+      "build": "release",
+      "out": "closest.run.md"
+    },
+    {
+      "src": "constants.cpp",
+      "build": "release",
+      "out": "constants.run.md"
+    },
+    {
+      "src": "columns.cpp",
+      "build": "release",
+      "out": "columns.run.md"
+    },
+    {
+      "src": "growth.cpp",
+      "build": "release",
+      "out": "growth.run.md"
+    },
+    {
+      "src": "limits.cpp",
+      "build": "release",
+      "out": "limits.run.md"
+    },
+    {
+      "src": "harmonic.cpp",
+      "build": "release",
+      "out": "harmonic.run.md"
+    },
+    {
+      "src": "sizes.cpp",
+      "build": "release",
+      "out": "sizes.run.md"
+    },
+    {
+      "src": "global-array.cpp",
+      "build": "release",
+      "out": "global-array.run.md"
+    },
+    {
+      "src": "stack-array.cpp",
+      "build": "release",
+      "out": "stack-array.run.md"
+    },
+    {
+      "src": "flags.cpp",
+      "build": "release",
+      "out": "flags-release.run.md"
+    },
+    {
+      "src": "flags.cpp",
+      "build": "plain",
+      "out": "flags-plain.run.md"
+    },
+    {
+      "src": "flags.cpp",
+      "build": "checking",
+      "out": "flags-checking.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "handshakes.trace.cpp",
+      "out": "handshakes.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "calls.trace.cpp",
+      "out": "calls.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "halving.trace.cpp",
+      "out": "halving.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "counter.trace.cpp",
+      "out": "counter.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "recurrence.trace.cpp",
+      "out": "recurrence.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "witness.trace.cpp",
+      "out": "witness.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "logfact.trace.cpp",
+      "out": "logfact.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "memory.trace.cpp",
+      "out": "memory.trace.md",
+      "build": "release"
+    }
+  ]
+}

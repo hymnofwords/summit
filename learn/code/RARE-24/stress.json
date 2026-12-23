@@ -1,0 +1,46 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "guards",
+      "targets": [
+        "verify.cpp"
+      ],
+      "brute": "ok.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 3000
+    },
+    {
+      "name": "kernel",
+      "targets": [
+        "kernel.cpp"
+      ],
+      "brute": "kernel_brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 5000
+    },
+    {
+      "name": "fewest",
+      "targets": [
+        "fewest.cpp"
+      ],
+      "brute": "fewest_brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 1500
+    }
+  ],
+  "compileOnly": [
+    "guards.cpp",
+    "task01.cpp"
+  ],
+  "traces": [
+    {
+      "src": "trace.cpp",
+      "input": "guards.in",
+      "out": "guards.trace.md"
+    }
+  ]
+}

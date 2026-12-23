@@ -1,0 +1,99 @@
+{
+  "id": "DS-12",
+  "title": "Monotonic stack and queue",
+  "aliases": [],
+  "summaryLine": "next greater or smaller element, largest rectangle in a histogram and in a grid, sliding-window minimum with a deque, a min-queue from two stacks, DP sped up by a monotonic queue, sums over all subarrays by territories, Cartesian tree",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "data structures",
+    "two pointers"
+  ],
+  "ladderBlocks": [
+    95
+  ],
+  "modules": [
+    "C01",
+    "C02"
+  ],
+  "sectionOrder": [
+    "DS-12.01",
+    "DS-12.02",
+    "DS-12.03",
+    "DS-12.04",
+    "DS-12.05",
+    "DS-12.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.8 \"Nearest smaller elements\", \"Sliding window minimum\" (89–91)",
+      "pages": [
+        89,
+        91
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "8.2.2–8.2.3 (134–135)",
+      "pages": [
+        134,
+        135
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2.6 (101–107)",
+      "pages": [
+        101,
+        107
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "219–220",
+      "pages": [
+        219,
+        220
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc359_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc379_f",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc334_f",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc311_g",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1730/E",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

@@ -1,0 +1,27 @@
+result: PASS
+tests: 6000
+edgeCases: 48
+seed: 20270113
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: anagram.brute.cpp=sha256:12853130f2cbfd17328a03a608654a115e5ea65c76d8859750af721f38f0f0c7 anagram.contest.cpp=sha256:611f983b567b48ede69b4bc08cf8c7b9e50e552fd2a5dc5b6f5f2ab8a98983bb anagram.edge.txt=sha256:620cf6499e836af46a22ef036cabd0b65d6609015f24bc13d6431b81852e522c anagram.gen.cpp=sha256:05652c49dbefff398db3d672a43f2ce9849c7422b87d97cc8113ffbe7c25752e anagram.teach.cpp=sha256:add59beb8543479643ba9bb4d70fee604a706cd194661607f71f7c9dd68065c5 anagram.trace.cpp=sha256:637ee415a289584c25d6ccf7c46e2a55e6c340420d191f678d5527f88bd8a9db book.trace.cpp=sha256:743a39baca7692e78966fba5532966f17086637845fb6dc9660e4fc6048bacf6 cover.brute.cpp=sha256:f92b4d32b2032a158fcec038fe1e3041979a49b174e8915187caf5fe246347b1 cover.contest.cpp=sha256:36a8d085ffa70ca2ef81c00ec320834a29faab311a6f1600489f39a9faca81ea cover.edge.txt=sha256:e056a3db8bc0ca969637d92830a9c230cb4310eb90dd915d086d569b7a021622 cover.gen.cpp=sha256:dfe68b72f56db3894e27b90ddf41efdd33f02388e1eede0c7b534e0a4778e8d5 cover.teach.cpp=sha256:e5a0828249f810174bf34742d07c7e1122567bd8333622bb2d1ca79cd805a5da cover.trace.cpp=sha256:d23ef3defe087a9b540ec0a72f8c52344a135f66eead446595a6627593cac570 moves.run.cpp=sha256:66b5f5be28f7458009e715b0c8ed69281300cfdd68fffb19b4c6125ab6c36726 negative.trace.cpp=sha256:31d1c22502865b4b154c44271bbd5d8432a30cc62803555ca63b6f637696d668 negatives.run.cpp=sha256:f6bc300710a51879195dad53d370c6d70ce9a6264aa4b26af8dbae097eaefbef ones.brute.cpp=sha256:6b6ea80111e4d6b661152a69c0d54718e2e5b892035ec22429555d4d8fae1e89 ones.contest.cpp=sha256:5faacb43a318f077a48b362f57817e0504d060702ddbdf126c50e397c1000106 ones.edge.txt=sha256:0039c3a5c0d84f606d81780d9e34802ac4318c4f12e6c577e749857f6cba2b82 ones.gen.cpp=sha256:b011c3b939bea96653cb995472617690afaef2aaaf8cf5b6fc054df59557845b ones.teach.cpp=sha256:30669a1dee2ee474d70e249011bca3e201e03338f89bcee031f357217e19a69f ones.trace.cpp=sha256:7b9d11c8420bd60570a904d0524d93fe10485ab988c88a1c71c848964ef6cef6 product.brute.cpp=sha256:7b480afb8538c28179b61f7b2e5e2af47872f00835ebae7fcccb9a04dccc739f product.contest.cpp=sha256:fe8b048f20fcacc99c6e1453b57a128d4f58eab6119d14646a9d96a8b6699189 product.edge.txt=sha256:8811895deaa3103dcf94870891b1706a15a42c7d60cca932bf8cf6dd8f42b15e product.gen.cpp=sha256:7dcf3bceabda96a9f46c9a158c53193f91bf9dc50e80b78b7a65f0314102f560 product.teach.cpp=sha256:162d6e753d07c21f98e47c30b91b3e4ec0c4145486f0daaec268e149c64e152f product.trace.cpp=sha256:5697c94a5085b8eeb64376c521edf8e91d935eaf73a5dc33412139c31ff72bb5 range.brute.cpp=sha256:e8bc2cccaffdfb0105edb76b974d7b9a06b0dd803de6dbdf5865cb9afb593d7f range.contest.cpp=sha256:30be16e4d726db5305f9cbd5a99ac6cab55a598c7795616bad9f77c6987a53fa range.edge.txt=sha256:623a3eec5f571adda7a6d922951e19d0716558c6a03c09833bc836afb91e74b7 range.gen.cpp=sha256:c02f828cca751570b62dada4fcff297cc8a14d20867d22dbf6b710572c00bdbf range.teach.cpp=sha256:b19edbb6fc6e71c87c4ea24ea395cec676b54b827da2864eed80052ea3b39f14 range.trace.cpp=sha256:8c0d359929d9cd8d1d36bffa4fee6f817b3ef9a36e307612e3949d854a5ec21b shortest.brute.cpp=sha256:b3170c549ad6d80220e4e851805e3d270691cb3bf35652102d1982501d3501d2 shortest.contest.cpp=sha256:c6f2c07739d767730a56a3fc80fb0c291b67e88fda81ac20fcb0a49443eccd07 shortest.edge.txt=sha256:c3427a693b3930377089615e76e7b7a357e340eec45c73e95954780c98446c01 shortest.gen.cpp=sha256:ac3034153281f9019ecc4379d14dc4f7699046f39618dc7671302af4413c5d99 shortest.teach.cpp=sha256:23ad6592b2a76f5d1222b9d88d3d9021fffb4a9dd824811c3319ea80d104da8a shortest.trace.cpp=sha256:2cd423d3a267d347dee999a235355ad81af986f40fd3161bc8ebc1f77da08de0 snippets.cpp=sha256:865ac1aa25b4dcca5810d0dff70e56d2bf692619a0a95bf1887527d3f6a6fc3d work.run.cpp=sha256:ac43cdb99cbbe9699b762ba22e294419aaf12adab90685069dae0b31091975b9
+testedAt: 2026-12-20T21:15:03Z
+# suite product: 1000 random + 8 edge, targets product.teach.cpp, product.contest.cpp vs product.brute.cpp
+# suite shortest: 1000 random + 8 edge, targets shortest.teach.cpp, shortest.contest.cpp vs shortest.brute.cpp
+# suite ones: 1000 random + 8 edge, targets ones.teach.cpp, ones.contest.cpp vs ones.brute.cpp
+# suite cover: 1000 random + 8 edge, targets cover.teach.cpp, cover.contest.cpp vs cover.brute.cpp
+# suite anagram: 1000 random + 8 edge, targets anagram.teach.cpp, anagram.contest.cpp vs anagram.brute.cpp
+# suite range: 1000 random + 8 edge, targets range.teach.cpp, range.contest.cpp vs range.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace product.trace.md regenerated from product.trace.cpp
+# trace shortest.trace.md regenerated from shortest.trace.cpp
+# trace ones.trace.md regenerated from ones.trace.cpp
+# trace cover.trace.md regenerated from cover.trace.cpp
+# trace anagram.trace.md regenerated from anagram.trace.cpp
+# trace book.trace.md regenerated from book.trace.cpp
+# trace negative.trace.md regenerated from negative.trace.cpp
+# trace range.trace.md regenerated from range.trace.cpp
+# run moves.run.md regenerated from moves.run.cpp (exit 0)
+# run negatives.run.md regenerated from negatives.run.cpp (exit 0)
+# run work.run.md regenerated from work.run.cpp (exit 0)

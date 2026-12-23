@@ -1,0 +1,25 @@
+result: PASS
+tests: 4000
+edgeCases: 7
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: anti.cpp=sha256:c0eaa620063642eb84a065fe80a0b950f1f4b0309e0aad2fb3db2a536c5c7407 birthday.cpp=sha256:34b16e40adc1727eecba35faaecd14a550e3d684419656e1459c3bc9b834bae0 brute.cpp=sha256:251d7da5649ad4f67969f4af3dc6184fcd85483d49252a80e0c2af2ba6aba817 edge.txt=sha256:5aa52ad18c01af091e05e0df98c2969fbc0e143800ded3905ccaf90461437238 gen.cpp=sha256:cabfa4944c274e1f56b9714119c0109ceb18b4962a551baab2bda8fe6a3901fe main.cpp=sha256:b0be2249e877f017be6caf2bb81a90cedb219a27e19591bff46da650e74cd2b2 teach01.cpp=sha256:cf11ebd10276e0ba081d736acd27622b2c521bf5af863b5b321635c474f9f8f2 teach02.cpp=sha256:630e08c63c79a4b5b3aecf280bd146e52544dfa9266ab70015791697d39ed58a teach03.cpp=sha256:724056cc33e8d69b40378be6814863dd69dab6f00d6ec05123c5dee716355a0d teach04.cpp=sha256:c2f361bdd3ae76614a6f22762f1a85bc5f64a490fb4a30c09d9c5e4dee66ca62 teach05.cpp=sha256:7c601d5156383a19a5c5a1729c685d0396a80337107fa2f6408420699453af39 teach06.cpp=sha256:fcb0ee6a4b199fe050fced28584e72640f5424dad50cdeecbbbaedb9d12a842a tr01.cpp=sha256:d19bb9e67929ac810e18e8d710fc39869c75e2b7dfad8b1965421dbd2c18cff5 tr02.cpp=sha256:eff1821d3ca45d64f771bba5be5469ed9e072243748671440ca2699dfc3d1b9b tr03.cpp=sha256:dedc05e4f1fd925c3a6f86175c5227035b078c7155111688aa856cf137333823 tr04.cpp=sha256:7d77cc4a19d5981a95f0011456335607ef2dab09c8193c9d3bc7a35d65547b88 tr05.cpp=sha256:9b2ad01da50e27483fbcef88873b26432a2cca7a404add7b74c05d1d830b2337 tr06.cpp=sha256:cfcdbaa7d4276c7f8cdf3b204b9e711e0ea06cc3b788e16cbcb7fe62a3fdc25e tr07.cpp=sha256:e98ca6f93349ac9e424675d8af0053ef23d07bb262116f41c27cafc603888ce7
+testedAt: 2026-12-22T10:12:30Z
+# suite strings: 4000 random + 7 edge, targets main.cpp vs brute.cpp
+# compile+run teach01.cpp: release and checking builds clean
+# compile+run teach02.cpp: release and checking builds clean
+# compile+run teach03.cpp: release and checking builds clean
+# compile+run teach04.cpp: release and checking builds clean
+# compile+run teach05.cpp: release and checking builds clean
+# compile+run teach06.cpp: release and checking builds clean
+# compile+run anti.cpp: release and checking builds clean
+# compile+run birthday.cpp: release and checking builds clean
+# trace 01.trace.md regenerated from tr01.cpp
+# trace 02.trace.md regenerated from tr02.cpp
+# trace 03.trace.md regenerated from tr03.cpp
+# trace 04.trace.md regenerated from tr04.cpp
+# trace 05.trace.md regenerated from tr05.cpp
+# trace 06.trace.md regenerated from tr06.cpp
+# trace 07.trace.md regenerated from tr07.cpp

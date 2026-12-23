@@ -1,0 +1,134 @@
+{
+  "seed": 20270113,
+  "suites": [
+    {
+      "name": "product",
+      "targets": [
+        "product.teach.cpp",
+        "product.contest.cpp"
+      ],
+      "brute": "product.brute.cpp",
+      "gen": "product.gen.cpp",
+      "edge": "product.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "shortest",
+      "targets": [
+        "shortest.teach.cpp",
+        "shortest.contest.cpp"
+      ],
+      "brute": "shortest.brute.cpp",
+      "gen": "shortest.gen.cpp",
+      "edge": "shortest.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ones",
+      "targets": [
+        "ones.teach.cpp",
+        "ones.contest.cpp"
+      ],
+      "brute": "ones.brute.cpp",
+      "gen": "ones.gen.cpp",
+      "edge": "ones.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "cover",
+      "targets": [
+        "cover.teach.cpp",
+        "cover.contest.cpp"
+      ],
+      "brute": "cover.brute.cpp",
+      "gen": "cover.gen.cpp",
+      "edge": "cover.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "anagram",
+      "targets": [
+        "anagram.teach.cpp",
+        "anagram.contest.cpp"
+      ],
+      "brute": "anagram.brute.cpp",
+      "gen": "anagram.gen.cpp",
+      "edge": "anagram.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "range",
+      "targets": [
+        "range.teach.cpp",
+        "range.contest.cpp"
+      ],
+      "brute": "range.brute.cpp",
+      "gen": "range.gen.cpp",
+      "edge": "range.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "product.trace.cpp",
+      "out": "product.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "shortest.trace.cpp",
+      "out": "shortest.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "ones.trace.cpp",
+      "out": "ones.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "cover.trace.cpp",
+      "out": "cover.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "anagram.trace.cpp",
+      "out": "anagram.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "book.trace.cpp",
+      "out": "book.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "negative.trace.cpp",
+      "out": "negative.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "range.trace.cpp",
+      "out": "range.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "moves.run.cpp",
+      "build": "release",
+      "out": "moves.run.md"
+    },
+    {
+      "src": "negatives.run.cpp",
+      "build": "release",
+      "out": "negatives.run.md"
+    },
+    {
+      "src": "work.run.cpp",
+      "build": "release",
+      "out": "work.run.md"
+    }
+  ]
+}

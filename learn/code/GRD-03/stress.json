@@ -1,0 +1,177 @@
+{
+ "seed": 20272161,
+ "suites": [
+  {
+   "name": "exchange",
+   "targets": [
+    "exchange.teach.cpp",
+    "exchange.contest.cpp"
+   ],
+   "brute": "exchange.brute.cpp",
+   "gen": "exchange.gen.cpp",
+   "edge": "exchange.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "regret",
+   "targets": [
+    "regret.teach.cpp",
+    "regret.contest.cpp"
+   ],
+   "brute": "regret.brute.cpp",
+   "gen": "regret.gen.cpp",
+   "edge": "regret.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "tree.teach.cpp",
+    "tree.contest.cpp"
+   ],
+   "brute": "tree.brute.cpp",
+   "gen": "tree.gen.cpp",
+   "edge": "tree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "matroid",
+   "targets": [
+    "matroid.teach.cpp",
+    "matroid.contest.cpp"
+   ],
+   "brute": "matroid.brute.cpp",
+   "gen": "matroid.gen.cpp",
+   "edge": "matroid.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "binsearch",
+   "targets": [
+    "binsearch.teach.cpp",
+    "binsearch.contest.cpp"
+   ],
+   "brute": "binsearch.brute.cpp",
+   "gen": "binsearch.gen.cpp",
+   "edge": "binsearch.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "deadlines",
+   "targets": [
+    "deadlines.teach.cpp",
+    "deadlines.contest.cpp"
+   ],
+   "brute": "deadlines.brute.cpp",
+   "gen": "deadlines.gen.cpp",
+   "edge": "deadlines.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "potential",
+   "targets": [
+    "potential.teach.cpp",
+    "potential.contest.cpp"
+   ],
+   "brute": "potential.brute.cpp",
+   "gen": "potential.gen.cpp",
+   "edge": "potential.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "strings",
+   "targets": [
+    "strings.teach.cpp",
+    "strings.contest.cpp"
+   ],
+   "brute": "strings.brute.cpp",
+   "gen": "strings.gen.cpp",
+   "edge": "strings.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "clever",
+   "targets": [
+    "clever.teach.cpp",
+    "clever.contest.cpp"
+   ],
+   "brute": "clever.brute.cpp",
+   "gen": "clever.gen.cpp",
+   "edge": "clever.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "arborescence",
+   "targets": [
+    "arborescence.teach.cpp",
+    "arborescence.contest.cpp"
+   ],
+   "brute": "arborescence.brute.cpp",
+   "gen": "arborescence.gen.cpp",
+   "edge": "arborescence.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "exchange.trace.cpp",
+   "out": "exchange.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "regret.trace.cpp",
+   "out": "regret.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tree.trace.cpp",
+   "out": "tree.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "matroid.trace.cpp",
+   "out": "matroid.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "binsearch.trace.cpp",
+   "out": "binsearch.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "deadlines.trace.cpp",
+   "out": "deadlines.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "potential.trace.cpp",
+   "out": "potential.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "strings.trace.cpp",
+   "out": "strings.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "clever.trace.cpp",
+   "out": "clever.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "arborescence.trace.cpp",
+   "out": "arborescence.trace.md",
+   "build": "release"
+  }
+ ]
+}

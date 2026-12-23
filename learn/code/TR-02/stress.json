@@ -1,0 +1,200 @@
+{
+ "seed": 20270422,
+ "suites": [
+  {
+   "name": "centre",
+   "targets": [
+    "centre.teach.cpp",
+    "centre.contest.cpp"
+   ],
+   "brute": "centre.brute.cpp",
+   "gen": "centre.gen.cpp",
+   "edge": "centre.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "merge2",
+   "targets": [
+    "merge2.teach.cpp",
+    "merge2.contest.cpp"
+   ],
+   "brute": "merge2.brute.cpp",
+   "gen": "merge2.gen.cpp",
+   "edge": "merge2.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "safe",
+   "targets": [
+    "safe.teach.cpp",
+    "safe.contest.cpp"
+   ],
+   "brute": "safe.brute.cpp",
+   "gen": "safe.gen.cpp",
+   "edge": "safe.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "station",
+   "targets": [
+    "station.teach.cpp",
+    "station.contest.cpp"
+   ],
+   "brute": "station.brute.cpp",
+   "gen": "station.gen.cpp",
+   "edge": "station.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "indep",
+   "targets": [
+    "indep.teach.cpp",
+    "indep.contest.cpp"
+   ],
+   "brute": "indep.brute.cpp",
+   "gen": "indep.gen.cpp",
+   "edge": "indep.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lamps",
+   "targets": [
+    "lamps.teach.cpp",
+    "lamps.contest.cpp"
+   ],
+   "brute": "lamps.brute.cpp",
+   "gen": "lamps.gen.cpp",
+   "edge": "lamps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "crowd",
+   "targets": [
+    "crowd.teach.cpp",
+    "crowd.contest.cpp"
+   ],
+   "brute": "crowd.brute.cpp",
+   "gen": "crowd.gen.cpp",
+   "edge": "crowd.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "thirds",
+   "targets": [
+    "thirds.teach.cpp",
+    "thirds.contest.cpp"
+   ],
+   "brute": "thirds.brute.cpp",
+   "gen": "thirds.gen.cpp",
+   "edge": "thirds.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "climb",
+   "targets": [
+    "climb.teach.cpp",
+    "climb.contest.cpp"
+   ],
+   "brute": "climb.brute.cpp",
+   "gen": "climb.gen.cpp",
+   "edge": "climb.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "summit",
+   "targets": [
+    "summit.teach.cpp",
+    "summit.contest.cpp"
+   ],
+   "brute": "summit.brute.cpp",
+   "gen": "summit.gen.cpp",
+   "edge": "summit.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "piece",
+   "targets": [
+    "piece.teach.cpp",
+    "piece.contest.cpp"
+   ],
+   "brute": "piece.brute.cpp",
+   "gen": "piece.gen.cpp",
+   "edge": "piece.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "depot",
+   "targets": [
+    "depot.teach.cpp",
+    "depot.contest.cpp"
+   ],
+   "brute": "depot.brute.cpp",
+   "gen": "depot.gen.cpp",
+   "edge": "depot.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "diameter.trace.cpp",
+   "out": "diameter.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ecc.trace.cpp",
+   "out": "ecc.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "take.trace.cpp",
+   "out": "take.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pairs.trace.cpp",
+   "out": "pairs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sizes.trace.cpp",
+   "out": "sizes.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dfs.trace.cpp",
+   "out": "dfs.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "diameter.run.cpp",
+   "out": "diameter.run.md",
+   "build": "release"
+  },
+  {
+   "src": "depth.run.cpp",
+   "out": "depth.run.md",
+   "build": "release"
+  },
+  {
+   "src": "indep.run.cpp",
+   "out": "indep.run.md",
+   "build": "release"
+  },
+  {
+   "src": "pairs.run.cpp",
+   "out": "pairs.run.md",
+   "build": "release"
+  },
+  {
+   "src": "knap.run.cpp",
+   "out": "knap.run.md",
+   "build": "release"
+  }
+ ]
+}

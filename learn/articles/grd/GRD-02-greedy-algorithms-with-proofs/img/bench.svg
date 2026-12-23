@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-label="Swapping two neighbours who stand in the wrong order never makes things worse">
+<title>Swapping two neighbours who stand in the wrong order never makes things worse</title>
+<desc>Four children on a bench each hold a card with a due date. Two neighbours holding nine and six stand in the wrong order. After they swap, the row is closer to sorted and the largest lateness stays the same or falls.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">swap two neighbours who stand in the wrong order: the row gets closer to sorted and no worse</text>
+<text x="20" y="82" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">before</text>
+<rect x="130" y="56" width="110" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="185" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job D</text>
+<text x="185" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 9</text>
+<rect x="260" y="56" width="110" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="315" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job C</text>
+<text x="315" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 9</text>
+<rect x="390" y="56" width="110" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="445" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job A</text>
+<text x="445" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 6</text>
+<rect x="520" y="56" width="110" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="575" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job B</text>
+<text x="575" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 8</text>
+<line x1="350" y1="118" x2="350" y2="164" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="344,158 350,164 356,158" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="375" y="148" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">swap the two highlighted neighbours</text>
+<text x="20" y="202" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">after</text>
+<rect x="130" y="176" width="110" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="185" y="201" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job D</text>
+<text x="185" y="220" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 9</text>
+<rect x="260" y="176" width="110" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="315" y="201" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job A</text>
+<text x="315" y="220" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 6</text>
+<rect x="390" y="176" width="110" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="445" y="201" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job C</text>
+<text x="445" y="220" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 9</text>
+<rect x="520" y="176" width="110" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="575" y="201" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">job B</text>
+<text x="575" y="220" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">due 8</text>
+<text x="350" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">only the two swapped jobs change their finishing time, and the one that moves later was due later</text>
+<text x="350" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">everything before and after the pair finishes at exactly the same time as before</text>
+</svg>

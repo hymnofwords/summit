@@ -1,0 +1,157 @@
+{
+  "id": "DS-05",
+  "title": "Prefix sums 2.0",
+  "aliases": [
+    "prefix sums 2.0",
+    "2D prefix sums",
+    "summed-area table",
+    "prefix sums and hash map",
+    "equal prefix sums",
+    "zero-sum subarray",
+    "prefix sums modulo m",
+    "subarray sum divisible by m",
+    "2D difference array",
+    "imos method in two dimensions",
+    "prefix XOR",
+    "range XOR",
+    "maximum sum submatrix",
+    "maximum sum rectangle"
+  ],
+  "summaryLine": "2D prefix sums (rectangle sums in four look-ups), equal prefix values with a map (longest and counted zero-sum stretches), prefix remainders and the negative-modulo trap, 2D difference arrays, prefix XOR and flip tags, and the best rectangle by fixing a pair of rows",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "data structures",
+    "implementation",
+    "dp",
+    "math"
+  ],
+  "ladderBlocks": [
+    40
+  ],
+  "modules": [
+    "B05",
+    "B07"
+  ],
+  "sectionOrder": [
+    "DS-05.01",
+    "DS-05.02",
+    "DS-05.03",
+    "DS-05.04",
+    "DS-05.05",
+    "DS-05.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Static array queries\", 2D part (94–95)",
+      "pages": [
+        94,
+        95
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "9.1.1 (140–141)",
+      "pages": [
+        140,
+        141
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2.1 (85–88)",
+      "pages": [
+        85,
+        88
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:agc023_a",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc455_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc378_e",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc365_e",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc461_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc419_e",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc423_e",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc238_e",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Summed-area table",
+      "url": "https://en.wikipedia.org/wiki/Summed-area_table",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Prefix sum",
+      "url": "https://en.wikipedia.org/wiki/Prefix_sum",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Pigeonhole principle",
+      "url": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unordered_map",
+      "url": "https://en.cppreference.com/cpp/container/unordered_map",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::map",
+      "url": "https://en.cppreference.com/cpp/container/map",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::sort",
+      "url": "https://en.cppreference.com/cpp/algorithm/sort",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "DS-02",
+    "DS-01",
+    "SRC-02",
+    "SRC-06",
+    "DS-12",
+    "LNG-17",
+    "SRC-05"
+  ]
+}

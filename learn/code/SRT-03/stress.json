@@ -1,0 +1,37 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "selection",
+      "targets": [
+        "all.teach.cpp"
+      ],
+      "brute": "all.brute.cpp",
+      "gen": "all.gen.cpp",
+      "edge": "all.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "trace.cpp",
+      "input": "1.trace.in",
+      "out": "1.trace.md"
+    },
+    {
+      "src": "trace.cpp",
+      "input": "2.trace.in",
+      "out": "2.trace.md"
+    },
+    {
+      "src": "trace.cpp",
+      "input": "3.trace.in",
+      "out": "3.trace.md"
+    },
+    {
+      "src": "trace.cpp",
+      "input": "4.trace.in",
+      "out": "4.trace.md"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="The catalogue for a, b, a">
+<title>The catalogue for a, b, a</title>
+<desc>After a: 2 tags. After ab: 4 tags. The third letter copies 4 tags and only a was known.</desc>
+<rect x="30" y="60" width="120" height="60" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90.0" y="95.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">empty, a</text>
+<text x="90" y="48" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after a: 2</text>
+<line x1="152.0" y1="90.0" x2="196.0" y2="90.0" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polygon points="196.0,90.0 187.0,85.0 187.0,95.0" fill="var(--dg-edge)"/>
+<rect x="198" y="60" width="160" height="60" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="278.0" y="95.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">empty, a, b, ab</text>
+<text x="278" y="48" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after ab: 4</text>
+<line x1="360.0" y1="80.0" x2="410.0" y2="60.0" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<polygon points="410.0,60.0 399.8,58.7 403.5,68.0" fill="var(--dg-edge-hi)"/>
+<line x1="360.0" y1="100.0" x2="410.0" y2="140.0" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<polygon points="410.0,140.0 406.1,130.5 399.8,138.3" fill="var(--dg-edge-hi)"/>
+<rect x="412" y="30" width="200" height="52" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="512.0" y="61.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">empty, a, b, ab</text>
+<text x="512" y="20" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">old tags</text>
+<rect x="412" y="116" width="200" height="52" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="512.0" y="147.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a, aa, ba, aba</text>
+<text x="512" y="186" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">fresh copies with a at the end</text>
+<text x="320" y="218" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">&quot;a&quot; is in both groups: 4 + 4 - 1 = 7</text>
+</svg>

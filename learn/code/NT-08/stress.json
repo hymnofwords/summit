@@ -1,0 +1,177 @@
+{
+ "seed": 20272121,
+ "suites": [
+  {
+   "name": "gcdsum",
+   "targets": [
+    "gcdsum.teach.cpp",
+    "gcdsum.contest.cpp"
+   ],
+   "brute": "gcdsum.brute.cpp",
+   "gen": "gcdsum.gen.cpp",
+   "edge": "gcdsum.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dlog",
+   "targets": [
+    "dlog.teach.cpp",
+    "dlog.contest.cpp"
+   ],
+   "brute": "dlog.brute.cpp",
+   "gen": "dlog.gen.cpp",
+   "edge": "dlog.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "crt",
+   "targets": [
+    "crt.teach.cpp",
+    "crt.contest.cpp"
+   ],
+   "brute": "crt.brute.cpp",
+   "gen": "crt.gen.cpp",
+   "edge": "crt.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lcmpairs",
+   "targets": [
+    "lcmpairs.teach.cpp",
+    "lcmpairs.contest.cpp"
+   ],
+   "brute": "lcmpairs.brute.cpp",
+   "gen": "lcmpairs.gen.cpp",
+   "edge": "lcmpairs.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "primepow",
+   "targets": [
+    "primepow.teach.cpp",
+    "primepow.contest.cpp"
+   ],
+   "brute": "primepow.brute.cpp",
+   "gen": "primepow.gen.cpp",
+   "edge": "primepow.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "kummer",
+   "targets": [
+    "kummer.teach.cpp",
+    "kummer.contest.cpp"
+   ],
+   "brute": "kummer.brute.cpp",
+   "gen": "kummer.gen.cpp",
+   "edge": "kummer.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lattice",
+   "targets": [
+    "lattice.teach.cpp",
+    "lattice.contest.cpp"
+   ],
+   "brute": "lattice.brute.cpp",
+   "gen": "lattice.gen.cpp",
+   "edge": "lattice.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "simplest",
+   "targets": [
+    "simplest.teach.cpp",
+    "simplest.contest.cpp"
+   ],
+   "brute": "simplest.brute.cpp",
+   "gen": "simplest.gen.cpp",
+   "edge": "simplest.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pell",
+   "targets": [
+    "pell.teach.cpp",
+    "pell.contest.cpp"
+   ],
+   "brute": "pell.brute.cpp",
+   "gen": "pell.gen.cpp",
+   "edge": "pell.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pellk",
+   "targets": [
+    "pellk.teach.cpp",
+    "pellk.contest.cpp"
+   ],
+   "brute": "pellk.brute.cpp",
+   "gen": "pellk.gen.cpp",
+   "edge": "pellk.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "gcdsum.trace.cpp",
+   "out": "gcdsum.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dlog.trace.cpp",
+   "out": "dlog.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "crt.trace.cpp",
+   "out": "crt.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lcmpairs.trace.cpp",
+   "out": "lcmpairs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "primepow.trace.cpp",
+   "out": "primepow.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "kummer.trace.cpp",
+   "out": "kummer.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lattice.trace.cpp",
+   "out": "lattice.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "simplest.trace.cpp",
+   "out": "simplest.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pell.trace.cpp",
+   "out": "pell.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pellk.trace.cpp",
+   "out": "pellk.trace.md",
+   "build": "release"
+  }
+ ]
+}

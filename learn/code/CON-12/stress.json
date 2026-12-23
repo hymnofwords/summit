@@ -1,0 +1,58 @@
+{
+ "seed": 20272171,
+ "suites": [
+  {
+   "name": "xorsum",
+   "targets": [
+    "xorsum.teach.cpp",
+    "xorsum.contest.cpp"
+   ],
+   "brute": "xorsum.brute.cpp",
+   "gen": "xorsum.gen.cpp",
+   "edge": "xorsum.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pick",
+   "targets": [
+    "pick.teach.cpp",
+    "pick.contest.cpp"
+   ],
+   "brute": "pick.brute.cpp",
+   "gen": "pick.gen.cpp",
+   "edge": "pick.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "signs",
+   "targets": [
+    "signs.teach.cpp",
+    "signs.contest.cpp"
+   ],
+   "brute": "signs.brute.cpp",
+   "gen": "signs.gen.cpp",
+   "edge": "signs.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "xorsum.trace.cpp",
+   "out": "xorsum.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pick.trace.cpp",
+   "out": "pick.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "signs.trace.cpp",
+   "out": "signs.trace.md",
+   "build": "release"
+  }
+ ]
+}

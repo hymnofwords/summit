@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Maximum as a staircase">
+<title>Maximum as a staircase</title>
+<desc>For two draws from 1 to 3, the expected maximum is the sum over thresholds of the chance that the maximum reaches the threshold: 1 plus 8/9 plus 5/9, total 22/9.</desc>
+<rect x="170" y="200" width="360" height="56" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="80" y="234" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">max &gt;= 1</text>
+<text x="570" y="234" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">9/9</text>
+<rect x="170" y="130" width="320" height="56" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="80" y="164" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">max &gt;= 2</text>
+<text x="530" y="164" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">8/9</text>
+<rect x="170" y="60" width="200" height="56" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="80" y="94" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">max &gt;= 3</text>
+<text x="410" y="94" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5/9</text>
+<text x="320" y="298" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">E[max] = 9/9 + 8/9 + 5/9 = 22/9</text>
+</svg>

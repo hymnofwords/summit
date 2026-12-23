@@ -1,0 +1,78 @@
+{
+  "id": "RARE-14",
+  "title": "Stable matching (Gale–Shapley)",
+  "aliases": [],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "graph matchings"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-14.01"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "27–37",
+      "pages": [
+        27,
+        37
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "187–193",
+      "pages": [
+        187,
+        193
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "927–935",
+      "pages": [
+        927,
+        935
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "MCS",
+      "section": "195–209",
+      "pages": [
+        195,
+        209
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "CodeChef:STABLEMP",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1147/F",
+      "order": 2
+    }
+  ],
+  "external": [],
+  "related": []
+}

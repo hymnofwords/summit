@@ -1,0 +1,42 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {"name": "segtree", "targets": ["segtree.teach.cpp", "segtree.contest.cpp"], "brute": "segtree.brute.cpp", "gen": "segtree.gen.cpp", "edge": "segtree.edge.txt", "tests": 1000},
+    {"name": "lamps", "targets": ["lamps.teach.cpp"], "brute": "lamps.brute.cpp", "gen": "lamps.gen.cpp", "edge": "lamps.edge.txt", "tests": 1000},
+    {"name": "merge", "targets": ["merge.teach.cpp", "merge.contest.cpp"], "brute": "merge.brute.cpp", "gen": "merge.gen.cpp", "edge": "merge.edge.txt", "tests": 1000},
+    {"name": "descend", "targets": ["descend.teach.cpp", "descend.contest.cpp"], "brute": "descend.brute.cpp", "gen": "descend.gen.cpp", "edge": "descend.edge.txt", "tests": 1000},
+    {"name": "parking", "targets": ["parking.teach.cpp"], "brute": "parking.brute.cpp", "gen": "parking.gen.cpp", "edge": "parking.edge.txt", "tests": 1000},
+    {"name": "inversions", "targets": ["inversions.teach.cpp"], "brute": "inversions.brute.cpp", "gen": "inversions.gen.cpp", "edge": "inversions.edge.txt", "tests": 1000},
+    {"name": "nested", "targets": ["nested.teach.cpp"], "brute": "nested.brute.cpp", "gen": "nested.gen.cpp", "edge": "nested.edge.txt", "tests": 1000},
+    {"name": "leaderboard", "targets": ["leaderboard.teach.cpp"], "brute": "leaderboard.brute.cpp", "gen": "leaderboard.gen.cpp", "edge": "leaderboard.edge.txt", "tests": 1000},
+    {"name": "bottomup-sum", "targets": ["bottomup.teach.cpp"], "brute": "segtree.brute.cpp", "gen": "segtree.gen.cpp", "edge": "segtree.edge.txt", "tests": 1000},
+    {"name": "bottomup-cards", "targets": ["bottomup.contest.cpp"], "brute": "merge.brute.cpp", "gen": "merge.gen.cpp", "edge": "merge.edge.txt", "tests": 1000}
+  ],
+  "compileOnly": [],
+  "buildOnly": ["bug-int.cpp", "timing.cpp", "bug-inf.cpp", "bug-inv-int.cpp"],
+  "traces": [
+    {"src": "tree.trace.cpp", "input": "tree-build.trace.in", "out": "tree-build.trace.md"},
+    {"src": "tree.trace.cpp", "input": "tree-query.trace.in", "out": "tree-query.trace.md"},
+    {"src": "tree.trace.cpp", "input": "tree-update.trace.in", "out": "tree-update.trace.md"},
+    {"src": "facts.trace.cpp", "out": "facts.trace.md", "build": "release"},
+    {"src": "cards.trace.cpp", "input": "cards-min.trace.in", "out": "cards-min.trace.md"},
+    {"src": "cards.trace.cpp", "input": "cards-mincount.trace.in", "out": "cards-mincount.trace.md"},
+    {"src": "cards.trace.cpp", "input": "cards-stretch.trace.in", "out": "cards-stretch.trace.md"},
+    {"src": "cards.trace.cpp", "input": "cards-sizes.trace.in", "out": "cards-sizes.trace.md"},
+    {"src": "mistakes.trace.cpp", "out": "mistakes.trace.md"},
+    {"src": "descend.trace.cpp", "input": "descend-kth.trace.in", "out": "descend-kth.trace.md"},
+    {"src": "descend.trace.cpp", "input": "descend-first.trace.in", "out": "descend-first.trace.md"},
+    {"src": "descend.trace.cpp", "input": "descend-minpos.trace.in", "out": "descend-minpos.trace.md"},
+    {"src": "descend.trace.cpp", "input": "descend-visits.trace.in", "out": "descend-visits.trace.md", "build": "release"},
+    {"src": "descend-mistakes.trace.cpp", "out": "descend-mistakes.trace.md"},
+    {"src": "values.trace.cpp", "input": "values-inversions.trace.in", "out": "values-inversions.trace.md"},
+    {"src": "values.trace.cpp", "input": "values-compress.trace.in", "out": "values-compress.trace.md"},
+    {"src": "values.trace.cpp", "input": "values-nested.trace.in", "out": "values-nested.trace.md"},
+    {"src": "values.trace.cpp", "input": "values-facts.trace.in", "out": "values-facts.trace.md"},
+    {"src": "values-mistakes.trace.cpp", "out": "values-mistakes.trace.md", "build": "release"},
+    {"src": "bottomup.trace.cpp", "input": "bottomup-layout.trace.in", "out": "bottomup-layout.trace.md"},
+    {"src": "bottomup.trace.cpp", "input": "bottomup-query.trace.in", "out": "bottomup-query.trace.md"},
+    {"src": "bottomup.trace.cpp", "input": "bottomup-odd.trace.in", "out": "bottomup-odd.trace.md"},
+    {"src": "bottomup-mistakes.trace.cpp", "out": "bottomup-mistakes.trace.md"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {"name": "lanterns", "targets": ["lanterns.main.cpp"], "brute": "lanterns.brute.cpp", "gen": "lanterns.gen.cpp", "edge": "lanterns.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "colours", "targets": ["colours.main.cpp"], "brute": "colours.brute.cpp", "gen": "colours.gen.cpp", "edge": "colours.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "distinct", "targets": ["distinct.main.cpp"], "brute": "distinct.brute.cpp", "gen": "array.gen.cpp", "edge": "distinct.edge.txt", "tests": 1000},
+    {"name": "spread", "targets": ["spread.main.cpp"], "brute": "spread.brute.cpp", "gen": "array.gen.cpp", "edge": "spread.edge.txt", "tests": 1000},
+    {"name": "peak", "targets": ["peak.main.cpp"], "brute": "peak.brute.cpp", "gen": "peak.gen.cpp", "edge": "peak.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "walk", "targets": ["walk.main.cpp"], "brute": "walk.brute.cpp", "gen": "walk.gen.cpp", "edge": "walk.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "streak", "targets": ["streak.main.cpp"], "brute": "streak.brute.cpp", "gen": "streak.gen.cpp", "edge": "streak.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "holes", "targets": ["holes.main.cpp"], "brute": "holes.brute.cpp", "gen": "holes.gen.cpp", "edge": "holes.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "cycles", "targets": ["cycles.main.cpp"], "brute": "cycles.brute.cpp", "gen": "cycles.gen.cpp", "edge": "cycles.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "spreadvar", "targets": ["spreadvar.main.cpp"], "brute": "spreadvar.brute.cpp", "gen": "lanterns.gen.cpp", "edge": "lanterns.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "birthday", "targets": ["birthday.main.cpp"], "brute": "birthday.brute.cpp", "gen": "birthday.gen.cpp", "edge": "birthday.edge.txt", "tests": 1000, "compare": "float:1e-6"}
+  ],
+  "traces": [
+    {"src": "t01.trace.cpp", "out": "01.trace.md"},
+    {"src": "t02.trace.cpp", "out": "02.trace.md"},
+    {"src": "t03.trace.cpp", "out": "03.trace.md"},
+    {"src": "t04.trace.cpp", "out": "04.trace.md"},
+    {"src": "t04b.trace.cpp", "out": "04b.trace.md"},
+    {"src": "t05.trace.cpp", "out": "05.trace.md"},
+    {"src": "t06.trace.cpp", "out": "06.trace.md"}
+  ]
+}

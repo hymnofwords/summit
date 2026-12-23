@@ -1,0 +1,30 @@
+result: PASS
+tests: 7000
+edgeCases: 48
+seed: 20270112
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: ancestor.trace.cpp=sha256:172180c288da0b8041c52c15a05422836868f34217ee6957e141b8d200d530c3 bottleneck.trace.cpp=sha256:bf3149ac36f9fdc787236497edc0704711275e4723d750411b9e1f3ff69b4de6 cake.trace.cpp=sha256:e3a1521cd5c08fad19d95cdd8f7321b8c71744539959fdca85337da9401e24d3 checks.run.cpp=sha256:bf77430bb202736be053cabfb003ee5220b9397c9dd15a36c4671d8c614b01d1 flips.run.cpp=sha256:6d954fca47e0dbfbf153a4f6cc07bd1fdea0e85e3a6cebbfa0e6c4450a688e12 groups.brute.cpp=sha256:194c74280851f7038b3044e1e119e27960ae68b75ec9395e6767c80fda10e434 groups.contest.cpp=sha256:f223a0c76dee1faa8b2bb2cf62f839be3283efb2357a3603be86282a1262e658 groups.edge.txt=sha256:542518c2f96c03cb043ac14d90f76886c4b06e01d894fab98d1ccdc6cb4cdfce groups.gen.cpp=sha256:f508e197f574c217a654cc3fa07810e0a703dc50bb2dacced3a1bb616b36e53f groups.teach.cpp=sha256:053f4359265c509c388893c7f30d0a7deed791cf8ebb6d3b5d812c9e9a974378 groups.trace.cpp=sha256:0a75698c01bbd305026cb75c01e65af96598782cd7324fbd2eecb0cc37ff3a30 kpair.brute.cpp=sha256:181979957d2d381cfea775775ca443236655d9919f2b17ee7de22c692eda4477 kpair.edge.txt=sha256:589ad8314185f74fd1c3f63f7a926f481d6bc7b074960e570bec70989ea0746f kpair.gen.cpp=sha256:a76b7a6858255de1ae339eaace3c38e11de7504dfd215ed68f21769fe77f7490 kpair.main.cpp=sha256:efb7a97782af1920bc2dc1b9fbfd59f8bad3b6844c343b7f7ee7085140a8f899 loops.run.cpp=sha256:022c63acb5b5d016c2bd52f0d5ce1209957feb538d5237b5e537bcac9f4b6a2f mean.brute.cpp=sha256:84355a9012febd562adb4725ac280ac1948c51c91887188e02ac51f51606e59c mean.edge.txt=sha256:3bfee95a38a9a303fa18d3a056a9becfe683356ef87f13061cf9baf13f10f594 mean.gen.cpp=sha256:ce2a6e824ee38ab3e957a8677ed2beb21f6420279463e08ff663747b4a2bba36 mean.main.cpp=sha256:2b273e5093d018341d48f217a4ba59ca60796c452ecd5d61bd6f1e71b7032c8d ormax.trace.cpp=sha256:9862aed114f21a51e718162f623b74ed149e9c048ba52262e4aea573183fe8f2 prefix2d.trace.cpp=sha256:454d3a58816b30121f49d1ccb505d3cc500b556443999a3757193195a6f98e04 ribbons.brute.cpp=sha256:c4c43b9de0b5896498b98539687eef9c04b2070aceb74aab3878fe7f939f8a77 ribbons.contest.cpp=sha256:fcee2cfd5696c3c3f9147b55a39cfee3ea394c4624d8ea9f9eac439013aef471 ribbons.edge.txt=sha256:44cac6714b6dfc964611b777eb3d7af80b42e2c7227682fa4722dcea065f962a ribbons.gen.cpp=sha256:817e7cec257660bcdc08c1bc5181a3d28ebcdddf83566350b17b4f13447a92a2 ribbons.teach.cpp=sha256:834d7c2b4a4c31456a5017dc240868d19be80c2c2be9ad6917ad8e82a7dfc000 ribbons.trace.cpp=sha256:56301a630e8aa0ea3c8fbcb0760638c9fed1fb9bd642e7bf4bae9b39c6850ed6 snippets.cpp=sha256:80faf78cfbd321172ad04349a75e1a8de6aca64a94a976d2db902eff96b3164e speed.brute.cpp=sha256:d0559c5a4f174b4399a83d9b15321342fa492df6e09347c4bdb77f2956955e29 speed.contest.cpp=sha256:c716619de1f7a55a8b36fc7f46434f7c60cc28f234023fb423328ce0d80b7c6a speed.edge.txt=sha256:6f58231799219936457748587036498c12556737e22606391a620095b4136c2b speed.gen.cpp=sha256:e1d971a24fc944ce5e2e9d793a9c06452238abd7e24d648f4f49ff223bf703a3 speed.teach.cpp=sha256:4e46d4f3d52a0b006f2f83c54bf09abe6e6472fb19ecba5ee7cfa6c6102d95a1 speed.trace.cpp=sha256:a2aeb9d94ae2e410f1340734397896c668f5e193d79b565ad73d84040c184b03 squares.brute.cpp=sha256:feea3ba55c4af6066cb62bb42f4ca0a915449128eaf17180785b8bb7cdb6618d squares.contest.cpp=sha256:4d77de8c2b21b701db0bd99123d2525a98005644ad31b3ef25c803099f81a393 squares.edge.txt=sha256:2c19b9dccd7c97f3cd62b101f1bc36060bab00332b6bd13c09851cbccf74c84d squares.gen.cpp=sha256:90c3957962407197471dd3b1da694264ce3270ce8d17e2c618447c715b7df5f7 squares.teach.cpp=sha256:cfe5ff55826e0dcb8cf6cbb92cb76fe6b145dbd6690129173670212b2a08d7ea tank.trace.cpp=sha256:570edea4685729ab8c6ddc63fc168f7995877180817e28744ad7ac5d7f87f391 tents.brute.cpp=sha256:b75e448abd48b419b6629ec65b7aad0a0b2bed140fde075bc50c7d94697d3f7a tents.contest.cpp=sha256:ca1873bff5729dd6d2cb1799342987dd57652a13e6a62d96e59e02b490560a0d tents.edge.txt=sha256:2e9e902c7b6ec84d234173f270f62bb5329aa0d3366abc3ca7afea3b17f803a8 tents.gen.cpp=sha256:4397582bec9b7aa09fe84eecd418f688bf2e443f1cfa71d5721ef4a333d7fb84 tents.teach.cpp=sha256:1627fd1732ca559e2eb428311130e7185b1551b0f19e3c3cb7eb6df47edf68b1 tents.trace.cpp=sha256:cdf1f8b19b51379da65dfde054984631a145058b46f37150b5ed1fc5487a99d7
+testedAt: 2026-12-23T03:57:45Z
+# suite speed: 1000 random + 8 edge, targets speed.teach.cpp, speed.contest.cpp vs speed.brute.cpp
+# suite tents: 1000 random + 8 edge, targets tents.teach.cpp, tents.contest.cpp vs tents.brute.cpp
+# suite groups: 1000 random + 8 edge, targets groups.teach.cpp, groups.contest.cpp vs groups.brute.cpp
+# suite ribbons: 1000 random + 8 edge, targets ribbons.teach.cpp, ribbons.contest.cpp vs ribbons.brute.cpp
+# suite squares: 1000 random + 8 edge, targets squares.teach.cpp, squares.contest.cpp vs squares.brute.cpp
+# suite kpair: 1000 random + 4 edge, targets kpair.main.cpp vs kpair.brute.cpp
+# suite mean: 1000 random + 4 edge, targets mean.main.cpp vs mean.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace cake.trace.md regenerated from cake.trace.cpp
+# trace speed.trace.md regenerated from speed.trace.cpp
+# trace tents.trace.md regenerated from tents.trace.cpp
+# trace groups.trace.md regenerated from groups.trace.cpp
+# trace ribbons.trace.md regenerated from ribbons.trace.cpp
+# trace prefix2d.trace.md regenerated from prefix2d.trace.cpp
+# trace ormax.trace.md regenerated from ormax.trace.cpp
+# trace bottleneck.trace.md regenerated from bottleneck.trace.cpp
+# trace ancestor.trace.md regenerated from ancestor.trace.cpp
+# trace tank.trace.md regenerated from tank.trace.cpp
+# run flips.run.md regenerated from flips.run.cpp (exit 0)
+# run checks.run.md regenerated from checks.run.cpp (exit 0)
+# run loops.run.md regenerated from loops.run.cpp (exit 0)

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Exchanging two values needs a third box">
+<title>Exchanging two values needs a third box</title>
+<desc>Four moments. The spare box keeps 4 while left is overwritten with 9. Then right gets the 4 back from the spare box.</desc>
+<text x="62" y="104" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-muted)">left</text>
+<text x="62" y="164" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-muted)">right</text>
+<text x="62" y="224" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-muted)">spare</text>
+<text x="140" y="48" font-size="14.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+<rect x="84" y="76" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="105.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="84" y="136" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="165.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="84" y="196" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="278" y="48" font-size="14.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">spare = left</text>
+<rect x="222" y="76" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="278" y="105.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="222" y="136" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="278" y="165.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="222" y="196" width="112" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="278" y="225.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="416" y="48" font-size="14.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">left = right</text>
+<rect x="360" y="76" width="112" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="416" y="105.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="360" y="136" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="416" y="165.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="360" y="196" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="416" y="225.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="554" y="48" font-size="14.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">right = spare</text>
+<rect x="498" y="76" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="554" y="105.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="498" y="136" width="112" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="554" y="165.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="498" y="196" width="112" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="554" y="225.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="84" y="276" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">Bright: the box that has been filled by this step. All other boxes keep their value.</text>
+</svg>

@@ -1,0 +1,109 @@
+{
+ "seed": 20272151,
+ "suites": [
+  {
+   "name": "inversions",
+   "targets": [
+    "inversions.teach.cpp",
+    "inversions.contest.cpp"
+   ],
+   "brute": "inversions.brute.cpp",
+   "gen": "inversions.gen.cpp",
+   "edge": "inversions.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "closest",
+   "targets": [
+    "closest.teach.cpp",
+    "closest.contest.cpp"
+   ],
+   "brute": "closest.brute.cpp",
+   "gen": "closest.gen.cpp",
+   "edge": "closest.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cdq",
+   "targets": [
+    "cdq.teach.cpp",
+    "cdq.contest.cpp"
+   ],
+   "brute": "cdq.brute.cpp",
+   "gen": "cdq.gen.cpp",
+   "edge": "cdq.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "skip",
+   "targets": [
+    "skip.teach.cpp",
+    "skip.contest.cpp"
+   ],
+   "brute": "skip.brute.cpp",
+   "gen": "skip.gen.cpp",
+   "edge": "skip.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "centroid",
+   "targets": [
+    "centroid.teach.cpp",
+    "centroid.contest.cpp"
+   ],
+   "brute": "centroid.brute.cpp",
+   "gen": "centroid.gen.cpp",
+   "edge": "centroid.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "online",
+   "targets": [
+    "online.teach.cpp",
+    "online.contest.cpp"
+   ],
+   "brute": "online.brute.cpp",
+   "gen": "online.gen.cpp",
+   "edge": "online.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "inversions.trace.cpp",
+   "out": "inversions.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "closest.trace.cpp",
+   "out": "closest.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cdq.trace.cpp",
+   "out": "cdq.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "skip.trace.cpp",
+   "out": "skip.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "centroid.trace.cpp",
+   "out": "centroid.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "online.trace.cpp",
+   "out": "online.trace.md",
+   "build": "release"
+  }
+ ]
+}

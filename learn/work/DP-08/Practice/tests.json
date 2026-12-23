@@ -1,0 +1,182 @@
+[
+ {
+  "id": "01",
+  "title": "Stepping stones",
+  "tests": [
+   {
+    "input": "3 2\n1 3 6\n",
+    "expected": "17"
+   },
+   {
+    "input": "4 2\n1 3 6 2\n",
+    "expected": "3"
+   },
+   {
+    "input": "1 5\n7\n",
+    "expected": "0"
+   },
+   {
+    "input": "2 17\n-2 -1\n",
+    "expected": "18"
+   },
+   {
+    "input": "3 1000000\n-1000000 0 1000000\n",
+    "expected": "2000002000000"
+   },
+   {
+    "input": "4 0\n-5 -9 -1 -5\n",
+    "expected": "0"
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "title": "Lowest price on the rise",
+  "tests": [
+   {
+    "input": "3 4\n2 0\n0 4\n-1 9\n0\n2\n4\n6\n",
+    "expected": "0\n4\n4\n3"
+   },
+   {
+    "input": "1 1\n3 4\n5\n",
+    "expected": "19"
+   },
+   {
+    "input": "3 3\n1 5\n1 2\n1 9\n-1\n0\n1\n",
+    "expected": "1\n2\n3"
+   },
+   {
+    "input": "2 6\n6 25\n1 27\n-13\n-6\n-4\n5\n5\n9\n",
+    "expected": "-53\n-11\n1\n32\n32\n36"
+   },
+   {
+    "input": "2 2\n1000000 1000000000000\n-1000000 1000000000000\n-1000000\n1000000\n",
+    "expected": "0\n0"
+   },
+   {
+    "input": "3 2\n100000 -10000000000\n0 0\n-100000 10000000000\n0\n200000\n",
+    "expected": "-10000000000\n-10000000000"
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "title": "Highest line",
+  "tests": [
+   {
+    "input": "3 3\n1 0\n-1 6\n0 2\n1\n3\n7\n",
+    "expected": "5\n3\n7"
+   },
+   {
+    "input": "1 1\n0 0\n0\n",
+    "expected": "0"
+   },
+   {
+    "input": "2 3\n1 0\n-1 0\n-5\n0\n5\n",
+    "expected": "5\n0\n5"
+   },
+   {
+    "input": "6 3\n-1 -7\n7 -61\n-4 42\n-1 -57\n-9 67\n-7 -68\n18\n-15\n-153431\n",
+    "expected": "65\n202\n1380946"
+   },
+   {
+    "input": "2 2\n1000000 1000000\n-1000000 -1000000\n1000000\n-1000000\n",
+    "expected": "1000001000000\n999999000000"
+   },
+   {
+    "input": "2 6\n-6 49\n9 64\n20\n566580\n12\n-3\n674034\n12\n",
+    "expected": "244\n5099284\n172\n67\n6066370\n172"
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "title": "Loading vans",
+  "tests": [
+   {
+    "input": "3 5\n2 2 3\n",
+    "expected": "32"
+   },
+   {
+    "input": "1 0\n0\n",
+    "expected": "0"
+   },
+   {
+    "input": "4 1000000\n1 2 3 4\n",
+    "expected": "1000100"
+   },
+   {
+    "input": "2 71\n4 1\n",
+    "expected": "96"
+   },
+   {
+    "input": "3 0\n1000000 1000000 1000000\n",
+    "expected": "3000000000000"
+   },
+   {
+    "input": "1 189\n6\n",
+    "expected": "225"
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "title": "Printing in batches",
+  "tests": [
+   {
+    "input": "3 10\n2 3 1\n1 2 3\n",
+    "expected": "28"
+   },
+   {
+    "input": "1 7\n0\n5\n",
+    "expected": "7"
+   },
+   {
+    "input": "4 0\n5 5 5 5\n4 3 2 1\n",
+    "expected": "20"
+   },
+   {
+    "input": "2 87\n16 18\n2 13\n",
+    "expected": "440"
+   },
+   {
+    "input": "3 1000\n10 20 30\n1000000 1 500000\n",
+    "expected": "15002030"
+   },
+   {
+    "input": "8 87\n5 17 12 14 9 15 14 13\n13 19 26 3 8 15 12 7\n",
+    "expected": "675"
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "title": "Guests on the trail",
+  "tests": [
+   {
+    "input": "3\n1 1\n0 10 3\n1 0 3\n-1 0 3\n",
+    "expected": "10 3 -3"
+   },
+   {
+    "input": "1\n\n2 3 4\n",
+    "expected": "11"
+   },
+   {
+    "input": "3\n1 2\n5 0 100\n-5 0 -100\n0 -1000 0\n",
+    "expected": "500 -500 -1000"
+   },
+   {
+    "input": "8\n1 1 3 2 4 6 3\n9 16 -10\n3 14 -10\n2 32 1\n6 -7 1\n0 27 -4\n-8 40 7\n6 -8 -7\n3 -28 -9\n",
+    "expected": "-74 -74 25 -1 -20 -16 -50 -65"
+   },
+   {
+    "input": "4\n1 2 3\n0 9 0\n0 8 0\n0 7 0\n0 6 0\n",
+    "expected": "9 8 7 6"
+   },
+   {
+    "input": "4\n1 1 1\n9 24 -1\n7 5 -2\n-6 -36 -6\n-3 -40 -3\n",
+    "expected": "15 -9 -30 -31"
+   }
+  ]
+ }
+]

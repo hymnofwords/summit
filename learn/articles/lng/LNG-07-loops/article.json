@@ -1,0 +1,103 @@
+{
+  "id": "LNG-07",
+  "title": "Loops",
+  "aliases": [
+    "for loop",
+    "while loop",
+    "do while",
+    "iteration",
+    "counting",
+    "digit sum",
+    "run length",
+    "dry run",
+    "break and continue",
+    "loop invariant"
+  ],
+  "summaryLine": "Five worked examples and five C++20 coding problems. Find the assignment below the cheat card or open learn/work/LNG-07/Practice/01.cpp to begin.",
+  "status": "review",
+  "version": 5,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-06"
+  ],
+  "cfTags": [
+    "implementation"
+  ],
+  "ladderBlocks": [
+    6
+  ],
+  "modules": [
+    "A02"
+  ],
+  "sectionOrder": [
+    "LNG-07.01",
+    "LNG-07.02",
+    "LNG-07.03",
+    "LNG-07.04",
+    "LNG-07.05"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "\"For Loops\", \"While Loops\" (48–51)",
+      "pages": [
+        48,
+        51
+      ],
+      "role": "required",
+      "note": "Read the header, then predict the order of the body, update and next test."
+    },
+    {
+      "book": "MC",
+      "section": "3.2 Iterations (38–41)",
+      "pages": [
+        38,
+        41
+      ],
+      "role": "also",
+      "note": "Compare entry and exit tests. Translate the C examples into the C++20 forms shown here."
+    }
+  ],
+  "exercises": [
+    {
+      "book": "PAPS",
+      "page": 49,
+      "ref": "Count backwards and predict what a negative limit does"
+    },
+    {
+      "book": "PAPS",
+      "page": 51,
+      "ref": "Trace the conditions and skipped updates before running the examples"
+    }
+  ],
+  "practice": [
+    {
+      "id": "Codeforces:245/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:915/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:92/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:11/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1808/A",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": [
+    "LNG-05",
+    "LNG-06",
+    "LNG-08"
+  ]
+}

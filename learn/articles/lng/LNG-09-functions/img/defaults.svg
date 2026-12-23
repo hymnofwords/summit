@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 225" role="img" aria-label="Default arguments fill from the right only">
+<title>Default arguments fill from the right only</title>
+<desc>Two rows showing legal rightmost defaults format(x, width = 4, pad = &quot;0&quot;) where trailing arguments may be omitted, versus illegal gap format(x = 1, width, pad = &quot;0&quot;) rejected by the compiler.</desc>
+<text x="32" y="32" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-ok)">VALID: defaults at the rightmost end</text>
+<rect x="32" y="44" width="180" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="122" y="70.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">int x</text>
+<text x="122" y="102" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">required</text>
+<rect x="227" y="44" width="180" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="317" y="70.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">int w = 4</text>
+<text x="317" y="102" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">optional</text>
+<rect x="422" y="44" width="180" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="512" y="70.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">char p = &#x27;0&#x27;</text>
+<text x="512" y="102" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">optional</text>
+<text x="32" y="138" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-bad)">INVALID: a required parameter after a default</text>
+<rect x="32" y="150" width="180" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="122" y="176.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">int x = 1</text>
+<text x="122" y="208" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">has default</text>
+<rect x="227" y="150" width="180" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="317" y="176.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">int w</text>
+<text x="317" y="208" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">NO default -&gt; ERROR</text>
+<rect x="422" y="150" width="180" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="512" y="176.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">char p = &#x27;0&#x27;</text>
+<text x="512" y="208" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">has default</text>
+</svg>

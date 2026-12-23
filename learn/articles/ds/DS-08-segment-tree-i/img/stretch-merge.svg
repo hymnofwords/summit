@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340">
+  <title>Gluing two best-run cards: the best run lies left, right, or across the middle</title>
+  <desc>The profits 3 -4 5 -1 2 -6 4 1 split into a left part, indices 0 to 3, and a right part, indices 4 to 7. Above the row: the best run inside the left part is index 2 alone, sum 5; the best run inside the right part is indices 6 to 7, sum 5. Below the row: the best run across the middle is the left part's best suffix, indices 2 to 3 with sum 4, followed by the right part's best prefix, index 4 with sum 2, for 6. The left card reads total 3, prefix 4, suffix 4, best 5. The right card reads total 1, prefix 2, suffix 5, best 5. The joined card reads total 4, prefix 5, suffix 5, best 6.</desc>
+  <text x="20" y="26" font-size="14" font-weight="700">Gluing two best-run cards: left, right, or across the middle</text>
+  <!-- brackets above the row: best inside each part -->
+  <text x="275" y="48" text-anchor="middle" font-size="12" fill="var(--dg-muted)">left best: 5</text>
+  <path d="M 243 62 L 243 56 L 307 56 L 307 62" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+  <text x="590" y="48" text-anchor="middle" font-size="12" fill="var(--dg-muted)">right best: 4 + 1 = 5</text>
+  <path d="M 523 62 L 523 56 L 657 56 L 657 62" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+  <!-- the row of profits -->
+  <rect x="100" y="70" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="135" y="96" text-anchor="middle" font-size="15" font-weight="700">3</text>
+  <rect x="170" y="70" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="205" y="96" text-anchor="middle" font-size="15" font-weight="700">−4</text>
+  <rect x="240" y="70" width="70" height="40" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)"/>
+  <text x="275" y="96" text-anchor="middle" font-size="15" font-weight="700">5</text>
+  <rect x="310" y="70" width="70" height="40" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)"/>
+  <text x="345" y="96" text-anchor="middle" font-size="15" font-weight="700">−1</text>
+  <rect x="380" y="70" width="70" height="40" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)"/>
+  <text x="415" y="96" text-anchor="middle" font-size="15" font-weight="700">2</text>
+  <rect x="450" y="70" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="485" y="96" text-anchor="middle" font-size="15" font-weight="700">−6</text>
+  <rect x="520" y="70" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="555" y="96" text-anchor="middle" font-size="15" font-weight="700">4</text>
+  <rect x="590" y="70" width="70" height="40" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="625" y="96" text-anchor="middle" font-size="15" font-weight="700">1</text>
+  <line x1="380" y1="62" x2="380" y2="118" stroke="var(--dg-accent)" stroke-width="2.5"/>
+  <text x="135" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">0</text>
+  <text x="205" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">1</text>
+  <text x="275" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">2</text>
+  <text x="345" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">3</text>
+  <text x="415" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">4</text>
+  <text x="485" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">5</text>
+  <text x="555" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">6</text>
+  <text x="625" y="124" text-anchor="middle" font-size="11" fill="var(--dg-muted)">7</text>
+  <text x="60" y="95" text-anchor="middle" font-size="11" fill="var(--dg-muted)">profit</text>
+  <!-- bracket below the row: across the middle -->
+  <path d="M 243 130 L 243 136 L 377 136 L 377 130" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+  <path d="M 383 130 L 383 136 L 447 136 L 447 130" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+  <text x="345" y="156" text-anchor="middle" font-size="12" fill="var(--dg-accent)">across: left suffix 4 + right prefix 2 = 6</text>
+  <!-- the two cards -->
+  <rect x="60" y="176" width="310" height="56" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="215" y="197" text-anchor="middle" font-size="12" fill="var(--dg-muted)">left card, node 2, covers [0, 3]</text>
+  <text x="215" y="220" text-anchor="middle" font-size="14" font-weight="700">total 3 · prefix 4 · suffix 4 · best 5</text>
+  <rect x="390" y="176" width="310" height="56" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+  <text x="545" y="197" text-anchor="middle" font-size="12" fill="var(--dg-muted)">right card, node 3, covers [4, 7]</text>
+  <text x="545" y="220" text-anchor="middle" font-size="14" font-weight="700">total 1 · prefix 2 · suffix 5 · best 5</text>
+  <line x1="215" y1="232" x2="380" y2="260" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="545" y1="232" x2="380" y2="260" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <rect x="150" y="260" width="460" height="56" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="380" y="281" text-anchor="middle" font-size="12" fill="var(--dg-muted)">joined card, node 1, covers [0, 7]</text>
+  <text x="380" y="304" text-anchor="middle" font-size="14" font-weight="700">total 4 · prefix 5 · suffix 5 · best max(5, 5, 4 + 2) = 6</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="auto is a tape measure: the jacket is cut to the cloth you hand over">
+<title>auto is a tape measure: the jacket is cut to the cloth you hand over</title>
+<desc>Three pieces of cloth labelled 0, 0LL and a size value. The tape measure turns them into int, long long and unsigned long long jackets. A warning notes that a plain 0 makes a small int jacket.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">auto measures the initialiser, then cuts the type to fit</text>
+<rect x="30" y="56" width="170" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="77" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="115" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the cloth you hand over</text>
+<line x1="115" y1="104" x2="115" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="109,134 115,140 121,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="144" width="170" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="115" y="165" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">int</text>
+<text x="115" y="184" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the jacket auto makes</text>
+<rect x="245" y="56" width="170" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="77" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0LL</text>
+<text x="330" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the cloth you hand over</text>
+<line x1="330" y1="104" x2="330" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="324,134 330,140 336,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="245" y="144" width="170" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="330" y="165" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">long long</text>
+<text x="330" y="184" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the jacket auto makes</text>
+<rect x="460" y="56" width="170" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="545" y="77" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v.size()</text>
+<text x="545" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the cloth you hand over</text>
+<line x1="545" y1="104" x2="545" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="539,134 545,140 551,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="460" y="144" width="170" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="165" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">unsigned long</text>
+<text x="545" y="184" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the jacket auto makes</text>
+<text x="340" y="226" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">auto total = 0;   a small jacket: int overflows past 2,147,483,647</text>
+<text x="340" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">auto total = 0LL;   a wide jacket: fits up to 9.2 * 10^18</text>
+<text x="340" y="280" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">auto only copies the cloth: it never changes what you handed over</text>
+</svg>

@@ -1,0 +1,177 @@
+{
+ "seed": 20271414,
+ "suites": [
+  {
+   "name": "sa",
+   "targets": [
+    "sa.teach.cpp",
+    "sa.contest.cpp"
+   ],
+   "brute": "sa.brute.cpp",
+   "gen": "sa.gen.cpp",
+   "edge": "sa.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lcp",
+   "targets": [
+    "lcp.teach.cpp",
+    "lcp.contest.cpp"
+   ],
+   "brute": "lcp.brute.cpp",
+   "gen": "lcp.gen.cpp",
+   "edge": "lcp.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "distinct",
+   "targets": [
+    "distinct.teach.cpp",
+    "distinct.contest.cpp"
+   ],
+   "brute": "distinct.brute.cpp",
+   "gen": "distinct.gen.cpp",
+   "edge": "distinct.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "search",
+   "targets": [
+    "search.teach.cpp",
+    "search.contest.cpp"
+   ],
+   "brute": "search.brute.cpp",
+   "gen": "search.gen.cpp",
+   "edge": "search.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "repeated",
+   "targets": [
+    "repeated.teach.cpp",
+    "repeated.contest.cpp"
+   ],
+   "brute": "repeated.brute.cpp",
+   "gen": "repeated.gen.cpp",
+   "edge": "repeated.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "kth",
+   "targets": [
+    "kth.teach.cpp",
+    "kth.contest.cpp"
+   ],
+   "brute": "kth.brute.cpp",
+   "gen": "kth.gen.cpp",
+   "edge": "kth.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "build",
+   "targets": [
+    "build.teach.cpp",
+    "build.contest.cpp"
+   ],
+   "brute": "build.brute.cpp",
+   "gen": "build.gen.cpp",
+   "edge": "build.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "count",
+   "targets": [
+    "count.teach.cpp",
+    "count.contest.cpp"
+   ],
+   "brute": "count.brute.cpp",
+   "gen": "count.gen.cpp",
+   "edge": "count.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "first",
+   "targets": [
+    "first.teach.cpp",
+    "first.contest.cpp"
+   ],
+   "brute": "first.brute.cpp",
+   "gen": "first.gen.cpp",
+   "edge": "first.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "acl",
+   "targets": [
+    "acl.teach.cpp",
+    "acl.contest.cpp"
+   ],
+   "brute": "acl.brute.cpp",
+   "gen": "acl.gen.cpp",
+   "edge": "acl.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "sa.trace.cpp",
+   "out": "sa.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lcp.trace.cpp",
+   "out": "lcp.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "distinct.trace.cpp",
+   "out": "distinct.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "search.trace.cpp",
+   "out": "search.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "repeated.trace.cpp",
+   "out": "repeated.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "kth.trace.cpp",
+   "out": "kth.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "build.trace.cpp",
+   "out": "build.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "count.trace.cpp",
+   "out": "count.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "first.trace.cpp",
+   "out": "first.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "acl.trace.cpp",
+   "out": "acl.trace.md",
+   "build": "release"
+  }
+ ]
+}

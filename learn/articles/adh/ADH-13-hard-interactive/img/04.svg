@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="The golden split reuses one probe">
+<title>The golden split reuses one probe</title>
+<desc>On the kept interval from lo to b, the old probe a sits exactly where the new upper probe should be.</desc>
+<text x="20" y="50" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">step 1</text>
+<line x1="100" y1="45" x2="600" y2="45" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="100" y1="36" x2="100" y2="54" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="100" y="28" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lo</text>
+<line x1="291" y1="36" x2="291" y2="54" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="291" y="28" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<line x1="409" y1="36" x2="409" y2="54" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="409" y="28" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<line x1="600" y1="36" x2="600" y2="54" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="600" y="28" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">hi</text>
+<text x="20" y="140" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">step 2</text>
+<line x1="100" y1="135" x2="409" y2="135" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="409" y1="135" x2="600" y2="135" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="100" y1="126" x2="100" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="100" y="118" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lo</text>
+<line x1="218" y1="126" x2="218" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="218" y="164" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a&#x27; (new)</text>
+<line x1="291" y1="126" x2="291" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="291" y="118" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b&#x27; = old a</text>
+<line x1="409" y1="126" x2="409" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="409" y="118" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">hi</text>
+<text x="505" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">thrown away</text>
+<text x="320" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">each later step asks one question and keeps 61.8% of the interval</text>
+</svg>

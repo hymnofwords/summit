@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="The vector handle is on the stack, its elements are on the heap">
+<title>The vector handle is on the stack, its elements are on the heap</title>
+<desc>Stack frames for main and solve, with n and a 24-byte vector handle in solve. The handle points to a block of a million ints on the heap. Global arrays live in a third area.</desc>
+<text x="130" y="26" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">stack (small: 2 MB here)</text>
+<rect x="30" y="40" width="200" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="70.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">main</text>
+<rect x="30" y="96" width="200" height="112" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="130" y="116" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">solve</text>
+<rect x="46" y="128" width="168" height="28" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="146.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n = 1000000</text>
+<rect x="46" y="164" width="168" height="32" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="184.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a: 24-byte handle</text>
+<text x="130" y="230" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">frame removed at return</text>
+<text x="460" y="26" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">heap (up to the memory limit)</text>
+<rect x="300" y="40" width="320" height="168" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="330" y="160" width="260" height="36" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="460" y="182.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1000000 ints, 4 MB</text>
+<line x1="216" y1="180" x2="326" y2="180" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="320,174 326,180 320,186" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="100" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">other blocks, in any order</text>
+<rect x="30" y="246" width="590" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="325" y="265.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">static area: global arrays, there from start to exit</text>
+</svg>

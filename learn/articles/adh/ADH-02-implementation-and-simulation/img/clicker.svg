@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A clicker and a door sign">
+<title>A clicker and a door sign</title>
+<desc>A door with a hand clicker that counts people inside and a hanging sign that is turned over once and stays turned: a counter and a flag.</desc>
+<rect x="40" y="40" width="150" height="190" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="70" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">hall door</text>
+<rect x="70" y="90" width="90" height="120" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="250" y="60" width="150" height="80" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="88" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">clicker</text>
+<text x="325" y="126" font-size="22" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">inside: 3</text>
+<rect x="250" y="170" width="150" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sign</text>
+<text x="325" y="218" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">was full: yes</text>
+<line x1="190" y1="100" x2="250" y2="100" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="244,94 250,100 244,106" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="190" y1="200" x2="250" y2="200" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="244,194 250,200 244,206" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="90" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">counter</text>
+<text x="520" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">goes up and down</text>
+<text x="520" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">resets when told to</text>
+<text x="520" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">flag</text>
+<text x="520" y="222" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">turned once</text>
+<text x="520" y="242" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">stays turned</text>
+<text x="320" y="280" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a counter remembers how many, a flag remembers whether</text>
+</svg>

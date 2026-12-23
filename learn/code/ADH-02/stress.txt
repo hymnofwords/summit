@@ -1,0 +1,20 @@
+result: PASS
+tests: 4000
+edgeCases: 31
+seed: 20261224
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: alarm.brute.cpp=sha256:92ec0781ea1d4b14cc4e4cf5e9071ca6fb08313f8715e238cceb7fba2f29b45f alarm.contest.cpp=sha256:140620db01369e2354a896379e71894e93bc6631f095691cc5afcfed3b88f4ce alarm.edge.txt=sha256:239eaa433a675391327d50201d25791ceaa2b9f3c97279b9f06890ec69c12240 alarm.gen.cpp=sha256:145013c1af59758c2e837ed46f2c9b10287e35d14af0f4a23f7a97f8cb7f0028 alarm.teach.cpp=sha256:00c34139b76454e9f26a9711918b80d05a41f72ef5acbd530e4811b11d667e62 budget.cpp=sha256:7775e3c463e15581b85d948c8526c7ce1e6051c2919ffbd9a393b130c0aa6681 cups.brute.cpp=sha256:595ea484fb5881e6daf0855dda5a278b76e47340131bd653025c598e1422e3c9 cups.contest.cpp=sha256:475b35779b9170425305b89b37fcc4c2cf1b7c9f1ed02300559042687ea94473 cups.cpp=sha256:adec8f7139dc77b5b65b05406390ae67de1013220057d975aaff02c2ef7808d9 cups.edge.txt=sha256:daad991e44b9adf381c1466746593d1d7e9acfd4cf3434902d4b5f384b078da1 cups.gen.cpp=sha256:23395ee8ec7fcb63de756aebb3069ed8ff98411a88f40b50f01a50f4f6a40221 cups.teach.cpp=sha256:7c0435edca895eeeaaccd1d22f0a5d3d56db6f8c0f287ceb1dd8bca56aa34f6d door.cpp=sha256:04ca40dbd720b7bee66071a286ee67f42bc1b57169e7d9bcf5016ecf1ee30bc3 fare.brute.cpp=sha256:bc108933b71e832b904ce396e122bff0322108bac91ddc6f104edc0b0b119ebd fare.contest.cpp=sha256:9b611adf11115ad044309678a5f28fedb634a2be538250fa6be4ebea1fa93872 fare.edge.txt=sha256:5bc24f4471d9bf0fd7d30508c95ee076b894b286039a8fad9a056760257a4ada fare.gen.cpp=sha256:e028a42d8daba40a28a05b18173594998b176842390d8454182dc80f66963c46 fare.teach.cpp=sha256:4357aea2253c399c35494834faf5ff3e95ad4ace0d81cafd2f7a34c0180fae61 fines.cpp=sha256:9777a3acaf68c93196906635769ee2c9b5ba632a454c34a16f5e75c196226ee2 lot.brute.cpp=sha256:3965294ebc4d25fb3456e21545200ea44bf67882b97ccb69abfa32e2520761a9 lot.contest.cpp=sha256:fbb8d2d212d79e166158e23892a023ff4e913d6a708273db766b710bd30ec5d8 lot.edge.txt=sha256:d32090a418b5c284cdabdbda77db43c079306219937e03da71000ddc865832b7 lot.gen.cpp=sha256:02fee1f713df38b720fd5b1240bac2ae0752fdc76daa6e8000632adc4c44dd42 lot.teach.cpp=sha256:8121d14b0bf27c7bba24083e28a5de886a367f6b980227402eaefc63bf946c34 robot.cpp=sha256:b1cefe17a941a205c81db5647578244d8955662a19336df4d43adf552972f693 snippets.cpp=sha256:740f6bbc21147bd5c7385c22d35f10d10d45b8e70814c9d9fdcd03e12e079613 till.cpp=sha256:7682b4bcffbb02c88a8a65960bcfa1269b82c7ec529e2a91b7ed8e22d7177c74
+testedAt: 2026-12-20T22:50:22Z
+# suite fare: 1000 random + 8 edge, targets fare.teach.cpp, fare.contest.cpp vs fare.brute.cpp
+# suite alarm: 1000 random + 8 edge, targets alarm.teach.cpp, alarm.contest.cpp vs alarm.brute.cpp
+# suite cups: 1000 random + 8 edge, targets cups.teach.cpp, cups.contest.cpp vs cups.brute.cpp
+# suite lot: 1000 random + 7 edge, targets lot.teach.cpp, lot.contest.cpp vs lot.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace fines.trace.md regenerated from fines.cpp
+# trace till.trace.md regenerated from till.cpp
+# trace door.trace.md regenerated from door.cpp
+# trace robot.trace.md regenerated from robot.cpp
+# trace cups.trace.md regenerated from cups.cpp
+# trace budget.trace.md regenerated from budget.cpp

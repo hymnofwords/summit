@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20261311
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: cliques.brute.cpp=sha256:212c1c61b51f25378bdcdd351ab9c7ae211bb5869f196980876d32521040ef21 cliques.contest.cpp=sha256:3ee8db37244bae8b6d154df48f59ebb61491095a6ae69dd5e5c3f477b0ab9bef cliques.edge.txt=sha256:024de25dda3a190d2247f7ad3a87904560a76f1c85f3c9558251a974c4a3b4c3 cliques.gen.cpp=sha256:75484700d0fcc630e6d67f3005209241ac6c3225a15f173cd8158bda8e699201 cliques.teach.cpp=sha256:baa1e1b7a9374b8bc9f5ea7acf3c3cd77c362339bb326f993cfd04b2dbbba9ea cliques.trace.cpp=sha256:fa5cf9c0bc95517a0d5791f2f964646248075ba9e2afd64845fa9dee021b982d cover.brute.cpp=sha256:e6b36705218559dccaf7b6c715d87015d08d1206f4091a1452699ed2e438db6a cover.contest.cpp=sha256:6b6d0be10860ef71b5c60a955296d63e50d54eaa841260bae37a102ae07902e8 cover.edge.txt=sha256:db44b9205395d4dbec0d08a1ab6484af51caba5ce9a276902f7e6b8c7ee34b79 cover.gen.cpp=sha256:326f1fbe8214f26dc1188be245b47c08e4bd4d17e6450ad39899fda54f677f2a cover.teach.cpp=sha256:35bfe736c5b3da240ee753a31de0667aa7cb5a0871d637d9ca5cb23642f15df3 cover.trace.cpp=sha256:56247def991bd715b1ad8587d32b2e0caa07a98ac7df0c5f34a5226306a6251f subset.brute.cpp=sha256:a8080d21eade11d57cf31c4bdc037c040a9e48a9c15cd7c59594949f80242b25 subset.contest.cpp=sha256:586b834a4eabba970ada7a8ff9d6be2619477d5a72c21a4e7991c4d0c4287ab4 subset.edge.txt=sha256:db44b9205395d4dbec0d08a1ab6484af51caba5ce9a276902f7e6b8c7ee34b79 subset.gen.cpp=sha256:326f1fbe8214f26dc1188be245b47c08e4bd4d17e6450ad39899fda54f677f2a subset.teach.cpp=sha256:e33c4d4dd7369f8a432fbd510880145c04b58e0682ff15be33ad0559a2904052 subset.trace.cpp=sha256:e486f884fbc3d9f9590415a3eb9c8ec4130613365ed3e75f230095d53a76a85d
+testedAt: 2026-12-22T18:22:20Z
+# suite subset: 1000 random + 5 edge, targets subset.teach.cpp, subset.contest.cpp vs subset.brute.cpp
+# suite cliques: 1000 random + 5 edge, targets cliques.teach.cpp, cliques.contest.cpp vs cliques.brute.cpp
+# suite cover: 1000 random + 5 edge, targets cover.teach.cpp, cover.contest.cpp vs cover.brute.cpp
+# trace subset.trace.md regenerated from subset.trace.cpp
+# trace cliques.trace.md regenerated from cliques.trace.cpp
+# trace cover.trace.md regenerated from cover.trace.cpp

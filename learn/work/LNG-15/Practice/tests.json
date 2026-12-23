@@ -1,0 +1,106 @@
+[
+  {
+    "id": "01",
+    "title": "Nearest first",
+    "tests": [
+      {
+        "input": "4 6\n10 3 7 5",
+        "expected": "3 4 2 1"
+      },
+      {
+        "input": "1 0\n0",
+        "expected": "1"
+      },
+      {
+        "input": "3 2000000000\n-2000000000 2000000000 0",
+        "expected": "2 3 1"
+      },
+      {
+        "input": "5 100\n90 110 100 95 105",
+        "expected": "3 4 5 1 2"
+      },
+      {
+        "input": "4 1000000000\n-2000000000 2000000000 1999999999 0",
+        "expected": "3 2 4 1"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Biggest number",
+    "tests": [
+      {
+        "input": "5\n3 30 34 5 9",
+        "expected": "9534330"
+      },
+      {
+        "input": "3\n0 0 0",
+        "expected": "0"
+      },
+      {
+        "input": "4\n12 121 1212 1",
+        "expected": "1212121211"
+      },
+      {
+        "input": "2\n7 77",
+        "expected": "777"
+      },
+      {
+        "input": "3\n99999999999999999 9 999999999999999998",
+        "expected": "999999999999999999999999999999999998"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Class lists",
+    "tests": [
+      {
+        "input": "5\nann 2 7\nbob 1 5\ncid 2 9\ndee 1 7\neve 1 5",
+        "expected": "dee\nbob\neve\ncid\nann"
+      },
+      {
+        "input": "1\nx 3 0",
+        "expected": "x"
+      },
+      {
+        "input": "3\nc 1 2\nb 1 2\na 1 2",
+        "expected": "c\nb\na"
+      },
+      {
+        "input": "30\np00 1 5\np01 2 5\np02 1 5\np03 2 5\np04 1 5\np05 2 5\np06 1 5\np07 2 5\np08 1 5\np09 2 5\np10 1 5\np11 2 5\np12 1 5\np13 2 5\np14 1 5\np15 2 5\np16 1 5\np17 2 5\np18 1 5\np19 2 5\np20 1 5\np21 2 5\np22 1 5\np23 2 5\np24 1 5\np25 2 5\np26 1 5\np27 2 5\np28 1 5\np29 2 5",
+        "expected": "p00\np02\np04\np06\np08\np10\np12\np14\np16\np18\np20\np22\np24\np26\np28\np01\np03\np05\np07\np09\np11\np13\np15\np17\np19\np21\np23\np25\np27\np29"
+      },
+      {
+        "input": "4\nw 1 1\nx 1 9\ny 2 9\nz 1 9",
+        "expected": "x\nz\nw\ny"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Word families",
+    "tests": [
+      {
+        "input": "6\nlisten tea silent eat enlist ate",
+        "expected": "2 3"
+      },
+      {
+        "input": "1\nq",
+        "expected": "1 1"
+      },
+      {
+        "input": "4\nab ba ab cd",
+        "expected": "2 3"
+      },
+      {
+        "input": "5\nabc bca xyz zyx cab",
+        "expected": "2 3"
+      },
+      {
+        "input": "5\nab cd ba dc ef",
+        "expected": "3 2"
+      }
+    ]
+  }
+]

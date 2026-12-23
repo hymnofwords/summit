@@ -1,0 +1,83 @@
+{
+  "id": "RARE-18",
+  "title": "Linear programming and duality",
+  "aliases": [
+    "linear programming",
+    "simplex",
+    "two-phase simplex",
+    "duality",
+    "weak duality",
+    "shadow prices",
+    "complementary slackness",
+    "matrix game",
+    "difference constraints"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "math"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-18.01"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "1098–1131",
+      "pages": [
+        1098,
+        1131
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "322–324",
+      "pages": [
+        322,
+        324
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "493",
+      "pages": [
+        493,
+        493
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc224_h",
+      "order": 1
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-04",
+    "ALG-06"
+  ]
+}

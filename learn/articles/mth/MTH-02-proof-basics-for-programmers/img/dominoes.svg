@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Induction as falling dominoes">
+<title>Induction as falling dominoes</title>
+<desc>A row of dominoes. The first is pushed, which is the base case. Each domino knocks over the next, which is the step. So all of them fall.</desc>
+<polygon points="40,170 54,170 67.6,113.6 53.6,113.6" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="102,170 116,170 127.6,111.6 113.6,111.6" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="164,170 178,170 187.6,109.6 173.6,109.6" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="226,170 240,170 247.6,107.6 233.6,107.6" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="288,170 302,170 307.6,105.6 293.6,105.6" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="350,170 364,170 367.6,103.6 353.6,103.6" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="412,170 426,170 426,100 412,100" fill="var(--dg-edge)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="474,170 488,170 488,100 474,100" fill="var(--dg-edge)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="536,170 550,170 550,100 536,100" fill="var(--dg-edge)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="24" y1="172" x2="616" y2="172" stroke="var(--dg-edge)" stroke-width="3"/>
+<text x="24" y="205" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">base case: the first falls</text>
+<text x="330" y="205" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">step: if domino n falls, domino n + 1 falls</text>
+<line x1="120" y1="60" x2="180" y2="80" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="174,74 180,80 174,86" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="52" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">push</text>
+<text x="320" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">both parts are needed: without the push nothing moves, without the step the chain breaks</text>
+<text x="320" y="28" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">so every domino falls</text>
+</svg>

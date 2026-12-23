@@ -1,0 +1,58 @@
+{
+ "seed": 20270707,
+ "suites": [
+  {
+   "name": "sumpow",
+   "targets": [
+    "sumpow.teach.cpp",
+    "sumpow.contest.cpp"
+   ],
+   "brute": "sumpow.brute.cpp",
+   "gen": "sumpow.gen.cpp",
+   "edge": "sumpow.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "interp",
+   "targets": [
+    "interp.teach.cpp",
+    "interp.contest.cpp"
+   ],
+   "brute": "interp.brute.cpp",
+   "gen": "interp.gen.cpp",
+   "edge": "interp.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "nested",
+   "targets": [
+    "nested.teach.cpp",
+    "nested.contest.cpp"
+   ],
+   "brute": "nested.brute.cpp",
+   "gen": "nested.gen.cpp",
+   "edge": "nested.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "sumpow.trace.cpp",
+   "out": "sumpow.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "interp.trace.cpp",
+   "out": "interp.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "nested.trace.cpp",
+   "out": "nested.trace.md",
+   "build": "release"
+  }
+ ]
+}

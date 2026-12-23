@@ -1,0 +1,84 @@
+{
+  "seed": 20261228,
+  "suites": [
+    {
+      "name": "freq",
+      "targets": [
+        "freq.teach.cpp",
+        "freq.contest.cpp"
+      ],
+      "brute": "freq.brute.cpp",
+      "gen": "freq.gen.cpp",
+      "edge": "freq.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "win",
+      "targets": [
+        "win.teach.cpp",
+        "win.contest.cpp"
+      ],
+      "brute": "win.brute.cpp",
+      "gen": "win.gen.cpp",
+      "edge": "win.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "pal",
+      "targets": [
+        "pal.teach.cpp",
+        "pal.contest.cpp"
+      ],
+      "brute": "pal.brute.cpp",
+      "gen": "pal.gen.cpp",
+      "edge": "pal.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "join",
+      "targets": [
+        "join.teach.cpp",
+        "join.contest.cpp"
+      ],
+      "brute": "join.brute.cpp",
+      "gen": "join.gen.cpp",
+      "edge": "join.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "traces": [
+    {
+      "src": "counting.cpp",
+      "out": "counting.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "anagram.cpp",
+      "out": "anagram.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "palin.cpp",
+      "out": "palin.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "subseq.cpp",
+      "out": "subseq.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "twoidx.cpp",
+      "out": "twoidx.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "order.cpp",
+      "out": "order.trace.md",
+      "build": "release"
+    }
+  ]
+}

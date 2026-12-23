@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Preferred path to vertex 6">
+<title>Preferred path to vertex 6</title>
+<desc>A six-vertex tree; the chain 1, 2, 4, 6 is one splay tree, 3 and 5 hang from it by one-way links.</desc>
+<line x1="140" y1="40" x2="90" y2="105" stroke="var(--dg-edge-hi)" stroke-width="4"/>
+<line x1="90" y1="105" x2="55" y2="170" stroke="var(--dg-edge-hi)" stroke-width="4"/>
+<line x1="55" y1="170" x2="55" y2="235" stroke="var(--dg-edge-hi)" stroke-width="4"/>
+<line x1="140" y1="40" x2="200" y2="105" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="90" y1="105" x2="140" y2="170" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="123" y="23" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="140" y="45.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="73" y="88" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="110.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="183" y="88" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="110.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="38" y="153" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="55" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="123" y="153" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="38" y="218" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="55" y="240.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="440" y="40" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">one possible splay tree for that path</text>
+<line x1="440" y1="90" x2="380" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="380" y1="150" x2="330" y2="210" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="380" y1="150" x2="430" y2="210" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="423" y="73" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="363" y="133" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="313" y="193" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="330" y="215.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="413" y="193" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="430" y="215.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="440" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">in-order: 1, 2, 4, 6</text>
+<text x="245" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">dashed:</text>
+<text x="245" y="156" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">child knows</text>
+<text x="245" y="172" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">parent only</text>
+</svg>

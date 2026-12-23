@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Where each test case starts when one stops too early">
+<title>Where each test case starts when one stops too early</title>
+<desc>The stream is 3, 3 -5 2 8, 2 1 -1, 1 4. After reading -5 the early version stops, so its second test case starts at the leftover 2.</desc>
+<rect x="30" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="56" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<rect x="88" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="114" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<rect x="146" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="172" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">-5</text>
+<rect x="204" y="92" width="52" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">2</text>
+<rect x="262" y="92" width="52" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="288" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">8</text>
+<rect x="320" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="346" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="378" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="404" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="436" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">-1</text>
+<rect x="494" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="520" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="552" y="92" width="52" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="578" y="119.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="56" y="70" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">t</text>
+<line x1="88" y1="76" x2="314" y2="76" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="88" y1="76" x2="88" y2="84" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="314" y1="76" x2="314" y2="84" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="201" y="68" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">case 1</text>
+<line x1="320" y1="76" x2="488" y2="76" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="320" y1="76" x2="320" y2="84" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="488" y1="76" x2="488" y2="84" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="404" y="68" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">case 2</text>
+<line x1="494" y1="76" x2="604" y2="76" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="494" y1="76" x2="494" y2="84" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="604" y1="76" x2="604" y2="84" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="549" y="68" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">case 3</text>
+<text x="30" y="34" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-ok)">What the author meant</text>
+<line x1="88" y1="154" x2="198" y2="154" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="88" y1="154" x2="88" y2="146" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="198" y1="154" x2="198" y2="146" stroke="var(--dg-bad)" stroke-width="2"/>
+<text x="143" y="174" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">case 1 stops</text>
+<line x1="204" y1="154" x2="372" y2="154" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="204" y1="154" x2="204" y2="146" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="372" y1="154" x2="372" y2="146" stroke="var(--dg-bad)" stroke-width="2"/>
+<text x="288" y="174" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">case 2: n = 2, then 8 and 2</text>
+<line x1="378" y1="154" x2="488" y2="154" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="378" y1="154" x2="378" y2="146" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="488" y1="154" x2="488" y2="146" stroke="var(--dg-bad)" stroke-width="2"/>
+<text x="433" y="174" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">case 3</text>
+<text x="30" y="210" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-bad)">What the early version reads</text>
+<text x="30" y="242" font-size="14" font-weight="500" text-anchor="start" fill="var(--dg-muted)">The 2 and the 8 were left over, and nobody told the program.</text>
+</svg>

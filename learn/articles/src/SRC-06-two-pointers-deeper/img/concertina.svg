@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" role="img" aria-label="Stretch the right hand until it is enough, then squeeze the left hand">
+<title>Stretch the right hand until it is enough, then squeeze the left hand</title>
+<desc>The numbers four, one, one, three, two, five and one. Enough means a sum of at least eight. At the first row the window stretches to the right until the sum is nine. The second row squeezes from the left while the sum stays at least eight and finds nothing shorter. The third row shows the shortest enough window of length three.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">enough = sum of at least 8</text>
+<rect x="70" y="70" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="103" y="92.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">4</text>
+<rect x="144" y="70" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="177" y="92.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">1</text>
+<rect x="218" y="70" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="251" y="92.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">1</text>
+<rect x="292" y="70" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="92.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">3</text>
+<rect x="366" y="70" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="399" y="92.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="440" y="70" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="473" y="92.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="514" y="70" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="547" y="92.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="70" y="62" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-edge)">stretch right: [0..3] has sum 9, length 4</text>
+<text x="580" y="92" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)"></text>
+<rect x="70" y="150" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="103" y="172.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="144" y="150" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="177" y="172.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="218" y="150" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="251" y="172.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="292" y="150" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="172.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<rect x="366" y="150" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="399" y="172.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="440" y="150" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="473" y="172.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<rect x="514" y="150" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="547" y="172.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="70" y="142" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">after squeezing at r = 5: [3..5] has sum 10, length 3</text>
+<text x="580" y="172" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)"></text>
+<rect x="70" y="230" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="103" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="144" y="230" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="177" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="218" y="230" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="251" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="292" y="230" width="66" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="325" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="366" y="230" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="399" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="440" y="230" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="473" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="514" y="230" width="66" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="547" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="70" y="222" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">a later window [4..6] has sum 8, length 3: not shorter</text>
+<text x="580" y="252" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)"></text>
+<text x="350" y="300" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">right hand only stretches, left hand only squeezes: the shortest length seen is the answer (3)</text>
+<text x="350" y="322" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">both hands move right only, so the sweep makes at most 2n steps</text>
+</svg>

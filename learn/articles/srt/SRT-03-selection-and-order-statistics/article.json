@@ -1,0 +1,102 @@
+{
+  "id": "SRT-03",
+  "title": "Selection and order statistics",
+  "aliases": [
+    "order statistic",
+    "quickselect",
+    "nth element",
+    "median of medians",
+    "top k",
+    "kth smallest"
+  ],
+  "summaryLine": "Find a rank by partitioning, use nth_element safely, obtain a deterministic linear bound, and select from streams or compressed data.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "sortings"
+  ],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SRT-03.01",
+    "SRT-03.02",
+    "SRT-03.03",
+    "SRT-03.04"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "ch.9 Medians and Order Statistics (312–338)",
+      "pages": [
+        312,
+        338
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Linear-Time Selection\" (53–57)",
+      "pages": [
+        53,
+        57
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "524",
+      "pages": [
+        524,
+        524
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "753–759",
+      "pages": [
+        753,
+        759
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc234_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc306_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc281_e",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:85/D",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:range_kth_smallest",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": [
+    "LNG-18",
+    "SRT-01",
+    "SRT-02"
+  ]
+}

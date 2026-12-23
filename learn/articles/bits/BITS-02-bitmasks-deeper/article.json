@@ -1,0 +1,212 @@
+{
+  "id": "BITS-02",
+  "title": "Bitmasks, deeper",
+  "aliases": [
+    "lowest set bit",
+    "x & -x",
+    "lowbit",
+    "popcount",
+    "number of set bits",
+    "__builtin_popcount",
+    "__builtin_ctz",
+    "__builtin_clz",
+    "std::popcount",
+    "bit_width",
+    "x & (x - 1)",
+    "power of two test",
+    "iterate over set bits",
+    "subset enumeration",
+    "submask enumeration",
+    "3^n submask loop",
+    "maximum AND greedy",
+    "prefix xor subarrays",
+    "xor of subarray",
+    "subset dp"
+  ],
+  "summaryLine": "lowest set bit (x & −x), popcount and builtins, removing the lowest bit, building an answer from the highest bit down, XOR of subarrays, iterating over subsets and over submasks (3^n total)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    44
+  ],
+  "modules": [
+    "C12"
+  ],
+  "sectionOrder": [
+    "BITS-02.01",
+    "BITS-02.02",
+    "BITS-02.03",
+    "BITS-02.04",
+    "BITS-02.05",
+    "BITS-02.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Bit operations\", \"Bit optimizations\" (106–110)",
+      "pages": [
+        106,
+        110
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "2.3.1–2.3.2 (38–42)",
+      "pages": [
+        38,
+        42
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "1.3–1.9 (20–37)",
+      "pages": [
+        20,
+        37
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "TOUR",
+      "section": "ch.16.7",
+      "chapter": "OEBPS/xhtml/ch16.xhtml",
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "106–111",
+      "pages": [
+        106,
+        111
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "38–41",
+      "pages": [
+        38,
+        41
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "92–95",
+      "pages": [
+        92,
+        95
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "19–37, 80–85",
+      "pages": [
+        19,
+        37
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        80,
+        85
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc238_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc185_f",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc407_d",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1420/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1957/B",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1042/B",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1362/B",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Hamming weight",
+      "url": "https://en.wikipedia.org/wiki/Hamming_weight",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Bit manipulation",
+      "url": "https://en.wikipedia.org/wiki/Bit_manipulation",
+      "kind": "reference"
+    },
+    {
+      "title": "GCC manual — built-in functions",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Other-Builtins.html",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — the bit header",
+      "url": "https://en.cppreference.com/w/cpp/header/bit",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Exclusive or",
+      "url": "https://en.wikipedia.org/wiki/Exclusive_or",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "BITS-01",
+    "BITS-03",
+    "ADH-01",
+    "DS-05",
+    "DS-06",
+    "CMB-01",
+    "SRC-04"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "CMB-07",
+  "title": "Hard counting patterns",
+  "aliases": [
+    "Burnside lemma",
+    "Polya enumeration",
+    "necklaces",
+    "counting up to symmetry",
+    "inclusion-exclusion over subsets",
+    "Stirling numbers",
+    "Bell numbers",
+    "generating functions",
+    "set partitions",
+    "exponential generating function",
+    "Catalan numbers",
+    "reflection principle",
+    "labelled connected graphs",
+    "Cayley formula",
+    "exponential formula",
+    "expected value by counting",
+    "linearity of expectation",
+    "counting DP with NTT",
+    "harmonic numbers",
+    "indicator variables",
+    "Lindstrom-Gessel-Viennot lemma",
+    "non-intersecting lattice paths",
+    "determinant of path counts",
+    "BEST theorem",
+    "Eulerian circuits",
+    "integer partitions",
+    "pentagonal number theorem",
+    "Lagrange inversion",
+    "partition function",
+    "generating function inverse",
+    "Eulerian numbers",
+    "Bernoulli numbers",
+    "sum of powers",
+    "permutation descents",
+    "Faulhaber"
+  ],
+  "summaryLine": "Burnside and Pólya, inclusion–exclusion over subsets, generating functions, Stirling and Bell, Catalan and reflection, counting labelled graphs and trees (the exponential formula, connected graphs), counting wi…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "combinatorics"
+  ],
+  "ladderBlocks": [
+    143
+  ],
+  "modules": [
+    "F11",
+    "G08",
+    "G11"
+  ],
+  "sectionOrder": [
+    "CMB-07.01",
+    "CMB-07.02",
+    "CMB-07.03",
+    "CMB-07.04",
+    "CMB-07.05",
+    "CMB-07.06",
+    "CMB-07.07"
+  ],
+  "sources": [
+    {
+      "book": "GFO",
+      "section": "ch.3–5 (78–188)",
+      "pages": [
+        78,
+        188
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CM",
+      "section": "ch.6–7 (270–393)",
+      "pages": [
+        270,
+        393
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "Integer partitions (351–365)",
+      "pages": [
+        351,
+        365
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "280–332, 377–393",
+      "pages": [
+        280,
+        332
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "CM continuation",
+      "pages": [
+        377,
+        393
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:932/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:961/G",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:908/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1327/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:140/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:717/A",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Burnside lemma and Polya",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Stars, Catalan and more",
+      "url": "https://cp-algorithms.com/combinatorics/catalan-numbers.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "CMB-01",
+    "CMB-04"
+  ]
+}

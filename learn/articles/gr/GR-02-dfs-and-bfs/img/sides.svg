@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="A square splits into two sides; a triangle cannot">
+<title>A square splits into two sides; a triangle cannot</title>
+<desc>Left: a square one, two, three, four coloured alternately A, B, A, B, so every road joins different colours. Right: a triangle where nodes one and two are coloured A and B and node three has no colour that differs from both neighbours.</desc>
+<text x="360" y="32" font-size="25" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Can every edge join A to B?</text>
+<line x1="110" y1="100" x2="260" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="260" y1="100" x2="260" y2="220" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="260" y1="220" x2="110" y2="220" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="110" y1="220" x2="110" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="86" y="76" width="48" height="48" rx="24" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="110" y="108.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">A</text>
+<rect x="236" y="76" width="48" height="48" rx="24" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="108.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="236" y="196" width="48" height="48" rx="24" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="260" y="228.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">A</text>
+<rect x="86" y="196" width="48" height="48" rx="24" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="228.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<text x="185" y="285" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4 edges · works</text>
+<line x1="470" y1="110" x2="630" y2="110" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="630" y1="110" x2="550" y2="235" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="550" y1="235" x2="470" y2="110" stroke="var(--dg-bad)" stroke-width="2"/>
+<rect x="446" y="86" width="48" height="48" rx="24" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="118.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">A</text>
+<rect x="606" y="86" width="48" height="48" rx="24" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="630" y="118.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="526" y="211" width="48" height="48" rx="24" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="243.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">?</text>
+<text x="550" y="285" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3 edges · clash</text>
+<text x="360" y="314" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">The last guest has a rival at each table.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="The score splits into two parts">
+<title>The score splits into two parts</title>
+<desc>g is the cost paid, h is the guess for the rest, f is their sum.</desc>
+<rect x="40" y="80" width="100" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start</text>
+<rect x="270" y="80" width="100" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">here</text>
+<rect x="500" y="80" width="100" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">goal</text>
+<line x1="140" y1="102" x2="270" y2="102" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="264,96 270,102 264,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="370" y1="102" x2="500" y2="102" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="494,96 500,102 494,108" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205" y="66" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">g: paid</text>
+<text x="435" y="66" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">h: guessed</text>
+<text x="320" y="170" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">f = g + h is at most the true total through here</text>
+</svg>

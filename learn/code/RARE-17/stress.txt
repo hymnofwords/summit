@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20271217
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: astar.brute.cpp=sha256:971a29499c291b94d94ad77072ce13d8c10477a4c89dd53596340d635f18353a astar.contest.cpp=sha256:c0839a1fc3ac2d23502c5503a5557056a680fc3649e069b9f61e0ad1e437d3cd astar.edge.txt=sha256:2bf964ae1d1a113dd690da5a8b7c19358b65dbfb3384eae6d8216f34dada386f astar.gen.cpp=sha256:5adcd125f5a5359fea06249debe610d163a3db3484a8e7afb73947c98643aabf astar.teach.cpp=sha256:36adfb30395a8e2097c3fefd23501f375c46ace8ab8a0689d4388492042767e9 astar.trace.cpp=sha256:d7517f96b77f7d7fa31d5f59e2f1e65f1574f395eadc9042ff1d7fb72e755d50 idastar.brute.cpp=sha256:a2b36a3f95a6b1493dec9924d71189fa07148e935454a0c77872f533786a5e8e idastar.contest.cpp=sha256:1b716fbc4e7faf2d52a1c3dd24bd59e76ecbf25c46d3e986651a7330227b807e idastar.edge.txt=sha256:db05a974d849a949a86e11dbecb51997924d8d6de13aabc356db5013d66cbdb9 idastar.gen.cpp=sha256:32d3306b391079c2de039a0679d10af3701a5f213d23be5b9f7275261039e87a idastar.teach.cpp=sha256:7836edc737ec9d14047d393c6a855350367c007d6228233cfaf36c633e9ba3a6 idastar.trace.cpp=sha256:9906b53df6f542f20ed699f90191412ef9c00e41b5aa023821e3a2f565e60a74 pancake.brute.cpp=sha256:3719e3bf3c49bd211f9430bcee263b88a97c4cd629a4bc8f6094e55db5ce1054 pancake.contest.cpp=sha256:81ce03be8399613004103938a45948ca3bd72bce5841c29d2339f1ee699489d5 pancake.edge.txt=sha256:ec640ec941b097b2723481d624ff073fc758e99869aac7b6df42a74861f325ab pancake.gen.cpp=sha256:2df25ccdd1479e265d38a2ab7fe374ddc9d3ae589e4e5a91e6b3a4fb0b57b996 pancake.teach.cpp=sha256:686ba497d30f018492e641c924afb1703f5b1b3988920cdce957a03d21c4683f pancake.trace.cpp=sha256:62e88584d4f36a7d9fd5f0f16e6017f130b4d2e105f9ad5e6c371d2218a58f3f
+testedAt: 2026-12-22T18:44:15Z
+# suite astar: 1000 random + 5 edge, targets astar.teach.cpp, astar.contest.cpp vs astar.brute.cpp
+# suite idastar: 1000 random + 5 edge, targets idastar.teach.cpp, idastar.contest.cpp vs idastar.brute.cpp
+# suite pancake: 1000 random + 5 edge, targets pancake.teach.cpp, pancake.contest.cpp vs pancake.brute.cpp
+# trace astar.trace.md regenerated from astar.trace.cpp
+# trace idastar.trace.md regenerated from idastar.trace.cpp
+# trace pancake.trace.md regenerated from pancake.trace.cpp

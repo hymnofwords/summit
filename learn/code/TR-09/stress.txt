@@ -1,0 +1,11 @@
+result: PASS
+tests: 2000
+edgeCases: 7
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:83ec0b17f955c626216271335615d2933284a1735904d422ceedd430a22badd1 edge.txt=sha256:45baff31de608d30404d1b81371332cea4bb0fc0986f3377558dcc1c8e587106 gen.cpp=sha256:d48162bb80670c70da17436157baa499368ddfd808eef3aa8fc7defad7493bbf main.cpp=sha256:edc4325233c95db73ff6118a34b1f6c18b98b92dc626116711b0dd018a7af9dd moving.brute.cpp=sha256:66d63dcd35e46d4c4852d07d0c5ef584d271687fb92625a65c2ca09836e6bdf2 moving.edge.txt=sha256:5c7cd52393a72d6a3781c9934336bfff07a1b942018cee9938af93f8bae5765c moving.gen.cpp=sha256:765ef7509ce7099692a503a0892b0e1436d489577ec40e6511bc464e4c52994b moving.main.cpp=sha256:855534283bcda3b2bfedce2325527dfe5debcc2a43464691c284c57ff73d3787
+testedAt: 2026-12-23T04:00:59Z
+# suite advanced tree algorithms: 1000 random + 5 edge, targets main.cpp vs brute.cpp
+# suite moving: 1000 random + 2 edge, targets moving.main.cpp vs moving.brute.cpp

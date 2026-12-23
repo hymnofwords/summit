@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Chosen or not chosen">
+<title>Chosen or not chosen</title>
+<desc>Tree with benefits 4, -2, 6, 3, 5, -1. At each vertex two totals: chosen and not chosen. Vertex 0 has 12 and 14. The best choice is 2, 3 and 4.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Chosen or not chosen</text>
+<line x1="201.2" y1="97" x2="158.8" y2="131" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="258.8" y1="97" x2="301.2" y2="131" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="114.2" y1="177" x2="90.8" y2="211" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="147.2" y1="177" x2="172.8" y2="211" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="330" y1="177" x2="330" y2="211" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="420" y="90" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">below: chosen | not chosen</text>
+<text x="420" y="126" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">0 chosen: 4 + 8 + 0 = 12</text>
+<text x="420" y="150" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">0 not chosen: 8 + 6 = 14</text>
+<text x="420" y="186" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">if the parent is chosen,</text>
+<text x="420" y="204" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">use the right number of a child;</text>
+<text x="420" y="222" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">if not, use the larger one</text>
+<text x="320" y="308" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best total 14 with the orange vertices 2, 3, 4: no two of them are joined</text>
+<rect x="187" y="51" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="72" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0: 4</text>
+<text x="230" y="91" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">12 | 14</text>
+<rect x="87" y="131" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="152" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1: -2</text>
+<text x="130" y="171" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-2 | 8</text>
+<rect x="287" y="131" width="86" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="330" y="152" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2: 6</text>
+<text x="330" y="171" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6 | 0</text>
+<rect x="32" y="211" width="86" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="75" y="232" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3: 3</text>
+<text x="75" y="251" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3 | 0</text>
+<rect x="147" y="211" width="86" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="190" y="232" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4: 5</text>
+<text x="190" y="251" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5 | 0</text>
+<rect x="287" y="211" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="232" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5: -1</text>
+<text x="330" y="251" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-1 | 0</text>
+</svg>

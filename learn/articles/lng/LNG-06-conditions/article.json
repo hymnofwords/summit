@@ -1,0 +1,164 @@
+{
+  "id": "LNG-06",
+  "title": "Conditions",
+  "aliases": [
+    "if",
+    "else if",
+    "else",
+    "nested if",
+    "dangling else",
+    "early return",
+    "guard clause",
+    "switch",
+    "case",
+    "default",
+    "fallthrough",
+    "ternary",
+    "? :",
+    "case analysis",
+    "cut points",
+    "branch testing",
+    "gcov",
+    "edge cases",
+    "corner cases",
+    "median of three",
+    "overflow-safe midpoint"
+  ],
+  "summaryLine": "How an if / else if / else chain picks the first true branch, when to nest and when early return or && keeps code flat, switch and fall-through, choosing values safely with ? :, turning word rules into complete and exclusive cases, testing every branch and border triple, and checking the four edge-case shapes before submitting.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-05"
+  ],
+  "cfTags": [
+    "implementation"
+  ],
+  "ladderBlocks": [
+    5
+  ],
+  "modules": [
+    "A02"
+  ],
+  "sectionOrder": [
+    "LNG-06.01",
+    "LNG-06.02",
+    "LNG-06.03",
+    "LNG-06.04",
+    "LNG-06.05",
+    "LNG-06.06",
+    "LNG-06.07"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "2.6 If Statements",
+      "pages": [
+        45,
+        48
+      ],
+      "role": "required",
+      "note": "if, else and else if chains, odd/even with negative remainders, why the narrowest case (divisible by 15 before 3 or 5) must come first, and four introductory Kattis problems"
+    },
+    {
+      "book": "MC",
+      "section": "3.1 Conditional execution",
+      "pages": [
+        35,
+        38
+      ],
+      "role": "also",
+      "note": "Controlling expressions and secondary blocks, numbers and scalars as truth values (0 false, non-zero true), bool true/false style, and why comparing directly against true or false is a trap"
+    },
+    {
+      "book": "MC",
+      "section": "3.3 Multiple selection",
+      "pages": [
+        42,
+        44
+      ],
+      "role": "also",
+      "note": "switch as jump targets inside one block, break and intentional fall-through, and the three compile-time rules: integer constant case labels, unique case values, and never jumping past a variable initialisation"
+    },
+    {
+      "book": "TOUR",
+      "section": "1.8 Tests",
+      "chapter": "OEBPS/xhtml/ch01.xhtml",
+      "role": "also",
+      "note": "if and switch on characters, stacked case labels sharing one action, what happens when default is omitted, C++17 if-with-initializer scope, and testing against 0 concisely"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "PAPS",
+      "ref": "2.6 Exercise (trace else-if order on 30, 10, 6, 4)",
+      "page": 47
+    },
+    {
+      "book": "PAPS",
+      "ref": "2.6 Kattis Exercises (aaah, quadrant, twostones, spavanac)",
+      "page": 48
+    },
+    {
+      "book": "MC",
+      "ref": "Exs 8 (leaving break statements out of a switch)",
+      "page": 42
+    }
+  ],
+  "practice": [
+    {
+      "id": "Codeforces:1742/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1692/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1915/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1809/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1644/A",
+      "order": 5
+    },
+    {
+      "id": "Kattis:aaah",
+      "order": 6
+    },
+    {
+      "id": "Kattis:quadrant",
+      "order": 7
+    },
+    {
+      "id": "Kattis:twostones",
+      "order": 8
+    },
+    {
+      "id": "Kattis:spavanac",
+      "order": 9
+    }
+  ],
+  "external": [
+    {
+      "title": "learncpp.com: Introduction to if statements",
+      "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-if-statements/"
+    },
+    {
+      "title": "cppreference: switch statement",
+      "url": "https://en.cppreference.com/w/cpp/language/switch"
+    }
+  ],
+  "related": [
+    "LNG-05",
+    "LNG-04",
+    "LNG-07",
+    "CON-01"
+  ]
+}

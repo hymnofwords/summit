@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="A switch jumps to the matching label">
+<title>A switch jumps to the matching label</title>
+<desc>For m = 2 the switch jumps straight to the label case 2, runs its lines, and break leaves the switch. The other labels are not looked at one by one.</desc>
+<rect x="20" y="110" width="110" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="75" y="134" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">m = 2</text>
+<text x="75" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the value</text>
+<rect x="180" y="30" width="250" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="305" y="62.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">case 4: case 6: case 9: case 11:</text>
+<rect x="440" y="30" width="180" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="62.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">days = 30;  break;</text>
+<rect x="180" y="110" width="250" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="305" y="142.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">case 2:</text>
+<rect x="440" y="110" width="180" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="530" y="142.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">days = 28 + leap;  break;</text>
+<rect x="180" y="190" width="250" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="305" y="222.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">default:</text>
+<rect x="440" y="190" width="180" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="222.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">days = 31;</text>
+<line x1="134" y1="136" x2="176" y2="136" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="170,130 176,136 170,142" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="155" y="126" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">jump</text>
+<line x1="530" y1="170" x2="530" y2="186" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="524,180 530,186 536,180" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="522" y="182" font-size="12.5" font-weight="600" text-anchor="end" fill="var(--dg-accent)">break: leave the switch</text>
+<text x="320" y="282" font-size="13.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Without break, the next label&#x27;s lines would run too.</text>
+</svg>

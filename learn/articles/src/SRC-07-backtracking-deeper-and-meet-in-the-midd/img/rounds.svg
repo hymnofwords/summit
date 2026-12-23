@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="Iterative deepening in three rounds">
+<title>Iterative deepening in three rounds</title>
+<desc>Three rounds of a search with limits ten, twelve and fourteen moves. The number of boards looked at grows each round: thirteen, thirty-eight and one hundred thirty. The first two rounds find no solution and report the smallest total that went over the limit. The third finds the solution at fourteen moves.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">ask &quot;can it be done in 10 moves?&quot;, then 12, then 14: each round costs more, and the last one answers</text>
+<text x="70" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">limit 10</text>
+<rect x="140" y="68" width="26" height="34" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="178" y="90" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">13 boards</text>
+<text x="540" y="90" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">no goal; cheapest cut: 12</text>
+<text x="70" y="164" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">limit 12</text>
+<rect x="140" y="144" width="76" height="34" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="228" y="166" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">38 boards</text>
+<text x="540" y="166" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">no goal; cheapest cut: 14</text>
+<text x="70" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">limit 14</text>
+<rect x="140" y="220" width="260" height="34" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="412" y="242" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">130 boards</text>
+<text x="540" y="242" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">goal found: 14 moves</text>
+<text x="360" y="296" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the estimate (Manhattan distances) makes every round small: no estimate at all would look at tens of thousands</text>
+</svg>

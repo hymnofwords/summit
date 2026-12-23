@@ -1,0 +1,143 @@
+{
+ "seed": 20271010,
+ "suites": [
+  {
+   "name": "layout",
+   "targets": [
+    "layout.teach.cpp",
+    "layout.contest.cpp"
+   ],
+   "brute": "layout.brute.cpp",
+   "gen": "layout.gen.cpp",
+   "edge": "layout.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "branch",
+   "targets": [
+    "branch.teach.cpp",
+    "branch.contest.cpp"
+   ],
+   "brute": "branch.brute.cpp",
+   "gen": "branch.gen.cpp",
+   "edge": "branch.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "compiler",
+   "targets": [
+    "compiler.teach.cpp",
+    "compiler.contest.cpp"
+   ],
+   "brute": "compiler.brute.cpp",
+   "gen": "compiler.gen.cpp",
+   "edge": "compiler.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pragma",
+   "targets": [
+    "pragma.teach.cpp",
+    "pragma.contest.cpp"
+   ],
+   "brute": "pragma.brute.cpp",
+   "gen": "pragma.gen.cpp",
+   "edge": "pragma.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "reader",
+   "targets": [
+    "reader.teach.cpp",
+    "reader.contest.cpp"
+   ],
+   "brute": "reader.brute.cpp",
+   "gen": "reader.gen.cpp",
+   "edge": "reader.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "vector",
+   "targets": [
+    "vector.teach.cpp",
+    "vector.contest.cpp"
+   ],
+   "brute": "vector.brute.cpp",
+   "gen": "vector.gen.cpp",
+   "edge": "vector.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bitset",
+   "targets": [
+    "bitset.teach.cpp",
+    "bitset.contest.cpp"
+   ],
+   "brute": "bitset.brute.cpp",
+   "gen": "bitset.gen.cpp",
+   "edge": "bitset.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "timing",
+   "targets": [
+    "timing.teach.cpp",
+    "timing.contest.cpp"
+   ],
+   "brute": "timing.brute.cpp",
+   "gen": "timing.gen.cpp",
+   "edge": "timing.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "layout.trace.cpp",
+   "out": "layout.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "branch.trace.cpp",
+   "out": "branch.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "compiler.trace.cpp",
+   "out": "compiler.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pragma.trace.cpp",
+   "out": "pragma.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "reader.trace.cpp",
+   "out": "reader.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "vector.trace.cpp",
+   "out": "vector.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bitset.trace.cpp",
+   "out": "bitset.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "timing.trace.cpp",
+   "out": "timing.trace.md",
+   "build": "release"
+  }
+ ]
+}

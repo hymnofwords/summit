@@ -1,0 +1,16 @@
+{
+  "seed": 20261230,
+  "suites": [
+    {"name": "reach", "targets": ["reach.teach.cpp", "reach.contest.cpp"], "brute": "reach.brute.cpp", "gen": "reach.gen.cpp", "edge": "reach.edge.txt", "tests": 1000},
+    {"name": "geomod", "targets": ["geomod.teach.cpp", "geomod.contest.cpp"], "brute": "geomod.brute.cpp", "gen": "geomod.gen.cpp", "edge": "geomod.edge.txt", "tests": 1000},
+    {"name": "sqrange", "targets": ["sqrange.teach.cpp", "sqrange.contest.cpp"], "brute": "sqrange.brute.cpp", "gen": "sqrange.gen.cpp", "edge": "sqrange.edge.txt", "tests": 1000},
+    {"name": "chain", "targets": ["chain.teach.cpp", "chain.contest.cpp"], "brute": "chain.brute.cpp", "gen": "chain.gen.cpp", "edge": "chain.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "series.cpp", "out": "series.trace.md", "build": "release"},
+    {"src": "squares.cpp", "out": "squares.trace.md", "build": "release"},
+    {"src": "telescope.cpp", "out": "telescope.trace.md", "build": "release"},
+    {"src": "harmonic.cpp", "out": "harmonic.trace.md", "build": "release"},
+    {"src": "finite.cpp", "out": "finite.trace.md", "build": "release"}
+  ]
+}

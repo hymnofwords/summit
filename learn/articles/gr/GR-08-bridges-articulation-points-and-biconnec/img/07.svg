@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A strong orientation">
+<title>A strong orientation</title>
+<desc>Five vertices with tree edges pointing away from vertex 1 and back edges returning.</desc>
+<line x1="100" y1="150" x2="180" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="174,144 180,150 174,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="220" y1="150" x2="300" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="294,144 300,150 294,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="340" y1="150" x2="420" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="414,144 420,150 414,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="460" y1="150" x2="540" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="534,144 540,150 534,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="320" y1="131" x2="320" y2="80" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="320" y1="80" x2="80" y2="80" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="80" y1="80" x2="80" y2="130" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="74,124 80,130 86,124" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="72" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">back edge 3 to 1</text>
+<line x1="560" y1="169" x2="560" y2="220" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="560" y1="220" x2="200" y2="220" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="200" y1="220" x2="200" y2="170" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="194,176 200,170 206,176" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">back edge 5 to 2</text>
+<rect x="61" y="131" width="38" height="38" rx="19" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="181" y="131" width="38" height="38" rx="19" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="301" y="131" width="38" height="38" rx="19" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="421" y="131" width="38" height="38" rx="19" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="541" y="131" width="38" height="38" rx="19" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="560" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="320" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">tree edges go outward, back edges bring you home</text>
+</svg>

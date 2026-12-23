@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Counts flow down the links">
+<title>Counts flow down the links</title>
+<desc>A visit to a node is also a visit to every suffix of it.</desc>
+<rect x="60" y="80" width="130" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="125" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">she: 1</text>
+<rect x="255" y="80" width="130" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">he: +1</text>
+<rect x="450" y="80" width="130" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="515" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root</text>
+<line x1="190" y1="100" x2="253" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="247,94 253,100 247,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="385" y1="100" x2="448" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="442,94 448,100 442,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="170" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">add deepest nodes first</text>
+</svg>

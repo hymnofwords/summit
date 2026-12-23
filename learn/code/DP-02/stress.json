@@ -1,0 +1,237 @@
+{
+ "seed": 20270701,
+ "suites": [
+  {
+   "name": "gifts",
+   "targets": [
+    "gifts.teach.cpp",
+    "gifts.contest.cpp"
+   ],
+   "brute": "gifts.brute.cpp",
+   "gen": "gifts.gen.cpp",
+   "edge": "gifts.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "points",
+   "targets": [
+    "points.teach.cpp",
+    "points.contest.cpp"
+   ],
+   "brute": "points.brute.cpp",
+   "gen": "points.gen.cpp",
+   "edge": "points.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "modsets",
+   "targets": [
+    "modsets.teach.cpp",
+    "modsets.contest.cpp"
+   ],
+   "brute": "modsets.brute.cpp",
+   "gen": "modsets.gen.cpp",
+   "edge": "modsets.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "wiggle",
+   "targets": [
+    "wiggle.teach.cpp",
+    "wiggle.contest.cpp"
+   ],
+   "brute": "wiggle.brute.cpp",
+   "gen": "wiggle.gen.cpp",
+   "edge": "wiggle.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "delonly",
+   "targets": [
+    "delonly.teach.cpp",
+    "delonly.contest.cpp"
+   ],
+   "brute": "delonly.brute.cpp",
+   "gen": "delonly.gen.cpp",
+   "edge": "delonly.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "piles",
+   "targets": [
+    "piles.teach.cpp",
+    "piles.contest.cpp"
+   ],
+   "brute": "piles.brute.cpp",
+   "gen": "piles.gen.cpp",
+   "edge": "piles.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "talks",
+   "targets": [
+    "talks.teach.cpp",
+    "talks.contest.cpp"
+   ],
+   "brute": "talks.brute.cpp",
+   "gen": "talks.gen.cpp",
+   "edge": "talks.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "equalpairs",
+   "targets": [
+    "equalpairs.teach.cpp",
+    "equalpairs.contest.cpp"
+   ],
+   "brute": "equalpairs.brute.cpp",
+   "gen": "equalpairs.gen.cpp",
+   "edge": "equalpairs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "walkprob",
+   "targets": [
+    "walkprob.teach.cpp",
+    "walkprob.contest.cpp"
+   ],
+   "brute": "walkprob.brute.cpp",
+   "gen": "walkprob.gen.cpp",
+   "edge": "walkprob.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "slide",
+   "targets": [
+    "slide.teach.cpp",
+    "slide.contest.cpp"
+   ],
+   "brute": "slide.brute.cpp",
+   "gen": "slide.gen.cpp",
+   "edge": "slide.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "stairs",
+   "targets": [
+    "stairs.teach.cpp",
+    "stairs.contest.cpp"
+   ],
+   "brute": "stairs.brute.cpp",
+   "gen": "stairs.gen.cpp",
+   "edge": "stairs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "reduce",
+   "targets": [
+    "reduce.teach.cpp",
+    "reduce.contest.cpp"
+   ],
+   "brute": "reduce.brute.cpp",
+   "gen": "reduce.gen.cpp",
+   "edge": "reduce.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "align",
+   "targets": [
+    "align.teach.cpp",
+    "align.contest.cpp"
+   ],
+   "brute": "align.brute.cpp",
+   "gen": "align.gen.cpp",
+   "edge": "align.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "subseq",
+   "targets": [
+    "subseq.main.cpp"
+   ],
+   "brute": "subseq.brute.cpp",
+   "gen": "subseq.gen.cpp",
+   "edge": "subseq.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "knap.trace.cpp",
+   "out": "knap.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lcs.trace.cpp",
+   "out": "lcs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lis.trace.cpp",
+   "out": "lis.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "edit.trace.cpp",
+   "out": "edit.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "talks.trace.cpp",
+   "out": "talks.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "walk.trace.cpp",
+   "out": "walk.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "slide.trace.cpp",
+   "out": "slide.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "wiggle.trace.cpp",
+   "out": "wiggle.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "equal.trace.cpp",
+   "out": "equal.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "debug.trace.cpp",
+   "out": "debug.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "lis.run.cpp",
+   "out": "lis.run.md",
+   "build": "release"
+  },
+  {
+   "src": "reduce.run.cpp",
+   "out": "reduce.run.md",
+   "build": "release"
+  },
+  {
+   "src": "stairs.run.cpp",
+   "out": "stairs.run.md",
+   "build": "release"
+  },
+  {
+   "src": "align.run.cpp",
+   "out": "align.run.md",
+   "build": "release"
+  }
+ ]
+}

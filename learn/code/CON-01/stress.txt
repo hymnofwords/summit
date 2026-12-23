@@ -1,0 +1,45 @@
+result: PASS
+tests: 4500
+edgeCases: 30
+seed: 20261218
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: bug-divzero.cpp=sha256:2d670badaefe7f4d7297b182fe7d5a20f0fafe2f087af31ad25f3e5736449e4b bug-exception.cpp=sha256:8dc350ba347c44687354a77cb03354fd09eb6a242943bf0978b90e18114724aa bug-index.cpp=sha256:f993850f13bd40ec944560dbdb4d267df9ae4563d13cb1c8fa4a56f36d274aea bug-memory.cpp=sha256:0937703202f2f9e030685b31ccccc330c81bdff0c2bccf3a42fe810d80cd0b36 bug-overflow.cpp=sha256:66f9f0b0424bf78d245534254b0abe0b1acf204d8b449049335ee5be2bff2072 bug-prompt.cpp=sha256:5ed889915bb1c1076a4791ac7fb00296f663f998ea651a18d89d7ff51c342f9a bug-return.cpp=sha256:ac6231d5bf1da5d8567931a315add51912854bdfd871abfcbe16a10d8b2c9a7a bug-slow.cpp=sha256:d4e42e8c5ee8eda8a70f6603aaf56208f7a268a55d092dbc2ba353679e135628 bug-stack.cpp=sha256:0469113cd998d5db60789706b651d5c6c0eff7c6cd7c45be5953606c8f8e2416 checker-cases.trace.cpp=sha256:9811aae53736ca0497db89b503d1ece4a46b0ee079bbf2a71906fccd1bdf00c0 checker-cases.trace.in=sha256:722cdd399249d70c5dac1ff2b103a0b271d8fb9816fa52af6ce6b88eda1d389a checker.brute.cpp=sha256:50e92aa0aca06b227c16839963e77f890d0ade10d76264a743a451de7f4314d9 checker.edge.txt=sha256:310ad2aa474611c2136627d2d304e1a34ec84eb2a74cfd37ba711f6a6311cb60 checker.gen.cpp=sha256:172ecad3bbcd1dc2c0c1a878780ad033c31d179c72c9c6355e93fa6fa21ed9f7 checker.teach.cpp=sha256:a82a834546d1f7ee3a3ac34dbaf88176cd301a76b3d80a0970e021f04d6b6c30 clear.cpp=sha256:32f93fdf09c7310999bbfc98d237e85a33c8660ae0d527b7cc1aa2c0801dcf03 formats-cases.trace.in=sha256:72b1eed39b54bafb78e6993c60248e83e5a0b5cb0a3885f6b7090ee47c093354 formats-count.trace.in=sha256:1e0647c93c7db84e59f5b268f28429054ba8383f8c743faaa315d11d468d9d7b formats-eof.trace.in=sha256:fb6d469df771f1bea2be5767a412a378ab348b583afab8d5fd3bd31917a6d5c6 formats-stop.trace.in=sha256:08f06f7887191d9b0d5382182809b4802c4e725f21fb8c9d4a3fd3b1c0452c61 formats.trace.cpp=sha256:1b4452bbbf558de0b722030fb9086b2d31445bb36cb6752d44371f1f2c9304a5 ioi.trace.cpp=sha256:2c487ed564f7487256d53ecabb2c922c0fb65ddef6dbd81b771bfc6bb8cd87d7 ioi.trace.in=sha256:722cdd399249d70c5dac1ff2b103a0b271d8fb9816fa52af6ce6b88eda1d389a judge-border-all.trace.in=sha256:b9bef9a9d3663e1b3498e56320d49bfd8aa70da6fd546743ad17027a433db728 judge-border-first.trace.in=sha256:05fdd7d9b7b438f1db4e99ea749eb2da64a6e9f1a46b1513376e4a727ed95d77 judge-good-first.trace.in=sha256:18b4dd6698c5acfee87c402e0df354907fd97cf8809786d92e3b70800394c9c8 judge-prompt-first.trace.in=sha256:9ad12d7933e7f50eb888b0f947d264573cd1be5bcad6362a7d9a6634fc86bf65 judge.trace.cpp=sha256:adbff87cd4bd06b8b16f1c5af93c1f8e6d5047c450e56211caa4adda81987843 localarray.cpp=sha256:c6105d9c00356491b26107e113def00120fbe6df648dd6bb9ce578258b3e87ef readspeed.cpp=sha256:1b3cfa19ea11d317c4301b87aeeaea309c4cbba968599da94d1e9a53a44e8007 returns.brute.cpp=sha256:371d9b0bf29b88fba35eff0e76e0a11562659b668398621118796b646b475ef5 returns.edge.txt=sha256:9a2e98581fe0d73a61fbe4ed367b45dd10c818fa9b7aff1ba91c1caa6bd680b4 returns.gen.cpp=sha256:efc4b63e872d15a904e83304f3bf1dc0693fec325fa2b8c72f6dacabae5433a0 returns.teach.cpp=sha256:64198e4fa36d1eb4623d4570c74873fe0f8ecb5a9f452f680209611ba115abe2 scoreboard-atcoder.trace.in=sha256:7a2e53da8f9ac00865510df9fd32fed0ba7f0dfeafab6cf718466036adeba3ea scoreboard-icpc.trace.in=sha256:50d9db3132bde2c8c66abebc782ed8ba4e5d22349e44491fc7ab339ffe93ea40 scoreboard.brute.cpp=sha256:3d21066f4f1c41375f6dfd2e11d51b36424926cc98396ca62af33a813a83be17 scoreboard.edge.txt=sha256:8c09922a75903436724f9b802751e245f105d25d1402be6834326ab4c427571a scoreboard.gen.cpp=sha256:966e9e8ab5b4928c180327a42c563e73fadd57df6cace27a1ba4966d11cb7dac scoreboard.teach.cpp=sha256:89215461eee474388aa6a4bd7d70b072fdb3c1f93bccc663787d60918e8da245 scoreboard.trace.cpp=sha256:977e809938c4024100411a358b2b8f96776e35fffbc0788a996c7604cf526943 share.teach.cpp=sha256:b6e76d8b5a9901ea8c153b7b2bae8cb2893ed79495d1dc78d2d402ea3a313d5f sizes-grids.trace.in=sha256:f2bf73a81fc809dac1c51a37240f5b45e1a234bb9d30556b91fd4704d06e2ee9 sizes-types.trace.in=sha256:1676cab650e6d36fcaa6acbc5745f400e5f5bcc7a0b6cc704a56b8605b078953 sizes.trace.cpp=sha256:114fbea370187df9202a29393b69ba5b1b84c8ecdd8c3f4d8a0b8be896d4143a speed.cpp=sha256:e17cdae0e5961bc11e7e24f342a4f19ff5ea5e4067aaaaac2c1c4e10b4d81aca speedadd.cpp=sha256:f39615451d60c4dc10a49460766418381d3aab620e917aba03d13ecbf08344e6 stack.cpp=sha256:b2e42b7fb1de3ce0ca162ec6400d069d456056a6741acf0e816d856b8212c62c statement-overflow.trace.in=sha256:752cb47eaa3053675714896ac151b5e41bf42be622401f0d1c1a1d866543c935 statement-sample.trace.in=sha256:aaf9ff488e0767da5ea1d56118e6f65a16c5633b0cefc1fa089bd3ab1810613d statement.trace.cpp=sha256:9c5be62dfd6cd132a53215401abcff50c9c4bf29fdfb262d6db0645bf292c7f2 tickets.brute.cpp=sha256:8cf2e26a957946244088a1d9d4995afd115faaaaee14ffa66003db965177bc7f tickets.edge.txt=sha256:ed52fcd833d6c372a362161a6d5261cd34f8908d1bbd26b83696a5f1e701c747 tickets.gen.cpp=sha256:20594a2456a35b6bcac68a1861a4d763d4ebb1b164723a9112429b937c124600 tickets.teach.cpp=sha256:9e151fc08ec4b53e3cb4666ee0a6117d95c9591bf3a45db289f9f161146b8873
+testedAt: 2026-12-21T01:17:07Z
+# suite tickets: 1000 random + 5 edge, targets tickets.teach.cpp vs tickets.brute.cpp
+# suite returns: 1000 random + 6 edge, targets returns.teach.cpp vs returns.brute.cpp
+# suite checker: 1500 random + 13 edge, targets checker.teach.cpp vs checker.brute.cpp
+# suite scoreboard: 1000 random + 6 edge, targets scoreboard.teach.cpp vs scoreboard.brute.cpp
+# compile+run share.teach.cpp: release and checking builds clean
+# build-only speed.cpp: compiles (buggy on purpose, not run)
+# build-only speedadd.cpp: compiles (buggy on purpose, not run)
+# build-only clear.cpp: compiles (buggy on purpose, not run)
+# build-only stack.cpp: compiles (buggy on purpose, not run)
+# build-only readspeed.cpp: compiles (buggy on purpose, not run)
+# build-only localarray.cpp: compiles (buggy on purpose, not run)
+# build-only bug-prompt.cpp: compiles (buggy on purpose, not run)
+# build-only bug-overflow.cpp: compiles (buggy on purpose, not run)
+# build-only bug-slow.cpp: compiles (buggy on purpose, not run)
+# build-only bug-index.cpp: compiles (buggy on purpose, not run)
+# build-only bug-divzero.cpp: compiles (buggy on purpose, not run)
+# build-only bug-return.cpp: compiles (buggy on purpose, not run)
+# build-only bug-stack.cpp: compiles (buggy on purpose, not run)
+# build-only bug-exception.cpp: compiles (buggy on purpose, not run)
+# build-only bug-memory.cpp: compiles (buggy on purpose, not run)
+# trace judge-good-first.trace.md regenerated from judge.trace.cpp
+# trace judge-prompt-first.trace.md regenerated from judge.trace.cpp
+# trace judge-border-first.trace.md regenerated from judge.trace.cpp
+# trace judge-border-all.trace.md regenerated from judge.trace.cpp
+# trace statement-sample.trace.md regenerated from statement.trace.cpp
+# trace statement-overflow.trace.md regenerated from statement.trace.cpp
+# trace formats-count.trace.md regenerated from formats.trace.cpp
+# trace formats-stop.trace.md regenerated from formats.trace.cpp
+# trace formats-eof.trace.md regenerated from formats.trace.cpp
+# trace formats-cases.trace.md regenerated from formats.trace.cpp
+# trace checker-cases.trace.md regenerated from checker-cases.trace.cpp
+# trace sizes-types.trace.md regenerated from sizes.trace.cpp
+# trace sizes-grids.trace.md regenerated from sizes.trace.cpp
+# trace scoreboard-icpc.trace.md regenerated from scoreboard.trace.cpp
+# trace scoreboard-atcoder.trace.md regenerated from scoreboard.trace.cpp
+# trace ioi.trace.md regenerated from ioi.trace.cpp

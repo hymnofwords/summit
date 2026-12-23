@@ -1,0 +1,111 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "set",
+   "targets": [
+    "set.main.cpp",
+    "setrot.main.cpp"
+   ],
+   "brute": "set.brute.cpp",
+   "gen": "set.gen.cpp",
+   "edge": "set.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "seq",
+   "targets": [
+    "seq.main.cpp"
+   ],
+   "brute": "seq.brute.cpp",
+   "gen": "seq.gen.cpp",
+   "edge": "seq.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bag",
+   "targets": [
+    "bag.main.cpp"
+   ],
+   "brute": "bag.brute.cpp",
+   "gen": "bag.gen.cpp",
+   "edge": "bag.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "edit",
+   "targets": [
+    "edit.main.cpp"
+   ],
+   "brute": "edit.brute.cpp",
+   "gen": "edit.gen.cpp",
+   "edge": "edit.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ivl",
+   "targets": [
+    "ivl.main.cpp"
+   ],
+   "brute": "ivl.brute.cpp",
+   "gen": "ivl.gen.cpp",
+   "edge": "ivl.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "full",
+   "targets": [
+    "full.main.cpp"
+   ],
+   "brute": "full.brute.cpp",
+   "gen": "full.gen.cpp",
+   "edge": "full.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "compileOnly": [
+  "snips.cpp"
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "t07.trace.cpp",
+   "out": "07.trace.md"
+  }
+ ],
+ "runs": [
+  {
+   "src": "height.cpp",
+   "build": "release",
+   "out": "height.run.md"
+  },
+  {
+   "src": "bench.cpp",
+   "build": "release",
+   "out": "bench.run.md"
+  }
+ ]
+}

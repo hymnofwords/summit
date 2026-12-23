@@ -1,0 +1,173 @@
+{
+  "seed": 20270108,
+  "suites": [
+    {
+      "name": "abovemean",
+      "targets": [
+        "abovemean.teach.cpp",
+        "abovemean.contest.cpp"
+      ],
+      "brute": "abovemean.brute.cpp",
+      "gen": "abovemean.gen.cpp",
+      "edge": "abovemean.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "clampsum",
+      "targets": [
+        "clampsum.teach.cpp",
+        "clampsum.contest.cpp"
+      ],
+      "brute": "clampsum.brute.cpp",
+      "gen": "clampsum.gen.cpp",
+      "edge": "clampsum.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "scoreboard",
+      "targets": [
+        "scoreboard.teach.cpp",
+        "scoreboard.contest.cpp"
+      ],
+      "brute": "scoreboard.brute.cpp",
+      "gen": "scoreboard.gen.cpp",
+      "edge": "scoreboard.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "nobump",
+      "targets": [
+        "nobump.teach.cpp",
+        "nobump.contest.cpp"
+      ],
+      "brute": "nobump.brute.cpp",
+      "gen": "nobump.gen.cpp",
+      "edge": "nobump.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "roots",
+      "targets": [
+        "roots.teach.cpp",
+        "roots.contest.cpp"
+      ],
+      "brute": "roots.brute.cpp",
+      "gen": "roots.gen.cpp",
+      "edge": "roots.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "weekday",
+      "targets": [
+        "weekday.teach.cpp",
+        "weekday.contest.cpp"
+      ],
+      "brute": "weekday.brute.cpp",
+      "gen": "weekday.gen.cpp",
+      "edge": "weekday.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "bylength",
+      "targets": [
+        "bylength.teach.cpp",
+        "bylength.contest.cpp"
+      ],
+      "brute": "bylength.brute.cpp",
+      "gen": "bylength.gen.cpp",
+      "edge": "bylength.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "fractions",
+      "targets": [
+        "fractions.teach.cpp",
+        "fractions.contest.cpp"
+      ],
+      "brute": "fractions.brute.cpp",
+      "gen": "fractions.gen.cpp",
+      "edge": "fractions.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "kth",
+      "targets": [
+        "kth.teach.cpp",
+        "kth.contest.cpp"
+      ],
+      "brute": "kth.brute.cpp",
+      "gen": "kth.gen.cpp",
+      "edge": "kth.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "gosper",
+      "targets": [
+        "gosper.teach.cpp",
+        "gosper.contest.cpp"
+      ],
+      "brute": "gosper.brute.cpp",
+      "gen": "gosper.gen.cpp",
+      "edge": "gosper.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "rf-copies.trace.cpp",
+      "out": "rf-copies.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "lambda-capture.trace.cpp",
+      "out": "lambda-capture.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "templates.trace.cpp",
+      "out": "templates.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "constexpr.trace.cpp",
+      "out": "constexpr.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "moves.trace.cpp",
+      "out": "moves.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "bits.trace.cpp",
+      "out": "bits.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "auto-traps.cpp",
+      "build": "release",
+      "out": "auto-traps.run.md"
+    },
+    {
+      "src": "rf-erase.cpp",
+      "build": "checking",
+      "out": "rf-erase.run.md"
+    },
+    {
+      "src": "i128-limits.cpp",
+      "build": "release",
+      "out": "i128-limits.run.md"
+    },
+    {
+      "src": "rng-seeds.cpp",
+      "build": "release",
+      "out": "rng-seeds.run.md"
+    }
+  ]
+}

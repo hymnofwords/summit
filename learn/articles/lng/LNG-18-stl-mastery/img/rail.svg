@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="The order rail: a comparator says which ticket the chef takes first">
+<title>The order rail: a comparator says which ticket the chef takes first</title>
+<desc>Five order tickets on a rail with priority and arrival time. The chef takes the highest priority first, and among equal priorities the earliest arrival: backup, email, alarm, print, tidy.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">comparator: higher priority first, then earlier arrival</text>
+<rect x="16" y="66" width="118" height="74" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="75" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">backup</text>
+<text x="75" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">priority 5</text>
+<text x="75" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">arrived 1</text>
+<text x="75" y="196" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">taken 1</text>
+<rect x="146" y="66" width="118" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="205" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">email</text>
+<text x="205" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">priority 5</text>
+<text x="205" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">arrived 2</text>
+<text x="205" y="196" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">taken 2</text>
+<rect x="276" y="66" width="118" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">alarm</text>
+<text x="335" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">priority 5</text>
+<text x="335" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">arrived 4</text>
+<text x="335" y="196" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">taken 3</text>
+<rect x="406" y="66" width="118" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="465" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">print</text>
+<text x="465" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">priority 2</text>
+<text x="465" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">arrived 0</text>
+<text x="465" y="196" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">taken 4</text>
+<rect x="536" y="66" width="118" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="595" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">tidy</text>
+<text x="595" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">priority 1</text>
+<text x="595" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">arrived 3</text>
+<text x="595" y="196" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">taken 5</text>
+<text x="340" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">three tickets share priority 5: the arrival time breaks the tie (1, 2, 4)</text>
+<text x="340" y="276" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">a comparator must be a strict &quot;less than&quot;: never &lt;= and never a random choice</text>
+</svg>

@@ -1,0 +1,65 @@
+{
+ "seed": 20272171,
+ "suites": [
+  {
+   "name": "stoer",
+   "targets": [
+    "stoer.teach.cpp",
+    "stoer.contest.cpp"
+   ],
+   "brute": "stoer.brute.cpp",
+   "gen": "stoer.gen.cpp",
+   "edge": "stoer.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "karger",
+   "targets": [
+    "karger.teach.cpp",
+    "karger.contest.cpp"
+   ],
+   "brute": "karger.brute.cpp",
+   "gen": "karger.gen.cpp",
+   "edge": "karger.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "count",
+   "targets": [
+    "count.teach.cpp",
+    "count.contest.cpp"
+   ],
+   "brute": "count.brute.cpp",
+   "gen": "count.gen.cpp",
+   "edge": "count.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "clusters",
+   "targets": [
+    "clusters.teach.cpp",
+    "clusters.contest.cpp"
+   ],
+   "brute": "clusters.brute.cpp",
+   "gen": "clusters.gen.cpp",
+   "edge": "clusters.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "phases.trace.cpp",
+   "out": "phases.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "allcuts.trace.cpp",
+   "out": "allcuts.trace.md",
+   "build": "release"
+  }
+ ]
+}

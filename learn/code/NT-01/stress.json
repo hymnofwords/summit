@@ -1,0 +1,18 @@
+{
+  "seed": 20261229,
+  "suites": [
+    {"name": "pairs", "targets": ["pairs.teach.cpp", "pairs.contest.cpp"], "brute": "pairs.brute.cpp", "gen": "pairs.gen.cpp", "edge": "pairs.edge.txt", "tests": 1000},
+    {"name": "floorq", "targets": ["floorq.teach.cpp", "floorq.contest.cpp"], "brute": "floorq.brute.cpp", "gen": "floorq.gen.cpp", "edge": "floorq.edge.txt", "tests": 1000},
+    {"name": "harshad", "targets": ["harshad.teach.cpp", "harshad.contest.cpp"], "brute": "harshad.brute.cpp", "gen": "harshad.gen.cpp", "edge": "harshad.edge.txt", "tests": 1000},
+    {"name": "tiles", "targets": ["tiles.teach.cpp", "tiles.contest.cpp"], "brute": "tiles.brute.cpp", "gen": "tiles.gen.cpp", "edge": "tiles.edge.txt", "tests": 1000}
+  ],
+  "compileOnly": ["snippets.cpp"],
+  "traces": [
+    {"src": "parity.cpp", "out": "parity.trace.md", "build": "release"},
+    {"src": "floors.cpp", "out": "floors.trace.md", "build": "release"},
+    {"src": "digits.cpp", "out": "digits.trace.md", "build": "release"},
+    {"src": "gcdlcm.cpp", "out": "gcdlcm.trace.md", "build": "release"},
+    {"src": "divisors.cpp", "out": "divisors.trace.md", "build": "release"},
+    {"src": "countdiv.cpp", "out": "countdiv.trace.md", "build": "release"}
+  ]
+}

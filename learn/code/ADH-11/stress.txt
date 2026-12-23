@@ -1,0 +1,20 @@
+result: PASS
+tests: 6000
+edgeCases: 26
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: lamps.brute.cpp=sha256:e6c2499a892e81e9c4a9637d7bb98ca4ed5e262aed03cd0c017cd9f784c43e7d lamps.edge.txt=sha256:3b6471e64d3c446bd9bc5326a2c726c781fa1e467501d8fdffaa0da79fa15273 lamps.gen.cpp=sha256:992dd34b5be801bb272f042cbe67db1769c4660bb8aad73ed425fec9a550ff1a lamps.main.cpp=sha256:34b42c87fa07f9305f51b2b7f3966a6d822e5d72b536bd2263653d0f31cc2d28 orient.brute.cpp=sha256:a76977150aced063fef476d88f58902b2ef76b1a3f0315b413502faff548091b orient.edge.txt=sha256:35ee71f40fe73f040b40fd008ea887de00f714220f04b68e2b8277ef8b02b7ee orient.gen.cpp=sha256:ce71403bdf92d7d2244ad04e799e8748dcd52fdafd2836d67da6b0c90690ec4c orient.main.cpp=sha256:09831f07a5e27e0024b12b7737ac720366c4bb0511aa25357aae006342bf67d4 path.brute.cpp=sha256:a4120c9ff281303d14c46216435e93241e9795cdae8cf6da5f0f10ad6de0780c path.edge.txt=sha256:341b66d34d15021f86f97e4b274dacb364461326d30f8e9c7f5ce565a6171187 path.gen.cpp=sha256:e3d4d4d50570104bf0cb0fdbb907d27c235b534a34c9470471ead6269c96db02 path.main.cpp=sha256:c556b1d991c6384f7e7c37df9c313e5678e53c46e8ac6fb8c462cffaa87eafc3 rounds.brute.cpp=sha256:98502b4150bd2b48885579db5fe7683067b94c2681c987a4b6e35b50a7ec3a9c rounds.edge.txt=sha256:6e9ba0e996ce03b07d4ee4bf97ec5383925347354ff4ae8633d3f79fcb9f5a20 rounds.gen.cpp=sha256:4671aaa5ac275081ce1654ca3b4bdbf39e26f831423bc6fcef7ea59e366b244a rounds.main.cpp=sha256:bc8e3c0960ceddf0b23c08bca532a164610f67cf1c0668fd0cb43ee7734d9f24 snips.cpp=sha256:3f31f843f30d14f4716326e9f8506c56c86d728f77faedd7e0ffe37cce123876 t01.trace.cpp=sha256:1015575f5ccfe3c8901f068d697a9d25d2795a63cb7d4dd698d15deb5f420100 t02.trace.cpp=sha256:e6b3c085c0298cb36befefff7547a5329044321c57a3118d35b92fe01ee8df64 t03.trace.cpp=sha256:b3bd1326aedf247c58ce1f2a73ab6d52d2d02ababcaccafcdf7fce860843f1d2 t04.trace.cpp=sha256:dcea51784d85ebd0441b2e51a313a780b1876f0bb8e20d08e7390ca4617919b1 t05.trace.cpp=sha256:731bfb01b55077483fa7aa9b994ff57e5406fe49a49167634086dc5b69b3c6c9 tree.brute.cpp=sha256:a1a808cf453bc3e0dd8a420df7439f396b5ae6e526a55e011f123082e21a08b1 tree.edge.txt=sha256:81abc0fc92981750b38c833e704c8c44c355ce2c60482d5bd98bc7b0e16c8b1b tree.gen.cpp=sha256:7231d727f04dba2043bc515d1a4cfb22a2feb2d262760c48a46e957ee94c0710 tree.main.cpp=sha256:a79d5834904cb00bb553e3d4b308cd5ba00f446189804cfe6a281d40f3644715
+testedAt: 2026-12-22T17:24:14Z
+# suite lamps: 1200 random + 5 edge, targets lamps.main.cpp vs lamps.brute.cpp
+# suite orient: 1200 random + 5 edge, targets orient.main.cpp vs orient.brute.cpp
+# suite rounds: 1200 random + 6 edge, targets rounds.main.cpp vs rounds.brute.cpp
+# suite path: 1200 random + 5 edge, targets path.main.cpp vs path.brute.cpp
+# suite tree: 1200 random + 5 edge, targets tree.main.cpp vs tree.brute.cpp
+# build-only snips.cpp: compiles (buggy on purpose, not run)
+# trace 01.trace.md regenerated from t01.trace.cpp
+# trace 02.trace.md regenerated from t02.trace.cpp
+# trace 03.trace.md regenerated from t03.trace.cpp
+# trace 04.trace.md regenerated from t04.trace.cpp
+# trace 05.trace.md regenerated from t05.trace.cpp

@@ -1,0 +1,108 @@
+{
+  "seed": 20270109,
+  "suites": [
+    {
+      "name": "kthstream",
+      "targets": [
+        "kthstream.teach.cpp",
+        "kthstream.contest.cpp"
+      ],
+      "brute": "kthstream.brute.cpp",
+      "gen": "kthstream.gen.cpp",
+      "edge": "kthstream.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "smallestm",
+      "targets": [
+        "smallestm.teach.cpp",
+        "smallestm.contest.cpp"
+      ],
+      "brute": "smallestm.brute.cpp",
+      "gen": "smallestm.gen.cpp",
+      "edge": "smallestm.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "treeheight",
+      "targets": [
+        "treeheight.teach.cpp",
+        "treeheight.contest.cpp"
+      ],
+      "brute": "treeheight.brute.cpp",
+      "gen": "treeheight.gen.cpp",
+      "edge": "treeheight.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rankselect",
+      "targets": [
+        "rankselect.teach.cpp",
+        "rankselect.contest.cpp"
+      ],
+      "brute": "rankselect.brute.cpp",
+      "gen": "rankselect.gen.cpp",
+      "edge": "rankselect.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "editor",
+      "targets": [
+        "editor.teach.cpp",
+        "editor.contest.cpp"
+      ],
+      "brute": "editor.brute.cpp",
+      "gen": "editor.gen.cpp",
+      "edge": "editor.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "heap-build.trace.cpp",
+      "out": "heap-build.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "heapsort.trace.cpp",
+      "out": "heapsort.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "bst-shapes.trace.cpp",
+      "out": "bst-shapes.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "rotation.trace.cpp",
+      "out": "rotation.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "linked-list.trace.cpp",
+      "out": "linked-list.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "heap-cost.cpp",
+      "build": "release",
+      "out": "heap-cost.run.md"
+    },
+    {
+      "src": "bst-height.cpp",
+      "build": "release",
+      "out": "bst-height.run.md"
+    },
+    {
+      "src": "list-invalid.cpp",
+      "build": "checking",
+      "out": "list-invalid.run.md"
+    }
+  ]
+}

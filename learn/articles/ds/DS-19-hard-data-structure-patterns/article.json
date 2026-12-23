@@ -1,0 +1,74 @@
+{
+  "id": "DS-19",
+  "title": "Hard data-structure patterns",
+  "aliases": [],
+  "summaryLine": "complex merges, lazy trees with two operations (affine maps), beats, persistence, treaps, Mo's with updates, offline D&C, link-cut trees, HLD with segment trees, mergeable heaps (leftist, skew, pairing), disjoint sparse table and sqrt tree",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09",
+    "DS-13",
+    "DS-14",
+    "DS-15",
+    "DS-18",
+    "TR-07"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    140
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "DS-19.01",
+    "DS-19.02",
+    "DS-19.03",
+    "DS-19.04",
+    "DS-19.05",
+    "DS-19.06"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "ch.17 Augmenting Data Structures (633–654)",
+      "pages": [
+        633,
+        654
+      ],
+      "role": "also",
+      "note": "Augmenting data structures; read for .01 and .02 (text only)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1080/F",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:487/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1109/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1422/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1316/F",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc256_h",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

@@ -1,0 +1,94 @@
+{
+  "id": "DS-17",
+  "title": "Advanced segment trees",
+  "aliases": [],
+  "summaryLine": "segment tree beats (chmin/chmax with sums), dynamic sparse trees, 2D segment trees and BIT of BITs, Li Chao on a segment tree, merging segment trees, persistent lazy propagation, kinetic segment tree (overview), updates that die out",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    125
+  ],
+  "modules": [
+    "G03",
+    "G07"
+  ],
+  "sectionOrder": [
+    "DS-17.01",
+    "DS-17.02",
+    "DS-17.03",
+    "DS-17.04",
+    "DS-17.05",
+    "DS-17.06",
+    "DS-17.07",
+    "DS-17.08"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.2.2, 15.2.4 (281–284)",
+      "pages": [
+        281,
+        284
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "281–284 (dynamic and 2D); rest is a book gap (§9.2)",
+      "pages": [
+        2,
+        2
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        9,
+        9
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:line_add_get_min",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:segment_add_get_min",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:438/D",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:range_chmin_chmax_add_range_sum",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:point_set_range_sort_range_composite",
+      "order": 5
+    },
+    {
+      "id": "Library Checker:persistent_range_affine_range_sum",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

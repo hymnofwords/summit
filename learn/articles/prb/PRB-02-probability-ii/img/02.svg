@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Credit for one element">
+<title>Credit for one element</title>
+<desc>Array 4 7 4 4 7. The 4 at index 2 is the first 4 in a subarray when the left end is 1 or 2 and the right end is 2, 3 or 4: six subarrays.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the 4 at index 2 is the first 4 when the left end is after index 0</text>
+<rect x="100" y="45" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="135" y="72.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="135" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">index 0</text>
+<rect x="190" y="45" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="72.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="225" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">index 1</text>
+<rect x="280" y="45" width="70" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="315" y="72.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="315" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">index 2</text>
+<rect x="370" y="45" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="405" y="72.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="405" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">index 3</text>
+<rect x="460" y="45" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="495" y="72.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="495" y="106" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">index 4</text>
+<line x1="190" y1="130" x2="340" y2="130" stroke="var(--dg-edge-hi)" stroke-width="4"/>
+<text x="265" y="152" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">left end: 1 or 2  (2 choices)</text>
+<line x1="280" y1="168" x2="520" y2="168" stroke="var(--dg-ok)" stroke-width="4"/>
+<text x="400" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">right end: 2, 3 or 4  (3 choices)</text>
+<text x="560" y="135" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2 x 3 = 6</text>
+</svg>

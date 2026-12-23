@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Fall back, do not restart">
+<title>Fall back, do not restart</title>
+<desc>A trie with a failure link from a longer state to its longest useful ending.</desc>
+<rect x="60" y="100" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start</text>
+<rect x="220" y="50" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="265" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="400" y="50" width="90" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="445" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ab</text>
+<rect x="220" y="160" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="265" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<line x1="150" y1="120" x2="220" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="214,114 220,120 214,126" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="310" y1="70" x2="400" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="394,64 400,70 394,76" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="445" y1="90" x2="445" y2="180" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="445" y1="180" x2="312" y2="180" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="318,174 312,180 318,186" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">failure link</text>
+</svg>

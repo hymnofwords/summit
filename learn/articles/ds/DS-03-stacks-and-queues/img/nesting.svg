@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="Boxes inside boxes: a lid must fit the box opened last">
+<title>Boxes inside boxes: a lid must fit the box opened last</title>
+<desc>The text ( [ { } ] ) drawn as three nested boxes. A column shows the stack of open boxes growing to three and shrinking to zero. A second text, ( [ ) ], shows a round lid arriving while the square box is on top, which is a mismatch.</desc>
+<text x="340" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">close the box you opened last</text>
+<rect x="30" y="60" width="300" height="200" rx="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="46" y="82" font-size="16" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">(</text>
+<rect x="60" y="92" width="240" height="140" rx="12" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="76" y="114" font-size="16" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">[</text>
+<rect x="90" y="124" width="180" height="80" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="106" y="146" font-size="16" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{</text>
+<text x="190" y="178" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">{ }</text>
+<text x="180" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the innermost open box closes first</text>
+<text x="500" y="60" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">open boxes (the stack)</text>
+<rect x="440" y="190" width="120" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="500" y="215.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">(</text>
+<rect x="440" y="144" width="120" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="500" y="169.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">[</text>
+<rect x="440" y="98" width="120" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="500" y="123.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{</text>
+<text x="500" y="246" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bottom</text>
+<text x="500" y="272" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">peak: 3 boxes open</text>
+<text x="500" y="296" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">( [ )  fails: ) meets [</text>
+<text x="500" y="318" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the top of the stack is the wrong box</text>
+</svg>

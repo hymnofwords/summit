@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Sorting a range between begin and end">
+<title>Sorting a range between begin and end</title>
+<desc>Seven values; sort(v.begin(), v.begin() + 4) orders only the first four, and the last three stay as they were.</desc>
+<text x="60" y="88" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-accent)">before</text>
+<rect x="80" y="60" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="112" y="86.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="152" y="60" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="184" y="86.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="224" y="60" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="256" y="86.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7</text>
+<rect x="296" y="60" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="328" y="86.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="368" y="60" width="64" height="42" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="400" y="86.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">8</text>
+<rect x="440" y="60" width="64" height="42" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="472" y="86.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="512" y="60" width="64" height="42" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="544" y="86.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">6</text>
+<text x="60" y="178" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-accent)">after</text>
+<rect x="80" y="150" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="112" y="176.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="152" y="150" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="184" y="176.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="224" y="150" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="256" y="176.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7</text>
+<rect x="296" y="150" width="64" height="42" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="328" y="176.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="368" y="150" width="64" height="42" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="400" y="176.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">8</text>
+<rect x="440" y="150" width="64" height="42" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="472" y="176.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="512" y="150" width="64" height="42" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="544" y="176.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">6</text>
+<text x="80" y="44" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">begin()</text>
+<text x="364" y="44" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">begin() + 4</text>
+<line x1="80" y1="50" x2="80" y2="58" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="364" y1="50" x2="364" y2="58" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="300" y1="106" x2="300" y2="142" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="294,136 300,142 306,136" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="214" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">The start is included, the end is not. Values outside the two marks are never touched.</text>
+</svg>

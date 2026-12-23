@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" role="img" aria-label="Where setprecision(3) starts counting">
+<title>Where setprecision(3) starts counting</title>
+<desc>For 1234.5678, setprecision(3) keeps the first three digits and prints 1.23e+03. With fixed it keeps three digits after the point and prints 1234.568.</desc>
+<text x="20" y="28" font-size="15" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">setprecision(3)</text>
+<rect x="20" y="42" width="35" height="46" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="37.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">1</text>
+<rect x="60" y="42" width="35" height="46" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="77.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">2</text>
+<rect x="100" y="42" width="35" height="46" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="117.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">3</text>
+<rect x="140" y="42" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="157.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4</text>
+<rect x="180" y="42" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="197.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">.</text>
+<rect x="220" y="42" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="237.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">5</text>
+<rect x="260" y="42" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="277.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">6</text>
+<rect x="300" y="42" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="317.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">7</text>
+<rect x="340" y="42" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="357.5" y="71.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">8</text>
+<line x1="388" y1="65" x2="420" y2="65" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="414,59 420,65 414,71" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="432" y="71" font-size="20" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">1.23e+03</text>
+<text x="20" y="112" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">Counts from the first digit that is not zero. Three digits in total.</text>
+<text x="20" y="162" font-size="15" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">fixed &lt;&lt; setprecision(3)</text>
+<rect x="20" y="176" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="37.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1</text>
+<rect x="60" y="176" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="77.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2</text>
+<rect x="100" y="176" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="117.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">3</text>
+<rect x="140" y="176" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="157.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4</text>
+<rect x="180" y="176" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="197.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">.</text>
+<rect x="220" y="176" width="35" height="46" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="237.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">5</text>
+<rect x="260" y="176" width="35" height="46" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="277.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">6</text>
+<rect x="300" y="176" width="35" height="46" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="317.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">7</text>
+<rect x="340" y="176" width="35" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="357.5" y="205.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">8</text>
+<line x1="388" y1="199" x2="420" y2="199" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="414,193 420,199 414,205" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="432" y="205" font-size="20" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">1234.568</text>
+<text x="20" y="246" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">Counts from the point. The last digit kept is rounded: 7 becomes 8.</text>
+</svg>

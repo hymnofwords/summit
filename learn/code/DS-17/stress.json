@@ -1,0 +1,166 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "chmin",
+   "targets": [
+    "chmin.main.cpp"
+   ],
+   "brute": "beats.brute.cpp",
+   "gen": "chmin.gen.cpp",
+   "edge": "chmin.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "beats",
+   "targets": [
+    "beats.main.cpp"
+   ],
+   "brute": "beats.brute.cpp",
+   "gen": "beats.gen.cpp",
+   "edge": "beats.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sparsesum",
+   "targets": [
+    "sparsesum.main.cpp"
+   ],
+   "brute": "sparsesum.brute.cpp",
+   "gen": "sparsesum.gen.cpp",
+   "edge": "sparsesum.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cover",
+   "targets": [
+    "cover.main.cpp"
+   ],
+   "brute": "cover.brute.cpp",
+   "gen": "cover.gen.cpp",
+   "edge": "cover.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bit2",
+   "targets": [
+    "bit2.main.cpp"
+   ],
+   "brute": "bit2.brute.cpp",
+   "gen": "bit2.gen.cpp",
+   "edge": "bit2.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "offline",
+   "targets": [
+    "offline.main.cpp"
+   ],
+   "brute": "offline.brute.cpp",
+   "gen": "offline.gen.cpp",
+   "edge": "offline.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rect",
+   "targets": [
+    "rect.main.cpp"
+   ],
+   "brute": "rect.brute.cpp",
+   "gen": "rect.gen.cpp",
+   "edge": "rect.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lichao",
+   "targets": [
+    "lichao.main.cpp"
+   ],
+   "brute": "lichao.brute.cpp",
+   "gen": "lichao.gen.cpp",
+   "edge": "lichao.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "merge",
+   "targets": [
+    "merge.main.cpp"
+   ],
+   "brute": "merge.brute.cpp",
+   "gen": "merge.gen.cpp",
+   "edge": "merge.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "padd",
+   "targets": [
+    "padd.main.cpp"
+   ],
+   "brute": "padd.brute.cpp",
+   "gen": "plazy.gen.cpp",
+   "edge": "plazy.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "passign",
+   "targets": [
+    "passign.main.cpp"
+   ],
+   "brute": "passign.brute.cpp",
+   "gen": "plazy.gen.cpp",
+   "edge": "plazy.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "kinetic",
+   "targets": [
+    "kinetic.main.cpp"
+   ],
+   "brute": "kinetic.brute.cpp",
+   "gen": "kinetic.gen.cpp",
+   "edge": "kinetic.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "fading",
+   "targets": [
+    "fading.main.cpp"
+   ],
+   "brute": "fading.brute.cpp",
+   "gen": "fading.gen.cpp",
+   "edge": "fading.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "t07.trace.cpp",
+   "out": "07.trace.md"
+  }
+ ]
+}

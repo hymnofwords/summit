@@ -1,0 +1,140 @@
+{
+ "seed": 20271616,
+ "suites": [
+  {
+   "name": "sam",
+   "targets": [
+    "sam.teach.cpp",
+    "sam.contest.cpp"
+   ],
+   "brute": "sam.brute.cpp",
+   "gen": "sam.gen.cpp",
+   "edge": "sam.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "occ",
+   "targets": [
+    "occ.teach.cpp",
+    "occ.contest.cpp"
+   ],
+   "brute": "occ.brute.cpp",
+   "gen": "occ.gen.cpp",
+   "edge": "occ.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lcs",
+   "targets": [
+    "lcs.teach.cpp",
+    "lcs.contest.cpp"
+   ],
+   "brute": "lcs.brute.cpp",
+   "gen": "lcs.gen.cpp",
+   "edge": "lcs.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "eertree",
+   "targets": [
+    "eertree.teach.cpp",
+    "eertree.contest.cpp"
+   ],
+   "brute": "eertree.brute.cpp",
+   "gen": "eertree.gen.cpp",
+   "edge": "eertree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "duval",
+   "targets": [
+    "duval.teach.cpp",
+    "duval.contest.cpp"
+   ],
+   "brute": "duval.brute.cpp",
+   "gen": "duval.gen.cpp",
+   "edge": "duval.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "rotation",
+   "targets": [
+    "rotation.teach.cpp",
+    "rotation.contest.cpp"
+   ],
+   "brute": "rotation.brute.cpp",
+   "gen": "rotation.gen.cpp",
+   "edge": "rotation.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "tree.teach.cpp",
+    "tree.contest.cpp"
+   ],
+   "brute": "tree.brute.cpp",
+   "gen": "tree.gen.cpp",
+   "edge": "tree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "match",
+   "targets": [
+    "match.teach.cpp",
+    "match.contest.cpp"
+   ],
+   "brute": "match.brute.cpp",
+   "gen": "match.gen.cpp",
+   "edge": "match.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "avoid",
+   "targets": [
+    "avoid.teach.cpp",
+    "avoid.contest.cpp"
+   ],
+   "brute": "avoid.brute.cpp",
+   "gen": "avoid.gen.cpp",
+   "edge": "avoid.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "sam.trace.cpp",
+   "out": "sam.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "eertree.trace.cpp",
+   "out": "eertree.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "duval.trace.cpp",
+   "out": "duval.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tree.trace.cpp",
+   "out": "tree.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "match.trace.cpp",
+   "out": "match.trace.md",
+   "build": "release"
+  }
+ ]
+}

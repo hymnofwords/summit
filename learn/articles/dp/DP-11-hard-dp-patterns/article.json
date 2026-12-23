@@ -1,0 +1,139 @@
+{
+  "id": "DP-11",
+  "title": "Hard DP patterns",
+  "aliases": [
+    "meet in the middle",
+    "Pareto front",
+    "convex hull trick",
+    "dp with quadratic transition",
+    "knapsack with huge weights",
+    "monotone deque of lines",
+    "divide and conquer optimisation",
+    "aliens trick",
+    "WQS binary search",
+    "Lagrangian relaxation",
+    "split into k blocks",
+    "monotone optimum",
+    "quadrangle inequality",
+    "slope trick",
+    "priority queue of breakpoints",
+    "make array non-decreasing",
+    "tree knapsack",
+    "merging DP on trees",
+    "small to large",
+    "inclusion-exclusion DP",
+    "count paths avoiding blocked cells",
+    "first bad point",
+    "insertion DP",
+    "permutation pattern counting",
+    "relative order",
+    "digit DP",
+    "tight flag",
+    "leading zeros",
+    "SMAWK",
+    "Monge matrix",
+    "totally monotone",
+    "row minima",
+    "plug DP",
+    "broken profile",
+    "connectivity profile",
+    "domino tiling count",
+    "Hamiltonian cycle on grid",
+    "minimal representation"
+  ],
+  "summaryLine": "DP with meet in the middle, CHT, divide-and-conquer optimisation, Aliens trick, slope trick, merging tree DP, counting DP with inclusion–exclusion, insertion DP, digit DP with extra state; Monge arrays and SMAW…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "dp",
+    "meet-in-the-middle"
+  ],
+  "ladderBlocks": [
+    139
+  ],
+  "modules": [
+    "G01"
+  ],
+  "sectionOrder": [
+    "DP-11.01",
+    "DP-11.02",
+    "DP-11.03",
+    "DP-11.04",
+    "DP-11.05",
+    "DP-11.06"
+  ],
+  "sources": [
+    {
+      "book": "LFC1",
+      "section": "and LFC2 tasks tagged DP",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Partial scan — tasks tagged during authoring"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:13/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:660/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:125/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1179/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:908/G",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1067/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1326/F2",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Convex hull trick",
+      "url": "https://cp-algorithms.com/geometry/convex_hull_trick.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Divide and conquer DP",
+      "url": "https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Knuth optimization",
+      "url": "https://cp-algorithms.com/dynamic_programming/knuth-optimization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - DP on broken profile",
+      "url": "https://cp-algorithms.com/dynamic_programming/profile-dynamics.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ALG-04",
+    "DP-10"
+  ]
+}

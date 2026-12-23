@@ -1,0 +1,11 @@
+result: PASS
+tests: 2000
+edgeCases: 10
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:3de2c36850b6472d506f41f8beba96ffa4e68edea1450c778fb361d9a86b43c0 edge.txt=sha256:41e3a5a864d2aae11c524c6d8d7efb9868cf3fcd6a9a8e1233eefc381b066e4c gen.cpp=sha256:bb7a4be3c8dcd778a47b3c68f9a2df44bac0c6760f7f1dff2fb03966756942fc main.cpp=sha256:5f4cae4b96c7bbb22cd694947ac4ae835900b379b4ec8d484cf6afbdb1e47572 territory.brute.cpp=sha256:4e91cd8bbc42caab67d9b28ef33f2aa17e0c8cecac8bf7458401b2ee425218b9 territory.edge.txt=sha256:bf43fdb0e7d4fb987b92232b2915396d6d630ae96ed1b544b2fef804dbf562f0 territory.gen.cpp=sha256:a128538eb9e4e7a107d4b34abe1ff7f5bae4ad54c3020351bb3247c3ffb02c1c territory.main.cpp=sha256:644dda6d437f961602a11302166000fd42cb2cffaa3b351a2789ca1cd412af8e
+testedAt: 2026-12-23T03:52:00Z
+# suite monotonic: 1000 random + 5 edge, targets main.cpp vs brute.cpp
+# suite territory: 1000 random + 5 edge, targets territory.main.cpp vs territory.brute.cpp

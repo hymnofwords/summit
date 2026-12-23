@@ -1,0 +1,303 @@
+{
+  "id": "GR-01",
+  "title": "Graph basics and representation",
+  "aliases": [
+    "graph representation",
+    "adjacency list",
+    "adjacency matrix",
+    "edge list",
+    "implicit graph",
+    "graph input",
+    "graph terminology",
+    "degree of a node",
+    "handshake lemma",
+    "compressed sparse row",
+    "CSR",
+    "vector of vectors graph",
+    "reading a graph",
+    "nodes and edges",
+    "bitset adjacency"
+  ],
+  "summaryLine": "vocabulary (directed, weighted, degree, path, cycle, connected, bipartite), adjacency lists, adjacency matrices, edge lists, implicit graphs, reading input",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "graphs"
+  ],
+  "ladderBlocks": [
+    46
+  ],
+  "modules": [
+    "C07"
+  ],
+  "sectionOrder": [
+    "GR-01.01",
+    "GR-01.02",
+    "GR-01.03",
+    "GR-01.04",
+    "GR-01.05",
+    "GR-01.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.11–12 Basics of graphs, Graph traversal (119–131)",
+      "pages": [
+        119,
+        131
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "7.1–7.2 (98–106)",
+      "pages": [
+        98,
+        106
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.5–6 (205–249)",
+      "pages": [
+        205,
+        249
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.2 (225–232)",
+      "pages": [
+        225,
+        232
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(215–223)",
+      "pages": [
+        215,
+        223
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "119–125",
+      "pages": [
+        119,
+        125
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "98–102",
+      "pages": [
+        98,
+        102
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "123–125",
+      "pages": [
+        123,
+        125
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "124–128",
+      "pages": [
+        124,
+        128
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "205–216",
+      "pages": [
+        205,
+        216
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "718–723, 1497–1513",
+      "pages": [
+        718,
+        723
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        1497,
+        1513
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "99–104",
+      "pages": [
+        99,
+        104
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "211–224",
+      "pages": [
+        211,
+        224
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "429–457, 509–543",
+      "pages": [
+        429,
+        457
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "MCS continuation",
+      "pages": [
+        509,
+        543
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "121–131",
+      "pages": [
+        121,
+        131
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:939/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:500/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1020/B",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:292/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:129/B",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:94/B",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1065/B",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1711/B",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1548/A",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1829/F",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Graph (discrete mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Adjacency list",
+      "url": "https://en.wikipedia.org/wiki/Adjacency_list",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Adjacency matrix",
+      "url": "https://en.wikipedia.org/wiki/Adjacency_matrix",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Handshaking lemma",
+      "url": "https://en.wikipedia.org/wiki/Handshaking_lemma",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Glossary of graph theory",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_graph_theory",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Counting sort",
+      "url": "https://en.wikipedia.org/wiki/Counting_sort",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "GR-02",
+    "GR-04",
+    "GR-05",
+    "TR-01",
+    "DS-06",
+    "BITS-02",
+    "SRC-07",
+    "ADH-01"
+  ]
+}

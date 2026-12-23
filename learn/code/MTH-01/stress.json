@@ -1,0 +1,142 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "primes",
+      "targets": [
+        "primes.teach.cpp",
+        "primes.contest.cpp"
+      ],
+      "brute": "primes.brute.cpp",
+      "gen": "primes.gen.cpp",
+      "edge": "primes.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "divisors",
+      "targets": [
+        "divisors.teach.cpp",
+        "divisors.contest.cpp"
+      ],
+      "brute": "divisors.brute.cpp",
+      "gen": "divisors.gen.cpp",
+      "edge": "divisors.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "gcdlcm",
+      "targets": [
+        "gcdlcm.teach.cpp",
+        "gcdlcm.contest.cpp"
+      ],
+      "brute": "gcdlcm.brute.cpp",
+      "gen": "gcdlcm.gen.cpp",
+      "edge": "gcdlcm.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lcmcap",
+      "targets": [
+        "lcmcap.teach.cpp",
+        "lcmcap.contest.cpp"
+      ],
+      "brute": "lcmcap.brute.cpp",
+      "gen": "lcmcap.gen.cpp",
+      "edge": "lcmcap.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "negmod",
+      "targets": [
+        "negmod.teach.cpp",
+        "negmod.contest.cpp"
+      ],
+      "brute": "negmod.brute.cpp",
+      "gen": "negmod.gen.cpp",
+      "edge": "negmod.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "parity",
+      "targets": [
+        "parity.teach.cpp",
+        "parity.contest.cpp"
+      ],
+      "brute": "parity.brute.cpp",
+      "gen": "parity.gen.cpp",
+      "edge": "parity.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sums",
+      "targets": [
+        "sums.teach.cpp",
+        "sums.contest.cpp"
+      ],
+      "brute": "sums.brute.cpp",
+      "gen": "sums.gen.cpp",
+      "edge": "sums.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [
+    "prime-int-bug.cpp"
+  ],
+  "diagnostics": [],
+  "runs": [
+    {
+      "src": "parity-bug.cpp",
+      "out": "parity-bug.run.md",
+      "input": "parity-bug.in"
+    },
+    {
+      "src": "parity-fixed.cpp",
+      "out": "parity-fixed.run.md",
+      "input": "parity-bug.in"
+    },
+    {
+      "src": "modneg-demo.cpp",
+      "out": "modneg-demo.run.md"
+    },
+    {
+      "src": "lcm-naive.cpp",
+      "out": "lcm-naive.run.md",
+      "input": "lcm-naive.in",
+      "build": "plain"
+    },
+    {
+      "src": "lcm-int.cpp",
+      "out": "lcm-int.run.md",
+      "build": "plain"
+    },
+    {
+      "src": "sqrt-trap.cpp",
+      "out": "sqrt-trap.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "prime.trace.cpp",
+      "out": "prime.trace.md"
+    },
+    {
+      "src": "divisors.trace.cpp",
+      "out": "divisors.trace.md"
+    },
+    {
+      "src": "euclid.trace.cpp",
+      "out": "euclid.trace.md"
+    },
+    {
+      "src": "negmod.trace.cpp",
+      "out": "negmod.trace.md"
+    },
+    {
+      "src": "gauss.trace.cpp",
+      "out": "gauss.trace.md"
+    }
+  ]
+}

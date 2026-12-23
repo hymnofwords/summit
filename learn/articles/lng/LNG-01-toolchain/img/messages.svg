@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 258" role="img" aria-label="What each kind of message means for your executable">
+<title>What each kind of message means for your executable</title>
+<desc>An error gives no executable. A warning gives an executable you should not trust yet. No message gives an executable to test.</desc>
+<rect x="16" y="104" width="130" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="81" y="127" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">solve.cpp</text>
+<text x="81" y="146" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">compile it</text>
+<line x1="146" y1="129" x2="176" y2="129" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="176" y1="42" x2="176" y2="216" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="176" y1="42" x2="206" y2="42" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="200,36 206,42 200,48" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="210" y="18" width="120" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="47.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">error</text>
+<line x1="334" y1="42" x2="366" y2="42" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="360,36 366,42 360,48" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="378" y="37" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">No executable is made.</text>
+<text x="378" y="57" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">Fix the first one, compile again.</text>
+<line x1="176" y1="129" x2="206" y2="129" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="200,123 206,129 200,135" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="210" y="105" width="120" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="134.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">warning</text>
+<line x1="334" y1="129" x2="366" y2="129" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="360,123 366,129 360,135" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="378" y="124" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">An executable is made.</text>
+<text x="378" y="144" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">Read the line before you run it.</text>
+<line x1="176" y1="216" x2="206" y2="216" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="200,210 206,216 200,222" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="210" y="192" width="120" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="221.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">no message</text>
+<line x1="334" y1="216" x2="366" y2="216" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="360,210 366,216 360,222" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="378" y="211" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">An executable is made.</text>
+<text x="378" y="231" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">Now test it. Silence is not proof.</text>
+</svg>

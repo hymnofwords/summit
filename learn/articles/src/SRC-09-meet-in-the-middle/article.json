@@ -1,0 +1,104 @@
+{
+  "id": "SRC-09",
+  "title": "Meet in the middle",
+  "aliases": [],
+  "summaryLine": "splitting the input into halves and combining by sorting or hashing, counting subset sums, 4-sum style problems",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "meet-in-the-middle"
+  ],
+  "ladderBlocks": [
+    94
+  ],
+  "modules": [
+    "E02"
+  ],
+  "sectionOrder": [
+    "SRC-09.01",
+    "SRC-09.02",
+    "SRC-09.03"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Meet in the middle\" (64–65)",
+      "pages": [
+        64,
+        65
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "8.2.3 (143–146)",
+      "pages": [
+        143,
+        146
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "15.6.1 (299)",
+      "pages": [
+        299,
+        299
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(150–151)",
+      "pages": [
+        150,
+        151
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "299–301",
+      "pages": [
+        299,
+        301
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc184_f",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc271_f",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc326_f",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc300_g",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1423/L",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

@@ -1,0 +1,16 @@
+result: PASS
+tests: 4000
+edgeCases: 20
+seed: 20271313
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: accept.trace.cpp=sha256:ba471d682b0dbd6e48c0e445d10639d8493e89b718a6ee05acf750baf6bcb550 anneal.brute.cpp=sha256:674b630e6758dd26ae2021298f72604848dc148cc63067022f76addcdf549c0a anneal.contest.cpp=sha256:63c2fd5536e1a7b9b411494ac70e58eb23f2bd5b423583a2b0d4c3979f2a6dfe anneal.edge.txt=sha256:60e8da64fe4cf8ddcb7c1b79b7a3cb8f686e11665e752e381b1ee4dd50ec366b anneal.gen.cpp=sha256:3fc043e60299d8b3d7d78805b3739d79329e330b49609057adc1eca3c5383785 anneal.teach.cpp=sha256:1b77571ccb3e3c2d80988e66d596f989550ea2e10a3997e88aba8b7e52a7f4b5 climb.brute.cpp=sha256:2e93c0ced52e084e47c795bddb971c2e09b563ffff38830864a96133e4411ac4 climb.contest.cpp=sha256:87e98408e7efd54df6e85f69525fb6131d48d922c84dc0a6e28a719d0cf11854 climb.edge.txt=sha256:ae7cc83bce3d6284c5b5fa713aa7349dab8b9353e575208a239f012329b963a5 climb.gen.cpp=sha256:0d1d5e5482419be79a31488b3d784472f5db5325dd71d8ea47ee14231681a70a climb.teach.cpp=sha256:f4b7a8f15bd3cfc5fb6ce2f579859d802e8086d6c6eba770db936fd90afb6061 flip.brute.cpp=sha256:10f9b51c1e01e8f8582ddd9d87bfaeb8f461dc63dbe6ecccb7ce4d42b66f0819 flip.contest.cpp=sha256:6dc743bedecb0f4f2a665bda346092d34d0c974bea0bfd160b7df285aba3b29a flip.edge.txt=sha256:4d20d4f2a1c0ae62d4cce35fd1fab1950a8f6f00e9ef6490b58b81ad9b893135 flip.gen.cpp=sha256:037d0333992bc5599e0769b1086947ac069b767b6251c26c8cd8a2b44a9e7592 flip.teach.cpp=sha256:4ddbbddb5bc83c1bdd6b52a1d6391276cf308d9a32c79c6ce80582b5df415a67 flip.trace.cpp=sha256:30c654f4247a9dccceffd80a94c98c561fea0fa04aec013158970c30f37fc097 twoopt.brute.cpp=sha256:4ef3e48685d8fe742280e26d5c0f115d8c254df9e8a07eb20f5ef9755921a1d5 twoopt.contest.cpp=sha256:709472ec70dbf378439fe0210a787ebe54f717fe7fff4c27fbc096697f65e962 twoopt.edge.txt=sha256:231f5ef45077ea9bcd5db614ea9033349211c7289f410db257d921beebc3f1b5 twoopt.gen.cpp=sha256:06a54fa48d10dedb3aa9dc1e97b1cc96062c88f3fb357b065846679a6adb81c6 twoopt.teach.cpp=sha256:fddf994a49d63ffa020c184a87815854c6bebd3e3f3a1f79f34f42c51210d504 twoopt.trace.cpp=sha256:c6fbaead2ff73d52ddbc917c5fd40818875c2529b6251abcfa02def8e602921f
+testedAt: 2026-12-22T18:36:09Z
+# suite twoopt: 1000 random + 5 edge, targets twoopt.teach.cpp, twoopt.contest.cpp vs twoopt.brute.cpp
+# suite flip: 1000 random + 5 edge, targets flip.teach.cpp, flip.contest.cpp vs flip.brute.cpp
+# suite climb: 1000 random + 5 edge, targets climb.teach.cpp, climb.contest.cpp vs climb.brute.cpp
+# suite anneal: 1000 random + 5 edge, targets anneal.teach.cpp, anneal.contest.cpp vs anneal.brute.cpp
+# trace twoopt.trace.md regenerated from twoopt.trace.cpp
+# trace flip.trace.md regenerated from flip.trace.cpp
+# trace accept.trace.md regenerated from accept.trace.cpp

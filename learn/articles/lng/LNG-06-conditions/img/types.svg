@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Both sides become one type before the choice">
+<title>Both sides become one type before the choice</title>
+<desc>yes ? 7 : 0.5 turns 7 into the double 7.0, so dividing by 2 gives 3.5. yes ? -1 : v.size() turns -1 into an unsigned number, 18446744073709551615.</desc>
+<rect x="20" y="30" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="65" y="53" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7</text>
+<text x="65" y="71" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">int</text>
+<rect x="120" y="30" width="110" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="175" y="53" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0.5</text>
+<text x="175" y="71" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">double</text>
+<line x1="236" y1="55" x2="276" y2="55" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="270,49 276,55 270,61" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="282" y="30" width="140" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="352" y="53" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7.0  or  0.5</text>
+<text x="352" y="71" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one type</text>
+<line x1="428" y1="55" x2="452" y2="55" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="446,49 452,55 446,61" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="458" y="30" width="162" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="539" y="53" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7.0 / 2 = 3.5</text>
+<text x="539" y="71" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">chosen: yes</text>
+<rect x="20" y="140" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="65" y="163" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">-1</text>
+<text x="65" y="181" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">int</text>
+<rect x="120" y="140" width="110" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="175" y="163" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">v.size()</text>
+<text x="175" y="181" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size_t</text>
+<line x1="236" y1="165" x2="276" y2="165" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="270,159 276,165 270,171" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="282" y="140" width="140" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="352" y="163" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">unsigned</text>
+<text x="352" y="181" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one type</text>
+<line x1="428" y1="165" x2="452" y2="165" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="446,159 452,165 446,171" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="458" y="140" width="162" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="539" y="163" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">18446744073709551615</text>
+<text x="539" y="181" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">chosen: yes</text>
+<text x="320" y="236" font-size="13.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">The conversion happens first; the condition only picks one of the converted values.</text>
+</svg>

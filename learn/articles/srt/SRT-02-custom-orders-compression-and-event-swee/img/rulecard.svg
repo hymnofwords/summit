@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" role="img" aria-label="A judge&#x27;s rule card orders the pies">
+<title>A judge&#x27;s rule card orders the pies</title>
+<desc>Four pies with taste, crust and entry number. The rule card says: higher taste first, then higher crust, then lower entry number. The sorted row has entry 7 first, then 3, 9 and 4. Pies 3 and 9 tie on taste and crust, so the entry number decides.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">rule card: 1. taste (high first)   2. crust (high first)   3. entry number (low first)</text>
+<text x="20" y="62" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">as they arrive</text>
+<rect x="170" y="44" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="70" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#4</text>
+<text x="225" y="88" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 8  crust 6</text>
+<rect x="295" y="44" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="70" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#9</text>
+<text x="350" y="88" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 9  crust 7</text>
+<rect x="420" y="44" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="475" y="70" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#7</text>
+<text x="475" y="88" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 9  crust 9</text>
+<rect x="545" y="44" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="600" y="70" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#3</text>
+<text x="600" y="88" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 9  crust 7</text>
+<line x1="350" y1="108" x2="350" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="344,144 350,150 356,144" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430" y="134" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">sort with the rule card</text>
+<text x="20" y="188" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">judged order</text>
+<rect x="170" y="170" width="110" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="225" y="196" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#7</text>
+<text x="225" y="214" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 9  crust 9</text>
+<text x="225" y="246" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="295" y="170" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="196" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#3</text>
+<text x="350" y="214" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 9  crust 7</text>
+<text x="350" y="246" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="420" y="170" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="475" y="196" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#9</text>
+<text x="475" y="214" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 9  crust 7</text>
+<text x="475" y="246" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<rect x="545" y="170" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="600" y="196" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">#4</text>
+<text x="600" y="214" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">taste 8  crust 6</text>
+<text x="600" y="246" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<text x="350" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the card never says a pie beats itself, and it always names exactly one winner between two different pies</text>
+<text x="350" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">a loose rule such as &quot;taste at least as high&quot; lets two equal pies each beat the other</text>
+</svg>

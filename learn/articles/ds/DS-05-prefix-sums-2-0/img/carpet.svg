@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" role="img" aria-label="A carpet cut into four pieces">
+<title>A carpet cut into four pieces</title>
+<desc>A grid of three rows and four columns with the numbers three, one, four, one, five, nine, two, six, five, three, five and eight. The rectangle in rows one and two and columns one to three is highlighted. Four lines on the right explain: the big corner sums to fifty-two, the strip above to nine, the strip at the left to thirteen, and the corner cut twice to three. Fifty-two minus nine minus thirteen plus three is thirty-three.</desc>
+<text x="210" y="30" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the whole carpet from the corner to the far corner of the target</text>
+<rect x="60" y="70" width="70" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="100.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="136" y="70" width="70" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="171" y="100.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="212" y="70" width="70" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="247" y="100.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="288" y="70" width="70" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="323" y="100.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="60" y="124" width="70" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="154.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="136" y="124" width="70" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="171" y="154.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">9</text>
+<rect x="212" y="124" width="70" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="247" y="154.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="288" y="124" width="70" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="323" y="154.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<rect x="60" y="178" width="70" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="208.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="136" y="178" width="70" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="171" y="208.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<rect x="212" y="178" width="70" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="247" y="208.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<rect x="288" y="178" width="70" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="323" y="208.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8</text>
+<text x="212" y="254" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">highlighted: the rectangle we want (rows 1..2, columns 1..3)</text>
+<text x="212" y="276" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">row 0 above it and column 0 at its left are the two strips</text>
+<text x="410" y="84" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">A  big corner, to the bottom-right</text>
+<text x="680" y="84" font-size="20" font-weight="600" text-anchor="end" fill="var(--dg-text)">52</text>
+<text x="410" y="130" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">B  strip above the target</text>
+<text x="680" y="130" font-size="20" font-weight="600" text-anchor="end" fill="var(--dg-bad)">9</text>
+<text x="410" y="176" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">C  strip at the left of the target</text>
+<text x="680" y="176" font-size="20" font-weight="600" text-anchor="end" fill="var(--dg-bad)">13</text>
+<text x="410" y="222" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-edge)">D  corner inside both B and C</text>
+<text x="680" y="222" font-size="20" font-weight="600" text-anchor="end" fill="var(--dg-edge)">3</text>
+<text x="410" y="268" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">target = A - B - C + D</text>
+<text x="680" y="268" font-size="20" font-weight="600" text-anchor="end" fill="var(--dg-ok)">33</text>
+</svg>

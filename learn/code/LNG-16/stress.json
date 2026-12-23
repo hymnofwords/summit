@@ -1,0 +1,177 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "digits",
+      "targets": [
+        "digits.teach.cpp",
+        "digits.contest.cpp"
+      ],
+      "brute": "digits.brute.cpp",
+      "gen": "digits.gen.cpp",
+      "edge": "digits.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "power",
+      "targets": [
+        "power.teach.cpp",
+        "power.contest.cpp"
+      ],
+      "brute": "power.brute.cpp",
+      "gen": "power.gen.cpp",
+      "edge": "power.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ways",
+      "targets": [
+        "ways.teach.cpp",
+        "ways.contest.cpp"
+      ],
+      "brute": "ways.brute.cpp",
+      "gen": "ways.gen.cpp",
+      "edge": "ways.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "subsets",
+      "targets": [
+        "subsets.teach.cpp",
+        "subsets.contest.cpp"
+      ],
+      "brute": "subsets.brute.cpp",
+      "gen": "subsets.gen.cpp",
+      "edge": "subsets.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "strings",
+      "targets": [
+        "strings.teach.cpp",
+        "strings.contest.cpp"
+      ],
+      "brute": "strings.brute.cpp",
+      "gen": "strings.gen.cpp",
+      "edge": "strings.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "gcd",
+      "targets": [
+        "gcd.teach.cpp",
+        "gcd.contest.cpp"
+      ],
+      "brute": "gcd.brute.cpp",
+      "gen": "gcd.gen.cpp",
+      "edge": "gcd.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "depths",
+      "targets": [
+        "depths.teach.cpp",
+        "depths.contest.cpp"
+      ],
+      "brute": "depths.brute.cpp",
+      "gen": "depths.gen.cpp",
+      "edge": "depths.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "diagnostics": [
+    {
+      "src": "no-base.cpp",
+      "flags": [
+        "-O2",
+        "-Wall",
+        "-Wextra"
+      ],
+      "expect": "ok",
+      "out": "no-base.diag.md"
+    }
+  ],
+  "runs": [
+    {
+      "src": "depth.cpp",
+      "out": "depth-small.run.md",
+      "input": "depth-small.in",
+      "build": "release"
+    },
+    {
+      "src": "depth.cpp",
+      "out": "depth-big.run.md",
+      "input": "depth-big.in",
+      "build": "release"
+    },
+    {
+      "src": "plain-sum.cpp",
+      "out": "plain-sum-release.run.md",
+      "input": "plain-sum.in",
+      "build": "release"
+    },
+    {
+      "src": "plain-sum.cpp",
+      "out": "plain-sum-plain.run.md",
+      "input": "plain-sum.in",
+      "build": "plain"
+    },
+    {
+      "src": "order.cpp",
+      "out": "order.run.md"
+    },
+    {
+      "src": "fact-limit.cpp",
+      "out": "fact-limit.run.md"
+    },
+    {
+      "src": "frame.cpp",
+      "out": "frame.run.md"
+    },
+    {
+      "src": "deep-tree-loop.cpp",
+      "out": "deep-tree-loop.run.md"
+    },
+    {
+      "src": "deep-tree-rec.cpp",
+      "out": "deep-tree-rec.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "stack.trace.cpp",
+      "out": "stack.trace.md"
+    },
+    {
+      "src": "hanoi.trace.cpp",
+      "out": "hanoi.trace.md"
+    },
+    {
+      "src": "subsets.trace.cpp",
+      "out": "subsets.trace.md"
+    },
+    {
+      "src": "prefixes.trace.cpp",
+      "out": "prefixes.trace.md"
+    },
+    {
+      "src": "calls.cpp",
+      "out": "calls.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "power-calls.cpp",
+      "out": "power-calls.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "string-counts.cpp",
+      "out": "string-counts.trace.md",
+      "build": "release"
+    }
+  ]
+}

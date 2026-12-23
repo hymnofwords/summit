@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="push_back builds on a plate, emplace_back builds in the box">
+<title>push_back builds on a plate, emplace_back builds in the box</title>
+<desc>Two rows of steps. For push_back: build a temporary object, then move it into the container, then destroy the temporary. For emplace_back: pass the ingredients and the object is built directly inside the container.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">push_back packs from the plate; emplace_back cooks in the lunchbox</text>
+<rect x="20" y="62" width="190" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">build a</text>
+<text x="115" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">temporary</text>
+<line x1="210" y1="90" x2="235" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="229,84 235,90 229,96" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="235" y="62" width="190" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">move it</text>
+<text x="330" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">into the box</text>
+<line x1="425" y1="90" x2="450" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="444,84 450,90 444,96" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="62" width="190" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="545" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">throw away</text>
+<text x="545" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the temporary</text>
+<text x="340" y="148" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">v.push_back(Segment(1, 2))</text>
+<rect x="20" y="186" width="410" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="225" y="212" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">build the object inside the box</text>
+<text x="225" y="231" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">from the arguments (1, 2)</text>
+<text x="340" y="272" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">v.emplace_back(1, 2)</text>
+<text x="560" y="216" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">one step fewer</text>
+</svg>

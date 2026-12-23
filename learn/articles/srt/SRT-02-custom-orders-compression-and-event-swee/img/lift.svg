@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-label="One lift in a workshop: short jobs first means less waiting in total">
+<title>One lift in a workshop: short jobs first means less waiting in total</title>
+<desc>Three jobs of one, two and five hours. Order one: five, two, one. Their finishing times are five, seven and eight. Order two: one, two, five. Their finishing times are one, three and eight. The second order has a smaller sum of finishing times, twelve against twenty.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">one lift, three cars: 5 h, 2 h and 1 h. The sum of the finishing times is what the customers wait</text>
+<text x="20" y="72" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">long first</text>
+<rect x="80" y="50" width="296" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="228" y="68" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5 h</text>
+<text x="228" y="85" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">car C</text>
+<line x1="378" y1="94" x2="378" y2="104" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="378" y="118" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">done 5</text>
+<rect x="380" y="50" width="116" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="438" y="68" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 h</text>
+<text x="438" y="85" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">car B</text>
+<line x1="498" y1="94" x2="498" y2="104" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="498" y="118" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">done 7</text>
+<rect x="500" y="50" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="528" y="68" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1 h</text>
+<text x="528" y="85" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">car A</text>
+<line x1="558" y1="94" x2="558" y2="104" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="558" y="118" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">done 8</text>
+<text x="580" y="74" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">sum 5+7+8 = 20</text>
+<text x="20" y="190" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">short first</text>
+<rect x="80" y="168" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="108" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1 h</text>
+<text x="108" y="203" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">car A</text>
+<line x1="138" y1="212" x2="138" y2="222" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="138" y="236" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">done 1</text>
+<rect x="140" y="168" width="116" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="198" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 h</text>
+<text x="198" y="203" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">car B</text>
+<line x1="258" y1="212" x2="258" y2="222" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="258" y="236" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">done 3</text>
+<rect x="260" y="168" width="296" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="408" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5 h</text>
+<text x="408" y="203" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">car C</text>
+<line x1="558" y1="212" x2="558" y2="222" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="558" y="236" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">done 8</text>
+<text x="580" y="192" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">sum 1+3+8 = 12</text>
+<text x="350" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">swap two neighbours where the longer job is first: the longer one finishes later by b, the shorter one earlier by a, and a &gt; b</text>
+</svg>

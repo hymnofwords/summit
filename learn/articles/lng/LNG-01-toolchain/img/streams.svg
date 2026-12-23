@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Where input comes from and where output goes">
+<title>Where input comes from and where output goes</title>
+<desc>sample1.in flows into the program with the less-than sign. Standard output goes to got.txt, standard error to debug.txt. diff compares got.txt with sample1.out.</desc>
+<rect x="16" y="64" width="128" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="92.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sample1.in</text>
+<line x1="148" y1="87" x2="208" y2="87" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="202,81 208,87 202,93" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178" y="78" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">&lt;</text>
+<rect x="214" y="56" width="140" height="62" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="284" y="85" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">./minutes</text>
+<text x="284" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">your program</text>
+<line x1="358" y1="76" x2="434" y2="76" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="428,70 434,76 428,82" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="396" y="66" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">&gt;</text>
+<rect x="440" y="53" width="128" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="504" y="81.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">got.txt</text>
+<line x1="284" y1="120" x2="284" y2="156" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="284" y1="156" x2="434" y2="156" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="428,150 434,156 428,162" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="147" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2&gt;</text>
+<rect x="440" y="133" width="128" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="504" y="161.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">debug.txt</text>
+<rect x="16" y="180" width="128" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="208.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sample1.out</text>
+<text x="160" y="208" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">diff compares this with got.txt</text>
+<text x="440" y="40" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">standard output</text>
+<text x="440" y="197" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">standard error</text>
+</svg>

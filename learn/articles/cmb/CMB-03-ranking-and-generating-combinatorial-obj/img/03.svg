@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="The combination after 1 4 5 out of 1 to 5">
+<title>The combination after 1 4 5 out of 1 to 5</title>
+<desc>The limits are 3, 4, 5. Places two and three are at their limit. Place one goes from 1 to 2, and the places behind it are reset to 3 and 4.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">The combination after 1 4 5 out of 1 to 5</text>
+<text x="238" y="73" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">now</text>
+<rect x="250" y="48" width="60" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="280" y="74.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="320" y="48" width="60" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="74.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="390" y="48" width="60" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="74.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="238" y="126" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">limit</text>
+<rect x="250" y="104" width="60" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="280" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="320" y="104" width="60" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="350" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="390" y="104" width="60" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="420" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="238" y="193" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">next</text>
+<rect x="250" y="168" width="60" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="280" y="194.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="320" y="168" width="60" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="194.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="390" y="168" width="60" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="194.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="470" y="74" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">places 2 and 3 are full</text>
+<text x="470" y="126" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">place 1 can still grow</text>
+<text x="470" y="186" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">1 + 1, then count up</text>
+<line x1="280" y1="142" x2="280" y2="166" stroke="var(--dg-ok)" stroke-width="1.8"/>
+<polyline points="275.7,158.1 280.0,166.0 284.3,158.1" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">raise the last place that is below its limit, fill the rest as small as possible</text>
+</svg>

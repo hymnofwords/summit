@@ -1,0 +1,19 @@
+result: PASS
+tests: 5000
+edgeCases: 25
+seed: 20271212
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: dsu.brute.cpp=sha256:0fb7bc6e983a36eb2d12de2550ba8c8537dfd6dd18e416ef8cd36b54b366db04 dsu.contest.cpp=sha256:8e485ed63a5d929c3221af661aace190cce7a00202c7a9737e98d1f4dfc10cb3 dsu.edge.txt=sha256:816ce82643ff601cfce266603530cfcce207c4e2a224109f8b93a8116d4bcd00 dsu.gen.cpp=sha256:656ad25ec9c1e270598a105092276a6671b88979536fa9a858e4be94fa0de51b dsu.teach.cpp=sha256:9147a038dd50343bf3a4626a982bf25c8298ac373fdee28310ea6b740975a353 dsu.trace.cpp=sha256:c18ac1d23b946ceb4b969da7a7f07c2aa54373addf2973c08a1e59ba26a3a760 kth.brute.cpp=sha256:a83905245a61408056f4a3f15e7e25f43ed3801c608f69477b2c23514b9f477e kth.contest.cpp=sha256:be69828079e085b1952f8920932a6e6a8b76b5ddb6e0d2c38e4fb9c5159a40e1 kth.edge.txt=sha256:ad3a03d8f976cffe7f243cb4d9f1a53366c1acff036211fbbe8c18532ed10092 kth.gen.cpp=sha256:615365cc877b615a1d1f0b13443626021720a4b5ae8a28c72e918b0bc4a1d52b kth.teach.cpp=sha256:9deb7c473112724008297aa822a6b5475c35e0eb169fa6d564f850fee8461e8a kth.trace.cpp=sha256:7e1f5fa3691f1991703d252ca4d72681b1f8b41c4cd625934b294375a9bedde1 path.brute.cpp=sha256:c1b7634a8ade03a31c62dcf0c1c9648241320b298a0353521dd45e3ede2d58af path.contest.cpp=sha256:e93008621ce812327fa45a0ab2294b47f0cabfac7eb390287be59ac6510e0b81 path.edge.txt=sha256:402ac1aeea412af573be1f50bc4198035c93979c357ce9e46a2bd1f40118bfa9 path.gen.cpp=sha256:b8c464c33e3feb3a324a78fa7f63c0c3ae6ebcd683f41df143d99a0f477d7a16 path.teach.cpp=sha256:e515fc2d93fed25b38e021da58ec772967b3390b997bea70ef7452a5f9b5ff76 path.trace.cpp=sha256:f12cec38df5bec25e3606fb74f66db4904c74d95375d0214124e1c21a6745b89 versions.brute.cpp=sha256:d92e24695d3f8efa954e78b1b4573eec6bab21fc6370a27276f7d9fe8df07649 versions.contest.cpp=sha256:00eea16f7724cebea7f99dea217156360f3815405fc228bde98c15ce959a2b81 versions.edge.txt=sha256:36f8c2d4a86ee8d74be4f7fad08a7d409e5102b099fff214e0d7a34492ba6754 versions.gen.cpp=sha256:a4942846f33e8704a16f74e59e89f4b3e605c72bb68a0e235c9670d69ad5b034 versions.teach.cpp=sha256:cb67c4b36bccfda7144e90e79434554c6113c59316c1c484891e7255c7cfdf68 versions.trace.cpp=sha256:bcf41bf060dfb46e205081d0836b0cc034af0e0919504ed8380bb720fc4ae9f8 wavelet.brute.cpp=sha256:e2b7422d89a2bb2389a197699759475bf6b4668bbabc7b3fd3373bb190cfd233 wavelet.contest.cpp=sha256:ecefc9f58d66fa0c26f8a2c08c71d1c548fb0055c6cefc94e43f933f04c1d6a2 wavelet.edge.txt=sha256:8d90b1249b627ca9bdd9d6ae10a3eb9d6da6de146d89140d8e47f51ae3a05257 wavelet.gen.cpp=sha256:dccb41cff3f0cdf7e85696350737fca30786be0f3d4596c27135b3186e3e7cd5 wavelet.teach.cpp=sha256:5850c7aa269c7df6bcd534824820165c365c0bf40898e55b8a297e2617b225bc wavelet.trace.cpp=sha256:b5ab5ae7c5adfdb5fb3039cd88cd76b6b1d3c0204f2421ec2e274c4cb844dbe3
+testedAt: 2026-12-22T14:06:42Z
+# suite path: 1000 random + 5 edge, targets path.teach.cpp, path.contest.cpp vs path.brute.cpp
+# suite kth: 1000 random + 5 edge, targets kth.teach.cpp, kth.contest.cpp vs kth.brute.cpp
+# suite versions: 1000 random + 5 edge, targets versions.teach.cpp, versions.contest.cpp vs versions.brute.cpp
+# suite dsu: 1000 random + 5 edge, targets dsu.teach.cpp, dsu.contest.cpp vs dsu.brute.cpp
+# suite wavelet: 1000 random + 5 edge, targets wavelet.teach.cpp, wavelet.contest.cpp vs wavelet.brute.cpp
+# trace path.trace.md regenerated from path.trace.cpp
+# trace kth.trace.md regenerated from kth.trace.cpp
+# trace versions.trace.md regenerated from versions.trace.cpp
+# trace dsu.trace.md regenerated from dsu.trace.cpp
+# trace wavelet.trace.md regenerated from wavelet.trace.cpp

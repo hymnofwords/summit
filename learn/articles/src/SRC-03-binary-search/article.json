@@ -1,0 +1,42 @@
+{
+  "id": "SRC-03",
+  "title": "Binary search",
+  "aliases": ["binary search", "bisection", "lower_bound", "upper_bound", "equal_range", "binary_search", "first true", "lo hi template", "off by one", "search sorted array", "real binary search", "integer square root"],
+  "summaryLine": "Find a value in sorted data, or the point where a yes/no question flips, by halving what is left with every look.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": ["LNG-10"],
+  "cfTags": ["binary search"],
+  "ladderBlocks": [28],
+  "modules": ["B08"],
+  "sources": [
+    { "book": "CPH", "section": "3.3 Binary search", "pages": [41, 44], "role": "required", "note": "Two ways to write it, the library functions, and the smallest solution of ok(x)" },
+    { "book": "PEARLS", "section": "Column 4 Writing correct programs", "pages": [46, 57], "role": "required", "note": "Why binary search is hard, and the invariant proof" },
+    { "book": "PAPS", "section": "10.3 Binary search", "pages": [191, 197], "role": "also", "note": "Real-valued search, precision, and consistent endpoints" },
+    { "book": "GCP", "section": "4.3 Binary search", "pages": [68, 70], "role": "also", "note": "The same two methods with a picture of each" },
+    { "book": "PEARLS", "section": "9.3 Major surgery: binary search", "pages": [105, 106], "role": "also", "note": "The l = -1, u = n form with one comparison per round" },
+    { "book": "ADM", "section": "5.1 Binary search and related algorithms", "pages": [164, 166], "role": "also", "note": "Counting occurrences, one-sided search, square roots" },
+    { "book": "EPI", "section": "Searching boot camp and 8.1", "pages": [45, 47], "role": "also", "note": "Library searches, first occurrence, and interview variants" },
+    { "book": "CP4-1", "section": "3.3.1 Interesting usages of binary search", "pages": [178, 180], "role": "also", "note": "The bisection method and a loan example" }
+  ],
+  "exercises": [],
+  "practice": [
+    { "id": "Codeforces:706/B", "order": 1 },
+    { "id": "Codeforces:1352/C", "order": 2 },
+    { "id": "Codeforces:1809/B", "order": 3 },
+    { "id": "Codeforces:1807/E", "order": 4 },
+    { "id": "Codeforces:1999/G1", "order": 5 },
+    { "id": "Codeforces:1928/B", "order": 6 },
+    { "id": "Codeforces:1436/C", "order": 7 },
+    { "id": "Codeforces:1479/A", "order": 8 }
+  ],
+  "external": [
+    { "title": "cppreference: std::lower_bound", "url": "https://en.cppreference.com/w/cpp/algorithm/lower_bound" },
+    { "title": "Codeforces EDU: Binary Search (ITMO Academy)", "url": "https://codeforces.com/edu/course/2/lesson/6" },
+    { "title": "USACO Guide: Binary Search", "url": "https://usaco.guide/silver/binary-search" }
+  ],
+  "related": [],
+  "sectionOrder": null
+}

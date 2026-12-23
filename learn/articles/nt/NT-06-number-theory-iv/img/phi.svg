@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Each number written once">
+<title>Each number written once</title>
+<desc>A linear sieve reaches every composite through its smallest prime.</desc>
+<rect x="80" y="90" width="120" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="140" y="117.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">i = 6</text>
+<rect x="320" y="40" width="200" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6 x 2 = 12</text>
+<rect x="320" y="140" width="200" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6 x 3 = 18: stop</text>
+<line x1="200" y1="105" x2="318" y2="62" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="312,56 318,62 312,68" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="200" y1="120" x2="318" y2="162" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="312,156 318,162 312,168" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stop at the smallest prime of i</text>
+</svg>

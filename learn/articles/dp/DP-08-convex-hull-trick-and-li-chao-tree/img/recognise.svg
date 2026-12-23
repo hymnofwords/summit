@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Each old state is a line">
+<title>Each old state is a line</title>
+<desc>For every earlier position j, the cost of choosing it is a straight line in the new value x.</desc>
+<line x1="80" y1="230" x2="580" y2="230" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="80" y1="230" x2="80" y2="30" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="80" y1="210" x2="530" y2="30" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="556" y="30" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">j = 0</text>
+<line x1="80" y1="90" x2="530" y2="162" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="556" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">j = 1</text>
+<line x1="80" y1="170" x2="530" y2="116" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="556" y="116" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">j = 2</text>
+<line x1="330" y1="230" x2="330" y2="50" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="330" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x</text>
+</svg>

@@ -1,0 +1,54 @@
+result: PASS
+tests: 2000
+edgeCases: 12
+seed: 20261218
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: anyneg-early.cpp=sha256:05233ac6dd0ae8b6f23c976bdf1440f74f46a9f35b90be818dc81deb23e6005f anyneg-return.cpp=sha256:2f1bd99ceeee22e197c76b3b236a8757db003b923a2298acc66f81b69e5d67d2 anyneg.brute.cpp=sha256:4aaec84b5c76edcbabd6fa558e337f2629165a06becd16adff235d8bdda0fd1f anyneg.edge.txt=sha256:8f3304cc4cc8a39acee390d208326d349cf3c0c8e6031776b547035ee02332fa anyneg.gen.cpp=sha256:7029444df1343a4c6e1cb316a15b01351cab55e924a4d006b683716ff3f172f6 anyneg.in=sha256:359dd3d0116362adb49b4cd6de4ce2449d85499baf3a7c243fce263458228a34 anyneg.teach.cpp=sha256:3b772012b990b01cb210b3a9bf5495050e802eaeaf26790b5e8a1b6abf7854ef brackets.cpp=sha256:068a12d5537f2085b36702906c9a541d81dd1d096b7491bc986b07894caa8c69 clash-local.cpp=sha256:9b49b52ec373b64aa063857f43c46a8ae22e595ebab110c214f40f7548e6d534 clash.cpp=sha256:7e22cd01f50408af8c1b92b30493953f53888aa05033886ca5a25aa283c4b5a9 crash-cerr.cpp=sha256:f6c6fdaf61029fb584395170297261b540f3aceb624bd1d8fa17af23bfe6a55b crash.cpp=sha256:2e94c8299fdcc5706455219b125b704a3d2cbc60c814840612171ef4739d68d9 detective.cpp=sha256:d10d0015c06104479ea1783a07b6a87a04a4f298aca7b95db7701e354423d0da endl.cpp=sha256:469f11498c6a2133d4258e6fdccf6087000bace6735c99cc51a0abda4389a01a interact.cpp=sha256:699ed1499e35f3ea7ed318377a49920898d8289adc42e8b665c26b144e11bfb3 intll-scanf.cpp=sha256:701c6fca8ee33f0ac4b144981f0c646ba0e2d55630dc8234c4ee2025cf8d6869 intll-scanf.in=sha256:10159baf262b43a92d95db59dae1f72c645127301661e0a3ce4e38b295a97c58 intll.cpp=sha256:9f481100623aaaa2dcfba2d471cdce978658020f152401f0dc78767a7b7733bd keep-t.cpp=sha256:5741f19a336962718f50996a5a33dde7f5f24b0ad90005a1dc38f801bec437cc keep-t.in=sha256:97c545ec2063366d2acf15d290a11f6221cbb6a329114ea8dab5331eefbf38b3 lights.brute.cpp=sha256:8cce95772329a4606c1107d49e72442118ea1d8cd4215f1670094738d113036a lights.edge.txt=sha256:9896041bd1a39d2d6b9283a908476e0459e9aa3b090619a4d87daf1c745d0927 lights.gen.cpp=sha256:cb5b5600ed263f618d58816cc9425f70689749743ee9df67cc3fa18776f250c1 lights.in=sha256:ab8628e87a831699e1a69b3b26f81388030e71d9516161cc02799553386c9351 lights.teach.cpp=sha256:29b706a48ad63c0b8c915b574b91e2c0ec7d87cb7fe911475547ac32bcf9d068 local.cpp=sha256:b74d56271ef6bb82350ddf1b44c98ace20f50697dc120dd6655ee2c862b25dc7 local.in=sha256:805764cf7160a1a574bf206a6feab11c2150cab9708b048b79c3f22d9eb87480 macros.cpp=sha256:ed834bfd43c8d652fd4953b2912a998b5902e4d012043e73a640bb0349ffdd4b modern.cpp=sha256:3aba5c18789c338dcc2987351959eea888d4547b21a0a52bfcd99de9216a4b4a next.cpp=sha256:7007f1e7ba175b5711d9144400b1addd1e71dc2b5efe36410f544d247d8dec20 nosort.cpp=sha256:41be6ff32097658263bfef9275b751de1db039bf394727fecc8e9afe9ef54771 order.cpp=sha256:b0b981f75015f7547d8e32cd6254895c84fb7c5ab843665f4ace4f7041a30317 rw.cpp=sha256:3405af3eb5799c33f57a90219de01d97281ccf8eb007f595623a48bc35e16ea9 stdlcm.cpp=sha256:e25fee64853002c14e7023b5232c7f5064ee558470a9ae4845bfd95fa09b9ea3 template.cpp=sha256:8424c016f9f2883288f41b8bddeff543e044375e8b8cab71dc63609027871c8d tloop.trace.cpp=sha256:ee3f92266528513052cf5d212ce2336da53c6d359f7c7ae54d7550367f29ae99 totals-bug.cpp=sha256:0ac4e03cd89b4238aac5ab511b31b25ce56204bdddebd2c72d5fe3fd53b4dbaf totals-cases.cpp=sha256:8421ad624ca42ce68c920df147bc808da5e23a962faa726a8456cc541f5899b9 totals-cases.in=sha256:1dff05e1e7e3bd4ec09052e0119b55846ada8c6fb363a1e2ad2aa8ea8bc093f6 totals.cpp=sha256:aebb89804f8594e013be9195ed9bf825af8e220166c484d5fc284f8154afc48c totals.in=sha256:1dff05e1e7e3bd4ec09052e0119b55846ada8c6fb363a1e2ad2aa8ea8bc093f6
+testedAt: 2026-12-21T01:08:45Z
+# suite anyneg: 1000 random + 5 edge, targets anyneg.teach.cpp vs anyneg.brute.cpp
+# suite lights: 1000 random + 7 edge, targets lights.teach.cpp vs lights.brute.cpp
+# compile+run template.cpp: release and checking builds clean
+# compile+run totals.cpp: release and checking builds clean
+# compile+run totals-cases.cpp: release and checking builds clean
+# compile+run clash-local.cpp: release and checking builds clean
+# compile+run modern.cpp: release and checking builds clean
+# compile+run local.cpp: release and checking builds clean
+# compile+run keep-t.cpp: release and checking builds clean
+# compile+run brackets.cpp: release and checking builds clean
+# compile+run detective.cpp: release and checking builds clean
+# build-only rw.cpp: compiles (buggy on purpose, not run)
+# build-only interact.cpp: compiles (buggy on purpose, not run)
+# trace tloop.trace.md regenerated from tloop.trace.cpp
+# diagnostics template-release.diag.md regenerated from template.cpp (compile ok as expected)
+# diagnostics template-checking.diag.md regenerated from template.cpp (compile ok as expected)
+# diagnostics nosort.diag.md regenerated from nosort.cpp (compile failed as expected)
+# diagnostics clash.diag.md regenerated from clash.cpp (compile failed as expected)
+# diagnostics next.diag.md regenerated from next.cpp (compile failed as expected)
+# diagnostics intll.diag.md regenerated from intll.cpp (compile failed as expected)
+# diagnostics intll-scanf.diag.md regenerated from intll-scanf.cpp (compile ok as expected)
+# diagnostics endl.diag.md regenerated from endl.cpp (compile failed as expected)
+# diagnostics macros.diag.md regenerated from macros.cpp (compile ok as expected)
+# run clash-local.run.md regenerated from clash-local.cpp (exit 0)
+# run order.run.md regenerated from order.cpp (exit 0)
+# run crash-plain.run.md regenerated from crash.cpp (exit 3221225620 (0xC0000094))
+# run crash-fast.run.md regenerated from crash.cpp (exit 3221225620 (0xC0000094))
+# run crash-cerr.run.md regenerated from crash-cerr.cpp (exit 3221225620 (0xC0000094))
+# run totals.run.md regenerated from totals.cpp (exit 0)
+# run totals-bug.run.md regenerated from totals-bug.cpp (exit 0)
+# run totals-cases.run.md regenerated from totals-cases.cpp (exit 0)
+# run keep-t.run.md regenerated from keep-t.cpp (exit 0)
+# run anyneg.run.md regenerated from anyneg.teach.cpp (exit 0)
+# run anyneg-early.run.md regenerated from anyneg-early.cpp (exit 0)
+# run anyneg-return.run.md regenerated from anyneg-return.cpp (exit 0)
+# run macros.run.md regenerated from macros.cpp (exit 0)
+# run brackets.run.md regenerated from brackets.cpp (exit 0)
+# run intll-scanf.run.md regenerated from intll-scanf.cpp (exit 0)
+# run modern.run.md regenerated from modern.cpp (exit 0)
+# run local.run.md regenerated from local.cpp (exit 0)
+# run local.debug.run.md regenerated from local.cpp (exit 0)
+# run lights.run.md regenerated from lights.teach.cpp (exit 0)
+# run stdlcm.release.run.md regenerated from stdlcm.cpp (exit 0)
+# run stdlcm.checking.run.md regenerated from stdlcm.cpp (exit 3221226505 (0xC0000409))
+# run detective.run.md regenerated from detective.cpp (exit 0)

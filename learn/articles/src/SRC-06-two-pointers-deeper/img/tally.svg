@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" role="img" aria-label="A chalkboard tally for the sweets inside the window">
+<title>A chalkboard tally for the sweets inside the window</title>
+<desc>A belt carries sweets of flavours one, two, one, three, two, one and three. The window covers the first four. A chalkboard shows the tally two, one, one for the three flavours. The counter present reads three of three, so the window has every flavour.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a tally per flavour and one counter: how many flavours are present</text>
+<rect x="40" y="56" width="64" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="72" y="84.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="72" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="112" y="56" width="64" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="144" y="84.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<text x="144" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="184" y="56" width="64" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="216" y="84.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="216" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="256" y="56" width="64" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="288" y="84.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<text x="288" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="328" y="56" width="64" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="84.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="360" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="400" y="56" width="64" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="432" y="84.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="432" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="472" y="56" width="64" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="504" y="84.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="504" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<line x1="36" y1="132" x2="316" y2="132" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="176" y="152" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">window l = 0 .. r = 3</text>
+<rect x="60" y="180" width="360" height="120" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">tally board</text>
+<text x="100" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">flavour 1</text>
+<text x="100" y="274" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<text x="220" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">flavour 2</text>
+<text x="220" y="274" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="340" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">flavour 3</text>
+<text x="340" y="274" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="460" y="190" width="200" height="100" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="560" y="238" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">present = 3</text>
+<text x="560" y="258" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">of 3 flavours</text>
+<text x="350" y="322" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">adding a sweet: tally goes up, present goes up only when a tally leaves 0; removing does the reverse</text>
+</svg>

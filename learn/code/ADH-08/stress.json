@@ -1,0 +1,213 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "gather",
+   "targets": [
+    "gather.main.cpp"
+   ],
+   "brute": "gather.brute.cpp",
+   "gen": "gather.gen.cpp",
+   "edge": "gather.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "flip",
+   "targets": [
+    "flip.main.cpp"
+   ],
+   "brute": "flip.brute.cpp",
+   "gen": "flip.gen.cpp",
+   "edge": "flip.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "divide",
+   "targets": [
+    "divide.main.cpp"
+   ],
+   "brute": "divide.brute.cpp",
+   "gen": "divide.gen.cpp",
+   "edge": "divide.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rounds",
+   "targets": [
+    "rounds.main.cpp"
+   ],
+   "brute": "rounds.brute.cpp",
+   "gen": "rounds.gen.cpp",
+   "edge": "rounds.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cycle",
+   "targets": [
+    "cycle.main.cpp"
+   ],
+   "brute": "cycle.brute.cpp",
+   "gen": "cycle.gen.cpp",
+   "edge": "cycle.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "xor",
+   "targets": [
+    "xor.main.cpp"
+   ],
+   "brute": "xor.brute.cpp",
+   "gen": "xor.gen.cpp",
+   "edge": "xor.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "orclue",
+   "targets": [
+    "orclue.main.cpp"
+   ],
+   "brute": "orclue.brute.cpp",
+   "gen": "orclue.gen.cpp",
+   "edge": "orclue.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "slide",
+   "targets": [
+    "slide.main.cpp"
+   ],
+   "brute": "slide.brute.cpp",
+   "gen": "slide.gen.cpp",
+   "edge": "slide.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "signs",
+   "targets": [
+    "signs.main.cpp"
+   ],
+   "brute": "signs.brute.cpp",
+   "gen": "signs.gen.cpp",
+   "edge": "signs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "letters",
+   "targets": [
+    "letters.main.cpp"
+   ],
+   "brute": "letters.brute.cpp",
+   "gen": "letters.gen.cpp",
+   "edge": "letters.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "piles",
+   "targets": [
+    "piles.main.cpp"
+   ],
+   "brute": "piles.brute.cpp",
+   "gen": "piles.gen.cpp",
+   "edge": "piles.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tromino",
+   "targets": [
+    "tromino.main.cpp"
+   ],
+   "brute": "tromino.brute.cpp",
+   "gen": "tromino.gen.cpp",
+   "edge": "tromino.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "products",
+   "targets": [
+    "products.main.cpp"
+   ],
+   "brute": "products.brute.cpp",
+   "gen": "products.gen.cpp",
+   "edge": "products.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "additive",
+   "targets": [
+    "additive.main.cpp"
+   ],
+   "brute": "additive.brute.cpp",
+   "gen": "additive.gen.cpp",
+   "edge": "additive.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "periodic",
+   "targets": [
+    "periodic.main.cpp"
+   ],
+   "brute": "periodic.brute.cpp",
+   "gen": "periodic.gen.cpp",
+   "edge": "periodic.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "root",
+   "targets": [
+    "root.main.cpp"
+   ],
+   "brute": "root.brute.cpp",
+   "gen": "root.gen.cpp",
+   "edge": "root.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "power",
+   "targets": [
+    "power.main.cpp"
+   ],
+   "brute": "power.brute.cpp",
+   "gen": "power.gen.cpp",
+   "edge": "power.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "t07.trace.cpp",
+   "out": "07.trace.md"
+  },
+  {
+   "src": "t08.trace.cpp",
+   "out": "08.trace.md"
+  },
+  {
+   "src": "t09.trace.cpp",
+   "out": "09.trace.md"
+  }
+ ]
+}

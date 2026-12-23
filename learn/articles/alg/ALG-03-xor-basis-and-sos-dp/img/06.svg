@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Subset sums flow up, superset sums flow down">
+<title>Subset sums flow up, superset sums flow down</title>
+<desc>For mask 010 the subset sum collects 000 and 010; the superset sum collects 010, 011, 110 and 111.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">for mask 010</text>
+<text x="160" y="52" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">submasks: bits may be removed</text>
+<rect x="120" y="66" width="80" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="160" y="88.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">010</text>
+<rect x="120" y="118" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="140.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">000</text>
+<line x1="230" y1="135" x2="230" y2="82" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="224,88 230,82 236,88" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="52" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">supermasks: bits may be added</text>
+<rect x="440" y="66" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="88.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">111</text>
+<rect x="380" y="120" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="142.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">011</text>
+<rect x="500" y="120" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="142.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">110</text>
+<rect x="440" y="174" width="80" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="196.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">010</text>
+<line x1="600" y1="82" x2="600" y2="190" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="594,184 600,190 606,184" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

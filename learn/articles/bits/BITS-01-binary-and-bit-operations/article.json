@@ -1,0 +1,198 @@
+{
+  "id": "BITS-01",
+  "title": "Binary and bit operations",
+  "aliases": [
+    "bit operations",
+    "bitwise operators",
+    "binary numbers",
+    "two's complement",
+    "bitmask",
+    "bit manipulation",
+    "xor tricks",
+    "parity",
+    "prefix xor",
+    "bit tricks",
+    "set as bitmask",
+    "bit array"
+  ],
+  "summaryLine": "Binary numbers and bit operations: place values and bit length, two's complement and wrap-around, the six operators with masks and packed fields, testing and changing bit i with a bit array, xor facts (unpaired values, xor of 0..n), prefix xor with an xor difference array, masks as small sets with loops over all subsets, and word parity by folding.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    29
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "BITS-01.01",
+    "BITS-01.02",
+    "BITS-01.03",
+    "BITS-01.04",
+    "BITS-01.05",
+    "BITS-01.06",
+    "BITS-01.07",
+    "BITS-01.08"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "Bit manipulation: bit representation, bit operations, representing sets (105–110)",
+      "pages": [
+        105,
+        110
+      ],
+      "role": "required",
+      "note": "Bit representation, the and/or/xor/not operations and shifts, and sets stored as masks with the standard set operations"
+    },
+    {
+      "book": "GCP",
+      "section": "2.3 Bit Manipulation (36–42)",
+      "pages": [
+        36,
+        42
+      ],
+      "role": "also",
+      "note": "The same operators with short examples, and subsets of a small set stored in an int"
+    },
+    {
+      "book": "MC",
+      "section": "5.7 Binary representations (77–88)",
+      "pages": [
+        77,
+        88
+      ],
+      "role": "also",
+      "note": "How integer types are stored, signed and unsigned ranges, and what the standard says about shifts and overflow"
+    },
+    {
+      "book": "ARN",
+      "section": "1 Bit wizardry: 1.1–1.3 (14–24)",
+      "pages": [
+        14,
+        24
+      ],
+      "role": "also",
+      "note": "Pitfalls with shifts and two's complement, shortcuts, and a collection of small bit tricks"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2.3 Bitmask (92)",
+      "pages": [
+        92,
+        92
+      ],
+      "role": "also",
+      "note": "The contest view of bitmasks: set operations and the one-line checks for single bits"
+    },
+    {
+      "book": "EPI",
+      "section": "1.1 Computing the parity of a word (7)",
+      "pages": [
+        7,
+        7
+      ],
+      "role": "also",
+      "note": "Parity by looping, by dropping the lowest set bit, by a lookup table and by folding with xor"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc121_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc171_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc147_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc147_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc080_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc104_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc119_c",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc117_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Binary number",
+      "url": "https://en.wikipedia.org/wiki/Binary_number",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Two's complement",
+      "url": "https://en.wikipedia.org/wiki/Two%27s_complement",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Bitwise operation",
+      "url": "https://en.wikipedia.org/wiki/Bitwise_operation",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Bit manipulation",
+      "url": "https://en.wikipedia.org/wiki/Bit_manipulation",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Exclusive or",
+      "url": "https://en.wikipedia.org/wiki/Exclusive_or",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Parity bit",
+      "url": "https://en.wikipedia.org/wiki/Parity_bit",
+      "kind": "reading"
+    },
+    {
+      "title": "cppreference — std::bitset",
+      "url": "https://en.cppreference.com/w/cpp/utility/bitset",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::popcount",
+      "url": "https://en.cppreference.com/w/cpp/numeric/popcount",
+      "kind": "reference"
+    },
+    {
+      "title": "GCC manual — built-in functions",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Other-Builtins.html",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-03",
+    "BITS-02",
+    "BITS-03",
+    "SRC-01",
+    "SRC-09",
+    "DS-02",
+    "DS-07",
+    "NT-01",
+    "CPX-01"
+  ]
+}

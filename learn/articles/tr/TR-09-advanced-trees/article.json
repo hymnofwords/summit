@@ -1,0 +1,74 @@
+{
+  "id": "TR-09",
+  "title": "Advanced trees",
+  "aliases": [],
+  "summaryLine": "virtual (auxiliary) trees, HLD with lazy segment trees, centroid decomposition with updates, tree hashing and isomorphism, rerooting with complex states, tree centres and diameter tricks, dynamic DP and moving diameters",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "trees",
+    "hashing"
+  ],
+  "ladderBlocks": [
+    128
+  ],
+  "modules": [
+    "G07",
+    "G10"
+  ],
+  "sectionOrder": [
+    "TR-09.01",
+    "TR-09.02",
+    "TR-09.03",
+    "TR-09.04",
+    "TR-09.05",
+    "TR-09.06",
+    "TR-09.07"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "9.9 Tree isomorphism (237–240)",
+      "pages": [
+        237,
+        240
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:rooted_tree_isomorphism_classification",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc340_g",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:point_set_tree_path_composite_sum_fixed_root",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:613/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1783/G",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc351_g",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

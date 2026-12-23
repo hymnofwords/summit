@@ -1,0 +1,96 @@
+{
+  "id": "BITS-03",
+  "title": "Bits II",
+  "aliases": [],
+  "summaryLine": "deciding bits from high to low, AND/OR over ranges change at most about 30 times, XOR tricks with pairs, bit-parallel algorithms (Hamming distances, counting subgrids, reachability)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    67
+  ],
+  "modules": [
+    "C12",
+    "E14"
+  ],
+  "sectionOrder": [
+    "BITS-03.01",
+    "BITS-03.02",
+    "BITS-03.03",
+    "BITS-03.04"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "8.1 Bit-parallel algorithms (128–132)",
+      "pages": [
+        128,
+        132
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "\"Bit optimizations\" (109–110)",
+      "pages": [
+        109,
+        110
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "1.8 (30–34)",
+      "pages": [
+        30,
+        34
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "30–37",
+      "pages": [
+        30,
+        37
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1775/C",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc201_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc281_f",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1322/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1446/C",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

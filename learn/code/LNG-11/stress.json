@@ -1,0 +1,71 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "caesar",
+      "targets": ["caesar.teach.cpp", "caesar.contest.cpp"],
+      "brute": "caesar.brute.cpp",
+      "gen": "caesar.gen.cpp",
+      "edge": "caesar.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "classify",
+      "targets": ["classify.teach.cpp", "classify.contest.cpp"],
+      "brute": "classify.brute.cpp",
+      "gen": "classify.gen.cpp",
+      "edge": "classify.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "findall",
+      "targets": ["findall.teach.cpp", "findall.contest.cpp"],
+      "brute": "findall.brute.cpp",
+      "gen": "findall.gen.cpp",
+      "edge": "findall.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "palin",
+      "targets": ["palin.teach.cpp", "palin.contest.cpp"],
+      "brute": "palin.brute.cpp",
+      "gen": "palin.gen.cpp",
+      "edge": "palin.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp",
+    "substr-fixed.cpp",
+    "num-cmp-fixed.cpp",
+    "append-fast.cpp",
+    "convert-demo.cpp",
+    "view-demo.cpp"
+  ],
+  "buildOnly": [
+    "getline-bug.cpp",
+    "getline-fixed.cpp",
+    "substr-bug.cpp",
+    "num-cmp-bug.cpp",
+    "dangling-view.cpp"
+  ],
+  "diagnostics": [],
+  "runs": [
+    { "src": "getline-bug.cpp", "out": "getline-bug.run.md", "input": "getline.in" },
+    { "src": "getline-fixed.cpp", "out": "getline-fixed.run.md", "input": "getline.in" },
+    { "src": "caesar.teach.cpp", "out": "caesar.run.md", "input": "caesar.in" },
+    { "src": "classify.teach.cpp", "out": "classify.run.md", "input": "classify.in" },
+    { "src": "append-fast.cpp", "out": "append-fast.run.md" },
+    { "src": "substr-bug.cpp", "out": "substr-bug.run.md" },
+    { "src": "substr-fixed.cpp", "out": "substr-fixed.run.md" },
+    { "src": "findall.teach.cpp", "out": "findall.run.md", "input": "findall.in" },
+    { "src": "num-cmp-bug.cpp", "out": "num-cmp-bug.run.md" },
+    { "src": "num-cmp-fixed.cpp", "out": "num-cmp-fixed.run.md" },
+    { "src": "palin.teach.cpp", "out": "palin.run.md", "input": "palin.in" },
+    { "src": "convert-demo.cpp", "out": "convert-demo.run.md" },
+    { "src": "view-demo.cpp", "out": "view-demo.run.md" }
+  ],
+  "traces": [
+    { "src": "palin.trace.cpp", "out": "palin.trace.md" }
+  ]
+}

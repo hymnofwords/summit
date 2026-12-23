@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="The lower envelope">
+<title>The lower envelope</title>
+<desc>Only the lowest line at each x matters; lines that are never lowest can be thrown away.</desc>
+<line x1="80" y1="230" x2="580" y2="230" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="80" y1="230" x2="80" y2="30" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="80" y1="230" x2="330" y2="30" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="80" y1="150" x2="530" y2="150" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="80" y1="50" x2="530" y2="230" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="80" y1="230" x2="180" y2="150" stroke="var(--dg-edge-hi)" stroke-width="3.5"/>
+<line x1="180" y1="150" x2="330" y2="150" stroke="var(--dg-edge-hi)" stroke-width="3.5"/>
+<line x1="330" y1="150" x2="530" y2="230" stroke="var(--dg-edge-hi)" stroke-width="3.5"/>
+<text x="330" y="255" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">highlighted: the minimum of all three</text>
+</svg>

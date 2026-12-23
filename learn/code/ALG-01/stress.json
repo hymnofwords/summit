@@ -1,0 +1,109 @@
+{
+ "seed": 20270808,
+ "suites": [
+  {
+   "name": "product",
+   "targets": [
+    "product.teach.cpp",
+    "product.contest.cpp"
+   ],
+   "brute": "product.brute.cpp",
+   "gen": "product.gen.cpp",
+   "edge": "product.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "recurrence",
+   "targets": [
+    "recurrence.teach.cpp",
+    "recurrence.contest.cpp"
+   ],
+   "brute": "recurrence.brute.cpp",
+   "gen": "recurrence.gen.cpp",
+   "edge": "recurrence.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "walks",
+   "targets": [
+    "walks.teach.cpp",
+    "walks.contest.cpp"
+   ],
+   "brute": "walks.brute.cpp",
+   "gen": "walks.gen.cpp",
+   "edge": "walks.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "minplus",
+   "targets": [
+    "minplus.teach.cpp",
+    "minplus.contest.cpp"
+   ],
+   "brute": "minplus.brute.cpp",
+   "gen": "minplus.gen.cpp",
+   "edge": "minplus.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dice",
+   "targets": [
+    "dice.teach.cpp",
+    "dice.contest.cpp"
+   ],
+   "brute": "dice.brute.cpp",
+   "gen": "dice.gen.cpp",
+   "edge": "dice.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "strings",
+   "targets": [
+    "strings.teach.cpp",
+    "strings.contest.cpp"
+   ],
+   "brute": "strings.brute.cpp",
+   "gen": "strings.gen.cpp",
+   "edge": "strings.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "product.trace.cpp",
+   "out": "product.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "recurrence.trace.cpp",
+   "out": "recurrence.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "walks.trace.cpp",
+   "out": "walks.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "minplus.trace.cpp",
+   "out": "minplus.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dice.trace.cpp",
+   "out": "dice.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "strings.trace.cpp",
+   "out": "strings.trace.md",
+   "build": "release"
+  }
+ ]
+}

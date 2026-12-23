@@ -1,0 +1,74 @@
+{
+  "id": "RARE-17",
+  "title": "A* and IDA* search",
+  "aliases": [
+    "A* search",
+    "IDA*",
+    "admissible heuristic",
+    "consistent heuristic",
+    "iterative deepening",
+    "8 puzzle",
+    "pancake sorting"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "graphs",
+    "shortest paths",
+    "dfs and similar"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-17.01"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "284–286",
+      "pages": [
+        284,
+        286
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "312–316",
+      "pages": [
+        312,
+        316
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:k_shortest_walk",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc224_d",
+      "order": 2
+    }
+  ],
+  "external": [
+    {
+      "title": "Red Blob Games - Introduction to A*",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "kind": "guide"
+    }
+  ],
+  "related": []
+}

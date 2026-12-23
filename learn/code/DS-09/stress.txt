@@ -1,0 +1,27 @@
+result: PASS
+tests: 8000
+edgeCases: 18
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: add.acl.cpp=sha256:aed48a46844e1dcd6112e230f1cab71cc763312bdfae145dea695382e450cf42 add.brute.cpp=sha256:a03c9cce378ba38de7672a780d0fba81c39ca60994635814dfbbc2dcf6b813c6 add.edge.txt=sha256:e93773fc6c3a7cf271e9c4f5ddb1f3dbf362e72b35fd48b438e328091f690fe8 add.gen.cpp=sha256:65036a3c0bd0ce85da42a82bf3daa5bd5b55c58367aa2292783e9b5b4c1f3dad add.main.cpp=sha256:397d0a0a4bcb84cebf001a75417f4ff66c3fe5a25b71e6e624c7436febf2a618 ap.brute.cpp=sha256:eec9b357dfa9b70c30e5d630584a62376b6c8b5834e20087c02e94f20e67bef3 ap.edge.txt=sha256:ee9d63699ed2514dd270d1ac87db6aa368ebc9bd06657ec7eb127397c5c6652b ap.gen.cpp=sha256:84de27ca610372065499910b55261d846417cfa100689184191c7295739e4495 ap.main.cpp=sha256:7dbf0e9cce698d73eba4ebdd08d764e25a5e881ae56f2b431f33a715c6beb0e6 assign.brute.cpp=sha256:471042426a7192ab819473f75b098e3ee001950031c0bde4034f75976fd706a6 assign.edge.txt=sha256:33df847b86255dbdf2c8d8dd39ed6b7555ae34b2fb58aeafd650760c68298c2e assign.gen.cpp=sha256:84db2619f9a3541286b4e7fcfccc7bce41bf92f2a36e7a87de55245179622b2a assign.generic.cpp=sha256:bd86a956b710ce95d2c5a0477d0bd4781f85b34a4342f521f6fd8b4c5dab65e6 assign.main.cpp=sha256:fd306fbbc858a2f3757027eb6ba237a7f6a8fe9a9a598757d6761c3b9f6b6a7c count.brute.cpp=sha256:60afe6c2756863ef313952e549076d79504764e9ad787e28a30b8e0a258ca3ef count.edge.txt=sha256:441bb9d7673507efe063bd6711bb30e1bb56c04726deb141c90e7821fb653dd0 count.gen.cpp=sha256:84de27ca610372065499910b55261d846417cfa100689184191c7295739e4495 count.main.cpp=sha256:e1edf5513bc60bf3bcd532e3218b9a246f69ce916ed815db8abaeee28f2da015 fund.brute.cpp=sha256:0e2abb591393ec83de2b3aea43ce86c9e889ce936f5eae62b0f66019834f7141 fund.edge.txt=sha256:7f4edb34b61d0604534e7e179f867ad827f12c430272de9cb4c71b1ef8b22535 fund.main.cpp=sha256:9e3712bfe16958cf2b918286280f22b898472e8c20feb0bf2e1c4cc5389505f4 paint.brute.cpp=sha256:16f2bd5a1eb15f32b9ef40e84ea96c190e644ec35fa6063f7146b4cdd1f73e52 paint.edge.txt=sha256:166fa34d196b61a63e23fc77c7cb005916bc8860727443a34d706bf0a3443ebf paint.gen.cpp=sha256:aa3323fdfefcd91753155ecdec4af9e21f9b4a7dbb08bb749108369a0a779b4a paint.main.cpp=sha256:a14aba94d6590665834360f64c959806c4402e6dca396709f0c5905b49cde27c point.brute.cpp=sha256:8700fd837960df7e1a34357b67f2710ae51348c339f8bd2edd7e334765797cfe point.edge.txt=sha256:255bd71f017f2fbcfffbc82e9aca75bbb1d01c43f1e4a0d157713a4e78d643fb point.gen.cpp=sha256:84de27ca610372065499910b55261d846417cfa100689184191c7295739e4495 point.main.cpp=sha256:07b7318265d8cd91e0e453363bffd7489129d4e848ddf363dfd6fc99137efec7 squares.brute.cpp=sha256:69ebbee4e96b0bdad586408360b9e05450c45227cf40e11c412005f667189890 squares.edge.txt=sha256:398bc9002c7fe16803c0db54c2ddf239ea7e7af95677195186d7976372451c57 squares.gen.cpp=sha256:84de27ca610372065499910b55261d846417cfa100689184191c7295739e4495 squares.main.cpp=sha256:f8763447ac4aad46d021facd931937159f00dbb6dfdd575e01abb95d8083951f t01.trace.cpp=sha256:f5e4c640250d120e1b222e3e005f3e0b72e37a12fc74d5041c720a28ff2486b7 t02.trace.cpp=sha256:afaf913c91329893e4d7345a2d0756c446c97bcae6b0ecfb3d8dac67374d5b0b t02b.trace.cpp=sha256:6997c20135f32ce31ca2bf9523356f8dfeb08c7c32b16c5db308468f4109a206 t03.trace.cpp=sha256:3d2d592f51d3750f0ac7f5c7c11e1fcdb5a934949191a93411bd40b59bbad7b5 t04.trace.cpp=sha256:e42c3b259c42c9d7fb2421224f6bdea134fcefd1311f666c3fd10b55f66167a7 t05.trace.cpp=sha256:3c36a7b6a9d327bd51ee693bd43a23a16d575259fd85dbdd04e71904228f46a9 t06.trace.cpp=sha256:cd9eb6afa01f848374cc663e402b41adbfb2e06d7f2c9825c5a837e60db42bc1 t06b.trace.cpp=sha256:486173663e9efb124b965dd943bf90d874dc0651d13cb4d6a2055d3be690717b t07.trace.cpp=sha256:f5f60a2f37495af1eb537e6a5990a63923db2816f70fd0ef6d40e076336d57b4 timing.cpp=sha256:d8ccbb539f5c3e9c1c71328441ff1f15765eb5a6b8c4d2732430a4c419bbcbeb
+testedAt: 2026-12-23T04:26:29Z
+# suite point: 1000 random + 2 edge, targets point.main.cpp vs point.brute.cpp
+# suite add: 1000 random + 3 edge, targets add.main.cpp, add.acl.cpp vs add.brute.cpp
+# suite assign: 1000 random + 2 edge, targets assign.main.cpp, assign.generic.cpp vs assign.brute.cpp
+# suite count: 1000 random + 2 edge, targets count.main.cpp vs count.brute.cpp
+# suite ap: 1000 random + 2 edge, targets ap.main.cpp vs ap.brute.cpp
+# suite squares: 1000 random + 2 edge, targets squares.main.cpp vs squares.brute.cpp
+# suite fund: 1000 random + 2 edge, targets fund.main.cpp vs fund.brute.cpp
+# suite paint: 1000 random + 3 edge, targets paint.main.cpp vs paint.brute.cpp
+# build-only timing.cpp: compiles (buggy on purpose, not run)
+# trace 01.trace.md regenerated from t01.trace.cpp
+# trace 02.trace.md regenerated from t02.trace.cpp
+# trace 02b.trace.md regenerated from t02b.trace.cpp
+# trace 03.trace.md regenerated from t03.trace.cpp
+# trace 04.trace.md regenerated from t04.trace.cpp
+# trace 05.trace.md regenerated from t05.trace.cpp
+# trace 06.trace.md regenerated from t06.trace.cpp
+# trace 07.trace.md regenerated from t07.trace.cpp
+# trace 06b.trace.md regenerated from t06b.trace.cpp

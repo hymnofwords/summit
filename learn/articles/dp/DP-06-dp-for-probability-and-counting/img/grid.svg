@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="A grid with two blocked cells">
+<title>A grid with two blocked cells</title>
+<desc>A four by four grid; cells (2,2) and (3,3) are blocked, and one surviving path goes along the top and right edges.</desc>
+<rect x="230" y="40" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="257" y="72.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">S</text>
+<rect x="290" y="40" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="350" y="40" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="410" y="40" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="230" y="100" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="290" y="100" width="54" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="317" y="132.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">X</text>
+<rect x="350" y="100" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="410" y="100" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="230" y="160" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="290" y="160" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="350" y="160" width="54" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="377" y="192.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">X</text>
+<rect x="410" y="160" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="230" y="220" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="290" y="220" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="350" y="220" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="410" y="220" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="437" y="252.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">G</text>
+<line x1="257" y1="67" x2="437" y2="67" stroke="var(--dg-ok)" stroke-width="3" stroke-dasharray="5 4"/>
+<line x1="437" y1="67" x2="437" y2="247" stroke="var(--dg-ok)" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="320" y="320" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each bad path is charged to the FIRST blocked cell it meets</text>
+</svg>

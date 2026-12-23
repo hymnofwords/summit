@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" role="img" aria-label="Parity to the root">
+<title>Parity to the root</title>
+<desc>A tree with root one. Each link is labelled zero if the two cities are on the same side and one if on opposite sides. City one is on side red, cities two and four on side blue, city three on side red. A new link between one and three labelled opposite would contradict the rest.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">store, for every city, whether it is on the same side as its parent (0) or the opposite side (1)</text>
+<rect x="160" y="80" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="180" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="70" y="190" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="215.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<rect x="250" y="190" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="215.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<rect x="250" y="280" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="305.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4</text>
+<line x1="102.665" y1="194.521" x2="167.335" y2="115.479" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="161.335,121.479 167.335,115.479 173.335,121.479" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="121" y="149" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<line x1="257.335" y1="194.521" x2="192.665" y2="115.479" stroke="var(--dg-edge)" stroke-width="2.5"/>
+<polyline points="186.665,121.479 192.665,115.479 198.665,121.479" fill="none" stroke="var(--dg-edge)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="239" y="149" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="270" y1="280" x2="270" y2="230" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="264,236 270,230 276,236" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="284" y="255" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="360" y="150" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">cities 1 and 3: side A</text>
+<text x="360" y="176" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">cities 2 and 4: side B</text>
+<rect x="400" y="210" width="280" height="96" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="256" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rule</text>
+<text x="540" y="274" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">side of x = XOR of the flips up to the root</text>
+<text x="360" y="358" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a rivalry (a, b) is fine if the sides differ, and an odd cycle if they are equal</text>
+</svg>

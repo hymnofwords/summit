@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Pair the largest with the smallest">
+<title>Pair the largest with the smallest</title>
+<desc>Six sorted values 2 3 4 7 8 9. Arcs join 2 with 9, 3 with 8 and 4 with 7. Each pair adds to 11.</desc>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the arcs nest: every pair adds to about the same total</text>
+<rect x="80" y="200" width="56" height="50" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="108" y="232.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="158" y="200" width="56" height="50" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="186" y="232.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="236" y="200" width="56" height="50" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="264" y="232.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="314" y="200" width="56" height="50" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="342" y="232.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="392" y="200" width="56" height="50" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="420" y="232.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="470" y="200" width="56" height="50" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="498" y="232.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<line x1="108" y1="200" x2="108" y2="70" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="498" y1="200" x2="498" y2="70" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="108" y1="70" x2="498" y2="70" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<text x="303" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2 + 9 = 11</text>
+<line x1="186" y1="200" x2="186" y2="115" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="420" y1="200" x2="420" y2="115" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="186" y1="115" x2="420" y2="115" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<text x="303" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3 + 8 = 11</text>
+<line x1="264" y1="200" x2="264" y2="160" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="342" y1="200" x2="342" y2="160" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="264" y1="160" x2="342" y2="160" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<text x="303" y="152" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4 + 7 = 11</text>
+<text x="320" y="285" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">heaviest load 11; pairing neighbours would give 17</text>
+</svg>

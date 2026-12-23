@@ -1,0 +1,187 @@
+{
+  "id": "TR-03",
+  "title": "Binary lifting and LCA",
+  "aliases": [
+    "binary lifting table",
+    "2^k-th ancestor",
+    "jump pointers",
+    "up[v][j]",
+    "preprocess ancestors",
+    "many queries on a rooted tree",
+    "doubling technique",
+    "k-th ancestor",
+    "go up k steps",
+    "k levels above",
+    "binary representation of k",
+    "company hierarchy k-th boss",
+    "node at depth d on the path to the root",
+    "lowest common ancestor",
+    "LCA",
+    "first common boss",
+    "where two paths to the root meet",
+    "nearest common ancestor",
+    "path between two nodes",
+    "distance between two nodes in a tree",
+    "path length in a tree",
+    "dist = d(a) + d(b) - 2 d(lca)",
+    "weighted tree distance",
+    "is a node on the path",
+    "meeting point of three nodes",
+    "maximum edge on a path",
+    "minimum on a tree path",
+    "bottleneck between two nodes",
+    "heaviest edge",
+    "second best spanning tree",
+    "max on path queries without updates",
+    "functional graph",
+    "apply f k times",
+    "each node has one outgoing edge",
+    "teleporter",
+    "after k steps where am I",
+    "k up to 10^18",
+    "successor graph",
+    "cycle with tail",
+    "O(1) LCA",
+    "Euler tour",
+    "range minimum query",
+    "RMQ reduction",
+    "many LCA queries",
+    "sparse table on depths",
+    "up to 10^7 queries",
+    "offline LCA",
+    "Tarjan",
+    "all queries known in advance",
+    "union find on a tree",
+    "answer queries during DFS",
+    "low memory LCA"
+  ],
+  "summaryLine": "binary lifting, k-th ancestor, lowest common ancestor, path distance and maximum, functional graphs, constant-time and offline LCA",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "trees"
+  ],
+  "ladderBlocks": [
+    75
+  ],
+  "modules": [
+    "D07"
+  ],
+  "sectionOrder": [
+    "TR-03.01",
+    "TR-03.02",
+    "TR-03.03",
+    "TR-03.04",
+    "TR-03.05",
+    "TR-03.06",
+    "TR-03.07",
+    "TR-03.08"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.18 Tree queries (173–181)",
+      "pages": [
+        173,
+        181
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "10.2 (156–161)",
+      "pages": [
+        156,
+        161
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.8 Lowest common ancestor (235–236)",
+      "pages": [
+        235,
+        236
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:832/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:191/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:208/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:609/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:702/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:587/C",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:519/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1062/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - LCA with binary lifting",
+      "url": "https://cp-algorithms.com/graph/lca_binary_lifting.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Lowest common ancestor",
+      "url": "https://cp-algorithms.com/graph/lca.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Tarjan's offline LCA",
+      "url": "https://cp-algorithms.com/graph/lca_tarjan.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Sparse table",
+      "url": "https://cp-algorithms.com/data_structures/sparse-table.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Binary jumping",
+      "url": "https://usaco.guide/plat/binary-jump",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "TR-01",
+    "TR-02",
+    "TR-04",
+    "TR-07",
+    "DS-07",
+    "DS-06"
+  ]
+}

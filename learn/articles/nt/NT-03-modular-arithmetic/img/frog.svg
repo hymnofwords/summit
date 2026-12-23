@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A frog with jumps of one, two, four and eight">
+<title>A frog with jumps of one, two, four and eight</title>
+<desc>A frog must travel thirteen pads using only jumps of one, two, four and eight, each at most once. Thirteen is eight plus four plus one, binary one one zero one. The matching powers of three are three, nine, eighty-one and five hundred sixty-one modulo one thousand, and their product is three hundred twenty-three.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">to travel 13 pads with jumps 1, 2, 4, 8 take the jumps in 13 = 1101 (binary)</text>
+<rect x="50" y="56" width="130" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="115" y="82" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">jump 1</text>
+<text x="115" y="100" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bit of 13: 1</text>
+<text x="115" y="140" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3^1 mod 1000 = 3</text>
+<text x="115" y="160" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">taken</text>
+<rect x="210" y="56" width="130" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="82" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">jump 2</text>
+<text x="275" y="100" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bit of 13: 0</text>
+<text x="275" y="140" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^2 mod 1000 = 9</text>
+<text x="275" y="160" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">skipped</text>
+<rect x="370" y="56" width="130" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="435" y="82" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">jump 4</text>
+<text x="435" y="100" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bit of 13: 1</text>
+<text x="435" y="140" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3^4 mod 1000 = 81</text>
+<text x="435" y="160" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">taken</text>
+<rect x="530" y="56" width="130" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="595" y="82" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">jump 8</text>
+<text x="595" y="100" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bit of 13: 1</text>
+<text x="595" y="140" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3^8 mod 1000 = 561</text>
+<text x="595" y="160" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">taken</text>
+<text x="360" y="206" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">each square is the previous one squared: 3, 3x3 = 9, 9x9 = 81, 81x81 = 6561 -&gt; 561</text>
+<text x="360" y="236" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3^13 = 3^1 x 3^4 x 3^8 = 3 x 81 x 561 = 136323 -&gt; 323 (mod 1000)</text>
+<text x="360" y="272" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">about log2(13) squarings, not 12 multiplications</text>
+</svg>

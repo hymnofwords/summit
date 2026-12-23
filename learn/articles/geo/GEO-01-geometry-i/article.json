@@ -1,0 +1,206 @@
+{
+  "id": "GEO-01",
+  "title": "Geometry I",
+  "aliases": [
+    "points and vectors",
+    "integer coordinates",
+    "complex numbers as points",
+    "rotate a point by 90 degrees",
+    "avoid floating point in geometry",
+    "translate and subtract points",
+    "cross product",
+    "dot product",
+    "orientation test",
+    "turn left or right",
+    "are three points collinear",
+    "angle between vectors",
+    "clockwise or counter-clockwise",
+    "line equation ax+by+c=0",
+    "which side of a line",
+    "normalise a line",
+    "are two lines the same",
+    "count distinct lines",
+    "parallel lines",
+    "group collinear points",
+    "do two segments intersect",
+    "distance from point to segment",
+    "closest point on a segment",
+    "touching endpoints",
+    "collinear overlap",
+    "cross product segment test",
+    "polygon area",
+    "shoelace formula",
+    "point inside polygon",
+    "ray casting",
+    "winding number",
+    "clockwise or counter-clockwise polygon",
+    "on the boundary",
+    "Pick's theorem",
+    "lattice points inside a polygon",
+    "boundary lattice points gcd",
+    "Manhattan distance",
+    "rotate by 45 degrees",
+    "maximum Manhattan distance",
+    "Chebyshev distance",
+    "u = x+y v = x-y"
+  ],
+  "summaryLine": "points and vectors with integer coordinates, complex numbers as points, dot and cross products, orientation, which side of a line, line representations, segment intersection, distance from point to segment, pol…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "geometry"
+  ],
+  "ladderBlocks": [
+    96
+  ],
+  "modules": [
+    "D10"
+  ],
+  "sectionOrder": [
+    "GEO-01.01",
+    "GEO-01.02",
+    "GEO-01.03",
+    "GEO-01.04",
+    "GEO-01.05",
+    "GEO-01.06"
+  ],
+  "sources": [
+    {
+      "book": "LEC",
+      "section": "ch. Basics: points, products, lines, segments, polygons (28–66)",
+      "pages": [
+        28,
+        66
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "ch.29 Geometry (275–283)",
+      "pages": [
+        275,
+        283
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "13.1 (238–246)",
+      "pages": [
+        238,
+        246
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "7.2–7.3.5 (104–123)",
+      "pages": [
+        104,
+        123
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "101–125",
+      "pages": [
+        101,
+        125
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "630–633",
+      "pages": [
+        630,
+        633
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "132–137",
+      "pages": [
+        132,
+        137
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:270/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:659/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:618/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:559/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:407/A",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:772/B",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:961/D",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1/C",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Basic geometry",
+      "url": "https://cp-algorithms.com/geometry/basic-geometry.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Oriented triangle area",
+      "url": "https://cp-algorithms.com/geometry/oriented-triangle-area.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Segment intersection",
+      "url": "https://cp-algorithms.com/geometry/check-segments-intersection.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Pick's theorem",
+      "url": "https://cp-algorithms.com/geometry/picks-theorem.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-04",
+    "NT-05",
+    "GEO-02"
+  ]
+}

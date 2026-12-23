@@ -1,0 +1,18 @@
+{
+  "seed": 20261222,
+  "suites": [
+    { "name": "meeting point", "targets": ["nested.teach.cpp", "descent.teach.cpp", "descent.contest.cpp"], "brute": "ellipsoid.brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 3000, "compare": "float:1e-6" },
+    { "name": "enclosing circle", "targets": ["circle.cpp"], "brute": "circle.brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 1500, "compare": "float:1e-6" },
+    { "name": "walk to the farthest", "targets": ["farthest.cpp"], "brute": "farthest.brute.cpp", "gen": "gen.far.cpp", "edge": "edge.far.txt", "tests": 1000, "compare": "float:1e-2" },
+    { "name": "substation", "targets": ["e1.cpp"], "brute": "e1.brute.cpp", "gen": "gen.e1.cpp", "edge": "edge.e1.txt", "tests": 2000, "compare": "float:1e-6" },
+    { "name": "line fit", "targets": ["line.cpp"], "brute": "line.brute.cpp", "gen": "gen.line.cpp", "edge": "edge.line.txt", "tests": 2000, "compare": "float:1e-6" }
+  ],
+  "traces": [
+    { "src": "zigzag.trace.cpp", "out": "zigzag.trace.md" },
+    { "src": "walk.trace.cpp", "out": "walk.trace.md" },
+    { "src": "rate.trace.cpp", "out": "rate.trace.md" }
+  ],
+  "runs": [
+    { "src": "mistakes.cpp", "out": "mistakes.run.md" }
+  ]
+}

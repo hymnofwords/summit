@@ -1,0 +1,127 @@
+{
+  "id": "STR-06",
+  "title": "Hard string patterns",
+  "aliases": [
+    "suffix array with range minimum",
+    "lcp of two suffixes",
+    "suffix automaton",
+    "distinct substrings online",
+    "endpos classes",
+    "longest common substring",
+    "Aho-Corasick DP",
+    "count strings avoiding patterns",
+    "eertree",
+    "palindromic tree",
+    "forbidden substrings",
+    "count distinct palindromes",
+    "hashing with binary search",
+    "compare substrings",
+    "Z function on hard problems",
+    "prefix function on s#reverse",
+    "shortest palindrome by adding in front",
+    "Lyndon factorisation",
+    "Duval algorithm",
+    "smallest rotation",
+    "de Bruijn sequence",
+    "string construction",
+    "necklaces",
+    "wildcard string matching",
+    "FFT on strings",
+    "convolution matching",
+    "count mismatches per shift",
+    "periodicity lemma",
+    "Fine-Wilf",
+    "runs",
+    "maximal repetitions",
+    "tandem repeats",
+    "squares in a string",
+    "Lyndon root",
+    "main theorem on runs"
+  ],
+  "summaryLine": "suffix array with LCP and data structures, suffix automaton, Aho–Corasick with DP, eertree, hashing with binary search, Z and prefix function on hard problems, string constructions, Lyndon words, strings with F…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "strings",
+    "string suffix structures"
+  ],
+  "ladderBlocks": [
+    144
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "STR-06.01",
+    "STR-06.02",
+    "STR-06.03",
+    "STR-06.04",
+    "STR-06.05",
+    "STR-06.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:163/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:954/I",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:547/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:587/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1090/J",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1466/G",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:700/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:666/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Suffix automaton",
+      "url": "https://cp-algorithms.com/string/suffix-automaton.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Lyndon factorization",
+      "url": "https://cp-algorithms.com/string/lyndon_factorization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Finding repetitions",
+      "url": "https://cp-algorithms.com/string/main_lorentz.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - String hashing",
+      "url": "https://cp-algorithms.com/string/string-hashing.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "STR-04",
+    "STR-05"
+  ]
+}

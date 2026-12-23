@@ -1,0 +1,65 @@
+{
+  "id": "RARE-11",
+  "title": "Fast subset convolution",
+  "aliases": [
+    "subset convolution",
+    "ranked zeta transform",
+    "covering product",
+    "OR convolution"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "fft"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-11.01"
+  ],
+  "sources": [
+    {
+      "book": "ARN",
+      "section": "504\u2013508",
+      "pages": [
+        504,
+        508
+      ],
+      "role": "required",
+      "note": "Required reading (\u00a716)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:subset_convolution",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:exp_of_set_power_series",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:log_of_set_power_series",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc321_g",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc253_h",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

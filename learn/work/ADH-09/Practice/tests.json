@@ -1,0 +1,304 @@
+[
+ {
+  "id": "01",
+  "title": "Two phones, every drop",
+  "tests": [
+   {
+    "input": "100 64",
+    "expected": "drop 14 safe\ndrop 27 safe\ndrop 39 safe\ndrop 50 safe\ndrop 60 safe\ndrop 69 break\ndrop 61 safe\ndrop 62 safe\ndrop 63 safe\ndrop 64 break\nanswer 64"
+   },
+   {
+    "input": "1 1",
+    "expected": "drop 1 break\nanswer 1"
+   },
+   {
+    "input": "1 2",
+    "expected": "drop 1 safe\nanswer 2"
+   },
+   {
+    "input": "10 11",
+    "expected": "drop 4 safe\ndrop 7 safe\ndrop 9 safe\ndrop 10 safe\nanswer 11"
+   },
+   {
+    "input": "6 1",
+    "expected": "drop 3 break\ndrop 1 break\nanswer 1"
+   },
+   {
+    "input": "100 101",
+    "expected": "drop 14 safe\ndrop 27 safe\ndrop 39 safe\ndrop 50 safe\ndrop 60 safe\ndrop 69 safe\ndrop 77 safe\ndrop 84 safe\ndrop 90 safe\ndrop 95 safe\ndrop 99 safe\ndrop 100 safe\nanswer 101"
+   },
+   {
+    "input": "105 105",
+    "expected": "drop 14 safe\ndrop 27 safe\ndrop 39 safe\ndrop 50 safe\ndrop 60 safe\ndrop 69 safe\ndrop 77 safe\ndrop 84 safe\ndrop 90 safe\ndrop 95 safe\ndrop 99 safe\ndrop 102 safe\ndrop 104 safe\ndrop 105 break\nanswer 105"
+   },
+   {
+    "input": "106 97",
+    "expected": "drop 15 safe\ndrop 29 safe\ndrop 42 safe\ndrop 54 safe\ndrop 65 safe\ndrop 75 safe\ndrop 84 safe\ndrop 92 safe\ndrop 99 break\ndrop 93 safe\ndrop 94 safe\ndrop 95 safe\ndrop 96 safe\ndrop 97 break\nanswer 97"
+   },
+   {
+    "input": "10000 9999",
+    "expected": "drop 141 safe\ndrop 281 safe\ndrop 420 safe\ndrop 558 safe\ndrop 695 safe\ndrop 831 safe\ndrop 966 safe\ndrop 1100 safe\ndrop 1233 safe\ndrop 1365 safe\ndrop 1496 safe\ndrop 1626 safe\ndrop 1755 safe\ndrop 1883 safe\ndrop 2010 safe\ndrop 2136 safe\ndrop 2261 safe\ndrop 2385 safe\ndrop 2508 safe\ndrop 2630 safe\ndrop 2751 safe\ndrop 2871 safe\ndrop 2990 safe\ndrop 3108 safe\ndrop 3225 safe\ndrop 3341 safe\ndrop 3456 safe\ndrop 3570 safe\ndrop 3683 safe\ndrop 3795 safe\ndrop 3906 safe\ndrop 4016 safe\ndrop 4125 safe\ndrop 4233 safe\ndrop 4340 safe\ndrop 4446 safe\ndrop 4551 safe\ndrop 4655 safe\ndrop 4758 safe\ndrop 4860 safe\ndrop 4961 safe\ndrop 5061 safe\ndrop 5160 safe\ndrop 5258 safe\ndrop 5355 safe\ndrop 5451 safe\ndrop 5546 safe\ndrop 5640 safe\ndrop 5733 safe\ndrop 5825 safe\ndrop 5916 safe\ndrop 6006 safe\ndrop 6095 safe\ndrop 6183 safe\ndrop 6270 safe\ndrop 6356 safe\ndrop 6441 safe\ndrop 6525 safe\ndrop 6608 safe\ndrop 6690 safe\ndrop 6771 safe\ndrop 6851 safe\ndrop 6930 safe\ndrop 7008 safe\ndrop 7085 safe\ndrop 7161 safe\ndrop 7236 safe\ndrop 7310 safe\ndrop 7383 safe\ndrop 7455 safe\ndrop 7526 safe\ndrop 7596 safe\ndrop 7665 safe\ndrop 7733 safe\ndrop 7800 safe\ndrop 7866 safe\ndrop 7931 safe\ndrop 7995 safe\ndrop 8058 safe\ndrop 8120 safe\ndrop 8181 safe\ndrop 8241 safe\ndrop 8300 safe\ndrop 8358 safe\ndrop 8415 safe\ndrop 8471 safe\ndrop 8526 safe\ndrop 8580 safe\ndrop 8633 safe\ndrop 8685 safe\ndrop 8736 safe\ndrop 8786 safe\ndrop 8835 safe\ndrop 8883 safe\ndrop 8930 safe\ndrop 8976 safe\ndrop 9021 safe\ndrop 9065 safe\ndrop 9108 safe\ndrop 9150 safe\ndrop 9191 safe\ndrop 9231 safe\ndrop 9270 safe\ndrop 9308 safe\ndrop 9345 safe\ndrop 9381 safe\ndrop 9416 safe\ndrop 9450 safe\ndrop 9483 safe\ndrop 9515 safe\ndrop 9546 safe\ndrop 9576 safe\ndrop 9605 safe\ndrop 9633 safe\ndrop 9660 safe\ndrop 9686 safe\ndrop 9711 safe\ndrop 9735 safe\ndrop 9758 safe\ndrop 9780 safe\ndrop 9801 safe\ndrop 9821 safe\ndrop 9840 safe\ndrop 9858 safe\ndrop 9875 safe\ndrop 9891 safe\ndrop 9906 safe\ndrop 9920 safe\ndrop 9933 safe\ndrop 9945 safe\ndrop 9956 safe\ndrop 9966 safe\ndrop 9975 safe\ndrop 9983 safe\ndrop 9990 safe\ndrop 9996 safe\ndrop 10000 break\ndrop 9997 safe\ndrop 9998 safe\ndrop 9999 break\nanswer 9999"
+   },
+   {
+    "input": "27 13",
+    "expected": "drop 7 safe\ndrop 13 break\ndrop 8 safe\ndrop 9 safe\ndrop 10 safe\ndrop 11 safe\ndrop 12 safe\nanswer 13"
+   },
+   {
+    "input": "3 4",
+    "expected": "drop 2 safe\ndrop 3 safe\nanswer 4"
+   },
+   {
+    "input": "36 14",
+    "expected": "drop 8 safe\ndrop 15 break\ndrop 9 safe\ndrop 10 safe\ndrop 11 safe\ndrop 12 safe\ndrop 13 safe\ndrop 14 break\nanswer 14"
+   },
+   {
+    "input": "46 6",
+    "expected": "drop 10 break\ndrop 1 safe\ndrop 2 safe\ndrop 3 safe\ndrop 4 safe\ndrop 5 safe\ndrop 6 break\nanswer 6"
+   },
+   {
+    "input": "80 9",
+    "expected": "drop 13 break\ndrop 1 safe\ndrop 2 safe\ndrop 3 safe\ndrop 4 safe\ndrop 5 safe\ndrop 6 safe\ndrop 7 safe\ndrop 8 safe\ndrop 9 break\nanswer 9"
+   },
+   {
+    "input": "4 5",
+    "expected": "drop 3 safe\ndrop 4 safe\nanswer 5"
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "title": "A summit, probe by probe",
+  "tests": [
+   {
+    "input": "12\n4 9 15 22 30 41 39 33 26 18 11 6",
+    "expected": "? 4 22\n? 9 26\n? 7 39\n? 10 18\n? 6 41\n? 8 33\n? 5 30\n! 6"
+   },
+   {
+    "input": "1\n5",
+    "expected": "? 1 5\n! 1"
+   },
+   {
+    "input": "2\n3 9",
+    "expected": "? 1 3\n? 2 9\n! 2"
+   },
+   {
+    "input": "2\n9 3",
+    "expected": "? 1 9\n? 2 3\n! 1"
+   },
+   {
+    "input": "3\n1 2 3",
+    "expected": "? 1 1\n? 2 2\n? 3 3\n! 3"
+   },
+   {
+    "input": "3\n3 2 1",
+    "expected": "? 1 3\n? 2 2\n? 3 1\n! 1"
+   },
+   {
+    "input": "12\n1 2 3 4 5 6 7 8 9 10 11 12",
+    "expected": "? 4 4\n? 9 9\n? 7 7\n? 10 10\n? 11 11\n? 12 12\n! 12"
+   },
+   {
+    "input": "12\n12 11 10 9 8 7 6 5 4 3 2 1",
+    "expected": "? 4 9\n? 9 4\n? 3 10\n? 6 7\n? 2 11\n? 1 12\n! 1"
+   },
+   {
+    "input": "7\n1 5 9 8 7 6 2",
+    "expected": "? 3 9\n? 5 7\n? 2 5\n? 4 8\n! 3"
+   },
+   {
+    "input": "4\n100000 99973 99959 99953",
+    "expected": "? 2 99973\n? 3 99959\n? 1 100000\n! 1"
+   },
+   {
+    "input": "15\n99842 99861 99875 99883 99884 99906 99925 99936 99937 99964 99972 99975 99994 100000 99987",
+    "expected": "? 5 99884\n? 11 99972\n? 9 99937\n? 12 99975\n? 14 100000\n? 13 99994\n? 15 99987\n! 14"
+   },
+   {
+    "input": "31\n99882 99883 99897 99923 99938 99962 99971 99990 100000 99983 99975 99955 99951 99945 99923 99915 99903 99892 99876 99854 99832 99824 99806 99792 99787 99782 99777 99752 99724 99714 99696",
+    "expected": "? 11 99975\n? 21 99832\n? 7 99971\n? 14 99945\n? 5 99938\n? 9 100000\n? 8 99990\n? 10 99983\n! 9"
+   },
+   {
+    "input": "19\n99716 99733 99746 99749 99762 99784 99789 99809 99835 99838 99864 99891 99904 99913 99929 99952 99960 99986 100000",
+    "expected": "? 7 99789\n? 13 99904\n? 11 99864\n? 16 99952\n? 14 99913\n? 17 99960\n? 18 99986\n? 19 100000\n! 19"
+   },
+   {
+    "input": "25\n99752 99763 99792 99814 99822 99844 99854 99871 99898 99902 99926 99936 99965 99991 99996 100000 99981 99965 99960 99955 99932 99914 99905 99900 99888",
+    "expected": "? 9 99898\n? 17 99981\n? 15 99996\n? 20 99955\n? 13 99965\n? 16 100000\n? 18 99965\n! 16"
+   },
+   {
+    "input": "21\n99950 99953 99979 99988 99993 100000 99995 99985 99970 99944 99924 99918 99894 99886 99856 99827 99806 99789 99780 99776 99773",
+    "expected": "? 7 99995\n? 15 99856\n? 5 99993\n? 10 99944\n? 3 99979\n? 8 99985\n? 6 100000\n! 6"
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "title": "Broken lamps with a free half",
+  "tests": [
+   {
+    "input": "16 0010000000000110",
+    "expected": "? 1 16 3\n? 1 8 1\n? 1 4 1\n? 1 2 0\n? 3 3 1\n? 9 12 0\n? 13 14 1\n? 13 13 0\n? 15 15 1\n! 3 3 14 15"
+   },
+   {
+    "input": "1 0",
+    "expected": "? 1 1 0\n! 0"
+   },
+   {
+    "input": "1 1",
+    "expected": "? 1 1 1\n! 1 1"
+   },
+   {
+    "input": "4 0000",
+    "expected": "? 1 4 0\n! 0"
+   },
+   {
+    "input": "4 1111",
+    "expected": "? 1 4 4\n! 4 1 2 3 4"
+   },
+   {
+    "input": "8 10000001",
+    "expected": "? 1 8 2\n? 1 4 1\n? 1 2 1\n? 1 1 1\n? 5 6 0\n? 7 7 0\n! 2 1 8"
+   },
+   {
+    "input": "7 0000001",
+    "expected": "? 1 7 1\n? 1 4 0\n? 5 6 0\n! 1 7"
+   },
+   {
+    "input": "9 100000000",
+    "expected": "? 1 9 1\n? 1 5 1\n? 1 3 1\n? 1 2 1\n? 1 1 1\n! 1 1"
+   },
+   {
+    "input": "17 00000001000100000",
+    "expected": "? 1 17 2\n? 1 9 1\n? 1 5 0\n? 6 7 0\n? 8 8 1\n? 10 13 1\n? 10 11 0\n? 12 12 1\n! 2 8 12"
+   },
+   {
+    "input": "6 000000",
+    "expected": "? 1 6 0\n! 0"
+   },
+   {
+    "input": "28 0000010100001001001011100101",
+    "expected": "? 1 28 10\n? 1 14 3\n? 1 7 1\n? 1 4 0\n? 5 6 1\n? 5 5 0\n? 8 11 1\n? 8 9 1\n? 8 8 1\n? 12 13 1\n? 12 12 0\n? 15 21 3\n? 15 18 1\n? 15 16 1\n? 15 15 0\n? 19 20 1\n? 19 19 1\n? 22 25 2\n? 22 23 2\n? 26 27 1\n? 26 26 1\n! 10 6 8 13 16 19 21 22 23 26 28"
+   },
+   {
+    "input": "17 01000000000000000",
+    "expected": "? 1 17 1\n? 1 9 1\n? 1 5 1\n? 1 3 1\n? 1 2 1\n? 1 1 0\n! 1 2"
+   },
+   {
+    "input": "16 1111110111111111",
+    "expected": "? 1 16 15\n? 1 8 7\n? 1 4 4\n? 5 6 2\n? 7 7 0\n! 15 1 2 3 4 5 6 8 9 10 11 12 13 14 15 16"
+   },
+   {
+    "input": "1 1",
+    "expected": "? 1 1 1\n! 1 1"
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "title": "The judge that waits",
+  "tests": [
+   {
+    "input": "20 5\n10 15 18 16 17",
+    "expected": "> 10\n> 5\n< 2\n> 1\n= 1"
+   },
+   {
+    "input": "1 2\n1 1",
+    "expected": "= 1\n= 1"
+   },
+   {
+    "input": "2 2\n1 2",
+    "expected": "> 1\n= 1"
+   },
+   {
+    "input": "10 3\n10 1 5",
+    "expected": "< 9\n> 8\n> 4"
+   },
+   {
+    "input": "10 4\n5 5 5 5",
+    "expected": "> 5\n> 5\n> 5\n> 5"
+   },
+   {
+    "input": "1000000000 3\n500000000 750000000 1",
+    "expected": "> 500000000\n> 250000000\n> 250000000"
+   },
+   {
+    "input": "7 6\n4 6 7 5 1 3",
+    "expected": "< 3\n< 3\n< 3\n< 3\n> 2\n< 1"
+   },
+   {
+    "input": "1000000000 8\n1000000000 1000000000 597438767 646515899 1000000000 139643992 606455764 500000000",
+    "expected": "< 999999999\n< 999999999\n< 597438766\n< 597438766\n< 597438766\n> 457794774\n< 457794774\n< 360356007"
+   },
+   {
+    "input": "1000000000 3\n1000000000 500000000 500000000",
+    "expected": "< 999999999\n< 499999999\n< 499999999"
+   },
+   {
+    "input": "1000000000 12\n1 1 273050055 500000000 1 1000000000 80709558 500000000 1 500000000 1000000000 1",
+    "expected": "> 999999999\n> 999999999\n> 726949945\n> 500000000\n> 500000000\n< 499999999\n> 499999999\n> 499999999\n> 499999999\n> 499999999\n< 499999999\n> 499999999"
+   },
+   {
+    "input": "472 5\n236 472 236 236 472",
+    "expected": "> 236\n< 235\n> 235\n> 235\n< 235"
+   },
+   {
+    "input": "361 5\n1 1 203 43 277",
+    "expected": "> 360\n> 360\n< 201\n> 159\n< 159"
+   },
+   {
+    "input": "200 5\n1 200 60 98 9",
+    "expected": "> 199\n< 198\n> 139\n> 101\n> 101"
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "title": "The budget auditor",
+  "tests": [
+   {
+    "input": "4\nB 1000 3\nD 100 2\nB 24 3\nD 1000 2",
+    "expected": "7\n14\n3\n45"
+   },
+   {
+    "input": "3\nB 1 2\nB 243 3\nB 244 3",
+    "expected": "0\n5\n6"
+   },
+   {
+    "input": "3\nD 1 1\nD 5000 1\nD 100000 20",
+    "expected": "1\n5000\n17"
+   },
+   {
+    "input": "2\nB 1000000000000000000 10\nB 1000000000000000000 2",
+    "expected": "18\n60"
+   },
+   {
+    "input": "3\nD 7 3\nD 8 3\nD 100000 2",
+    "expected": "3\n4\n447"
+   },
+   {
+    "input": "3\nD 7 6\nD 3 4\nD 1918 3",
+    "expected": "3\n2\n23"
+   },
+   {
+    "input": "1\nB 4194305 4",
+    "expected": "12"
+   },
+   {
+    "input": "6\nD 6 4\nD 3 6\nD 3 3\nD 1 2\nB 485905420638676671 7\nD 7 2",
+    "expected": "3\n2\n2\n1\n21\n4"
+   },
+   {
+    "input": "6\nB 777549185683667565 5\nB 625874293365378305 8\nB 458559577137799832 3\nB 386 2\nD 3 5\nD 3 1",
+    "expected": "26\n20\n38\n9\n2\n3"
+   },
+   {
+    "input": "7\nB 4194304 4\nD 100 6\nB 835 4\nD 6 1\nD 3 1\nB 946673382889801557 8\nD 642 6",
+    "expected": "11\n7\n5\n6\n3\n20\n10"
+   },
+   {
+    "input": "8\nD 3 2\nD 3 4\nD 573 4\nD 100 1\nD 7 5\nB 747657514850393923 6\nD 3 5\nB 244140626 5",
+    "expected": "2\n2\n12\n100\n3\n23\n2\n13"
+   }
+  ]
+ }
+]

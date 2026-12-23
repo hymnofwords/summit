@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="When do x and not x end in one component?">
+<title>When do x and not x end in one component?</title>
+<desc>Four components in a chain: not z; not x and not y; x and y; z. After forcing x there is an arrow from the second to the third. After forcing not z an arrow from z back to not z closes a cycle through all.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">When do x and not x end in one component?</text>
+<line x1="145" y1="130" x2="177" y2="130" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="169.1,134.3 177.0,130.0 169.1,125.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="460" y1="130" x2="492" y2="130" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="484.1,134.3 492.0,130.0 484.1,125.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="300" y1="130" x2="337" y2="130" stroke="var(--dg-accent)" stroke-width="3"/>
+<polyline points="329.1,134.3 337.0,130.0 329.1,125.7" fill="none" stroke="var(--dg-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="172" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">force x</text>
+<path d="M496.2 107.0 Q320.0 38.0 148.0 105.3" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="153.8,98.4 148.0,105.3 156.9,106.5" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">force not z: the arrow back closes a cycle through everything</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">with the orange arrow only: still solvable. With both: x and not x share a component, no solution</text>
+<rect x="25" y="107" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="135.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not z</text>
+<rect x="180" y="107" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="135.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not x, not y</text>
+<rect x="340" y="107" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="135.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x, y</text>
+<rect x="495" y="107" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="555" y="135.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">z</text>
+</svg>

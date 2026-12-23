@@ -1,0 +1,216 @@
+{
+  "id": "CPX-03",
+  "title": "Hard problems: NP-hardness and what to do",
+  "aliases": [
+    "P vs NP",
+    "what is NP-hard",
+    "NP-complete",
+    "verify a solution quickly",
+    "satisfiability",
+    "polynomial time reduction",
+    "why is there no fast algorithm",
+    "clique",
+    "vertex cover",
+    "independent set",
+    "graph colouring",
+    "set cover",
+    "subset sum",
+    "travelling salesman",
+    "pick the largest group with no conflicts",
+    "n at most 20",
+    "bitmask DP",
+    "Held-Karp",
+    "travelling salesman DP",
+    "DP over subsets",
+    "visited set as a mask",
+    "constraints tell the algorithm",
+    "meet in the middle",
+    "n is 40",
+    "split into two halves",
+    "subset sum with large values",
+    "sort one half and binary search",
+    "square root of 2^n",
+    "branch and bound",
+    "prune the search tree",
+    "upper bound",
+    "backtracking with pruning",
+    "knapsack with large weights",
+    "cut hopeless branches",
+    "pseudo-polynomial",
+    "subset sum DP",
+    "partition into two equal piles",
+    "sum of values is small",
+    "bitset subset sum",
+    "minimum difference of two groups",
+    "tree DP independent set",
+    "bipartite graph",
+    "Konig's theorem",
+    "maximum matching",
+    "minimum vertex cover",
+    "hard in general but easy on trees",
+    "planar or interval special case"
+  ],
+  "summaryLine": "P vs NP in plain terms, recognising NP-hard problems in disguise (TSP, clique, vertex cover, colouring, subset sum, set cover), and what small constraints are then telling you: bitmask DP, meet in the middle, b…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "brute force"
+  ],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "CPX-03.01",
+    "CPX-03.02",
+    "CPX-03.03",
+    "CPX-03.04",
+    "CPX-03.05",
+    "CPX-03.06",
+    "CPX-03.07"
+  ],
+  "sources": [
+    {
+      "book": "ERK",
+      "section": "ch.12 NP-Hardness (397–446)",
+      "pages": [
+        397,
+        446
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "8.6 (177–200)",
+      "pages": [
+        177,
+        200
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "8.1–8.4 (478–498)",
+      "pages": [
+        478,
+        498
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "368–401, 593–628",
+      "pages": [
+        368,
+        401
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "1343–1422",
+      "pages": [
+        1343,
+        1422
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "477–556, 579–597",
+      "pages": [
+        477,
+        556
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "KT continuation",
+      "pages": [
+        579,
+        597
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ADM continuation",
+      "pages": [
+        593,
+        628
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:550/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:888/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:366/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:687/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1285/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:678/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:912/E",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide - Bitmask DP",
+      "url": "https://usaco.guide/gold/dp-bitmasks",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Meet in the middle",
+      "url": "https://usaco.guide/gold/meet-in-the-middle",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Knapsack problems",
+      "url": "https://cp-algorithms.com/dynamic_programming/knapsack.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Bipartite matching",
+      "url": "https://cp-algorithms.com/graph/kuhn_maximum_bipartite_matching.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "CPX-02",
+    "DP-06",
+    "DP-04",
+    "GR-08"
+  ]
+}

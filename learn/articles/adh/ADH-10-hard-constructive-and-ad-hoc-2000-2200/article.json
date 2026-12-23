@@ -1,0 +1,145 @@
+{
+  "id": "ADH-10",
+  "title": "Hard constructive and ad hoc (2000–2200)",
+  "aliases": [
+    "invariant",
+    "parity argument",
+    "operations on a board",
+    "replace two by difference",
+    "what never changes",
+    "induction construction",
+    "recursive tiling",
+    "L-tromino",
+    "divide into quadrants",
+    "build from smaller",
+    "construct a tree",
+    "degree sequence",
+    "graph construction",
+    "Havel-Hakimi",
+    "sum of degrees",
+    "XOR construction",
+    "distinct numbers with given xor",
+    "high bits",
+    "bitwise construction",
+    "fix the last element",
+    "colouring argument",
+    "domino tiling",
+    "two cells removed",
+    "Gomory theorem",
+    "Hamiltonian cycle",
+    "exchange argument",
+    "custom sort order",
+    "minimum initial energy",
+    "gain first then loss",
+    "greedy with a clever order",
+    "grid construction",
+    "checkerboard fill",
+    "no adjacent consecutive",
+    "snake order",
+    "colour class ordering",
+    "permutation cycles",
+    "minimum swaps to sort",
+    "cycle decomposition",
+    "n minus cycles",
+    "transpositions",
+    "answer first",
+    "lower bound then construction",
+    "antichain partition",
+    "highest bit grouping",
+    "divisibility chain"
+  ],
+  "summaryLine": "invariants at 2000+, induction constructions, graph constructions, bitwise constructions, parity and colouring arguments, greedy with a clever order, grids, permutations and cycles, answer-first thinking",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "constructive algorithms"
+  ],
+  "ladderBlocks": [
+    118
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "ADH-10.01",
+    "ADH-10.02",
+    "ADH-10.03",
+    "ADH-10.04",
+    "ADH-10.05",
+    "ADH-10.06",
+    "ADH-10.07",
+    "ADH-10.08",
+    "ADH-10.09"
+  ],
+  "sources": [
+    {
+      "book": "ENG",
+      "section": "ch.1–4 (15–98)",
+      "pages": [
+        15,
+        98
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "ch.3 (74–120)",
+      "pages": [
+        74,
+        120
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LFC2",
+      "section": "(tagged tasks)",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1311/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1338/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1325/F",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1227/G",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1270/G",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1286/C2",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1103/C",
+      "order": 7
+    }
+  ],
+  "external": [],
+  "related": [
+    "ADH-07",
+    "ADH-08"
+  ]
+}

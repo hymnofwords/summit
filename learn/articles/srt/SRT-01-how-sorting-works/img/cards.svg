@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Slide the new card into the sorted part of the hand">
+<title>Slide the new card into the sorted part of the hand</title>
+<desc>A hand of sorted cards 3 7 9 where 7 and 9 have slid one place right to leave a gap after 3. The new card 4 is lifted above the gap and an arrow drops it in. Three cards 8 2 6 are not yet looked at.</desc>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the sorted part grows by one card at a time</text>
+<rect x="80" y="190" width="54" height="60" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="107" y="227.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="150" y="190" width="54" height="60" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="220" y="190" width="54" height="60" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="247" y="227.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="290" y="190" width="54" height="60" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="317" y="227.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="390" y="190" width="54" height="60" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="417" y="227.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="460" y="190" width="54" height="60" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="487" y="227.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="530" y="190" width="54" height="60" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="557" y="227.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<line x1="368" y1="170" x2="368" y2="270" stroke="var(--dg-muted)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="210" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">sorted part</text>
+<text x="510" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">not yet looked at</text>
+<rect x="150" y="70" width="54" height="60" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="177" y="107.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<line x1="177" y1="135" x2="177" y2="185" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="171,179 177,185 183,179" fill="none" stroke="var(--dg-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="105" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">next card</text>
+<text x="425" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7 and 9 slid one place right: two shifts</text>
+</svg>

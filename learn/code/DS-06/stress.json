@@ -1,0 +1,217 @@
+{
+ "seed": 20270324,
+ "suites": [
+  {
+   "name": "seats",
+   "targets": [
+    "seats.teach.cpp",
+    "seats.contest.cpp"
+   ],
+   "brute": "seats.brute.cpp",
+   "gen": "seats.gen.cpp",
+   "edge": "seats.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "coats",
+   "targets": [
+    "coats.teach.cpp",
+    "coats.contest.cpp"
+   ],
+   "brute": "coats.brute.cpp",
+   "gen": "coats.gen.cpp",
+   "edge": "coats.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "redundant",
+   "targets": [
+    "redundant.teach.cpp",
+    "redundant.contest.cpp"
+   ],
+   "brute": "redundant.brute.cpp",
+   "gen": "redundant.gen.cpp",
+   "edge": "redundant.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "widest",
+   "targets": [
+    "widest.teach.cpp",
+    "widest.contest.cpp"
+   ],
+   "brute": "widest.brute.cpp",
+   "gen": "widest.gen.cpp",
+   "edge": "widest.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "budget",
+   "targets": [
+    "budget.teach.cpp",
+    "budget.contest.cpp"
+   ],
+   "brute": "budget.brute.cpp",
+   "gen": "budget.gen.cpp",
+   "edge": "budget.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "contiguous",
+   "targets": [
+    "contiguous.teach.cpp",
+    "contiguous.contest.cpp"
+   ],
+   "brute": "contiguous.brute.cpp",
+   "gen": "contiguous.gen.cpp",
+   "edge": "contiguous.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "firstcut",
+   "targets": [
+    "firstcut.teach.cpp",
+    "firstcut.contest.cpp"
+   ],
+   "brute": "firstcut.brute.cpp",
+   "gen": "firstcut.gen.cpp",
+   "edge": "firstcut.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "crossing",
+   "targets": [
+    "crossing.teach.cpp",
+    "crossing.contest.cpp"
+   ],
+   "brute": "crossing.brute.cpp",
+   "gen": "crossing.gen.cpp",
+   "edge": "crossing.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rivals",
+   "targets": [
+    "rivals.teach.cpp",
+    "rivals.contest.cpp"
+   ],
+   "brute": "rivals.brute.cpp",
+   "gen": "rivals.gen.cpp",
+   "edge": "rivals.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "knights",
+   "targets": [
+    "knights.teach.cpp",
+    "knights.contest.cpp"
+   ],
+   "brute": "knights.brute.cpp",
+   "gen": "knights.gen.cpp",
+   "edge": "knights.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "heights",
+   "targets": [
+    "heights.teach.cpp",
+    "heights.contest.cpp"
+   ],
+   "brute": "heights.brute.cpp",
+   "gen": "heights.gen.cpp",
+   "edge": "heights.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cubes",
+   "targets": [
+    "cubes.teach.cpp",
+    "cubes.contest.cpp"
+   ],
+   "brute": "cubes.brute.cpp",
+   "gen": "cubes.gen.cpp",
+   "edge": "cubes.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "groups",
+   "targets": [
+    "groups.teach.cpp",
+    "groups.contest.cpp"
+   ],
+   "brute": "groups.brute.cpp",
+   "gen": "groups.gen.cpp",
+   "edge": "groups.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "undo",
+   "targets": [
+    "undo.teach.cpp",
+    "undo.contest.cpp"
+   ],
+   "brute": "undo.brute.cpp",
+   "gen": "undo.gen.cpp",
+   "edge": "undo.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "compress.trace.cpp",
+   "out": "compress.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "union.trace.cpp",
+   "out": "union.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "data.trace.cpp",
+   "out": "data.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "reverse.trace.cpp",
+   "out": "reverse.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "parity.trace.cpp",
+   "out": "parity.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "weighted.trace.cpp",
+   "out": "weighted.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "chain.run.cpp",
+   "out": "chain.run.md",
+   "build": "release"
+  },
+  {
+   "src": "heights.run.cpp",
+   "out": "heights.run.md",
+   "build": "release"
+  },
+  {
+   "src": "variants.run.cpp",
+   "out": "variants.run.md",
+   "build": "release"
+  },
+  {
+   "src": "alpha.run.cpp",
+   "out": "alpha.run.md",
+   "build": "release"
+  }
+ ]
+}

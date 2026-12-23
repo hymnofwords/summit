@@ -1,0 +1,257 @@
+{
+  "id": "GR-04",
+  "title": "Shortest paths",
+  "aliases": [
+    "Dijkstra",
+    "Dijkstra's algorithm",
+    "shortest path",
+    "shortest paths",
+    "priority queue Dijkstra",
+    "stale entries",
+    "lazy deletion",
+    "negative edges",
+    "negative cycle",
+    "Bellman-Ford",
+    "Bellman–Ford",
+    "SPFA",
+    "Floyd-Warshall",
+    "Floyd–Warshall",
+    "all pairs shortest paths",
+    "distance matrix",
+    "count shortest paths",
+    "number of shortest paths",
+    "Dijkstra on states",
+    "state graph Dijkstra",
+    "at most k edges",
+    "exactly k edges",
+    "difference constraints",
+    "second shortest path",
+    "k shortest walks",
+    "shortest path in a DAG",
+    "minimax path",
+    "bottleneck path",
+    "earliest arrival timetable",
+    "which shortest path algorithm"
+  ],
+  "summaryLine": "Dijkstra with a priority queue (skipping stale entries, `long long` distances), why negative edges break it, Dijkstra on states, counting shortest paths, fewest and most edges, Bellman–Ford and negative cycles,…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "graphs",
+    "shortest paths"
+  ],
+  "ladderBlocks": [
+    54
+  ],
+  "modules": [
+    "D01"
+  ],
+  "sectionOrder": [
+    "GR-04.01",
+    "GR-04.02",
+    "GR-04.03",
+    "GR-04.04",
+    "GR-04.05",
+    "GR-04.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.13 Shortest paths (133–141)",
+      "pages": [
+        133,
+        141
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.8–9 Shortest Paths, All-Pairs Shortest Paths (291–338)",
+      "pages": [
+        291,
+        338
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "7.3 (107–113)",
+      "pages": [
+        107,
+        113
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.4–4.5 (253–278)",
+      "pages": [
+        253,
+        278
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.22 (785–837)",
+      "pages": [
+        785,
+        837
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "224–228",
+      "pages": [
+        224,
+        228
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "785–857",
+      "pages": [
+        785,
+        857
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "163, 316–337",
+      "pages": [
+        163,
+        163
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "KT continuation",
+      "pages": [
+        316,
+        337
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "271–278",
+      "pages": [
+        271,
+        278
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "432",
+      "pages": [
+        432,
+        432
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:20/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:449/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:59/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:144/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:715/B",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1473/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:545/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:601/A",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:95/C",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1051/F",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Dijkstra's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Bellman–Ford algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Floyd–Warshall algorithm",
+      "url": "https://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Shortest path problem",
+      "url": "https://en.wikipedia.org/wiki/Shortest_path_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Priority queue",
+      "url": "https://en.wikipedia.org/wiki/Priority_queue",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Topological sorting",
+      "url": "https://en.wikipedia.org/wiki/Topological_sorting",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "GR-02",
+    "GR-03",
+    "GR-05",
+    "GR-06",
+    "GR-07",
+    "DS-06"
+  ]
+}

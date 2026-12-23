@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Keep the turning points">
+<title>Keep the turning points</title>
+<desc>A max-heap stores where the cost curve bends.</desc>
+<rect x="110" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">push 3</text>
+<rect x="240" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="300" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">push 1, pay 2</text>
+<rect x="370" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">push 2</text>
+<line x1="230" y1="100" x2="240" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="234,94 240,100 234,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="100" x2="370" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="364,94 370,100 364,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="170" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the largest bend is on top</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="How much of 256 MB common arrays use">
+<title>How much of 256 MB common arrays use</title>
+<desc>Bars for memory: ten million ints 39 MB, ten million long longs 77 MB, 5000 by 5000 ints 96 MB, 10000 by 10000 shorts 191 MB, 10000 by 10000 ints 382 MB which crosses the limit line.</desc>
+<text x="176" y="57" font-size="13" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">10^7 int</text>
+<rect x="190" y="40" width="37.05" height="24" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="235.05" y="57" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">39 MB</text>
+<text x="176" y="95" font-size="13" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">10^7 long long</text>
+<rect x="190" y="78" width="73.15" height="24" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="271.15" y="95" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">77 MB</text>
+<text x="176" y="133" font-size="13" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">5000 x 5000 int</text>
+<rect x="190" y="116" width="91.2" height="24" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="289.2" y="133" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">96 MB</text>
+<text x="176" y="171" font-size="13" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">10^4 x 10^4 short</text>
+<rect x="190" y="154" width="181.45" height="24" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="379.45" y="171" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">191 MB</text>
+<text x="176" y="209" font-size="13" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">10^4 x 10^4 int</text>
+<rect x="190" y="192" width="362.9" height="24" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="560.9" y="209" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">382 MB</text>
+<line x1="433.2" y1="26" x2="433.2" y2="232" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="433.2" y="20" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">limit 256 MB</text>
+<text x="320" y="256" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">256 MB = 268435456 bytes = 67108864 ints</text>
+</svg>

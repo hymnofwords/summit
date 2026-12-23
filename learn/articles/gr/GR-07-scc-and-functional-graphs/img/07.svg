@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="First meeting at 3, second at the entrance 2">
+<title>First meeting at 3, second at the entrance 2</title>
+<desc>A tail 0, 1 leads into the cycle 2, 3, 4. Slow and fast meet at 3. After slow goes back to 0 both meet at 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">First meeting at 3, second at the entrance 2</text>
+<line x1="79" y1="120" x2="138" y2="120" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="130.1,124.3 138.0,120.0 130.1,115.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="179" y1="120" x2="248" y2="120" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="240.1,124.3 248.0,120.0 240.1,115.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="287.6" y1="112.8" x2="359.6" y2="83.3" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="354.0,90.3 359.6,83.3 350.7,82.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="380" y1="94" x2="380" y2="148" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="375.7,140.1 380.0,148.0 384.3,140.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="362.7" y1="162.1" x2="290" y2="129.1" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="299.0,128.4 290.0,129.1 295.4,136.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">tail: 2 steps</text>
+<text x="338" y="126" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">cycle: 3</text>
+<text x="440" y="70" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">slow  1  2  3</text>
+<text x="440" y="92" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">fast  2  4  3</text>
+<text x="440" y="114" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">first meeting at 3</text>
+<text x="440" y="154" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">slow  0  1  2</text>
+<text x="440" y="176" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">fast  3  4  2</text>
+<text x="440" y="198" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">second meeting at 2</text>
+<text x="320" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">round one: slow moves 1, fast moves 2. Round two: slow restarts at 0, both move 1</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the second meeting is always the first vertex of the cycle</text>
+<rect x="41" y="101" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="141" y="101" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="251" y="101" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="270" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="361" y="56" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="80.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="361" y="151" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="175.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+</svg>

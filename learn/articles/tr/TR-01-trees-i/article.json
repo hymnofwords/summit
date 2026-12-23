@@ -1,0 +1,238 @@
+{
+  "id": "TR-01",
+  "title": "Trees I",
+  "aliases": [
+    "tree",
+    "trees",
+    "rooted tree",
+    "root of a tree",
+    "parent array",
+    "children and leaves",
+    "depth of a node",
+    "subtree size",
+    "height of a tree",
+    "n minus one edges",
+    "unique path in a tree",
+    "is it a tree",
+    "forest",
+    "binary tree",
+    "preorder",
+    "inorder",
+    "postorder",
+    "tree traversal",
+    "rebuild tree from traversals",
+    "sum of distances in a tree",
+    "edge contribution",
+    "first common ancestor",
+    "change the root",
+    "rerooting basics"
+  ],
+  "summaryLine": "properties (n − 1 edges, unique paths), rooting a tree, parent, depth and subtree size by DFS, simple counting on trees, binary trees and traversals",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "dfs and similar",
+    "trees"
+  ],
+  "ladderBlocks": [
+    47
+  ],
+  "modules": [
+    "D06"
+  ],
+  "sectionOrder": [
+    "TR-01.01",
+    "TR-01.02",
+    "TR-01.03",
+    "TR-01.04",
+    "TR-01.05",
+    "TR-01.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.14 \"Tree traversal\" (143–145)",
+      "pages": [
+        143,
+        145
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "10.1.1 (151–152)",
+      "pages": [
+        151,
+        152
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "12.11 Forests & Trees (535–542)",
+      "pages": [
+        535,
+        542
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "143–149",
+      "pages": [
+        143,
+        149
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "150–152",
+      "pages": [
+        150,
+        152
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "285",
+      "pages": [
+        285,
+        285
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "535",
+      "pages": [
+        535,
+        535
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "359, 1503",
+      "pages": [
+        359,
+        359
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        1503,
+        1503
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "EPI",
+      "section": "34–36",
+      "pages": [
+        34,
+        36
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1843/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1057/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:913/B",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:522/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1843/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1676/G",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1143/C",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1900/C",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:982/C",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1675/D",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Tree (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Tree traversal",
+      "url": "https://en.wikipedia.org/wiki/Tree_traversal",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Binary tree",
+      "url": "https://en.wikipedia.org/wiki/Binary_tree",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Cayley's formula",
+      "url": "https://en.wikipedia.org/wiki/Cayley%27s_formula",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Catalan number",
+      "url": "https://en.wikipedia.org/wiki/Catalan_number",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "GR-01",
+    "GR-02",
+    "TR-02",
+    "TR-03",
+    "TR-04",
+    "TR-05",
+    "DS-06",
+    "ADH-01"
+  ]
+}

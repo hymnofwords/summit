@@ -1,0 +1,72 @@
+{
+  "id": "RARE-13",
+  "title": "Heuristics and simulated annealing (optimisation contests)",
+  "aliases": [
+    "simulated annealing",
+    "hill climbing",
+    "local search",
+    "2-opt",
+    "optimisation contest"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "*special"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-13.01"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "687–720",
+      "pages": [
+        687,
+        720
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "412–430",
+      "pages": [
+        412,
+        430
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:future_contest_2020_qual_a",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:intro_heuristics_b",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:intro_heuristics_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:ahc011_a",
+      "order": 4
+    }
+  ],
+  "external": [],
+  "related": []
+}

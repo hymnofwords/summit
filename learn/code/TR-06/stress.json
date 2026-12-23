@@ -1,0 +1,26 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "sack and merge",
+      "targets": [
+        "main.cpp"
+      ],
+      "brute": "brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "longpath",
+      "targets": [
+        "longpath.main.cpp"
+      ],
+      "brute": "longpath.brute.cpp",
+      "gen": "longpath.gen.cpp",
+      "edge": "longpath.edge.txt",
+      "tests": 1000,
+      "compare": "tokens"
+    }
+  ]
+}

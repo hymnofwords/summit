@@ -1,0 +1,17 @@
+result: PASS
+tests: 4000
+edgeCases: 27
+seed: 20270101
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: balance.brute.cpp=sha256:f248e6dc9bbc2bae075997665d0b718a5daa3906ed61bf3c5949f22928dcaf09 balance.contest.cpp=sha256:127c2529d5a1d11406e37e1d0b7271cd86f0c411fad145d2f50b2b842f767592 balance.edge.txt=sha256:33ab8dcb3e58d6427b5f9559812fd944ab7f4a793b0483836675ae18bb00d762 balance.gen.cpp=sha256:7d3179d5800a4a004d2a64a790c391c59ed331f7e7dfbe2cf1702830a0526f98 balance.teach.cpp=sha256:82c84405bdb78a7ab77c9de7c9ecd8e86a778b268657e3d80ae232eb1b6d4e68 best.brute.cpp=sha256:2b8c509cdcd7119152451aafa631cd91e59415ac0e66b4ba057599b0d1925231 best.contest.cpp=sha256:f55f1e990d3ce12995829dea3a9d86f203a8af596d66bbabfc056bf2a7ed774d best.edge.txt=sha256:d00141e0c256dc821f07c8bb5c5121ac3cf2c57d4d8369af2eaf609b4d4b127c best.gen.cpp=sha256:80f9e00a9d79795d32b5c468fc75dadc0236b0fba565f0ee89107f45bae9a56a best.teach.cpp=sha256:63ece694e1c7a61802f212951efd194f5092fae1de1c8e89dc2ae78952915800 counting.cpp=sha256:3531240c3b78f96433e32fca206d0307e9a922924be86b6d368efecc24b806ed diff.cpp=sha256:b4ee9aac37268effe00628f54850a330784d989c90944a3da8642a1a862a1d2d kadane.cpp=sha256:55980a2af2bf2035f45d7f8fd9af2cc24d58ad77a52b8d3c9d16f205822f6277 letters.brute.cpp=sha256:9b73a0b0341ec0f66f073ea0aa794142d4b3f63cc8e94940bacbd098b4f51f6f letters.contest.cpp=sha256:1e8ed1c5d09dc32bc282701e1299fa8be1905890e636d438a0ab74558bfee500 letters.edge.txt=sha256:309ec8c3db67db5d5483153009097670e50d483310588daaf0d0f43716e91995 letters.gen.cpp=sha256:80760acf80a725c1f2b25108e58d08f4e9f7d9bd132dcccf7f8b09db259bc1ba letters.teach.cpp=sha256:d3ddb299ede46105beeef0532f1b3a6aa51b50737b1029f31cb03db7ee457299 prefix.cpp=sha256:3942ab5aa376c61dd7e6157fe20ebe47705bbdf8175e96f6c71489c07ff1858d roof.brute.cpp=sha256:72d4fe2d372ae84960d8f8ce94a349be753597bdd6b45d32825352ee46637774 roof.contest.cpp=sha256:729dfc9563fe585d30cb3b4ef05dbd90344d5634622ab2baa37fa63555ffb18c roof.edge.txt=sha256:b2f08630c80dfe43c8bd03bbec3b9ba98e56d14af864dd3c86750e21335fc055 roof.gen.cpp=sha256:d0e345ff622cbba6d7ca070c0774ac1d47821e3b705989e5e31712bdd7ccc39c roof.teach.cpp=sha256:deb68b979f73cb062b2e6c864a5c93c4f3a3647f10ba465d389119f2e7d5d355
+testedAt: 2026-12-20T22:22:01Z
+# suite letters: 1000 random + 5 edge, targets letters.teach.cpp, letters.contest.cpp vs letters.brute.cpp
+# suite balance: 1000 random + 7 edge, targets balance.teach.cpp, balance.contest.cpp vs balance.brute.cpp
+# suite roof: 1000 random + 7 edge, targets roof.teach.cpp, roof.contest.cpp vs roof.brute.cpp
+# suite best: 1000 random + 8 edge, targets best.teach.cpp, best.contest.cpp vs best.brute.cpp
+# trace prefix.trace.md regenerated from prefix.cpp
+# trace counting.trace.md regenerated from counting.cpp
+# trace diff.trace.md regenerated from diff.cpp
+# trace kadane.trace.md regenerated from kadane.cpp

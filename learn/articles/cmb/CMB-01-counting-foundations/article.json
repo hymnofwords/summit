@@ -1,0 +1,203 @@
+{
+  "id": "CMB-01",
+  "title": "Counting foundations",
+  "aliases": [
+    "counting",
+    "combinatorics",
+    "sum rule",
+    "product rule",
+    "rule of product",
+    "permutations",
+    "combinations",
+    "nCr",
+    "n choose k",
+    "binomial coefficient",
+    "factorial",
+    "Pascal's triangle",
+    "nCr mod p",
+    "inverse factorial",
+    "modular inverse",
+    "pigeonhole principle",
+    "complement counting",
+    "double counting",
+    "bijection",
+    "combinatorial proof",
+    "circular permutations",
+    "binomial theorem",
+    "hockey stick identity",
+    "Vandermonde"
+  ],
+  "summaryLine": "Count disjoint cases, staged choices and uniform overcounts, compute combinations exactly or modulo a suitable prime, and prove counts and existence with bijections and pigeonhole arguments.",
+  "status": "review",
+  "version": 2,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-10"
+  ],
+  "cfTags": [
+    "combinatorics",
+    "math"
+  ],
+  "ladderBlocks": [
+    43
+  ],
+  "modules": [
+    "C11",
+    "A06",
+    "A11"
+  ],
+  "sources": [
+    {
+      "book": "MCS",
+      "section": "15 Cardinality Rules",
+      "pages": [
+        663,
+        702
+      ],
+      "role": "required",
+      "note": "Bijection, product, sum, division and subset rules, pigeonhole, combinatorial proofs"
+    },
+    {
+      "book": "CPH",
+      "section": "22 Combinatorics: binomial coefficients",
+      "pages": [
+        217,
+        220
+      ],
+      "role": "also",
+      "note": "Two formulas for n choose k, properties, Pascal's triangle, boxes and balls"
+    },
+    {
+      "book": "GCP",
+      "section": "11.2.1 Binomial coefficients",
+      "pages": [
+        174,
+        177
+      ],
+      "role": "also",
+      "note": "The same material with figures"
+    },
+    {
+      "book": "PAPS",
+      "section": "15 Combinatorics (15.1 to 15.4)",
+      "pages": [
+        265,
+        281
+      ],
+      "role": "also",
+      "note": "Addition and multiplication principles, permutations, ordered subsets, exact computation of binomials"
+    },
+    {
+      "book": "CP4-2",
+      "section": "5.4.2 Binomial coefficients",
+      "pages": [
+        34,
+        37
+      ],
+      "role": "also",
+      "note": "Pascal DP and n choose k modulo a prime with Fermat's little theorem"
+    },
+    {
+      "book": "ZTZ",
+      "section": "3.3 The pigeonhole principle",
+      "pages": [
+        96,
+        103
+      ],
+      "role": "also",
+      "note": "Basic, intermediate and advanced pigeonhole"
+    },
+    {
+      "book": "ZTZ",
+      "section": "6.1 to 6.2 Counting, partitions and bijections",
+      "pages": [
+        205,
+        222
+      ],
+      "role": "also",
+      "note": "Permutations, combinations, combinatorial arguments, encoding, hockey stick, grid paths"
+    },
+    {
+      "book": "ENG",
+      "section": "4 The box principle; 5 Enumerative combinatorics",
+      "pages": [
+        73,
+        100
+      ],
+      "role": "also",
+      "note": "Box principle warm-ups and double counting a table"
+    },
+    {
+      "book": "CM",
+      "section": "5.1 Basic identities",
+      "pages": [
+        166,
+        184
+      ],
+      "role": "also",
+      "note": "Symmetry, absorption, addition, summation on the upper index, binomial theorem, Vandermonde"
+    },
+    {
+      "book": "CLRS",
+      "section": "C.1 Counting",
+      "pages": [
+        1514,
+        1521
+      ],
+      "role": "also",
+      "note": "Rules of sum and product, strings, permutations, combinations, binomial bounds"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "CP4-2",
+      "ref": "Exercises 5.4.2.1 to 5.4.2.3",
+      "page": 36
+    },
+    {
+      "book": "PAPS",
+      "ref": "The exercise with five binomial identities (end of 15.4)",
+      "page": 281
+    },
+    {
+      "book": "ZTZ",
+      "ref": "Problems 3.3.10 to 3.3.24",
+      "page": 103
+    }
+  ],
+  "practice": [
+    {
+      "id": "Codeforces:630/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:844/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:630/H",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1178/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1569/C",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms: Binomial coefficients",
+      "url": "https://cp-algorithms.com/combinatorics/binomial-coefficients.html"
+    },
+    {
+      "title": "USACO Guide: Combinatorics",
+      "url": "https://usaco.guide/gold/combo"
+    }
+  ],
+  "related": [],
+  "sectionOrder": null
+}

@@ -1,0 +1,17 @@
+result: PASS
+tests: 4000
+edgeCases: 28
+seed: 20270102
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: calm.brute.cpp=sha256:ea76f281063f1a5714fd864c168bc2b4b511ab93c49a9934ee2f7ea44c04001b calm.contest.cpp=sha256:ef4bbb7cd83614df025e112b189988507ff41379cb5ba5b4a90e4151fc9bf30e calm.edge.txt=sha256:9d5a803cdfc39ca3500934e164b8933858de975be03771ae4e37591ee4cf38be calm.gen.cpp=sha256:241d7c9afb76c72af2400ebc5fcc33000190b1d68cc30292cf2568dd01339fd0 calm.teach.cpp=sha256:49d7b51791ed3412d62ce8468156f13cdf24b5e96b51679badad262bcd1321af giftpairs.brute.cpp=sha256:64cd04f58aed18a5642a8179266e38a407f643406683c67f7ff8922478a4364b giftpairs.contest.cpp=sha256:63e56364f6f1edad8c8010de25660285392a7b4c316935c04f9b2c3e7d865501 giftpairs.edge.txt=sha256:26ea12444a4957c74dcec9422e7d3bfb85922a7971e853e2edb1d887307c70ca giftpairs.gen.cpp=sha256:fda210e60b2fe122354e9a4ff0c226133d9a732918f49e06230227990869898e giftpairs.teach.cpp=sha256:d176bbb40e5ebb7c5346594e74f9e70dd7c99758b4ffc015fa3003d7d89dc495 lists.brute.cpp=sha256:b3e3b7539414809ba20de3bc45d7062187fc534f8d7049dbfe983b786bc56529 lists.contest.cpp=sha256:85dd557eae56e16d1613e4b4f0e84865d21d2eec9c6574dde6d6bd2997ec4ab0 lists.edge.txt=sha256:3579203b54885a2c11be9b4630e2d13ece1465927f4f3c53e5e220cebaa06191 lists.gen.cpp=sha256:52b9c4fe2cc67735704411cb4f6989d46536cfac1a182a66ee8544119c647ab0 lists.teach.cpp=sha256:189d338fd75c0e322ac2e9abaa096447d447d9951e646768c7b9816434a70541 merge.cpp=sha256:f8dd13043bc4ddf9cd788299c2ac11d855314efa7d265c307ffa6ae0d0329344 pair.cpp=sha256:a90d3b0fb1e6c22e605f5a33bbff72966ad64c494aa7339fb4cb6dafa4ea9f59 triple.cpp=sha256:962b885c7b2465ad0b0c9f078404b609d0029979136f6485a3731112d3c41ac0 triples.brute.cpp=sha256:d2fef78915e30c9e8370d5d02af14c0fbb26d3eecc6aa60bc8216fe2b4f0a701 triples.contest.cpp=sha256:9cc7f78efda5a382f47058fdee806493cdbc942d8a00220094286671ee3dce0b triples.edge.txt=sha256:766428ab5b4a8d156adfcf5018f450c095e7290c9d69a5162988bbea7c6ce320 triples.gen.cpp=sha256:b0cfdd7aaa39c1bb65691a81c3fc72ea7073cda21354245a12f6c4f6a17c014f triples.teach.cpp=sha256:58e748573b53e90d5490ac94fcfb845c4bc95b199dbb738f306656873e27558e window.cpp=sha256:276b0858c5ce3c2486912d0ed102fe0387b864864cd44b2e64f6911e54eecce7
+testedAt: 2026-12-20T22:18:43Z
+# suite giftpairs: 1000 random + 8 edge, targets giftpairs.teach.cpp, giftpairs.contest.cpp vs giftpairs.brute.cpp
+# suite calm: 1000 random + 7 edge, targets calm.teach.cpp, calm.contest.cpp vs calm.brute.cpp
+# suite lists: 1000 random + 6 edge, targets lists.teach.cpp, lists.contest.cpp vs lists.brute.cpp
+# suite triples: 1000 random + 7 edge, targets triples.teach.cpp, triples.contest.cpp vs triples.brute.cpp
+# trace pair.trace.md regenerated from pair.cpp
+# trace window.trace.md regenerated from window.cpp
+# trace merge.trace.md regenerated from merge.cpp
+# trace triple.trace.md regenerated from triple.cpp

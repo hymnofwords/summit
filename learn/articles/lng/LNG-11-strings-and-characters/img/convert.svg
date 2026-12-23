@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Converting between text and numbers">
+<title>Converting between text and numbers</title>
+<desc>Bidirectional conversion diagram showing string &quot;12345&quot; converting to int/long long via stoi/stoll and back via to_string.</desc>
+<rect x="34" y="62" width="188" height="72" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="128" y="96" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&quot;12345&quot;</text>
+<text x="128" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">std::string</text>
+<rect x="418" y="62" width="188" height="72" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="512" y="96" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">12345</text>
+<text x="512" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">int / long long</text>
+<line x1="224" y1="82" x2="414" y2="82" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="408,76 414,82 408,88" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="72" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">stoi / stoll</text>
+<line x1="414" y1="114" x2="224" y2="114" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="230,108 224,114 230,120" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="136" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">to_string(x)</text>
+<text x="320" y="178" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-bad)">With 32-bit int, 2147483648 fits stoll but exceeds the stoi range.</text>
+</svg>

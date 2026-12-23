@@ -1,0 +1,167 @@
+{
+ "seed": 20271515,
+ "suites": [
+  {
+   "name": "hull",
+   "targets": [
+    "hull.teach.cpp",
+    "hull.contest.cpp"
+   ],
+   "brute": "hull.brute.cpp",
+   "gen": "hull.gen.cpp",
+   "edge": "hull.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "graham",
+   "targets": [
+    "graham.teach.cpp",
+    "graham.contest.cpp"
+   ],
+   "brute": "graham.brute.cpp",
+   "gen": "graham.gen.cpp",
+   "edge": "graham.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "closest",
+   "targets": [
+    "closest.teach.cpp",
+    "closest.contest.cpp"
+   ],
+   "brute": "closest.brute.cpp",
+   "gen": "closest.gen.cpp",
+   "edge": "closest.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "divide",
+   "targets": [
+    "divide.teach.cpp",
+    "divide.contest.cpp"
+   ],
+   "brute": "divide.brute.cpp",
+   "gen": "divide.gen.cpp",
+   "edge": "divide.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cross",
+   "targets": [
+    "cross.teach.cpp",
+    "cross.contest.cpp"
+   ],
+   "brute": "cross.brute.cpp",
+   "gen": "cross.gen.cpp",
+   "edge": "cross.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "union",
+   "targets": [
+    "union.teach.cpp",
+    "union.contest.cpp"
+   ],
+   "brute": "union.brute.cpp",
+   "gen": "union.gen.cpp",
+   "edge": "union.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "calipers",
+   "targets": [
+    "calipers.teach.cpp",
+    "calipers.contest.cpp"
+   ],
+   "brute": "calipers.brute.cpp",
+   "gen": "calipers.gen.cpp",
+   "edge": "calipers.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  },
+  {
+   "name": "angle",
+   "targets": [
+    "angle.teach.cpp",
+    "angle.contest.cpp"
+   ],
+   "brute": "angle.brute.cpp",
+   "gen": "angle.gen.cpp",
+   "edge": "angle.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "quadratic",
+   "targets": [
+    "quadratic.teach.cpp",
+    "quadratic.contest.cpp"
+   ],
+   "brute": "quadratic.brute.cpp",
+   "gen": "quadratic.gen.cpp",
+   "edge": "quadratic.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  },
+  {
+   "name": "circle",
+   "targets": [
+    "circle.teach.cpp",
+    "circle.contest.cpp"
+   ],
+   "brute": "circle.brute.cpp",
+   "gen": "circle.gen.cpp",
+   "edge": "circle.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  }
+ ],
+ "traces": [
+  {
+   "src": "hull.trace.cpp",
+   "out": "hull.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "closest.trace.cpp",
+   "out": "closest.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cross.trace.cpp",
+   "out": "cross.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "union.trace.cpp",
+   "out": "union.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "angle.trace.cpp",
+   "out": "angle.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "quadratic.trace.cpp",
+   "out": "quadratic.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "circle.trace.cpp",
+   "out": "circle.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "calipers.trace.cpp",
+   "out": "calipers.trace.md",
+   "build": "release"
+  }
+ ]
+}

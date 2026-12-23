@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Two probes at the same height">
+<title>Two probes at the same height</title>
+<desc>The curve (x - 6) squared from 0 to 12. Probes at 4 and 8 both have height 4. The parts outside 4 to 8 are dropped.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two probes at the same height</text>
+<polyline points="80.0,66.4 88.0,77.3 96.0,87.7 104.0,97.9 112.0,107.6 120.0,117.0 128.0,126.0 136.0,134.7 144.0,142.9 152.0,150.9 160.0,158.4 168.0,165.6 176.0,172.4 184.0,178.8 192.0,184.9 200.0,190.6 208.0,195.9 216.0,200.9 224.0,205.5 232.0,209.7 240.0,213.6 248.0,217.1 256.0,220.2 264.0,223.0 272.0,225.4 280.0,227.4 288.0,229.1 296.0,230.3 304.0,231.3 312.0,231.8 320.0,232.0 328.0,231.8 336.0,231.3 344.0,230.3 352.0,229.1 360.0,227.4 368.0,225.4 376.0,223.0 384.0,220.2 392.0,217.1 400.0,213.6 408.0,209.7 416.0,205.5 424.0,200.9 432.0,195.9 440.0,190.6 448.0,184.9 456.0,178.8 464.0,172.4 472.0,165.6 480.0,158.4 488.0,150.9 496.0,142.9 504.0,134.7 512.0,126.0 520.0,117.0 528.0,107.6 536.0,97.9 544.0,87.7 552.0,77.3 560.0,66.4" fill="none" stroke="var(--dg-edge)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="80" y1="236" x2="560" y2="236" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<line x1="80" y1="66.4" x2="80" y2="236" stroke="var(--dg-edge)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<circle cx="80" cy="66.4" r="5" fill="var(--dg-edge)" stroke="none"/>
+<line x1="240" y1="213.6" x2="240" y2="236" stroke="var(--dg-accent)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<circle cx="240" cy="213.6" r="5" fill="var(--dg-accent)" stroke="none"/>
+<line x1="400" y1="213.6" x2="400" y2="236" stroke="var(--dg-accent)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<circle cx="400" cy="213.6" r="5" fill="var(--dg-accent)" stroke="none"/>
+<line x1="560" y1="66.4" x2="560" y2="236" stroke="var(--dg-edge)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<circle cx="560" cy="66.4" r="5" fill="var(--dg-edge)" stroke="none"/>
+<text x="80" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">l = 0</text>
+<text x="240" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">m1 = 4</text>
+<text x="400" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">m2 = 8</text>
+<text x="560" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">r = 12</text>
+<text x="190" y="130" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">drop</text>
+<text x="450" y="130" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">drop</text>
+<text x="320" y="170" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">keep 4 to 8</text>
+<text x="320" y="196" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">both heights are 4</text>
+<text x="320" y="288" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">unequal heights: drop only the part behind the higher probe</text>
+</svg>

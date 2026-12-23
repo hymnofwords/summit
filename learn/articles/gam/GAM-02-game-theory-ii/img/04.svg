@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Only the odd stairs count">
+<title>Only the odd stairs count</title>
+<desc>Stairs 0 to 5 with counters 3, 4, 6, 2, 5 on stairs 1 to 5. The opponent moves 2 from stair 4 to 3. The reply moves the same 2 from stair 3 to 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Only the odd stairs count</text>
+<rect x="40" y="200" width="92" height="20" rx="2" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="86" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ground</text>
+<text x="86" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 0</text>
+<rect x="134" y="178" width="92" height="42" rx="2" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="180" y="168" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3</text>
+<text x="180" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 1</text>
+<rect x="228" y="156" width="92" height="64" rx="2" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="274" y="146" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="274" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 2</text>
+<rect x="322" y="134" width="92" height="86" rx="2" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="368" y="124" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">6</text>
+<text x="368" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 3</text>
+<rect x="416" y="112" width="92" height="108" rx="2" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="102" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="462" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 4</text>
+<rect x="510" y="90" width="92" height="130" rx="2" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="556" y="80" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5</text>
+<text x="556" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 5</text>
+<line x1="436" y1="62" x2="368" y2="84" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="374.2,77.5 368.0,84.0 376.8,85.7" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="383.669" y="49.0567" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">opponent: 2</text>
+<line x1="350" y1="92" x2="282" y2="114" stroke="var(--dg-ok)" stroke-width="1.8"/>
+<polyline points="288.2,107.5 282.0,114.0 290.8,115.7" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="289.637" y="73.348" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">you: the same 2</text>
+<text x="320" y="268" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">odd stairs: 3 XOR 6 XOR 5 = 0</text>
+<text x="320" y="312" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a move from an even stair can be passed on at once, so it changes nothing</text>
+</svg>

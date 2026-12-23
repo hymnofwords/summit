@@ -1,0 +1,18 @@
+result: PASS
+tests: 4000
+edgeCases: 40
+seed: 20270104
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: any.cpp=sha256:c5813f214a5bc8c1dbaad1088aeaec1adce6a0b6b5857859d51f8d28ff0bf0dd climbs.brute.cpp=sha256:dda14663be99e3245f23d431b021e40ae0af4d3d4a392ba468648935bdd95d22 climbs.contest.cpp=sha256:4f0e01a50e965cbc49cf1d5934e3f0fd71135ef579487cd677bbe793f8b4773d climbs.edge.txt=sha256:7c0467d8a473a0ca4e0f446b48fb9f6e86e27459f750aa3738f40fb52bd021fb climbs.gen.cpp=sha256:08eca13c6e8f9b95e0e25f32cf0767c853e65c3e409362d5ef0294520133f58f climbs.teach.cpp=sha256:91df638ece2030ce8be64f911c7fdc7ffbd018d467fdf136dc5bd3b15cbe05a5 flips.brute.cpp=sha256:7e8c38c846003d443aa1b147814545f6e409d8825eb01f1cb7df9b087b249bb1 flips.contest.cpp=sha256:9e022ff7c7b01b6202bbfb3b78d8377c84b1335551b6e03da7fdf1f9cbe7e78c flips.edge.txt=sha256:e819d9bb788396a7fbee5f0ceb8c3d3e35de2bcfd1002a874cb5974c047b75b5 flips.gen.cpp=sha256:de541d181b4f05b642949812016b6e3f68e13f0ce44613718866adddfee09cee flips.teach.cpp=sha256:37927ce414aa526bac9bfa2041dfc01d34e6783dfcaf63c1ec88311b1b0ca19c impossible.cpp=sha256:52ae7ec03181cfc52df0ab9e8964896065e476db2a57cb0d08b0528fd944aade pattern.cpp=sha256:33c1ad1981caf0885a4a5a3252d4f263b75075158b439fb25f259730aec1b0ca perm.cpp=sha256:e3ccb07f4147038f35d58936cb883da2b51148d99d75e56f10e72e5696876ad9 prizes.brute.cpp=sha256:97163bec7a44a43dd39c78bbea23172a8d9fd63127e6b43cb1446c34411ef289 prizes.contest.cpp=sha256:5f2d2ef9a6782b660fa5f24e08716dee93bffb044c3698090219ab443d66ee34 prizes.edge.txt=sha256:77a0270563cb4108ca0ea949e1913ed232a34da128226aaa5a7f189bc20d7421 prizes.gen.cpp=sha256:f56f86e3fd543c9232ed25a679a5168356189c42a51b9dc794aa7daf1048b0f0 prizes.teach.cpp=sha256:9284f740bd6e6e96a75a86d8acb781e9e6811ac610f619f158e22896d84c30ba smallcases.cpp=sha256:898aba97f53ca209beba82905054dc2001232723246cbc0b11522297c4ef1aeb tiles.brute.cpp=sha256:a8efbf9fc4f9990a604f24a54a4ce1996b32c90e42340243cc1d6e8caa18fbb2 tiles.contest.cpp=sha256:bc55bf3e267cad1a3dc007863f4a7327e04eb7a3226d24587850d0361a1434bc tiles.edge.txt=sha256:65dd99e7660fa7d56847246584482f37aa87180b5e3626b085f944402cd6f28b tiles.gen.cpp=sha256:d33c8d66dea9b4bf47dd429017fe5d7c9752d9d7d4cc99370dd036a04fa00637 tiles.teach.cpp=sha256:03816010a3ff9030c41a08e50de95036a58307f5f063ec80d87ac3a2cb7426f0
+testedAt: 2026-12-20T22:06:35Z
+# suite prizes: 1000 random + 10 edge, targets prizes.teach.cpp, prizes.contest.cpp vs prizes.brute.cpp
+# suite tiles: 1000 random + 12 edge, targets tiles.teach.cpp, tiles.contest.cpp vs tiles.brute.cpp
+# suite flips: 1000 random + 10 edge, targets flips.teach.cpp, flips.contest.cpp vs flips.brute.cpp
+# suite climbs: 1000 random + 8 edge, targets climbs.teach.cpp, climbs.contest.cpp vs climbs.brute.cpp
+# trace any.trace.md regenerated from any.cpp
+# trace smallcases.trace.md regenerated from smallcases.cpp
+# trace pattern.trace.md regenerated from pattern.cpp
+# trace impossible.trace.md regenerated from impossible.cpp
+# trace perm.trace.md regenerated from perm.cpp

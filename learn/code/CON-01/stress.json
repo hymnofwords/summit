@@ -1,0 +1,147 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {
+      "name": "tickets",
+      "targets": [
+        "tickets.teach.cpp"
+      ],
+      "brute": "tickets.brute.cpp",
+      "gen": "tickets.gen.cpp",
+      "edge": "tickets.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "returns",
+      "targets": [
+        "returns.teach.cpp"
+      ],
+      "brute": "returns.brute.cpp",
+      "gen": "returns.gen.cpp",
+      "edge": "returns.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "checker",
+      "targets": [
+        "checker.teach.cpp"
+      ],
+      "brute": "checker.brute.cpp",
+      "gen": "checker.gen.cpp",
+      "edge": "checker.edge.txt",
+      "tests": 1500
+    },
+    {
+      "name": "scoreboard",
+      "targets": [
+        "scoreboard.teach.cpp"
+      ],
+      "brute": "scoreboard.brute.cpp",
+      "gen": "scoreboard.gen.cpp",
+      "edge": "scoreboard.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "share.teach.cpp"
+  ],
+  "buildOnly": [
+    "speed.cpp",
+    "speedadd.cpp",
+    "clear.cpp",
+    "stack.cpp",
+    "readspeed.cpp",
+    "localarray.cpp",
+    "bug-prompt.cpp",
+    "bug-overflow.cpp",
+    "bug-slow.cpp",
+    "bug-index.cpp",
+    "bug-divzero.cpp",
+    "bug-return.cpp",
+    "bug-stack.cpp",
+    "bug-exception.cpp",
+    "bug-memory.cpp"
+  ],
+  "traces": [
+    {
+      "src": "judge.trace.cpp",
+      "input": "judge-good-first.trace.in",
+      "out": "judge-good-first.trace.md"
+    },
+    {
+      "src": "judge.trace.cpp",
+      "input": "judge-prompt-first.trace.in",
+      "out": "judge-prompt-first.trace.md"
+    },
+    {
+      "src": "judge.trace.cpp",
+      "input": "judge-border-first.trace.in",
+      "out": "judge-border-first.trace.md"
+    },
+    {
+      "src": "judge.trace.cpp",
+      "input": "judge-border-all.trace.in",
+      "out": "judge-border-all.trace.md"
+    },
+    {
+      "src": "statement.trace.cpp",
+      "input": "statement-sample.trace.in",
+      "out": "statement-sample.trace.md"
+    },
+    {
+      "src": "statement.trace.cpp",
+      "input": "statement-overflow.trace.in",
+      "out": "statement-overflow.trace.md"
+    },
+    {
+      "src": "formats.trace.cpp",
+      "input": "formats-count.trace.in",
+      "out": "formats-count.trace.md"
+    },
+    {
+      "src": "formats.trace.cpp",
+      "input": "formats-stop.trace.in",
+      "out": "formats-stop.trace.md"
+    },
+    {
+      "src": "formats.trace.cpp",
+      "input": "formats-eof.trace.in",
+      "out": "formats-eof.trace.md"
+    },
+    {
+      "src": "formats.trace.cpp",
+      "input": "formats-cases.trace.in",
+      "out": "formats-cases.trace.md"
+    },
+    {
+      "src": "checker-cases.trace.cpp",
+      "input": "checker-cases.trace.in",
+      "out": "checker-cases.trace.md"
+    },
+    {
+      "src": "sizes.trace.cpp",
+      "input": "sizes-types.trace.in",
+      "out": "sizes-types.trace.md"
+    },
+    {
+      "src": "sizes.trace.cpp",
+      "input": "sizes-grids.trace.in",
+      "out": "sizes-grids.trace.md"
+    },
+    {
+      "src": "scoreboard.trace.cpp",
+      "input": "scoreboard-icpc.trace.in",
+      "out": "scoreboard-icpc.trace.md"
+    },
+    {
+      "src": "scoreboard.trace.cpp",
+      "input": "scoreboard-atcoder.trace.in",
+      "out": "scoreboard-atcoder.trace.md"
+    },
+    {
+      "src": "ioi.trace.cpp",
+      "input": "ioi.trace.in",
+      "out": "ioi.trace.md"
+    }
+  ]
+}

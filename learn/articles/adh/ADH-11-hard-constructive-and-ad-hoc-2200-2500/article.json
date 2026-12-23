@@ -1,0 +1,117 @@
+{
+  "id": "ADH-11",
+  "title": "Hard constructive and ad hoc (2200–2500)",
+  "aliases": [
+    "parity of each component",
+    "T-join",
+    "count valid switch sets",
+    "balanced orientation",
+    "pair odd vertices",
+    "two rounds of swaps",
+    "permutation as two involutions",
+    "hidden tournament",
+    "Hamiltonian path by queries",
+    "spanning tree by set queries",
+    "interactive construction"
+  ],
+  "summaryLine": "the same ten themes as ADH-10, plus interactive constructions",
+  "status": "review",
+  "version": 2,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ADH-10",
+    "ADH-09"
+  ],
+  "cfTags": [
+    "constructive algorithms"
+  ],
+  "ladderBlocks": [
+    137
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "ADH-11.01",
+    "ADH-11.02"
+  ],
+  "sources": [
+    {
+      "book": "ENG",
+      "section": "strategy chapters (15–98, 219–234, 387 onward)",
+      "pages": [
+        15,
+        98
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ENG continuation",
+      "pages": [
+        219,
+        234
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ENG continuation",
+      "pages": [
+        387,
+        387
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "The Art and Craft of Problem Solving, 3rd edition (Paul Zeitz)",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LFC2",
+      "section": "Looking for a Challenge? 2 (2019)",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1254/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1205/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:317/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1470/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1148/F",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": [
+    "ADH-10",
+    "ADH-09"
+  ]
+}

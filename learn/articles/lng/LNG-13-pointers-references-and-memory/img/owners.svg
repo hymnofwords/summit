@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="One owner, shared owners and an observer">
+<title>One owner, shared owners and an observer</title>
+<desc>A unique_ptr is the only owner of its object. Two shared_ptrs own one object with count 2. A weak_ptr looks at it without adding to the count.</desc>
+<text x="140" y="28" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">unique_ptr</text>
+<rect x="30" y="60" width="80" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="70" y="85.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">p</text>
+<line x1="112" y1="80" x2="166" y2="80" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="160,74 166,80 160,86" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="170" y="60" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">object</text>
+<text x="145" y="134" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">p dies, object dies</text>
+<line x1="300" y1="20" x2="300" y2="206" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="470" y="28" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">shared_ptr, weak_ptr</text>
+<rect x="330" y="50" width="70" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="365" y="72.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="330" y="96" width="70" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="365" y="118.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<rect x="490" y="50" width="120" height="80" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="88" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">object</text>
+<text x="550" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">owners: 2</text>
+<line x1="402" y1="67" x2="486" y2="67" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="480,61 486,67 480,73" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="402" y1="113" x2="486" y2="113" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="480,107 486,113 480,119" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="160" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="365" y="182.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">look</text>
+<line x1="402" y1="177" x2="550" y2="177" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="550" y1="177" x2="550" y2="134" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="544,140 550,134 556,140" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">weak: not counted</text>
+<text x="320" y="230" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">In contests a vector is the owner, and an index does the pointing.</text>
+</svg>

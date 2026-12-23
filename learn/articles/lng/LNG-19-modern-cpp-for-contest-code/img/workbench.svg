@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="The cellar workbench: wide inside, narrow door">
+<title>The cellar workbench: wide inside, narrow door</title>
+<desc>A wide workbench holding a product of 120 bits inside the cellar. The door lets only 64-bit pieces in and out, so the result is reduced mod m before it goes out, or carried out one digit at a time.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">__int128 is the wide workbench; the door out is 64 bits</text>
+<rect x="30" y="56" width="120" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="81" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<text x="90" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">64 bits in</text>
+<rect x="30" y="130" width="120" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="155" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<text x="90" y="174" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">64 bits in</text>
+<line x1="150" y1="83" x2="230" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="224,104 230,110 224,116" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="157" x2="230" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="224,124 230,130 224,136" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="80" width="230" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="345" y="113" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a * b</text>
+<text x="345" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">up to 126 bits inside the cellar</text>
+<line x1="460" y1="115" x2="540" y2="115" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="534,109 540,115 534,121" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="80" width="110" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="595" y="113" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">% m</text>
+<text x="595" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">fits 64 bits</text>
+<text x="340" y="214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">to print it: carry the number out one digit at a time (printf has no format for it)</text>
+<text x="340" y="240" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">to read it: build it digit by digit from a string</text>
+<text x="340" y="276" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cost: the product is cheap; the remainder is a library call, about 5 times a 64-bit one</text>
+</svg>

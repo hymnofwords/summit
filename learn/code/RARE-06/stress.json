@@ -1,0 +1,70 @@
+{
+ "seed": 20272206,
+ "suites": [
+  {
+   "name": "convex",
+   "targets": [
+    "convex.teach.cpp",
+    "convex.contest.cpp"
+   ],
+   "brute": "convex.brute.cpp",
+   "gen": "convex.gen.cpp",
+   "edge": "convex.edge.txt",
+   "tests": 2000,
+   "compare": "tokens"
+  },
+  {
+   "name": "arbitrary",
+   "targets": [
+    "arbitrary.teach.cpp",
+    "arbitrary.contest.cpp"
+   ],
+   "brute": "arbitrary.brute.cpp",
+   "gen": "arbitrary.gen.cpp",
+   "edge": "arbitrary.edge.txt",
+   "tests": 2000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dc",
+   "targets": [
+    "dc.teach.cpp",
+    "dc.contest.cpp"
+   ],
+   "brute": "dc.brute.cpp",
+   "gen": "dc.gen.cpp",
+   "edge": "dc.edge.txt",
+   "tests": 2000,
+   "compare": "tokens"
+  },
+  {
+   "name": "monge",
+   "targets": [
+    "monge.teach.cpp",
+    "monge.contest.cpp"
+   ],
+   "brute": "monge.brute.cpp",
+   "gen": "monge.gen.cpp",
+   "edge": "monge.edge.txt",
+   "tests": 2000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "convex.trace.cpp",
+   "out": "convex.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "arbitrary.trace.cpp",
+   "out": "arbitrary.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "monge.trace.cpp",
+   "out": "monge.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {
+      "name": "forms",
+      "targets": [
+        "forms.cpp"
+      ],
+      "brute": "forms.brute.cpp",
+      "gen": "forms.gen.cpp",
+      "edge": "forms.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "flash",
+      "targets": [
+        "flash.teach.cpp",
+        "flash.contest.cpp"
+      ],
+      "brute": "flash.brute.cpp",
+      "gen": "flash.gen.cpp",
+      "edge": "flash.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "label",
+      "targets": [
+        "label.teach.cpp",
+        "label.contest.cpp"
+      ],
+      "brute": "label.brute.cpp",
+      "gen": "label.gen.cpp",
+      "edge": "label.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sensor",
+      "targets": [
+        "sensor.teach.cpp",
+        "sensor.contest.cpp"
+      ],
+      "brute": "sensor.brute.cpp",
+      "gen": "sensor.gen.cpp",
+      "edge": "sensor.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "cargo",
+      "targets": [
+        "cargo.teach.cpp",
+        "cargo.contest.cpp"
+      ],
+      "brute": "cargo.brute.cpp",
+      "gen": "cargo.gen.cpp",
+      "edge": "cargo.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "streak",
+      "targets": [
+        "streak.teach.cpp",
+        "streak.contest.cpp"
+      ],
+      "brute": "streak.brute.cpp",
+      "gen": "streak.gen.cpp",
+      "edge": "streak.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "flash.trace.cpp",
+      "input": "flash.trace.in",
+      "out": "flash.trace.md"
+    },
+    {
+      "src": "label.trace.cpp",
+      "input": "label.trace.in",
+      "out": "label.trace.md"
+    },
+    {
+      "src": "sensor.trace.cpp",
+      "input": "sensor.trace.in",
+      "out": "sensor.trace.md"
+    },
+    {
+      "src": "cargo.trace.cpp",
+      "input": "cargo.trace.in",
+      "out": "cargo.trace.md"
+    },
+    {
+      "src": "streak.trace.cpp",
+      "input": "streak.trace.in",
+      "out": "streak.trace.md"
+    }
+  ]
+}

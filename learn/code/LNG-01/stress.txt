@@ -1,0 +1,49 @@
+result: PASS
+tests: 2000
+edgeCases: 12
+seed: 20261218
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: bug-empty.cpp=sha256:ec2e54aeb10a3d76a26e01fc37408d93aaeffd7d42870028b21ae16298f382c9 bug-empty.in=sha256:620386ba3823914e57b8ce6f9d6deca801a92523cb7f5bf42e08583716871fdc bug-index.cpp=sha256:9da245d4d2b094f0dd67dc9c921cd0c9d341e8d9e6685522156345038e88473f bug-overflow.cpp=sha256:f2d24d724c5d45bf3604635de2f33052d4b2eee2f28e3b83c8ae3bfeebfb0ecb bug-overflow.in=sha256:879429e320b1aa57434b17467efd224e144d3f14f979f959afd59f72aa3e2b3e contains.cpp=sha256:164b7a269bf6e1946a47a72b292f54d9caad51cbc43e39ae81384525ccad30e9 deep.cpp=sha256:c248e69bf98d25a3a7a6417da6d4b32460f28d638a59cec28c55103e6c071689 deep.in=sha256:085c348f64a3b543e973a33749e90ba20847b99016a87e5228847597d61ce582 err-fixed.cpp=sha256:39c8e006c1efa3f872254792adf5281f0cde02b25c23dbea2b4700a0fd221518 err-fixed.in=sha256:92beac052e1a608a885c3feb21893dd2d45b1ff351f121dc84e6080bbc8db309 err-one.cpp=sha256:33f8e79113dfd326e90490bacfa4bac76e5fbfbb4ae23f1b91e4e44efa727622 err-three.cpp=sha256:9ac95ea4dfa025ee943610f5fccb3ff9dbb150c1b1f7493ab8b684987eeb0971 err-two.cpp=sha256:46a3556e0aaff632f103711b1000a555ad3aa3cb06a45b2d20f44a08311c94ed ferry-bug.cpp=sha256:dae4d3d2d7ec1c12187ff2a7efa4b64c9cd38f6288ac7ca6a3ac97f5b83230a9 ferry.brute.cpp=sha256:504e562b9bdae76818e9ec3ba928d226617503a5d4ae0f46d8fb6d974e039794 ferry.edge.txt=sha256:65ccc40246c2a621082caa8c0a4ffd49f3e1a23d96244fd14befbf88d4d88a88 ferry.gen.cpp=sha256:4fe6d3d952d6e0160346e72c8c8d928273d207284144a39148aac96787b382d0 ferry.teach.cpp=sha256:3154db633246c7e56668cdb7cd82b12e9159688805be27bed62d860cd4429a3e freezing.cpp=sha256:addbb18ed12c10bda7b620a512376edf7664b503d7f3351e155d2ddfd5102d09 freezing.in=sha256:791607cbee6b561dc9683d71fa700dbc61b137c8ff7b6a2783451b7d81d8884b hello.cpp=sha256:92c9723d44c4773d765e46b7ebf1f4fe956aa67aa32a4fc44c4d13d0a0617320 import-std.cpp=sha256:918014a3897e6e8e75b223962ee54143dabb1ca59bb28f13df8c90d3978bc9fd link.cpp=sha256:d479b9a022529419f1880792aab46154b07b90ecc32aaf8fa5f2f9e810e43b7f minimal.cpp=sha256:ef96372ef82df18c68fac8e8ea3e7ea6440ca86dc7a16cef8192c56dee5df3a6 minutes.brute.cpp=sha256:18ba462860eb4e4510b5ff4306b0c54d9506bfdd0235bec8fd5d9e344bdbe450 minutes.debug.cpp=sha256:7450b09106b22794b3c5653cae1b1e5d890994782eb1a707d79053358f0434ef minutes.debug.in=sha256:805764cf7160a1a574bf206a6feab11c2150cab9708b048b79c3f22d9eb87480 minutes.edge.txt=sha256:f2bc3c83a97b45524d9560468c01acea21ce31b6528ed9e0e79ada41c44ecaa6 minutes.gen.cpp=sha256:7748d87a51cb27717968cdc5f7c2ef65693440e249fb39caa56d181fa893b922 minutes.teach.cpp=sha256:db0069c2b3ea455fdde5f02d4141948736d6a56e5c2e00531afd4f2d94403155 opt.cpp=sha256:48b30d3743dc9d930de03f406aa4ff88f00f2f8bf88226af3ea79ce15a8bfb4c repair-done.cpp=sha256:a59dd3bbcdc13b8e48ca5a1ff4fe815fa9a5b2678abd1f6543a233c9f9e92580 repair-read.cpp=sha256:84674a0f45dcd8093eb9dabe779d6fd2fca122921106d03796aaf17df3af86dc repair-warn.cpp=sha256:64f0e712e8e0e84b68f50cdff6f15fc4ff53c4690d0c9f9a87cfd18868d771d4 repair.cpp=sha256:6068f1b1c8cf5c9c6b435349733043e2f378f178b9925b69d7d917380d3afa2d repair.in=sha256:113f5e48e63f4549eedf5788fb1a1c332ca515fb815cbbe48363855ea7de6aef return3.cpp=sha256:e6df83a1a9565e79193fcb9652807d2cbed53c1af55cee5556290354c132037f slowdown.cpp=sha256:c6baa7e74e8ca644fd9156ba25372412698ed6eada477a04b6bd59ab8460c82e warnings.cpp=sha256:02ac36c2e196770e9779728c2038911a5773fa5f31501146ff7f9d89663c1baa
+testedAt: 2026-12-21T01:12:15Z
+# suite minutes: 1000 random + 7 edge, targets minutes.teach.cpp vs minutes.brute.cpp
+# suite ferry: 1000 random + 5 edge, targets ferry.teach.cpp vs ferry.brute.cpp
+# compile+run hello.cpp: release and checking builds clean
+# compile+run minimal.cpp: release and checking builds clean
+# compile+run err-fixed.cpp: release and checking builds clean
+# compile+run minutes.debug.cpp: release and checking builds clean
+# build-only opt.cpp: compiles (buggy on purpose, not run)
+# build-only slowdown.cpp: compiles (buggy on purpose, not run)
+# build-only ferry-bug.cpp: compiles (buggy on purpose, not run)
+# diagnostics import-std.diag.md regenerated from import-std.cpp (compile failed as expected)
+# diagnostics err-three.diag.md regenerated from err-three.cpp (compile failed as expected)
+# diagnostics err-two.diag.md regenerated from err-two.cpp (compile failed as expected)
+# diagnostics err-one.diag.md regenerated from err-one.cpp (compile failed as expected)
+# diagnostics freezing-quiet.diag.md regenerated from freezing.cpp (compile ok as expected)
+# diagnostics freezing-wall.diag.md regenerated from freezing.cpp (compile ok as expected)
+# diagnostics warnings-none.diag.md regenerated from warnings.cpp (compile ok as expected)
+# diagnostics warnings-all.diag.md regenerated from warnings.cpp (compile ok as expected)
+# diagnostics warnings-werror.diag.md regenerated from warnings.cpp (compile failed as expected)
+# diagnostics link.diag.md regenerated from link.cpp (compile failed as expected)
+# diagnostics contains-old.diag.md regenerated from contains.cpp (compile failed as expected)
+# diagnostics ubsan-notrap.diag.md regenerated from bug-overflow.cpp (compile failed as expected)
+# diagnostics asan-mingw.diag.md regenerated from bug-overflow.cpp (compile failed as expected)
+# diagnostics repair.diag.md regenerated from repair.cpp (compile failed as expected)
+# diagnostics repair-warn.diag.md regenerated from repair-warn.cpp (compile ok as expected)
+# run hello.run.md regenerated from hello.cpp (exit 0)
+# run minimal.run.md regenerated from minimal.cpp (exit 0)
+# run return3.run.md regenerated from return3.cpp (exit 3 (0x3))
+# run err-fixed.run.md regenerated from err-fixed.cpp (exit 0)
+# run freezing.run.md regenerated from freezing.cpp (exit 0)
+# run contains.run.md regenerated from contains.cpp (exit 0)
+# run bug-index.release.run.md regenerated from bug-index.cpp (exit 0)
+# run bug-index.checking.run.md regenerated from bug-index.cpp (exit 3221226505 (0xC0000409))
+# run bug-empty.release.run.md regenerated from bug-empty.cpp (exit 3221225477 (0xC0000005))
+# run bug-empty.checking.run.md regenerated from bug-empty.cpp (exit 3221226505 (0xC0000409))
+# run bug-overflow.release.run.md regenerated from bug-overflow.cpp (exit 0)
+# run bug-overflow.checking.run.md regenerated from bug-overflow.cpp (exit 3221225501 (0xC000001D))
+# run deep.default.run.md regenerated from deep.cpp (exit 3221225725 (0xC00000FD))
+# run deep.bigstack.run.md regenerated from deep.cpp (exit 0)
+# run repair-read.checking.run.md regenerated from repair-read.cpp (exit 3221226505 (0xC0000409))
+# run repair-done.run.md regenerated from repair-done.cpp (exit 0)

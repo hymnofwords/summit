@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Simultaneous update with a snapshot vs in-place cascade">
+<title>Simultaneous update with a snapshot vs in-place cascade</title>
+<desc>Top row shows wrong in-place update on three tanks 10, 0, 0: tank 0 sends 5 to tank 1, then tank 1 immediately sends 2 to tank 2, giving 5, 3, 2. Bottom row shows correct snapshot update: all tanks read old 10, 0, 0 and write into next, giving 5, 5, 0.</desc>
+<text x="24" y="30" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">Wrong: update in place (10, 0, 0 -&gt; 5, 3, 2)</text>
+<rect x="30" y="44" width="88" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="74" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">5</text>
+<text x="74" y="84" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sent 5</text>
+<line x1="122" y1="70" x2="140" y2="70" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="134,64 140,70 134,76" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="144" y="44" width="88" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="188" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="188" y="84" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">read 5, sent 2</text>
+<line x1="236" y1="70" x2="254" y2="70" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="248,64 254,70 248,76" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="258" y="44" width="88" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="302" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="302" y="84" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">got 2 early!</text>
+<text x="384" y="74" font-size="12.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">Tank 1 forwarded water it just got.</text>
+<line x1="24" y1="118" x2="616" y2="118" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="24" y="146" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-ok)">Right: read cur, write next</text>
+<rect x="30" y="160" width="78" height="36" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="69" y="182.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">cur[0]=10</text>
+<line x1="69" y1="198" x2="69" y2="214" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="63,208 69,214 75,208" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="140" y="160" width="78" height="36" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="179" y="182.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">cur[1]=0</text>
+<line x1="179" y1="198" x2="179" y2="214" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="173,208 179,214 185,208" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="250" y="160" width="78" height="36" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="289" y="182.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">cur[2]=0</text>
+<line x1="289" y1="198" x2="289" y2="214" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="283,208 289,214 295,208" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="218" width="78" height="32" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="69" y="238.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">nxt[0]=5</text>
+<rect x="140" y="218" width="78" height="32" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="179" y="238.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">nxt[1]=5</text>
+<rect x="250" y="218" width="78" height="32" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="289" y="238.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">nxt[2]=0</text>
+<text x="380" y="182" font-size="12.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">All three cells read the frozen</text>
+<text x="380" y="200" font-size="12.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">snapshot cur = [10, 0, 0].</text>
+<text x="380" y="236" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-ok)">Then cur = nxt swaps rounds.</text>
+</svg>

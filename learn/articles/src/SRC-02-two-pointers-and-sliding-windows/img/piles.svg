@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="Two sorted piles of exam scripts merged by comparing the top ones">
+<title>Two sorted piles of exam scripts merged by comparing the top ones</title>
+<desc>List a holds 1, 4, 4, 9, 12 and list b holds 2, 4, 7, 12, 15, 20. After two steps the output holds 1 and 2. The pointer i is on the second 4 of a at position 1 and j is on the 4 of b at position 1. They are equal, so the value from a is taken first and the merge stays stable.</desc>
+<text x="340" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">take the smaller of the two front values; on a tie, take from a</text>
+<text x="18" y="82" font-size="16" font-weight="600" text-anchor="start" fill="var(--dg-muted)">a</text>
+<rect x="46" y="56" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="74" y="82.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1</text>
+<rect x="116" y="56" width="56" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="144" y="82.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="186" y="56" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="214" y="82.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="256" y="56" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="284" y="82.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="326" y="56" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="354" y="82.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">12</text>
+<text x="144" y="118" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">i</text>
+<text x="18" y="192" font-size="16" font-weight="600" text-anchor="start" fill="var(--dg-muted)">b</text>
+<rect x="46" y="166" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="74" y="192.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2</text>
+<rect x="116" y="166" width="56" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="144" y="192.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="186" y="166" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="214" y="192.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7</text>
+<rect x="256" y="166" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="284" y="192.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">12</text>
+<rect x="326" y="166" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="354" y="192.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">15</text>
+<rect x="396" y="166" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="424" y="192.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">20</text>
+<text x="144" y="228" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">j</text>
+<text x="18" y="290" font-size="16" font-weight="600" text-anchor="start" fill="var(--dg-muted)">out</text>
+<rect x="46" y="264" width="56" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="74" y="290.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="116" y="264" width="56" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="144" y="290.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="214" y="290" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">?</text>
+<text x="286" y="290" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">next: 4 and 4 tie, take from a (faded = already taken)</text>
+</svg>

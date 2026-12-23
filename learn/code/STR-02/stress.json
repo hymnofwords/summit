@@ -1,0 +1,16 @@
+{
+  "seed": 20261222,
+  "suites": [
+    { "name": "strings", "targets": ["main.cpp"], "brute": "brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 4000 }
+  ],
+  "compileOnly": ["teach01.cpp", "teach02.cpp", "teach03.cpp", "teach04.cpp", "teach05.cpp", "teach06.cpp", "anti.cpp", "birthday.cpp"],
+  "traces": [
+    { "src": "tr01.cpp", "out": "01.trace.md" },
+    { "src": "tr02.cpp", "out": "02.trace.md" },
+    { "src": "tr03.cpp", "out": "03.trace.md" },
+    { "src": "tr04.cpp", "out": "04.trace.md" },
+    { "src": "tr05.cpp", "out": "05.trace.md" },
+    { "src": "tr06.cpp", "out": "06.trace.md" },
+    { "src": "tr07.cpp", "out": "07.trace.md", "build": "release" }
+  ]
+}

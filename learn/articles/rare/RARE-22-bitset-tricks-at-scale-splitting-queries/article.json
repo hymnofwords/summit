@@ -1,0 +1,74 @@
+{
+  "id": "RARE-22",
+  "title": "Bitset tricks at scale; splitting queries into small and large",
+  "aliases": [
+    "bitset batching",
+    "small-to-large threshold",
+    "square root splitting with bitsets"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DS-16",
+    "DS-11"
+  ],
+  "cfTags": [
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-22.01"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "128–132",
+      "pages": [
+        128,
+        132
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:506/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:710/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:444/D",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc365_g",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1039/D",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Sqrt decomposition",
+      "url": "https://cp-algorithms.com/data_structures/sqrt_decomposition.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DS-16",
+    "DS-11"
+  ]
+}

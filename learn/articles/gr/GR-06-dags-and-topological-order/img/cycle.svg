@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Kahn gets stuck on a cycle">
+<title>Kahn gets stuck on a cycle</title>
+<desc>The seven tasks with one extra arrow from task six back to task three. Tasks one and two were taken. Tasks three, four and six form a cycle drawn in red, and tasks five and seven wait for them. Five tasks never reach counter zero.</desc>
+<text x="320" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">taken = green; stuck tasks still have a counter above 0</text>
+<line x1="85.2053" y1="142.397" x2="173.9" y2="98.0498" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="169.013,104.384 173.9,98.0498 165.901,98.159" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="85.2053" y1="157.603" x2="173.9" y2="201.95" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="165.901,201.841 173.9,201.95 169.013,195.616" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="207" y1="90" x2="292" y2="90" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="284.796,93.4797 292,90 284.796,86.5203" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="202.021" y1="197.979" x2="297.272" y2="102.728" stroke="var(--dg-bad)" stroke-width="3"/>
+<polyline points="294.639,110.282 297.272,102.728 289.718,105.361" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="207" y1="210" x2="292" y2="210" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="284.796,213.48 292,210 284.796,206.52" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="325.205" y1="97.6026" x2="413.9" y2="141.95" stroke="var(--dg-bad)" stroke-width="3"/>
+<polyline points="405.901,141.841 413.9,141.95 409.013,135.616" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="325.205" y1="202.397" x2="413.9" y2="158.05" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="409.013,164.384 413.9,158.05 405.901,158.159" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="413.508" y1="154.123" x2="207.463" y2="205.634" stroke="var(--dg-bad)" stroke-width="3"/>
+<polyline points="213.607,200.511 207.463,205.634 215.295,207.263" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="447" y1="150" x2="532" y2="150" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="524.796,153.48 532,150 524.796,146.52" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="326.492" y1="205.877" x2="532.537" y2="154.366" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="526.393,159.489 532.537,154.366 524.705,152.737" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="53" y="133" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="70" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="173" y="73" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="190" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="173" y="193" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3</text>
+<text x="190" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<rect x="293" y="73" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="310" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">4</text>
+<text x="328" y="70" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<rect x="293" y="193" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="310" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="310" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<rect x="413" y="133" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">6</text>
+<text x="448" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<rect x="533" y="133" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="568" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<text x="70" y="280" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">cycle 3 -&gt; 4 -&gt; 6 -&gt; 3: each task waits for the next one</text>
+<text x="70" y="306" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">tasks 5 and 7 are not on the cycle, but they wait for it</text>
+</svg>

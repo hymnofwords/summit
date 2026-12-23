@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20272208
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: bm.brute.cpp=sha256:ccd695daf64208cde3f3e3db4f3411123beecc76683b38bdb9e1e60520ea569b bm.contest.cpp=sha256:3d289a377c7d37795a44961657d65494e351c1323b1d4c872af92e403cc0f49b bm.edge.txt=sha256:3e6263c0bd9b6c31c73b5bb3b3c13198956717fbbb26174dc1a4e2fb1e179649 bm.gen.cpp=sha256:4175a66d059d3335041a1b10e0fa20783a2f410321bce40d69f591e96c547776 bm.teach.cpp=sha256:25c177fdc05d6b1088e02f0febd1560b3fc4a778d1de2da67092e4d0724df8c9 bm.trace.cpp=sha256:f3a8202cc5dd4e61938cdbdbab9a9f1c7ef32cedffe2e06dd02e29eabc838e9e kth.brute.cpp=sha256:c576b4ec8cb6455925d73e1149b68ce48a3a41a717e07e1b0bbf542866bebc05 kth.contest.cpp=sha256:12450428c2a68a3b17b2480a5895bf920b7b329f41d18635061aa969233b1606 kth.edge.txt=sha256:7fd998b85fe665339c63d370bd159a866ca16854035524564b4881bcef3a719f kth.gen.cpp=sha256:4034f6c8c772f524a4510a9c32079b2bb1c93dcc0cad9aaf7c11350a1bd3b1a8 kth.teach.cpp=sha256:24698b1aecf7d44d8f4b3b7d9e2008d7c3d6f7272a733f47aa20bde26b9b2c46 kth.trace.cpp=sha256:0d96d5ba9f36eb95b37489ffa26dfaf943c68fcba32eacb7b1683ae547b1dc2c walks.brute.cpp=sha256:a6f4cf5719555467aabc94172e3c3c0fb1afa2eb8fcdf06362fa04dbf81d9e55 walks.contest.cpp=sha256:4146be10f71fcf65e8635e97e405a037823a871909d33cd83e937d0a3c6ff232 walks.edge.txt=sha256:134328ff52f25ffb9f01f7bbc1755ffa7c87132f7e5f432fbdb7d87f34cb546b walks.gen.cpp=sha256:a2f4150a42ddea134bae3df01f3c81a1d6771bdffdda4c7871fc78ae4ba57d98 walks.teach.cpp=sha256:f6331cf72ca2c35242888965dec47569dcf74e6ede8017a2397de3eab2e2c7ea walks.trace.cpp=sha256:d2227a8ff8eb0620c592320875a59136737504aed6ffa2a70db97980629fb771
+testedAt: 2026-12-22T18:13:02Z
+# suite bm: 1000 random + 5 edge, targets bm.teach.cpp, bm.contest.cpp vs bm.brute.cpp
+# suite kth: 1000 random + 5 edge, targets kth.teach.cpp, kth.contest.cpp vs kth.brute.cpp
+# suite walks: 1000 random + 5 edge, targets walks.teach.cpp, walks.contest.cpp vs walks.brute.cpp
+# trace bm.trace.md regenerated from bm.trace.cpp
+# trace kth.trace.md regenerated from kth.trace.cpp
+# trace walks.trace.md regenerated from walks.trace.cpp

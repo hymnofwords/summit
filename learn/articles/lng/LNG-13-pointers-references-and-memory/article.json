@@ -1,0 +1,199 @@
+{
+  "id": "LNG-13",
+  "title": "Pointers, references and memory",
+  "aliases": [
+    "pointer",
+    "reference",
+    "address",
+    "address-of operator",
+    "dereference",
+    "nullptr",
+    "arrow operator",
+    "stack",
+    "heap",
+    "stack overflow",
+    "stack frame",
+    "new and delete",
+    "memory leak",
+    "global array",
+    "static storage",
+    "reset between test cases",
+    "memory limit",
+    "MLE",
+    "256 MB",
+    "bytes per int",
+    "rolling array",
+    "struct padding",
+    "bitset memory",
+    "dangling reference",
+    "iterator invalidation",
+    "lifetime",
+    "smart pointer",
+    "unique_ptr",
+    "shared_ptr",
+    "weak_ptr",
+    "linked list with indices"
+  ],
+  "summaryLine": "Addresses and array layout, pointers against references, the small stack and the large heap, global arrays with careful resets, memory-limit arithmetic (256 MB ≈ 64M ints) with five remedies for tables that do not fit, lifetimes and dangling references into vectors, and smart pointers with their contest replacement: nodes in a vector linked by index.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-04",
+    "LNG-09",
+    "LNG-10"
+  ],
+  "cfTags": [
+    "implementation",
+    "data structures"
+  ],
+  "ladderBlocks": [
+    13
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "LNG-13.01",
+    "LNG-13.02",
+    "LNG-13.03",
+    "LNG-13.04",
+    "LNG-13.05",
+    "LNG-13.06",
+    "LNG-13.07"
+  ],
+  "sources": [
+    {
+      "book": "MC",
+      "section": "11 Pointers",
+      "pages": [
+        175,
+        194
+      ],
+      "role": "required",
+      "note": "Address-of and dereference, pointer arithmetic, validity, null pointers, the arrow, arrays and pointers"
+    },
+    {
+      "book": "MC",
+      "section": "13 Storage",
+      "pages": [
+        206,
+        231
+      ],
+      "role": "required",
+      "note": "Dynamic allocation, storage duration, lifetime, initialisation, how the stack is used"
+    },
+    {
+      "book": "TOUR",
+      "section": "1.7 Pointers, Arrays, and References",
+      "chapter": "OEBPS/xhtml/ch01.xhtml",
+      "role": "also",
+      "note": "Pointers, references, range loops and the null pointer"
+    },
+    {
+      "book": "TOUR",
+      "section": "15.2 Pointers (smart pointers)",
+      "chapter": "OEBPS/xhtml/ch15.xhtml",
+      "role": "also",
+      "note": "Owning and non-owning pointers, dangling, unique_ptr and shared_ptr"
+    },
+    {
+      "book": "PEARLS",
+      "section": "Column 10 Squeezing Space",
+      "pages": [
+        112,
+        124
+      ],
+      "role": "also",
+      "note": "Sparse arrays, recomputing in place of storing, smaller types"
+    },
+    {
+      "book": "EMC",
+      "section": "Chapter 4 Smart Pointers (items 18–22)",
+      "pages": [
+        136,
+        175
+      ],
+      "role": "also",
+      "note": "Ownership, control blocks, cycles and weak_ptr, make functions"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc293_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc350_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc278_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc298_c",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1676/D",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc237_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc225_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc344_e",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "learncpp — Introduction to pointers",
+      "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-pointers/",
+      "kind": "reading"
+    },
+    {
+      "title": "learncpp — Lvalue references",
+      "url": "https://www.learncpp.com/cpp-tutorial/lvalue-references/",
+      "kind": "reading"
+    },
+    {
+      "title": "learncpp — The stack and the heap",
+      "url": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/",
+      "kind": "reading"
+    },
+    {
+      "title": "cppreference — Object lifetime",
+      "url": "https://en.cppreference.com/w/cpp/language/lifetime",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::vector::push_back (what is invalidated)",
+      "url": "https://en.cppreference.com/w/cpp/container/vector/push_back",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unique_ptr",
+      "url": "https://en.cppreference.com/w/cpp/memory/unique_ptr",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "LNG-04",
+    "LNG-09",
+    "LNG-10",
+    "LNG-14",
+    "LNG-15",
+    "LNG-16",
+    "CPX-01",
+    "GR-01"
+  ]
+}

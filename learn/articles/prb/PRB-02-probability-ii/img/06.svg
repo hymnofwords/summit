@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Same average, different spread">
+<title>Same average, different spread</title>
+<desc>Two score charts with the same mean of 5: one with all weight near 5, one with weight at 0 and 10.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">both average 5; variance tells them apart</text>
+<line x1="40" y1="190" x2="300" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="136" y="157.5" width="18" height="32.5" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="160" y="125" width="18" height="65" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="184" y="157.5" width="18" height="32.5" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="49" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="169" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="289" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="170" y="236" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">steady: variance 0.5</text>
+<line x1="340" y1="190" x2="600" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="340" y="125" width="18" height="65" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="580" y="125" width="18" height="65" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="349" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="469" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="589" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="470" y="236" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">wild: variance 25</text>
+</svg>

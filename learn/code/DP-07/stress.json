@@ -1,0 +1,143 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "one-way",
+   "targets": [
+    "01.cpp",
+    "01c.cpp"
+   ],
+   "brute": "01b.cpp",
+   "gen": "01g.cpp",
+   "edge": "01.edge",
+   "tests": 1000
+  },
+  {
+   "name": "two-way",
+   "targets": [
+    "01w.cpp"
+   ],
+   "brute": "01wb.cpp",
+   "gen": "01g.cpp",
+   "edge": "01.edge",
+   "tests": 1000
+  },
+  {
+   "name": "window chain",
+   "targets": [
+    "02.cpp"
+   ],
+   "brute": "02b.cpp",
+   "gen": "02g.cpp",
+   "edge": "02.edge",
+   "tests": 1000
+  },
+  {
+   "name": "prefix chain",
+   "targets": [
+    "02f.cpp"
+   ],
+   "brute": "02fb.cpp",
+   "gen": "02g.cpp",
+   "edge": "02.edge",
+   "tests": 1000
+  },
+  {
+   "name": "bookings",
+   "targets": [
+    "03.cpp",
+    "03c.cpp"
+   ],
+   "brute": "03b.cpp",
+   "gen": "03g.cpp",
+   "edge": "03.edge",
+   "tests": 1000
+  },
+  {
+   "name": "posts",
+   "targets": [
+    "04.cpp",
+    "04c.cpp"
+   ],
+   "brute": "04b.cpp",
+   "gen": "04g.cpp",
+   "edge": "04.edge",
+   "tests": 1000
+  },
+  {
+   "name": "balance",
+   "targets": [
+    "05.cpp",
+    "05m.cpp"
+   ],
+   "brute": "05b.cpp",
+   "gen": "05g.cpp",
+   "edge": "05.edge",
+   "tests": 1000
+  },
+  {
+   "name": "printers",
+   "targets": [
+    "06.cpp"
+   ],
+   "brute": "06b.cpp",
+   "gen": "06g.cpp",
+   "edge": "06.edge",
+   "tests": 1000
+  },
+  {
+   "name": "interleave",
+   "targets": [
+    "06i.cpp"
+   ],
+   "brute": "06ib.cpp",
+   "gen": "06ig.cpp",
+   "edge": "06i.edge",
+   "tests": 1000
+  },
+  {
+   "name": "loads",
+   "targets": [
+    "07.cpp"
+   ],
+   "brute": "07b.cpp",
+   "gen": "07g.cpp",
+   "edge": "07.edge",
+   "tests": 1000
+  }
+ ],
+ "compileOnly": [
+  "07p.cpp",
+  "07n.cpp"
+ ],
+ "traces": [
+  {
+   "src": "01t.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "02t.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "03t.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "04t.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "05t.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "06t.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "07t.cpp",
+   "out": "07.trace.md"
+  }
+ ]
+}

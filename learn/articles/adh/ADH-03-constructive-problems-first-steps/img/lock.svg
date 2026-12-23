@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="Many different keys open the same lock">
+<title>Many different keys open the same lock</title>
+<desc>Four candidate answers for four different positive numbers adding to 11, fed to a checker drawn as a lock. The answer 1 2 3 5 is accepted. The answers 1 2 4 4, 1 2 8 and 1 3 2 5 are rejected because a number repeats, only three numbers are given, and the order is not increasing.</desc>
+<text x="340" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">any key that fits the lock is accepted</text>
+<rect x="30" y="60" width="170" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="115" y="88.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1 2 3 5</text>
+<line x1="204" y1="82" x2="330" y2="82" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="324,76 330,82 324,88" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="122" width="170" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="150.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1 2 4 4</text>
+<line x1="204" y1="144" x2="330" y2="144" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="324,138 330,144 324,150" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="184" width="170" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="212.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1 2 8</text>
+<line x1="204" y1="206" x2="330" y2="206" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="324,200 330,206 324,212" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="246" width="170" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="274.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1 3 2 5</text>
+<line x1="204" y1="268" x2="330" y2="268" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="324,262 330,268 324,274" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="340" y="96" width="150" height="110" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="149" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">checker</text>
+<text x="415" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the lock</text>
+<text x="500" y="82" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">accepted</text>
+<text x="500" y="100" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">sum 11, all different</text>
+<text x="500" y="144" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">rejected</text>
+<text x="500" y="162" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">a number repeats</text>
+<text x="500" y="206" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">rejected</text>
+<text x="500" y="224" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">only three numbers</text>
+<text x="500" y="268" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">rejected</text>
+<text x="500" y="286" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">order is not increasing</text>
+<text x="340" y="318" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">k = 4, S = 11: your job is to find one key, and the checker does the rest</text>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "seed": 20261225,
+  "suites": [
+    {
+      "name": "triples",
+      "targets": [
+        "triples.teach.cpp",
+        "triples.contest.cpp"
+      ],
+      "brute": "triples.brute.cpp",
+      "gen": "triples.gen.cpp",
+      "edge": "triples.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "subsetsum",
+      "targets": [
+        "subsetsum.teach.cpp",
+        "subsetsum.contest.cpp"
+      ],
+      "brute": "subsetsum.brute.cpp",
+      "gen": "subsetsum.gen.cpp",
+      "edge": "subsetsum.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "route",
+      "targets": [
+        "route.teach.cpp",
+        "route.contest.cpp"
+      ],
+      "brute": "route.brute.cpp",
+      "gen": "route.gen.cpp",
+      "edge": "route.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "price",
+      "targets": [
+        "price.teach.cpp",
+        "price.contest.cpp"
+      ],
+      "brute": "price.brute.cpp",
+      "gen": "price.gen.cpp",
+      "edge": "price.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "traces": [
+    {
+      "src": "clock.cpp",
+      "out": "clock.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "steps.cpp",
+      "out": "steps.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "pairs.cpp",
+      "out": "pairs.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "subsets.cpp",
+      "out": "subsets.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "perms.cpp",
+      "out": "perms.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "params.cpp",
+      "out": "params.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "checker.cpp",
+      "out": "checker.trace.md",
+      "build": "release"
+    }
+  ]
+}

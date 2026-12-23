@@ -1,0 +1,194 @@
+{
+  "id": "DS-01",
+  "title": "Counting with arrays and maps",
+  "aliases": [
+    "counting with arrays and maps",
+    "frequency array",
+    "count array",
+    "histogram",
+    "bucket counting",
+    "cnt[x]++",
+    "mode of a list",
+    "most common value",
+    "mex",
+    "count of counts",
+    "anagram check",
+    "coordinate compression",
+    "map",
+    "unordered_map",
+    "word frequency",
+    "count with a map",
+    "operator[] inserts",
+    "find vs operator[]",
+    "equal pairs",
+    "c(c-1)/2",
+    "count pairs by key",
+    "group by key",
+    "map of vectors",
+    "canonical key",
+    "anagram groups",
+    "equal fractions",
+    "reduce a fraction",
+    "normalised key"
+  ],
+  "summaryLine": "Counting and grouping with arrays and maps: a frequency array with one counter per small value (mode, mex, anagram checks, offsets, reset between test cases), map and unordered_map for values up to 10^18 (reading without inserting, sorted order, compression), counting equal pairs with c(c-1)/2 after rewriting the condition as a key, and grouping items by a canonical key such as sorted letters or a fraction in lowest terms.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    25
+  ],
+  "modules": [
+    "A06"
+  ],
+  "sectionOrder": [
+    "DS-01.01",
+    "DS-01.02",
+    "DS-01.03",
+    "DS-01.04"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Map structures\" (48)",
+      "pages": [
+        48,
+        48
+      ],
+      "role": "required",
+      "note": "Maps as generalised arrays: map and unordered_map, default values on first access"
+    },
+    {
+      "book": "GCP",
+      "section": "5.2.2 Maps (77)",
+      "pages": [
+        77,
+        77
+      ],
+      "role": "also",
+      "note": "Maps in contest programming: key-value pairs, tree versus hash costs"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.3.2 Hash table (111–113)",
+      "pages": [
+        111,
+        113
+      ],
+      "role": "also",
+      "note": "Hash tables, library solutions, direct addressing tables, reserve and load factor"
+    },
+    {
+      "book": "EPI",
+      "section": "Hash tables (52)",
+      "pages": [
+        52,
+        52
+      ],
+      "role": "also",
+      "note": "Hash table library functions and the letter-counting problem"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc163_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc171_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:arc103_a",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc159_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc206_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc081_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc187_c",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc231_c",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::map",
+      "url": "https://en.cppreference.com/w/cpp/container/map",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unordered_map",
+      "url": "https://en.cppreference.com/w/cpp/container/unordered_map",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::map::operator[]",
+      "url": "https://en.cppreference.com/w/cpp/container/map/operator_at",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unordered_map::reserve",
+      "url": "https://en.cppreference.com/w/cpp/container/unordered_map/reserve",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Histogram",
+      "url": "https://en.wikipedia.org/wiki/Histogram",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Counting sort",
+      "url": "https://en.wikipedia.org/wiki/Counting_sort",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Anagram",
+      "url": "https://en.wikipedia.org/wiki/Anagram",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Canonical form",
+      "url": "https://en.wikipedia.org/wiki/Canonical_form",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Equivalence class",
+      "url": "https://en.wikipedia.org/wiki/Equivalence_class",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "LNG-17",
+    "LNG-18",
+    "DS-02",
+    "SRT-01",
+    "CMB-01",
+    "STR-01"
+  ]
+}

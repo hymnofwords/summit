@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Piles 3, 4, 5: make every column even">
+<title>Piles 3, 4, 5: make every column even</title>
+<desc>Binary columns 4, 2, 1. Before: 011, 100, 101 with XOR 010. After taking two from the pile of 3: 001, 100, 101 with XOR 000.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Piles 3, 4, 5: make every column even</text>
+<text x="175" y="50" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">before</text>
+<text x="98" y="84" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">pile 3</text>
+<rect x="110" y="62" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="129" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="154" y="62" width="38" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="173" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="198" y="62" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="98" y="126" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">pile 4</text>
+<rect x="110" y="104" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="129" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="154" y="104" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="173" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="198" y="104" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="98" y="168" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">pile 5</text>
+<rect x="110" y="146" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="129" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="154" y="146" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="173" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="198" y="146" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="98" y="222" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">XOR</text>
+<rect x="110" y="200" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="129" y="222.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="154" y="200" width="38" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="173" y="222.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="198" y="200" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="222.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<line x1="110" y1="192" x2="236" y2="192" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="485" y="50" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after</text>
+<text x="408" y="84" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">pile 1</text>
+<rect x="420" y="62" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="439" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="464" y="62" width="38" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="483" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="508" y="62" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="527" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="408" y="126" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">pile 4</text>
+<rect x="420" y="104" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="439" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="464" y="104" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="483" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="508" y="104" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="527" y="126.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="408" y="168" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">pile 5</text>
+<rect x="420" y="146" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="439" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="464" y="146" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="483" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="508" y="146" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="527" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="408" y="222" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">XOR</text>
+<rect x="420" y="200" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="439" y="222.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0</text>
+<rect x="464" y="200" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="483" y="222.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0</text>
+<rect x="508" y="200" width="38" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="527" y="222.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0</text>
+<line x1="420" y1="192" x2="546" y2="192" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="258" y1="79" x2="340" y2="79" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="332.1,83.3 340.0,79.0 332.1,74.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="298" y="64" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">take 2</text>
+<text x="320" y="278" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the middle column was odd; pile 3 has a 1 there, so it can repair it: 3 XOR 2 = 1</text>
+</svg>

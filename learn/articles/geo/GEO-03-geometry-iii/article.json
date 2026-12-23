@@ -1,0 +1,219 @@
+{
+  "id": "GEO-03",
+  "title": "Geometry III",
+  "aliases": [
+    "half-plane intersection",
+    "clip a polygon",
+    "feasible region",
+    "linear constraints in two variables",
+    "kernel of a polygon",
+    "point in convex polygon",
+    "logarithmic query",
+    "binary search on a fan",
+    "many point queries",
+    "wedge search",
+    "Minkowski sum",
+    "merge edges by angle",
+    "convex polygon addition",
+    "distance between convex polygons",
+    "collision of shapes",
+    "circle line intersection",
+    "circle circle intersection",
+    "tangent",
+    "circumcircle",
+    "radical line",
+    "minimum enclosing circle",
+    "Welzl",
+    "randomised incremental",
+    "smallest circle containing all points",
+    "facility location",
+    "polar angle sort",
+    "sort by angle without atan2",
+    "half plane then cross product",
+    "angular sweep",
+    "exact angle comparison",
+    "cut polygon by a line",
+    "split area",
+    "clip convex polygon",
+    "area on each side",
+    "bisecting line",
+    "3D vectors",
+    "cross product in space",
+    "triple product volume",
+    "coplanarity test",
+    "distance to a plane"
+  ],
+  "summaryLine": "half-plane intersection, point in a convex polygon in O(log n), Minkowski sums, circles (circle–line, circle–circle, tangents, circumcircle), minimum enclosing circle (Welzl), sorting by polar angle, cutting a …, Simpson, Helly",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "geometry"
+  ],
+  "ladderBlocks": [
+    133
+  ],
+  "modules": [
+    "G06",
+    "G12"
+  ],
+  "sectionOrder": [
+    "GEO-03.01",
+    "GEO-03.02",
+    "GEO-03.03",
+    "GEO-03.04",
+    "GEO-03.05",
+    "GEO-03.06",
+    "GEO-03.07",
+    "GEO-03.08",
+    "GEO-03.09",
+    "GEO-03.10"
+  ],
+  "sources": [
+    {
+      "book": "LEC",
+      "section": "Circles (67–74) and 3D geometry (75–116)",
+      "pages": [
+        67,
+        74
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "LEC",
+      "section": "LEC continuation",
+      "pages": [
+        75,
+        116
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "7.2.3, 7.3.6, 7.4 (112–113, 124–125, 132–133)",
+      "pages": [
+        112,
+        113
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        124,
+        125
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        132,
+        133
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "20.16 Minkowski sum (682–684)",
+      "pages": [
+        682,
+        684
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LEC",
+      "section": "67–116",
+      "pages": [
+        67,
+        116
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "638–644, 682–684",
+      "pages": [
+        638,
+        644
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:87/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:600/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:613/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:340/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:933/C",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1163/C1",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1284/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1195/F",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Minkowski sum",
+      "url": "https://cp-algorithms.com/geometry/minkowski.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Minimum enclosing circle",
+      "url": "https://cp-algorithms.com/geometry/enclosing-circle.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Point in convex polygon",
+      "url": "https://cp-algorithms.com/geometry/point-in-convex-polygon.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GEO-01",
+    "GEO-02"
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Coins on a queue made of two stacks">
+<title>Coins on a queue made of two stacks</title>
+<desc>Each element in the in stack carries two coins. When the out stack is empty, each element pays for its own pop and push with those coins.</desc>
+<text x="160" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">in stack</text>
+<text x="480" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">out stack</text>
+<rect x="100" y="50" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="75.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="245" y="76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">●●</text>
+<rect x="100" y="98" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="123.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="245" y="124" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">●●</text>
+<rect x="100" y="146" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="171.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="245" y="172" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">●●</text>
+<rect x="420" y="50" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="75.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="420" y="98" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="123.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="420" y="146" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="171.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<line x1="290" y1="120" x2="390" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="384,114 390,120 384,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">pour</text>
+<text x="320" y="225" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">an element pays 1 to enter, saves 2; the pour spends the savings</text>
+<text x="320" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">so no operation is charged more than 3</text>
+</svg>

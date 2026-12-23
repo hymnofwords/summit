@@ -1,0 +1,106 @@
+[
+  {
+    "id": "01",
+    "title": "Dial after commands",
+    "tests": [
+      {
+        "input": "10 3 3\n5 -8 2",
+        "expected": "2"
+      },
+      {
+        "input": "7 0 1\n-1",
+        "expected": "6"
+      },
+      {
+        "input": "100 50 4\n-1000000000 -1000000000 -1000000000 -1000000000",
+        "expected": "50"
+      },
+      {
+        "input": "13 5 2\n-20 3",
+        "expected": "1"
+      },
+      {
+        "input": "1 0 3\n4 -4 9",
+        "expected": "0"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Divisor report",
+    "tests": [
+      {
+        "input": "1",
+        "expected": "1 1 no"
+      },
+      {
+        "input": "36",
+        "expected": "9 91 no"
+      },
+      {
+        "input": "97",
+        "expected": "2 98 yes"
+      },
+      {
+        "input": "1000000000000",
+        "expected": "169 2499694822171 no"
+      },
+      {
+        "input": "999999999989",
+        "expected": "2 999999999990 yes"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Two lighthouses",
+    "tests": [
+      {
+        "input": "12 18",
+        "expected": "6 36"
+      },
+      {
+        "input": "1000000000 1000000001",
+        "expected": "1 TOOLATE"
+      },
+      {
+        "input": "1000000000000000000 1000000000000000000",
+        "expected": "1000000000000000000 1000000000000000000"
+      },
+      {
+        "input": "5000000000 3000000000",
+        "expected": "1000000000 15000000000"
+      },
+      {
+        "input": "1000000000 999999999",
+        "expected": "1 999999999000000000"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Gifts at multiples",
+    "tests": [
+      {
+        "input": "999 3 5",
+        "expected": "233168"
+      },
+      {
+        "input": "10 4 6",
+        "expected": "18"
+      },
+      {
+        "input": "1000000000 1 1",
+        "expected": "500000000500000000"
+      },
+      {
+        "input": "1000000000 4294967296 4294967296",
+        "expected": "0"
+      },
+      {
+        "input": "100 6 4",
+        "expected": "1684"
+      }
+    ]
+  }
+]

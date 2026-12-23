@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="A route planner that drops a route once it costs more than the best known trip">
+<title>A route planner that drops a route once it costs more than the best known trip</title>
+<desc>A tree of route choices. The best complete trip found so far costs 35. One branch has already cost 38 after two legs, so the planner stops there and never looks at the legs below it. Another branch costs 20 so far but needs at least 18 more, which is 38, so it is cut as well. Only the branch that can still beat 35 is explored.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a road-trip planner: the best complete trip found so far costs 35</text>
+<rect x="310" y="44" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="62" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start</text>
+<text x="360" y="79" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0 spent</text>
+<rect x="60" y="130" width="150" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="135" y="156" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">branch A</text>
+<text x="135" y="174" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">spent 38 so far</text>
+<rect x="285" y="130" width="150" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="156" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">branch B</text>
+<text x="360" y="174" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">20 spent, at least 18 more</text>
+<rect x="510" y="130" width="150" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="585" y="156" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">branch C</text>
+<text x="585" y="174" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">12 spent, at least 14 more</text>
+<line x1="360" y1="84" x2="135" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="141,124 135,130 141,136" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="84" x2="360" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="354,124 360,130 366,124" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="84" x2="585" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="579,124 585,130 579,136" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="214" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">cut: 38 is already over 35</text>
+<text x="360" y="214" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">cut: 20 + 18 = 38 is over 35</text>
+<text x="585" y="214" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">go on: 12 + 14 = 26 may still win</text>
+<text x="360" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a branch is cut when &quot;spent so far + the least it can still cost&quot; cannot beat the best trip</text>
+<text x="360" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">nothing below a cut branch is ever visited</text>
+</svg>

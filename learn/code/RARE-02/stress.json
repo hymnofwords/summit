@@ -1,0 +1,16 @@
+{
+  "seed": 20261222,
+  "suites": [
+    { "name": "immediate dominators", "targets": ["lt.teach.cpp", "lt.contest.cpp", "iterative.cpp"], "brute": "brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 3000 },
+    { "name": "acyclic", "targets": ["dag.cpp", "lt.contest.cpp"], "brute": "brute.cpp", "gen": "gen.dag.cpp", "edge": "edge.dag.txt", "tests": 2000 },
+    { "name": "busiest station", "targets": ["e1.cpp"], "brute": "e1.brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 2000 },
+    { "name": "forced stops", "targets": ["post.cpp"], "brute": "post.brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 2000 }
+  ],
+  "traces": [
+    { "src": "lt.trace.cpp", "input": "tiny.in", "out": "lt.trace.md" },
+    { "src": "iterative.trace.cpp", "input": "tiny.in", "out": "iterative.trace.md" }
+  ],
+  "runs": [
+    { "src": "passes.cpp", "out": "passes.run.md" }
+  ]
+}

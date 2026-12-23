@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="From one to thirteen in four operations">
+<title>From one to thirteen in four operations</title>
+<desc>A row of boxes numbered one to thirteen. A chain of arrows below shows the best route: one times three is three, times two is six, times two is twelve, plus one is thirteen.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">steps[v] looks only at the value directly before the last operation: v-1, v/2 or v/3</text>
+<rect x="12" y="60" width="46" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="35" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="65.5" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="88.5" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="119" y="60" width="46" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="142" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<rect x="172.5" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195.5" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="226" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="249" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="279.5" y="60" width="46" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="302.5" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<rect x="333" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="356" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="386.5" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="409.5" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="440" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="463" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="493.5" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="516.5" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="547" y="60" width="46" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">11</text>
+<rect x="600.5" y="60" width="46" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="623.5" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">12</text>
+<rect x="654" y="60" width="46" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="677" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">13</text>
+<line x1="35" y1="102" x2="35" y2="168" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="35" y1="168" x2="142" y2="168" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="142" y1="168" x2="142" y2="104" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="136,110 142,104 148,110" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88.5" y="160" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">x3</text>
+<line x1="142" y1="102" x2="142" y2="150" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="142" y1="150" x2="302.5" y2="150" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="302.5" y1="150" x2="302.5" y2="104" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="296.5,110 302.5,104 308.5,110" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="222.25" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">x2</text>
+<line x1="302.5" y1="102" x2="302.5" y2="150" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="302.5" y1="150" x2="623.5" y2="150" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="623.5" y1="150" x2="623.5" y2="104" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="617.5,110 623.5,104 629.5,110" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="463" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">x2</text>
+<line x1="623.5" y1="102" x2="623.5" y2="150" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="623.5" y1="150" x2="677" y2="150" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="677" y1="150" x2="677" y2="104" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="671,110 677,104 683,110" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650.25" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">+1</text>
+<text x="360" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">steps: 1:0  3:1  6:2  12:3  13:4</text>
+<text x="360" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">every value gets its own best count before any larger value needs it</text>
+</svg>

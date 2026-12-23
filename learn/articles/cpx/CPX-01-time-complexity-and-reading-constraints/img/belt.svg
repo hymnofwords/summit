@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 404" role="img" aria-label="Steps per second depend on what the step is">
+<title>Steps per second depend on what the step is</title>
+<desc>Measured here: adding in a loop and reading an array in order run in the billions per second; a remainder about 200 million; random memory reads, hash tables and trees from a few million down to one million.</desc>
+<rect x="30" y="14" width="580" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="36" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">belt</text>
+<rect x="120" y="18" width="26" height="26" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="133" y="62" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">a + b</text>
+<rect x="230" y="18" width="40" height="26" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="62" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">a % m</text>
+<rect x="360" y="18" width="58" height="26" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="389" y="62" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">set insert</text>
+<line x1="560" y1="31" x2="600" y2="31" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="594,25 600,31 594,37" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="100" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">array read, front to back</text>
+<rect x="250" y="84" width="306.798" height="20" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="564.798" y="99" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">5,754M</text>
+<text x="238" y="130" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">add / xor in a loop</text>
+<rect x="250" y="114" width="259.574" height="20" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="517.574" y="129" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1,478M</text>
+<text x="238" y="160" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">vector push_back</text>
+<rect x="250" y="144" width="210.888" height="20" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="468.888" y="159" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">364M</text>
+<text x="238" y="190" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">sort, counted as n log n</text>
+<rect x="250" y="174" width="210.213" height="20" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="468.213" y="189" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">357M</text>
+<text x="238" y="220" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">x * 31 + i, then % m</text>
+<rect x="250" y="204" width="190.6" height="20" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<text x="448.6" y="219" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">203M</text>
+<text x="238" y="250" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">array read, random place</text>
+<rect x="250" y="234" width="82.3394" height="20" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="340.339" y="249" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">9M</text>
+<text x="238" y="280" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">unordered_set insert</text>
+<rect x="250" y="264" width="54.1648" height="20" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="312.165" y="279" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4M</text>
+<text x="238" y="310" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">map&lt;string, int&gt; update</text>
+<rect x="250" y="294" width="30.0824" height="20" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="288.082" y="309" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2M</text>
+<text x="238" y="340" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-text)">set insert</text>
+<rect x="250" y="324" width="6" height="20" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="264" y="339" font-size="12" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1M</text>
+<line x1="416" y1="78" x2="416" y2="358" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="416" y="376" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">10^8 per second</text>
+<text x="256" y="394" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^6</text>
+<text x="336" y="394" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^7</text>
+<text x="416" y="394" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^8</text>
+<text x="496" y="394" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^9</text>
+<text x="576" y="394" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^10</text>
+</svg>

@@ -1,0 +1,81 @@
+{
+  "id": "RARE-12",
+  "title": "Multipoint evaluation of polynomials",
+  "aliases": [
+    "multipoint evaluation",
+    "subproduct tree",
+    "polynomial remainder",
+    "power series inverse",
+    "fast interpolation"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "fft",
+    "math"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-12.01"
+  ],
+  "sources": [
+    {
+      "book": "SHP",
+      "section": "496–501",
+      "pages": [
+        496,
+        501
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:multipoint_evaluation",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:multipoint_evaluation_on_geometric_sequence",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:polynomial_interpolation",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:product_of_polynomial_sequence",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:many_factorials",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Operations on polynomials",
+      "url": "https://cp-algorithms.com/algebra/polynomial.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Library Checker - Multipoint Evaluation",
+      "url": "https://judge.yosupo.jp/problem/multipoint_evaluation",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ALG-04",
+    "RARE-12"
+  ]
+}

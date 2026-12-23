@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Calling square(x) — arguments in, return value out">
+<title>Calling square(x) — arguments in, return value out</title>
+<desc>Diagram showing caller main passing argument 7 into parameter x of square(int x), computing 7 times 7 inside the function body, and returning 49 back to result.</desc>
+<rect x="24" y="56" width="168" height="108" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="108" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">main() — caller</text>
+<text x="108" y="106" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">int a = 7;</text>
+<text x="108" y="128" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">int r = square(a);</text>
+<text x="108" y="150" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">r becomes 49</text>
+<rect x="246" y="46" width="170" height="128" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="331" y="68" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">int square(int x)</text>
+<text x="331" y="96" font-size="11.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">parameter x = 7</text>
+<text x="331" y="118" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">return x * x;</text>
+<text x="331" y="144" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">stops immediately</text>
+<text x="331" y="161" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">on return</text>
+<rect x="468" y="56" width="148" height="108" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="542" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Back in main()</text>
+<text x="542" y="108" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">int r = 49;</text>
+<text x="542" y="134" font-size="11.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">a is still 7</text>
+<text x="542" y="152" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">(unchanged)</text>
+<line x1="192" y1="92" x2="244" y2="92" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="238,86 244,92 238,98" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="82" font-size="10.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">arg 7</text>
+<line x1="416" y1="118" x2="466" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="460,112 466,118 460,124" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="441" y="108" font-size="10.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">return 49</text>
+<text x="320" y="200" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Every non-void function must return a matching value along every path.</text>
+</svg>

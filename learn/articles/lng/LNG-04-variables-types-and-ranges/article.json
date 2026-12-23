@@ -1,0 +1,164 @@
+{
+  "id": "LNG-04",
+  "title": "Variables, types and ranges",
+  "aliases": [
+    "variable",
+    "data type",
+    "int",
+    "long long",
+    "double",
+    "float",
+    "long double",
+    "char",
+    "bool",
+    "string",
+    "INT_MAX",
+    "LLONG_MAX",
+    "integer overflow",
+    "overflow",
+    "cast",
+    "1LL",
+    "integer division",
+    "remainder",
+    "modulo of a negative number",
+    "rounding",
+    "floating point",
+    "precision",
+    "epsilon",
+    "eps",
+    "0.1 + 0.2",
+    "2^53",
+    "__int128",
+    "128 bit",
+    "mulmod",
+    "unsigned",
+    "literal"
+  ],
+  "summaryLine": "What a variable is and which type it needs, how to work out the largest value before you code, where overflows hide, whole against decimal division, how many digits of a double are true, how to compare decimals, and __int128 for products up to 10^38.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-03"
+  ],
+  "cfTags": [
+    "implementation",
+    "math"
+  ],
+  "ladderBlocks": [
+    3
+  ],
+  "modules": [
+    "A03",
+    "A10"
+  ],
+  "sectionOrder": [
+    "LNG-04.01",
+    "LNG-04.02",
+    "LNG-04.03",
+    "LNG-04.04",
+    "LNG-04.05",
+    "LNG-04.06",
+    "LNG-04.07"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "2.3 Variables and Types",
+      "pages": [
+        35,
+        41
+      ],
+      "role": "required",
+      "note": "Declaring, assigning, const, the common types and their ranges, typedef and auto, with exercises on division and overflow"
+    },
+    {
+      "book": "CPH",
+      "section": "1.1 Working with numbers",
+      "pages": [
+        16,
+        18
+      ],
+      "role": "also",
+      "note": "Ranges, the a*a overflow, __int128_t, remainders, double and long double, comparing with a tolerance"
+    },
+    {
+      "book": "GCP",
+      "section": "2.1.2 Working with Numbers",
+      "pages": [
+        28,
+        30
+      ],
+      "role": "also",
+      "note": "The same in the newer edition, with a note that type sizes depend on the platform"
+    },
+    {
+      "book": "MC",
+      "section": "ch. 5 Basic values and data",
+      "pages": [
+        56,
+        88
+      ],
+      "role": "also",
+      "note": "Values, types and representations; literals, conversions, signed and unsigned, undefined overflow, the floating-point format. Its advice to prefer unsigned types does not suit contests (section 02)"
+    },
+    {
+      "book": "TOUR",
+      "section": "1.4 Types, Variables, and Arithmetic",
+      "chapter": "OEBPS/xhtml/ch01.xhtml",
+      "role": "also",
+      "note": "Fundamental types, sizeof, literals with separators, {} initialisation, auto, const and constexpr"
+    },
+    {
+      "book": "LEC",
+      "section": "ch. 1 Precision issues and epsilons",
+      "pages": [
+        7,
+        16
+      ],
+      "role": "also",
+      "note": "How errors add up, choosing a cutoff between the error and the smallest real difference, IEEE guarantees. Its geometry part belongs to GEO-02"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1077/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:376/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:2051/B",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1354/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:622/A",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference: Fundamental types",
+      "url": "https://en.cppreference.com/w/cpp/language/types"
+    },
+    {
+      "title": "cppreference: Implicit conversions",
+      "url": "https://en.cppreference.com/w/cpp/language/implicit_conversion"
+    }
+  ],
+  "related": [
+    "LNG-03",
+    "LNG-07",
+    "LNG-02",
+    "CON-01"
+  ]
+}

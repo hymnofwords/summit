@@ -1,0 +1,26 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "grundy and misere",
+      "targets": [
+        "main.cpp"
+      ],
+      "brute": "brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "famous",
+      "targets": [
+        "famous.main.cpp"
+      ],
+      "brute": "famous.brute.cpp",
+      "gen": "famous.gen.cpp",
+      "edge": "famous.edge.txt",
+      "tests": 1000,
+      "compare": "tokens"
+    }
+  ]
+}

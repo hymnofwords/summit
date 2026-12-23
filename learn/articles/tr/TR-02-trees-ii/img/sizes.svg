@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Sizes and moving the warehouse">
+<title>Sizes and moving the warehouse</title>
+<desc>The nine towns with the size of each subtree beside it and the total distance to all towns when the warehouse stands there: town one 17, town two 16, town three 20, town four 23, town five 19, town eight 25, towns six and seven 26 and town nine 32. Moving from one to two changes the total by nine minus two times five, which is minus one.</desc>
+<text x="320" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">beside a town: size of its subtree / total distance to all towns</text>
+<line x1="310" y1="60" x2="180" y2="140" stroke="var(--dg-accent)" stroke-width="3.6"/>
+<line x1="310" y1="60" x2="440" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="180" y1="140" x2="100" y2="230" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="180" y1="140" x2="260" y2="230" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="260" y1="230" x2="200" y2="320" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="260" y1="230" x2="330" y2="320" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="440" y1="140" x2="440" y2="230" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="440" y1="230" x2="440" y2="320" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<rect x="293" y="43" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="310" y="65.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="336" y="46" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 9</text>
+<text x="336" y="66" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 17</text>
+<rect x="163" y="123" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="180" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<text x="156" y="126" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">size 5</text>
+<text x="156" y="146" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-ok)">total 16</text>
+<rect x="423" y="123" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="466" y="126" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 3</text>
+<text x="466" y="146" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 20</text>
+<rect x="83" y="213" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="126" y="216" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 1</text>
+<text x="126" y="236" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 23</text>
+<rect x="243" y="213" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="286" y="216" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 3</text>
+<text x="286" y="236" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 19</text>
+<rect x="423" y="213" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="466" y="216" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 2</text>
+<text x="466" y="236" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 25</text>
+<rect x="183" y="303" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="325.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="226" y="306" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 1</text>
+<text x="226" y="326" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 26</text>
+<rect x="313" y="303" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="325.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="356" y="306" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 1</text>
+<text x="356" y="326" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 26</text>
+<rect x="423" y="303" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="325.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="466" y="306" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">size 1</text>
+<text x="466" y="326" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">total 32</text>
+<text x="30" y="372" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">step from 1 to 2: 5 towns come one road nearer, 4 go one road further: change = 9 - 2*5 = -1.</text>
+</svg>

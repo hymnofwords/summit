@@ -1,0 +1,243 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {
+      "name": "anyneg",
+      "targets": [
+        "anyneg.teach.cpp"
+      ],
+      "brute": "anyneg.brute.cpp",
+      "gen": "anyneg.gen.cpp",
+      "edge": "anyneg.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lights",
+      "targets": [
+        "lights.teach.cpp"
+      ],
+      "brute": "lights.brute.cpp",
+      "gen": "lights.gen.cpp",
+      "edge": "lights.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "template.cpp",
+    "totals.cpp",
+    "totals-cases.cpp",
+    "clash-local.cpp",
+    "modern.cpp",
+    "local.cpp",
+    "keep-t.cpp",
+    "brackets.cpp",
+    "detective.cpp"
+  ],
+  "buildOnly": [
+    "rw.cpp",
+    "interact.cpp"
+  ],
+  "diagnostics": [
+    {
+      "src": "template.cpp",
+      "flags": "release",
+      "expect": "ok",
+      "out": "template-release.diag.md"
+    },
+    {
+      "src": "template.cpp",
+      "flags": "checking",
+      "expect": "ok",
+      "out": "template-checking.diag.md"
+    },
+    {
+      "src": "nosort.cpp",
+      "flags": "release",
+      "expect": "fail",
+      "out": "nosort.diag.md"
+    },
+    {
+      "src": "clash.cpp",
+      "flags": "release",
+      "expect": "fail",
+      "out": "clash.diag.md"
+    },
+    {
+      "src": "next.cpp",
+      "flags": "release",
+      "expect": "fail",
+      "out": "next.diag.md"
+    },
+    {
+      "src": "intll.cpp",
+      "flags": "release",
+      "expect": "fail",
+      "out": "intll.diag.md"
+    },
+    {
+      "src": "intll-scanf.cpp",
+      "flags": [
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wshadow"
+      ],
+      "expect": "ok",
+      "out": "intll-scanf.diag.md"
+    },
+    {
+      "src": "endl.cpp",
+      "flags": "release",
+      "expect": "fail",
+      "out": "endl.diag.md"
+    },
+    {
+      "src": "macros.cpp",
+      "flags": "release",
+      "expect": "ok",
+      "out": "macros.diag.md"
+    }
+  ],
+  "runs": [
+    {
+      "src": "clash-local.cpp",
+      "build": "release",
+      "out": "clash-local.run.md"
+    },
+    {
+      "src": "order.cpp",
+      "build": "release",
+      "out": "order.run.md"
+    },
+    {
+      "src": "crash.cpp",
+      "build": "release",
+      "args": [
+        "plain"
+      ],
+      "out": "crash-plain.run.md"
+    },
+    {
+      "src": "crash.cpp",
+      "build": "release",
+      "args": [
+        "fast"
+      ],
+      "out": "crash-fast.run.md"
+    },
+    {
+      "src": "crash-cerr.cpp",
+      "build": "release",
+      "out": "crash-cerr.run.md"
+    },
+    {
+      "src": "totals.cpp",
+      "build": "release",
+      "input": "totals.in",
+      "out": "totals.run.md"
+    },
+    {
+      "src": "totals-bug.cpp",
+      "build": "release",
+      "input": "totals.in",
+      "out": "totals-bug.run.md"
+    },
+    {
+      "src": "totals-cases.cpp",
+      "build": "release",
+      "input": "totals.in",
+      "out": "totals-cases.run.md"
+    },
+    {
+      "src": "keep-t.cpp",
+      "build": "release",
+      "input": "keep-t.in",
+      "out": "keep-t.run.md"
+    },
+    {
+      "src": "anyneg.teach.cpp",
+      "build": "release",
+      "input": "anyneg.in",
+      "out": "anyneg.run.md"
+    },
+    {
+      "src": "anyneg-early.cpp",
+      "build": "release",
+      "input": "anyneg.in",
+      "out": "anyneg-early.run.md"
+    },
+    {
+      "src": "anyneg-return.cpp",
+      "build": "release",
+      "input": "anyneg.in",
+      "out": "anyneg-return.run.md"
+    },
+    {
+      "src": "macros.cpp",
+      "build": "release",
+      "out": "macros.run.md"
+    },
+    {
+      "src": "brackets.cpp",
+      "build": "release",
+      "out": "brackets.run.md"
+    },
+    {
+      "src": "intll-scanf.cpp",
+      "flags": [
+        "-O2"
+      ],
+      "input": "intll-scanf.in",
+      "out": "intll-scanf.run.md"
+    },
+    {
+      "src": "modern.cpp",
+      "build": "release",
+      "out": "modern.run.md"
+    },
+    {
+      "src": "local.cpp",
+      "build": "release",
+      "input": "local.in",
+      "out": "local.run.md"
+    },
+    {
+      "src": "local.cpp",
+      "flags": [
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wshadow",
+        "-DLOCAL"
+      ],
+      "input": "local.in",
+      "out": "local.debug.run.md"
+    },
+    {
+      "src": "lights.teach.cpp",
+      "build": "release",
+      "input": "lights.in",
+      "out": "lights.run.md"
+    },
+    {
+      "src": "stdlcm.cpp",
+      "build": "release",
+      "out": "stdlcm.release.run.md"
+    },
+    {
+      "src": "stdlcm.cpp",
+      "build": "checking",
+      "out": "stdlcm.checking.run.md"
+    },
+    {
+      "src": "detective.cpp",
+      "out": "detective.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "tloop.trace.cpp",
+      "out": "tloop.trace.md"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "RARE-23",
+  "title": "Puzzle classics: Tower of Hanoi, pancake sorting, egg dropping",
+  "aliases": [],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "*special"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-23.01"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "232, 287–293",
+      "pages": [
+        232,
+        232
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        287,
+        293
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CM",
+      "section": "14–20",
+      "pages": [
+        14,
+        20
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:joi2021_yo2_b",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:392/B",
+      "order": 2
+    }
+  ],
+  "external": [],
+  "related": []
+}

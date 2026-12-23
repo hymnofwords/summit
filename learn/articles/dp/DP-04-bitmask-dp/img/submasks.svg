@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Submasks of 1011">
+<title>Submasks of 1011</title>
+<desc>The seven non-empty submasks of 1011 listed in decreasing order, produced by g = (g - 1) AND m.</desc>
+<rect x="20" y="60" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="58" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1011</text>
+<rect x="107" y="60" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="145" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1010</text>
+<line x1="96" y1="82" x2="107" y2="82" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="101,76 107,82 101,88" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="194" y="60" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="232" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1001</text>
+<line x1="183" y1="82" x2="194" y2="82" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="188,76 194,82 188,88" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="281" y="60" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="319" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1000</text>
+<line x1="270" y1="82" x2="281" y2="82" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="275,76 281,82 275,88" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="368" y="60" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="406" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0011</text>
+<line x1="357" y1="82" x2="368" y2="82" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="362,76 368,82 362,88" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="60" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="493" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0010</text>
+<line x1="444" y1="82" x2="455" y2="82" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="449,76 455,82 449,88" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="542" y="60" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="580" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0001</text>
+<line x1="531" y1="82" x2="542" y2="82" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="536,76 542,82 536,88" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">next = (g - 1) &amp; 1011</text>
+<text x="320" y="160" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 2 is never set, because the mask does not have it</text>
+<text x="320" y="195" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3 ones give 2 x 2 x 2 - 1 = 7 non-empty submasks</text>
+<text x="320" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">over all masks of n bits there are 3 to the power n pairs</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="cin &gt;&gt; s versus getline(cin, s)">
+<title>cin &gt;&gt; s versus getline(cin, s)</title>
+<desc>Two panels comparing cin &gt;&gt; s stopping at the first space versus getline reading the entire line until newline, plus the leftover newline trap after cin &gt;&gt; n.</desc>
+<rect x="24" y="30" width="286" height="150" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="167" y="56" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">cin &gt;&gt; s</text>
+<text x="167" y="82" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">Input:  &quot;hi  there\n&quot;</text>
+<rect x="58" y="100" width="96" height="36" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="106" y="122.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">&quot;hi&quot;</text>
+<rect x="172" y="100" width="114" height="36" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="229" y="122.14" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">&quot;there&quot; left</text>
+<text x="167" y="160" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Skips leading blanks, stops at space/newline</text>
+<rect x="330" y="30" width="286" height="150" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="473" y="56" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">getline(cin, s)</text>
+<text x="473" y="82" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">Input:  &quot;hi  there\n&quot;</text>
+<rect x="370" y="100" width="206" height="36" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="473" y="122.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">&quot;hi  there&quot;</text>
+<text x="473" y="160" font-size="11" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Keeps leading spaces and empty lines</text>
+<text x="320" y="198" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-bad)">On Windows CRLF files, strip a trailing &#x27;\r&#x27; after getline.</text>
+</svg>

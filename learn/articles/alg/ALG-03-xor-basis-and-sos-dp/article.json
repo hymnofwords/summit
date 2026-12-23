@@ -1,0 +1,99 @@
+{
+  "id": "ALG-03",
+  "title": "XOR basis and SOS DP",
+  "aliases": [
+    "linear basis",
+    "XOR basis",
+    "sum over subsets",
+    "SOS DP",
+    "Walsh-Hadamard transform",
+    "Mobius transform",
+    "subset convolution"
+  ],
+  "summaryLine": "linear basis over GF(2): insert and test, maximum subset XOR, number of distinct XORs, the k-th smallest; sum over subsets in O(n·2^n), superset sums, zeta and Möbius transforms, AND, OR, XOR and subset convolutions, vector-space theory behind it, products that are squares",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "BITS-02",
+    "DS-09"
+  ],
+  "cfTags": [
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    112
+  ],
+  "modules": [
+    "F05",
+    "F12"
+  ],
+  "sectionOrder": [
+    "ALG-03.01",
+    "ALG-03.02",
+    "ALG-03.03",
+    "ALG-03.04",
+    "ALG-03.05",
+    "ALG-03.06",
+    "ALG-03.07",
+    "ALG-03.08",
+    "ALG-03.09",
+    "ALG-03.10"
+  ],
+  "sources": [
+    {
+      "book": "ARN",
+      "section": "§23.8–23.14 XOR, OR, AND and subset convolution (493–509)",
+      "pages": [
+        493,
+        509
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "SHP",
+      "section": "ch.13 Modules and vector spaces (376–394)",
+      "pages": [
+        376,
+        394
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc236_f",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc283_g",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:bitwise_and_convolution",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc141_f",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1336/E1",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:772/D",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc249_g",
+      "order": 7
+    }
+  ],
+  "external": [],
+  "related": []
+}

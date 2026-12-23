@@ -1,0 +1,19 @@
+result: PASS
+tests: 4000
+edgeCases: 37
+seed: 20270105
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: basic.cpp=sha256:d6f70837f89ca386b0e1bc3702bea57bc0403d87e51f45464dffdfc9558fc0f1 brackets.brute.cpp=sha256:3927245b0dd7faf150b29e7c1370366913c6284bf5313f3aac87d3f6bca44410 brackets.contest.cpp=sha256:4ff771b4953cc70ddb0c240cb559d1e03dce9b0b259a33614302c9cb486e0418 brackets.cpp=sha256:df15611f9891c4d1191fd53dfc428273488756fc5225fac673bfa0697b87dc01 brackets.edge.txt=sha256:c5364b91eb9e9eae8009651c7fd4d008fad2a1dc618c12756801b62ecd4c2bad brackets.gen.cpp=sha256:ec46e80b0ff40cd9986e5deb78ca53535e8077d27e620516a2f17601eff14ffc brackets.teach.cpp=sha256:57db4b689e26d99c17110353bafd627cce537c77d0f733d50d8be3bc8c95651e inorder.cpp=sha256:6cc4e5b408d8f42bb2e2da12905a44e6cb95ff8ae338697f2536193891919e5a maxstack.cpp=sha256:4c707aee612ca27fffe29f0b219fb9d2d5a012f4844deb990498713cd9477abd minqueue.brute.cpp=sha256:c9c49a5e885bcd5ff2409e753f1895621b0a59b2e12ac0bf9374a766862226d5 minqueue.contest.cpp=sha256:97af7f0549592ac7ac89d50026fbfd3eff2fce86291d9faac101b633001adaa3 minqueue.edge.txt=sha256:1d077fea87aae5fd375f2f94fcbae9c4b1329b3c2a71ecaf6b622378cf8b7410 minqueue.gen.cpp=sha256:9bdd37f8491b2621148ab2377898c8082d62340969bc269b0abcf4b716d9ff1d minqueue.teach.cpp=sha256:8aeafccc69cdba24bf76aaab800cefd3a6cc2da48c3f25f99ff202244ea78684 monotone.cpp=sha256:07a8073e8465ce91980e7dfc4811ca03e6c6d117da2fcdd5075b8719a940d95c notepad.brute.cpp=sha256:41a0b2e4f98ff0602b1a4099cb94bd9cf2688b59872d30f2ca56bcfdc53d764b notepad.contest.cpp=sha256:7b81e29eb20f2653dd01a6fd5bc7e644092eaa68451e87f223cc12bedf1f8ed6 notepad.edge.txt=sha256:75acda7d6b9465445a9f5662ed054ce344c95b5a18596dce932e0807a8736ff9 notepad.gen.cpp=sha256:fa5401b21251a019490f12a1546ca8222d5def67689ef14b5dd27e525c2bebb0 notepad.teach.cpp=sha256:cad4806a2114ab9da09825989b544a67a7ae9b518abd96dfea74e5dfc5a2a22b skyline.brute.cpp=sha256:86369a8e892c202f0cd4879e4cecd3ce6d5dbe83ab53d91000777a7a2a690b34 skyline.contest.cpp=sha256:2440558a4b635b4a239fb1de71ab817e08428efec4a1600a1e6b664e2ade3c83 skyline.edge.txt=sha256:fae2a838e1b107b665ab1a5c3ac3dda7f85c3d4809dfbeece79508c6282fac51 skyline.gen.cpp=sha256:16a272d8bc0178d8d37526f5657167fd7f89979ec69ba385ecd4ad7d9b3d0c3e skyline.teach.cpp=sha256:bd8d98f8b2c46dfdff780db35ee05a8778f3dd0ff3a16762248f2f1491aa5a3b undo.cpp=sha256:fd3aee11841650a5da53f507b43e0c1e926f0d0dd1c8ad5863f757534fd64432
+testedAt: 2026-12-20T22:02:48Z
+# suite brackets: 1000 random + 12 edge, targets brackets.teach.cpp, brackets.contest.cpp vs brackets.brute.cpp
+# suite skyline: 1000 random + 8 edge, targets skyline.teach.cpp, skyline.contest.cpp vs skyline.brute.cpp
+# suite notepad: 1000 random + 10 edge, targets notepad.teach.cpp, notepad.contest.cpp vs notepad.brute.cpp
+# suite minqueue: 1000 random + 7 edge, targets minqueue.teach.cpp, minqueue.contest.cpp vs minqueue.brute.cpp
+# trace basic.trace.md regenerated from basic.cpp
+# trace brackets.trace.md regenerated from brackets.cpp
+# trace undo.trace.md regenerated from undo.cpp
+# trace inorder.trace.md regenerated from inorder.cpp
+# trace monotone.trace.md regenerated from monotone.cpp
+# trace maxstack.trace.md regenerated from maxstack.cpp

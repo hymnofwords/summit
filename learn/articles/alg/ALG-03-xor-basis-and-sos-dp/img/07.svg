@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" role="img" aria-label="Forward and back">
+<title>Forward and back</title>
+<desc>A table of exact values is turned into totals by the zeta transform and back again by the Moebius transform.</desc>
+<rect x="30" y="60" width="160" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="93" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">exact</text>
+<text x="110" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">f[mask]</text>
+<rect x="450" y="60" width="160" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="530" y="93" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">totals</text>
+<text x="530" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">F[mask]</text>
+<line x1="190" y1="76" x2="450" y2="76" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="444,70 450,76 444,82" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="450" y1="114" x2="190" y2="114" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="196,108 190,114 196,120" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="66" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">zeta: add each bit</text>
+<text x="320" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Mobius: subtract each bit</text>
+<text x="320" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">same loops, one sign changed</text>
+</svg>

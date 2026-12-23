@@ -1,0 +1,109 @@
+{
+ "seed": 20271515,
+ "suites": [
+  {
+   "name": "mobius",
+   "targets": [
+    "mobius.teach.cpp",
+    "mobius.contest.cpp"
+   ],
+   "brute": "mobius.brute.cpp",
+   "gen": "mobius.gen.cpp",
+   "edge": "mobius.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "coprime",
+   "targets": [
+    "coprime.teach.cpp",
+    "coprime.contest.cpp"
+   ],
+   "brute": "coprime.brute.cpp",
+   "gen": "coprime.gen.cpp",
+   "edge": "coprime.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "phi",
+   "targets": [
+    "phi.teach.cpp",
+    "phi.contest.cpp"
+   ],
+   "brute": "phi.brute.cpp",
+   "gen": "phi.gen.cpp",
+   "edge": "phi.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dirichlet",
+   "targets": [
+    "dirichlet.teach.cpp",
+    "dirichlet.contest.cpp"
+   ],
+   "brute": "dirichlet.brute.cpp",
+   "gen": "dirichlet.gen.cpp",
+   "edge": "dirichlet.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bsgs",
+   "targets": [
+    "bsgs.teach.cpp",
+    "bsgs.contest.cpp"
+   ],
+   "brute": "bsgs.brute.cpp",
+   "gen": "bsgs.gen.cpp",
+   "edge": "bsgs.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "floor",
+   "targets": [
+    "floor.teach.cpp",
+    "floor.contest.cpp"
+   ],
+   "brute": "floor.brute.cpp",
+   "gen": "floor.gen.cpp",
+   "edge": "floor.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "mobius.trace.cpp",
+   "out": "mobius.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "coprime.trace.cpp",
+   "out": "coprime.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "phi.trace.cpp",
+   "out": "phi.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dirichlet.trace.cpp",
+   "out": "dirichlet.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bsgs.trace.cpp",
+   "out": "bsgs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "floor.trace.cpp",
+   "out": "floor.trace.md",
+   "build": "release"
+  }
+ ]
+}

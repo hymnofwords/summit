@@ -1,0 +1,726 @@
+[
+  {
+    "section": "DP-02.08",
+    "text": "DP-02 · Counting different subsequences, and more classics on lists"
+  },
+  {
+    "section": "MTH-03.05",
+    "text": "MTH-03 · Finite calculus and summation by parts"
+  },
+  {
+    "section": "GR-05.10",
+    "text": "GR-05 · Kruskal reconstruction tree"
+  },
+  {
+    "section": "DS-09.01",
+    "text": "DS-09 · Delaying updates until they are needed"
+  },
+  {
+    "section": "DS-09.02",
+    "text": "DS-09 · Range add with range sum or min"
+  },
+  {
+    "section": "DS-09.03",
+    "text": "DS-09 · Range assign combined with add (composing updates)"
+  },
+  {
+    "section": "DS-09.04",
+    "text": "DS-09 · Counting minimums"
+  },
+  {
+    "section": "DS-09.05",
+    "text": "DS-09 · Arithmetic-progression updates"
+  },
+  {
+    "section": "DS-09.06",
+    "text": "DS-09 · One generic lazy tree (a monoid plus an action)"
+  },
+  {
+    "section": "DS-09.07",
+    "text": "DS-09 · Using the AtCoder Library lazy_segtree"
+  },
+  {
+    "section": "DS-09.08",
+    "text": "DS-09 · A map of coloured blocks: painting ranges without a tree"
+  },
+  {
+    "section": "DS-10.01",
+    "text": "DS-10 · Nodes carrying several values (best prefix, suffix, inside)"
+  },
+  {
+    "section": "DS-10.02",
+    "text": "DS-10 · Walking down for the k-th or first good position"
+  },
+  {
+    "section": "DS-10.03",
+    "text": "DS-10 · Offline queries sorted by right end (distinct values in a range)"
+  },
+  {
+    "section": "DS-10.04",
+    "text": "DS-10 · Merge sort tree"
+  },
+  {
+    "section": "DS-10.05",
+    "text": "DS-10 · A tree indexed by value"
+  },
+  {
+    "section": "DS-10.06",
+    "text": "DS-10 · 2D dominance counting"
+  },
+  {
+    "section": "DS-10.07",
+    "text": "DS-10 · Data structures inside nodes"
+  },
+  {
+    "section": "DS-10.08",
+    "text": "DS-10 · 2D trees (intro)"
+  },
+  {
+    "section": "SRC-05.07",
+    "text": "SRC-05 · Averages and medians: shift the numbers, then test a sum"
+  },
+  {
+    "section": "TR-03.01",
+    "text": "TR-03 · The table of 2^k-th ancestors"
+  },
+  {
+    "section": "TR-03.02",
+    "text": "TR-03 · k-th ancestor queries"
+  },
+  {
+    "section": "TR-03.03",
+    "text": "TR-03 · LCA by lifting"
+  },
+  {
+    "section": "TR-03.04",
+    "text": "TR-03 · Distance between nodes"
+  },
+  {
+    "section": "TR-03.05",
+    "text": "TR-03 · Min or max on a path"
+  },
+  {
+    "section": "TR-03.06",
+    "text": "TR-03 · Lifting on functional graphs"
+  },
+  {
+    "section": "TR-03.07",
+    "text": "TR-03 · LCA by Euler tour plus sparse table (O(1))"
+  },
+  {
+    "section": "TR-03.08",
+    "text": "TR-03 · Tarjan's offline LCA"
+  },
+  {
+    "section": "TR-04.01",
+    "text": "TR-04 · Entry and exit times"
+  },
+  {
+    "section": "TR-04.02",
+    "text": "TR-04 · A subtree becomes one range"
+  },
+  {
+    "section": "TR-04.03",
+    "text": "TR-04 · Subtree queries with a BIT"
+  },
+  {
+    "section": "TR-04.04",
+    "text": "TR-04 · Root-to-node path queries with range-update tricks"
+  },
+  {
+    "section": "TR-04.05",
+    "text": "TR-04 · Distinct colours in subtrees (preview of small-to-large)"
+  },
+  {
+    "section": "TR-05.01",
+    "text": "TR-05 · An answer for every root in O(n)"
+  },
+  {
+    "section": "TR-05.02",
+    "text": "TR-05 · Sum of distances to all nodes"
+  },
+  {
+    "section": "TR-05.03",
+    "text": "TR-05 · Tree knapsack merging of children"
+  },
+  {
+    "section": "TR-05.04",
+    "text": "TR-05 · Counting colourings"
+  },
+  {
+    "section": "TR-05.05",
+    "text": "TR-05 · Two-state DP (node in or out)"
+  },
+  {
+    "section": "TR-05.06",
+    "text": "TR-05 · The best path through each node"
+  },
+  {
+    "section": "DP-04.01",
+    "text": "DP-04 · dp[mask]"
+  },
+  {
+    "section": "DP-04.02",
+    "text": "DP-04 · Travelling salesman as dp[mask][last]"
+  },
+  {
+    "section": "DP-04.03",
+    "text": "DP-04 · Pair states (Elevator Rides)"
+  },
+  {
+    "section": "DP-04.04",
+    "text": "DP-04 · Matching by bitmask"
+  },
+  {
+    "section": "DP-04.05",
+    "text": "DP-04 · Hamiltonian paths"
+  },
+  {
+    "section": "DP-04.06",
+    "text": "DP-04 · Looping over submasks (3^n)"
+  },
+  {
+    "section": "DP-04.07",
+    "text": "DP-04 · Sum over subsets (intro)"
+  },
+  {
+    "section": "DP-04.08",
+    "text": "DP-04 · Set cover"
+  },
+  {
+    "section": "DP-04.09",
+    "text": "DP-04 · Row-profile DP (preview)"
+  },
+  {
+    "section": "DP-05.01",
+    "text": "DP-05 · State (position, tight flag, started flag, extra data)"
+  },
+  {
+    "section": "DP-05.02",
+    "text": "DP-05 · Counting in [a, b] as f(b) − f(a − 1)"
+  },
+  {
+    "section": "DP-05.03",
+    "text": "DP-05 · Leading zeros"
+  },
+  {
+    "section": "DP-05.04",
+    "text": "DP-05 · Digit sums modulo D"
+  },
+  {
+    "section": "DP-05.05",
+    "text": "DP-05 · No two equal neighbouring digits"
+  },
+  {
+    "section": "DP-06.01",
+    "text": "DP-06 · Expected-value DP (Sushi)"
+  },
+  {
+    "section": "DP-06.02",
+    "text": "DP-06 · Precision care"
+  },
+  {
+    "section": "DP-06.03",
+    "text": "DP-06 · Counting paths through obstacles by inclusion–exclusion (Grid 2)"
+  },
+  {
+    "section": "DP-06.04",
+    "text": "DP-06 · DP over permutations with < and > signs"
+  },
+  {
+    "section": "DP-06.05",
+    "text": "DP-06 · Counting with large states under a modulus"
+  },
+  {
+    "section": "DP-07.01",
+    "text": "DP-07 · Prefix minimums to speed up transitions"
+  },
+  {
+    "section": "DP-07.02",
+    "text": "DP-07 · LIS-style DP with a BIT or segment tree (Flowers)"
+  },
+  {
+    "section": "DP-07.03",
+    "text": "DP-07 · DP over sorted events with binary search"
+  },
+  {
+    "section": "DP-07.04",
+    "text": "DP-07 · Interval DP with a segment tree (Intervals)"
+  },
+  {
+    "section": "DP-07.05",
+    "text": "DP-07 · Handling negative indices with an offset"
+  },
+  {
+    "section": "DP-07.06",
+    "text": "DP-07 · Dropping a parameter"
+  },
+  {
+    "section": "DP-07.07",
+    "text": "DP-07 · Hash maps as memo tables"
+  },
+  {
+    "section": "GR-07.01",
+    "text": "GR-07 · Kosaraju"
+  },
+  {
+    "section": "GR-07.02",
+    "text": "GR-07 · Tarjan (low-link)"
+  },
+  {
+    "section": "GR-07.03",
+    "text": "GR-07 · The condensation DAG and DP on it"
+  },
+  {
+    "section": "GR-07.04",
+    "text": "GR-07 · Testing strong connectivity"
+  },
+  {
+    "section": "GR-07.05",
+    "text": "GR-07 · Functional graphs (cycles and tails)"
+  },
+  {
+    "section": "GR-07.06",
+    "text": "GR-07 · Cycle lengths and distances"
+  },
+  {
+    "section": "GR-07.07",
+    "text": "GR-07 · Floyd's and Brent's cycle finding"
+  },
+  {
+    "section": "GR-07.08",
+    "text": "GR-07 · AtCoder Library scc"
+  },
+  {
+    "section": "GR-08.01",
+    "text": "GR-08 · The DFS tree and back edges"
+  },
+  {
+    "section": "GR-08.02",
+    "text": "GR-08 · Low-link values"
+  },
+  {
+    "section": "GR-08.03",
+    "text": "GR-08 · Bridges"
+  },
+  {
+    "section": "GR-08.04",
+    "text": "GR-08 · Cut vertices"
+  },
+  {
+    "section": "GR-08.05",
+    "text": "GR-08 · 2-edge-connected components"
+  },
+  {
+    "section": "GR-08.06",
+    "text": "GR-08 · Biconnected components"
+  },
+  {
+    "section": "GR-08.07",
+    "text": "GR-08 · Orienting edges to make a graph strongly connected"
+  },
+  {
+    "section": "GR-08.08",
+    "text": "GR-08 · Eulerian subgraphs"
+  },
+  {
+    "section": "GR-09.01",
+    "text": "GR-09 · When an Euler circuit or path exists (undirected and directed)"
+  },
+  {
+    "section": "GR-09.02",
+    "text": "GR-09 · Hierholzer's algorithm"
+  },
+  {
+    "section": "GR-09.03",
+    "text": "GR-09 · De Bruijn sequences"
+  },
+  {
+    "section": "GR-09.04",
+    "text": "GR-09 · Hamiltonian paths for contrast"
+  },
+  {
+    "section": "GR-09.05",
+    "text": "GR-09 · Knight's tours"
+  },
+  {
+    "section": "NT-05.01",
+    "text": "NT-05 · CRT for two and many congruences (including non-coprime moduli)"
+  },
+  {
+    "section": "NT-05.02",
+    "text": "NT-05 · Lucas' theorem"
+  },
+  {
+    "section": "NT-05.03",
+    "text": "NT-05 · Multiplicative functions by sieve"
+  },
+  {
+    "section": "NT-05.04",
+    "text": "NT-05 · The Möbius function and counting coprime pairs (intro)"
+  },
+  {
+    "section": "NT-05.05",
+    "text": "NT-05 · Counting by divisors (for each d, the multiples of d)"
+  },
+  {
+    "section": "NT-05.06",
+    "text": "NT-05 · Josephus recurrences"
+  },
+  {
+    "section": "NT-05.07",
+    "text": "NT-05 · Permutation cycles and the lcm of cycle lengths"
+  },
+  {
+    "section": "CMB-04.01",
+    "text": "CMB-04 · Inclusion–exclusion over subsets of conditions"
+  },
+  {
+    "section": "CMB-04.02",
+    "text": "CMB-04 · Burnside's lemma (intro)"
+  },
+  {
+    "section": "CMB-04.03",
+    "text": "CMB-04 · Bracket sequences with a fixed prefix"
+  },
+  {
+    "section": "CMB-04.04",
+    "text": "CMB-04 · Necklaces and grids up to rotation"
+  },
+  {
+    "section": "CMB-04.05",
+    "text": "CMB-04 · Identities (hockey stick, Vandermonde)"
+  },
+  {
+    "section": "CMB-04.06",
+    "text": "CMB-04 · Counting restricted permutations by DP"
+  },
+  {
+    "section": "PRB-02.01",
+    "text": "PRB-02 · Indicator variables"
+  },
+  {
+    "section": "PRB-02.02",
+    "text": "PRB-02 · The contribution technique"
+  },
+  {
+    "section": "PRB-02.03",
+    "text": "PRB-02 · Expected max and min"
+  },
+  {
+    "section": "PRB-02.04",
+    "text": "PRB-02 · Expected steps of small random processes (Markov chains)"
+  },
+  {
+    "section": "PRB-02.05",
+    "text": "PRB-02 · Inversions and cycles of random permutations"
+  },
+  {
+    "section": "PRB-02.06",
+    "text": "PRB-02 · Variance and Markov/Chebyshev bounds"
+  },
+  {
+    "section": "ALG-01.01",
+    "text": "ALG-01 · Matrix multiplication"
+  },
+  {
+    "section": "ALG-01.02",
+    "text": "ALG-01 · Linear recurrences as matrix powers (Fibonacci in O(log n))"
+  },
+  {
+    "section": "ALG-01.03",
+    "text": "ALG-01 · Counting walks of length k"
+  },
+  {
+    "section": "ALG-01.04",
+    "text": "ALG-01 · The min-plus product (shortest walk with exactly k edges)"
+  },
+  {
+    "section": "ALG-01.05",
+    "text": "ALG-01 · Dice-sum recurrences"
+  },
+  {
+    "section": "ALG-01.06",
+    "text": "ALG-01 · DP sped up with matrix powers"
+  },
+  {
+    "section": "GAM-02.01",
+    "text": "GAM-02 · The Sprague–Grundy theorem"
+  },
+  {
+    "section": "GAM-02.02",
+    "text": "GAM-02 · Mex"
+  },
+  {
+    "section": "GAM-02.03",
+    "text": "GAM-02 · Sums of games"
+  },
+  {
+    "section": "GAM-02.04",
+    "text": "GAM-02 · Staircase Nim"
+  },
+  {
+    "section": "GAM-02.05",
+    "text": "GAM-02 · Computing Grundy values and spotting patterns"
+  },
+  {
+    "section": "GAM-02.06",
+    "text": "GAM-02 · Misère Nim"
+  },
+  {
+    "section": "STR-03.01",
+    "text": "STR-03 · Trie (insert, search, DP over a trie)"
+  },
+  {
+    "section": "STR-03.02",
+    "text": "STR-03 · XOR trie (max XOR of a pair or subarray)"
+  },
+  {
+    "section": "STR-03.03",
+    "text": "STR-03 · Manacher's algorithm"
+  },
+  {
+    "section": "STR-03.04",
+    "text": "STR-03 · Palindrome queries with hashing"
+  },
+  {
+    "section": "STR-03.05",
+    "text": "STR-03 · The prefix-function automaton"
+  },
+  {
+    "section": "STR-03.06",
+    "text": "STR-03 · Minimal rotation"
+  },
+  {
+    "section": "DS-11.01",
+    "text": "DS-11 · Blocks of size √n"
+  },
+  {
+    "section": "DS-11.02",
+    "text": "DS-11 · Combining algorithms by a size threshold"
+  },
+  {
+    "section": "DS-11.03",
+    "text": "DS-11 · Sqrt on queries (rebuild every √q)"
+  },
+  {
+    "section": "DS-11.04",
+    "text": "DS-11 · Mo's order"
+  },
+  {
+    "section": "DS-11.05",
+    "text": "DS-11 · Block size"
+  },
+  {
+    "section": "DS-11.06",
+    "text": "DS-11 · Add/remove functions"
+  },
+  {
+    "section": "DS-11.07",
+    "text": "DS-11 · Subset sums when there are few distinct sizes"
+  },
+  {
+    "section": "ADH-08.01",
+    "text": "ADH-08 · Invariants and monovariants"
+  },
+  {
+    "section": "ADH-08.02",
+    "text": "ADH-08 · Constructions by induction (n to n + 1)"
+  },
+  {
+    "section": "ADH-08.03",
+    "text": "ADH-08 · On graphs"
+  },
+  {
+    "section": "ADH-08.04",
+    "text": "ADH-08 · Bit by bit"
+  },
+  {
+    "section": "ADH-08.05",
+    "text": "ADH-08 · Parity"
+  },
+  {
+    "section": "ADH-08.06",
+    "text": "ADH-08 · Harder greedy proofs"
+  },
+  {
+    "section": "ADH-08.07",
+    "text": "ADH-08 · Grids"
+  },
+  {
+    "section": "ADH-08.08",
+    "text": "ADH-08 · Describing what every valid answer must look like"
+  },
+  {
+    "section": "ADH-08.09",
+    "text": "ADH-08 · Permutations and their cycles"
+  },
+  {
+    "section": "ADH-09.01",
+    "text": "ADH-09 · Designing a question strategy within the limit"
+  },
+  {
+    "section": "ADH-09.02",
+    "text": "ADH-09 · Binary and ternary search by questions"
+  },
+  {
+    "section": "ADH-09.03",
+    "text": "ADH-09 · Adaptive judges"
+  },
+  {
+    "section": "ADH-09.04",
+    "text": "ADH-09 · Counting how many queries are needed (information bound)"
+  },
+  {
+    "section": "SRC-09.01",
+    "text": "SRC-09 · Splitting the input into halves and combining by sorting or hashing"
+  },
+  {
+    "section": "SRC-09.02",
+    "text": "SRC-09 · Counting subset sums"
+  },
+  {
+    "section": "SRC-09.03",
+    "text": "SRC-09 · 4-sum style problems"
+  },
+  {
+    "section": "DS-12.01",
+    "text": "DS-12 · Next greater or smaller element"
+  },
+  {
+    "section": "DS-12.02",
+    "text": "DS-12 · Largest rectangle in a histogram and in a grid"
+  },
+  {
+    "section": "DS-12.03",
+    "text": "DS-12 · Sliding-window minimum with a deque"
+  },
+  {
+    "section": "DS-12.04",
+    "text": "DS-12 · A min-queue from two stacks"
+  },
+  {
+    "section": "DS-12.05",
+    "text": "DS-12 · DP sped up by a monotonic queue"
+  },
+  {
+    "section": "DS-12.06",
+    "text": "DS-12 · How many blocks does each value rule? Sums over all subarrays"
+  },
+  {
+    "section": "GEO-01.01",
+    "text": "GEO-01 · Points, vectors and complex numbers"
+  },
+  {
+    "section": "GEO-01.02",
+    "text": "GEO-01 · Dot product, cross product and orientation"
+  },
+  {
+    "section": "GEO-01.03",
+    "text": "GEO-01 · Sides of a line and line representations"
+  },
+  {
+    "section": "GEO-01.04",
+    "text": "GEO-01 · Segment intersection and distance from a point to a segment"
+  },
+  {
+    "section": "GEO-01.05",
+    "text": "GEO-01 · Polygon area and point in polygon"
+  },
+  {
+    "section": "GEO-01.06",
+    "text": "GEO-01 · Pick's theorem and Manhattan distance turned by 45°"
+  },
+  {
+    "section": "CPX-03.01",
+    "text": "CPX-03 · P vs NP in plain terms"
+  },
+  {
+    "section": "CPX-03.02",
+    "text": "CPX-03 · Recognising NP-hard problems in disguise (TSP, clique, vertex cover, colouring, subset sum, set cover)"
+  },
+  {
+    "section": "CPX-03.03",
+    "text": "CPX-03 · What small constraints are then telling you: bitmask DP"
+  },
+  {
+    "section": "CPX-03.04",
+    "text": "CPX-03 · Meet in the middle"
+  },
+  {
+    "section": "CPX-03.05",
+    "text": "CPX-03 · Branch and bound"
+  },
+  {
+    "section": "CPX-03.06",
+    "text": "CPX-03 · Pseudo-polynomial DP"
+  },
+  {
+    "section": "CPX-03.07",
+    "text": "CPX-03 · Special structure (trees, bipartite graphs)"
+  },
+  {
+    "section": "ALG-02.01",
+    "text": "ALG-02 · Adding big numbers"
+  },
+  {
+    "section": "ALG-02.02",
+    "text": "ALG-02 · Subtracting and multiplying big numbers in C++"
+  },
+  {
+    "section": "ALG-02.03",
+    "text": "ALG-02 · Karatsuba"
+  },
+  {
+    "section": "ALG-02.04",
+    "text": "ALG-02 · Why FFT multiplication exists (preview of L7)"
+  },
+  {
+    "section": "LNG-20.01",
+    "text": "LNG-20 · Cache-friendly memory layout"
+  },
+  {
+    "section": "LNG-20.02",
+    "text": "LNG-20 · Avoiding branches"
+  },
+  {
+    "section": "LNG-20.03",
+    "text": "LNG-20 · What the compiler produces"
+  },
+  {
+    "section": "LNG-20.04",
+    "text": "LNG-20 · #pragma targets"
+  },
+  {
+    "section": "LNG-20.05",
+    "text": "LNG-20 · Fast readers"
+  },
+  {
+    "section": "LNG-20.06",
+    "text": "LNG-20 · Vectorisation"
+  },
+  {
+    "section": "LNG-20.07",
+    "text": "LNG-20 · Bitsets"
+  },
+  {
+    "section": "LNG-20.08",
+    "text": "LNG-20 · Measuring time"
+  },
+  {
+    "section": "CON-08.01",
+    "text": "CON-08 · Generator"
+  },
+  {
+    "section": "CON-08.02",
+    "text": "CON-08 · Brute force and compare scripts kept in the template folder"
+  },
+  {
+    "section": "CON-08.03",
+    "text": "CON-08 · Finding the failing test on old Wrong Answers"
+  },
+  {
+    "section": "CON-09.01",
+    "text": "CON-09 · Mixed practice: CSES graphs, trees and range queries"
+  }
+]

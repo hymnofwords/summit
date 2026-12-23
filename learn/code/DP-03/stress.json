@@ -1,0 +1,149 @@
+{
+ "seed": 20270702,
+ "suites": [
+  {
+   "name": "mend",
+   "targets": [
+    "mend.teach.cpp",
+    "mend.contest.cpp"
+   ],
+   "brute": "mend.brute.cpp",
+   "gen": "mend.gen.cpp",
+   "edge": "mend.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tray",
+   "targets": [
+    "tray.teach.cpp",
+    "tray.contest.cpp"
+   ],
+   "brute": "tray.brute.cpp",
+   "gen": "tray.gen.cpp",
+   "edge": "tray.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sticks",
+   "targets": [
+    "sticks.teach.cpp",
+    "sticks.contest.cpp"
+   ],
+   "brute": "sticks.brute.cpp",
+   "gen": "sticks.gen.cpp",
+   "edge": "sticks.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ring",
+   "targets": [
+    "ring.teach.cpp",
+    "ring.contest.cpp"
+   ],
+   "brute": "ring.brute.cpp",
+   "gen": "ring.gen.cpp",
+   "edge": "ring.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "chain",
+   "targets": [
+    "chain.teach.cpp",
+    "chain.contest.cpp"
+   ],
+   "brute": "chain.brute.cpp",
+   "gen": "chain.gen.cpp",
+   "edge": "chain.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bst",
+   "targets": [
+    "bst.teach.cpp",
+    "bst.contest.cpp"
+   ],
+   "brute": "bst.brute.cpp",
+   "gen": "bst.gen.cpp",
+   "edge": "bst.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "fold",
+   "targets": [
+    "fold.teach.cpp",
+    "fold.contest.cpp"
+   ],
+   "brute": "fold.brute.cpp",
+   "gen": "fold.gen.cpp",
+   "edge": "fold.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cyk",
+   "targets": [
+    "cyk.teach.cpp",
+    "cyk.contest.cpp"
+   ],
+   "brute": "cyk.brute.cpp",
+   "gen": "cyk.gen.cpp",
+   "edge": "cyk.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "fill.trace.cpp",
+   "out": "fill.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tray.trace.cpp",
+   "out": "tray.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sticks.trace.cpp",
+   "out": "sticks.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ring.trace.cpp",
+   "out": "ring.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "chain.trace.cpp",
+   "out": "chain.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bst.trace.cpp",
+   "out": "bst.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "fold.trace.cpp",
+   "out": "fold.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cyk.trace.cpp",
+   "out": "cyk.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "knuth.run.cpp",
+   "out": "knuth.run.md",
+   "build": "release"
+  },
+  {
+   "src": "catalan.run.cpp",
+   "out": "catalan.run.md",
+   "build": "release"
+  }
+ ]
+}

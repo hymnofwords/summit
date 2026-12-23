@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-label="A map ordered by (street, number) keeps the pairs in dictionary order">
+<title>A map ordered by (street, number) keeps the pairs in dictionary order</title>
+<desc>A list of five addresses ordered first by street then by number: Elm 3, Elm 9, Oak 1, Oak 7, Pine 2. A lower bound query for Oak 5 points at Oak 7.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">key = (street, number): compare the street first, then the number</text>
+<rect x="120" y="52" width="120" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Elm</text>
+<rect x="250" y="52" width="80" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="120" y="98" width="120" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="121.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Elm</text>
+<rect x="250" y="98" width="80" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="121.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="120" y="144" width="120" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Oak</text>
+<rect x="250" y="144" width="80" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="120" y="190" width="120" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="213.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Oak</text>
+<rect x="250" y="190" width="80" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="290" y="213.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="120" y="236" width="120" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="259.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Pine</text>
+<rect x="250" y="236" width="80" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="259.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="120" y="46" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">street</text>
+<text x="250" y="46" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">number</text>
+<text x="540" y="190" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">lower_bound((Oak, 5))</text>
+<line x1="450" y1="200" x2="340" y2="246" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="346,240 340,246 346,252" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="540" y="216" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the first key that is not smaller</text>
+<text x="340" y="304" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Oak 1 &lt; Oak 5 &lt; Oak 7, so the answer is (Oak, 7)</text>
+</svg>

@@ -1,0 +1,310 @@
+{
+  "id": "DS-04",
+  "title": "Heaps and balanced trees: how they work",
+  "aliases": [
+    "binary heap",
+    "heap",
+    "min-heap",
+    "max-heap",
+    "priority queue",
+    "sift up",
+    "sift down",
+    "heapify",
+    "build heap",
+    "make_heap",
+    "push_heap",
+    "pop_heap",
+    "sort_heap",
+    "partial_sort",
+    "heapsort",
+    "binary search tree",
+    "BST",
+    "tree height",
+    "rotation",
+    "AVL tree",
+    "red-black tree",
+    "balanced tree",
+    "self-balancing tree",
+    "std::set",
+    "std::map",
+    "order statistic",
+    "rank",
+    "k-th smallest",
+    "subtree size",
+    "linked list",
+    "doubly linked list",
+    "sentinel node",
+    "std::list",
+    "std::forward_list",
+    "splice",
+    "iterator stability",
+    "next and prev arrays"
+  ],
+  "summaryLine": "A binary heap in an array (parent `i / 2`, sift up and down, build in `O(n)` and why), heapsort and `partial_sort`, what a binary search tree is, how a plain one degenerates and how rotations, AVL and red-black rules keep the height `O(log n)`, why `set` costs `O(log n)` and what it cannot do (rank, `k`-th), and linked lists in arrays and `std::list` with their real costs.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "data structures",
+    "trees",
+    "sortings"
+  ],
+  "ladderBlocks": [
+    35
+  ],
+  "modules": [
+    "B04"
+  ],
+  "sectionOrder": [
+    "DS-04.01",
+    "DS-04.02",
+    "DS-04.03",
+    "DS-04.04",
+    "DS-04.05"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "ch.6 Heapsort (6.1 heaps, 6.2 maintaining the heap property, 6.3 building a heap, 6.4 heapsort, 6.5 priority queues)",
+      "pages": [
+        229,
+        252
+      ],
+      "role": "required",
+      "note": "Heap layout, sift down, the linear-time build and its proof, heapsort"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.12 Binary search trees (12.1–12.3) and ch.13 Red-black trees (13.1 properties, 13.2 rotations, 13.3 insertion)",
+      "pages": [
+        418,
+        477
+      ],
+      "role": "also",
+      "note": "The search-tree rule, in-order walk, insert and delete, rotations, the red-black rules and the height bound 2 lg(n + 1)"
+    },
+    {
+      "book": "CLRS",
+      "section": "10.2 Linked lists",
+      "pages": [
+        352,
+        358
+      ],
+      "role": "also",
+      "note": "Doubly linked lists and the sentinel"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Priority Queues\" (printed 114–119)",
+      "pages": [
+        126,
+        131
+      ],
+      "role": "also",
+      "note": "Heap numbering, bubble up and down, the height argument"
+    },
+    {
+      "book": "PEARLS",
+      "section": "col.14 Heaps (14.1–14.4)",
+      "pages": [
+        160,
+        173
+      ],
+      "role": "also",
+      "note": "The two critical functions siftup and siftdown, priority queues, heapsort"
+    },
+    {
+      "book": "ADM",
+      "section": "3.4 Binary search trees, 3.5 Priority queues",
+      "pages": [
+        97,
+        107
+      ],
+      "role": "also",
+      "note": "Delete with three cases, why random order gives a shallow tree, balanced trees, heaps"
+    },
+    {
+      "book": "CP4-1",
+      "section": "p.99",
+      "pages": [
+        99,
+        99
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    },
+    {
+      "book": "CP4-1",
+      "section": "p.108",
+      "pages": [
+        108,
+        108
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    },
+    {
+      "book": "CP4-1",
+      "section": "p.114",
+      "pages": [
+        114,
+        114
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    },
+    {
+      "book": "ARN",
+      "section": "p.172",
+      "pages": [
+        172,
+        172
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    },
+    {
+      "book": "KT",
+      "section": "p.83",
+      "pages": [
+        83,
+        83
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    },
+    {
+      "book": "EPI",
+      "section": "p.21",
+      "pages": [
+        21,
+        21
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    },
+    {
+      "book": "EPI",
+      "section": "pp.39–41",
+      "pages": [
+        39,
+        41
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    },
+    {
+      "book": "EPI",
+      "section": "pp.60–62",
+      "pages": [
+        60,
+        62
+      ],
+      "role": "also",
+      "note": "Supporting reading"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc297_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc323_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc392_f",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc364_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc331_e",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc321_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc352_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc372_e",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::priority_queue",
+      "url": "https://en.cppreference.com/cpp/container/priority_queue",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::make_heap",
+      "url": "https://en.cppreference.com/cpp/algorithm/make_heap",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::partial_sort",
+      "url": "https://en.cppreference.com/cpp/algorithm/partial_sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::set",
+      "url": "https://en.cppreference.com/cpp/container/set",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::list",
+      "url": "https://en.cppreference.com/cpp/container/list",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::list::splice",
+      "url": "https://en.cppreference.com/cpp/container/list/splice",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::forward_list",
+      "url": "https://en.cppreference.com/cpp/container/forward_list",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Binary heap",
+      "url": "https://en.wikipedia.org/wiki/Binary_heap",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Red–black tree",
+      "url": "https://en.wikipedia.org/wiki/Red%E2%80%93black_tree",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — AVL tree",
+      "url": "https://en.wikipedia.org/wiki/AVL_tree",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-17",
+    "LNG-18",
+    "DS-03",
+    "DS-07",
+    "DS-15",
+    "SRT-01",
+    "SRT-02",
+    "SRT-03",
+    "GR-04",
+    "LNG-20"
+  ]
+}

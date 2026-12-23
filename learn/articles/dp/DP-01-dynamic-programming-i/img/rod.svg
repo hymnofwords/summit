@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A rod of length eight cut into pieces of two and six">
+<title>A rod of length eight cut into pieces of two and six</title>
+<desc>A long bar of eight unit squares, cut after the second unit into a piece of length two that sells for five and a piece of length six that sells for seventeen, total twenty-two. A note says that the first piece plus a smaller rod is the only choice to make.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">try every length for the first piece; the rest is a smaller rod we already solved</text>
+<rect x="60" y="90" width="75" height="56" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="97.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="135" y="90" width="75" height="56" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="172.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="210" y="90" width="75" height="56" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="247.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="285" y="90" width="75" height="56" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="322.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="360" y="90" width="75" height="56" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="397.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="435" y="90" width="75" height="56" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="472.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="510" y="90" width="75" height="56" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="547.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="585" y="90" width="75" height="56" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="622.5" y="123.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<line x1="210" y1="70" x2="210" y2="170" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="135" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">piece of 2 sells for 5</text>
+<text x="435" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rod of 6: best[6] = 17 (sold whole)</text>
+<text x="360" y="235" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best[8] = max over first piece f of  price[f] + best[8 - f]</text>
+<text x="360" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">f = 2 gives 5 + 17 = 22, the largest of all eight choices</text>
+</svg>

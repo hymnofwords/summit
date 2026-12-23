@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Talks sorted by end time">
+<title>Talks sorted by end time</title>
+<desc>Six talks drawn as bars on a time axis from 9 to 20, sorted by end time. The best plan, worth 17, takes the talks 10 to 14 and 15 to 19. A marker at time 12 shows that for the talk 13 to 16 the two earlier talks that end by 12 are the compatible block.</desc>
+<line x1="50" y1="40" x2="50" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="50" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">9</text>
+<line x1="100" y1="40" x2="100" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="100" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<line x1="150" y1="40" x2="150" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="150" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">11</text>
+<line x1="200" y1="40" x2="200" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="200" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<line x1="250" y1="40" x2="250" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="250" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">13</text>
+<line x1="300" y1="40" x2="300" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="300" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">14</text>
+<line x1="350" y1="40" x2="350" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="350" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">15</text>
+<line x1="400" y1="40" x2="400" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="400" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">16</text>
+<line x1="450" y1="40" x2="450" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="450" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">17</text>
+<line x1="500" y1="40" x2="500" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="500" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">18</text>
+<line x1="550" y1="40" x2="550" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="550" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">19</text>
+<line x1="600" y1="40" x2="600" y2="300" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="600" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">20</text>
+<rect x="50" y="50" width="100" height="28" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="68.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">profit 3</text>
+<rect x="50" y="90" width="150" height="28" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="125" y="108.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">profit 6</text>
+<rect x="100" y="130" width="200" height="28" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="148.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">profit 8</text>
+<rect x="250" y="170" width="150" height="28" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="325" y="188.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">profit 5</text>
+<rect x="350" y="210" width="200" height="28" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="450" y="228.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">profit 9</text>
+<rect x="450" y="250" width="150" height="28" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="525" y="268.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">profit 4</text>
+<line x1="200" y1="40" x2="200" y2="300" stroke="var(--dg-accent)" stroke-width="3"/>
+<text x="200" y="318" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">time 12 = start 13 - gap 1: the talks that end by here are the first two</text>
+</svg>

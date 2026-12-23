@@ -1,0 +1,177 @@
+{
+  "id": "DS-11",
+  "title": "Square-root decomposition and Mo's algorithm",
+  "aliases": [
+    "square root decomposition",
+    "blocks of size sqrt n",
+    "point update range minimum",
+    "simple alternative to a segment tree",
+    "block answers",
+    "O(sqrt n) per query",
+    "heavy and light",
+    "size threshold",
+    "two algorithms one for big one for small",
+    "frequent colours",
+    "n sqrt n",
+    "large degree vertices",
+    "rebuild every sqrt q operations",
+    "buffer of pending updates",
+    "batch updates",
+    "offline in blocks of queries",
+    "nearest red node",
+    "static structure with few changes",
+    "Mo's algorithm",
+    "offline range queries",
+    "distinct values in a range",
+    "move two pointers",
+    "sort queries by block of left end",
+    "no updates, many range questions",
+    "choose block size",
+    "n over sqrt q",
+    "balance two costs",
+    "tuning constants",
+    "Mo block size",
+    "sqrt decomposition constant factor",
+    "add and remove",
+    "maintain answer incrementally",
+    "frequency of frequencies",
+    "sum of count squared times value",
+    "rollback instead of remove",
+    "cheap update of answer",
+    "sum of parts is bounded",
+    "only sqrt distinct sizes",
+    "subset sum with many duplicates",
+    "binary splitting of counts",
+    "component sizes knapsack",
+    "bitset knapsack",
+    "Hilbert order",
+    "space filling curve",
+    "faster Mo",
+    "no block size",
+    "sort queries by curve position",
+    "locality of points"
+  ],
+  "summaryLine": "Blocks of size √n, heavy and light thresholds, periodic rebuilding, Mo's order and its block size, add and remove functions, knapsack with few distinct sizes, and Hilbert-curve order.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    91
+  ],
+  "modules": [
+    "D05",
+    "D13"
+  ],
+  "sectionOrder": [
+    "DS-11.01",
+    "DS-11.02",
+    "DS-11.03",
+    "DS-11.04",
+    "DS-11.05",
+    "DS-11.06",
+    "DS-11.07",
+    "DS-11.08"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.27 Square root algorithms (261–266)",
+      "pages": [
+        261,
+        266
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "15.1 (271–277)",
+      "pages": [
+        271,
+        277
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.4 Square root decomposition (224–228)",
+      "pages": [
+        224,
+        228
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "95",
+      "pages": [
+        95,
+        95
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:220/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:797/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:103/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:617/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:375/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:342/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:95/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:13/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Sqrt decomposition (cp-algorithms)",
+      "url": "https://cp-algorithms.com/data_structures/sqrt_decomposition.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Square root decomposition (USACO Guide)",
+      "url": "https://usaco.guide/plat/sqrt",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DS-07",
+    "DS-08",
+    "DS-14",
+    "DS-16"
+  ]
+}

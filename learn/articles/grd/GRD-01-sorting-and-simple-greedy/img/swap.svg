@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Swapping two neighbours changes only their own two finishes">
+<title>Swapping two neighbours changes only their own two finishes</title>
+<desc>Two timelines. Order P then Q: P ends at 12 and Q ends at 18. Order Q then P: Q ends at 16 and P ends at 18. Everything before time 10 and after time 18 is unchanged.</desc>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the jobs before and after the pair finish at the same moments in both orders</text>
+<line x1="90" y1="235" x2="602" y2="235" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="218" y="258" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="282" y="258" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<text x="410" y="258" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">16</text>
+<text x="474" y="258" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">18</text>
+<rect x="90" y="80" width="128" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="154" y="102.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">earlier</text>
+<rect x="474" y="80" width="128" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="538" y="102.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">later</text>
+<rect x="218" y="80" width="64" height="36" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="103.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">P</text>
+<rect x="282" y="80" width="192" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="378" y="103.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Q</text>
+<rect x="90" y="150" width="128" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="154" y="172.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">earlier</text>
+<rect x="474" y="150" width="128" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="538" y="172.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">later</text>
+<rect x="218" y="150" width="192" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="314" y="173.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Q</text>
+<rect x="410" y="150" width="64" height="36" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="442" y="173.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">P</text>
+<text x="20" y="104" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">P, Q</text>
+<text x="20" y="174" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">Q, P</text>
+<text x="320" y="290" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">compare only the two jobs in the middle: that is the whole proof</text>
+</svg>

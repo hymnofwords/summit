@@ -1,0 +1,102 @@
+{
+  "id": "GAM-02",
+  "title": "Game theory II",
+  "aliases": [],
+  "summaryLine": "the Sprague–Grundy theorem, mex, sums of games, staircase Nim, computing Grundy values and spotting patterns, misère Nim, famous games: Euclid, Wythoff, Moore, Kayles, Hackenbush",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "games"
+  ],
+  "ladderBlocks": [
+    89
+  ],
+  "modules": [
+    "E08"
+  ],
+  "sectionOrder": [
+    "GAM-02.01",
+    "GAM-02.02",
+    "GAM-02.03",
+    "GAM-02.04",
+    "GAM-02.05",
+    "GAM-02.06",
+    "GAM-02.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Sprague–Grundy theorem\" (248–251)",
+      "pages": [
+        248,
+        251
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.5.3 (200–202)",
+      "pages": [
+        200,
+        202
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.16 Combinatorial game theory (274–278)",
+      "pages": [
+        274,
+        278
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "375–386",
+      "pages": [
+        375,
+        386
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc368_f",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc297_g",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:277/C",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc206_f",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1451/F",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc255_g",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

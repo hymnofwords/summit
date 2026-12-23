@@ -1,0 +1,58 @@
+{
+ "seed": 20272216,
+ "suites": [
+  {
+   "name": "value",
+   "targets": [
+    "value.teach.cpp",
+    "value.contest.cpp"
+   ],
+   "brute": "value.brute.cpp",
+   "gen": "value.gen.cpp",
+   "edge": "value.edge.txt",
+   "tests": 1500,
+   "compare": "tokens"
+  },
+  {
+   "name": "recover",
+   "targets": [
+    "recover.teach.cpp",
+    "recover.contest.cpp"
+   ],
+   "brute": "recover.brute.cpp",
+   "gen": "recover.gen.cpp",
+   "edge": "recover.edge.txt",
+   "tests": 1500,
+   "compare": "tokens"
+  },
+  {
+   "name": "fast",
+   "targets": [
+    "fast.teach.cpp",
+    "fast.contest.cpp"
+   ],
+   "brute": "fast.brute.cpp",
+   "gen": "fast.gen.cpp",
+   "edge": "fast.edge.txt",
+   "tests": 1500,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "value.trace.cpp",
+   "out": "value.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "recover.trace.cpp",
+   "out": "recover.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "fast.trace.cpp",
+   "out": "fast.trace.md",
+   "build": "release"
+  }
+ ]
+}

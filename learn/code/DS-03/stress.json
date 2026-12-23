@@ -1,0 +1,17 @@
+{
+  "seed": 20270105,
+  "suites": [
+    {"name": "brackets", "targets": ["brackets.teach.cpp", "brackets.contest.cpp"], "brute": "brackets.brute.cpp", "gen": "brackets.gen.cpp", "edge": "brackets.edge.txt", "tests": 1000},
+    {"name": "skyline", "targets": ["skyline.teach.cpp", "skyline.contest.cpp"], "brute": "skyline.brute.cpp", "gen": "skyline.gen.cpp", "edge": "skyline.edge.txt", "tests": 1000},
+    {"name": "notepad", "targets": ["notepad.teach.cpp", "notepad.contest.cpp"], "brute": "notepad.brute.cpp", "gen": "notepad.gen.cpp", "edge": "notepad.edge.txt", "tests": 1000},
+    {"name": "minqueue", "targets": ["minqueue.teach.cpp", "minqueue.contest.cpp"], "brute": "minqueue.brute.cpp", "gen": "minqueue.gen.cpp", "edge": "minqueue.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "basic.cpp", "out": "basic.trace.md", "build": "release"},
+    {"src": "brackets.cpp", "out": "brackets.trace.md", "build": "release"},
+    {"src": "undo.cpp", "out": "undo.trace.md", "build": "release"},
+    {"src": "inorder.cpp", "out": "inorder.trace.md", "build": "release"},
+    {"src": "monotone.cpp", "out": "monotone.trace.md", "build": "release"},
+    {"src": "maxstack.cpp", "out": "maxstack.trace.md", "build": "release"}
+  ]
+}

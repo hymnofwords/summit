@@ -1,0 +1,181 @@
+{
+  "id": "ADH-04",
+  "title": "Constructive and ad hoc (1200–1400)",
+  "aliases": [
+    "constructive algorithms",
+    "ad hoc",
+    "key observation",
+    "invariant",
+    "parity argument",
+    "reachability",
+    "exactly k moves",
+    "small cases and a pattern",
+    "lexicographically smallest",
+    "construct a permutation",
+    "construct a binary string",
+    "lower bound and construction",
+    "potential function",
+    "monovariant",
+    "forced shape",
+    "blocks of two by two",
+    "sorting by neighbour swaps",
+    "distinct values of n over k",
+    "integer square root",
+    "derangement",
+    "peaceful kings",
+    "doors puzzle",
+    "what must every answer look like",
+    "prove optimal"
+  ],
+  "summaryLine": "finding the key observation, invariants, small cases then a pattern, constructions on strings and permutations, reasoning from what any answer must look like",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "constructive algorithms"
+  ],
+  "ladderBlocks": [
+    50
+  ],
+  "modules": [
+    "B09",
+    "B11"
+  ],
+  "sectionOrder": [
+    "ADH-04.01",
+    "ADH-04.02",
+    "ADH-04.03",
+    "ADH-04.04",
+    "ADH-04.05"
+  ],
+  "sources": [
+    {
+      "book": "ZTZ",
+      "section": "3.4 Invariants (104–120)",
+      "pages": [
+        104,
+        120
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ch.1 The Invariance Principle (15–38)",
+      "pages": [
+        15,
+        38
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Invariants\", \"Monovariants\" (288–295)",
+      "pages": [
+        288,
+        295
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "318–320",
+      "pages": [
+        318,
+        320
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1409/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1365/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1348/B",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1388/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1360/C",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1367/C",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1486/A",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1474/B",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1420/A",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1399/B",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Invariant (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Invariant_(mathematics)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Parity of a permutation",
+      "url": "https://en.wikipedia.org/wiki/Parity_of_a_permutation",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Lexicographic order",
+      "url": "https://en.wikipedia.org/wiki/Lexicographic_order",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Derangement",
+      "url": "https://en.wikipedia.org/wiki/Derangement",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Mutilated chessboard problem",
+      "url": "https://en.wikipedia.org/wiki/Mutilated_chessboard_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Magic square",
+      "url": "https://en.wikipedia.org/wiki/Magic_square",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADH-01",
+    "ADH-03",
+    "ADH-06",
+    "ADH-12",
+    "CMB-01",
+    "NT-01",
+    "BITS-02"
+  ]
+}

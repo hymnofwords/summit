@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Blocks that will be joined">
+<title>Blocks that will be joined</title>
+<desc>Values arrive in increasing order and start, grow or join blocks.</desc>
+<rect x="70" y="80" width="140" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new block</text>
+<rect x="220" y="80" width="140" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">grow a side</text>
+<rect x="370" y="80" width="140" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">join two</text>
+<line x1="210" y1="100" x2="220" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="214,94 220,100 214,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="100" x2="370" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="364,94 370,100 364,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

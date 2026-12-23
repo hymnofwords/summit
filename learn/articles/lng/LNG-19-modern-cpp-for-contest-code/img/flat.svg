@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="A move hands over the keys; a copy builds a second flat">
+<title>A move hands over the keys; a copy builds a second flat</title>
+<desc>Left: a copy builds a second identical flat with all furniture, which is slow. Right: a move hands the keys of the existing flat to the new owner and the old owner is left with an empty hand.</desc>
+<text x="340" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">moving a vector hands over a pointer; copying a vector rebuilds every element</text>
+<rect x="30" y="60" width="140" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="83" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">flat A</text>
+<text x="100" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1000 numbers</text>
+<line x1="170" y1="85" x2="250" y2="85" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="244,79 250,85 244,91" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="250" y="60" width="140" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="83" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">flat B</text>
+<text x="320" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1000 numbers built</text>
+<text x="210" y="134" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">copy: 1000 steps</text>
+<rect x="30" y="180" width="140" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="100" y="203" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">flat A</text>
+<text x="100" y="222" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">keys handed over</text>
+<line x1="170" y1="205" x2="250" y2="205" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="244,199 250,205 244,211" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="250" y="180" width="140" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="203" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">flat B</text>
+<text x="320" y="222" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">same 1000 numbers</text>
+<text x="210" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">move: 3 pointers</text>
+<text x="540" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">after a move</text>
+<text x="540" y="124" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A is valid but empty:</text>
+<text x="540" y="144" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">give it a new value</text>
+<text x="540" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">before you use it</text>
+</svg>

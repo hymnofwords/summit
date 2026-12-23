@@ -1,0 +1,171 @@
+{
+  "id": "MTH-04",
+  "title": "Proof skills for 2000+",
+  "aliases": [],
+  "summaryLine": "Invariants, extremes, pigeonhole, colouring, constructive induction, inequalities, potentials, exchanges and state machines, each turned into short tested C++20.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "math"
+  ],
+  "ladderBlocks": [
+    119
+  ],
+  "modules": [
+    "A11",
+    "D14"
+  ],
+  "sectionOrder": [
+    "MTH-04.01",
+    "MTH-04.02",
+    "MTH-04.03",
+    "MTH-04.04",
+    "MTH-04.05",
+    "MTH-04.06",
+    "MTH-04.07",
+    "MTH-04.08"
+  ],
+  "sources": [
+    {
+      "book": "ENG",
+      "section": "ch.3 The Extremal Principle (53–72) and ch.4 The Box Principle (73–98)",
+      "pages": [
+        53,
+        72
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ENG continuation",
+      "pages": [
+        73,
+        98
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "ch.3 (74–120), 5.5 Inequalities (190–204)",
+      "pages": [
+        74,
+        120
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "ZTZ continuation",
+      "pages": [
+        190,
+        204
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ch.7 Inequalities (175–218)",
+      "pages": [
+        175,
+        218
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.6 State machines (181–224)",
+      "pages": [
+        181,
+        224
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "15–98, 175–234",
+      "pages": [
+        15,
+        98
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ENG continuation",
+      "pages": [
+        175,
+        234
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "13–54, 181–224",
+      "pages": [
+        13,
+        54
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "142–163",
+      "pages": [
+        142,
+        163
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "POLYA",
+      "section": "Part III (working backwards, specialisation, generalisation, auxiliary problem)",
+      "chapter": "OPS/xhtml/part3.html",
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1634/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:23/B",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:agc010_b",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1672/H",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1698/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1491/G",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

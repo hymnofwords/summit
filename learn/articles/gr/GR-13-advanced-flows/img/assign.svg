@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Prices make edges tight">
+<title>Prices make edges tight</title>
+<desc>The chosen matching uses only edges with zero slack.</desc>
+<rect x="156" y="40" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">r0</text>
+<rect x="156" y="100" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">r1</text>
+<rect x="156" y="160" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">r2</text>
+<rect x="436" y="40" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c0</text>
+<rect x="436" y="100" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c1</text>
+<rect x="436" y="160" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c2</text>
+<line x1="204" y1="60" x2="436" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="204" y1="60" x2="436" y2="120" stroke="var(--dg-ok)" stroke-width="4"/>
+<line x1="204" y1="120" x2="436" y2="60" stroke="var(--dg-ok)" stroke-width="4"/>
+<line x1="204" y1="120" x2="436" y2="180" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="204" y1="180" x2="436" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="204" y1="180" x2="436" y2="180" stroke="var(--dg-ok)" stroke-width="4"/>
+</svg>

@@ -1,0 +1,195 @@
+{
+  "id": "LNG-14",
+  "title": "Structs, pairs and tuples",
+  "aliases": [
+    "struct",
+    "member",
+    "record",
+    "constructor",
+    "member function",
+    "default member initialiser",
+    "designated initialiser",
+    "pair",
+    "first and second",
+    "make_pair",
+    "tuple",
+    "tie",
+    "make_tuple",
+    "structured binding",
+    "array of structs",
+    "parallel arrays",
+    "value and index",
+    "lexicographic order",
+    "tie-breaking",
+    "operator<",
+    "operator overloading",
+    "no match for operator<",
+    "cross multiplication",
+    "compare fractions",
+    "spaceship operator",
+    "three-way comparison",
+    "<=>",
+    "strong_ordering",
+    "events"
+  ],
+  "summaryLine": "Structs with members, defaults and constructors, pairs that carry a value with its position, tuples for events and sort keys, the left-to-right rule that orders them all, `operator<` for your own types with exact fraction comparison, and the C++20 three-way comparison `<=>` (L3).",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-04",
+    "LNG-09",
+    "LNG-10"
+  ],
+  "cfTags": [
+    "implementation",
+    "sortings"
+  ],
+  "ladderBlocks": [
+    14
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "LNG-14.01",
+    "LNG-14.02",
+    "LNG-14.03",
+    "LNG-14.04",
+    "LNG-14.05",
+    "LNG-14.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "3.2 Sorting in C++",
+      "pages": [
+        39,
+        40
+      ],
+      "role": "required",
+      "note": "Order of pairs and tuples, user-defined structs with operator<"
+    },
+    {
+      "book": "PAPS",
+      "section": "2.4 Structures",
+      "pages": [
+        55,
+        58
+      ],
+      "role": "also",
+      "note": "Members, constructors, member functions and const"
+    },
+    {
+      "book": "PAPS",
+      "section": "Sorting",
+      "pages": [
+        73,
+        73
+      ],
+      "role": "also",
+      "note": "Sorting in increasing and decreasing order"
+    },
+    {
+      "book": "GCP",
+      "section": "4.1.5 Comparison operators",
+      "pages": [
+        62,
+        63
+      ],
+      "role": "also",
+      "note": "Pairs, tuples and structs in sorted order"
+    },
+    {
+      "book": "MC",
+      "section": "Structures",
+      "pages": [
+        97,
+        99
+      ],
+      "role": "also",
+      "note": "Record members, omitted initialisers, passing by value"
+    },
+    {
+      "book": "TOUR",
+      "section": "2 User-Defined Types",
+      "chapter": "OEBPS/xhtml/ch02.xhtml",
+      "role": "also",
+      "note": "Structures, classes, member access"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc201_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc128_b",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc354_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc308_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc113_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc221_d",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1904/B",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "learncpp — Introduction to structs, members and member selection",
+      "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-structs-members-and-member-selection/",
+      "kind": "reading"
+    },
+    {
+      "title": "learncpp — Overloading the comparison operators",
+      "url": "https://www.learncpp.com/cpp-tutorial/overloading-the-comparison-operators/",
+      "kind": "reading"
+    },
+    {
+      "title": "cppreference — std::pair",
+      "url": "https://en.cppreference.com/w/cpp/utility/pair",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::tuple",
+      "url": "https://en.cppreference.com/w/cpp/utility/tuple",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::tie",
+      "url": "https://en.cppreference.com/w/cpp/utility/tuple/tie",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — Default comparisons",
+      "url": "https://en.cppreference.com/w/cpp/language/default_comparisons",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "LNG-04",
+    "LNG-09",
+    "LNG-10",
+    "LNG-13",
+    "LNG-15",
+    "LNG-17",
+    "DS-04",
+    "GEO-01"
+  ]
+}

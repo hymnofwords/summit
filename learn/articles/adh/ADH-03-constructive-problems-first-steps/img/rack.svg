@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="A move changes the number of ones by two, so odd stays odd">
+<title>A move changes the number of ones by two, so odd stays odd</title>
+<desc>A number line of counts of ones from 0 to 8. The even counts are on the upper row and the odd counts on the lower row. Moves go between neighbours on the same row, from count c to c minus 2, c, or c plus 2, never between the rows. The goal count 0 is on the even row.</desc>
+<text x="340" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a move changes the count of ones by -2, 0 or +2</text>
+<rect x="40" y="70" width="48" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="64" y="101.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<rect x="108" y="170" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="132" y="201.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="176" y="70" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="101.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="244" y="170" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="268" y="201.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<rect x="312" y="70" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="336" y="101.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="380" y="170" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="404" y="201.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">5</text>
+<rect x="448" y="70" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="472" y="101.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">6</text>
+<rect x="516" y="170" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="201.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7</text>
+<rect x="584" y="70" width="48" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="608" y="101.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">8</text>
+<line x1="176" y1="86" x2="92" y2="86" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="98,80 92,86 98,92" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="92" y1="102" x2="176" y2="102" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="170,96 176,102 170,108" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="312" y1="86" x2="228" y2="86" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="234,80 228,86 234,92" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="228" y1="102" x2="312" y2="102" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="306,96 312,102 306,108" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="448" y1="86" x2="364" y2="86" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="370,80 364,86 370,92" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="364" y1="102" x2="448" y2="102" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="442,96 448,102 442,108" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="584" y1="86" x2="500" y2="86" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="506,80 500,86 506,92" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="500" y1="102" x2="584" y2="102" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="578,96 584,102 578,108" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="244" y1="186" x2="160" y2="186" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="166,180 160,186 166,192" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="160" y1="202" x2="244" y2="202" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="238,196 244,202 238,208" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="380" y1="186" x2="296" y2="186" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="302,180 296,186 302,192" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="296" y1="202" x2="380" y2="202" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="374,196 380,202 374,208" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="516" y1="186" x2="432" y2="186" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="438,180 432,186 438,192" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="432" y1="202" x2="516" y2="202" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="510,196 516,202 510,208" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="26" y="50" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">even counts: the goal 0 is here</text>
+<text x="26" y="150" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">odd counts: no move leads to the even row</text>
+<text x="340" y="262" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">an odd number of ones can never reach 0, whatever moves you try</text>
+<text x="340" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the count mod 2 never changes: that is the invariant</text>
+</svg>

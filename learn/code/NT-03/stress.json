@@ -1,0 +1,237 @@
+{
+  "seed": 20270118,
+  "suites": [
+    {
+      "name": "pairprod",
+      "targets": [
+        "pairprod.teach.cpp",
+        "pairprod.contest.cpp"
+      ],
+      "brute": "pairprod.brute.cpp",
+      "gen": "pairprod.gen.cpp",
+      "edge": "pairprod.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "factrem",
+      "targets": [
+        "factrem.teach.cpp",
+        "factrem.contest.cpp"
+      ],
+      "brute": "factrem.brute.cpp",
+      "gen": "factrem.gen.cpp",
+      "edge": "factrem.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "dial",
+      "targets": [
+        "dial.teach.cpp",
+        "dial.contest.cpp"
+      ],
+      "brute": "dial.brute.cpp",
+      "gen": "dial.gen.cpp",
+      "edge": "dial.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rangemod",
+      "targets": [
+        "rangemod.teach.cpp",
+        "rangemod.contest.cpp"
+      ],
+      "brute": "rangemod.brute.cpp",
+      "gen": "rangemod.gen.cpp",
+      "edge": "rangemod.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "horner",
+      "targets": [
+        "horner.teach.cpp",
+        "horner.contest.cpp"
+      ],
+      "brute": "horner.brute.cpp",
+      "gen": "horner.gen.cpp",
+      "edge": "horner.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "bigmul",
+      "targets": [
+        "bigmul.teach.cpp",
+        "bigmul.contest.cpp"
+      ],
+      "brute": "bigmul.brute.cpp",
+      "gen": "bigmul.gen.cpp",
+      "edge": "bigmul.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "geom",
+      "targets": [
+        "geom.teach.cpp",
+        "geom.contest.cpp"
+      ],
+      "brute": "geom.brute.cpp",
+      "gen": "geom.gen.cpp",
+      "edge": "geom.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "nodup",
+      "targets": [
+        "nodup.teach.cpp",
+        "nodup.contest.cpp"
+      ],
+      "brute": "nodup.brute.cpp",
+      "gen": "nodup.gen.cpp",
+      "edge": "nodup.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "invsum",
+      "targets": [
+        "invsum.teach.cpp",
+        "invsum.contest.cpp"
+      ],
+      "brute": "invsum.brute.cpp",
+      "gen": "invsum.gen.cpp",
+      "edge": "invsum.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ratio",
+      "targets": [
+        "ratio.teach.cpp",
+        "ratio.contest.cpp"
+      ],
+      "brute": "ratio.brute.cpp",
+      "gen": "ratio.gen.cpp",
+      "edge": "ratio.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sumpow",
+      "targets": [
+        "sumpow.teach.cpp",
+        "sumpow.contest.cpp"
+      ],
+      "brute": "sumpow.brute.cpp",
+      "gen": "sumpow.gen.cpp",
+      "edge": "sumpow.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "fracsum",
+      "targets": [
+        "fracsum.teach.cpp",
+        "fracsum.contest.cpp"
+      ],
+      "brute": "fracsum.brute.cpp",
+      "gen": "fracsum.gen.cpp",
+      "edge": "fracsum.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "esym",
+      "targets": [
+        "esym.teach.cpp",
+        "esym.contest.cpp"
+      ],
+      "brute": "esym.brute.cpp",
+      "gen": "esym.gen.cpp",
+      "edge": "esym.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "duel",
+      "targets": [
+        "duel.teach.cpp",
+        "duel.contest.cpp"
+      ],
+      "brute": "duel.brute.cpp",
+      "gen": "duel.gen.cpp",
+      "edge": "duel.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "reduce.trace.cpp",
+      "out": "reduce.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "dial.trace.cpp",
+      "out": "dial.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "mulmod.trace.cpp",
+      "out": "mulmod.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "power.trace.cpp",
+      "out": "power.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "fermat.trace.cpp",
+      "out": "fermat.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "fraction.trace.cpp",
+      "out": "fraction.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "batch.trace.cpp",
+      "out": "batch.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "mint.trace.cpp",
+      "out": "mint.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "digits.run.cpp",
+      "build": "release",
+      "out": "digits.run.md"
+    },
+    {
+      "src": "overflow.run.cpp",
+      "build": "release",
+      "out": "overflow.run.md"
+    },
+    {
+      "src": "pow.run.cpp",
+      "build": "release",
+      "out": "pow.run.md"
+    },
+    {
+      "src": "fermat.run.cpp",
+      "build": "release",
+      "out": "fermat.run.md"
+    },
+    {
+      "src": "inv.run.cpp",
+      "build": "release",
+      "out": "inv.run.md"
+    },
+    {
+      "src": "duel.run.cpp",
+      "build": "release",
+      "out": "duel.run.md"
+    }
+  ]
+}

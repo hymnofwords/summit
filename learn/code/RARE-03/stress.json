@@ -1,0 +1,14 @@
+{
+  "seed": 20261222,
+  "suites": [
+    { "name": "cuttree", "targets": ["main.cpp"], "brute": "brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 2500 },
+    { "name": "values", "targets": ["equivalent.cpp"], "brute": "brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 800 },
+    { "name": "larger", "targets": ["main.cpp"], "brute": "paths.cpp", "gen": "gen_big.cpp", "tests": 500 },
+    { "name": "sum", "targets": ["sum.cpp"], "brute": "sum_brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 800 }
+  ],
+  "compileOnly": [ "snips.cpp" ],
+  "traces": [
+    { "src": "trace.cpp", "input": "01.in", "out": "01.trace.md" }
+  ],
+  "runs": [ { "src": "compare.cpp", "build": "release", "input": "01.in", "out": "compare.run.md" } ]
+}

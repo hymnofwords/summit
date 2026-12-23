@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="A deli counter: tickets are served in the order they were taken">
+<title>A deli counter: tickets are served in the order they were taken</title>
+<desc>A line of tickets 41 to 45 with 41 at the front being served. A second picture shows a round robin: the person at the front gets one short turn, then goes to the back of the line.</desc>
+<text x="340" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">serve the ticket that has waited longest</text>
+<rect x="150" y="70" width="70" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="185" y="102.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">41</text>
+<rect x="230" y="70" width="70" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="265" y="102.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">42</text>
+<rect x="310" y="70" width="70" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="102.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">43</text>
+<rect x="390" y="70" width="70" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="425" y="102.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">44</text>
+<rect x="470" y="70" width="70" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="505" y="102.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">45</text>
+<rect x="30" y="70" width="100" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="101.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">counter</text>
+<line x1="136" y1="96" x2="146" y2="96" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="140,90 146,96 140,102" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="148" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">front</text>
+<text x="505" y="148" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">back</text>
+<text x="340" y="196" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">round robin: one short turn each, then back of the line</text>
+<rect x="150" y="220" width="100" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="250.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="270" y="220" width="100" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="250.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="390" y="220" width="100" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="250.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<line x1="200" y1="275" x2="200" y2="292" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="194,286 200,292 206,286" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="200" y1="292" x2="440" y2="292" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="440" y1="292" x2="440" y2="274" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="320" y="318" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">A is not done: it joins the back</text>
+</svg>

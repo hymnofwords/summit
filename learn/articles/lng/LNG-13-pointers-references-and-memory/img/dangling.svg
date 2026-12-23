@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="When a vector grows, old references point at freed memory">
+<title>When a vector grows, old references point at freed memory</title>
+<desc>Before push_back the reference first means a[0] in the old block. After push_back the elements are in a new block, while first still means the old place.</desc>
+<text x="160" y="26" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">before: int&amp; first = a[0];</text>
+<rect x="50" y="44" width="54" height="38" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="77" y="68.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">11</text>
+<rect x="106" y="44" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="133" y="68.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">20</text>
+<rect x="162" y="44" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="189" y="68.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">30</text>
+<rect x="218" y="44" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="68.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">40</text>
+<line x1="77" y1="116" x2="77" y2="88" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="71,94 77,88 83,94" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="77" y="134" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">first</text>
+<text x="480" y="26" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">full buffer: a.push_back(50)</text>
+<rect x="350" y="44" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="406" y="44" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="462" y="44" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="518" y="44" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="462" y="100" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">old block: freed</text>
+<line x1="335" y1="63" x2="347" y2="63" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="341,57 347,63 341,69" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="67" font-size="13" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">first</text>
+<rect x="322" y="150" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="349" y="174.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">11</text>
+<rect x="378" y="150" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="405" y="174.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">20</text>
+<rect x="434" y="150" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="461" y="174.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">30</text>
+<rect x="490" y="150" width="54" height="38" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="517" y="174.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">40</text>
+<rect x="546" y="150" width="54" height="38" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="573" y="174.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">50</text>
+<text x="462" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">new block: a[0] lives here now</text>
+<text x="320" y="238" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Keep the index 0, not a reference: a[0] always finds the current block.</text>
+</svg>

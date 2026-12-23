@@ -1,0 +1,75 @@
+{
+ "seed": 20271818,
+ "suites": [
+  {
+   "name": "sjt",
+   "targets": [
+    "sjt.teach.cpp",
+    "sjt.contest.cpp"
+   ],
+   "brute": "sjt.brute.cpp",
+   "gen": "sjt.gen.cpp",
+   "edge": "sjt.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "gray",
+   "targets": [
+    "gray.teach.cpp",
+    "gray.contest.cpp"
+   ],
+   "brute": "gray.brute.cpp",
+   "gen": "gray.gen.cpp",
+   "edge": "gray.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "partitions",
+   "targets": [
+    "partitions.teach.cpp",
+    "partitions.contest.cpp"
+   ],
+   "brute": "partitions.brute.cpp",
+   "gen": "partitions.gen.cpp",
+   "edge": "partitions.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "necklace",
+   "targets": [
+    "necklace.teach.cpp",
+    "necklace.contest.cpp"
+   ],
+   "brute": "necklace.brute.cpp",
+   "gen": "necklace.gen.cpp",
+   "edge": "necklace.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "sjt.trace.cpp",
+   "out": "sjt.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "gray.trace.cpp",
+   "out": "gray.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "partitions.trace.cpp",
+   "out": "partitions.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "necklace.trace.cpp",
+   "out": "necklace.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "LNG-05",
+  "title": "Operators and expressions",
+  "aliases": [
+    "operator",
+    "operand",
+    "expression",
+    "modulo",
+    "remainder",
+    "%",
+    "precedence",
+    "order of operations",
+    "brackets",
+    "ceiling division",
+    "round up",
+    "(a + b - 1) / b",
+    "ceil",
+    "compound assignment",
+    "+=",
+    "++",
+    "--",
+    "increment",
+    "decrement",
+    "comparison",
+    "==",
+    "logical operators",
+    "&&",
+    "||",
+    "!",
+    "short-circuit",
+    "De Morgan",
+    "ternary",
+    "? :",
+    "evaluation order",
+    "undefined behaviour",
+    "side effect",
+    "comma operator",
+    "leap year",
+    "interval overlap"
+  ],
+  "summaryLine": "How to turn a story into a formula, % for anything that goes round in a circle, which operator works first, rounding up with whole numbers, changing a variable in place, which side of a limit the equal case belongs to, && and || with short-circuit, and why one line must never change and read the same variable.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-04"
+  ],
+  "cfTags": [
+    "implementation",
+    "math"
+  ],
+  "ladderBlocks": [
+    4
+  ],
+  "modules": [
+    "A02",
+    "A03"
+  ],
+  "sectionOrder": [
+    "LNG-05.01",
+    "LNG-05.02",
+    "LNG-05.03",
+    "LNG-05.04",
+    "LNG-05.05",
+    "LNG-05.06",
+    "LNG-05.07",
+    "LNG-05.08"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "2.5 Operators",
+      "pages": [
+        42,
+        44
+      ],
+      "role": "required",
+      "note": "The five arithmetic operators, whole division towards 0, % and its sign, decimal division, the shorthand operators and ++/-- before and after, with exercises on b = 0, negative values and overflow"
+    },
+    {
+      "book": "MC",
+      "section": "ch. 4 Expressing computations",
+      "pages": [
+        46,
+        55
+      ],
+      "role": "also",
+      "note": "Operands and operators, the operator tables, / and % as a pair, clocks, assignment is not symmetric, side effects, comparisons as 0 and 1, logic and short-circuit, ? :, the comma operator and which operators promise an order"
+    },
+    {
+      "book": "TOUR",
+      "section": "1.4.1 Arithmetic",
+      "chapter": "OEBPS/xhtml/ch01.xhtml",
+      "role": "also",
+      "note": "Arithmetic, comparison and logical operators, mixed types and the cut in i = d * i, = against ==, the short forms, and the operators whose order is promised"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1131/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1674/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1061/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1452/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1593/A",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1814/A",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference: C++ Operator Precedence",
+      "url": "https://en.cppreference.com/w/cpp/language/operator_precedence"
+    },
+    {
+      "title": "cppreference: Order of evaluation",
+      "url": "https://en.cppreference.com/w/cpp/language/eval_order"
+    }
+  ],
+  "related": [
+    "LNG-04",
+    "LNG-03",
+    "LNG-07",
+    "LNG-01"
+  ]
+}

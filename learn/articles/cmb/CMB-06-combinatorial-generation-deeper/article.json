@@ -1,0 +1,124 @@
+{
+  "id": "CMB-06",
+  "title": "Combinatorial generation, deeper",
+  "aliases": [
+    "minimal change order",
+    "Steinhaus-Johnson-Trotter",
+    "adjacent transpositions",
+    "revolving door combinations",
+    "Heap's algorithm",
+    "generate all permutations",
+    "Gray code",
+    "reflected binary code",
+    "one bit changes",
+    "constructive Gray code",
+    "Hamiltonian cycle hypercube",
+    "subset iteration",
+    "integer partitions",
+    "set partitions",
+    "restricted growth string",
+    "Bell numbers",
+    "Stirling numbers",
+    "Ferrers diagram",
+    "split into groups",
+    "necklace",
+    "Lyndon word",
+    "FKM algorithm",
+    "de Bruijn sequence",
+    "Duval factorisation",
+    "minimal rotation",
+    "count necklaces"
+  ],
+  "summaryLine": "minimal-change orders, Gray codes and their uses in constructive problems, generating partitions and set partitions, necklaces and Lyndon words",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "combinatorics"
+  ],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "CMB-06.01",
+    "CMB-06.02",
+    "CMB-06.03",
+    "CMB-06.04"
+  ],
+  "sources": [
+    {
+      "book": "ARN",
+      "section": "Part II Combinatorial generation (183–420)",
+      "pages": [
+        183,
+        420
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1391/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1493/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1163/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1438/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1270/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1333/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1515/F",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1288/D",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Gray code",
+      "url": "https://cp-algorithms.com/algebra/gray-code.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Generating k-combinations",
+      "url": "https://cp-algorithms.com/combinatorics/generating_combinations.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Lyndon factorization",
+      "url": "https://cp-algorithms.com/string/lyndon_factorization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Burnside lemma",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "CMB-01",
+    "CMB-02"
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" role="img" aria-label="One result, checked from three sides">
+<title>One result, checked from three sides</title>
+<desc>A box in the middle holds the formula for the number of squares. Three boxes around it are the checks: count n equals 1 and 2 by hand, compare with the brute force, and look at size and extremes.</desc>
+<rect x="250" y="24" width="200" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="350" y="56.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">n(n+1)(2n+1) / 6</text>
+<rect x="20" y="116" width="210" height="58" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="125" y="143" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">by hand</text>
+<text x="125" y="161.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n = 1 gives 1, n = 2 gives 5</text>
+<line x1="125" y1="114" x2="300" y2="80" stroke="var(--dg-ok)" stroke-width="2"/>
+<rect x="245" y="116" width="210" height="58" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="143" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">by brute force</text>
+<text x="350" y="161.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">all n up to 300</text>
+<line x1="350" y1="114" x2="350" y2="80" stroke="var(--dg-ok)" stroke-width="2"/>
+<rect x="470" y="116" width="210" height="58" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="575" y="143" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">by size</text>
+<text x="575" y="161.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n = 10^6 still fits in 64 bits</text>
+<line x1="575" y1="114" x2="400" y2="80" stroke="var(--dg-ok)" stroke-width="2"/>
+</svg>

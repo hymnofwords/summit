@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-label="The inverse Ackermann staircase">
+<title>The inverse Ackermann staircase</title>
+<desc>A staircase with five steps. Up to two cities the value is zero, up to three it is one, up to seven it is two, up to two thousand and forty-seven it is three, and for anything larger, up to numbers far beyond the atoms in the universe, it is four.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">alpha(n) is the number of the step that n reaches. It never gets past 4 for any input a computer can hold</text>
+<rect x="40" y="290" width="120" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="313" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">alpha = 0</text>
+<text x="100" y="330" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n up to 2</text>
+<rect x="168" y="244" width="120" height="96" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="228" y="290" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">alpha = 1</text>
+<text x="228" y="307" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n up to 3</text>
+<rect x="296" y="198" width="120" height="142" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="356" y="267" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">alpha = 2</text>
+<text x="356" y="284" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n up to 7</text>
+<rect x="424" y="152" width="120" height="188" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="484" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">alpha = 3</text>
+<text x="484" y="261" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n up to 2047</text>
+<rect x="552" y="106" width="120" height="234" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="612" y="221" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">alpha = 4</text>
+<text x="612" y="238" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">all larger n</text>
+<text x="360" y="365" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">compare log2 n, which is 20 for a million cities and 60 for 10^18</text>
+</svg>

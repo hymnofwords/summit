@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="An explicit stack replaces the recursion">
+<title>An explicit stack replaces the recursion</title>
+<desc>On the left the tree with the path one, two, five, six drawn thick. On the right a stack of four boxes holding towns one, two, five and six, bottom to top, each with a small pointer showing how many neighbours were looked at.</desc>
+<text x="160" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the search is at town 6</text>
+<line x1="180" y1="70" x2="100" y2="150" stroke="var(--dg-accent)" stroke-width="3.6"/>
+<line x1="180" y1="70" x2="260" y2="150" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="100" y1="150" x2="50" y2="240" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="100" y1="150" x2="150" y2="240" stroke="var(--dg-accent)" stroke-width="3.6"/>
+<line x1="150" y1="240" x2="110" y2="330" stroke="var(--dg-accent)" stroke-width="3.6"/>
+<line x1="150" y1="240" x2="190" y2="330" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="260" y1="150" x2="260" y2="240" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="260" y1="240" x2="260" y2="330" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<rect x="163" y="53" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="180" y="75.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<rect x="83" y="133" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<rect x="243" y="133" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="33" y="223" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="50" y="245.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="133" y="223" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="245.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5</text>
+<rect x="243" y="223" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="245.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="93" y="313" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="110" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">6</text>
+<rect x="173" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="243" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="470" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">stack (array)</text>
+<rect x="400" y="290" width="150" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="475" y="310" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="475" y="329" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">next = 1</text>
+<rect x="400" y="234" width="150" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="475" y="254" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="475" y="273" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">next = 3</text>
+<rect x="400" y="178" width="150" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="475" y="198" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="475" y="217" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">next = 2</text>
+<rect x="400" y="122" width="150" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="475" y="142" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">6</text>
+<text x="475" y="161" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">next = 0</text>
+<text x="565" y="312" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">bottom</text>
+<text x="565" y="100" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">top</text>
+<text x="30" y="372" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">push a town to go down, pop it when its neighbours are used up: same order as the recursive calls.</text>
+</svg>

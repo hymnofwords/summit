@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Taste every flavour, remember the best">
+<title>Taste every flavour, remember the best</title>
+<desc>A tray of six ice-cream tastes with scores. The program tastes each in turn, compares the score with the best so far and keeps the larger. The highest score is marked.</desc>
+<rect x="24" y="50" width="88" height="88" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="68" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mint</text>
+<text x="68" y="118" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="68" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best: 5</text>
+<line x1="114" y1="94" x2="122" y2="94" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<polyline points="116,88 122,94 116,100" fill="none" stroke="var(--dg-edge)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="124" y="50" width="88" height="88" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="168" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">berry</text>
+<text x="168" y="118" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="168" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best: 8</text>
+<line x1="214" y1="94" x2="222" y2="94" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<polyline points="216,88 222,94 216,100" fill="none" stroke="var(--dg-edge)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="224" y="50" width="88" height="88" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="268" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">plain</text>
+<text x="268" y="118" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="268" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best: 8</text>
+<line x1="314" y1="94" x2="322" y2="94" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<polyline points="316,88 322,94 316,100" fill="none" stroke="var(--dg-edge)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="324" y="50" width="88" height="88" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="368" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fudge</text>
+<text x="368" y="118" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">9</text>
+<text x="368" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best: 9</text>
+<line x1="414" y1="94" x2="422" y2="94" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<polyline points="416,88 422,94 416,100" fill="none" stroke="var(--dg-edge)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="424" y="50" width="88" height="88" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="468" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lemon</text>
+<text x="468" y="118" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="468" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best: 9</text>
+<line x1="514" y1="94" x2="522" y2="94" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<polyline points="516,88 522,94 516,100" fill="none" stroke="var(--dg-edge)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="524" y="50" width="88" height="88" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="568" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">nut</text>
+<text x="568" y="118" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="568" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best: 9</text>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">candidates in a row: taste each, no skipping</text>
+<text x="320" y="214" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">for each flavour: test it, keep the better score</text>
+<text x="320" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">it always finds the best flavour: the only price is the time to taste them all</text>
+</svg>

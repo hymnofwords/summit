@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="A bit nobody else uses">
+<title>A bit nobody else uses</title>
+<desc>High bits repair the XOR without creating duplicates.</desc>
+<rect x="50" y="70" width="170" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="135" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">small values</text>
+<rect x="234" y="70" width="170" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="319" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">high bit A</text>
+<line x1="220" y1="91" x2="234" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="228,85 234,91 228,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="418" y="70" width="170" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="503" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">repair value</text>
+<line x1="404" y1="91" x2="418" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="412,85 418,91 412,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

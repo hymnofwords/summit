@@ -1,0 +1,130 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "point",
+      "targets": [
+        "point.main.cpp"
+      ],
+      "brute": "point.brute.cpp",
+      "gen": "point.gen.cpp",
+      "edge": "point.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "add",
+      "targets": [
+        "add.main.cpp",
+        "add.acl.cpp"
+      ],
+      "brute": "add.brute.cpp",
+      "gen": "add.gen.cpp",
+      "edge": "add.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "assign",
+      "targets": [
+        "assign.main.cpp",
+        "assign.generic.cpp"
+      ],
+      "brute": "assign.brute.cpp",
+      "gen": "assign.gen.cpp",
+      "edge": "assign.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "count",
+      "targets": [
+        "count.main.cpp"
+      ],
+      "brute": "count.brute.cpp",
+      "gen": "count.gen.cpp",
+      "edge": "count.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ap",
+      "targets": [
+        "ap.main.cpp"
+      ],
+      "brute": "ap.brute.cpp",
+      "gen": "ap.gen.cpp",
+      "edge": "ap.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "squares",
+      "targets": [
+        "squares.main.cpp"
+      ],
+      "brute": "squares.brute.cpp",
+      "gen": "squares.gen.cpp",
+      "edge": "squares.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "fund",
+      "targets": [
+        "fund.main.cpp"
+      ],
+      "brute": "fund.brute.cpp",
+      "gen": "point.gen.cpp",
+      "edge": "fund.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "paint",
+      "targets": [
+        "paint.main.cpp"
+      ],
+      "brute": "paint.brute.cpp",
+      "gen": "paint.gen.cpp",
+      "edge": "paint.edge.txt",
+      "tests": 1000,
+      "compare": "tokens"
+    }
+  ],
+  "traces": [
+    {
+      "src": "t01.trace.cpp",
+      "out": "01.trace.md"
+    },
+    {
+      "src": "t02.trace.cpp",
+      "out": "02.trace.md"
+    },
+    {
+      "src": "t02b.trace.cpp",
+      "out": "02b.trace.md"
+    },
+    {
+      "src": "t03.trace.cpp",
+      "out": "03.trace.md"
+    },
+    {
+      "src": "t04.trace.cpp",
+      "out": "04.trace.md"
+    },
+    {
+      "src": "t05.trace.cpp",
+      "out": "05.trace.md"
+    },
+    {
+      "src": "t06.trace.cpp",
+      "out": "06.trace.md"
+    },
+    {
+      "src": "t07.trace.cpp",
+      "out": "07.trace.md"
+    },
+    {
+      "src": "t06b.trace.cpp",
+      "out": "06b.trace.md"
+    }
+  ],
+  "compileOnly": [],
+  "buildOnly": [
+    "timing.cpp"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+ "seed": 20270909,
+ "suites": [
+  {
+   "name": "blocks",
+   "targets": [
+    "blocks.teach.cpp",
+    "blocks.contest.cpp"
+   ],
+   "brute": "blocks.brute.cpp",
+   "gen": "blocks.gen.cpp",
+   "edge": "blocks.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "threshold",
+   "targets": [
+    "threshold.teach.cpp",
+    "threshold.contest.cpp"
+   ],
+   "brute": "threshold.brute.cpp",
+   "gen": "threshold.gen.cpp",
+   "edge": "threshold.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "rebuild",
+   "targets": [
+    "rebuild.teach.cpp",
+    "rebuild.contest.cpp"
+   ],
+   "brute": "rebuild.brute.cpp",
+   "gen": "rebuild.gen.cpp",
+   "edge": "rebuild.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "mo",
+   "targets": [
+    "mo.teach.cpp",
+    "mo.contest.cpp"
+   ],
+   "brute": "mo.brute.cpp",
+   "gen": "mo.gen.cpp",
+   "edge": "mo.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "blocksize",
+   "targets": [
+    "blocksize.teach.cpp",
+    "blocksize.contest.cpp"
+   ],
+   "brute": "blocksize.brute.cpp",
+   "gen": "blocksize.gen.cpp",
+   "edge": "blocksize.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "addremove",
+   "targets": [
+    "addremove.teach.cpp",
+    "addremove.contest.cpp"
+   ],
+   "brute": "addremove.brute.cpp",
+   "gen": "addremove.gen.cpp",
+   "edge": "addremove.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "parts",
+   "targets": [
+    "parts.teach.cpp",
+    "parts.contest.cpp"
+   ],
+   "brute": "parts.brute.cpp",
+   "gen": "parts.gen.cpp",
+   "edge": "parts.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "hilbert",
+   "targets": [
+    "hilbert.teach.cpp",
+    "hilbert.contest.cpp"
+   ],
+   "brute": "hilbert.brute.cpp",
+   "gen": "hilbert.gen.cpp",
+   "edge": "hilbert.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "blocks.trace.cpp",
+   "out": "blocks.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "threshold.trace.cpp",
+   "out": "threshold.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "rebuild.trace.cpp",
+   "out": "rebuild.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mo.trace.cpp",
+   "out": "mo.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "blocksize.trace.cpp",
+   "out": "blocksize.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "addremove.trace.cpp",
+   "out": "addremove.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "parts.trace.cpp",
+   "out": "parts.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "hilbert.trace.cpp",
+   "out": "hilbert.trace.md",
+   "build": "release"
+  }
+ ]
+}

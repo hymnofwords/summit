@@ -1,0 +1,106 @@
+[
+  {
+    "id": "01",
+    "title": "Frog jumps",
+    "tests": [
+      {
+        "input": "5\n2 3 1 1 4",
+        "expected": "2"
+      },
+      {
+        "input": "1\n0",
+        "expected": "0"
+      },
+      {
+        "input": "4\n1 0 5 5",
+        "expected": "-1"
+      },
+      {
+        "input": "8\n3 4 1 3 1 1 1 1",
+        "expected": "3"
+      },
+      {
+        "input": "3\n1 1 1",
+        "expected": "2"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Crate tower",
+    "tests": [
+      {
+        "input": "3\n3 10\n2 2\n1 4",
+        "expected": "-2"
+      },
+      {
+        "input": "1\n5 3",
+        "expected": "-3"
+      },
+      {
+        "input": "4\n1000000000 1\n1000000000 1\n1000000000 1\n1000000000 1",
+        "expected": "2999999999"
+      },
+      {
+        "input": "2\n100 1\n1 3",
+        "expected": "0"
+      },
+      {
+        "input": "2\n1 100\n5 2",
+        "expected": "-2"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Fuel stops",
+    "tests": [
+      {
+        "input": "20 7 4\n4 3\n6 5\n9 9\n15 6",
+        "expected": "2"
+      },
+      {
+        "input": "10 10 0",
+        "expected": "0"
+      },
+      {
+        "input": "10 3 1\n5 10",
+        "expected": "-1"
+      },
+      {
+        "input": "30 10 3\n5 2\n8 20\n10 1",
+        "expected": "1"
+      },
+      {
+        "input": "10 5 2\n5 5\n9 3",
+        "expected": "1"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Merge the stacks",
+    "tests": [
+      {
+        "input": "jack\ndaniel",
+        "expected": "dajackniel"
+      },
+      {
+        "input": "ba\nb",
+        "expected": "bab"
+      },
+      {
+        "input": "abacaba\nabacaba",
+        "expected": "aababacabacaba"
+      },
+      {
+        "input": "bc\nba",
+        "expected": "babc"
+      },
+      {
+        "input": "caa\nca",
+        "expected": "caaca"
+      }
+    ]
+  }
+]

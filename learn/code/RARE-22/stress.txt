@@ -1,0 +1,16 @@
+result: PASS
+tests: 7000
+edgeCases: 19
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: 01.in=sha256:6bad2405a18cccef93faae797db6a5ea2477064aae43c3bb0cae4912b85bdb11 02.in=sha256:4700d5cbecc4b4f7fe1643f993e8fffc255e4d4a0b213ee4af1ab3dfa3e76283 03.in=sha256:0a061725c6472071ab7a07ff33e6e939836986680acb2ea3cfa3f09e5023c256 bench.cpp=sha256:b1bb7a0e6bb0e09a0cfe7297ab685a40dde184110763dc3f44b2be10dbd574e6 brute.cpp=sha256:54a99d4ffb443e29aed0489201c06c3a3eee0393ccff48a2d80cd1257be64b94 edge.txt=sha256:3154848375d61faf4fa8897dc3229efb192e8ec7d1a915d24ff0ace5865f8153 fast.cpp=sha256:3378461c7d86bfd150d3e5d207a62a023567e109e65e2d9f6ea19cbb915fce13 gen.cpp=sha256:fc5fe808b9f5b19bc0287d5c221fd3f8d417a1b3457541f653a5335be0410d6c main.cpp=sha256:2df271e6b635ecfeb66bce70ed1b849bc9a273738c73be1e400eaf8028fc9328 reach.cpp=sha256:722349196aef2d31bb7bdd8aec240f3a5d27a812dec555eda1ba4fb8eda3b81a reach_brute.cpp=sha256:3f7a9e77dba77531ebfdd8972fe52475c94e4be4b39a8865d5139f321a645802 reach_edge.txt=sha256:e34c30f77001f24299f565e6702775cf513ec4344ab87e457d0bcaedf8ceb7b6 reach_gen.cpp=sha256:eb791173a45fa0f341daec28572508230b3265777a817da44cb5060463bda208 residue.cpp=sha256:465b4630dc06625903527138e9dc3e92707968f50d119bdb44b7ef8db03f0960 residue_brute.cpp=sha256:9bc22c8bda4a18cafb4c14bd330a7ec2e7460da67e800f6d69afa9e68b2a6989 residue_edge.txt=sha256:f633808b7e98643ba62bfaac6c4864ba831ba8eb9c889ca881b2d85a2505c7cc residue_gen.cpp=sha256:f0cba510df2dca170aea3c7bb34ba864caef09681c8d6ba88bdff1cfda5bbfed trace.cpp=sha256:e36c39222ec301c8e0fe4512dacb46ea11b5b79fd1c1aab7d4ef19983098049f trace_reach.cpp=sha256:44322001871d319d8e051ff587dd552dcfdc407c0e52216352dc68bfb5ee9b73 trace_residue.cpp=sha256:50bd5a0d46ead2ffbb1fa309f3e6ef9c50b7df149fa47d0e69c16fa688448767
+testedAt: 2026-12-22T18:47:12Z
+# suite pairs: 2500 random + 7 edge, targets main.cpp, fast.cpp vs brute.cpp
+# suite residues: 2500 random + 5 edge, targets residue.cpp vs residue_brute.cpp
+# suite bands: 2000 random + 7 edge, targets reach.cpp vs reach_brute.cpp
+# build-only bench.cpp: compiles (buggy on purpose, not run)
+# trace 01.trace.md regenerated from trace.cpp
+# trace 02.trace.md regenerated from trace_residue.cpp
+# trace 03.trace.md regenerated from trace_reach.cpp

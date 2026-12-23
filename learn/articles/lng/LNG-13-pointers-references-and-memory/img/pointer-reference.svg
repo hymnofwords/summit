@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="A pointer is a separate object; a reference is another name">
+<title>A pointer is a separate object; a reference is another name</title>
+<desc>Left: pointer p is a box holding the address of x and can be changed to the address of y. Right: reference r is a second label on the same box as x and cannot be moved.</desc>
+<text x="160" y="26" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">pointer: int* p = &amp;x;</text>
+<rect x="30" y="60" width="90" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="75" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&amp;x</text>
+<text x="75" y="124" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">p</text>
+<rect x="210" y="60" width="80" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">10</text>
+<text x="250" y="124" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">x</text>
+<rect x="210" y="160" width="80" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="187.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">20</text>
+<text x="250" y="224" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">y</text>
+<line x1="122" y1="82" x2="206" y2="82" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="200,76 206,82 200,88" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="75" y1="134" x2="75" y2="182" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="75" y1="182" x2="206" y2="182" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="200,176 206,182 200,188" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="172" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">after p = &amp;y</text>
+<line x1="330" y1="20" x2="330" y2="236" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="490" y="26" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">reference: int&amp; r = x;</text>
+<rect x="450" y="60" width="80" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">10</text>
+<text x="490" y="124" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">x  and also  r</text>
+<text x="490" y="166" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">one box, two names</text>
+<text x="490" y="190" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">r = y; copies 20 into x</text>
+<text x="490" y="214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">r can never mean y</text>
+<text x="320" y="252" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Left: a pointer and its target, two objects. Right: one object with two names.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="The two cases that fix an immediate dominator">
+<title>The two cases that fix an immediate dominator</title>
+<desc>In each case a tree path runs downwards from s, the semidominator of w, to w. Left: no vertex between has a lower semidominator, so s is the immediate dominator. Right: a vertex u between them has a detour from above s, so w shares the immediate dominator of u.</desc>
+<text x="150" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Case 1: semi(u) = s</text>
+<path d="M150.0,88.0 Q150.0,110.0 150.0,131.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="146.2,124.0 150.0,131.0 153.8,124.0" fill="none" stroke="var(--dg-edge)" stroke-width="2"/>
+<path d="M150.0,168.0 Q150.0,200.0 150.0,231.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="146.2,224.0 150.0,231.0 153.8,224.0" fill="none" stroke="var(--dg-edge)" stroke-width="2"/>
+<path d="M150.0,268.0 Q150.0,295.0 150.0,321.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="146.2,314.0 150.0,321.0 153.8,314.0" fill="none" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="133" y="53" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">r</text>
+<rect x="133" y="133" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="133" y="233" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="255.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">u</text>
+<rect x="133" y="323" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="345.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">w</text>
+<path d="M161.2,164.1 Q225.0,245.0 161.8,325.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="163.1,317.2 161.8,325.1 169.1,322.0" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="216" y="249" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">detour</text>
+<text x="470" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Case 2: semi(u) is above s</text>
+<path d="M470.0,88.0 Q470.0,110.0 470.0,131.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="466.2,124.0 470.0,131.0 473.8,124.0" fill="none" stroke="var(--dg-edge)" stroke-width="2"/>
+<path d="M470.0,168.0 Q470.0,200.0 470.0,231.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="466.2,224.0 470.0,231.0 473.8,224.0" fill="none" stroke="var(--dg-edge)" stroke-width="2"/>
+<path d="M470.0,268.0 Q470.0,295.0 470.0,321.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="466.2,314.0 470.0,321.0 473.8,314.0" fill="none" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="453" y="53" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">r</text>
+<rect x="453" y="133" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="453" y="233" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="255.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">u</text>
+<rect x="453" y="323" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="345.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">w</text>
+<path d="M481.2,164.1 Q545.0,245.0 481.8,325.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="483.1,317.2 481.8,325.1 489.1,322.0" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="536" y="249" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">detour</text>
+<path d="M457.3,82.7 Q380.0,160.0 456.6,236.6" fill="none" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="448.9,234.3 456.6,236.6 454.3,228.9" fill="none" stroke="var(--dg-bad)" stroke-width="2"/>
+<text x="385" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">higher detour</text>
+<text x="150" y="390" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">idom(w) = s</text>
+<text x="470" y="390" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">idom(w) = idom(u)</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="After sorting, the answer sits between neighbours">
+<title>After sorting, the answer sits between neighbours</title>
+<desc>A shelf of books ordered by height: 8 8 19 30 41 52. The two equal books 8 and 8 stand side by side. Small arcs between neighbours show the gaps 0, 11, 11, 11, 11.</desc>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">once the shelf is in order, a question about pairs becomes a question about neighbours</text>
+<rect x="70" y="100" width="60" height="70" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="142.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="160" y="100" width="60" height="70" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="190" y="142.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="250" y="100" width="60" height="70" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="142.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">19</text>
+<rect x="340" y="100" width="60" height="70" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="142.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<rect x="430" y="100" width="60" height="70" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="142.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">41</text>
+<rect x="520" y="100" width="60" height="70" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="142.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">52</text>
+<text x="145" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">gap 0</text>
+<text x="235" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">gap 11</text>
+<text x="325" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">gap 11</text>
+<text x="415" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">gap 11</text>
+<text x="505" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">gap 11</text>
+<text x="320" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">two equal books must be neighbours, and the closest pair must be neighbours</text>
+<text x="320" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">so n - 1 gaps replace n(n-1)/2 pairs</text>
+</svg>

@@ -1,0 +1,173 @@
+{
+  "id": "STR-02",
+  "title": "Strings I",
+  "aliases": [
+    "string hashing",
+    "polynomial hash",
+    "rolling hash",
+    "Rabin-Karp",
+    "prefix function",
+    "failure function",
+    "KMP",
+    "Knuth-Morris-Pratt",
+    "Z-function",
+    "Z-algorithm",
+    "border",
+    "period of a string",
+    "string-matching automaton",
+    "anti-hash test"
+  ],
+  "summaryLine": "Polynomial hashing and collisions, comparing substrings with binary search, prefix function and KMP, Z-function, periods and borders, matching automata, and choosing between them",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "strings",
+    "hashing"
+  ],
+  "ladderBlocks": [
+    66
+  ],
+  "modules": [
+    "D08"
+  ],
+  "sectionOrder": [
+    "STR-02.01",
+    "STR-02.02",
+    "STR-02.03",
+    "STR-02.04",
+    "STR-02.05",
+    "STR-02.06",
+    "STR-02.07"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "14.2–14.3 String hashing, Z-algorithm (255–261)",
+      "pages": [
+        255,
+        261
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "6.4 KMP (69–73)",
+      "pages": [
+        69,
+        73
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "6.6 Hashing (91–94)",
+      "pages": [
+        91,
+        94
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "32.2–32.4 (1240–1269)",
+      "pages": [
+        1240,
+        1269
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(249–263)",
+      "pages": [
+        249,
+        263
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "253–259",
+      "pages": [
+        253,
+        259
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "Rabin–Karp (203–204)",
+      "pages": [
+        203,
+        204
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "21.3 String matching (693–695)",
+      "pages": [
+        693,
+        695
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "270–277",
+      "pages": [
+        270,
+        277
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc141_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc284_f",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:291/E",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc257_g",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc272_f",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc150_f",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": [
+    "STR-01",
+    "SRC-03",
+    "STR-03",
+    "STR-04"
+  ]
+}

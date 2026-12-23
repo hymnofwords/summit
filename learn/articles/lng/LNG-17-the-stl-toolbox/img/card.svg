@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="A pair is the card the containers pass around">
+<title>A pair is the card the containers pass around</title>
+<desc>The same two-field card is an element of a vector, an entry of a map, and an item of a priority queue.</desc>
+<rect x="30" y="90" width="120" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="123" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">pair</text>
+<text x="90" y="141" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">first | second</text>
+<rect x="250" y="30" width="170" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="59.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">vector&lt;pair&lt;…&gt;&gt;</text>
+<text x="430" y="60" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">sorted by first, then second</text>
+<rect x="250" y="110" width="170" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="139.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">map&lt;K, V&gt;</text>
+<text x="430" y="140" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">each entry = pair&lt;const K, V&gt;</text>
+<rect x="250" y="190" width="170" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="219.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">priority_queue</text>
+<text x="430" y="220" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">(cost, node), smallest cost first</text>
+<line x1="156" y1="125" x2="244" y2="55" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<polyline points="238,49 244,55 238,61" fill="none" stroke="var(--dg-accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="156" y1="125" x2="244" y2="135" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<polyline points="238,129 244,135 238,141" fill="none" stroke="var(--dg-accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="156" y1="125" x2="244" y2="215" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<polyline points="238,209 244,215 250,209" fill="none" stroke="var(--dg-accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

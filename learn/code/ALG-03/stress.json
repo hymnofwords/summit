@@ -1,0 +1,154 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "basis",
+   "targets": [
+    "basis.main.cpp"
+   ],
+   "brute": "basis.brute.cpp",
+   "gen": "basis.gen.cpp",
+   "edge": "basis.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "max",
+   "targets": [
+    "max.main.cpp"
+   ],
+   "brute": "max.brute.cpp",
+   "gen": "max.gen.cpp",
+   "edge": "max.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "window",
+   "targets": [
+    "window.main.cpp"
+   ],
+   "brute": "window.brute.cpp",
+   "gen": "window.gen.cpp",
+   "edge": "window.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "count",
+   "targets": [
+    "count.main.cpp"
+   ],
+   "brute": "count.brute.cpp",
+   "gen": "count.gen.cpp",
+   "edge": "count.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "kth",
+   "targets": [
+    "kth.main.cpp"
+   ],
+   "brute": "kth.brute.cpp",
+   "gen": "kth.gen.cpp",
+   "edge": "kth.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sos",
+   "targets": [
+    "sos.main.cpp"
+   ],
+   "brute": "sos.brute.cpp",
+   "gen": "table.gen.cpp",
+   "edge": "sos.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "super",
+   "targets": [
+    "super.main.cpp"
+   ],
+   "brute": "super.brute.cpp",
+   "gen": "items.gen.cpp",
+   "edge": "items.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mobius",
+   "targets": [
+    "mobius.main.cpp"
+   ],
+   "brute": "mobius.brute.cpp",
+   "gen": "items.gen.cpp",
+   "edge": "items.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "conv",
+   "targets": [
+    "conv.main.cpp"
+   ],
+   "brute": "conv.brute.cpp",
+   "gen": "conv.gen.cpp",
+   "edge": "conv.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "gauss",
+   "targets": [
+    "gauss.main.cpp"
+   ],
+   "brute": "gauss.brute.cpp",
+   "gen": "gauss.gen.cpp",
+   "edge": "gauss.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "squares",
+   "targets": [
+    "squares.main.cpp"
+   ],
+   "brute": "squares.brute.cpp",
+   "gen": "squares.gen.cpp",
+   "edge": "squares.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "t07.trace.cpp",
+   "out": "07.trace.md"
+  },
+  {
+   "src": "t08.trace.cpp",
+   "out": "08.trace.md"
+  },
+  {
+   "src": "t09.trace.cpp",
+   "out": "09.trace.md"
+  }
+ ]
+}

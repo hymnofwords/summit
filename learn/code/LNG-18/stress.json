@@ -1,0 +1,167 @@
+{
+  "seed": 20270107,
+  "suites": [
+    {
+      "name": "booking",
+      "targets": [
+        "booking.teach.cpp",
+        "booking.contest.cpp"
+      ],
+      "brute": "booking.brute.cpp",
+      "gen": "booking.gen.cpp",
+      "edge": "booking.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "windowrange",
+      "targets": [
+        "windowrange.teach.cpp",
+        "windowrange.contest.cpp"
+      ],
+      "brute": "windowrange.brute.cpp",
+      "gen": "windowrange.gen.cpp",
+      "edge": "windowrange.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ledger",
+      "targets": [
+        "ledger.teach.cpp",
+        "ledger.contest.cpp"
+      ],
+      "brute": "ledger.brute.cpp",
+      "gen": "ledger.gen.cpp",
+      "edge": "ledger.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "shortestfirst",
+      "targets": [
+        "shortestfirst.teach.cpp",
+        "shortestfirst.contest.cpp"
+      ],
+      "brute": "shortestfirst.brute.cpp",
+      "gen": "shortestfirst.gen.cpp",
+      "edge": "shortestfirst.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "samekey",
+      "targets": [
+        "samekey.teach.cpp",
+        "samekey.contest.cpp"
+      ],
+      "brute": "samekey.brute.cpp",
+      "gen": "samekey.gen.cpp",
+      "edge": "samekey.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "squash",
+      "targets": [
+        "squash.teach.cpp",
+        "squash.contest.cpp"
+      ],
+      "brute": "squash.brute.cpp",
+      "gen": "squash.gen.cpp",
+      "edge": "squash.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "orderset",
+      "targets": [
+        "orderset.teach.cpp",
+        "orderset.contest.cpp"
+      ],
+      "brute": "orderset.brute.cpp",
+      "gen": "orderset.gen.cpp",
+      "edge": "orderset.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "closest",
+      "targets": [
+        "closest.teach.cpp",
+        "closest.contest.cpp"
+      ],
+      "brute": "closest.brute.cpp",
+      "gen": "closest.gen.cpp",
+      "edge": "closest.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "firstlast",
+      "targets": [
+        "firstlast.teach.cpp",
+        "firstlast.contest.cpp"
+      ],
+      "brute": "firstlast.brute.cpp",
+      "gen": "firstlast.gen.cpp",
+      "edge": "firstlast.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "bounds.trace.cpp",
+      "out": "bounds.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "multiset.trace.cpp",
+      "out": "multiset.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "heap-order.trace.cpp",
+      "out": "heap-order.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "compress.trace.cpp",
+      "out": "compress.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "emplace-count.trace.cpp",
+      "out": "emplace-count.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "hash-attack.cpp",
+      "build": "release",
+      "out": "hash-attack.run.md"
+    },
+    {
+      "src": "hash-sizes.cpp",
+      "build": "release",
+      "out": "hash-sizes.run.md"
+    },
+    {
+      "src": "map-index.cpp",
+      "build": "release",
+      "out": "map-index.run.md"
+    },
+    {
+      "src": "prev-begin.cpp",
+      "build": "checking",
+      "out": "prev-begin.run.md"
+    },
+    {
+      "src": "end-deref.cpp",
+      "build": "checking",
+      "out": "end-deref.run.md"
+    },
+    {
+      "src": "bad-cmp.cpp",
+      "build": "checking",
+      "out": "bad-cmp.run.md"
+    }
+  ]
+}

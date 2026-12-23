@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20270707
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: interp.brute.cpp=sha256:1722f01930a508d2c3bfebe67fbff9ecffea329b33c6668fbedfc77644ca99b2 interp.contest.cpp=sha256:f4d8f1836fa7b1ec5a470ed0f6b2ade358b6135a077cabf80b27d31d28c0309a interp.edge.txt=sha256:dbf5ae18d6e955d5fc0f93eb1b32da92904126b990b2eebc7ba64f83d6e52013 interp.gen.cpp=sha256:b3262d3c912b974f82c4995a56a640d0872f2e1c68082ee91be6addbc37f9151 interp.teach.cpp=sha256:79fc46dcd0985c1cfca91df88d81a4c00eac76a741dca4b6473368b20629cc47 interp.trace.cpp=sha256:38897484e21d97d7525a99299c7e9ed231a180cc72f3724ddf41aa3928d47cb7 nested.brute.cpp=sha256:134b6ce5d790152e19d4424e734e087f359e1ba7334b47ee02a444b70ec8446c nested.contest.cpp=sha256:ae8b43a87b63c47dc6ef1548ae407fe3c30330523e71ffecef795cdde36ccd1a nested.edge.txt=sha256:db399fb51346a912aef2ed59daa061eea525401e67e8d237091cd87f5df5c728 nested.gen.cpp=sha256:c756f61eafd26ee82baabe18232cbe36f7dddb35cb0269105f0068dc5e63579a nested.teach.cpp=sha256:07260db6dcaa6f237fc0da9f947c56ab294b854c2bf038dc2ff73cbb6aab958f nested.trace.cpp=sha256:bfb243bae4dbf42ce37f403643de3d0369476fa6919601a66cd0d284c3649295 sumpow.brute.cpp=sha256:1b87728f84e19221b3604755865a108a4ce409e54d5c765414f2035453abda7a sumpow.contest.cpp=sha256:18ab01b115d6feb6bb758f7fbc704a799717550651255e21e8800b78cc5468af sumpow.edge.txt=sha256:4a29d2f4d308dab3bd5747d97ace259d31f2cc239487c4cb17d159a9ff793018 sumpow.gen.cpp=sha256:c756f61eafd26ee82baabe18232cbe36f7dddb35cb0269105f0068dc5e63579a sumpow.teach.cpp=sha256:776a594da0e5e5786e0cbe0719e0cd01ef067628b34b7e43e12c6c8ae27468b4 sumpow.trace.cpp=sha256:b85cf4b542c308ea6194c304600109d40a3afba0b428a41ef6fccd1d154e6380
+testedAt: 2026-12-22T18:16:40Z
+# suite sumpow: 1000 random + 5 edge, targets sumpow.teach.cpp, sumpow.contest.cpp vs sumpow.brute.cpp
+# suite interp: 1000 random + 5 edge, targets interp.teach.cpp, interp.contest.cpp vs interp.brute.cpp
+# suite nested: 1000 random + 5 edge, targets nested.teach.cpp, nested.contest.cpp vs nested.brute.cpp
+# trace sumpow.trace.md regenerated from sumpow.trace.cpp
+# trace interp.trace.md regenerated from interp.trace.cpp
+# trace nested.trace.md regenerated from nested.trace.cpp

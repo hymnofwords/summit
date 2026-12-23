@@ -1,0 +1,195 @@
+{
+ "seed": 20270322,
+ "suites": [
+  {
+   "name": "depot",
+   "targets": [
+    "depot.teach.cpp",
+    "depot.contest.cpp"
+   ],
+   "brute": "depot.brute.cpp",
+   "gen": "depot.gen.cpp",
+   "edge": "depot.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "hike",
+   "targets": [
+    "hike.teach.cpp",
+    "hike.contest.cpp"
+   ],
+   "brute": "hike.brute.cpp",
+   "gen": "hike.gen.cpp",
+   "edge": "hike.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "charge",
+   "targets": [
+    "charge.teach.cpp",
+    "charge.contest.cpp"
+   ],
+   "brute": "charge.brute.cpp",
+   "gen": "charge.gen.cpp",
+   "edge": "charge.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "roadsused",
+   "targets": [
+    "roadsused.teach.cpp",
+    "roadsused.contest.cpp"
+   ],
+   "brute": "roadsused.brute.cpp",
+   "gen": "roadsused.gen.cpp",
+   "edge": "roadsused.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "atmost",
+   "targets": [
+    "atmost.teach.cpp",
+    "atmost.contest.cpp"
+   ],
+   "brute": "atmost.brute.cpp",
+   "gen": "atmost.gen.cpp",
+   "edge": "atmost.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "gaps",
+   "targets": [
+    "gaps.teach.cpp",
+    "gaps.contest.cpp"
+   ],
+   "brute": "gaps.brute.cpp",
+   "gen": "gaps.gen.cpp",
+   "edge": "gaps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rebates",
+   "targets": [
+    "rebates.teach.cpp",
+    "rebates.contest.cpp"
+   ],
+   "brute": "rebates.brute.cpp",
+   "gen": "rebates.gen.cpp",
+   "edge": "rebates.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "meeting",
+   "targets": [
+    "meeting.teach.cpp",
+    "meeting.contest.cpp"
+   ],
+   "brute": "meeting.brute.cpp",
+   "gen": "meeting.gen.cpp",
+   "edge": "meeting.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "second",
+   "targets": [
+    "second.teach.cpp",
+    "second.contest.cpp"
+   ],
+   "brute": "second.brute.cpp",
+   "gen": "second.gen.cpp",
+   "edge": "second.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "dagrebate",
+   "targets": [
+    "dagrebate.teach.cpp",
+    "dagrebate.contest.cpp"
+   ],
+   "brute": "dagrebate.brute.cpp",
+   "gen": "dagrebate.gen.cpp",
+   "edge": "dagrebate.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "worst",
+   "targets": [
+    "worst.teach.cpp",
+    "worst.contest.cpp"
+   ],
+   "brute": "worst.brute.cpp",
+   "gen": "worst.gen.cpp",
+   "edge": "worst.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "timetable",
+   "targets": [
+    "timetable.teach.cpp",
+    "timetable.contest.cpp"
+   ],
+   "brute": "timetable.brute.cpp",
+   "gen": "timetable.gen.cpp",
+   "edge": "timetable.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "dijkstra.trace.cpp",
+   "out": "dijkstra.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "counts.trace.cpp",
+   "out": "counts.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bellman.trace.cpp",
+   "out": "bellman.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "floyd.trace.cpp",
+   "out": "floyd.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "second.trace.cpp",
+   "out": "second.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dag.trace.cpp",
+   "out": "dag.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "negative.run.cpp",
+   "out": "negative.run.md",
+   "build": "release"
+  },
+  {
+   "src": "stale.run.cpp",
+   "out": "stale.run.md",
+   "build": "release"
+  },
+  {
+   "src": "spfa.run.cpp",
+   "out": "spfa.run.md",
+   "build": "release"
+  },
+  {
+   "src": "inf.run.cpp",
+   "out": "inf.run.md",
+   "build": "release"
+  }
+ ]
+}

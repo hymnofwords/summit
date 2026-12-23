@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Substring: a block. Subsequence: letters in order, gaps allowed">
+<title>Substring: a block. Subsequence: letters in order, gaps allowed</title>
+<desc>The string abcde. The block cde is highlighted as a substring because the letters are next to each other. The letters a, c and e are marked below as a subsequence because they appear in order but with gaps.</desc>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">every substring is a subsequence; most subsequences are not substrings</text>
+<rect x="130" y="70" width="56" height="56" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="158" y="106.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="130" y="190" width="56" height="56" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="158" y="226.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="204" y="70" width="56" height="56" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="232" y="106.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<rect x="204" y="190" width="56" height="56" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="232" y="226.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<rect x="278" y="70" width="56" height="56" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="306" y="106.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
+<rect x="278" y="190" width="56" height="56" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="306" y="226.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
+<rect x="352" y="70" width="56" height="56" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="106.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">d</text>
+<rect x="352" y="190" width="56" height="56" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="380" y="226.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">d</text>
+<rect x="426" y="70" width="56" height="56" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="454" y="106.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">e</text>
+<rect x="426" y="190" width="56" height="56" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="454" y="226.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">e</text>
+<line x1="278" y1="140" x2="482" y2="140" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="380" y="160" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">substring cde</text>
+<text x="320" y="275" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">subsequence ace: skip b and d</text>
+</svg>

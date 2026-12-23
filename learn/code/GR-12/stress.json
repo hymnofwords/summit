@@ -1,0 +1,137 @@
+{
+ "seed": 20271717,
+ "suites": [
+  {
+   "name": "product",
+   "targets": [
+    "product.teach.cpp",
+    "product.contest.cpp"
+   ],
+   "brute": "product.brute.cpp",
+   "gen": "product.gen.cpp",
+   "edge": "product.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "kpaths",
+   "targets": [
+    "kpaths.teach.cpp",
+    "kpaths.contest.cpp"
+   ],
+   "brute": "kpaths.brute.cpp",
+   "gen": "kpaths.gen.cpp",
+   "edge": "kpaths.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dag",
+   "targets": [
+    "dag.teach.cpp",
+    "dag.contest.cpp"
+   ],
+   "brute": "dag.brute.cpp",
+   "gen": "dag.gen.cpp",
+   "edge": "dag.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "essential",
+   "targets": [
+    "essential.teach.cpp",
+    "essential.contest.cpp"
+   ],
+   "brute": "essential.brute.cpp",
+   "gen": "essential.gen.cpp",
+   "edge": "essential.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "colours",
+   "targets": [
+    "colours.teach.cpp",
+    "colours.contest.cpp"
+   ],
+   "brute": "colours.brute.cpp",
+   "gen": "colours.gen.cpp",
+   "edge": "colours.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "johnson",
+   "targets": [
+    "johnson.teach.cpp",
+    "johnson.contest.cpp"
+   ],
+   "brute": "johnson.brute.cpp",
+   "gen": "johnson.gen.cpp",
+   "edge": "johnson.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "diff",
+   "targets": [
+    "diff.teach.cpp",
+    "diff.contest.cpp"
+   ],
+   "brute": "diff.brute.cpp",
+   "gen": "diff.gen.cpp",
+   "edge": "diff.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "residue",
+   "targets": [
+    "residue.main.cpp"
+   ],
+   "brute": "residue.brute.cpp",
+   "gen": "residue.gen.cpp",
+   "edge": "residue.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "product.trace.cpp",
+   "out": "product.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "kpaths.trace.cpp",
+   "out": "kpaths.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dag.trace.cpp",
+   "out": "dag.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "essential.trace.cpp",
+   "out": "essential.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "colours.trace.cpp",
+   "out": "colours.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "johnson.trace.cpp",
+   "out": "johnson.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "diff.trace.cpp",
+   "out": "diff.trace.md",
+   "build": "release"
+  }
+ ]
+}

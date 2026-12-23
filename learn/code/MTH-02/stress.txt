@@ -1,0 +1,23 @@
+result: PASS
+tests: 4000
+edgeCases: 36
+seed: 20261221
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brokenrule.brute.cpp=sha256:3f9539cbc3b9beaeec7c1626416d53aedba24838b8c31640f2014fb8432f376f brokenrule.contest.cpp=sha256:3c620c018ae65abd8c36758441fa8f0c90c21890083c5e5a4ce27fbb495b11a3 brokenrule.edge.txt=sha256:283b229eef0c26361e33d9d76aa97c24893a92e4016de059d5984292f9f42174 brokenrule.gen.cpp=sha256:94b553d497f7dc5fcb4fa01ad2ed05f9140025ae83f94846d85e5cdcfbd74230 brokenrule.teach.cpp=sha256:314743d41231388a01c4c18beeaae7e938134db9551f8b70514aa452c746c36b cases.cpp=sha256:4ba32c1d1897e6837341cc77a76a63d592491cdce6c5f8ced10ec3f8aa05b73d claim-hunt.cpp=sha256:7b3caece397ea1c7148edf2d9dede7725637117a5baf7b0f71e32a6fc6c5e513 clubs.brute.cpp=sha256:16a293dfedf933e6f40575d11909d79fdfc3bd164a97a6ea6786b8869aa48afc clubs.contest.cpp=sha256:ef18502eab2de92a0eaf0dc6b1bbd98dd439e343186060a4a126d03bec4acfd1 clubs.edge.txt=sha256:d01caf2c58e0a920534158a79a07a8ad9be36ef4cf4bfe996b35ce3069d72973 clubs.gen.cpp=sha256:f6319b305439d2b908fcffa75868ba018d2b072c1d4c2549236a6f2098db40e7 clubs.teach.cpp=sha256:69450a6fe65bbc07671b41a15da456d46cf0992de93bfdca2474307950da25a4 contradiction.cpp=sha256:a6cdb97bd52e0f7a71029774da1a4a66882a4168c483a96fbba5e9b9d8ffeb5d contrapositive.cpp=sha256:92b1222e5d211905d8f9ff04a26a450db09330e0f0f89ed4265916e2728670cc firstcomposite.brute.cpp=sha256:c796a1323b98135d42f9eb7d4fc8b08bd9ec5fa44962df0312a987713d99014c firstcomposite.contest.cpp=sha256:9f38935e24d32e1e237c09c8523313873d5a8d159ea644c7ba7d8c4c4b45a659 firstcomposite.edge.txt=sha256:f510b6f314143fa6fbf395c54cb697496be43c760f1d366604c6616f4623b01e firstcomposite.gen.cpp=sha256:39034177acfc9058a4846d2cc6af38a7e203d50ebb0357a31fb438422ab268a6 firstcomposite.teach.cpp=sha256:79c5c6147ef10966aa719542f87177eb67711bffec7ff978504da3767474a2db flip2.brute.cpp=sha256:33df6b2b3a9d78baefca68def7094f7b1c4395e0f779aa7354799f44e2b62a90 flip2.contest.cpp=sha256:0607e0f8391b328447ee9d746a5ee691ed4c054cdea5986b7496f3cb0fbfe5a7 flip2.edge.txt=sha256:7ef32b0997da667bc9c33b4bda86737190ebd58c793cc80c0b87311362ab8777 flip2.gen.cpp=sha256:b135cdcb0633b542ab872a5f1cf37e03f862b58d0ca0f12344057aeca4622a46 flip2.teach.cpp=sha256:e28763601d419d3973dd7de12dc82e2ff00d4d156f8659c4a3d7522264247a6d induction.cpp=sha256:fc38fdcb0f115b4431ca1a05a5dda7fb582fa527c9a707c8b784c28e409146dd invariant.cpp=sha256:17139d6ab89706f88bc028b7c7ea7f7ec9850ba0c8c2212b0e20c7c7bba5fbad proved.cpp=sha256:19545fe8db3bec6408a67da4efb89bc6208675551355a9c2a50f3d5528367ffc snippets.cpp=sha256:81abb29f82b549b0879ddd9178c2f85cb62a1319bd584ff6732da9faa3e820da truth-table.cpp=sha256:5c6a17ccf58a97be6f455c369773acf4e94e31d21e0f83d0326cb529715bf122 wop.cpp=sha256:f813e480211e988056419703b63a00c4a9ff14b5a925d6246e61e7e0283c9f5c
+testedAt: 2026-12-20T22:53:52Z
+# suite brokenrule: 1000 random + 10 edge, targets brokenrule.teach.cpp, brokenrule.contest.cpp vs brokenrule.brute.cpp
+# suite clubs: 1000 random + 8 edge, targets clubs.teach.cpp, clubs.contest.cpp vs clubs.brute.cpp
+# suite firstcomposite: 1000 random + 10 edge, targets firstcomposite.teach.cpp, firstcomposite.contest.cpp vs firstcomposite.brute.cpp
+# suite flip2: 1000 random + 8 edge, targets flip2.teach.cpp, flip2.contest.cpp vs flip2.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace truth-table.trace.md regenerated from truth-table.cpp
+# trace claim-hunt.trace.md regenerated from claim-hunt.cpp
+# trace contrapositive.trace.md regenerated from contrapositive.cpp
+# trace cases.trace.md regenerated from cases.cpp
+# trace contradiction.trace.md regenerated from contradiction.cpp
+# trace induction.trace.md regenerated from induction.cpp
+# trace wop.trace.md regenerated from wop.cpp
+# trace invariant.trace.md regenerated from invariant.cpp
+# trace proved.trace.md regenerated from proved.cpp

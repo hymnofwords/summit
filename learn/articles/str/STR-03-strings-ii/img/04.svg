@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Binary search for the first mismatched pair">
+<title>Binary search for the first mismatched pair</title>
+<desc>The word abcdecba. Three outer pairs match: a a, b b, c c. The fourth pair d and e differs.</desc>
+<rect x="100" y="60" width="50" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="125" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="125" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="156" y="60" width="50" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="181" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<text x="181" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="212" y="60" width="50" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="237" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
+<text x="237" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="268" y="60" width="50" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="293" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">d</text>
+<text x="293" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="324" y="60" width="50" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="349" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">e</text>
+<text x="349" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="380" y="60" width="50" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="405" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
+<text x="405" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="436" y="60" width="50" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="461" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<text x="461" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<rect x="492" y="60" width="50" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="517" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="517" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<line x1="100" y1="40" x2="262" y2="40" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="256,34 262,40 256,46" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="181" y="30" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">read forwards: abc</text>
+<line x1="542" y1="40" x2="380" y2="40" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="386,34 380,40 386,46" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="461" y="30" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">read backwards: abc</text>
+<text x="320" y="160" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the two hashes agree for 1, 2 and 3 letters, and differ for 4</text>
+<text x="320" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">lengths that agree always form a block 0, 1, …, k, so binary search finds k</text>
+</svg>

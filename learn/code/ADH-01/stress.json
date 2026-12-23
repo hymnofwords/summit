@@ -1,0 +1,169 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {
+      "name": "evenpairs",
+      "targets": [
+        "evenpairs.teach.cpp"
+      ],
+      "brute": "evenpairs.brute.cpp",
+      "gen": "evenpairs.gen.cpp",
+      "edge": "evenpairs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "squares",
+      "targets": [
+        "squares.teach.cpp"
+      ],
+      "brute": "squares.brute.cpp",
+      "gen": "squares.gen.cpp",
+      "edge": "squares.edge.txt",
+      "tests": 500
+    },
+    {
+      "name": "doubler",
+      "targets": [
+        "doubler.teach.cpp"
+      ],
+      "brute": "doubler.brute.cpp",
+      "gen": "doubler.gen.cpp",
+      "edge": "doubler.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "mod3pairs",
+      "targets": [
+        "mod3pairs.teach.cpp"
+      ],
+      "brute": "mod3pairs.brute.cpp",
+      "gen": "mod3pairs.gen.cpp",
+      "edge": "mod3pairs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "product",
+      "targets": [
+        "product.teach.cpp"
+      ],
+      "brute": "product.brute.cpp",
+      "gen": "product.gen.cpp",
+      "edge": "product.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rect",
+      "targets": [
+        "rect.teach.cpp"
+      ],
+      "brute": "rect.brute.cpp",
+      "gen": "rect.gen.cpp",
+      "edge": "rect.edge.txt",
+      "tests": 500
+    },
+    {
+      "name": "evenprod",
+      "targets": [
+        "evenprod.teach.cpp"
+      ],
+      "brute": "evenprod.brute.cpp",
+      "gen": "evenprod.gen.cpp",
+      "edge": "evenprod.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [],
+  "buildOnly": [],
+  "traces": [
+    {
+      "src": "routine.trace.cpp",
+      "input": "routine-pairs.trace.in",
+      "out": "routine-pairs.trace.md"
+    },
+    {
+      "src": "routine.trace.cpp",
+      "input": "routine-sizes.trace.in",
+      "out": "routine-sizes.trace.md"
+    },
+    {
+      "src": "read.trace.cpp",
+      "input": "read-bus.trace.in",
+      "out": "read-bus.trace.md"
+    },
+    {
+      "src": "read.trace.cpp",
+      "input": "read-heights.trace.in",
+      "out": "read-heights.trace.md"
+    },
+    {
+      "src": "small.trace.cpp",
+      "input": "small-table.trace.in",
+      "out": "small-table.trace.md"
+    },
+    {
+      "src": "small.trace.cpp",
+      "input": "small-bysize.trace.in",
+      "out": "small-bysize.trace.md"
+    },
+    {
+      "src": "small.trace.cpp",
+      "input": "small-mersenne.trace.in",
+      "out": "small-mersenne.trace.md"
+    },
+    {
+      "src": "small.trace.cpp",
+      "input": "small-digitsum.trace.in",
+      "out": "small-digitsum.trace.md"
+    },
+    {
+      "src": "plan.trace.cpp",
+      "input": "plan-back45.trace.in",
+      "out": "plan-back45.trace.md"
+    },
+    {
+      "src": "plan.trace.cpp",
+      "input": "plan-table.trace.in",
+      "out": "plan-table.trace.md"
+    },
+    {
+      "src": "plan.trace.cpp",
+      "input": "plan-mod3.trace.in",
+      "out": "plan-mod3.trace.md"
+    },
+    {
+      "src": "check.trace.cpp",
+      "input": "check-stamps.trace.in",
+      "out": "check-stamps.trace.md"
+    },
+    {
+      "src": "check.trace.cpp",
+      "input": "check-product.trace.in",
+      "out": "check-product.trace.md"
+    },
+    {
+      "src": "check.trace.cpp",
+      "input": "check-estimate.trace.in",
+      "out": "check-estimate.trace.md"
+    },
+    {
+      "src": "lookback.trace.cpp",
+      "input": "lookback-checks.trace.in",
+      "out": "lookback-checks.trace.md"
+    },
+    {
+      "src": "lookback.trace.cpp",
+      "input": "lookback-rect.trace.in",
+      "out": "lookback-rect.trace.md"
+    },
+    {
+      "src": "stuck.trace.cpp",
+      "input": "stuck-sample.trace.in",
+      "out": "stuck-sample.trace.md"
+    },
+    {
+      "src": "stuck.trace.cpp",
+      "input": "stuck-runs.trace.in",
+      "out": "stuck-runs.trace.md"
+    }
+  ]
+}

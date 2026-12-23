@@ -1,0 +1,173 @@
+{
+  "seed": 20270122,
+  "suites": [
+    {
+      "name": "clique",
+      "targets": [
+        "clique.teach.cpp",
+        "clique.contest.cpp"
+      ],
+      "brute": "clique.brute.cpp",
+      "gen": "clique.gen.cpp",
+      "edge": "clique.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "distsum",
+      "targets": [
+        "distsum.teach.cpp",
+        "distsum.contest.cpp"
+      ],
+      "brute": "distsum.brute.cpp",
+      "gen": "distsum.gen.cpp",
+      "edge": "distsum.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sudoku",
+      "targets": [
+        "sudoku.teach.cpp",
+        "sudoku.contest.cpp"
+      ],
+      "brute": "sudoku.brute.cpp",
+      "gen": "sudoku.gen.cpp",
+      "edge": "sudoku.edge.txt",
+      "tests": 300
+    },
+    {
+      "name": "xcover",
+      "targets": [
+        "xcover.teach.cpp",
+        "xcover.contest.cpp"
+      ],
+      "brute": "xcover.brute.cpp",
+      "gen": "xcover.gen.cpp",
+      "edge": "xcover.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "walks",
+      "targets": [
+        "walks.teach.cpp",
+        "walks.contest.cpp"
+      ],
+      "brute": "walks.brute.cpp",
+      "gen": "walks.gen.cpp",
+      "edge": "walks.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "snake",
+      "targets": [
+        "snake.teach.cpp",
+        "snake.contest.cpp"
+      ],
+      "brute": "snake.brute.cpp",
+      "gen": "snake.gen.cpp",
+      "edge": "snake.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "puzzle8",
+      "targets": [
+        "puzzle8.teach.cpp",
+        "puzzle8.contest.cpp"
+      ],
+      "brute": "puzzle8.brute.cpp",
+      "gen": "puzzle8.gen.cpp",
+      "edge": "puzzle8.edge.txt",
+      "tests": 300
+    },
+    {
+      "name": "tsp",
+      "targets": [
+        "tsp.teach.cpp",
+        "tsp.contest.cpp"
+      ],
+      "brute": "tsp.brute.cpp",
+      "gen": "tsp.gen.cpp",
+      "edge": "tsp.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "closest",
+      "targets": [
+        "closest.teach.cpp",
+        "closest.contest.cpp"
+      ],
+      "brute": "closest.brute.cpp",
+      "gen": "closest.gen.cpp",
+      "edge": "closest.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "quad",
+      "targets": [
+        "quad.teach.cpp",
+        "quad.contest.cpp"
+      ],
+      "brute": "quad.brute.cpp",
+      "gen": "quad.gen.cpp",
+      "edge": "quad.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "bound.trace.cpp",
+      "out": "bound.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "distsum.trace.cpp",
+      "out": "distsum.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "mrv.trace.cpp",
+      "out": "mrv.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "parity.trace.cpp",
+      "out": "parity.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "ida.trace.cpp",
+      "out": "ida.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "halves.trace.cpp",
+      "out": "halves.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "pruning.run.cpp",
+      "build": "release",
+      "out": "pruning.run.md"
+    },
+    {
+      "src": "order.run.cpp",
+      "build": "release",
+      "out": "order.run.md"
+    },
+    {
+      "src": "heuristic.run.cpp",
+      "build": "release",
+      "out": "heuristic.run.md"
+    },
+    {
+      "src": "pathcalls.run.cpp",
+      "build": "release",
+      "out": "pathcalls.run.md"
+    }
+  ]
+}

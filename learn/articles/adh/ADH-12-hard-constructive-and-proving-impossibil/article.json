@@ -1,0 +1,115 @@
+{
+  "id": "ADH-12",
+  "title": "Hard constructive and proving impossibility",
+  "aliases": [
+    "prove impossibility",
+    "invariant",
+    "colouring argument",
+    "necessary and sufficient condition",
+    "constructive with proof",
+    "output -1 if impossible"
+  ],
+  "summaryLine": "Hard constructive, proving impossibility",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "constructive algorithms"
+  ],
+  "ladderBlocks": [
+    145
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "ADH-12.01"
+  ],
+  "sources": [
+    {
+      "book": "ENG",
+      "section": "ch.14 Further strategies (387 onward)",
+      "pages": [
+        387,
+        387
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "(whole book)",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LFC1",
+      "section": "Partial scan (olympiad tasks)",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Partial scan — tasks tagged during authoring"
+    },
+    {
+      "book": "LFC2",
+      "section": "Looking for a Challenge? 2 (2019)",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1427/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1503/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1383/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1438/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1450/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:901/D",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia - Mutilated chessboard problem",
+      "url": "https://en.wikipedia.org/wiki/Mutilated_chessboard_problem",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Fifteen puzzle existence of solution",
+      "url": "https://cp-algorithms.com/others/15-puzzle.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ADH-11",
+    "ADH-10"
+  ]
+}

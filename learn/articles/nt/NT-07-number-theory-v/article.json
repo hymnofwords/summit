@@ -1,0 +1,229 @@
+{
+  "id": "NT-07",
+  "title": "Number theory V",
+  "aliases": [
+    "Miller-Rabin",
+    "deterministic primality",
+    "64-bit primality test",
+    "witness bases",
+    "strong pseudoprime",
+    "Pollard rho",
+    "integer factorisation",
+    "cycle finding",
+    "Floyd tortoise and hare",
+    "birthday paradox",
+    "factor 10^18",
+    "primitive root",
+    "generator modulo prime",
+    "discrete root",
+    "multiplicative order",
+    "discrete logarithm",
+    "quadratic residue",
+    "square root modulo prime",
+    "Tonelli-Shanks",
+    "Euler criterion",
+    "Legendre symbol",
+    "Du's sieve",
+    "Min_25 sieve",
+    "Lucy DP",
+    "prefix sum of multiplicative function",
+    "sum of phi up to 10^11",
+    "quotient blocks",
+    "floor sum",
+    "sum of floor (ai+b)/m",
+    "lattice points under a line",
+    "AtCoder floor_sum",
+    "Euclidean-like recursion",
+    "Montgomery multiplication",
+    "Barrett reduction",
+    "fast modmul",
+    "avoid division",
+    "odd modulus",
+    "mulmod",
+    "64-bit overflow",
+    "__int128",
+    "Russian peasant multiplication",
+    "long double trick"
+  ],
+  "summaryLine": "Miller–Rabin (deterministic bases for 64-bit), Pollard's rho, primitive roots and discrete roots, quadratic residues and Tonelli–Shanks, prefix sums of multiplicative functions (Du's sieve, Min_25 and Lucy over…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "number theory"
+  ],
+  "ladderBlocks": [
+    130
+  ],
+  "modules": [
+    "E09",
+    "G08"
+  ],
+  "sectionOrder": [
+    "NT-07.01",
+    "NT-07.02",
+    "NT-07.03",
+    "NT-07.04",
+    "NT-07.05",
+    "NT-07.06",
+    "NT-07.07",
+    "NT-07.08"
+  ],
+  "sources": [
+    {
+      "book": "SHP",
+      "section": "ch.10 Miller–Rabin (324–343) and ch.11–12 Generators, discrete logs, modular square roots (345–375)",
+      "pages": [
+        324,
+        343
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "SHP",
+      "section": "SHP continuation",
+      "pages": [
+        345,
+        375
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.12 Pollard's rho (264–265)",
+      "pages": [
+        264,
+        265
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "31.8 (1215–1233)",
+      "pages": [
+        1215,
+        1233
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "Modular arithmetic and number theory (776–815)",
+      "pages": [
+        776,
+        815
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "20, 264–265",
+      "pages": [
+        20,
+        20
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "324–375",
+      "pages": [
+        324,
+        375
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "205–206, 501–503",
+      "pages": [
+        205,
+        206
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ADM continuation",
+      "pages": [
+        501,
+        503
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1033/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:235/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:757/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1036/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1097/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1114/F",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:870/F",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:300/C",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Primality tests",
+      "url": "https://cp-algorithms.com/algebra/primality_tests.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Integer factorization",
+      "url": "https://cp-algorithms.com/algebra/factorization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Primitive root",
+      "url": "https://cp-algorithms.com/algebra/primitive-root.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Discrete root",
+      "url": "https://cp-algorithms.com/algebra/discrete-root.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "NT-02",
+    "NT-04"
+  ]
+}

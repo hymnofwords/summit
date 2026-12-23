@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="std::string_view — a non-owning (pointer, length) window">
+<title>std::string_view — a non-owning (pointer, length) window</title>
+<desc>Underlying std::string buffer &quot;algorithm&quot; owned by main, with a lightweight string_view holding pointer to g and length 4 without copying characters.</desc>
+<rect x="56" y="46" width="51" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="81.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">a</text>
+<rect x="115" y="46" width="51" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">l</text>
+<rect x="174" y="46" width="51" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="199.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">g</text>
+<rect x="233" y="46" width="51" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="258.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">o</text>
+<rect x="292" y="46" width="51" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="317.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">r</text>
+<rect x="351" y="46" width="51" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="376.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">i</text>
+<rect x="410" y="46" width="51" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="435.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">t</text>
+<rect x="469" y="46" width="51" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="494.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">h</text>
+<rect x="528" y="46" width="51" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="553.5" y="76.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">m</text>
+<rect x="176" y="128" width="226" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="289" y="156.5" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">ptr -&gt; &quot;g&quot;  |  len = 4</text>
+<line x1="200" y1="126" x2="200" y2="96" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="194,102 200,96 206,102" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="289" y="194" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">Zero allocation, read-only O(1) slice. NEVER outlive the owning string!</text>
+</svg>

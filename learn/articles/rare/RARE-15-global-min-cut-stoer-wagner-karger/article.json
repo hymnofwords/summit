@@ -1,0 +1,66 @@
+{
+  "id": "RARE-15",
+  "title": "Global min cut (Stoer–Wagner, Karger)",
+  "aliases": [
+    "global minimum cut",
+    "Stoer-Wagner",
+    "Karger contraction",
+    "edge connectivity",
+    "split a graph cheapest",
+    "k-edge-connected",
+    "maximum adjacency order",
+    "number of minimum cuts"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "flows"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-15.01"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "740–744",
+      "pages": [
+        740,
+        744
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "286",
+      "pages": [
+        286,
+        286
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "cp-algorithms - Edge and vertex connectivity",
+      "url": "https://cp-algorithms.com/graph/edge_vertex_connectivity.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-14"
+  ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Three colours in a directed search">
+<title>Three colours in a directed search</title>
+<desc>Five nodes. Nodes one, two, four and five form the path being walked and are grey. An arrow from node five goes back to node four, which is grey, so a cycle is found. Node three was finished and is black, and an arrow into it would not be a cycle. Node six has not been visited yet and is white.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">grey = on the path being walked, black = finished, white = not visited</text>
+<rect x="70" y="100" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="210" y="100" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="350" y="100" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="370" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<rect x="490" y="100" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<rect x="210" y="230" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="255.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="610" y="230" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="630" y="255.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<line x1="112" y1="120" x2="208" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="202,114 208,120 202,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="252" y1="120" x2="348" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="342,114 348,120 342,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="392" y1="120" x2="488" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="482,114 488,120 482,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100" y1="138" x2="212" y2="238" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="206,232 212,238 206,244" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="230" y1="144" x2="230" y2="226" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="224,220 230,226 236,220" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="520" y1="96" x2="520" y2="62" stroke="var(--dg-bad)" stroke-width="2.5"/>
+<line x1="520" y1="62" x2="380" y2="62" stroke="var(--dg-bad)" stroke-width="2.5"/>
+<line x1="380" y1="62" x2="380" y2="96" stroke="var(--dg-bad)" stroke-width="2.5"/>
+<polyline points="374,90 380,96 386,90" fill="none" stroke="var(--dg-bad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="55" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">arrow back to a grey node: a cycle 4, 5</text>
+<text x="230" y="283" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">black</text>
+<text x="630" y="285" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">white</text>
+<text x="300" y="160" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">grey: the current path 1, 2, 4, 5</text>
+<text x="360" y="320" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">arrows into the black node 3 are harmless: it finished earlier without reaching any grey node</text>
+</svg>

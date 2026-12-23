@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="From 5 to 1: tail first, then round the cycle">
+<title>From 5 to 1: tail first, then round the cycle</title>
+<desc>Tail 5, 4 leads into the cycle at 2. Then 2 to 3 to 1. Four steps in total: two on the tail and two on the cycle.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">From 5 to 1: tail first, then round the cycle</text>
+<line x1="79" y1="110" x2="148" y2="110" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="140.1,114.3 148.0,110.0 140.1,105.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="113.5" y="103.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<line x1="189" y1="110" x2="268" y2="110" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="260.1,114.3 268.0,110.0 260.1,105.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="228.5" y="103.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<line x1="306.4" y1="119.7" x2="381.1" y2="163.8" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="372.1,163.5 381.1,163.8 376.5,156.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="349.305" y="136.867" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<line x1="416.4" y1="165.3" x2="491.1" y2="121.2" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="486.5,128.9 491.1,121.2 482.1,121.5" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="448.113" y="138.393" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<line x1="491" y1="110" x2="312" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="319.9,105.7 312.0,110.0 319.9,114.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="290" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">place 1</text>
+<text x="400" y="212" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">place 2</text>
+<text x="510" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">place 0</text>
+<text x="115" y="160" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">tail: 2 steps</text>
+<text x="320" y="238" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cycle part: from place 1 to place 0 is (0 - 1 + 3) mod 3 = 2 steps</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 + 2 = 4 steps</text>
+<rect x="41" y="91" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="115.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="151" y="91" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="115.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="271" y="91" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="290" y="115.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="381" y="156" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="180.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="491" y="91" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="115.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+</svg>

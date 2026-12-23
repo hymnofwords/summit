@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" role="img" aria-label="A chain and a balanced tree hold the same seven keys">
+<title>A chain and a balanced tree hold the same seven keys</title>
+<desc>Left: the keys one to seven inserted in order form a chain of height seven. Right: the same keys with four at the root form a tree of height three. A rotation turns the first shape toward the second without changing the in-order sequence.</desc>
+<text x="350" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">same keys, same order when read left to right, very different height</text>
+<rect x="30" y="50" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="49" y="69.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="52" y="86" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="71" y="105.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="74" y="122" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="93" y="141.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="96" y="158" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="177.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="118" y="194" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="137" y="213.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="140" y="230" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="159" y="249.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="162" y="266" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="181" y="285.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="110" y="316" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">height 7: a search may visit every key</text>
+<line x1="520" y1="84" x2="450" y2="126" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="520" y1="84" x2="590" y2="126" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="450" y1="154" x2="415" y2="196" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="450" y1="154" x2="485" y2="196" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="590" y1="154" x2="555" y2="196" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="590" y1="154" x2="625" y2="196" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<rect x="501" y="56" width="38" height="28" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="520" y="75.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="431" y="126" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="450" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="571" y="126" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="590" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="396" y="196" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="415" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="466" y="196" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="536" y="196" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="555" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="606" y="196" width="38" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="625" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="520" y="316" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">height 3: a search visits at most 3 keys</text>
+<line x1="250" y1="150" x2="330" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="324,144 330,150 324,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="290" y="136" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">rotations</text>
+</svg>

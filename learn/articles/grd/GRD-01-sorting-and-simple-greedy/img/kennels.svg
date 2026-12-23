@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Smallest dog gets the smallest kennel that fits">
+<title>Smallest dog gets the smallest kennel that fits</title>
+<desc>Dogs of sizes 12 18 20 30 45 and kennels of sizes 10 15 20 25 35 50. Kennel 10 is too small for every dog and is skipped. Then 12 goes to 15, 18 to 20, 20 to 25, 30 to 35, 45 to 50.</desc>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">both lists sorted; a kennel that is too small for the smallest dog is too small for all</text>
+<text x="30" y="100" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">dogs</text>
+<text x="30" y="215" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">kennels</text>
+<rect x="208" y="75" width="56" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="236" y="101.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<rect x="286" y="75" width="56" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="314" y="101.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">18</text>
+<rect x="364" y="75" width="56" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="392" y="101.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<rect x="442" y="75" width="56" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="101.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<rect x="520" y="75" width="56" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="548" y="101.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">45</text>
+<rect x="130" y="190" width="56" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="158" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="208" y="190" width="56" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="236" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">15</text>
+<rect x="286" y="190" width="56" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="314" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<rect x="364" y="190" width="56" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="392" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">25</text>
+<rect x="442" y="190" width="56" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">35</text>
+<rect x="520" y="190" width="56" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="548" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">50</text>
+<line x1="236" y1="118" x2="236" y2="186" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="230,180 236,186 242,180" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="314" y1="118" x2="314" y2="186" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="308,180 314,186 320,180" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="392" y1="118" x2="392" y2="186" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="386,180 392,186 398,180" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="470" y1="118" x2="470" y2="186" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="464,180 470,186 476,180" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="548" y1="118" x2="548" y2="186" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="542,180 548,186 554,180" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">too small: skip</text>
+<text x="320" y="290" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">one pass over both sorted lists</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" role="img" aria-label="A minimum cut">
+<title>A minimum cut</title>
+<desc>The cut separates vertices 1, 2, 3 from vertex 4.</desc>
+<line x1="92.4719" y1="121.573" x2="247.528" y2="63.427" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="247.528" y1="63.427" x2="240.857" y2="71.2687" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="247.528" y1="63.427" x2="237.346" y2="61.9054" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="170" y="82.5" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3 / 3</text>
+<line x1="92.4719" y1="138.427" x2="247.528" y2="196.573" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="247.528" y1="196.573" x2="237.346" y2="198.095" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="247.528" y1="196.573" x2="240.857" y2="188.731" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="170" y="187.5" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2 / 2</text>
+<line x1="270" y1="79" x2="270" y2="181" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="270" y1="181" x2="265" y2="172" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="270" y1="181" x2="275" y2="172" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="282" y="135" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1 / 1</text>
+<line x1="292.472" y1="63.427" x2="447.528" y2="121.573" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="447.528" y1="121.573" x2="437.346" y2="123.095" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="447.528" y1="121.573" x2="440.857" y2="113.731" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="370" y="82.5" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2 / 2</text>
+<line x1="292.472" y1="196.573" x2="447.528" y2="138.427" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="447.528" y1="138.427" x2="440.857" y2="146.269" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="447.528" y1="138.427" x2="437.346" y2="136.905" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="370" y="187.5" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3 / 3</text>
+<rect x="48" y="112" width="44" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="70" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="248" y="37" width="44" height="36" rx="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="60.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="248" y="187" width="44" height="36" rx="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="210.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="448" y="112" width="44" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<line x1="360" y1="25" x2="360" y2="235" stroke="var(--dg-bad)" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="270" y="258" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">edges crossing the dashed line are full: 2 + 3 = 5</text>
+</svg>

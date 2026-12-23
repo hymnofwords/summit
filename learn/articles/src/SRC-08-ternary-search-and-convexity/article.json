@@ -1,0 +1,83 @@
+{
+  "id": "SRC-08",
+  "title": "Ternary search and convexity",
+  "aliases": [],
+  "summaryLine": "unimodal and convex functions, ternary search on integers and reals, golden-section search, convex functions and minimising sums (median, mean)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "ternary search"
+  ],
+  "ladderBlocks": [],
+  "modules": [
+    "C13"
+  ],
+  "sectionOrder": [
+    "SRC-08.01",
+    "SRC-08.02",
+    "SRC-08.03",
+    "SRC-08.04"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "8.3 Finding minimum values (136–138)",
+      "pages": [
+        136,
+        138
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "3.3.2 (182)",
+      "pages": [
+        182,
+        182
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "9.3 (345–351)",
+      "pages": [
+        345,
+        351
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc279_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:arc054_b",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1387/A",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc127_f",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc130_f",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

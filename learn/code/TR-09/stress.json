@@ -1,0 +1,26 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "advanced tree algorithms",
+      "targets": [
+        "main.cpp"
+      ],
+      "brute": "brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "moving",
+      "targets": [
+        "moving.main.cpp"
+      ],
+      "brute": "moving.brute.cpp",
+      "gen": "moving.gen.cpp",
+      "edge": "moving.edge.txt",
+      "tests": 1000,
+      "compare": "tokens"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="One graph, three questions">
+<title>One graph, three questions</title>
+<desc>Clique in a graph, independent set in its complement, and vertex cover as the rest of the vertices.</desc>
+<line x1="50" y1="60" x2="190" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="50" y1="60" x2="120" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="190" y1="60" x2="120" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="120" y1="130" x2="120" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="30" y="40" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="50" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="170" y="40" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="190" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="100" y="110" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="100" y="180" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="120" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="120" y="245" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">clique in G</text>
+<line x1="260" y1="60" x2="330" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="400" y1="60" x2="330" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="240" y="40" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="260" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="380" y="40" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="310" y="110" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="330" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="310" y="180" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="330" y="245" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">independent in complement</text>
+<line x1="470" y1="60" x2="540" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="610" y1="60" x2="540" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="450" y="40" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="590" y="40" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="520" y="110" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="520" y="180" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="540" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="540" y="245" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the rest covers complement</text>
+</svg>

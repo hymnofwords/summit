@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="The samples never reach the limits">
+<title>The samples never reach the limits</title>
+<desc>An age line from 0 to 100 with limits at 12 and 65. The three sample tests, 8, 30 and 40, all sit away from the limits. The six new tests sit on both sides of each limit, at 11, 12, 13 and 64, 65, 66.</desc>
+<line x1="30" y1="110" x2="610" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="99.6" y1="92" x2="99.6" y2="128" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="99.6" y="84" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">limit 12</text>
+<line x1="407" y1="92" x2="407" y2="128" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="407" y="84" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">limit 65</text>
+<rect x="70.4" y="140" width="12" height="12" rx="6" fill="var(--dg-edge)" stroke="none"/>
+<text x="76.4" y="172" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">8</text>
+<rect x="198" y="140" width="12" height="12" rx="6" fill="var(--dg-edge)" stroke="none"/>
+<text x="204" y="172" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">30</text>
+<rect x="256" y="140" width="12" height="12" rx="6" fill="var(--dg-edge)" stroke="none"/>
+<text x="262" y="172" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">40</text>
+<rect x="88.8" y="54" width="10" height="10" rx="5" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="94.6" y="54" width="10" height="10" rx="5" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="100.4" y="54" width="10" height="10" rx="5" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="396.2" y="54" width="10" height="10" rx="5" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="402" y="54" width="10" height="10" rx="5" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="407.8" y="54" width="10" height="10" rx="5" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="99.6" y="44" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">11 12 13</text>
+<text x="407" y="44" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">64 65 66</text>
+<text x="204" y="196" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">samples</text>
+<text x="620" y="210" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">Bugs sit at the limits; the samples sit between them.</text>
+</svg>

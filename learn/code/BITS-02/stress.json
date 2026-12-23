@@ -1,0 +1,195 @@
+{
+  "seed": 20270120,
+  "suites": [
+    {
+      "name": "chain",
+      "targets": [
+        "chain.teach.cpp",
+        "chain.contest.cpp"
+      ],
+      "brute": "chain.brute.cpp",
+      "gen": "chain.gen.cpp",
+      "edge": "chain.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "halvings",
+      "targets": [
+        "halvings.teach.cpp",
+        "halvings.contest.cpp"
+      ],
+      "brute": "halvings.brute.cpp",
+      "gen": "halvings.gen.cpp",
+      "edge": "halvings.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "popsort",
+      "targets": [
+        "popsort.teach.cpp",
+        "popsort.contest.cpp"
+      ],
+      "brute": "popsort.brute.cpp",
+      "gen": "popsort.gen.cpp",
+      "edge": "popsort.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "parityxor",
+      "targets": [
+        "parityxor.teach.cpp",
+        "parityxor.contest.cpp"
+      ],
+      "brute": "parityxor.brute.cpp",
+      "gen": "parityxor.gen.cpp",
+      "edge": "parityxor.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "twobits",
+      "targets": [
+        "twobits.teach.cpp",
+        "twobits.contest.cpp"
+      ],
+      "brute": "twobits.brute.cpp",
+      "gen": "twobits.gen.cpp",
+      "edge": "twobits.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "maskweight",
+      "targets": [
+        "maskweight.teach.cpp",
+        "maskweight.contest.cpp"
+      ],
+      "brute": "maskweight.brute.cpp",
+      "gen": "maskweight.gen.cpp",
+      "edge": "maskweight.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "andk",
+      "targets": [
+        "andk.teach.cpp",
+        "andk.contest.cpp"
+      ],
+      "brute": "andk.brute.cpp",
+      "gen": "andk.gen.cpp",
+      "edge": "andk.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "xorlimit",
+      "targets": [
+        "xorlimit.teach.cpp",
+        "xorlimit.contest.cpp"
+      ],
+      "brute": "xorlimit.brute.cpp",
+      "gen": "xorlimit.gen.cpp",
+      "edge": "xorlimit.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "kxor",
+      "targets": [
+        "kxor.teach.cpp",
+        "kxor.contest.cpp"
+      ],
+      "brute": "kxor.brute.cpp",
+      "gen": "kxor.gen.cpp",
+      "edge": "kxor.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sumxors",
+      "targets": [
+        "sumxors.teach.cpp",
+        "sumxors.contest.cpp"
+      ],
+      "brute": "sumxors.brute.cpp",
+      "gen": "sumxors.gen.cpp",
+      "edge": "sumxors.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "knap20",
+      "targets": [
+        "knap20.teach.cpp",
+        "knap20.contest.cpp"
+      ],
+      "brute": "knap20.brute.cpp",
+      "gen": "knap20.gen.cpp",
+      "edge": "knap20.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "teams",
+      "targets": [
+        "teams.teach.cpp",
+        "teams.contest.cpp"
+      ],
+      "brute": "teams.brute.cpp",
+      "gen": "teams.gen.cpp",
+      "edge": "teams.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "ruler.trace.cpp",
+      "out": "ruler.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "popcount.trace.cpp",
+      "out": "popcount.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "peel.trace.cpp",
+      "out": "peel.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "greedy.trace.cpp",
+      "out": "greedy.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "xorsub.trace.cpp",
+      "out": "xorsub.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "submask.trace.cpp",
+      "out": "submask.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "chain.trace.cpp",
+      "out": "chain.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "pairs.run.cpp",
+      "build": "release",
+      "out": "pairs.run.md"
+    },
+    {
+      "src": "popcost.run.cpp",
+      "build": "release",
+      "out": "popcost.run.md"
+    },
+    {
+      "src": "chain.run.cpp",
+      "build": "release",
+      "out": "chain.run.md"
+    }
+  ]
+}

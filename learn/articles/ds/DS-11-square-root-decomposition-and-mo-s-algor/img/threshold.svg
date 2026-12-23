@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Heavy and light colours">
+<title>Heavy and light colours</title>
+<desc>Colours with many positions get a precomputed table; colours with few are compared by walking their lists.</desc>
+<rect x="40" y="40" width="260" height="120" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="170" y="98" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">heavy colour</text>
+<text x="170" y="117" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">few of them: table for all</text>
+<rect x="340" y="40" width="260" height="120" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="98" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">light colours</text>
+<text x="470" y="117" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">short lists: merge on demand</text>
+<text x="170" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">at most n / B such colours</text>
+<text x="470" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each list shorter than B</text>
+</svg>

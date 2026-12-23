@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Reversing in place — two fingers walking inward">
+<title>Reversing in place — two fingers walking inward</title>
+<desc>Boxes showing &quot;hello&quot; with left index l = 0 and right index r = 4 swapping inward until l &gt;= r, producing &quot;olleh&quot;.</desc>
+<rect x="136" y="54" width="58" height="58" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="165" y="90.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">h</text>
+<text x="165" y="38" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0</text>
+<rect x="210" y="54" width="58" height="58" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="239" y="90.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">e</text>
+<text x="239" y="38" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1</text>
+<rect x="284" y="54" width="58" height="58" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="313" y="90.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">l</text>
+<text x="313" y="38" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2</text>
+<rect x="358" y="54" width="58" height="58" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="387" y="90.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">l</text>
+<text x="387" y="38" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">3</text>
+<rect x="432" y="54" width="58" height="58" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="461" y="90.2" font-size="20" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">o</text>
+<text x="461" y="38" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4</text>
+<text x="165" y="134" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">l = 0</text>
+<text x="461" y="134" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">r = 4</text>
+<line x1="196" y1="128" x2="430" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="424,122 430,128 424,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="174" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">while (l &lt; r) { swap(s[l], s[r]); ++l; --r; }</text>
+</svg>

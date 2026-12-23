@@ -1,0 +1,234 @@
+{
+  "id": "GRD-02",
+  "title": "Greedy algorithms with proofs",
+  "aliases": [
+    "greedy proof",
+    "greedy stays ahead",
+    "stays ahead",
+    "exchange argument",
+    "activity selection",
+    "interval scheduling",
+    "earliest finish first",
+    "earliest due date",
+    "minimise maximum lateness",
+    "unit jobs with deadlines",
+    "smallest string in dictionary order",
+    "lexicographically smallest",
+    "Johnson's rule",
+    "two machine flow shop",
+    "Huffman coding",
+    "prefix code",
+    "minimising sums",
+    "median and mean",
+    "optimal caching",
+    "Belady's algorithm",
+    "farthest in the future",
+    "greedy counterexample",
+    "canonical coin system"
+  ],
+  "summaryLine": "activity selection (earliest finish) and the \"greedy stays ahead\" proof, exchange arguments and scheduling by due date or length, greedy with a priority queue, the smallest string in dictionary order, two-key sorting (Johnson's rule), Huffman coding, minimising sums (median and mean), optimal caching, and when greedy fails",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "GRD-01"
+  ],
+  "cfTags": [
+    "greedy",
+    "schedules",
+    "sortings"
+  ],
+  "ladderBlocks": [
+    37
+  ],
+  "modules": [
+    "B03"
+  ],
+  "sectionOrder": [
+    "GRD-02.01",
+    "GRD-02.02",
+    "GRD-02.03",
+    "GRD-02.04",
+    "GRD-02.05",
+    "GRD-02.06"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "4.1–4.3: stays ahead, exchange argument, optimal caching (and 4.8 Huffman codes)",
+      "pages": [
+        142,
+        162
+      ],
+      "role": "required",
+      "note": "Interval scheduling with the stays-ahead proof, lateness with the inversion argument, optimal caching"
+    },
+    {
+      "book": "KT",
+      "section": "4.8 Huffman codes and data compression",
+      "pages": [
+        187,
+        202
+      ],
+      "role": "also",
+      "note": "Prefix codes, the Huffman rule and its optimality proof"
+    },
+    {
+      "book": "CPH",
+      "section": "ch.6 Greedy algorithms (coin problem, scheduling, tasks and deadlines, minimizing sums, data compression)",
+      "pages": [
+        67,
+        73
+      ],
+      "role": "also",
+      "note": "Short greedy arguments and the failure of the coin rule"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.4 Greedy Algorithms (scheduling classes, Huffman codes)",
+      "pages": [
+        177,
+        193
+      ],
+      "role": "also",
+      "note": "The exchange-style proofs for scheduling and Huffman codes"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.15 Greedy algorithms (15.1 activity selection, 15.2 elements of the greedy strategy, 15.3 Huffman codes, 15.4 offline caching)",
+      "pages": [
+        552,
+        592
+      ],
+      "role": "also",
+      "note": "The greedy-choice property, optimal substructure, Huffman and offline caching"
+    },
+    {
+      "book": "PAPS",
+      "section": "ch.8 Greedy algorithms (8.2 locally optimal choices, 8.3 scheduling)",
+      "pages": [
+        153,
+        160
+      ],
+      "role": "also",
+      "note": "Locally optimal choices and the scheduling examples"
+    },
+    {
+      "book": "CP4-1",
+      "section": "3.4 Greedy",
+      "pages": [
+        185,
+        193
+      ],
+      "role": "also",
+      "note": "Classic greedy problems for contests"
+    },
+    {
+      "book": "GCP",
+      "section": "4.2 scheduling events and tasks with deadlines; 138",
+      "pages": [
+        66,
+        67
+      ],
+      "role": "also",
+      "note": "Earliest-end scheduling and the shortest-job-first argument"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc137_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc187_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc450_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc416_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc457_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc463_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc458_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc459_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::priority_queue",
+      "url": "https://en.cppreference.com/cpp/container/priority_queue",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::nth_element",
+      "url": "https://en.cppreference.com/cpp/algorithm/nth_element",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::sort",
+      "url": "https://en.cppreference.com/cpp/algorithm/sort",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Optimal substructure",
+      "url": "https://en.wikipedia.org/wiki/Optimal_substructure",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Interval scheduling",
+      "url": "https://en.wikipedia.org/wiki/Interval_scheduling",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Huffman coding",
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Johnson's rule",
+      "url": "https://en.wikipedia.org/wiki/Johnson%27s_rule",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Cache replacement policies",
+      "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Change-making problem",
+      "url": "https://en.wikipedia.org/wiki/Change-making_problem",
+      "kind": "article"
+    }
+  ],
+  "related": [
+    "GRD-01",
+    "GRD-03",
+    "SRT-02",
+    "DS-04",
+    "DP-01",
+    "LNG-17",
+    "GR-04"
+  ]
+}

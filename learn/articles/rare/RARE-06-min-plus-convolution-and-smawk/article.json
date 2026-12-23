@@ -1,0 +1,54 @@
+{
+  "id": "RARE-06",
+  "title": "Min-plus convolution and SMAWK",
+  "aliases": [
+    "min-plus convolution",
+    "SMAWK",
+    "totally monotone matrix",
+    "Monge array",
+    "convex convolution",
+    "Minkowski sum of convex sequences"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-06.01"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:min_plus_convolution_convex_convex",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:min_plus_convolution_convex_arbitrary",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:min_plus_convolution_concave_arbitrary",
+      "order": 3
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Minkowski sum of convex polygons",
+      "url": "https://cp-algorithms.com/geometry/minkowski.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ALG-04"
+  ]
+}

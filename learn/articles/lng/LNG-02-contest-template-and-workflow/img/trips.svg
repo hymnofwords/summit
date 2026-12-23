@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 284" role="img" aria-label="How many trips the output makes">
+<title>How many trips the output makes</title>
+<desc>Plain streams hand over every piece: 2.9 s. Fast streams with endl make one trip per line: 2.0 s. Fast streams with a line break make a few full trips: 0.14 s.</desc>
+<text x="20" y="26" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">A million numbers in, a million totals out</text>
+<text x="552" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">time</text>
+<text x="20" y="64" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">Plain streams</text>
+<text x="20" y="84" font-size="13" font-weight="500" text-anchor="start" fill="var(--dg-muted)">every small piece</text>
+<rect x="208" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="216.114" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="224.229" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="232.343" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="240.457" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="248.571" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="256.686" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="264.8" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="272.914" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="281.029" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="289.143" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="297.257" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="305.371" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="313.486" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="321.6" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="329.714" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="337.829" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="345.943" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="354.057" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="362.171" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="370.286" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="378.4" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="386.514" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="394.629" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="402.743" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="410.857" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="418.971" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="427.086" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="435.2" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="443.314" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="451.429" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="459.543" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="467.657" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="475.771" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="483.886" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="492" y="50" width="4" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<text x="552" y="74" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2.9 s</text>
+<text x="20" y="138" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">Fast line + endl</text>
+<text x="20" y="158" font-size="13" font-weight="500" text-anchor="start" fill="var(--dg-muted)">one trip per line</text>
+<rect x="208" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="224.353" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="240.706" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="257.059" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="273.412" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="289.765" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="306.118" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="322.471" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="338.824" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="355.176" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="371.529" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="387.882" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="404.235" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="420.588" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="436.941" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="453.294" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="469.647" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<rect x="486" y="124" width="10" height="34" rx="3" fill="var(--dg-edge)" stroke="none"/>
+<text x="552" y="148" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2.0 s</text>
+<text x="20" y="212" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">Fast line + &quot;\n&quot;</text>
+<text x="20" y="232" font-size="13" font-weight="500" text-anchor="start" fill="var(--dg-muted)">only full crates</text>
+<rect x="208" y="198" width="138" height="34" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="358" y="198" width="138" height="34" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="552" y="222" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0.14 s</text>
+<text x="320" y="270" font-size="14" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Each block is one handover to the system. Fewer, fuller handovers are faster.</text>
+</svg>

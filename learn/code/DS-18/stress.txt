@@ -1,0 +1,20 @@
+result: PASS
+tests: 6000
+edgeCases: 20
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: dynmst.brute.cpp=sha256:dcdb7adb073127b801e936f792234a0676c38880ec4a9d371e041e8a4403151c dynmst.edge.txt=sha256:996af66f93587d42fab66e146c22a02b80c565ec094d63553e98afb3084e4685 dynmst.gen.cpp=sha256:2f95ef1f1776d8fb3426ddbc98743f2688883947bd9079a76ba5ef97f9afe0b9 dynmst.main.cpp=sha256:5055bdf4c038c7d3039a7f16dacbbd2d15a50931b97e043d965d8f07f8d5babf ett.brute.cpp=sha256:682c0181905f60235a41a1864f118e54b013d9040945897cee13768c79e7458e ett.edge.txt=sha256:5dddb17989eb708869463c56667441e8eb459f5e4c64ee2d765dabb8cfee2271 ett.gen.cpp=sha256:28cdc239ae3caea518a46f1358205b80da73b7dd563d305f7ce8e818da4bd192 ett.main.cpp=sha256:d6940d124e94a1df326665141d56d6e31b3a1b5b3532b1e6652476621626022c lct.brute.cpp=sha256:198627adb32c5b95d529766bbc7634aa3f746de3d3ede0bf7829dfef4ad555a6 lct.edge.txt=sha256:179261d2c2470161fa15815928ff6155702ff2de8d51d8e1a04ff96b934633e2 lct.gen.cpp=sha256:6503410b26e5e13ff49a5d30fc2c003f61ed933c72299bf904d67f2442ffba02 lct.main.cpp=sha256:f97e91a57a9092be615b86a5fcae70bf2b5017a7b35ffead147696301317afd6 mst.brute.cpp=sha256:bd1ebd6bf5c768101d18565bf72a90ddb34a93004c237efbda35390e882a4597 mst.edge.txt=sha256:3f274e9615bb7b2cdcc410916e6213e146ffb039ad549504c0c512abc86a8bc8 mst.gen.cpp=sha256:3665dc5c5e3b5755535577198039e619b6c094df0de04a5313a4f723491ac61d mst.main.cpp=sha256:54b1c2378c45dd4fbdb163f7c4b66d37ff474f1c46ca7c6a347f21f90a9e9832 offline.brute.cpp=sha256:3ad280008d8a68916fcfb010ec912ff668e69d9a3137506b79f000920b1911a2 offline.edge.txt=sha256:57cedba4a49f17ad7d266fa6568c0f82e9deca1ecba41f20484e14c35f3da42e offline.gen.cpp=sha256:7bd7eef93239d0d4615d5a58ea157590430f775a870e7048831669030e40ecee offline.main.cpp=sha256:7a9fece9b322bb60966990dddb021cbd2357867b3de42f81c988394e12b32e4e set.brute.cpp=sha256:c567f2974dba84c025353592449998ae87701f79ac672c3d1514284afb9008df set.edge.txt=sha256:8924903f42f8beed2c98cf03d333ba89dc7548f4c5dd0c481ac04fd75fd35846 set.gen.cpp=sha256:069a8fd70d8fea1928a7266580d5cd007729d7bf3e40565a92d1d6e807a6fc4c set.main.cpp=sha256:0ef419c9817ec124490331a1f368c54c95d4dd2c934449eeb6f0d578d25c81ad t01.trace.cpp=sha256:a584a4380a97e6c3be14d37f211854333e6026607bafea7ac976f8c6a3321c3f t02.trace.cpp=sha256:d5574864a3b0a4bd8d7c325e4859aa9266a5477df14c0a977ae1f731313bf04c t03.trace.cpp=sha256:fa6f8a6a9df4b4bac30065e25fcca7ae2c3cf745e9e700560aea004ea8a2919b t04.trace.cpp=sha256:014f97d93a82ee20009a16c13b604d72eb0aa30343581a6803008ea68716213e t05.trace.cpp=sha256:8d711e75aae37fd5f71c4647e705183ecde0677db23e1a1b792d4af9df3916aa
+testedAt: 2026-12-22T16:39:48Z
+# suite set: 1000 random + 4 edge, targets set.main.cpp vs set.brute.cpp
+# suite lct: 1000 random + 3 edge, targets lct.main.cpp vs lct.brute.cpp
+# suite ett: 1000 random + 3 edge, targets ett.main.cpp vs ett.brute.cpp
+# suite offline: 1000 random + 4 edge, targets offline.main.cpp vs offline.brute.cpp
+# suite mst: 1000 random + 3 edge, targets mst.main.cpp vs mst.brute.cpp
+# suite dynmst: 1000 random + 3 edge, targets dynmst.main.cpp vs dynmst.brute.cpp
+# trace 01.trace.md regenerated from t01.trace.cpp
+# trace 02.trace.md regenerated from t02.trace.cpp
+# trace 03.trace.md regenerated from t03.trace.cpp
+# trace 04.trace.md regenerated from t04.trace.cpp
+# trace 05.trace.md regenerated from t05.trace.cpp

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 466">
+<title>Intervals versus array positions</title>
+<desc>Ten rows describe all intervals of a four-element array. Each marked cell means the interval contains that position. Column counts are four, six, six and four, totalling twenty marks.</desc>
+<text x="16" y="26" font-size="17" fill="var(--dg-text)" text-anchor="start" font-weight="700">Count the same marks by rows or columns</text>
+<text x="76" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">Interval</text>
+<text x="174" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">i = 0</text>
+<text x="241" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">i = 1</text>
+<text x="308" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">i = 2</text>
+<text x="375" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">i = 3</text>
+<text x="446" y="56" font-size="13" fill="var(--dg-muted)" text-anchor="middle">Length</text>
+<text x="76" y="87" font-size="15" fill="var(--dg-text)" text-anchor="middle">0–0</text>
+<rect x="149" y="68" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="174" y="86" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="216" y="68" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="283" y="68" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="350" y="68" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="446" y="87" font-size="15" fill="var(--dg-text)" text-anchor="middle">1</text>
+<text x="76" y="116" font-size="15" fill="var(--dg-text)" text-anchor="middle">0–1</text>
+<rect x="149" y="97" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="174" y="115" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="216" y="97" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="241" y="115" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="283" y="97" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="350" y="97" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="446" y="116" font-size="15" fill="var(--dg-text)" text-anchor="middle">2</text>
+<text x="76" y="145" font-size="15" fill="var(--dg-text)" text-anchor="middle">0–2</text>
+<rect x="149" y="126" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="174" y="144" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="216" y="126" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="241" y="144" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="283" y="126" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="308" y="144" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="350" y="126" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="446" y="145" font-size="15" fill="var(--dg-text)" text-anchor="middle">3</text>
+<text x="76" y="174" font-size="15" fill="var(--dg-text)" text-anchor="middle">0–3</text>
+<rect x="149" y="155" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="174" y="173" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="216" y="155" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="241" y="173" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="283" y="155" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="308" y="173" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="350" y="155" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="375" y="173" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<text x="446" y="174" font-size="15" fill="var(--dg-text)" text-anchor="middle">4</text>
+<text x="76" y="203" font-size="15" fill="var(--dg-text)" text-anchor="middle">1–1</text>
+<rect x="149" y="184" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="216" y="184" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="241" y="202" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="283" y="184" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="350" y="184" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="446" y="203" font-size="15" fill="var(--dg-text)" text-anchor="middle">1</text>
+<text x="76" y="232" font-size="15" fill="var(--dg-text)" text-anchor="middle">1–2</text>
+<rect x="149" y="213" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="216" y="213" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="241" y="231" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="283" y="213" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="308" y="231" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="350" y="213" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="446" y="232" font-size="15" fill="var(--dg-text)" text-anchor="middle">2</text>
+<text x="76" y="261" font-size="15" fill="var(--dg-text)" text-anchor="middle">1–3</text>
+<rect x="149" y="242" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="216" y="242" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="241" y="260" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="283" y="242" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="308" y="260" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="350" y="242" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="375" y="260" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<text x="446" y="261" font-size="15" fill="var(--dg-text)" text-anchor="middle">3</text>
+<text x="76" y="290" font-size="15" fill="var(--dg-text)" text-anchor="middle">2–2</text>
+<rect x="149" y="271" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="216" y="271" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="283" y="271" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="308" y="289" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="350" y="271" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="446" y="290" font-size="15" fill="var(--dg-text)" text-anchor="middle">1</text>
+<text x="76" y="319" font-size="15" fill="var(--dg-text)" text-anchor="middle">2–3</text>
+<rect x="149" y="300" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="216" y="300" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="283" y="300" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="308" y="318" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<rect x="350" y="300" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="375" y="318" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<text x="446" y="319" font-size="15" fill="var(--dg-text)" text-anchor="middle">2</text>
+<text x="76" y="348" font-size="15" fill="var(--dg-text)" text-anchor="middle">3–3</text>
+<rect x="149" y="329" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="216" y="329" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="283" y="329" width="50" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="350" y="329" width="50" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="375" y="347" font-size="16" fill="var(--dg-text)" text-anchor="middle" font-weight="700">✓</text>
+<text x="446" y="348" font-size="15" fill="var(--dg-text)" text-anchor="middle">1</text>
+<line x1="16" y1="365" x2="464" y2="365" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="76" y="390" font-size="14" fill="var(--dg-muted)" text-anchor="middle">Count</text>
+<rect x="149" y="373" width="50" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="174" y="392" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">4</text>
+<rect x="216" y="373" width="50" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="241" y="392" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">6</text>
+<rect x="283" y="373" width="50" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="308" y="392" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">6</text>
+<rect x="350" y="373" width="50" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="375" y="392" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">4</text>
+<text x="16" y="427" font-size="17" fill="var(--dg-accent)" text-anchor="start" font-weight="700">20 marks in total</text>
+<text x="16" y="451" font-size="14" fill="var(--dg-muted)" text-anchor="start">The row totals and column totals count the same cells.</text>
+</svg>

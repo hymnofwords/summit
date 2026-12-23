@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-label="The same question asked again and again">
+<title>The same question asked again and again</title>
+<desc>A tree of calls for who of five. who(5) calls who(4) and who(3). who(4) calls who(3) and who(2). who(3) appears twice and who(2) three times. Repeated calls are highlighted. A note says that a table answers each question once.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">plain recursion asks the same questions again; a table asks each one once</text>
+<line x1="360" y1="70" x2="230" y2="140" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="360" y1="70" x2="500" y2="140" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="230" y1="140" x2="140" y2="210" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="230" y1="140" x2="310" y2="210" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="500" y1="140" x2="440" y2="210" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="500" y1="140" x2="560" y2="210" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="140" y1="210" x2="80" y2="280" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="140" y1="210" x2="200" y2="280" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="310" y1="210" x2="280" y2="280" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="310" y1="210" x2="340" y2="280" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<rect x="342" y="52" width="36" height="36" rx="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="75.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="212" y="122" width="36" height="36" rx="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="482" y="122" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="500" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3</text>
+<rect x="122" y="192" width="36" height="36" rx="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="292" y="192" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="310" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2</text>
+<rect x="422" y="192" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2</text>
+<rect x="542" y="192" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="560" y="215.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">1</text>
+<rect x="62" y="262" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="80" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2</text>
+<rect x="182" y="262" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">1</text>
+<rect x="262" y="262" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="280" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">1</text>
+<rect x="322" y="262" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="340" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">0</text>
+<text x="620" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">the red calls repeat work</text>
+<text x="620" y="140" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">that an earlier call already did</text>
+<text x="360" y="345" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">who(3) is computed twice, who(2) three times; with a table each n is computed once: n steps, not about 1.6^n</text>
+</svg>

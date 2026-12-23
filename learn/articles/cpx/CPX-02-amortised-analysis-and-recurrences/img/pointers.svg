@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Two pointers that only move right">
+<title>Two pointers that only move right</title>
+<desc>An array of six cells with a left and a right marker. Both move only rightwards, so together they move at most twelve times.</desc>
+<rect x="110" y="80" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="180" y="80" width="60" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="210" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="250" y="80" width="60" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="280" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="320" y="80" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="390" y="80" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="460" y="80" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="490" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="210" y="60" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">l</text>
+<text x="280" y="60" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">r</text>
+<line x1="200" y1="160" x2="260" y2="160" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="254,154 260,160 254,166" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="290" y1="160" x2="350" y2="160" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="344,154 350,160 344,166" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="200" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">l moves at most n times and r moves at most n times</text>
+<text x="320" y="225" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">total at most 2n, however long one step of l takes</text>
+</svg>

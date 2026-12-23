@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Copy one path, share the rest">
+<title>Copy one path, share the rest</title>
+<desc>An update copies the nodes from the root to one leaf; the new root points to the old subtrees elsewhere.</desc>
+<rect x="150" y="30" width="90" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="53.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">old root</text>
+<rect x="360" y="30" width="90" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="405" y="53.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new root</text>
+<rect x="90" y="120" width="90" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="135" y="143.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1..2</text>
+<rect x="250" y="120" width="90" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="295" y="143.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3..4</text>
+<rect x="430" y="120" width="90" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="475" y="143.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3..4 copy</text>
+<line x1="195" y1="66" x2="135" y2="118" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="141,112 135,118 141,124" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="195" y1="66" x2="295" y2="118" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="289,112 295,118 289,124" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="405" y1="66" x2="135" y2="118" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<polyline points="141,112 135,118 141,124" fill="none" stroke="var(--dg-ok)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="405" y1="66" x2="475" y2="118" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="469,112 475,118 469,124" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="220" y="205" width="90" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="265" y="228.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cell 3</text>
+<rect x="330" y="205" width="90" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="375" y="228.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cell 4</text>
+<rect x="460" y="205" width="90" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="505" y="228.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cell 3 new</text>
+<line x1="295" y1="156" x2="265" y2="203" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="259,197 265,203 271,197" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="295" y1="156" x2="375" y2="203" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="369,197 375,203 369,209" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="475" y1="156" x2="505" y2="203" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="499,197 505,203 511,197" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="475" y1="156" x2="385" y2="203" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<polyline points="391,197 385,203 391,209" fill="none" stroke="var(--dg-ok)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

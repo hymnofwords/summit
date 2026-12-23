@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Raising all but one looks the same as lowering that one">
+<title>Raising all but one looks the same as lowering that one</title>
+<desc>Three rows of three boxes. Top row: four, seven, five. Middle row after raising everything except the seven by one: five, seven, six. Bottom row: lowering the seven by one instead gives four, six, five. The gaps between the numbers are the same in the middle and bottom rows; only the overall level differs.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">ask what the operation changes, not what it does</text>
+<text x="40" y="98" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">start</text>
+<rect x="400" y="70" width="80" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="101.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="500" y="70" width="80" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="101.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="600" y="70" width="80" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="640" y="101.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="40" y="178" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">add 1 to everyone but the 7</text>
+<rect x="400" y="150" width="80" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<rect x="500" y="150" width="80" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="600" y="150" width="80" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="640" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<text x="40" y="258" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">same gaps as: take 1 off the 7</text>
+<rect x="400" y="230" width="80" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="261.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="500" y="230" width="80" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="540" y="261.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<rect x="600" y="230" width="80" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="640" y="261.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="360" y="305" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">the total gap above the smallest drops by exactly 1 per operation</text>
+</svg>

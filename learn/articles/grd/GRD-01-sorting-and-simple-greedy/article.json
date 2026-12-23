@@ -1,0 +1,259 @@
+{
+  "id": "GRD-01",
+  "title": "Sorting and simple greedy",
+  "aliases": [
+    "greedy algorithm",
+    "greedy",
+    "sort then scan",
+    "sort first",
+    "exchange argument",
+    "swap argument",
+    "greedy proof",
+    "counterexample",
+    "greedy counterexample",
+    "shortest job first",
+    "earliest deadline first",
+    "weighted completion time",
+    "sort by ratio",
+    "tie-break",
+    "tie breaking",
+    "comparator key",
+    "two pointers matching",
+    "pair largest with smallest",
+    "merge intervals",
+    "merge overlapping ranges",
+    "fractional knapsack",
+    "fewest refuels",
+    "gas stations",
+    "coin change greedy"
+  ],
+  "summaryLine": "Greedy methods built on sorting: sort first so pairs become neighbours (duplicates, closest gap, merging ranges), take the best choice now and never undo it (coins, a cuttable bag, the farthest-reach walk), match smallest with smallest for one-sided limits, pair largest with smallest to balance sums, choose the sort key and break ties exactly (time, time per weight, deadline), prove a rule with a one-sentence neighbour swap, and find a counterexample fast with a slow trusted method on tiny inputs.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "greedy"
+  ],
+  "ladderBlocks": [
+    22
+  ],
+  "modules": [
+    "B03"
+  ],
+  "sectionOrder": [
+    "GRD-01.01",
+    "GRD-01.02",
+    "GRD-01.03",
+    "GRD-01.04",
+    "GRD-01.05",
+    "GRD-01.06",
+    "GRD-01.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.3 Sorting theory (35–38) and ch.6 \"Coin problem\", \"Scheduling\" (67–69)",
+      "pages": [
+        35,
+        38
+      ],
+      "role": "required",
+      "note": "Sorting theory, used for the sort-first idea"
+    },
+    {
+      "book": "CPH",
+      "section": "CPH continuation",
+      "pages": [
+        67,
+        69
+      ],
+      "role": "required",
+      "note": "Greedy algorithms: coin problem and scheduling, with counterexamples to tempting rules"
+    },
+    {
+      "book": "GCP",
+      "section": "4.1–4.2 (58–67)",
+      "pages": [
+        58,
+        67
+      ],
+      "role": "also",
+      "note": "Sorting and greedy problem solving in contests"
+    },
+    {
+      "book": "PAPS",
+      "section": "ch. Greedy Algorithms (153–157)",
+      "pages": [
+        153,
+        157
+      ],
+      "role": "also",
+      "note": "Greedy algorithms: optimal substructure and locally optimal choices"
+    },
+    {
+      "book": "CLRS",
+      "section": "2.1 Insertion sort (44–52)",
+      "pages": [
+        44,
+        52
+      ],
+      "role": "also",
+      "note": "Insertion sort and loop invariants, a model for exchange arguments"
+    },
+    {
+      "book": "CPH",
+      "section": "67–68",
+      "pages": [
+        67,
+        68
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "64–67",
+      "pages": [
+        64,
+        67
+      ],
+      "role": "also",
+      "note": "Greedy problem solving in contests"
+    },
+    {
+      "book": "CP4-1",
+      "section": "185–193",
+      "pages": [
+        185,
+        193
+      ],
+      "role": "also",
+      "note": "Greedy problems: coins, scheduling, matching and typical counterexamples"
+    },
+    {
+      "book": "ERK",
+      "section": "125, 177",
+      "pages": [
+        125,
+        125
+      ],
+      "role": "also",
+      "note": "Greedy reasoning examples"
+    },
+    {
+      "book": "ERK",
+      "section": "ERK continuation",
+      "pages": [
+        177,
+        177
+      ],
+      "role": "also",
+      "note": "Greedy reasoning examples"
+    },
+    {
+      "book": "KT",
+      "section": "141",
+      "pages": [
+        141,
+        141
+      ],
+      "role": "also",
+      "note": "Greedy algorithms and the exchange argument"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc121_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc131_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc117_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc136_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc116_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc103_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:arc064_a",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc120_c",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::stable_sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/stable_sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::multiset::lower_bound",
+      "url": "https://en.cppreference.com/w/cpp/container/multiset/lower_bound",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Activity selection problem",
+      "url": "https://en.wikipedia.org/wiki/Activity_selection_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Shortest job next",
+      "url": "https://en.wikipedia.org/wiki/Shortest_job_next",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Change-making problem",
+      "url": "https://en.wikipedia.org/wiki/Change-making_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Matroid",
+      "url": "https://en.wikipedia.org/wiki/Matroid",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "SRT-01",
+    "LNG-15",
+    "LNG-17",
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "CON-03"
+  ]
+}

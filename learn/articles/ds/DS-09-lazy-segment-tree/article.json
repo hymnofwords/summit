@@ -1,0 +1,103 @@
+{
+  "id": "DS-09",
+  "title": "Lazy segment tree",
+  "aliases": [
+    "lazy segment tree",
+    "lazy propagation",
+    "range update range query",
+    "range add",
+    "range assign",
+    "lazy_segtree"
+  ],
+  "summaryLine": "Update whole ranges and query whole ranges in O(log n) by leaving notes on covering nodes and pushing them down only when needed., a map of coloured blocks",
+  "status": "review",
+  "version": 2,
+  "updated": "2026-12-23",
+  "hard": false,
+  "prereqs": [
+    "DS-08"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    73
+  ],
+  "modules": [
+    "E05"
+  ],
+  "sectionOrder": [
+    "DS-09.01",
+    "DS-09.02",
+    "DS-09.03",
+    "DS-09.04",
+    "DS-09.05",
+    "DS-09.06",
+    "DS-09.07",
+    "DS-09.08"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.2.1 Lazy propagation",
+      "pages": [
+        278,
+        281
+      ],
+      "role": "required",
+      "note": "Range add with sum, push figures, polynomial updates"
+    },
+    {
+      "book": "CPH",
+      "section": "Lazy propagation",
+      "pages": [
+        268,
+        271
+      ],
+      "role": "also",
+      "note": "Same method, combining updates, polynomial updates"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:range_add_range_min",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:range_affine_range_sum",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abl_e",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc322_f",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc357_f",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:558/E",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc255_h",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "AtCoder Library: lazysegtree",
+      "url": "https://atcoder.github.io/ac-library/production/document_en/lazysegtree.html"
+    },
+    {
+      "title": "cp-algorithms: Segment Tree",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html"
+    }
+  ],
+  "related": []
+}

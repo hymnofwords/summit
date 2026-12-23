@@ -1,0 +1,83 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "face walks",
+      "targets": [
+        "faces.teach.cpp"
+      ],
+      "brute": "faces.brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "faces.edge.txt",
+      "tests": 3000
+    },
+    {
+      "name": "climbing out",
+      "targets": [
+        "exit.cpp"
+      ],
+      "brute": "exit.brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "faces.edge.txt",
+      "tests": 2000
+    },
+    {
+      "name": "region count",
+      "targets": [
+        "regions.cpp"
+      ],
+      "brute": "regions.brute.cpp",
+      "gen": "gen.any.cpp",
+      "edge": "faces.edge.txt",
+      "tests": 2000
+    },
+    {
+      "name": "paddocks",
+      "targets": [
+        "fences.cpp"
+      ],
+      "brute": "fences.brute.cpp",
+      "gen": "fences.gen.cpp",
+      "edge": "fences.edge.txt",
+      "tests": 3000
+    },
+    {
+      "name": "chords",
+      "targets": [
+        "chords.cpp"
+      ],
+      "brute": "chords.brute.cpp",
+      "gen": "chords.gen.cpp",
+      "edge": "chords.edge.txt",
+      "tests": 600
+    },
+    {
+      "name": "peeling and colouring",
+      "targets": [
+        "colour.cpp"
+      ],
+      "brute": "colour.brute.cpp",
+      "gen": "colour.gen.cpp",
+      "edge": "faces.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "grow.trace.cpp",
+      "input": "grow.in",
+      "out": "grow.trace.md"
+    },
+    {
+      "src": "faces.trace.cpp",
+      "input": "tiny.in",
+      "out": "faces.trace.md"
+    }
+  ],
+  "runs": [
+    {
+      "src": "snips.cpp",
+      "out": "snips.run.md"
+    }
+  ]
+}

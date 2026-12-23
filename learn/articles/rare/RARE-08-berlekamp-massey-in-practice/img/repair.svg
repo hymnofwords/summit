@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Repairing a failed rule">
+<title>Repairing a failed rule</title>
+<desc>The new rule is the current one minus a scaled and shifted old one.</desc>
+<rect x="40" y="40" width="230" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="155" y="63" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">current rule</text>
+<text x="155" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">misses by d</text>
+<rect x="370" y="40" width="230" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="63" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">old rule</text>
+<text x="485" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">missed by e</text>
+<rect x="370" y="140" width="230" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="163" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">shift and scale by d / e</text>
+<text x="485" y="182" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">now misses by d</text>
+<rect x="40" y="140" width="230" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="155" y="163" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">subtract</text>
+<text x="155" y="182" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">miss becomes d - d = 0</text>
+<line x1="485" y1="90" x2="485" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="479,134 485,140 491,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="155" y1="90" x2="155" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="149,134 155,140 161,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="370" y1="165" x2="270" y2="165" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="276,159 270,165 276,171" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="230" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">earlier terms stay correct because both rules were right about them</text>
+</svg>

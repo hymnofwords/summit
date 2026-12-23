@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-label="Heapsort moves the top crate to the back and lets the last crate sink">
+<title>Heapsort moves the top crate to the back and lets the last crate sink</title>
+<desc>Three snapshots of one array of seven numbers. First the array is a heap with the largest on the left. Then the largest is swapped with the last place and the heap shrinks by one. After repair the next largest is on the left, and the sorted part at the right has grown.</desc>
+<text x="350" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the heap shrinks from the right, the sorted part grows from the right</text>
+<text x="20" y="72" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">after the build</text>
+<rect x="260" y="50" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="287" y="72.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="320" y="50" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="347" y="72.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="380" y="50" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="407" y="72.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="440" y="50" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="467" y="72.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="500" y="50" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="527" y="72.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="560" y="50" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="587" y="72.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="620" y="50" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="647" y="72.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="20" y="152" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">swap the top with the last, repair</text>
+<rect x="260" y="130" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="287" y="152.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="320" y="130" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="347" y="152.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="380" y="130" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="407" y="152.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="440" y="130" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="467" y="152.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="500" y="130" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="527" y="152.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="560" y="130" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="587" y="152.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="620" y="130" width="54" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="647" y="152.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">10</text>
+<text x="20" y="232" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">again</text>
+<rect x="260" y="210" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="287" y="232.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="320" y="210" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="347" y="232.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="380" y="210" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="407" y="232.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="440" y="210" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="467" y="232.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="500" y="210" width="54" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="527" y="232.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="560" y="210" width="54" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="587" y="232.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8</text>
+<rect x="620" y="210" width="54" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="647" y="232.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">10</text>
+<text x="350" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">amber boxes are the sorted tail: they never move again</text>
+</svg>

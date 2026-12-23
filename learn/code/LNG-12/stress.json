@@ -1,0 +1,56 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "mines",
+      "targets": ["mines.teach.cpp", "mines.contest.cpp"],
+      "brute": "mines.brute.cpp",
+      "gen": "mines.gen.cpp",
+      "edge": "mines.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rotate",
+      "targets": ["rotate.teach.cpp", "rotate.contest.cpp"],
+      "brute": "rotate.brute.cpp",
+      "gen": "rotate.gen.cpp",
+      "edge": "rotate.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "robot",
+      "targets": ["robot.teach.cpp", "robot.contest.cpp"],
+      "brute": "robot.brute.cpp",
+      "gen": "robot.gen.cpp",
+      "edge": "robot.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "conway",
+      "targets": ["conway.teach.cpp", "conway.contest.cpp"],
+      "brute": "conway.brute.cpp",
+      "gen": "conway.gen.cpp",
+      "edge": "conway.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp",
+    "turn-demo.cpp"
+  ],
+  "buildOnly": [
+    "conway-bug.cpp"
+  ],
+  "diagnostics": [],
+  "runs": [
+    { "src": "mines.teach.cpp", "out": "mines.run.md", "input": "mines.in" },
+    { "src": "rotate.teach.cpp", "out": "rotate.run.md", "input": "rotate.in" },
+    { "src": "robot.teach.cpp", "out": "robot.run.md", "input": "robot.in" },
+    { "src": "turn-demo.cpp", "out": "turn-demo.run.md" },
+    { "src": "conway-bug.cpp", "out": "conway-bug.run.md", "input": "blinker.in" },
+    { "src": "conway.teach.cpp", "out": "conway-ok.run.md", "input": "blinker.in" }
+  ],
+  "traces": [
+    { "src": "robot.trace.cpp", "out": "robot.trace.md" }
+  ]
+}

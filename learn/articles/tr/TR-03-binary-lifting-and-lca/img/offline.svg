@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Finished subtrees fold into their parent">
+<title>Finished subtrees fold into their parent</title>
+<desc>Three snapshots of the depth-first search with disjoint sets: node 4 joins 2, then 2 joins 1, then 8 joins 7.</desc>
+<text x="90" y="52" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after 4 and 5</text>
+<rect x="190" y="25" width="190" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="285" y="52.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{2, 4, 5}</text>
+<text x="90" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after 2</text>
+<rect x="190" y="95" width="190" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="285" y="122.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{1, 2, 4, 5}</text>
+<text x="90" y="192" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after 8</text>
+<rect x="190" y="165" width="190" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="285" y="192.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{1, 2, 4, 5}</text>
+<rect x="400" y="165" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="495" y="192.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{7, 8}</text>
+<text x="320" y="238" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the name of a set is the lowest unfinished ancestor</text>
+</svg>

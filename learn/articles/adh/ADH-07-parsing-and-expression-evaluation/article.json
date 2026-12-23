@@ -1,0 +1,114 @@
+{
+  "id": "ADH-07",
+  "title": "Parsing and expression evaluation",
+  "aliases": [],
+  "summaryLine": "recursive descent, precedence climbing or shunting-yard, building expression trees, grammars, bracket structure",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "expression parsing"
+  ],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADH-07.01",
+    "ADH-07.02",
+    "ADH-07.03",
+    "ADH-07.04",
+    "ADH-07.05"
+  ],
+  "sources": [
+    {
+      "book": "MCS",
+      "section": "7.1–7.4 Recursive definitions, matched brackets, arithmetic expressions (225–239)",
+      "pages": [
+        225,
+        239
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "10.8 Parsing context-free grammars (351–352)",
+      "pages": [
+        351,
+        352
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LFC2",
+      "section": "\"Evaluation of an Expression\" (76–77)",
+      "pages": [
+        76,
+        77
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LFC2",
+      "section": "76",
+      "pages": [
+        76,
+        76
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "61",
+      "pages": [
+        61,
+        61
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "CodeChef:ZCO12001",
+      "order": 1
+    },
+    {
+      "id": "CodeChef:URCALC",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:dwango2017final_a",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc189_d",
+      "order": 4
+    },
+    {
+      "id": "CodeChef:ONP",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc223_f",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:5/C",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:jag2017summer_day1_e",
+      "order": 8
+    }
+  ],
+  "external": [],
+  "related": []
+}

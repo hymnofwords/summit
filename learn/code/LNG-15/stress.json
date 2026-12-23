@@ -1,0 +1,128 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "groups",
+      "targets": [
+        "groups.teach.cpp",
+        "groups.contest.cpp"
+      ],
+      "brute": "groups.brute.cpp",
+      "gen": "groups.gen.cpp",
+      "edge": "groups.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "nearest",
+      "targets": [
+        "nearest.teach.cpp",
+        "nearest.contest.cpp"
+      ],
+      "brute": "nearest.brute.cpp",
+      "gen": "nearest.gen.cpp",
+      "edge": "nearest.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "join",
+      "targets": [
+        "join.teach.cpp",
+        "join.contest.cpp"
+      ],
+      "brute": "join.brute.cpp",
+      "gen": "join.gen.cpp",
+      "edge": "join.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "classes",
+      "targets": [
+        "classes.teach.cpp",
+        "classes.contest.cpp"
+      ],
+      "brute": "classes.brute.cpp",
+      "gen": "classes.gen.cpp",
+      "edge": "classes.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "runs",
+      "targets": [
+        "runs.teach.cpp",
+        "runs.contest.cpp"
+      ],
+      "brute": "runs.brute.cpp",
+      "gen": "runs.gen.cpp",
+      "edge": "runs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "gap",
+      "targets": [
+        "gap.teach.cpp",
+        "gap.contest.cpp"
+      ],
+      "brute": "gap.brute.cpp",
+      "gen": "gap.gen.cpp",
+      "edge": "gap.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ranks",
+      "targets": [
+        "ranks.teach.cpp",
+        "ranks.contest.cpp"
+      ],
+      "brute": "ranks.brute.cpp",
+      "gen": "ranks.gen.cpp",
+      "edge": "ranks.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "diagnostics": [],
+  "runs": [
+    {
+      "src": "calls.cpp",
+      "out": "calls.run.md"
+    },
+    {
+      "src": "at-most.cpp",
+      "out": "at-most.run.md"
+    },
+    {
+      "src": "at-most.cpp",
+      "out": "at-most-debug.run.md",
+      "build": "checking"
+    },
+    {
+      "src": "tolerance.cpp",
+      "out": "tolerance.run.md"
+    },
+    {
+      "src": "ties.cpp",
+      "out": "ties.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "runs.trace.cpp",
+      "out": "runs.trace.md"
+    },
+    {
+      "src": "nearest.trace.cpp",
+      "out": "nearest.trace.md"
+    },
+    {
+      "src": "join.trace.cpp",
+      "out": "join.trace.md"
+    },
+    {
+      "src": "passes.trace.cpp",
+      "out": "passes.trace.md"
+    }
+  ]
+}

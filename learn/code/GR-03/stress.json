@@ -1,0 +1,206 @@
+{
+ "seed": 20270315,
+ "suites": [
+  {
+   "name": "dark",
+   "targets": [
+    "dark.teach.cpp",
+    "dark.contest.cpp"
+   ],
+   "brute": "dark.brute.cpp",
+   "gen": "dark.gen.cpp",
+   "edge": "dark.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "wells",
+   "targets": [
+    "wells.teach.cpp",
+    "wells.contest.cpp"
+   ],
+   "brute": "wells.brute.cpp",
+   "gen": "wells.gen.cpp",
+   "edge": "wells.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "signs",
+   "targets": [
+    "signs.teach.cpp",
+    "signs.contest.cpp"
+   ],
+   "brute": "signs.brute.cpp",
+   "gen": "signs.gen.cpp",
+   "edge": "signs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ferries",
+   "targets": [
+    "ferries.teach.cpp",
+    "ferries.contest.cpp"
+   ],
+   "brute": "ferries.brute.cpp",
+   "gen": "ferries.gen.cpp",
+   "edge": "ferries.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "jugs",
+   "targets": [
+    "jugs.teach.cpp",
+    "jugs.contest.cpp"
+   ],
+   "brute": "jugs.brute.cpp",
+   "gen": "jugs.gen.cpp",
+   "edge": "jugs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "breaks",
+   "targets": [
+    "breaks.teach.cpp",
+    "breaks.contest.cpp"
+   ],
+   "brute": "breaks.brute.cpp",
+   "gen": "breaks.gen.cpp",
+   "edge": "breaks.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "forest",
+   "targets": [
+    "forest.teach.cpp",
+    "forest.contest.cpp"
+   ],
+   "brute": "forest.brute.cpp",
+   "gen": "forest.gen.cpp",
+   "edge": "forest.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "deadlock",
+   "targets": [
+    "deadlock.teach.cpp",
+    "deadlock.contest.cpp"
+   ],
+   "brute": "deadlock.brute.cpp",
+   "gen": "deadlock.gen.cpp",
+   "edge": "deadlock.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "loopedge",
+   "targets": [
+    "loopedge.teach.cpp",
+    "loopedge.contest.cpp"
+   ],
+   "brute": "loopedge.brute.cpp",
+   "gen": "loopedge.gen.cpp",
+   "edge": "loopedge.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "unicyclic",
+   "targets": [
+    "unicyclic.teach.cpp",
+    "unicyclic.contest.cpp"
+   ],
+   "brute": "unicyclic.brute.cpp",
+   "gen": "unicyclic.gen.cpp",
+   "edge": "unicyclic.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "crossing",
+   "targets": [
+    "crossing.teach.cpp",
+    "crossing.contest.cpp"
+   ],
+   "brute": "crossing.brute.cpp",
+   "gen": "crossing.gen.cpp",
+   "edge": "crossing.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lock",
+   "targets": [
+    "lock.teach.cpp",
+    "lock.contest.cpp"
+   ],
+   "brute": "lock.brute.cpp",
+   "gen": "lock.gen.cpp",
+   "edge": "lock.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "girth",
+   "targets": [
+    "girth.main.cpp"
+   ],
+   "brute": "girth.brute.cpp",
+   "gen": "girth.gen.cpp",
+   "edge": "girth.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "lamps.trace.cpp",
+   "out": "lamps.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "deque.trace.cpp",
+   "out": "deque.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "jugs.trace.cpp",
+   "out": "jugs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "colours.trace.cpp",
+   "out": "colours.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "route.trace.cpp",
+   "out": "route.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "crossing.trace.cpp",
+   "out": "crossing.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "multi.run.cpp",
+   "out": "multi.run.md",
+   "build": "release"
+  },
+  {
+   "src": "weights.run.cpp",
+   "out": "weights.run.md",
+   "build": "release"
+  },
+  {
+   "src": "states.run.cpp",
+   "out": "states.run.md",
+   "build": "release"
+  },
+  {
+   "src": "cables.run.cpp",
+   "out": "cables.run.md",
+   "build": "release"
+  }
+ ]
+}

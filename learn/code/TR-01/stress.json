@@ -1,0 +1,205 @@
+{
+  "seed": 20270128,
+  "suites": [
+    {
+      "name": "props",
+      "targets": [
+        "props.teach.cpp",
+        "props.contest.cpp"
+      ],
+      "brute": "props.brute.cpp",
+      "gen": "props.gen.cpp",
+      "edge": "props.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "degseq",
+      "targets": [
+        "degseq.teach.cpp",
+        "degseq.contest.cpp"
+      ],
+      "brute": "degseq.brute.cpp",
+      "gen": "degseq.gen.cpp",
+      "edge": "degseq.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "leaves",
+      "targets": [
+        "leaves.teach.cpp",
+        "leaves.contest.cpp"
+      ],
+      "brute": "leaves.brute.cpp",
+      "gen": "leaves.gen.cpp",
+      "edge": "leaves.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "reroot",
+      "targets": [
+        "reroot.teach.cpp",
+        "reroot.contest.cpp"
+      ],
+      "brute": "reroot.brute.cpp",
+      "gen": "reroot.gen.cpp",
+      "edge": "reroot.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "parents",
+      "targets": [
+        "parents.teach.cpp",
+        "parents.contest.cpp"
+      ],
+      "brute": "parents.brute.cpp",
+      "gen": "parents.gen.cpp",
+      "edge": "parents.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "meet",
+      "targets": [
+        "meet.teach.cpp",
+        "meet.contest.cpp"
+      ],
+      "brute": "meet.brute.cpp",
+      "gen": "meet.gen.cpp",
+      "edge": "meet.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "depthsum",
+      "targets": [
+        "depthsum.teach.cpp",
+        "depthsum.contest.cpp"
+      ],
+      "brute": "depthsum.brute.cpp",
+      "gen": "depthsum.gen.cpp",
+      "edge": "depthsum.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "balcut",
+      "targets": [
+        "balcut.teach.cpp",
+        "balcut.contest.cpp"
+      ],
+      "brute": "balcut.brute.cpp",
+      "gen": "balcut.gen.cpp",
+      "edge": "balcut.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "blacks",
+      "targets": [
+        "blacks.teach.cpp",
+        "blacks.contest.cpp"
+      ],
+      "brute": "blacks.brute.cpp",
+      "gen": "blacks.gen.cpp",
+      "edge": "blacks.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "alldist",
+      "targets": [
+        "alldist.teach.cpp",
+        "alldist.contest.cpp"
+      ],
+      "brute": "alldist.brute.cpp",
+      "gen": "alldist.gen.cpp",
+      "edge": "alldist.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "orders",
+      "targets": [
+        "orders.teach.cpp",
+        "orders.contest.cpp"
+      ],
+      "brute": "orders.brute.cpp",
+      "gen": "orders.gen.cpp",
+      "edge": "orders.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rebuild",
+      "targets": [
+        "rebuild.teach.cpp",
+        "rebuild.contest.cpp"
+      ],
+      "brute": "rebuild.brute.cpp",
+      "gen": "rebuild.gen.cpp",
+      "edge": "rebuild.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "props.trace.cpp",
+      "out": "props.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "root.trace.cpp",
+      "out": "root.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "parent.trace.cpp",
+      "out": "parent.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "size.trace.cpp",
+      "out": "size.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "count.trace.cpp",
+      "out": "count.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "orders.trace.cpp",
+      "out": "orders.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "trees.run.cpp",
+      "build": "release",
+      "out": "trees.run.md"
+    },
+    {
+      "src": "heights.run.cpp",
+      "build": "release",
+      "out": "heights.run.md"
+    },
+    {
+      "src": "climb.run.cpp",
+      "build": "release",
+      "out": "climb.run.md"
+    },
+    {
+      "src": "totals.run.cpp",
+      "build": "release",
+      "out": "totals.run.md"
+    },
+    {
+      "src": "pairs.run.cpp",
+      "build": "release",
+      "out": "pairs.run.md"
+    },
+    {
+      "src": "catalan.run.cpp",
+      "build": "release",
+      "out": "catalan.run.md"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Seven hamlets joined by six roads">
+<title>Seven hamlets joined by six roads</title>
+<desc>Seven hamlets numbered one to seven. Six solid roads join them so that every hamlet can be reached: one-two, one-three, two-four, two-five, three-six, six-seven. A dashed seventh road from six to one would close a loop through one, three and six.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a village with exactly n - 1 roads that keeps everyone connected: a tree</text>
+<line x1="360" y1="90" x2="210" y2="170" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="360" y1="90" x2="510" y2="170" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="210" y1="170" x2="130" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="210" y1="170" x2="290" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="510" y1="170" x2="510" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="510" y1="260" x2="640" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="510" y1="260" x2="360" y2="90" stroke="var(--dg-bad)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<rect x="340" y="70" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="190" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="490" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="110" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="270" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="490" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="620" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="640" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="40" y="80" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-bad)">dashed road 6-1: a seventh road</text>
+<text x="40" y="98" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-bad)">closes the loop 1-3-6-1</text>
+<text x="360" y="312" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">cut any solid road and the village falls into two groups; add any extra road and exactly one loop appears</text>
+</svg>

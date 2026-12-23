@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" role="img" aria-label="One read past the end, in the two builds">
+<title>One read past the end, in the two builds</title>
+<desc>A vector holds 70, 85 and 90 at indexes 0 to 2. Index 3 is outside. The release build uses whatever is there, the checking build stops.</desc>
+<rect x="60" y="44" width="84" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="102" y="75.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">70</text>
+<text x="102" y="34" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="152" y="44" width="84" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="194" y="75.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">85</text>
+<text x="194" y="34" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="244" y="44" width="84" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="286" y="75.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">90</text>
+<text x="286" y="34" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="336" y="44" width="84" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="378" y="75.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">?</text>
+<text x="378" y="34" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3</text>
+<text x="436" y="64" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">not part of the vector</text>
+<text x="436" y="84" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">i &lt;= 3 goes here too</text>
+<line x1="378" y1="96" x2="378" y2="124" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="372,118 378,124 384,118" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="132" width="520" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="76" y="160" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">Release build</text>
+<text x="224" y="160" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-bad)">adds what is there. Total: 245, by luck</text>
+<rect x="60" y="190" width="520" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="76" y="218" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">Checking build</text>
+<text x="224" y="218" font-size="14.5" font-weight="600" text-anchor="start" fill="var(--dg-ok)">stops: index 3, only 3 elements</text>
+</svg>

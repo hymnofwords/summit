@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Expected rolls, filled from the goal">
+<title>Expected rolls, filled from the goal</title>
+<desc>Totals 0 to 5 in a row and the goal at 6. Each value is one plus the average of the next three values: 2.0041 rounded at total 3 and so on.</desc>
+<rect x="20" y="70" width="76" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="58" y="96" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3.325</text>
+<text x="58" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">total 0</text>
+<rect x="108" y="70" width="76" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="146" y="96" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2.827</text>
+<text x="146" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">total 1</text>
+<rect x="196" y="70" width="76" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="234" y="96" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2.370</text>
+<text x="234" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">total 2</text>
+<rect x="284" y="70" width="76" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="322" y="96" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1.778</text>
+<text x="322" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">total 3</text>
+<rect x="372" y="70" width="76" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="96" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1.333</text>
+<text x="410" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">total 4</text>
+<rect x="460" y="70" width="76" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="498" y="96" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1.000</text>
+<text x="498" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">total 5</text>
+<rect x="548" y="70" width="76" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="586" y="96" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="586" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6 or more</text>
+<line x1="560" y1="160" x2="80" y2="160" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="86,154 80,160 86,166" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="188" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">order of filling</text>
+<text x="320" y="250" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">E[s] = 1 + (E[s+1] + E[s+2] + E[s+3]) / 3</text>
+</svg>

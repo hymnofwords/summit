@@ -1,0 +1,205 @@
+{
+  "seed": 20261220,
+  "suites": [
+    {
+      "name": "diffpos",
+      "targets": [
+        "diffpos.teach.cpp",
+        "diffpos.contest.cpp"
+      ],
+      "brute": "diffpos.brute.cpp",
+      "gen": "diffpos.gen.cpp",
+      "edge": "diffpos.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "verifysort",
+      "targets": [
+        "verifysort.teach.cpp",
+        "verifysort.contest.cpp"
+      ],
+      "brute": "verifysort.brute.cpp",
+      "gen": "verifysort.gen.cpp",
+      "edge": "verifysort.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "brokenstep",
+      "targets": [
+        "brokenstep.teach.cpp",
+        "brokenstep.contest.cpp"
+      ],
+      "brute": "brokenstep.brute.cpp",
+      "gen": "brokenstep.gen.cpp",
+      "edge": "brokenstep.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "validate",
+      "targets": [
+        "validate.teach.cpp",
+        "validate.contest.cpp"
+      ],
+      "brute": "validate.brute.cpp",
+      "gen": "validate.gen.cpp",
+      "edge": "validate.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "diagnostics": [
+    {
+      "src": "warn-tour.cpp",
+      "flags": [
+        "-O2"
+      ],
+      "expect": "ok",
+      "out": "warn-tour.plain.diag.md"
+    },
+    {
+      "src": "warn-tour.cpp",
+      "flags": [
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wshadow",
+        "-Wconversion"
+      ],
+      "expect": "ok",
+      "out": "warn-tour.wall.diag.md"
+    },
+    {
+      "src": "warn-tour.cpp",
+      "flags": [
+        "-O0",
+        "-Wall",
+        "-Wextra",
+        "-Wshadow",
+        "-Wconversion"
+      ],
+      "expect": "ok",
+      "out": "warn-tour.o0.diag.md"
+    },
+    {
+      "src": "sanity.cpp",
+      "flags": [
+        "-fsanitize=address"
+      ],
+      "expect": "fail",
+      "out": "asan.diag.md"
+    },
+    {
+      "src": "sanity.cpp",
+      "flags": [
+        "-fsanitize=undefined"
+      ],
+      "expect": "fail",
+      "out": "ubsan.diag.md"
+    }
+  ],
+  "runs": [
+    {
+      "src": "wa-overflow.cpp",
+      "build": "release",
+      "input": "wa-overflow.in",
+      "out": "wa-overflow.run.md"
+    },
+    {
+      "src": "crash-range.cpp",
+      "build": "checking",
+      "input": "crash-range.in",
+      "out": "crash-range.checking.run.md"
+    },
+    {
+      "src": "crash-range.cpp",
+      "build": "release",
+      "input": "crash-range.in",
+      "out": "crash-range.release.run.md"
+    },
+    {
+      "src": "crash-div.cpp",
+      "build": "release",
+      "input": "crash-div.in",
+      "out": "crash-div.run.md"
+    },
+    {
+      "src": "warn-tour.cpp",
+      "build": "release",
+      "out": "warn-tour.run.md"
+    },
+    {
+      "src": "dbg-search.cpp",
+      "build": "release",
+      "input": "dbg-search.in",
+      "out": "dbg-search.run.md"
+    },
+    {
+      "src": "assert-demo.cpp",
+      "build": "release",
+      "input": "assert-demo.in",
+      "out": "assert-demo.on.run.md"
+    },
+    {
+      "src": "assert-demo.cpp",
+      "flags": [
+        "-O2",
+        "-DNDEBUG"
+      ],
+      "input": "assert-demo.in",
+      "out": "assert-demo.ndebug.run.md"
+    },
+    {
+      "src": "unit-demo.cpp",
+      "build": "release",
+      "out": "unit-demo.run.md"
+    },
+    {
+      "src": "snippets.cpp",
+      "flags": [
+        "-O2",
+        "-DLOCAL"
+      ],
+      "out": "snippets.local.run.md"
+    },
+    {
+      "src": "reset-bug.cpp",
+      "build": "release",
+      "input": "reset-bug.one.in",
+      "out": "reset-bug.one.run.md"
+    },
+    {
+      "src": "reset-bug.cpp",
+      "build": "release",
+      "input": "reset-bug.two.in",
+      "out": "reset-bug.two.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "sanity-table.trace.cpp",
+      "out": "sanity-table.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "edge-cases.trace.cpp",
+      "out": "edge-cases.trace.md"
+    },
+    {
+      "src": "shrink.trace.cpp",
+      "out": "shrink.trace.md"
+    },
+    {
+      "src": "gdb-session.trace.cpp",
+      "out": "gdb-session.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "harness.trace.cpp",
+      "out": "harness.trace.md",
+      "build": "release"
+    }
+  ]
+}

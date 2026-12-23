@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summit 2.0 · Competitive Programming Coach</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="contest-lock-banner" class="contest-banner hidden" role="alert">
+    <span><strong>FAIR MODE ACTIVE</strong> — Timed round in progress (<span id="banner-clock">--:--</span> remaining). Lessons, hints, notes, and exports are locked.</span>
+    <button type="button" id="banner-open-contest" class="btn btn-sm btn-warning">Return to Contest Room</button>
+  </div>
+
+  <div id="resume-banner" class="resume-banner hidden" role="status">
+    <span id="resume-banner-text"></span>
+    <button type="button" id="resume-banner-btn" class="btn btn-sm btn-accent">Resume</button>
+  </div>
+
+  <div class="mobile-topbar">
+    <div class="row">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <strong style="color:var(--champagne)">Summit 2.0</strong>
+    </div>
+    <button type="button" id="btn-toggle-nav" class="btn btn-sm" aria-expanded="false" aria-controls="sidebar-panel">☰ Menu</button>
+  </div>
+
+  <div class="shell">
+    <aside id="sidebar-panel" class="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <div class="brand-title">Summit 2.0</div>
+          <div class="brand-sub">0 → 2600+ Offline Coach</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="primary-nav">
+        <button type="button" class="nav-btn" data-view="ladder"><span class="nav-ico" aria-hidden="true">◈</span><span>0 → 2600 Ladder</span></button>
+        <button type="button" class="nav-btn" data-view="today"><span class="nav-ico" aria-hidden="true">◎</span><span>Today</span><span id="nav-day-badge" class="badge hidden">D1</span></button>
+        <button type="button" class="nav-btn" id="nav-setup-btn" data-view="setup"><span class="nav-ico" aria-hidden="true">▸</span><span>Setup &amp; Level</span></button>
+        <button type="button" class="nav-btn" data-view="path"><span class="nav-ico" aria-hidden="true">❖</span><span>Path &amp; Lessons</span></button>
+        <button type="button" class="nav-btn" data-view="learn"><span class="nav-ico" aria-hidden="true">◫</span><span>Learn</span></button>
+        <button type="button" class="nav-btn" data-view="library"><span class="nav-ico" aria-hidden="true">▤</span><span>Problem Library</span></button>
+        <button type="button" class="nav-btn" data-view="practice"><span class="nav-ico" aria-hidden="true">✎</span><span>Practice &amp; Notebook</span></button>
+        <button type="button" class="nav-btn" data-view="contests"><span class="nav-ico" aria-hidden="true">◷</span><span>Contest Room</span></button>
+        <button type="button" class="nav-btn" data-view="progress"><span class="nav-ico" aria-hidden="true">◔</span><span>Review &amp; Progress</span><span id="nav-review-badge" class="badge hidden">0</span></button>
+        <button type="button" class="nav-btn" data-view="account"><span class="nav-ico" aria-hidden="true">◉</span><span>Account</span></button>
+        <button type="button" class="nav-btn" data-view="settings"><span class="nav-ico" aria-hidden="true">⚙</span><span>Settings &amp; Backup</span></button>
+      </nav>
+
+      <div class="sidebar-quick" id="sidebar-quick-panel">
+        <div class="sidebar-quick-title">Ready Lessons</div>
+        <button type="button" class="quick-link" data-lesson="A01">A01 · Setup &amp; First Sum</button>
+        <button type="button" class="quick-link" data-lesson="A02">A02 · Control Flow</button>
+        <button type="button" class="quick-link" data-lesson="A03">A03 · Sequences &amp; Types</button>
+        <button type="button" class="quick-link" data-lesson="A04">A04 · Complexity Lab</button>
+        <button type="button" class="quick-link quick-pilot" data-lesson="B08">B08 · Binary Search Pilot ★</button>
+      </div>
+
+      <button type="button" class="sidebar-foot sidebar-account-trigger" id="sidebar-profile-meta" title="Open Account">
+        Loading local account…
+      </button>
+    </aside>
+
+    <main id="main-content" class="main" tabindex="-1">
+      <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+      <div id="view-root" class="view-root">
+        <div class="card"><p>Loading Summit 2.0…</p></div>
+      </div>
+    </main>
+  </div>
+
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+  <div id="learn-book-drawer-root" class="drawer-backdrop hidden"></div>
+  <div id="practice-stuck-drawer-root" class="drawer-backdrop hidden"></div>
+
+  <script type="module" src="/fx.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

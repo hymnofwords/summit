@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 286" role="img" aria-label="Six lines of output, two trips or six">
+<title>Six lines of output, two trips or six</title>
+<desc>With a plain line end, three lines fill one crate of sixteen characters, and two trips are enough. With endl every line is its own trip.</desc>
+<text x="20" y="28" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">&#x27;\n&#x27; : go when the crate is full</text>
+<rect x="20" y="42" width="290" height="64" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="29" y="54" width="86" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="72" y="79.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">bread⏎</text>
+<rect x="121" y="54" width="86" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="164" y="79.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">milk⏎</text>
+<rect x="213" y="54" width="86" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="256" y="79.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">eggs⏎</text>
+<text x="165" y="128" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 1 · 16 characters</text>
+<rect x="330" y="42" width="290" height="64" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="339" y="54" width="86" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="382" y="79.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">apples⏎</text>
+<rect x="431" y="54" width="86" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="474" y="79.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">rice⏎</text>
+<rect x="523" y="54" width="86" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="566" y="79.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">tea⏎</text>
+<text x="475" y="128" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 2 · 16 characters</text>
+<text x="20" y="176" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-bad)">endl : go after every line</text>
+<rect x="20" y="190" width="94" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="67" y="218.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">bread⏎</text>
+<text x="67" y="258" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 1</text>
+<rect x="121" y="190" width="94" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="168" y="218.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">milk⏎</text>
+<text x="168" y="258" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 2</text>
+<rect x="222" y="190" width="94" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="269" y="218.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">eggs⏎</text>
+<text x="269" y="258" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 3</text>
+<rect x="323" y="190" width="94" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="218.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">apples⏎</text>
+<text x="370" y="258" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 4</text>
+<rect x="424" y="190" width="94" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="471" y="218.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">rice⏎</text>
+<text x="471" y="258" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 5</text>
+<rect x="525" y="190" width="94" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="572" y="218.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">tea⏎</text>
+<text x="572" y="258" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trip 6</text>
+</svg>

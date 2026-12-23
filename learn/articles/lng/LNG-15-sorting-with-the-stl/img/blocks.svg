@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="After sorting, equal values form blocks">
+<title>After sorting, equal values form blocks</title>
+<desc>The sorted list 1,1,2,3,3,3 splits into blocks [1,1], [2], [3,3,3] with lengths 2, 1 and 3.</desc>
+<rect x="70" y="90" width="74" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="107" y="117.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="152" y="90" width="74" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="189" y="117.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="234" y="90" width="74" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="271" y="117.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="316" y="90" width="74" height="44" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="353" y="117.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<rect x="398" y="90" width="74" height="44" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="435" y="117.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<rect x="480" y="90" width="74" height="44" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="517" y="117.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<line x1="70" y1="150" x2="226" y2="150" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="70" y1="144" x2="70" y2="156" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="226" y1="144" x2="226" y2="156" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="148" y="176" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">length 2</text>
+<text x="148" y="74" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">i = 0, j = 2</text>
+<line x1="234" y1="150" x2="308" y2="150" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="234" y1="144" x2="234" y2="156" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="308" y1="144" x2="308" y2="156" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="271" y="176" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">length 1</text>
+<text x="271" y="74" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">i = 2, j = 3</text>
+<line x1="316" y1="150" x2="554" y2="150" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="316" y1="144" x2="316" y2="156" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="554" y1="144" x2="554" y2="156" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="435" y="176" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">length 3</text>
+<text x="435" y="74" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">i = 3, j = 6</text>
+<text x="320" y="214" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">One walk from left to right finds every block: j runs on while the value stays the same.</text>
+</svg>

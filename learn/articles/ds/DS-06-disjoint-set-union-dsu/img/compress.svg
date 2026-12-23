@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Path compression flattens a chain">
+<title>Path compression flattens a chain</title>
+<desc>On the left, five cities in a chain: one points to two, two to three, three to four, four to five, and five is the root. On the right, after one find from city one, every city points straight at city five.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">find(1) walks to the root once, then points every city on the way at the root</text>
+<text x="170" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">before</text>
+<text x="540" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">after find(1)</text>
+<rect x="40" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<line x1="80" y1="240" x2="106" y2="240" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="100,234 106,240 100,246" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="106" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="126" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<line x1="146" y1="240" x2="172" y2="240" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="166,234 172,240 166,246" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="172" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="192" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<line x1="212" y1="240" x2="238" y2="240" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="232,234 238,240 232,246" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="238" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="258" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<line x1="278" y1="240" x2="304" y2="240" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="298,234 304,240 298,246" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="304" y="220" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="324" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<text x="192" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4 links to climb from city 1</text>
+<rect x="380" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="450" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="520" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="590" y="220" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="245.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="485" y="90" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="505" y="115.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<line x1="412.567" y1="224.441" x2="492.433" y2="125.559" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="486.433,131.559 492.433,125.559 498.433,131.559" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="475.199" y1="220.688" x2="499.801" y2="129.312" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="493.801,135.312 499.801,129.312 505.801,135.312" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="534.801" y1="220.688" x2="510.199" y2="129.312" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="504.199,135.312 510.199,129.312 516.199,135.312" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="597.433" y1="224.441" x2="517.567" y2="125.559" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="511.567,131.559 517.567,125.559 523.567,131.559" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="540" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1 link from any city</text>
+</svg>

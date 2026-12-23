@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-label="A rope of fixed length stepping along the pegs">
+<title>A rope of fixed length stepping along the pegs</title>
+<desc>Six pegs stand on a river bank at positions 1, 2, 4, 8, 9 and 12. A rope of length four is used as a step: tents go at 1, 8 and 12, because every step is at least four long. With a rope of length five only two tents fit.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">tents go on pegs; two neighbouring tents must be at least one rope length apart</text>
+<line x1="50" y1="150" x2="674" y2="150" stroke="var(--dg-muted)" stroke-width="3"/>
+<rect x="84" y="136" width="28" height="28" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="98" y="155.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="132" y="136" width="28" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="146" y="155.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="228" y="136" width="28" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="242" y="155.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="420" y="136" width="28" height="28" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="434" y="155.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8</text>
+<rect x="468" y="136" width="28" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="482" y="155.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="612" y="136" width="28" height="28" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="626" y="155.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">12</text>
+<line x1="98" y1="110" x2="434" y2="110" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="98" y1="102" x2="98" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="434" y1="102" x2="434" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="266" y="98" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">rope 4 fits: gap 7</text>
+<line x1="434" y1="110" x2="626" y2="110" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="434" y1="102" x2="434" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="626" y1="102" x2="626" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="530" y="98" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">rope 4 fits: gap 4</text>
+<text x="350" y="206" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">rope 4: tents at 1, 8, 12  -&gt; 3 tents, enough</text>
+<text x="350" y="232" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">rope 5: tents at 1, 8  -&gt; only 2 tents, not enough</text>
+<text x="350" y="268" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a longer rope can only make it harder, so &quot;k tents fit&quot; is yes for short ropes and no for long ones</text>
+</svg>

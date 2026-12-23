@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Walk the small streets to check the map">
+<title>Walk the small streets to check the map</title>
+<desc>A large city map drawn as a big square with a small square marked in one corner. The slow walk covers only the small square, and its results are compared with the fast map for the same streets.</desc>
+<rect x="30" y="30" width="330" height="230" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="143" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the big city</text>
+<text x="195" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">fast method only: too big to walk</text>
+<rect x="40" y="40" width="90" height="70" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="85" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">small</text>
+<line x1="135" y1="75" x2="400" y2="75" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="394,69 400,75 394,81" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="40" width="210" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="505" y="73" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">slow walk</text>
+<text x="505" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">every street, by hand</text>
+<rect x="400" y="150" width="210" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="505" y="183" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fast map</text>
+<text x="505" y="202" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">same small streets</text>
+<line x1="505" y1="110" x2="505" y2="148" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="499,142 505,148 511,142" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="505" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">same answers?</text>
+<text x="505" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">if not: the first street is the clue</text>
+<text x="320" y="290" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slow and certain on small inputs, fast and trusted on big ones</text>
+</svg>

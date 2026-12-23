@@ -1,0 +1,171 @@
+{
+ "seed": 20271515,
+ "suites": [
+  {
+   "name": "aliens",
+   "targets": [
+    "aliens.teach.cpp",
+    "aliens.contest.cpp"
+   ],
+   "brute": "aliens.brute.cpp",
+   "gen": "aliens.gen.cpp",
+   "edge": "aliens.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "slope",
+   "targets": [
+    "slope.teach.cpp",
+    "slope.contest.cpp"
+   ],
+   "brute": "slope.brute.cpp",
+   "gen": "slope.gen.cpp",
+   "edge": "slope.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "profile",
+   "targets": [
+    "profile.teach.cpp",
+    "profile.contest.cpp"
+   ],
+   "brute": "profile.brute.cpp",
+   "gen": "profile.gen.cpp",
+   "edge": "profile.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "components",
+   "targets": [
+    "components.teach.cpp",
+    "components.contest.cpp"
+   ],
+   "brute": "components.brute.cpp",
+   "gen": "components.gen.cpp",
+   "edge": "components.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "insertion",
+   "targets": [
+    "insertion.teach.cpp",
+    "insertion.contest.cpp"
+   ],
+   "brute": "insertion.brute.cpp",
+   "gen": "insertion.gen.cpp",
+   "edge": "insertion.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "sos",
+   "targets": [
+    "sos.teach.cpp",
+    "sos.contest.cpp"
+   ],
+   "brute": "sos.brute.cpp",
+   "gen": "sos.gen.cpp",
+   "edge": "sos.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bitset",
+   "targets": [
+    "bitset.teach.cpp",
+    "bitset.contest.cpp"
+   ],
+   "brute": "bitset.brute.cpp",
+   "gen": "bitset.gen.cpp",
+   "edge": "bitset.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "gauss",
+   "targets": [
+    "gauss.teach.cpp",
+    "gauss.contest.cpp"
+   ],
+   "brute": "gauss.brute.cpp",
+   "gen": "gauss.gen.cpp",
+   "edge": "gauss.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "matrix",
+   "targets": [
+    "matrix.teach.cpp",
+    "matrix.contest.cpp"
+   ],
+   "brute": "matrix.brute.cpp",
+   "gen": "matrix.gen.cpp",
+   "edge": "matrix.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "groups",
+   "targets": [
+    "groups.main.cpp"
+   ],
+   "brute": "groups.brute.cpp",
+   "gen": "groups.gen.cpp",
+   "edge": "groups.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "aliens.trace.cpp",
+   "out": "aliens.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "slope.trace.cpp",
+   "out": "slope.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "profile.trace.cpp",
+   "out": "profile.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "components.trace.cpp",
+   "out": "components.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "insertion.trace.cpp",
+   "out": "insertion.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sos.trace.cpp",
+   "out": "sos.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bitset.trace.cpp",
+   "out": "bitset.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "gauss.trace.cpp",
+   "out": "gauss.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "matrix.trace.cpp",
+   "out": "matrix.trace.md",
+   "build": "release"
+  }
+ ]
+}

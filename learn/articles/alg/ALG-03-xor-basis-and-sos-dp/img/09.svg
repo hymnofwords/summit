@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="The map from subsets to values">
+<title>The map from subsets to values</title>
+<desc>Five yes or no choices map onto a three dimensional set of values. Two dimensions are lost, so four subsets share each value.</desc>
+<rect x="40" y="60" width="180" height="100" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="108" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">choices</text>
+<text x="130" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5 yes/no: 32</text>
+<rect x="420" y="60" width="180" height="100" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="108" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">values</text>
+<text x="510" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">dimension 3: 8</text>
+<line x1="220" y1="110" x2="420" y2="110" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="414,104 420,110 414,116" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="98" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">XOR the chosen</text>
+<text x="320" y="190" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5 = 3 (kept in the image) + 2 (lost in the kernel)</text>
+<text x="320" y="215" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the kernel: the subsets that XOR to 0</text>
+</svg>

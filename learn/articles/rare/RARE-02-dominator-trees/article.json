@@ -1,0 +1,40 @@
+{
+  "id": "RARE-02",
+  "title": "Dominator trees",
+  "aliases": [
+    "dominators",
+    "immediate dominator",
+    "Lengauer-Tarjan",
+    "post-dominators"
+  ],
+  "summaryLine": "Which places must every route from one start pass? Immediate dominators, the DAG method and Lengauer–Tarjan.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-02.01"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:dominatortree",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:757/F",
+      "order": 2
+    }
+  ],
+  "external": [],
+  "related": []
+}

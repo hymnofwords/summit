@@ -1,0 +1,162 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "ranges",
+      "targets": [
+        "ranges.teach.cpp",
+        "ranges.contest.cpp"
+      ],
+      "brute": "ranges.brute.cpp",
+      "gen": "ranges.gen.cpp",
+      "edge": "ranges.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rotate",
+      "targets": [
+        "rotate.teach.cpp",
+        "rotate.contest.cpp"
+      ],
+      "brute": "rotate.brute.cpp",
+      "gen": "rotate.gen.cpp",
+      "edge": "rotate.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "distinct",
+      "targets": [
+        "distinct.teach.cpp",
+        "distinct.contest.cpp"
+      ],
+      "brute": "distinct.brute.cpp",
+      "gen": "distinct.gen.cpp",
+      "edge": "distinct.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "memfit",
+      "targets": [
+        "memfit.teach.cpp",
+        "memfit.contest.cpp"
+      ],
+      "brute": "memfit.brute.cpp",
+      "gen": "memfit.gen.cpp",
+      "edge": "memfit.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "paths",
+      "targets": [
+        "paths.teach.cpp",
+        "paths.contest.cpp"
+      ],
+      "brute": "paths.brute.cpp",
+      "gen": "paths.gen.cpp",
+      "edge": "paths.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sparse",
+      "targets": [
+        "sparse.teach.cpp",
+        "sparse.contest.cpp"
+      ],
+      "brute": "sparse.brute.cpp",
+      "gen": "sparse.gen.cpp",
+      "edge": "sparse.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "train",
+      "targets": [
+        "train.teach.cpp",
+        "train.contest.cpp"
+      ],
+      "brute": "train.brute.cpp",
+      "gen": "train.gen.cpp",
+      "edge": "train.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [
+    "stack-crash.cpp"
+  ],
+  "diagnostics": [
+    {
+      "src": "dangling-pointer.cpp",
+      "flags": [
+        "-O2",
+        "-Wall",
+        "-Wextra"
+      ],
+      "expect": "ok",
+      "out": "dangling-pointer.diag.md"
+    }
+  ],
+  "runs": [
+    {
+      "src": "stack-fixed.cpp",
+      "out": "stack-fixed.run.md",
+      "input": "stack.in"
+    },
+    {
+      "src": "moved.cpp",
+      "out": "moved.run.md",
+      "build": "release"
+    },
+    {
+      "src": "sizes.cpp",
+      "out": "sizes.run.md",
+      "build": "release"
+    },
+    {
+      "src": "owners.cpp",
+      "out": "owners.run.md",
+      "build": "release"
+    },
+    {
+      "src": "zeros.cpp",
+      "out": "zeros.run.md",
+      "build": "release"
+    },
+    {
+      "src": "value-or-ref.cpp",
+      "out": "value-or-ref.run.md",
+      "build": "release"
+    }
+  ],
+  "traces": [
+    {
+      "src": "offsets.trace.cpp",
+      "out": "offsets.trace.md"
+    },
+    {
+      "src": "walk.trace.cpp",
+      "out": "walk.trace.md"
+    },
+    {
+      "src": "frames.trace.cpp",
+      "out": "frames.trace.md"
+    },
+    {
+      "src": "budget.trace.cpp",
+      "out": "budget.trace.md"
+    },
+    {
+      "src": "rolling.trace.cpp",
+      "out": "rolling.trace.md"
+    },
+    {
+      "src": "count.trace.cpp",
+      "out": "count.trace.md"
+    },
+    {
+      "src": "link.trace.cpp",
+      "out": "link.trace.md"
+    }
+  ]
+}

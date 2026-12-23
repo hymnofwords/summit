@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20272210
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: forest.brute.cpp=sha256:a349b65f711ba5ac648505f22314eaa7dac26928e39b6ea36df42b9deb38b860 forest.contest.cpp=sha256:7997905ed74888a30cebfe02f4cce9e4a576b41a200dee658e918ec5a5d56d9e forest.edge.txt=sha256:1a5acd826f0b46d76a402599e6eed21141bb284a5cde3efb6cfc13e3af3b5fd3 forest.gen.cpp=sha256:78b87538d83112570ae9627ffcabf856add3130cb89a9f97862a737a3d5e1562 forest.teach.cpp=sha256:e3591f1f1beb68b3ff5c56fbddd3933edca22cb2358be4794f316dc2ba817bb6 forest.trace.cpp=sha256:9590af1a0bbdcfe109c0ffd101888d76947ae3e34e8874026dea78ae07564fa1 node.brute.cpp=sha256:e4debcc885b576cbd770de13bc4177f6b8f92534e92d10e41505cb575464fe34 node.contest.cpp=sha256:f438c42ed8047aaebb53f05dc05d19be041eda57055ddb921bdec6d0422ea710 node.edge.txt=sha256:75f7eb53a0af0aae22a85cf8351cfb8e311ef88b09ce4a2f9f7a3bbb6eeea53c node.gen.cpp=sha256:475ac94f80e9f5bfccde9942b1bf8acfd9d7f5d640bcc37de7bee8f611160f8c node.teach.cpp=sha256:07a03e78ed591937581253834792bfae19c7d85d1817ede34d429fb026b64842 node.trace.cpp=sha256:24ba01bd591e8aa6ec08dce3c280d713cb5c69d084c62dc9025df500d1fd5682 steiner.brute.cpp=sha256:d9f8888ebfe35c429b93a2eeb0d6883a22df0f9adb711194800af21933a7279e steiner.contest.cpp=sha256:0e1bdcee55eeec696b481b531894bf3cd031a23af0c32a1472df20664fde4ba0 steiner.edge.txt=sha256:08585f74cb4a2ac9d67392be0cd8c70ee4e99fc8c16b887adc80de6fb997ff60 steiner.gen.cpp=sha256:5734c3c55ef6015d629241815259c6904b71b8a70d69f1203d1bb7e8013ed1f7 steiner.teach.cpp=sha256:aeb6e0c18abdbde9c11ead260746fa8c69ff86b8a984bf294ff7610d8381732a steiner.trace.cpp=sha256:eb97664c80fadddd0c3da1f4690115c084811a98dd91c1d7a911a91e1399cca7
+testedAt: 2026-12-22T18:14:35Z
+# suite steiner: 1000 random + 5 edge, targets steiner.teach.cpp, steiner.contest.cpp vs steiner.brute.cpp
+# suite node: 1000 random + 5 edge, targets node.teach.cpp, node.contest.cpp vs node.brute.cpp
+# suite forest: 1000 random + 5 edge, targets forest.teach.cpp, forest.contest.cpp vs forest.brute.cpp
+# trace steiner.trace.md regenerated from steiner.trace.cpp
+# trace node.trace.md regenerated from node.trace.cpp
+# trace forest.trace.md regenerated from forest.trace.cpp

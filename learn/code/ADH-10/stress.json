@@ -1,0 +1,160 @@
+{
+ "seed": 20271818,
+ "suites": [
+  {
+   "name": "invariant",
+   "targets": [
+    "invariant.teach.cpp",
+    "invariant.contest.cpp"
+   ],
+   "brute": "invariant.brute.cpp",
+   "gen": "invariant.gen.cpp",
+   "edge": "invariant.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tromino",
+   "targets": [
+    "tromino.teach.cpp",
+    "tromino.contest.cpp"
+   ],
+   "brute": "tromino.brute.cpp",
+   "gen": "tromino.gen.cpp",
+   "edge": "tromino.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "tree.teach.cpp",
+    "tree.contest.cpp"
+   ],
+   "brute": "tree.brute.cpp",
+   "gen": "tree.gen.cpp",
+   "edge": "tree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "xorset",
+   "targets": [
+    "xorset.teach.cpp",
+    "xorset.contest.cpp"
+   ],
+   "brute": "xorset.brute.cpp",
+   "gen": "xorset.gen.cpp",
+   "edge": "xorset.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "domino",
+   "targets": [
+    "domino.teach.cpp",
+    "domino.contest.cpp"
+   ],
+   "brute": "domino.brute.cpp",
+   "gen": "domino.gen.cpp",
+   "edge": "domino.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "energy",
+   "targets": [
+    "energy.teach.cpp",
+    "energy.contest.cpp"
+   ],
+   "brute": "energy.brute.cpp",
+   "gen": "energy.gen.cpp",
+   "edge": "energy.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "grid",
+   "targets": [
+    "grid.teach.cpp",
+    "grid.contest.cpp"
+   ],
+   "brute": "grid.brute.cpp",
+   "gen": "grid.gen.cpp",
+   "edge": "grid.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "swaps",
+   "targets": [
+    "swaps.teach.cpp",
+    "swaps.contest.cpp"
+   ],
+   "brute": "swaps.brute.cpp",
+   "gen": "swaps.gen.cpp",
+   "edge": "swaps.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "chains",
+   "targets": [
+    "chains.teach.cpp",
+    "chains.contest.cpp"
+   ],
+   "brute": "chains.brute.cpp",
+   "gen": "chains.gen.cpp",
+   "edge": "chains.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "invariant.trace.cpp",
+   "out": "invariant.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tromino.trace.cpp",
+   "out": "tromino.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tree.trace.cpp",
+   "out": "tree.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "xorset.trace.cpp",
+   "out": "xorset.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "domino.trace.cpp",
+   "out": "domino.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "energy.trace.cpp",
+   "out": "energy.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "grid.trace.cpp",
+   "out": "grid.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "swaps.trace.cpp",
+   "out": "swaps.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "chains.trace.cpp",
+   "out": "chains.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main(int, char** argv) {
+    mt19937 rng(atoi(argv[1]));
+    auto R = [&](int a, int b) { return a + (int)(rng() % (unsigned)(b - a + 1)); };
+    int n = R(1, 8);
+    vector<pair<int, int>> e;
+    int more = n > 1 ? R(0, 12) : 0;
+    while (more-- > 0 && (int)e.size() < 12) {
+        int a = R(1, n), b = R(1, n);
+        if (a != b) e.push_back({a, b});
+    }
+    shuffle(e.begin(), e.end(), rng);
+    cout << n << " " << e.size() << "\n";
+    for (auto [a, b] : e) cout << a << " " << b << "\n";
+    for (int v = 1; v <= n; ++v) cout << R(0, 1) << " ";
+    cout << "\n";
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="Two friends each plan half the trip and meet in the middle">
+<title>Two friends each plan half the trip and meet in the middle</title>
+<desc>Two lists of subset sums. The left half of the numbers gives eight sums, the right half gives eight sums. To get a total of twenty, the left sum eleven pairs with the right sum nine. Instead of trying all sixty-four combinations of the two halves, each left sum looks up its partner in the sorted right list.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">target 20: each half lists its own sums, then each left sum looks for its partner</text>
+<text x="150" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">left half sums</text>
+<text x="570" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">right half sums (sorted)</text>
+<rect x="110" y="74" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="90.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-2</text>
+<rect x="110" y="102" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="118.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="110" y="130" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="146.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="110" y="158" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="174.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="110" y="186" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="202.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="110" y="214" width="80" height="24" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="230.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">11</text>
+<rect x="110" y="242" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="258.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">16</text>
+<rect x="110" y="270" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="286.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">18</text>
+<rect x="530" y="74" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="90.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="530" y="102" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="118.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="530" y="130" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="146.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="530" y="158" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="174.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="530" y="186" width="80" height="24" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="570" y="202.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">9</text>
+<rect x="530" y="214" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="230.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<rect x="530" y="242" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="258.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">14</text>
+<rect x="530" y="270" width="80" height="24" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="286.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">17</text>
+<line x1="192" y1="226" x2="528" y2="198" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="522,192 528,198 522,204" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">11 + 9 = 20</text>
+<text x="360" y="258" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">need 20 - 11 = 9 from the right list: binary search finds 9</text>
+<text x="360" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2^18 + 2^18 sums instead of 2^36 subsets</text>
+</svg>

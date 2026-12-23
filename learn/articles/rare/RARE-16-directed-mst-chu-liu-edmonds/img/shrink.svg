@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Shrink, solve, unwind">
+<title>Shrink, solve, unwind</title>
+<desc>The ring becomes one vertex and entry prices become differences.</desc>
+<rect x="25" y="90" width="135" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="92.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cheapest in</text>
+<rect x="180" y="90" width="135" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="247.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">shrink ring</text>
+<line x1="160" y1="113" x2="180" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="174,107 180,113 174,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="335" y="90" width="135" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="402.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">solve smaller</text>
+<line x1="315" y1="113" x2="335" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="329,107 335,113 329,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="90" width="135" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="557.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">unwind</text>
+<line x1="470" y1="113" x2="490" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="484,107 490,113 484,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

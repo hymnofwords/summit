@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="A query straddles one wall">
+<title>A query straddles one wall</title>
+<desc>Level 2 has a wall before index 4; the answer for 2..5 is the stored suffix at 2 followed by the stored prefix at 5.</desc>
+<rect x="40" y="60" width="62" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="71" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="110" y="60" width="62" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="141" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="180" y="60" width="62" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="211" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="250" y="60" width="62" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="281" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="320" y="60" width="62" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="351" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="390" y="60" width="62" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="421" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="460" y="60" width="62" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="491" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="530" y="60" width="62" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="561" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<line x1="317" y1="30" x2="317" y2="130" stroke="var(--dg-bad)" stroke-width="3"/>
+<text x="317" y="22" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">wall</text>
+<line x1="310" y1="125" x2="182" y2="125" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="188,119 182,125 188,131" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="245" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">stored: 2..3</text>
+<line x1="324" y1="125" x2="452" y2="125" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="446,119 452,125 446,131" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="390" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">stored: 4..5</text>
+<text x="320" y="185" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 xor 5 = 7, highest bit 2, so use level 2</text>
+</svg>

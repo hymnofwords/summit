@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 392" role="img" aria-label="How many steps each class takes at n = 1000">
+<title>How many steps each class takes at n = 1000</title>
+<desc>Bars on a log scale: log n 10, sqrt n 32, n 1000, n log n 10 thousand, n squared a million, n cubed a billion. 2^n and n! run off the page. The line at 10^8 is about one second.</desc>
+<text x="320" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">steps at n = 1000 (log scale)</text>
+<text x="138" y="70" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">log n</text>
+<rect x="150" y="52" width="40" height="24" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="198" y="70" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10</text>
+<text x="138" y="106" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">sqrt n</text>
+<rect x="150" y="88" width="59.9875" height="24" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="217.987" y="106" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">32</text>
+<text x="138" y="142" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n</text>
+<rect x="150" y="124" width="120" height="24" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="278" y="142" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1,000</text>
+<text x="138" y="178" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n log n</text>
+<rect x="150" y="160" width="159.941" height="24" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="317.941" y="178" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">9,966</text>
+<text x="138" y="214" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n^2</text>
+<rect x="150" y="196" width="240" height="24" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="398" y="214" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^6</text>
+<text x="138" y="250" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n^3</text>
+<rect x="150" y="232" width="360" height="24" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="518" y="250" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^9</text>
+<text x="138" y="286" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2^n</text>
+<rect x="150" y="268" width="360" height="24" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<line x1="514" y1="280" x2="562" y2="280" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="556,274 562,280 556,286" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="285" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-bad)">off the page</text>
+<text x="138" y="322" font-size="14" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n!</text>
+<rect x="150" y="304" width="360" height="24" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<line x1="514" y1="316" x2="562" y2="316" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="556,310 562,316 556,322" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="321" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-bad)">off the page</text>
+<line x1="470" y1="40" x2="470" y2="322" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="470" y="348" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">10^8 steps = about 1 second</text>
+<text x="150" y="374" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^0</text>
+<text x="270" y="374" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^3</text>
+<text x="390" y="374" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^6</text>
+<text x="510" y="374" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">10^9</text>
+</svg>

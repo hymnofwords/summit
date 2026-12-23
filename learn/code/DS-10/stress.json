@@ -1,0 +1,139 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "runs",
+   "targets": [
+    "01.cpp"
+   ],
+   "brute": "01b.cpp",
+   "gen": "01g.cpp",
+   "edge": "01.edge",
+   "tests": 1000
+  },
+  {
+   "name": "brackets",
+   "targets": [
+    "01br.cpp"
+   ],
+   "brute": "01brb.cpp",
+   "gen": "01brg.cpp",
+   "edge": "01br.edge",
+   "tests": 1000
+  },
+  {
+   "name": "prefix walk",
+   "targets": [
+    "02.cpp"
+   ],
+   "brute": "02b.cpp",
+   "gen": "02g.cpp",
+   "edge": "02.edge",
+   "tests": 1000
+  },
+  {
+   "name": "block walk",
+   "targets": [
+    "02k.cpp"
+   ],
+   "brute": "02kb.cpp",
+   "gen": "02kg.cpp",
+   "edge": "02k.edge",
+   "tests": 1000
+  },
+  {
+   "name": "distinct",
+   "targets": [
+    "03.cpp"
+   ],
+   "brute": "03b.cpp",
+   "gen": "03g.cpp",
+   "edge": "03.edge",
+   "tests": 1000
+  },
+  {
+   "name": "merge sort tree",
+   "targets": [
+    "04.cpp"
+   ],
+   "brute": "04b.cpp",
+   "gen": "04g.cpp",
+   "edge": "04.edge",
+   "tests": 1000
+  },
+  {
+   "name": "value tree",
+   "targets": [
+    "05.cpp"
+   ],
+   "brute": "05b.cpp",
+   "gen": "05g.cpp",
+   "edge": "05.edge",
+   "tests": 1000
+  },
+  {
+   "name": "dominance",
+   "targets": [
+    "06.cpp"
+   ],
+   "brute": "06b.cpp",
+   "gen": "06g.cpp",
+   "edge": "06.edge",
+   "tests": 1000
+  },
+  {
+   "name": "node maps",
+   "targets": [
+    "07.cpp"
+   ],
+   "brute": "07b.cpp",
+   "gen": "07g.cpp",
+   "edge": "07.edge",
+   "tests": 1000
+  },
+  {
+   "name": "grid",
+   "targets": [
+    "08.cpp"
+   ],
+   "brute": "08b.cpp",
+   "gen": "08g.cpp",
+   "edge": "08.edge",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "01t.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "02t.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "03t.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "04t.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "05t.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "06t.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "07t.cpp",
+   "out": "07.trace.md"
+  },
+  {
+   "src": "08t.cpp",
+   "out": "08.trace.md"
+  }
+ ]
+}

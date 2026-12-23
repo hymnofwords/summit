@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Count the rooms before the shift starts">
+<title>Count the rooms before the shift starts</title>
+<desc>A guard has a shift of eight hours. Two buildings are shown as bars: one with a few rooms that fits inside the shift and one with far too many rooms that runs far beyond it.</desc>
+<text x="30" y="40" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">shift length = the time limit</text>
+<line x1="30" y1="52" x2="610" y2="52" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="380" y1="44" x2="380" y2="60" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="380" y="74" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">limit</text>
+<text x="30" y="110" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">building A: 120 rooms, 2 minutes each</text>
+<rect x="30" y="122" width="150" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="190" y="139" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">fits</text>
+<text x="30" y="190" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">building B: 5000 rooms, 2 minutes each</text>
+<rect x="30" y="202" width="580" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="600" y="240" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-bad)">goes on far past the limit</text>
+<text x="320" y="276" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">candidates times cost of one check, compared with the limit</text>
+</svg>

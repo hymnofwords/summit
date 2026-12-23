@@ -1,0 +1,58 @@
+{
+ "seed": 20272171,
+ "suites": [
+  {
+   "name": "order",
+   "targets": [
+    "order.teach.cpp",
+    "order.contest.cpp"
+   ],
+   "brute": "order.brute.cpp",
+   "gen": "order.gen.cpp",
+   "edge": "order.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "ratio",
+   "targets": [
+    "ratio.teach.cpp",
+    "ratio.contest.cpp"
+   ],
+   "brute": "ratio.brute.cpp",
+   "gen": "ratio.gen.cpp",
+   "edge": "ratio.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "mix",
+   "targets": [
+    "mix.teach.cpp",
+    "mix.contest.cpp"
+   ],
+   "brute": "mix.brute.cpp",
+   "gen": "mix.gen.cpp",
+   "edge": "mix.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "order.trace.cpp",
+   "out": "order.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ratio.trace.cpp",
+   "out": "ratio.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mix.trace.cpp",
+   "out": "mix.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="All solutions step along one line">
+<title>All solutions step along one line</title>
+<desc>Points on the line 3x + 5y = 41 with whole coordinates: (2, 7), (7, 4), (12, 1) are the three with both coordinates at least zero. Each step adds 5 to x and takes 3 from y. The points (-3, 10) and (17, -2) lie outside the allowed corner.</desc>
+<line x1="34" y1="250" x2="586" y2="250" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="130" y1="310" x2="130" y2="30" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="34" y1="38" x2="586" y2="314" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="52" y="44" width="12" height="12" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="68" y="41" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">(-3, 10)</text>
+<rect x="172" y="104" width="12" height="12" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="188" y="101" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">(2, 7)</text>
+<rect x="292" y="164" width="12" height="12" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="308" y="161" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">(7, 4)</text>
+<rect x="412" y="224" width="12" height="12" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="428" y="221" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">(12, 1)</text>
+<rect x="532" y="284" width="12" height="12" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="548" y="281" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">(17, -2)</text>
+<text x="320" y="302" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one step: x + 5, y - 3; count the steps that stay in the corner</text>
+</svg>

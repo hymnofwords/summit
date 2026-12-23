@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A calculator that wraps every result">
+<title>A calculator that wraps every result</title>
+<desc>Four keys plus, minus, times and divide are wired to a wrapper that brings every result into zero up to the modulus minus one. Expressions are typed as ordinary arithmetic: a plus b times c, divided by d.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a Mint is a calculator whose every key ends with a wrap into 0..MOD-1</text>
+<rect x="40" y="56" width="150" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="90.36" font-size="26" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+</text>
+<line x1="115" y1="108" x2="115" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="109,132 115,138 121,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="115" y="160" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">add; if &gt;= MOD, subtract MOD</text>
+<rect x="208" y="56" width="150" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="283" y="90.36" font-size="26" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<line x1="283" y1="108" x2="283" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="277,132 283,138 289,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="283" y="160" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">subtract; if &lt; 0, add MOD</text>
+<rect x="376" y="56" width="150" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="451" y="90.36" font-size="26" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x</text>
+<line x1="451" y1="108" x2="451" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="445,132 451,138 457,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451" y="160" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">multiply, then % MOD</text>
+<rect x="544" y="56" width="150" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="619" y="90.36" font-size="26" font-weight="600" text-anchor="middle" fill="var(--dg-text)">/</text>
+<line x1="619" y1="108" x2="619" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="613,132 619,138 625,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="619" y="160" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">times the inverse (Fermat)</text>
+<rect x="40" y="176" width="640" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="204.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">wrap: the stored value is always in 0..MOD-1</text>
+<text x="360" y="252" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">you write  a + b * c / d  as plain code; the wrapping never shows</text>
+<text x="360" y="282" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the stored number is the invariant: 0 &lt;= v &lt; MOD</text>
+</svg>

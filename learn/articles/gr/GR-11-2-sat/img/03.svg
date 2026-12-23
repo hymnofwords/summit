@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="For each variable take the literal that comes later">
+<title>For each variable take the literal that comes later</title>
+<desc>Components in topological order: rank 0 not z, rank 1 not x and not y, rank 2 x and y, rank 3 z. The later literal of each variable is x, y and z.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">For each variable take the literal that comes later</text>
+<line x1="145" y1="110" x2="179" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="171.1,114.3 179.0,110.0 171.1,105.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="302" y1="110" x2="336" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="328.1,114.3 336.0,110.0 328.1,105.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="459" y1="110" x2="493" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="485.1,114.3 493.0,110.0 485.1,105.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="178" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x: rank 1 for not x, rank 2 for x, so x = true</text>
+<text x="320" y="202" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">z: rank 0 for not z, rank 3 for z, so z = true</text>
+<text x="320" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no arrow ever leads from a chosen literal to a rejected one</text>
+<rect x="25" y="83" width="120" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not z</text>
+<text x="85" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank 0</text>
+<rect x="182" y="83" width="120" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="242" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not x, not y</text>
+<text x="242" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank 1</text>
+<rect x="339" y="83" width="120" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="399" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x, y</text>
+<text x="399" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank 2</text>
+<rect x="496" y="83" width="120" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="556" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">z</text>
+<text x="556" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank 3</text>
+</svg>

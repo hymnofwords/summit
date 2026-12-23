@@ -1,0 +1,119 @@
+{
+ "seed": 20271001,
+ "suites": [
+  {
+   "name": "counter",
+   "targets": [
+    "counter.teach.cpp",
+    "counter.contest.cpp"
+   ],
+   "brute": "counter.brute.cpp",
+   "gen": "counter.gen.cpp",
+   "edge": "counter.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "queue2",
+   "targets": [
+    "queue2.teach.cpp",
+    "queue2.contest.cpp"
+   ],
+   "brute": "queue2.brute.cpp",
+   "gen": "queue2.gen.cpp",
+   "edge": "queue2.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "vec",
+   "targets": [
+    "vec.teach.cpp",
+    "vec.contest.cpp"
+   ],
+   "brute": "vec.brute.cpp",
+   "gen": "vec.gen.cpp",
+   "edge": "vec.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "window",
+   "targets": [
+    "window.teach.cpp",
+    "window.contest.cpp"
+   ],
+   "brute": "window.brute.cpp",
+   "gen": "window.gen.cpp",
+   "edge": "window.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "nge",
+   "targets": [
+    "nge.teach.cpp",
+    "nge.contest.cpp"
+   ],
+   "brute": "nge.brute.cpp",
+   "gen": "nge.gen.cpp",
+   "edge": "nge.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "master",
+   "targets": [
+    "master.teach.cpp",
+    "master.contest.cpp"
+   ],
+   "brute": "master.brute.cpp",
+   "gen": "master.gen.cpp",
+   "edge": "master.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "inv",
+   "targets": [
+    "inv.teach.cpp",
+    "inv.contest.cpp"
+   ],
+   "brute": "inv.brute.cpp",
+   "gen": "inv.gen.cpp",
+   "edge": "inv.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "counter.trace.cpp",
+   "out": "counter.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "queue2.trace.cpp",
+   "out": "queue2.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "vec.trace.cpp",
+   "out": "vec.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "window.trace.cpp",
+   "out": "window.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "nge.trace.cpp",
+   "out": "nge.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "master.trace.cpp",
+   "out": "master.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "inv.trace.cpp",
+   "out": "inv.trace.md",
+   "build": "release"
+  }
+ ]
+}

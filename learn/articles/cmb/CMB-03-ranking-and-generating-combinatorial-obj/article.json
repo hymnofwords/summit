@@ -1,0 +1,115 @@
+{
+  "id": "CMB-03",
+  "title": "Ranking and generating combinatorial objects",
+  "aliases": [],
+  "summaryLine": "the k-th permutation (factorial number system), rank of a permutation, generating combinations and subsets in lexicographic order, Gray codes for subsets",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "combinatorics"
+  ],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "CMB-03.01",
+    "CMB-03.02",
+    "CMB-03.03",
+    "CMB-03.04"
+  ],
+  "sources": [
+    {
+      "book": "ARN",
+      "section": "Combinations (188–191) and Permutations: factorial representations, lexicographic order (244–256)",
+      "pages": [
+        188,
+        191
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        244,
+        256
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "17.4–17.5 (527–537)",
+      "pages": [
+        527,
+        537
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "Gray code and parity (53–57)",
+      "pages": [
+        53,
+        57
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "184–203, 214–219, 244–256, 53–60",
+      "pages": [
+        184,
+        203
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        214,
+        219
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc276_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc202_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:tupc2022_h",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1508/B",
+      "order": 4
+    },
+    {
+      "id": "CodeChef:ACUGRAY",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:121/C",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

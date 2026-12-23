@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Powers fall into a loop after a short tail">
+<title>Powers fall into a loop after a short tail</title>
+<desc>The sequence 2 to the e mod 12 for e from 0 to 8 is 1, 2, 4, 8, 4, 8, 4, 8, 4. The first two values are a tail; from e = 2 it repeats 4, 8.</desc>
+<rect x="30" y="80" width="54" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="57" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="57" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 0</text>
+<rect x="96" y="80" width="54" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="123" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="123" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 1</text>
+<rect x="162" y="80" width="54" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="189" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<text x="189" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 2</text>
+<rect x="228" y="80" width="54" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="255" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8</text>
+<text x="255" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 3</text>
+<rect x="294" y="80" width="54" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="321" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<text x="321" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 4</text>
+<rect x="360" y="80" width="54" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="387" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8</text>
+<text x="387" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 5</text>
+<rect x="426" y="80" width="54" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="453" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<text x="453" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 6</text>
+<rect x="492" y="80" width="54" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="519" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8</text>
+<text x="519" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 7</text>
+<rect x="558" y="80" width="54" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="585" y="111.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<text x="585" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">e = 8</text>
+<text x="96" y="60" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">tail</text>
+<text x="400" y="60" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">loop of length 2</text>
+<text x="320" y="200" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">phi(12) = 4 is a multiple of the loop length 2</text>
+<text x="320" y="228" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">reduce a big exponent only after it is past the tail</text>
+</svg>

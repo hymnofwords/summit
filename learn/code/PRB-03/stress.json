@@ -1,0 +1,204 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "multiset",
+   "targets": [
+    "multiset.main.cpp"
+   ],
+   "brute": "multiset.brute.cpp",
+   "gen": "multiset.gen.cpp",
+   "edge": "multiset.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "even",
+   "targets": [
+    "even.main.cpp"
+   ],
+   "brute": "even.brute.cpp",
+   "gen": "array.gen.cpp",
+   "edge": "even.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "select",
+   "targets": [
+    "select.main.cpp"
+   ],
+   "brute": "select.brute.cpp",
+   "gen": "select.gen.cpp",
+   "edge": "select.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "closest",
+   "targets": [
+    "closest.main.cpp"
+   ],
+   "brute": "closest.brute.cpp",
+   "gen": "closest.gen.cpp",
+   "edge": "closest.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "freivalds",
+   "targets": [
+    "freivalds.main.cpp"
+   ],
+   "brute": "freivalds.brute.cpp",
+   "gen": "freivalds.gen.cpp",
+   "edge": "freivalds.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mincut",
+   "targets": [
+    "mincut.main.cpp"
+   ],
+   "brute": "mincut.brute.cpp",
+   "gen": "mincut.gen.cpp",
+   "edge": "mincut.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "birthday",
+   "targets": [
+    "birthday.main.cpp"
+   ],
+   "brute": "birthday.brute.cpp",
+   "gen": "birthday.gen.cpp",
+   "edge": "birthday.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "subsets",
+   "targets": [
+    "subsets.main.cpp"
+   ],
+   "brute": "subsets.brute.cpp",
+   "gen": "subsets.gen.cpp",
+   "edge": "subsets.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cut",
+   "targets": [
+    "cut.main.cpp"
+   ],
+   "brute": "cut.brute.cpp",
+   "gen": "cut.gen.cpp",
+   "edge": "cut.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "uniform",
+   "targets": [
+    "uniform.main.cpp"
+   ],
+   "brute": "uniform.brute.cpp",
+   "gen": "uniform.gen.cpp",
+   "edge": "uniform.edge.txt",
+   "tests": 200
+  },
+  {
+   "name": "pairs",
+   "targets": [
+    "pairs.main.cpp"
+   ],
+   "brute": "pairs.brute.cpp",
+   "gen": "pairs.gen.cpp",
+   "edge": "pairs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "chain",
+   "targets": [
+    "chain.main.cpp"
+   ],
+   "brute": "chain.brute.cpp",
+   "gen": "chain.gen.cpp",
+   "edge": "chain.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "perfect",
+   "targets": [
+    "perfect.main.cpp"
+   ],
+   "brute": "perfect.brute.cpp",
+   "gen": "perfect.gen.cpp",
+   "edge": "perfect.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bloom",
+   "targets": [
+    "bloom.main.cpp"
+   ],
+   "brute": "bloom.brute.cpp",
+   "gen": "bloom.gen.cpp",
+   "edge": "bloom.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "minorder",
+   "targets": [
+    "minorder.main.cpp"
+   ],
+   "brute": "minorder.brute.cpp",
+   "gen": "minorder.gen.cpp",
+   "edge": "minorder.edge.txt",
+   "tests": 300
+  },
+  {
+   "name": "tail",
+   "targets": [
+    "tail.main.cpp"
+   ],
+   "brute": "tail.brute.cpp",
+   "gen": "tail.gen.cpp",
+   "edge": "tail.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "t07.trace.cpp",
+   "out": "07.trace.md"
+  },
+  {
+   "src": "t08.trace.cpp",
+   "out": "08.trace.md"
+  },
+  {
+   "src": "t09.trace.cpp",
+   "out": "09.trace.md"
+  }
+ ]
+}

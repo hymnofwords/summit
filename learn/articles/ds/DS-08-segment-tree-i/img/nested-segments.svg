@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 358">
+<title>Counting nested intervals</title>
+<desc>Four intervals sorted by increasing start. Counts of earlier strict containers are 0, 1, 2 and 1, giving a total of 4. The intervals from 10 to 16 and 13 to 18 overlap without containment.</desc>
+<text x="20" y="28" font-size="17" fill="var(--dg-text)" text-anchor="start" font-weight="700">Sort by start time, then count earlier intervals ending later</text>
+<text x="20" y="54" font-size="12" fill="var(--dg-muted)" text-anchor="start">Interval</text>
+<text x="688" y="54" font-size="12" fill="var(--dg-muted)" text-anchor="middle">Earlier containers</text>
+<text x="20" y="89" font-size="14" fill="var(--dg-text)" text-anchor="start" font-weight="700">9–20</text>
+<rect x="143" y="70" width="473" height="27" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="379.5" y="89" font-size="13" fill="var(--dg-text)" text-anchor="middle" font-weight="700">9 to 20</text>
+<rect x="660" y="70" width="56" height="27" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="688" y="89" font-size="15" fill="var(--dg-text)" text-anchor="middle" font-weight="700">0</text>
+<text x="20" y="138" font-size="14" fill="var(--dg-text)" text-anchor="start" font-weight="700">10–16</text>
+<rect x="186" y="119" width="258" height="27" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="315.0" y="138" font-size="13" fill="var(--dg-text)" text-anchor="middle" font-weight="700">10 to 16</text>
+<rect x="660" y="119" width="56" height="27" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="688" y="138" font-size="15" fill="var(--dg-text)" text-anchor="middle" font-weight="700">1</text>
+<text x="20" y="187" font-size="14" fill="var(--dg-text)" text-anchor="start" font-weight="700">11–14</text>
+<rect x="229" y="168" width="129" height="27" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="293.5" y="187" font-size="13" fill="var(--dg-text)" text-anchor="middle" font-weight="700">11 to 14</text>
+<rect x="660" y="168" width="56" height="27" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="688" y="187" font-size="15" fill="var(--dg-text)" text-anchor="middle" font-weight="700">2</text>
+<text x="20" y="236" font-size="14" fill="var(--dg-text)" text-anchor="start" font-weight="700">13–18</text>
+<rect x="315" y="217" width="215" height="27" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="422.5" y="236" font-size="13" fill="var(--dg-text)" text-anchor="middle" font-weight="700">13 to 18</text>
+<rect x="660" y="217" width="56" height="27" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="688" y="236" font-size="15" fill="var(--dg-text)" text-anchor="middle" font-weight="700">1</text>
+<line x1="100" y1="270" x2="659" y2="270" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="143" y1="265" x2="143" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="143" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">9</text>
+<line x1="186" y1="265" x2="186" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="186" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">10</text>
+<line x1="229" y1="265" x2="229" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="229" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">11</text>
+<line x1="315" y1="265" x2="315" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="315" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">13</text>
+<line x1="358" y1="265" x2="358" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="358" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">14</text>
+<line x1="444" y1="265" x2="444" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="444" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">16</text>
+<line x1="530" y1="265" x2="530" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="530" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">18</text>
+<line x1="616" y1="265" x2="616" y2="275" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="616" y="290" font-size="12" fill="var(--dg-muted)" text-anchor="middle">20</text>
+<text x="20" y="317" font-size="16" fill="var(--dg-accent)" text-anchor="start" font-weight="700">Total nested pairs = 0 + 1 + 2 + 1 = 4</text>
+<text x="20" y="340" font-size="13" fill="var(--dg-muted)" text-anchor="start">The intervals 10–16 and 13–18 overlap, but neither contains the other.</text>
+</svg>

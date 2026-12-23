@@ -1,0 +1,19 @@
+result: PASS
+tests: 5000
+edgeCases: 25
+seed: 20271111
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: lichao.brute.cpp=sha256:cc33948557abbc0675217b73a96acaf80bb13c302187ffbe8d540e6ee5965199 lichao.contest.cpp=sha256:c8a5b03427c3b05f6bc9d246a3b3fbd03e057b7f624aebe1b5f4f35021d17da3 lichao.edge.txt=sha256:a625967bd75652792dfc85f7ac5059de9493cb592c950a59232908c04dc16f8c lichao.gen.cpp=sha256:795de4435da45a4a05f1fb6963fb7ed0d530985fe3a889fe12dbff1ff1793b5e lichao.teach.cpp=sha256:b7e7de9ec2c1b74751dabe4c7afee86b245dd9b786b7c61cf833fb75d3a57375 lichao.trace.cpp=sha256:35e525f75aba348ba7efd84ce1b14c83dc94b717a74cff40cd6fe8cdbffc7f90 monotone.brute.cpp=sha256:c6be4e94271a72ba589b95e129c0da83f7ffe2b2cbfea15e0b639923e254b34c monotone.contest.cpp=sha256:74780c6710e8662af28b783bedd8957fd84eafbedc9db024878ac65f2fe2771b monotone.edge.txt=sha256:c992963d8edd422f611c987d7536d0a35a7aa989e7a54199857949cb0b2ffdf5 monotone.gen.cpp=sha256:558d7267c59955bd4b82efe3c4ec597d1e20a87dc8eee452ad1cb1bdbe2a688d monotone.teach.cpp=sha256:438de87182faf055a68eb207c4286b461dc0f884dbfff8f65787f892f6610eb8 monotone.trace.cpp=sha256:066a390f5d85dd5bfd1385b1b0cd04fa6e3f1929adb7f606a932be903efddc35 recognise.brute.cpp=sha256:dcae80b43b30c8aa396af92bca1189182c5fb01ddccde7aff8686c07567fdc26 recognise.contest.cpp=sha256:0bd6d53052c7045df36e9b9053613731135a3b6099a45dc94afacfea0edc3a5e recognise.edge.txt=sha256:e2fee10dfd9e7176c8fda94c9739a44d9d243f467ee4a71aa4246a0389bcdcca recognise.gen.cpp=sha256:e717cbb7bddd34f4185b14e613414d60a60089f95ab641e79c1f09a57ae01fef recognise.teach.cpp=sha256:3793ad1ea588de88ae3cd83fd8bb7d733d2df03bdfba56de3490d129a8f63951 recognise.trace.cpp=sha256:805c8de8c9358a3936c3f390b5a1289d9fee905c9e61c866bac445c41cc044e1 rollback.brute.cpp=sha256:78f3d4b1f4b15ab7b262f660bb0fb943f29f6595894726a67dac872a39ed754f rollback.contest.cpp=sha256:aed4a3c828151ce7e91813e42d525743106fc69a4d573f72485ce1480577d5de rollback.edge.txt=sha256:3bf956afb4184fd47353de73c274ca871c4912bbcb226cb896bdb90269f784cf rollback.gen.cpp=sha256:66ef4769abbbed7848df99defbe8d215255653ad4c13dbfc9e13e8ee93359d8f rollback.teach.cpp=sha256:e0d933b1b29475ed6858bc8daa8bc5493279356eb934218cc5f1525f70a32d06 rollback.trace.cpp=sha256:66c46da400f28caffd8d12ce431c0a903b24e6879022d80a6b0cc600fb56a2af spot.brute.cpp=sha256:53e867f069fc26494634cedf7184160bf83b631a6856df0f91fdb5661bc6a797 spot.contest.cpp=sha256:ea18916bc12c10bb7f12144e950932099caf980f4e094c7099a06308555376bf spot.edge.txt=sha256:ae975322e1a43d6dd2a5aa506179af7f7f62c9e8f159d9d12a2cabbc29b19487 spot.gen.cpp=sha256:d4fc028d1036b962a262da6515702573ad9cb19b01b258827f42657c79994adf spot.teach.cpp=sha256:b3bb4f7e0674a5b02622f08e72947e6e71777c812a85c7c1d9ae14c283729a50 spot.trace.cpp=sha256:a850be69d5905d6b9799de7f3c3ed8083680ac0d1b2230aadc29e23e714f1b7d
+testedAt: 2026-12-22T13:53:04Z
+# suite recognise: 1000 random + 5 edge, targets recognise.teach.cpp, recognise.contest.cpp vs recognise.brute.cpp
+# suite monotone: 1000 random + 5 edge, targets monotone.teach.cpp, monotone.contest.cpp vs monotone.brute.cpp
+# suite lichao: 1000 random + 5 edge, targets lichao.teach.cpp, lichao.contest.cpp vs lichao.brute.cpp
+# suite spot: 1000 random + 5 edge, targets spot.teach.cpp, spot.contest.cpp vs spot.brute.cpp
+# suite rollback: 1000 random + 5 edge, targets rollback.teach.cpp, rollback.contest.cpp vs rollback.brute.cpp
+# trace recognise.trace.md regenerated from recognise.trace.cpp
+# trace monotone.trace.md regenerated from monotone.trace.cpp
+# trace lichao.trace.md regenerated from lichao.trace.cpp
+# trace spot.trace.md regenerated from spot.trace.cpp
+# trace rollback.trace.md regenerated from rollback.trace.cpp

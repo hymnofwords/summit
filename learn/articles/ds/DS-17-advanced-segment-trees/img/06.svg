@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="A permanent tag on a new root">
+<title>A permanent tag on a new root</title>
+<desc>Version 1 is one new root carrying add 10 that points at the children of version 0.</desc>
+<rect x="120" y="30" width="140" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="51" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root v0</text>
+<text x="190" y="69" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 16</text>
+<rect x="380" y="30" width="140" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="450" y="51" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root v1</text>
+<text x="450" y="69" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 56, add 10</text>
+<rect x="150" y="140" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="161" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">[0,1]</text>
+<text x="210" y="179" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 7</text>
+<rect x="370" y="140" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="161" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">[2,3]</text>
+<text x="430" y="179" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 9</text>
+<line x1="170" y1="76" x2="200" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="210" y1="76" x2="420" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="420" y1="76" x2="230" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="470" y1="76" x2="440" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="320" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the children are shared and never changed</text>
+</svg>

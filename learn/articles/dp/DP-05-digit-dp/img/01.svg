@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="The tight road of 275">
+<title>The tight road of 275</title>
+<desc>Three choices are made from the top. Following the digits 2, 7, 5 stays tight. Any smaller digit leaves the road into a free block where all later digits are allowed.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">count numbers 0..275: follow the limit, branch off below it</text>
+<rect x="60" y="44" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="69.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">empty</text>
+<line x1="120" y1="84" x2="120" y2="112" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="114,106 120,112 126,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132" y="102" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">2</text>
+<line x1="180" y1="64" x2="290" y2="64" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="284,58 290,64 284,70" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="56" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">digit 0 or 1</text>
+<rect x="295" y="44" width="250" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="69.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free: 2 positions left</text>
+<rect x="60" y="112" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="137.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<line x1="120" y1="152" x2="120" y2="180" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="114,174 120,180 126,174" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132" y="170" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">7</text>
+<line x1="180" y1="132" x2="290" y2="132" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="284,126 290,132 284,138" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="124" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">digit 0 to 6</text>
+<rect x="295" y="112" width="250" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="137.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free: 1 position left</text>
+<rect x="60" y="180" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">27</text>
+<line x1="120" y1="220" x2="120" y2="248" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="114,242 120,248 126,242" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="132" y="238" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">5</text>
+<line x1="180" y1="200" x2="290" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="284,194 290,200 284,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="192" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">digit 0 to 4</text>
+<rect x="295" y="180" width="250" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="205.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free: nothing left</text>
+<rect x="60" y="248" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="273.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">275</text>
+<text x="320" y="320" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Gold boxes are tight. Each plain box is reused: it depends only on how many digits are left.</text>
+</svg>

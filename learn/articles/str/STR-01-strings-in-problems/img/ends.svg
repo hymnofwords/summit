@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Check a palindrome from both ends">
+<title>Check a palindrome from both ends</title>
+<desc>The string abcda has five letters. Arrows pair the first and last letters a and a, which match, and the second and fourth letters b and d, which do not match. The middle letter c has no partner.</desc>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">pair position i with position n - 1 - i</text>
+<rect x="140" y="150" width="54" height="54" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="167" y="185.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="210" y="150" width="54" height="54" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="237" y="185.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<rect x="280" y="150" width="54" height="54" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="307" y="185.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
+<rect x="350" y="150" width="54" height="54" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="377" y="185.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">d</text>
+<rect x="420" y="150" width="54" height="54" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="447" y="185.64" font-size="24" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<line x1="167" y1="150" x2="167" y2="90" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="447" y1="150" x2="447" y2="90" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="167" y1="90" x2="447" y2="90" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<text x="307" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">match</text>
+<line x1="237" y1="150" x2="237" y2="125" stroke="var(--dg-bad)" stroke-width="2.4"/>
+<line x1="377" y1="150" x2="377" y2="125" stroke="var(--dg-bad)" stroke-width="2.4"/>
+<line x1="237" y1="125" x2="377" y2="125" stroke="var(--dg-bad)" stroke-width="2.4"/>
+<text x="307" y="145" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">differ: one change</text>
+<text x="307" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">middle: no partner</text>
+<text x="320" y="280" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">changes needed = number of differing pairs = 1</text>
+</svg>

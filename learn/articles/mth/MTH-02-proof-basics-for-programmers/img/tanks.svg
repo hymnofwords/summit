@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Pouring keeps the total in multiples of three">
+<title>Pouring keeps the total in multiples of three</title>
+<desc>Two jugs of 6 and 9 litres. Fill, empty and pour moves all keep every amount a multiple of three, so four litres can never be measured.</desc>
+<rect x="60" y="104" width="80" height="96" rx="4" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="62" y="152.0" width="76" height="46.0" fill="var(--dg-accent)" opacity="0.8"/>
+<text x="100" y="224" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A: 6 litres, holds 3</text>
+<rect x="200" y="56" width="80" height="144" rx="4" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="202" y="104.0" width="76" height="94.0" fill="var(--dg-accent)" opacity="0.8"/>
+<text x="240" y="224" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B: 9 litres, holds 6</text>
+<line x1="150" y1="170" x2="190" y2="170" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="184,164 190,170 184,176" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="156" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">pour</text>
+<text x="460" y="70" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fill a jug: 6 or 9</text>
+<text x="460" y="100" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">empty a jug: 0</text>
+<text x="460" y="130" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">pour: moves a multiple of 3 over</text>
+<text x="460" y="44" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">every move keeps amounts in 0, 3, 6, 9</text>
+<text x="460" y="176" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">so 4 litres is out of reach</text>
+<text x="320" y="270" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">the invariant: both amounts are multiples of 3, before and after every move</text>
+</svg>

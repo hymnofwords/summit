@@ -1,0 +1,232 @@
+{
+  "id": "LNG-18",
+  "title": "STL mastery",
+  "aliases": [
+    "stl mastery",
+    "lower_bound on a set",
+    "upper_bound",
+    "floor and ceil",
+    "multiset erase",
+    "erase one copy",
+    "pair key",
+    "struct key",
+    "operator<=>",
+    "prev next",
+    "advance distance",
+    "priority_queue",
+    "min heap",
+    "greater",
+    "comparator",
+    "strict weak ordering",
+    "lazy deletion",
+    "unordered_map",
+    "anti-hash",
+    "splitmix64",
+    "custom hash",
+    "reserve",
+    "max_load_factor",
+    "coordinate compression",
+    "compression",
+    "dense rank",
+    "pb_ds",
+    "policy based data structures",
+    "order statistics tree",
+    "find_by_order",
+    "order_of_key",
+    "indexed set",
+    "emplace",
+    "emplace_back",
+    "try_emplace",
+    "insert_or_assign"
+  ],
+  "summaryLine": "`lower_bound` and `upper_bound` on a set with the floor, ceil and nearest value, erasing one copy from a multiset, maps with pair or struct keys (and the `operator[]` trap), `prev`/`next` and the two ends of a range, `priority_queue` as a min-heap with custom comparators and lazy deletion, `unordered_map` traps with a measured anti-hash run and a SplitMix64 fix, coordinate compression, a preview of the pb_ds order-statistics tree, and `emplace`, `try_emplace` and `insert_or_assign`.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01",
+    "LNG-17"
+  ],
+  "cfTags": [
+    "data structures",
+    "hashing",
+    "implementation"
+  ],
+  "ladderBlocks": [
+    35
+  ],
+  "modules": [
+    "B04"
+  ],
+  "sectionOrder": [
+    "LNG-18.01",
+    "LNG-18.02",
+    "LNG-18.03",
+    "LNG-18.04",
+    "LNG-18.05",
+    "LNG-18.06",
+    "LNG-18.07",
+    "LNG-18.08",
+    "LNG-18.09"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "5.2 Set structures and 5.3 Experiments: sets, multisets, maps, priority queues, policy-based sets, timing tables",
+      "pages": [
+        75,
+        82
+      ],
+      "role": "required",
+      "note": "Multiset erase of one copy versus all, priority queue versus multiset timings, map versus array, the order-statistics set"
+    },
+    {
+      "book": "CPH",
+      "section": "Ch.4 Data structures: sets, maps, iterators, priority queue",
+      "pages": [
+        46,
+        51
+      ],
+      "role": "also",
+      "note": "Set and map interfaces, bounds and the comparison with sorting"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.3 Non-linear data structures with built-in libraries",
+      "pages": [
+        108,
+        123
+      ],
+      "role": "also",
+      "note": "Hash table, balanced tree and heap in the library, with usage notes"
+    },
+    {
+      "book": "TOUR",
+      "section": "ch.12\u201313",
+      "chapter": "OEBPS/xhtml/ch12.xhtml",
+      "role": "also",
+      "note": "Containers and algorithms of the standard library"
+    },
+    {
+      "book": "EMC",
+      "section": "Item 42: Consider emplacement instead of insertion",
+      "pages": [
+        310,
+        320
+      ],
+      "role": "also",
+      "note": "When emplace beats insert, the three conditions, explicit constructors"
+    },
+    {
+      "book": "CLRS",
+      "section": "Ch.11 Hash tables",
+      "pages": [
+        368,
+        417
+      ],
+      "role": "also",
+      "note": "Chaining, load factor, universal hashing as the idea behind a random-start hash"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc253_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc212_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc228_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc218_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc249_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc170_e",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc268_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc256_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference \u2014 std::set::lower_bound",
+      "url": "https://en.cppreference.com/w/cpp/container/set/lower_bound",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::multiset::erase",
+      "url": "https://en.cppreference.com/w/cpp/container/multiset/erase",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::map::try_emplace",
+      "url": "https://en.cppreference.com/w/cpp/container/map/try_emplace",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::unordered_map::reserve",
+      "url": "https://en.cppreference.com/w/cpp/container/unordered_map/reserve",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::prev",
+      "url": "https://en.cppreference.com/w/cpp/iterator/prev",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::vector::emplace_back",
+      "url": "https://en.cppreference.com/w/cpp/container/vector/emplace_back",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 Compare (named requirement)",
+      "url": "https://en.cppreference.com/w/cpp/named_req/Compare",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::priority_queue",
+      "url": "https://en.cppreference.com/w/cpp/container/priority_queue",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia \u2014 Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia \u2014 Order statistic tree",
+      "url": "https://en.wikipedia.org/wiki/Order_statistic_tree",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "LNG-15",
+    "LNG-17",
+    "LNG-19",
+    "LNG-20",
+    "SRT-02",
+    "SRT-03",
+    "SRC-03",
+    "DS-04",
+    "DS-07",
+    "DS-08",
+    "DS-15"
+  ]
+}

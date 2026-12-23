@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="A substring hash from two prefix hashes">
+<title>A substring hash from two prefix hashes</title>
+<desc>The hash of nan in banana is the prefix of length five minus the shifted prefix of length two.</desc>
+<text x="320" y="22" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Hash of a middle piece, from two prefixes</text>
+<rect x="200" y="40" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="218" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<text x="218" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="240" y="40" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="258" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="258" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="280" y="40" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="298" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n</text>
+<text x="298" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="320" y="40" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="338" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="338" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="360" y="40" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="378" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n</text>
+<text x="378" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="400" y="40" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="418" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="418" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<line x1="200" y1="115" x2="396" y2="115" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="200" y1="109" x2="200" y2="121" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="396" y1="109" x2="396" y2="121" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<text x="298" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">prefix[5] covers b a n a n</text>
+<line x1="200" y1="162" x2="276" y2="162" stroke="var(--dg-muted)" stroke-width="2.5"/>
+<line x1="200" y1="156" x2="200" y2="168" stroke="var(--dg-muted)" stroke-width="2.5"/>
+<line x1="276" y1="156" x2="276" y2="168" stroke="var(--dg-muted)" stroke-width="2.5"/>
+<text x="238" y="182" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">prefix[2] covers b a</text>
+<rect x="70" y="200" width="500" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="227.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">piece = prefix[5] - prefix[2] x B^3   (mod M)</text>
+</svg>

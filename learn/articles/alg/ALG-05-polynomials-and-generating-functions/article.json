@@ -1,0 +1,168 @@
+{
+  "id": "ALG-05",
+  "title": "Polynomials and generating functions",
+  "aliases": [],
+  "summaryLine": "ordinary and exponential generating functions as models, polynomial inverse by Newton's method, log, exp, sqrt and power of a series, polynomial division and remainder, Lagrange interpolation, Berlekamp–Massey, Kitamasa, Taylor shift, guessing formulas (OEIS, fitting polynomials)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "fft"
+  ],
+  "ladderBlocks": [
+    123
+  ],
+  "modules": [
+    "G04",
+    "G11"
+  ],
+  "sectionOrder": [
+    "ALG-05.01",
+    "ALG-05.02",
+    "ALG-05.03",
+    "ALG-05.04",
+    "ALG-05.05",
+    "ALG-05.06"
+  ],
+  "sources": [
+    {
+      "book": "GFO",
+      "section": "ch.1–2 (8–77)",
+      "pages": [
+        8,
+        77
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CM",
+      "section": "ch.7 Generating functions (333–393)",
+      "pages": [
+        333,
+        393
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "ch.17–18 (483–526)",
+      "pages": [
+        483,
+        526
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.16 (743–762)",
+      "pages": [
+        743,
+        762
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.7 (207–210)",
+      "pages": [
+        207,
+        210
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "642, 678",
+      "pages": [
+        642,
+        642
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        678,
+        678
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "144–153",
+      "pages": [
+        144,
+        153
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "464–469, 483–526",
+      "pages": [
+        464,
+        469
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "642–643, 678–687",
+      "pages": [
+        642,
+        643
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        678,
+        687
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:inv_of_formal_power_series",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:exp_of_formal_power_series",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:division_of_polynomials",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:sqrt_of_formal_power_series",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:polynomial_taylor_shift",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

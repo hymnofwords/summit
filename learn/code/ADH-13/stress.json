@@ -1,0 +1,221 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "liar",
+   "targets": [
+    "liar.teach.cpp",
+    "twice.contest.cpp"
+   ],
+   "brute": "liar.brute.cpp",
+   "gen": "liar.gen.cpp",
+   "edge": "liar.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "graph",
+   "targets": [
+    "graph.teach.cpp"
+   ],
+   "brute": "graph.brute.cpp",
+   "gen": "graph.gen.cpp",
+   "edge": "graph.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "diff",
+   "targets": [
+    "diff.teach.cpp"
+   ],
+   "brute": "diff.brute.cpp",
+   "gen": "diff.gen.cpp",
+   "edge": "diff.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "record",
+   "targets": [
+    "record.teach.cpp"
+   ],
+   "brute": "record.brute.cpp",
+   "gen": "record.gen.cpp",
+   "edge": "record.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "major",
+   "targets": [
+    "major.teach.cpp"
+   ],
+   "brute": "major.brute.cpp",
+   "gen": "major.gen.cpp",
+   "edge": "major.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "golden",
+   "targets": [
+    "golden.teach.cpp"
+   ],
+   "brute": "golden.brute.cpp",
+   "gen": "golden.gen.cpp",
+   "edge": "golden.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  },
+  {
+   "name": "circle",
+   "targets": [
+    "circle.teach.cpp"
+   ],
+   "brute": "circle.brute.cpp",
+   "gen": "circle.gen.cpp",
+   "edge": "circle.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-5"
+  },
+  {
+   "name": "game",
+   "targets": [
+    "game.teach.cpp"
+   ],
+   "brute": "game.brute.cpp",
+   "gen": "game.gen.cpp",
+   "edge": "game.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "hunter",
+   "targets": [
+    "hunter.teach.cpp"
+   ],
+   "brute": "hunter.brute.cpp",
+   "gen": "hunter.gen.cpp",
+   "edge": "hunter.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "minmax",
+   "targets": [
+    "minmax.teach.cpp"
+   ],
+   "brute": "minmax.brute.cpp",
+   "gen": "minmax.gen.cpp",
+   "edge": "minmax.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "scale",
+   "targets": [
+    "scale.teach.cpp"
+   ],
+   "brute": "scale.brute.cpp",
+   "gen": "scale.gen.cpp",
+   "edge": "scale.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "centroid",
+   "targets": [
+    "centroid.teach.cpp"
+   ],
+   "brute": "centroid.brute.cpp",
+   "gen": "centroid.gen.cpp",
+   "edge": "centroid.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "diameter",
+   "targets": [
+    "diameter.teach.cpp"
+   ],
+   "brute": "diameter.brute.cpp",
+   "gen": "diameter.gen.cpp",
+   "edge": "diameter.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rebuild",
+   "targets": [
+    "rebuild.teach.cpp"
+   ],
+   "brute": "rebuild.brute.cpp",
+   "gen": "rebuild.gen.cpp",
+   "edge": "rebuild.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "twice",
+   "targets": [
+    "twice.main.cpp"
+   ],
+   "brute": "twice.brute.cpp",
+   "gen": "twice.gen.cpp",
+   "edge": "twice.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "liar.trace.cpp",
+   "out": "liar.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "liarbug.trace.cpp",
+   "out": "liarbug.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "graph.trace.cpp",
+   "out": "graph.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "diff.trace.cpp",
+   "out": "diff.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "record.trace.cpp",
+   "out": "record.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sample.trace.cpp",
+   "out": "sample.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "golden.trace.cpp",
+   "out": "golden.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "hunter.trace.cpp",
+   "out": "hunter.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ring.trace.cpp",
+   "out": "ring.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "info.trace.cpp",
+   "out": "info.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "minmax.trace.cpp",
+   "out": "minmax.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tree.trace.cpp",
+   "out": "tree.trace.md",
+   "build": "release"
+  }
+ ]
+}

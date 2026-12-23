@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="A lower bound and a construction that meet">
+<title>A lower bound and a construction that meet</title>
+<desc>Two bars on a scale from zero to eight swaps. The upper bar, labelled any method, starts at five: nothing shorter is possible. The lower bar, labelled the sweep, ends at five. Both marks sit at five, so five is the exact answer for the string one one zero one zero.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">prove &quot;at least&quot; and build &quot;at most&quot; with the same number, and the answer is exact</text>
+<line x1="100" y1="70" x2="100" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="100" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="164" y1="70" x2="164" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="164" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<line x1="228" y1="70" x2="228" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="228" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<line x1="292" y1="70" x2="292" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="292" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<line x1="356" y1="70" x2="356" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="356" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<line x1="420" y1="70" x2="420" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="420" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<line x1="484" y1="70" x2="484" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="484" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<line x1="548" y1="70" x2="548" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="548" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<line x1="612" y1="70" x2="612" y2="80" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="612" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<text x="360" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">number of neighbour swaps</text>
+<rect x="100" y="150" width="320" height="36" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="260" y="172.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">impossible: fewer than 5</text>
+<text x="432" y="168" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-bad)">lower bound:</text>
+<text x="432" y="186" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-bad)">a swap removes at most</text>
+<text x="432" y="204" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-bad)">one of the 5 pairs</text>
+<rect x="100" y="225" width="320" height="36" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="260" y="247.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">the sweep finishes in 5</text>
+<text x="432" y="238" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">construction:</text>
+<text x="432" y="256" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">swap any &quot;10&quot;; each swap</text>
+<text x="432" y="274" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">removes exactly one pair</text>
+<line x1="420" y1="135" x2="420" y2="285" stroke="var(--dg-accent)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="420" y="312" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">they meet: the answer is 5</text>
+</svg>

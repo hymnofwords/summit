@@ -1,0 +1,18 @@
+result: PASS
+tests: 9500
+edgeCases: 28
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: circle.brute.cpp=sha256:64bc84d54489169b0b788b35728b662dacdf5aa4337ccb9876ec6efc99ca6d46 circle.cpp=sha256:6da98ab549c8363a03adb710ad5ceee86db069ef422eb20f4f36f5577b56b5c3 descent.contest.cpp=sha256:d892c8228ed9383e13f1cf45654bb6a6717b1eaaca3bf3faf5d5a07453320d72 descent.teach.cpp=sha256:616e1a683cb8b76fc8ad03c4cfa74a6844739fcd3989048dc43cc681296ccf4d e1.brute.cpp=sha256:b53d57355d1dfc249341293dae0102fceb95ec8f09814024a59c6a1dad080e2d e1.cpp=sha256:fc9d230993539ec0a01823d4296612030088058db9aaee409b38f38602592227 edge.e1.txt=sha256:94d8b1e8a589c915f0f4ff88d1cff7ca70c91ef2da946cc91a24fdc7f11d04e3 edge.far.txt=sha256:60b719ce8164ee5b59e90a6119f383d43ac0482bf7ba12f5b2f26cffbfebc20d edge.line.txt=sha256:b038c45ed771ba5e41888c5cc7ca1d1d850e0cae30ce506bf422e338ea1bf94d edge.txt=sha256:c262cf09c5c1918975b71dec4165ee256fc7bad98b7d065a7b6aa76093fc0687 ellipsoid.brute.cpp=sha256:f6cec1ac45a6e36037e6550156ecb89c8ed5166496f391152aec0283828c0036 farthest.brute.cpp=sha256:76fde7023afec0dd4847b7b3fcd6a294716185749aeb1dd12964f4c18012ed81 farthest.cpp=sha256:af038a7a78fbf16891a59f2aaa769fce92e9c31312d3326c55ea300e71ed42af gen.cpp=sha256:c2dd7ea4ce2ea23f4fab7918f6c71a3be5f4be18a03e0dfb4c5257f7efe69904 gen.e1.cpp=sha256:d8a057662e798812b77cd6e6bfa6e74b472923e0c246eeaedc6626592c343a9c gen.far.cpp=sha256:ef6f366456fe06129934e98de285ca506fb2b8d1d20ac34efc3a80903484bcd1 gen.line.cpp=sha256:4979ac9797ba709b7a486e3c4d4f89c0c6e6fd59d3f85dbfc8ff20dabf3278fc line.brute.cpp=sha256:d065d2b0f9db16e1fadf156fba034443d10a9d5c67226a6d50d878aa21fc2d93 line.cpp=sha256:348e258832f9fec80c8abd4070e21a9c88a1a4b9498a40904b6456ea20f32f6b mistakes.cpp=sha256:cb1abed300ceb81edcbfde7d6c5a5298a6d328da7e4e81b6470397267413a948 nested.teach.cpp=sha256:d413ed3492c867b7b7fa4295ae8cf04efa5bb9f99773824a04a17f95c000c528 rate.trace.cpp=sha256:56ecbd1abc9dcb4e4e8ef2f8468664b07feb8b33cd24f94e1bc311091387ab9d walk.trace.cpp=sha256:257bc730fb594758b9e1464c6503ed62e0f1dacb74597b04728a0a33963389b0 zigzag.trace.cpp=sha256:2db17cc3a2db005229d310d268a0f2bf8bcdb8ff370f3177fca2366df6071f57
+testedAt: 2026-12-22T18:59:41Z
+# suite meeting point: 3000 random + 8 edge, targets nested.teach.cpp, descent.teach.cpp, descent.contest.cpp vs ellipsoid.brute.cpp
+# suite enclosing circle: 1500 random + 8 edge, targets circle.cpp vs circle.brute.cpp
+# suite walk to the farthest: 1000 random + 4 edge, targets farthest.cpp vs farthest.brute.cpp
+# suite substation: 2000 random + 5 edge, targets e1.cpp vs e1.brute.cpp
+# suite line fit: 2000 random + 3 edge, targets line.cpp vs line.brute.cpp
+# trace zigzag.trace.md regenerated from zigzag.trace.cpp
+# trace walk.trace.md regenerated from walk.trace.cpp
+# trace rate.trace.md regenerated from rate.trace.cpp
+# run mistakes.run.md regenerated from mistakes.cpp (exit 0)

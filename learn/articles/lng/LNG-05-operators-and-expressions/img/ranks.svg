@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" role="img" aria-label="Who goes first">
+<title>Who goes first</title>
+<desc>Seven ranks from brackets down to assignment. Inside one rank the order is from left to right, for assignments from right to left.</desc>
+<rect x="20" y="20" width="262" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="151" y="44.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">( )</text>
+<text x="300" y="44" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">brackets</text>
+<text x="620" y="44" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">always first</text>
+<rect x="20" y="66" width="262" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="151" y="90.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">!x,  -x,  ++x</text>
+<text x="300" y="90" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">one value</text>
+<text x="620" y="90" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">before all others</text>
+<rect x="20" y="112" width="262" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="151" y="136.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">*   /   %</text>
+<text x="300" y="136" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">times, divided, rest</text>
+<text x="620" y="136" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">left to right</text>
+<rect x="20" y="158" width="262" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="151" y="182.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">+   -</text>
+<text x="300" y="182" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">plus, minus</text>
+<text x="620" y="182" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">left to right</text>
+<rect x="20" y="204" width="262" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="151" y="228.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&lt;  &lt;=  &gt;  &gt;=  ==  !=</text>
+<text x="300" y="228" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">comparisons</text>
+<text x="620" y="228" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">after the arithmetic</text>
+<rect x="20" y="250" width="262" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="151" y="274.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&amp;&amp;   then   ||</text>
+<text x="300" y="274" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">and, or</text>
+<text x="620" y="274" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">&amp;&amp; before ||</text>
+<rect x="20" y="296" width="262" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="151" y="320.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">=   +=   ? :</text>
+<text x="300" y="320" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">store the result</text>
+<text x="620" y="320" font-size="13.5" font-weight="500" text-anchor="end" fill="var(--dg-muted)">last, right to left</text>
+</svg>

@@ -1,0 +1,234 @@
+{
+  "id": "GR-05",
+  "title": "Minimum spanning trees",
+  "aliases": [
+    "minimum spanning tree",
+    "MST",
+    "spanning tree",
+    "Kruskal",
+    "Kruskal's algorithm",
+    "Prim",
+    "Prim's algorithm",
+    "Borůvka",
+    "Boruvka",
+    "cut rule",
+    "cycle rule",
+    "cut property",
+    "cycle property",
+    "maximum spanning tree",
+    "maximum spanning forest",
+    "minimax path",
+    "bottleneck path",
+    "bottleneck edge",
+    "second-best MST",
+    "second minimum spanning tree",
+    "single-linkage clustering",
+    "k-clustering",
+    "maximum spacing clustering",
+    "Kruskal reconstruction tree",
+    "Kruskal tree",
+    "reconstruction tree",
+    "number of minimum spanning trees",
+    "unique MST",
+    "edge in every MST",
+    "edge in some MST",
+    "reverse-delete",
+    "minimum cost to connect all"
+  ],
+  "summaryLine": "Kruskal with DSU, Prim with a priority queue, Borůvka, the cut and cycle rules, can an edge be in some MST or every MST, maximum spanning tree, minimax paths, second-best MST, clustering; Kruskal reconstruction…, cheapest networks in implicit graphs",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "graphs",
+    "dsu"
+  ],
+  "ladderBlocks": [
+    56
+  ],
+  "modules": [
+    "D02"
+  ],
+  "sectionOrder": [
+    "GR-05.01",
+    "GR-05.02",
+    "GR-05.03",
+    "GR-05.04",
+    "GR-05.05",
+    "GR-05.06",
+    "GR-05.07",
+    "GR-05.08",
+    "GR-05.09",
+    "GR-05.10",
+    "GR-05.11"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.15 Spanning trees (151–158)",
+      "pages": [
+        151,
+        158
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.7 Minimum Spanning Trees (275–286)",
+      "pages": [
+        275,
+        286
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "4.5–4.7 (168–186)",
+      "pages": [
+        168,
+        186
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.3 (245–252)",
+      "pages": [
+        245,
+        252
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.21 (762–784)",
+      "pages": [
+        762,
+        784
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "120–127",
+      "pages": [
+        120,
+        127
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "228–231",
+      "pages": [
+        228,
+        231
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "258–267",
+      "pages": [
+        258,
+        267
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1095/F",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1245/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1242/B",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:959/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1513/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1108/F",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:76/A",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:733/F",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1857/G",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1633/E",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Minimum spanning tree",
+      "url": "https://en.wikipedia.org/wiki/Minimum_spanning_tree",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Kruskal's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Kruskal%27s_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Prim's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Prim%27s_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Borůvka's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bor%C5%AFvka%27s_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Single-linkage clustering",
+      "url": "https://en.wikipedia.org/wiki/Single-linkage_clustering",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Reverse-delete algorithm",
+      "url": "https://en.wikipedia.org/wiki/Reverse-delete_algorithm",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "DS-06",
+    "GR-04",
+    "GR-06",
+    "TR-03",
+    "DS-14",
+    "GR-08"
+  ]
+}

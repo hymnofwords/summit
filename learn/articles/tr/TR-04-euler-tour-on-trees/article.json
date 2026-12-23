@@ -1,0 +1,76 @@
+{
+  "id": "TR-04",
+  "title": "Euler tour on trees",
+  "aliases": [],
+  "summaryLine": "entry and exit times, a subtree becomes one range, subtree queries with a BIT, root-to-node path queries with range-update tricks, distinct colours in subtrees (preview of small-to-large)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "trees"
+  ],
+  "ladderBlocks": [
+    76
+  ],
+  "modules": [
+    "D07"
+  ],
+  "sectionOrder": [
+    "TR-04.01",
+    "TR-04.02",
+    "TR-04.03",
+    "TR-04.04",
+    "TR-04.05"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "10.2.2 Subtrees and paths (156–159)",
+      "pages": [
+        156,
+        159
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "\"Subtrees and paths\" (174–176)",
+      "pages": [
+        174,
+        176
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc240_e",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:vertex_add_subtree_sum",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc294_g",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc337_g",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1749/F",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

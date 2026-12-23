@@ -1,0 +1,14 @@
+result: PASS
+tests: 1000
+edgeCases: 5
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: 1.trace.in=sha256:f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04 2.trace.in=sha256:df4e26a04a444901b95afef44e4a96cfae34690fff2ad2c66389c70079cdff2b 3.trace.in=sha256:24ba1e99dc06b19351323aae0d7370243d586475a634b7f6ff7927fbc72cfaed 4.trace.in=sha256:7c468f5e59f2871b946e051445493bbcace531d597edbbcc9935e7d02d025114 all.brute.cpp=sha256:a6151728b2f0bf88a20f95832a70dc1b9791da17dd7aed39940b94ef4d4ae2fc all.edge.txt=sha256:2fbf4f05ee0bea614b94a25e4f53bb3ca24b10ff15841773819866ef9c518aec all.gen.cpp=sha256:447b4f1f42a99f4f3e80467e4df000d1c333be87907b0d3d6a315f3305a5ad9c all.teach.cpp=sha256:f50d8ed4de6d59871e227a349e9efd1dc4a5e72234ebe4fa4e00c8ba3bfcc949 trace.cpp=sha256:9786dd9b4ceaab7f491934ae0820a07250a6e13d3f020d91fc17dd8c7e76155a
+testedAt: 2026-12-21T18:56:51Z
+# suite selection: 1000 random + 5 edge, targets all.teach.cpp vs all.brute.cpp
+# trace 1.trace.md regenerated from trace.cpp
+# trace 2.trace.md regenerated from trace.cpp
+# trace 3.trace.md regenerated from trace.cpp
+# trace 4.trace.md regenerated from trace.cpp

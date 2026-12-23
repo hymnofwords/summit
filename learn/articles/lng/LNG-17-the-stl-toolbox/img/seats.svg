@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="A vector as a row of seats">
+<title>A vector as a row of seats</title>
+<desc>With a spare seat, adding at the end moves nobody; inserting in the middle makes everyone behind move one seat.</desc>
+<rect x="40" y="60" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="110" y="60" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">8</text>
+<rect x="180" y="60" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">15</text>
+<rect x="250" y="60" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">16</text>
+<rect x="320" y="60" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="87.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">23</text>
+<text x="70" y="40" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">v[0]</text>
+<text x="350" y="40" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">v[4]</text>
+<rect x="390" y="60" width="60" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="420" y="87.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">new</text>
+<line x1="420" y1="140" x2="420" y2="112" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="414,118 420,112 426,118" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="160" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">push_back with spare capacity</text>
+<text x="40" y="196" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">instead, insert 7 at index 1:</text>
+<rect x="40" y="208" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="231.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="110" y="208" width="60" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="140" y="231.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">7</text>
+<rect x="180" y="208" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="231.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">8</text>
+<rect x="250" y="208" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="231.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">15</text>
+<rect x="320" y="208" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="231.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">16</text>
+<rect x="390" y="208" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="231.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">23</text>
+<text x="330" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">8, 15, 16, 23 each move one seat to the right</text>
+<text x="560" y="120" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">spare seat</text>
+<text x="560" y="138" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">no shifts</text>
+</svg>

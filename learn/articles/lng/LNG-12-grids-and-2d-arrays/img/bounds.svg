@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Short-circuit bounds check versus sentinel border padding">
+<title>Short-circuit bounds check versus sentinel border padding</title>
+<desc>Left panel shows checking inBounds before indexing g[nr][nc]. Right panel shows a 2 by 2 grid padded inside a 4 by 4 ring of hash walls.</desc>
+<rect x="22" y="34" width="290" height="156" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="167" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1. Guard BEFORE indexing</text>
+<rect x="38" y="76" width="258" height="38" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="167" y="98.78" font-size="10.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">if (inBounds &amp;&amp; g[nr][nc]==&#x27;#&#x27;)</text>
+<rect x="38" y="124" width="258" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="167" y="146.78" font-size="10.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">if (g[nr][nc]==&#x27;#&#x27; &amp;&amp; inBounds)</text>
+<text x="167" y="178" font-size="10.5" font-weight="500" text-anchor="middle" fill="var(--dg-bad)">Indexing first risks undefined behaviour.</text>
+<rect x="336" y="34" width="282" height="156" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="477" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2. Sentinel border of walls</text>
+<rect x="413" y="70" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="427" y="86.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="445" y="70" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="459" y="86.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="477" y="70" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="491" y="86.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="509" y="70" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="523" y="86.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="413" y="97" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="427" y="113.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="445" y="97" width="28" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="459" y="113.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">.</text>
+<rect x="477" y="97" width="28" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="491" y="113.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">.</text>
+<rect x="509" y="97" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="523" y="113.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="413" y="124" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="427" y="140.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="445" y="124" width="28" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="459" y="140.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">.</text>
+<rect x="477" y="124" width="28" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="491" y="140.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">.</text>
+<rect x="509" y="124" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="523" y="140.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="413" y="151" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="427" y="167.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="445" y="151" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="459" y="167.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="477" y="151" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="491" y="167.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<rect x="509" y="151" width="28" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="523" y="167.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">#</text>
+<text x="477" y="184" font-size="10.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Real cells live at 1..H, 1..W; border stops steps.</text>
+<text x="320" y="208" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">inBounds(r, c, H, W):  0 &lt;= r &amp;&amp; r &lt; H &amp;&amp; 0 &lt;= c &amp;&amp; c &lt; W</text>
+</svg>

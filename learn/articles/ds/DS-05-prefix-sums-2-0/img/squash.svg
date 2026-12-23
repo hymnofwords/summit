@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" role="img" aria-label="Squash two rows into one, then solve the one-row problem">
+<title>Squash two rows into one, then solve the one-row problem</title>
+<desc>A three by four grid with the numbers one, minus two, three, minus one; minus four, five, minus six, two; two, two, minus one, three. Rows one and two are highlighted. Below, they are squashed into one row of column sums: minus two, seven, minus seven and five. The best stretch of this row is the single column one with sum seven.</desc>
+<text x="350" y="28" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">pick a top row and a bottom row</text>
+<text x="128" y="78" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">row 0</text>
+<rect x="150" y="50" width="82" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="191" y="77.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="240" y="50" width="82" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="281" y="77.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-2</text>
+<rect x="330" y="50" width="82" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="371" y="77.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="420" y="50" width="82" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="461" y="77.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-1</text>
+<text x="128" y="128" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">row 1</text>
+<rect x="150" y="100" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="191" y="127.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-4</text>
+<rect x="240" y="100" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="281" y="127.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<rect x="330" y="100" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="371" y="127.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-6</text>
+<rect x="420" y="100" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="461" y="127.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<text x="128" y="178" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">row 2</text>
+<rect x="150" y="150" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="191" y="177.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="240" y="150" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="281" y="177.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="330" y="150" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="371" y="177.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-1</text>
+<rect x="420" y="150" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="461" y="177.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<line x1="191" y1="194" x2="191" y2="242" stroke="var(--dg-muted)" stroke-width="2"/>
+<polyline points="185,236 191,242 197,236" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="281" y1="194" x2="281" y2="242" stroke="var(--dg-muted)" stroke-width="2"/>
+<polyline points="275,236 281,242 287,236" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="371" y1="194" x2="371" y2="242" stroke="var(--dg-muted)" stroke-width="2"/>
+<polyline points="365,236 371,242 377,236" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="461" y1="194" x2="461" y2="242" stroke="var(--dg-muted)" stroke-width="2"/>
+<polyline points="455,236 461,242 467,236" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="272" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">sums</text>
+<rect x="150" y="246" width="82" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="191" y="273.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-2</text>
+<rect x="240" y="246" width="82" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="281" y="273.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">7</text>
+<rect x="330" y="246" width="82" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="371" y="273.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-7</text>
+<rect x="420" y="246" width="82" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="461" y="273.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="350" y="318" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">one row of column sums = a 1D problem: here the best stretch is column 1 alone, sum 7</text>
+<text x="350" y="344" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">try every pair of rows (top, bottom): n(n+1)/2 pairs, each solved in m steps</text>
+<text x="350" y="370" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a rectangle of the grid is exactly &quot;a pair of rows + a stretch of columns&quot;</text>
+</svg>

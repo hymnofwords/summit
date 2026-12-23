@@ -1,0 +1,119 @@
+[
+  {
+    "bound": "$n \\le 10$",
+    "complexity": "$O(n!)$",
+    "techniques": [
+      "SRC-01",
+      "SRC-04"
+    ],
+    "sources": [
+      "CPH:30",
+      "GCP:47",
+      "CP4-1:40"
+    ]
+  },
+  {
+    "bound": "$n \\le 20$",
+    "complexity": "$O(2^n \\cdot n)$",
+    "techniques": [
+      "SRC-01",
+      "BITS-02",
+      "DP-04"
+    ],
+    "sources": [
+      "CPH:30",
+      "GCP:47",
+      "CP4-1:40"
+    ]
+  },
+  {
+    "bound": "$n \\le 40$",
+    "complexity": "$O(2^{n/2})$",
+    "techniques": [
+      "SRC-07",
+      "SRC-09"
+    ],
+    "sources": [
+      "CPH:64",
+      "GCP:299"
+    ]
+  },
+  {
+    "bound": "$n \\le 500$",
+    "complexity": "$O(n^3)$",
+    "techniques": [
+      "GR-04",
+      "DP-03",
+      "ALG-06"
+    ],
+    "sources": [
+      "CPH:30",
+      "GCP:47",
+      "CP4-1:40"
+    ]
+  },
+  {
+    "bound": "$n \\le 5000$",
+    "complexity": "$O(n^2)$",
+    "techniques": [
+      "DP-02",
+      "GR-04",
+      "TR-05"
+    ],
+    "sources": [
+      "CPH:30",
+      "GCP:47",
+      "CP4-1:40"
+    ]
+  },
+  {
+    "bound": "$n \\le 2 \\cdot 10^5$",
+    "complexity": "$O(n \\log n)$",
+    "techniques": [
+      "SRT-02",
+      "SRC-03",
+      "DS-07",
+      "DS-08",
+      "DS-09",
+      "GR-04",
+      "TR-03"
+    ],
+    "sources": [
+      "CPH:30",
+      "GCP:47",
+      "CP4-1:40"
+    ]
+  },
+  {
+    "bound": "$n \\le 10^7$",
+    "complexity": "$O(n)$",
+    "techniques": [
+      "DS-02",
+      "SRC-02",
+      "DS-12",
+      "NT-02",
+      "STR-02"
+    ],
+    "sources": [
+      "CPH:30",
+      "GCP:47",
+      "CP4-1:40"
+    ]
+  },
+  {
+    "bound": "$v \\le 10^{18}$",
+    "complexity": "$O(\\log v)$",
+    "techniques": [
+      "LNG-04",
+      "NT-03",
+      "ALG-01",
+      "DP-05",
+      "NT-07"
+    ],
+    "sources": [
+      "CPH:16",
+      "GCP:29",
+      "CP4-1:40"
+    ]
+  }
+]

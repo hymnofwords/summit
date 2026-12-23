@@ -1,0 +1,152 @@
+[
+ {
+  "id": "01",
+  "title": "Corridor without thirteen",
+  "tests": [
+   {
+    "input": "1 200",
+    "expected": "188"
+   },
+   {
+    "input": "0 0",
+    "expected": "1"
+   },
+   {
+    "input": "13 13",
+    "expected": "0"
+   },
+   {
+    "input": "12 14",
+    "expected": "2"
+   },
+   {
+    "input": "1300 1399",
+    "expected": "0"
+   },
+   {
+    "input": "0 1000000000000000000",
+    "expected": "841554882220704500"
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "title": "Page stamps",
+  "tests": [
+   {
+    "input": "1 100 0",
+    "expected": "11"
+   },
+   {
+    "input": "1 1 1",
+    "expected": "1"
+   },
+   {
+    "input": "9 11 1",
+    "expected": "3"
+   },
+   {
+    "input": "99 101 9",
+    "expected": "2"
+   },
+   {
+    "input": "1000 1000 0",
+    "expected": "3"
+   },
+   {
+    "input": "1 1000000000000000 7",
+    "expected": "1500000000000000"
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "title": "Balanced tickets",
+  "tests": [
+   {
+    "input": "1 100",
+    "expected": "45"
+   },
+   {
+    "input": "0 0",
+    "expected": "0"
+   },
+   {
+    "input": "10 10",
+    "expected": "1"
+   },
+   {
+    "input": "11 11",
+    "expected": "0"
+   },
+   {
+    "input": "1000 1100",
+    "expected": "51"
+   },
+   {
+    "input": "0 1000000000000000000",
+    "expected": "168710006292472170"
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "title": "Double lock",
+  "tests": [
+   {
+    "input": "100 4 3 0",
+    "expected": "9"
+   },
+   {
+    "input": "0 7 5 0",
+    "expected": "1"
+   },
+   {
+    "input": "0 7 5 1",
+    "expected": "0"
+   },
+   {
+    "input": "99 1 1 0",
+    "expected": "100"
+   },
+   {
+    "input": "500 100 100 5",
+    "expected": "1"
+   },
+   {
+    "input": "1000000000000000000 97 100 42",
+    "expected": "1735068458805"
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "title": "Spaced codes",
+  "tests": [
+   {
+    "input": "10",
+    "expected": "13"
+   },
+   {
+    "input": "1",
+    "expected": "1"
+   },
+   {
+    "input": "9",
+    "expected": "9"
+   },
+   {
+    "input": "11",
+    "expected": "14"
+   },
+   {
+    "input": "100",
+    "expected": "168"
+   },
+   {
+    "input": "1000000000000000",
+    "expected": "240242409308362717"
+   }
+  ]
+ }
+]

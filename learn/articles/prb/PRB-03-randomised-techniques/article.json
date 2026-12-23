@@ -1,0 +1,155 @@
+{
+  "id": "PRB-03",
+  "title": "Randomised techniques",
+  "aliases": [],
+  "summaryLine": "hashing sets and multisets (random values, XOR hashing), random pivots and random order, failure probability, the birthday paradox, Las Vegas vs Monte Carlo, `mt19937` seeding against hacks, universal hashing, …",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "probabilities",
+    "hashing"
+  ],
+  "ladderBlocks": [
+    117
+  ],
+  "modules": [
+    "E15"
+  ],
+  "sectionOrder": [
+    "PRB-03.01",
+    "PRB-03.02",
+    "PRB-03.03",
+    "PRB-03.04",
+    "PRB-03.05",
+    "PRB-03.06",
+    "PRB-03.07",
+    "PRB-03.08",
+    "PRB-03.09"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "ch.13 Randomized Algorithms (733–800)",
+      "pages": [
+        733,
+        800
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ch.6 (186–208)",
+      "pages": [
+        186,
+        208
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.5 (184–220), 11.3 (380–393)",
+      "pages": [
+        184,
+        220
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        380,
+        393
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "(241–243)",
+      "pages": [
+        241,
+        243
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "195–197",
+      "pages": [
+        195,
+        197
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "270–277, 295–322",
+      "pages": [
+        270,
+        277
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "SHP continuation",
+      "pages": [
+        295,
+        322
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "798",
+      "pages": [
+        798,
+        798
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc250_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc367_f",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc272_g",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1641/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1957/F2",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1746/F",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

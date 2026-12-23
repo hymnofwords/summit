@@ -1,0 +1,267 @@
+{
+  "id": "DP-01",
+  "title": "Dynamic programming I",
+  "aliases": [
+    "dynamic programming",
+    "dp",
+    "dp state",
+    "dp transition",
+    "recurrence",
+    "memoisation",
+    "memoization",
+    "top-down dp",
+    "bottom-up dp",
+    "tabulation",
+    "optimal substructure",
+    "overlapping subproblems",
+    "counting dp",
+    "dp with min or max",
+    "ordered versus unordered counting",
+    "grid dp",
+    "largest square of free cells",
+    "digit step dp",
+    "dp with several situations",
+    "cooldown dp",
+    "longest zigzag subsequence",
+    "rod cutting",
+    "split into k blocks",
+    "state sentence"
+  ],
+  "summaryLine": "states and transitions, memoisation vs a table, counting ways, minimum and maximum cost, when the order matters, steps and digits, grid DP, more than one state per position, writing what the state means before coding",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "dp"
+  ],
+  "ladderBlocks": [
+    48
+  ],
+  "modules": [
+    "C03"
+  ],
+  "sectionOrder": [
+    "DP-01.01",
+    "DP-01.02",
+    "DP-01.03",
+    "DP-01.04",
+    "DP-01.05",
+    "DP-01.06",
+    "DP-01.07",
+    "DP-01.08",
+    "DP-01.09"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.7 Dynamic programming (75–82)",
+      "pages": [
+        75,
+        82
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.3 Dynamic Programming (115–126)",
+      "pages": [
+        115,
+        126
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "6.1 (83–88)",
+      "pages": [
+        83,
+        88
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "3.5 (194–219)",
+      "pages": [
+        194,
+        219
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "14.1, 14.3 (482–494, 506–520)",
+      "pages": [
+        482,
+        494
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        506,
+        520
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "83–92",
+      "pages": [
+        83,
+        92
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "161–167",
+      "pages": [
+        161,
+        167
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "481–520",
+      "pages": [
+        481,
+        520
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "277–292",
+      "pages": [
+        277,
+        292
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "321–328",
+      "pages": [
+        321,
+        328
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "EPI",
+      "section": "71",
+      "pages": [
+        71,
+        71
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:910/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1182/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1339/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1359/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1472/C",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1899/C",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1946/B",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1706/B",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1992/D",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:363/B",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Memoization",
+      "url": "https://en.wikipedia.org/wiki/Memoization",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Optimal substructure",
+      "url": "https://en.wikipedia.org/wiki/Optimal_substructure",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Overlapping subproblems",
+      "url": "https://en.wikipedia.org/wiki/Overlapping_subproblems",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Cutting stock problem",
+      "url": "https://en.wikipedia.org/wiki/Cutting_stock_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Partition (number theory)",
+      "url": "https://en.wikipedia.org/wiki/Partition_(number_theory)",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADH-01",
+    "DP-02",
+    "DP-03",
+    "DP-04",
+    "DP-05",
+    "DP-07",
+    "DP-09",
+    "GR-03",
+    "GR-04",
+    "NT-03"
+  ]
+}

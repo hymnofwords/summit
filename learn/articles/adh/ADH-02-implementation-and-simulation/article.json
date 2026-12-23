@@ -1,0 +1,182 @@
+{
+  "id": "ADH-02",
+  "title": "Implementation and simulation",
+  "aliases": [
+    "implementation",
+    "simulation",
+    "implementation problem",
+    "long statement",
+    "rule list",
+    "counter",
+    "flag",
+    "streak",
+    "running maximum",
+    "clean code",
+    "refactoring",
+    "direction table",
+    "magic number",
+    "rotate",
+    "swap",
+    "rotation offset",
+    "track one element",
+    "step budget",
+    "speed target",
+    "split times",
+    "skeleton"
+  ],
+  "summaryLine": "Reading long statements in three passes (shape, pencil, sample by hand), turning each rule into one small piece of code in statement order, counters and flags (streaks, peaks, the last run), clean-code habits for contests (names, tables, constants, one job per function), simulating arrays with swaps and rotations by moving a marker or following one element, and speed targets: split times for your own routine and step budgets for the program.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "implementation"
+  ],
+  "ladderBlocks": [
+    20
+  ],
+  "modules": [
+    "A02",
+    "B12"
+  ],
+  "sectionOrder": [
+    "ADH-02.01",
+    "ADH-02.02",
+    "ADH-02.03",
+    "ADH-02.04",
+    "ADH-02.05",
+    "ADH-02.06"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "ch.4 Implementation Problems: The Recipe, Game Rank, Mate in One (refactoring)",
+      "pages": [
+        81,
+        98
+      ],
+      "role": "required",
+      "note": "Why long implementation problems fail, structured code, assert, refactoring by finding the common shape"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.6 The Ad Hoc Problems: categories and practice problems",
+      "pages": [
+        63,
+        70
+      ],
+      "role": "also",
+      "note": "Kinds of ad hoc and simulation problems, time-waster problems, reading carefully"
+    },
+    {
+      "book": "LFC2",
+      "section": "tasks tagged \"implementation\"",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Supporting practice set (tasks tagged during build)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc085_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc088_b",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc083_b",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc090_b",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc089_b",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc091_b",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc092_b",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc095_b",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::rotate",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/rotate",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::swap",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/swap",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::min",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/min",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::set",
+      "url": "https://en.cppreference.com/w/cpp/container/set",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — switch statement",
+      "url": "https://en.cppreference.com/w/cpp/language/switch",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — constexpr",
+      "url": "https://en.cppreference.com/w/cpp/language/constexpr",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Code refactoring",
+      "url": "https://en.wikipedia.org/wiki/Code_refactoring",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Simulation",
+      "url": "https://en.wikipedia.org/wiki/Simulation",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Modular arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Modular_arithmetic",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "ADH-01",
+    "ADH-03",
+    "LNG-08",
+    "LNG-09",
+    "LNG-12",
+    "CON-03",
+    "CPX-01",
+    "SRC-01"
+  ]
+}

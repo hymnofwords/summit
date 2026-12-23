@@ -1,0 +1,217 @@
+{
+  "id": "STR-04",
+  "title": "Suffix array and Aho–Corasick",
+  "aliases": [
+    "suffix array",
+    "sort all suffixes",
+    "prefix doubling",
+    "rank pairs",
+    "string index",
+    "LCP array",
+    "Kasai",
+    "longest common prefix of neighbours",
+    "height array",
+    "linear after suffix array",
+    "number of distinct substrings",
+    "count unique substrings",
+    "subtract LCP",
+    "each prefix of each suffix",
+    "quadratic answer",
+    "substring search with suffix array",
+    "count occurrences of pattern",
+    "binary search on suffixes",
+    "many queries one text",
+    "block of the array",
+    "longest repeated substring",
+    "maximum LCP",
+    "appears at least twice",
+    "duplicate fragment",
+    "repeat with overlap",
+    "k-th smallest substring",
+    "order of distinct substrings",
+    "skip blocks of new substrings",
+    "lexicographic rank",
+    "walk the suffix array",
+    "Aho-Corasick",
+    "many patterns at once",
+    "failure links",
+    "trie automaton",
+    "multi pattern matching",
+    "count occurrences of every pattern",
+    "propagate counts up links",
+    "link tree",
+    "dictionary of patterns",
+    "one pass then accumulate",
+    "first occurrence of each pattern",
+    "earliest position",
+    "minimum over link subtree",
+    "many patterns first position",
+    "stream matching",
+    "AtCoder Library",
+    "atcoder::suffix_array",
+    "z_algorithm",
+    "lcp_array",
+    "library string tools",
+    "suffix array of integers"
+  ],
+  "summaryLine": "suffix array by prefix doubling, LCP array (Kasai), counting distinct substrings, substring search, longest repeated substring, the k-th substring, building the Aho–Corasick automaton, counting occurrences, fir…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "strings",
+    "string suffix structures"
+  ],
+  "ladderBlocks": [
+    109
+  ],
+  "modules": [
+    "F07"
+  ],
+  "sectionOrder": [
+    "STR-04.01",
+    "STR-04.02",
+    "STR-04.03",
+    "STR-04.04",
+    "STR-04.05",
+    "STR-04.06",
+    "STR-04.07",
+    "STR-04.08",
+    "STR-04.09",
+    "STR-04.10"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "14.4 Suffix arrays (262–265) and 14.5.2 Pattern matching automata (267)",
+      "pages": [
+        262,
+        265
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        267,
+        267
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "6.5 (74–90)",
+      "pages": [
+        74,
+        90
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "32.5 (1270–1292)",
+      "pages": [
+        1270,
+        1292
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "262–268",
+      "pages": [
+        262,
+        268
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "79–90",
+      "pages": [
+        79,
+        90
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "460–463",
+      "pages": [
+        460,
+        463
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:271/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:128/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:123/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:427/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:873/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:963/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1202/E",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Suffix array",
+      "url": "https://cp-algorithms.com/string/suffix-array.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Aho-Corasick",
+      "url": "https://cp-algorithms.com/string/aho_corasick.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Suffix array",
+      "url": "https://usaco.guide/adv/suffix-array",
+      "kind": "guide"
+    },
+    {
+      "title": "AtCoder Library - String",
+      "url": "https://atcoder.github.io/ac-library/production/document_en/string.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "STR-01",
+    "STR-02",
+    "STR-03"
+  ]
+}

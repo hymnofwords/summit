@@ -1,0 +1,195 @@
+{
+  "seed": 20270124,
+  "suites": [
+    {
+      "name": "degrees",
+      "targets": [
+        "degrees.teach.cpp",
+        "degrees.contest.cpp"
+      ],
+      "brute": "degrees.brute.cpp",
+      "gen": "degrees.gen.cpp",
+      "edge": "degrees.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "inout",
+      "targets": [
+        "inout.teach.cpp",
+        "inout.contest.cpp"
+      ],
+      "brute": "inout.brute.cpp",
+      "gen": "inout.gen.cpp",
+      "edge": "inout.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "twohop",
+      "targets": [
+        "twohop.teach.cpp",
+        "twohop.contest.cpp"
+      ],
+      "brute": "twohop.brute.cpp",
+      "gen": "twohop.gen.cpp",
+      "edge": "twohop.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "heavy",
+      "targets": [
+        "heavy.teach.cpp",
+        "heavy.contest.cpp"
+      ],
+      "brute": "heavy.brute.cpp",
+      "gen": "heavy.gen.cpp",
+      "edge": "heavy.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "triangles",
+      "targets": [
+        "triangles.teach.cpp",
+        "triangles.contest.cpp"
+      ],
+      "brute": "triangles.brute.cpp",
+      "gen": "triangles.gen.cpp",
+      "edge": "triangles.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "closure",
+      "targets": [
+        "closure.teach.cpp",
+        "closure.contest.cpp"
+      ],
+      "brute": "closure.brute.cpp",
+      "gen": "closure.gen.cpp",
+      "edge": "closure.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "csr",
+      "targets": [
+        "csr.teach.cpp",
+        "csr.contest.cpp"
+      ],
+      "brute": "csr.brute.cpp",
+      "gen": "csr.gen.cpp",
+      "edge": "csr.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "cheapest",
+      "targets": [
+        "cheapest.teach.cpp",
+        "cheapest.contest.cpp"
+      ],
+      "brute": "cheapest.brute.cpp",
+      "gen": "cheapest.gen.cpp",
+      "edge": "cheapest.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "reach",
+      "targets": [
+        "reach.teach.cpp",
+        "reach.contest.cpp"
+      ],
+      "brute": "reach.brute.cpp",
+      "gen": "reach.gen.cpp",
+      "edge": "reach.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lamps",
+      "targets": [
+        "lamps.teach.cpp",
+        "lamps.contest.cpp"
+      ],
+      "brute": "lamps.brute.cpp",
+      "gen": "lamps.gen.cpp",
+      "edge": "lamps.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "multi",
+      "targets": [
+        "multi.teach.cpp",
+        "multi.contest.cpp"
+      ],
+      "brute": "multi.brute.cpp",
+      "gen": "multi.gen.cpp",
+      "edge": "multi.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "parents",
+      "targets": [
+        "parents.teach.cpp",
+        "parents.contest.cpp"
+      ],
+      "brute": "parents.brute.cpp",
+      "gen": "parents.gen.cpp",
+      "edge": "parents.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "degrees.trace.cpp",
+      "out": "degrees.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "adjlist.trace.cpp",
+      "out": "adjlist.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "matrix.trace.cpp",
+      "out": "matrix.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "rows.trace.cpp",
+      "out": "rows.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "implicit.trace.cpp",
+      "out": "implicit.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "input.trace.cpp",
+      "out": "input.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "reps.run.cpp",
+      "build": "release",
+      "out": "reps.run.md"
+    },
+    {
+      "src": "twohop.run.cpp",
+      "build": "release",
+      "out": "twohop.run.md"
+    },
+    {
+      "src": "tri.run.cpp",
+      "build": "release",
+      "out": "tri.run.md"
+    },
+    {
+      "src": "closure.run.cpp",
+      "build": "release",
+      "out": "closure.run.md"
+    }
+  ]
+}

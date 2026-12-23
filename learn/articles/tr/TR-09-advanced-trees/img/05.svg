@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Everything except one neighbour">
+<title>Everything except one neighbour</title>
+<desc>A vertex with three neighbours sending 2, 3 and 4. The message back to the middle neighbour is 2 times 4, taken from a prefix product and a suffix product.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Everything except one neighbour</text>
+<line x1="66.3" y1="89.8" x2="128.6" y2="127.1" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="119.6,126.8 128.6,127.1 124.0,119.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="211" x2="150" y2="165" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="154.3,172.9 150.0,165.0 145.7,172.9" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="233.7" y1="89.8" x2="171.4" y2="127.1" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="176.0,119.4 171.4,127.1 180.4,126.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138.4 158.7 Q122.0 185.0 138.4 211.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="130.5,206.9 138.4,211.3 137.9,202.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="119.189" y="189.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">8</text>
+<text x="388" y="85" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">factors</text>
+<rect x="400" y="62" width="56" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="428" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="462" y="62" width="56" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="524" y="62" width="56" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="552" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="388" y="141" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">before</text>
+<rect x="400" y="118" width="56" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="428" y="141.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="462" y="118" width="56" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="141.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="524" y="118" width="56" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="552" y="141.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="388" y="197" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">behind</text>
+<rect x="400" y="174" width="56" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="428" y="197.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<rect x="462" y="174" width="56" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="197.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="524" y="174" width="56" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="552" y="197.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="490" y="238" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">before * behind = 2 * 4 = 8</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no division: it also works when a factor is 0 modulo the prime</text>
+<rect x="128" y="118" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="146.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v</text>
+<rect x="31" y="61" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="50" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="131" y="211" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="231" y="61" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+</svg>

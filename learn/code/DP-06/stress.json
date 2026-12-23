@@ -1,0 +1,92 @@
+{
+ "seed": 20270606,
+ "suites": [
+  {
+   "name": "jars",
+   "targets": [
+    "jars.teach.cpp",
+    "jars.contest.cpp"
+   ],
+   "brute": "jars.brute.cpp",
+   "gen": "jars.gen.cpp",
+   "edge": "jars.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-7"
+  },
+  {
+   "name": "coins",
+   "targets": [
+    "coins.teach.cpp",
+    "coins.contest.cpp"
+   ],
+   "brute": "coins.brute.cpp",
+   "gen": "coins.gen.cpp",
+   "edge": "coins.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-8"
+  },
+  {
+   "name": "grid",
+   "targets": [
+    "grid.teach.cpp",
+    "grid.contest.cpp"
+   ],
+   "brute": "grid.brute.cpp",
+   "gen": "grid.gen.cpp",
+   "edge": "grid.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "perm",
+   "targets": [
+    "perm.teach.cpp",
+    "perm.contest.cpp"
+   ],
+   "brute": "perm.brute.cpp",
+   "gen": "perm.gen.cpp",
+   "edge": "perm.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dice",
+   "targets": [
+    "dice.teach.cpp",
+    "dice.contest.cpp"
+   ],
+   "brute": "dice.brute.cpp",
+   "gen": "dice.gen.cpp",
+   "edge": "dice.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "jars.trace.cpp",
+   "out": "jars.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "coins.trace.cpp",
+   "out": "coins.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "grid.trace.cpp",
+   "out": "grid.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "perm.trace.cpp",
+   "out": "perm.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dice.trace.cpp",
+   "out": "dice.trace.md",
+   "build": "release"
+  }
+ ]
+}

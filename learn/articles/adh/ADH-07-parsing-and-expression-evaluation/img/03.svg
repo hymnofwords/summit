@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="The tree of 2 + 3 * 4">
+<title>The tree of 2 + 3 * 4</title>
+<desc>Plus is the root. Its left child is 2, its right child is times, whose children are 3 and 4. The node vector lists the children before the parent.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">The tree of 2 + 3 * 4</text>
+<line x1="186.6" y1="83.4" x2="145.6" y2="124.4" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="148.1,115.8 145.6,124.4 154.2,121.9" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="213.4" y1="83.4" x2="254.4" y2="124.4" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="245.8,121.9 254.4,124.4 251.9,115.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="258.3" y1="154.9" x2="228.6" y2="192.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="230.1,183.8 228.6,192.7 236.9,189.2" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="281.7" y1="154.9" x2="311.4" y2="192.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="303.1,189.2 311.4,192.7 309.9,183.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="90" width="38" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="419" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="419" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="443" y="90" width="38" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="462" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="486" y="90" width="38" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="505" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="505" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="529" y="90" width="38" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="548" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">*</text>
+<text x="548" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="572" y="90" width="38" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="591" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+</text>
+<text x="591" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="505" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">node vector</text>
+<text x="505" y="172" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">* joins 1 and 2: 12</text>
+<text x="505" y="196" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+ joins 0 and 3: 14</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">children come first, so one pass from left to right computes every value</text>
+<rect x="181" y="51" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="76.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+</text>
+<rect x="111" y="121" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="146.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="251" y="121" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="270" y="146.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">*</text>
+<rect x="196" y="191" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="306" y="191" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="325" y="216.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+</svg>

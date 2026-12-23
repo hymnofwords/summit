@@ -1,0 +1,92 @@
+[
+ {
+  "id": "01",
+  "title": "The two work crews",
+  "tests": [
+   {
+    "input": "2\n1 2 3 4\n5 6 7 8\n",
+    "expected": "5 16 22 60"
+   },
+   {
+    "input": "0\n3\n4\n",
+    "expected": "12"
+   },
+   {
+    "input": "1\n2 3\n5 7\n",
+    "expected": "10 29"
+   },
+   {
+    "input": "2\n1 1 1 1\n1 1 1 1\n",
+    "expected": "1 2 2 4"
+   },
+   {
+    "input": "1\n1000000006 1000000006\n1000000006 1000000006\n",
+    "expected": "1 2"
+   },
+   {
+    "input": "3\n1 0 2 0 3 0 0 1\n0 4 0 1 0 0 2 5\n",
+    "expected": "0 4 0 9 0 12 2 8"
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "title": "The study groups",
+  "tests": [
+   {
+    "input": "3 2\n0 1\n1 2\n",
+    "expected": "3"
+   },
+   {
+    "input": "1 0\n",
+    "expected": "1"
+   },
+   {
+    "input": "3 3\n0 1\n1 2\n0 2\n",
+    "expected": "5"
+   },
+   {
+    "input": "4 2\n0 1\n2 3\n",
+    "expected": "4"
+   },
+   {
+    "input": "4 6\n0 1\n0 2\n0 3\n1 2\n1 3\n2 3\n",
+    "expected": "15"
+   },
+   {
+    "input": "5 5\n0 1\n1 2\n2 3\n3 4\n4 0\n",
+    "expected": "11"
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "title": "The two machines",
+  "tests": [
+   {
+    "input": "1\n1 2\n3 4\n",
+    "expected": "3 18"
+   },
+   {
+    "input": "0\n3\n4\n",
+    "expected": "12"
+   },
+   {
+    "input": "2\n1 2 3 4\n5 6 7 8\n",
+    "expected": "5 28 43 184"
+   },
+   {
+    "input": "2\n0 1 0 0\n0 0 1 0\n",
+    "expected": "0 0 0 1"
+   },
+   {
+    "input": "1\n1000000006 1000000006\n1000000006 1000000006\n",
+    "expected": "1 3"
+   },
+   {
+    "input": "3\n1 1 1 1 1 1 1 1\n2 0 0 0 0 0 0 0\n",
+    "expected": "2 2 2 2 2 2 2 2"
+   }
+  ]
+ }
+]

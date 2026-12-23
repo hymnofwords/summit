@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A row of numbers and a table of best sums">
+<title>A row of numbers and a table of best sums</title>
+<desc>A row of six numbers: two, seven, nine, three, one, eight. Below it a table with seven cells, best zero to best six, holding zero, two, seven, eleven, eleven, twelve, nineteen. Each table cell is built from the two cells to its left.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">one question per cell: best[i] = the largest sum using only the first i numbers</text>
+<text x="40" y="95" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">numbers</text>
+<rect x="130" y="70" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="90" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="160" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no. 1</text>
+<rect x="220" y="70" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="90" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="250" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no. 2</text>
+<rect x="310" y="70" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="340" y="90" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="340" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no. 3</text>
+<rect x="400" y="70" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="90" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="430" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no. 4</text>
+<rect x="490" y="70" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="520" y="90" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="520" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no. 5</text>
+<rect x="580" y="70" width="60" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="90" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="610" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no. 6</text>
+<text x="40" y="205" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">best[i]</text>
+<rect x="40" y="180" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="75" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="75" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">i = 0</text>
+<rect x="138" y="180" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="173" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="173" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">i = 1</text>
+<rect x="236" y="180" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="271" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="271" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">i = 2</text>
+<rect x="334" y="180" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="369" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">11</text>
+<text x="369" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">i = 3</text>
+<rect x="432" y="180" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="467" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">11</text>
+<text x="467" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">i = 4</text>
+<rect x="530" y="180" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="565" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<text x="565" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">i = 5</text>
+<rect x="628" y="180" width="70" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="663" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">19</text>
+<text x="663" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">i = 6</text>
+<text x="360" y="265" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best[i] = the larger of  best[i-1]  (skip number i)  and  number i + best[i-2]  (take it)</text>
+</svg>

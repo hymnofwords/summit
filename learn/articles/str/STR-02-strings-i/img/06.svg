@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Matching automaton for abab">
+<title>Matching automaton for abab</title>
+<desc>Five states in a row with forward arrows labelled a, b, a, b.</desc>
+<text x="320" y="22" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">States = how much of &quot;abab&quot; you hold</text>
+<rect x="40" y="90" width="60" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="111" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<text x="70" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-</text>
+<rect x="170" y="90" width="60" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="111" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="200" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a</text>
+<rect x="300" y="90" width="60" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="111" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="330" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ab</text>
+<rect x="430" y="90" width="60" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="111" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="460" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">aba</text>
+<rect x="560" y="90" width="60" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="590" y="111" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="590" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">abab</text>
+<line x1="100" y1="113" x2="170" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="164,107 170,113 164,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a</text>
+<line x1="230" y1="113" x2="300" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="294,107 300,113 294,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="265" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">b</text>
+<line x1="360" y1="113" x2="430" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="424,107 430,113 424,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="395" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a</text>
+<line x1="490" y1="113" x2="560" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="554,107 560,113 554,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="525" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">b</text>
+<line x1="590" y1="136" x2="590" y2="180" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="590" y1="180" x2="330" y2="180" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="330" y1="180" x2="330" y2="136" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="324,142 330,136 336,142" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="172" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">from 4, read a: go to 3</text>
+<line x1="460" y1="90" x2="460" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="460" y1="60" x2="200" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="200" y1="60" x2="200" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="194,84 200,90 206,84" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="52" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">from 3, read a: go to 1</text>
+<text x="320" y="230" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Every state has one arrow for every letter. Only some are drawn.</text>
+</svg>

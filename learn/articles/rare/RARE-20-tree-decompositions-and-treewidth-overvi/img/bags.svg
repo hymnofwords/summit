@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="A ring and its bags">
+<title>A ring and its bags</title>
+<desc>Four stations in a ring, grouped into overlapping bags in a tree.</desc>
+<rect x="110" y="40" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="63.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="190" y="110" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="110" y="180" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="203.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<rect x="30" y="110" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="50" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
+<line x1="150" y1="66" x2="190" y2="112" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="190" y1="140" x2="150" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="110" y1="190" x2="70" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="70" y1="112" x2="110" y2="66" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="300" y="108" width="66" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="333" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A B D</text>
+<rect x="382" y="108" width="66" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="415" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B C D</text>
+<line x1="366" y1="128" x2="382" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="376,122 382,128 376,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="464" y="108" width="66" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="497" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C D</text>
+<line x1="448" y1="128" x2="464" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="458,122 464,128 458,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="546" y="108" width="66" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="579" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
+<line x1="530" y1="128" x2="546" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="540,122 546,128 540,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

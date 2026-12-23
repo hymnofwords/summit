@@ -1,0 +1,135 @@
+{
+ "seed": 20271001,
+ "suites": [
+  {
+   "name": "table",
+   "targets": [
+    "table.teach.cpp",
+    "table.contest.cpp"
+   ],
+   "brute": "table.brute.cpp",
+   "gen": "table.gen.cpp",
+   "edge": "table.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "kth",
+   "targets": [
+    "kth.teach.cpp",
+    "kth.contest.cpp"
+   ],
+   "brute": "kth.brute.cpp",
+   "gen": "kth.gen.cpp",
+   "edge": "kth.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lca",
+   "targets": [
+    "lca.teach.cpp",
+    "lca.contest.cpp"
+   ],
+   "brute": "lca.brute.cpp",
+   "gen": "lca.gen.cpp",
+   "edge": "lca.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "dist",
+   "targets": [
+    "dist.teach.cpp",
+    "dist.contest.cpp"
+   ],
+   "brute": "dist.brute.cpp",
+   "gen": "dist.gen.cpp",
+   "edge": "dist.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pathmax",
+   "targets": [
+    "pathmax.teach.cpp",
+    "pathmax.contest.cpp"
+   ],
+   "brute": "pathmax.brute.cpp",
+   "gen": "pathmax.gen.cpp",
+   "edge": "pathmax.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "functional",
+   "targets": [
+    "functional.teach.cpp",
+    "functional.contest.cpp"
+   ],
+   "brute": "functional.brute.cpp",
+   "gen": "functional.gen.cpp",
+   "edge": "functional.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "euler",
+   "targets": [
+    "euler.teach.cpp",
+    "euler.contest.cpp"
+   ],
+   "brute": "euler.brute.cpp",
+   "gen": "euler.gen.cpp",
+   "edge": "euler.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "offline",
+   "targets": [
+    "offline.teach.cpp",
+    "offline.contest.cpp"
+   ],
+   "brute": "offline.brute.cpp",
+   "gen": "offline.gen.cpp",
+   "edge": "offline.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "table.trace.cpp",
+   "out": "table.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "kth.trace.cpp",
+   "out": "kth.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lca.trace.cpp",
+   "out": "lca.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dist.trace.cpp",
+   "out": "dist.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pathmax.trace.cpp",
+   "out": "pathmax.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "functional.trace.cpp",
+   "out": "functional.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "euler.trace.cpp",
+   "out": "euler.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "offline.trace.cpp",
+   "out": "offline.trace.md",
+   "build": "release"
+  }
+ ]
+}

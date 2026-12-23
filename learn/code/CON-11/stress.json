@@ -1,0 +1,57 @@
+{
+ "seed": 20272211,
+ "suites": [
+  {
+   "name": "toll",
+   "targets": [
+    "toll.teach.cpp",
+    "toll.contest.cpp"
+   ],
+   "brute": "toll.brute.cpp",
+   "gen": "toll.gen.cpp",
+   "edge": "toll.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "task01",
+   "targets": [
+    "task01.cpp"
+   ],
+   "brute": "task01.brute.cpp",
+   "gen": "task01.gen.cpp",
+   "edge": "task01.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "task02",
+   "targets": [
+    "task02.cpp"
+   ],
+   "brute": "task02.brute.cpp",
+   "gen": "task02.gen.cpp",
+   "edge": "task02.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "task03",
+   "targets": [
+    "task03.cpp"
+   ],
+   "brute": "task03.brute.cpp",
+   "gen": "task03.gen.cpp",
+   "edge": "task03.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "toll.trace.cpp",
+   "out": "toll.trace.md",
+   "build": "release"
+  }
+ ]
+}

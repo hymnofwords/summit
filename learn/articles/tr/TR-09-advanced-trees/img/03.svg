@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Distances from 6 to the marked vertices 0 and 5">
+<title>Distances from 6 to the marked vertices 0 and 5</title>
+<desc>Tree with centroid 2. Query vertex 6 asks centroid 2, total 8, subtracts what came from its own branch, 4, and asks centroid 4, total 2. The sum is 6.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Distances from 6 to the marked vertices 0 and 5</text>
+<line x1="58" y1="140" x2="112" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="148" y1="140" x2="212" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="230" y1="158" x2="230" y2="197" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="248" y1="140" x2="312" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="344.8" y1="129.8" x2="395.2" y2="95.2" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="344.8" y1="150.2" x2="395.2" y2="184.8" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<rect x="292" y="48" width="150" height="178" rx="14" fill="none" stroke="var(--dg-accent)" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="304" y="66" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">own branch</text>
+<text x="40" y="180" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">marked</text>
+<text x="410" y="222" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">asks</text>
+<text x="460" y="80" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">centroid 2: 4 + 4 = 8</text>
+<text x="460" y="102" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">0 and 5, both through 2</text>
+<text x="460" y="132" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">minus 5 through 2: 4</text>
+<text x="460" y="162" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">centroid 4: 1 + 1 = 2</text>
+<text x="460" y="194" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">8 - 4 + 2 = 6</text>
+<text x="320" y="262" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">real distances: 6 to 0 is 4, 6 to 5 is 2</text>
+<text x="320" y="304" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">without the subtraction vertex 5 would be counted twice, once with a detour</text>
+<rect x="22" y="122" width="36" height="36" rx="18.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="40" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="112" y="122" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="212" y="122" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="212" y="197" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="220.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="312" y="122" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="392" y="67" width="36" height="36" rx="18.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="410" y="90.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="392" y="177" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="200.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+</svg>

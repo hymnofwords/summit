@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Whole division cuts towards zero">
+<title>Whole division cuts towards zero</title>
+<desc>23 / 6 is 3.83 and is cut to 3. -23 / 6 is -3.83 and is cut to -3, which is the larger whole number. Rounding down gives -4.</desc>
+<line x1="23" y1="130" x2="617" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="56" y1="122" x2="56" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="56" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">−4</text>
+<line x1="122" y1="122" x2="122" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="122" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">−3</text>
+<line x1="188" y1="122" x2="188" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="188" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">−2</text>
+<line x1="254" y1="122" x2="254" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="254" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">−1</text>
+<line x1="320" y1="122" x2="320" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="320" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0</text>
+<line x1="386" y1="122" x2="386" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="386" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<line x1="452" y1="122" x2="452" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="452" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<line x1="518" y1="122" x2="518" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="518" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<line x1="584" y1="122" x2="584" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="584" y="160" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="568.78" y="126" width="8" height="8" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<line x1="572.78" y1="126" x2="572.78" y2="84" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="572.78" y1="84" x2="518" y2="84" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="524,78 518,84 524,90" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="518" y1="84" x2="518" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="544.4" y="52" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">23 / 6</text>
+<text x="544.4" y="72" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">gives 3</text>
+<rect x="63.22" y="126" width="8" height="8" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<line x1="67.22" y1="126" x2="67.22" y2="84" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="67.22" y1="84" x2="122" y2="84" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="116,78 122,84 116,90" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="122" y1="84" x2="122" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="95.6" y="52" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">-23 / 6</text>
+<text x="95.6" y="72" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">gives −3</text>
+<line x1="67.22" y1="190" x2="56" y2="190" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="62,184 56,190 62,196" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="67.22" y1="136" x2="67.22" y2="190" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="49.4" y="214" font-size="13.5" font-weight="600" text-anchor="start" fill="var(--dg-ok)">rounded down: −4</text>
+<text x="320" y="110" font-size="13.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">both cuts go towards 0</text>
+<text x="572.78" y="214" font-size="13.5" font-weight="600" text-anchor="end" fill="var(--dg-ok)">rounded down: 3, the same</text>
+</svg>

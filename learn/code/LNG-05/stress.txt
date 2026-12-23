@@ -1,0 +1,105 @@
+result: PASS
+tests: 16000
+edgeCases: 65
+seed: 20261219
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: asked.trace.cpp=sha256:c36413ab752f1b121453ce15a51b6ccdd73f0c5c8d4e13929e2c45bfeeaf9702 assign-bug.cpp=sha256:7e2a27b2b01924a9edf92e780a8b50c09f144c6388b00a4135e0df5f621e0098 basics.cpp=sha256:5f6421bf2bf4e7bffbd4cffe4cede689b07576e0cd6c507890fb0e74b3f8185a booking.brute.cpp=sha256:91cc54e44d4208760adb37f34e0c066f58825d01a22f41f1fc09418d0448f3f6 booking.contest.cpp=sha256:d79f822fe55cfbd9ed03c126d8a5a25f359454fe53dd62a47ec7cf400ca32ca7 booking.edge.txt=sha256:4f313722505bebe413c972ce104a8c18434d710372a1e72ce3bda5edda0f0760 booking.gen.cpp=sha256:90be21a7181e5cba8b6b72e85e3f19d4d7425f80e62334279e361f3ca3e8fe30 booking.in=sha256:4f313722505bebe413c972ce104a8c18434d710372a1e72ce3bda5edda0f0760 booking.teach.cpp=sha256:d885479ea605623c3e6bf930c6ff0aa3c723ed5c30aa4a007dfef6ae72fd88e7 buses.brute.cpp=sha256:735949bea632b3e51c2a2e33e05359d53f84f783cb77bed9c35d725b9981e309 buses.contest.cpp=sha256:f1ab6d2bdcf81ac628002aeaa190dc29aab3f9ff16063e53af000525aa7d5f8e buses.edge.txt=sha256:08256745419d8697cccb49c75b7f217a3b2219e11dfdee3a27bd624d22900d53 buses.gen.cpp=sha256:0e9e3c4eb870960301a1eb05e56cbbb40d12f8ce77d22d7bcdaa91b6db6a3910 buses.in=sha256:ecfdca4a8d7f26d97a8a4cf1645089176ecc53a80f612eddb2f634270824b442 buses.teach.cpp=sha256:e3cc5c0487ed3eac70bb23828ac67e841c1e876a1466e64adebe9ad96498bd94 carousel.brute.cpp=sha256:9db602840b1f8e4522cdb1803120f3ce444c40beec3a2e055b7440a6290e4e35 carousel.contest.cpp=sha256:40eb7cd5d8f8ca7941d3204e69998fe9bfbfd02dbb92e9765cb52516f7b17bb4 carousel.edge.txt=sha256:b88ba34a1e138ac42a4e0a3fdad7cb1eb55654ff2cb5a8b43e6a408d92a21421 carousel.gen.cpp=sha256:2f531607cdf2ae52dae27cf3213d2da2a696a64d08d757168a98dd432672a0c7 carousel.in=sha256:52e2f694d38e14c857da617e37539dcd8faaeddc4de2660eca110406adc4c1c9 carousel.teach.cpp=sha256:cc2268819e0b326a610b506220e5d69a3f56af1f5e44a15ade890876a0bb70de ceil-bug.cpp=sha256:4f012105b20d7068b35445163a55533aa1b04f058bdb24976f59a6f851cb9eb7 chain-bug.cpp=sha256:28f7900bf564d80d30000a78af8205c10adbd483be9f5f377bb7cde98ead5aa7 chain.cpp=sha256:b9d9f75db2b8b20de27329e3634c6c194c5491d05086a3cb518c92561dc1072e chapter.brute.cpp=sha256:509498cf878e80533f6910dca5b331949e854563dc72781817148327c7752634 chapter.contest.cpp=sha256:4a03409826713c0a60839fb63f1e34d3e78dd9663c14bcdd944c9d5d0e8635d8 chapter.edge.txt=sha256:e864d99126fc68a323f7d38aa00479765be1f5185f7a7c9d7df3b85f73ae9112 chapter.gen.cpp=sha256:a2790c6438d369778ee7c409b784d8a57b47546f0ead080a544258a080a36de7 chapter.in=sha256:2850e41874634fc2514f94c58ae0f403f9df982fc1ff73456a52c67b0dfac015 chapter.teach.cpp=sha256:d907dede63de695f716ca6e7ff902f34acf342ab1cda0a045bd07d9923d792f3 choose.cpp=sha256:94ae59358273772fbb0389961af1bd344ff7b30e394eab32926b80c2de4d9d9d clicker.trace.cpp=sha256:44a5fcf6ef4485eec3cfc4eec212d166c7cca161de8b2f347d50914354ca835d comma.cpp=sha256:2ffc13beed170be62778d3c69b26940597a05d3dbb4291793225b457035111fe ferry.brute.cpp=sha256:007136115d0c3404df304be21d113ee6e647b0e28227da9e0cf91a3b1780c733 ferry.contest.cpp=sha256:e2c4a34e546388f8061c3332938a12f2f8320acb49b9a4f1cd27c364181cbe42 ferry.edge.txt=sha256:7ce1ae5661549e8357895aba7a01a35465f5508f4438f83c454d3489e7330bf6 ferry.gen.cpp=sha256:bda706bb079be4ce9685ede25dcd3ca30fe698b034c9581fa0dbda6a89343fe0 ferry.in=sha256:9ed8a56135815cee4daf7c7617bfd1a15c3a59ab3bb0438fd191f93d9143519f ferry.teach.cpp=sha256:29ec5153ed0530cdefdefb1f359645828f93b711fe44122576079f1cacac4fd6 gap-bug.cpp=sha256:72cf8cff5228b43ab4948b573a829bdaac08c9508b1eb54d6b3a47c9c20c1503 gap.brute.cpp=sha256:84dfc6968799eab70fde2c1163f615ec9a064e359f0e8679e345c5b47b3af62c gap.contest.cpp=sha256:68b1494a9634488aae318618f060e93e95b7fecc5032202cfc911d678cd34d57 gap.edge.txt=sha256:b0e3db79e629aeb2aac9187bda67148af7df4b2bbe7116a0a95a8717eedefe2f gap.gen.cpp=sha256:10f5ac920ae7f1b0dd55fb7d2ded78ab184a58c681cdd623ffe6b689ff1dfe7b gap.in=sha256:b0e3db79e629aeb2aac9187bda67148af7df4b2bbe7116a0a95a8717eedefe2f gap.teach.cpp=sha256:e1c115203d512570ee09ad2adb4c873260b2ab15d0bf67788612493a6be781a8 gaps-bug.cpp=sha256:b3b8b6006dacea5624e0d89b366f7bd36300bf73c3665bbd2f6c4f96915f04c4 guard.cpp=sha256:d0d012a545ac7218ce3e72cb2b445af76551ae74c56644189c7fc9f74541de62 horses.trace.cpp=sha256:9b48a6fc79d12a299e41ad4d6023de6f1c163102db5527d03cd464e232be0cc8 kinds.cpp=sha256:87370c36633453b09d017b5e3ff265fee0e4db18b35981ada8cbc53adb1a9bab lamps.brute.cpp=sha256:b3d960769c5457836ea88aabf8a468bd0584baf67ca4dd04af334b3e2e583430 lamps.contest.cpp=sha256:b45d4a6c388738deb9773489d49d9587699fad7d7fe9e2affc7fd5b01f1fe565 lamps.edge.txt=sha256:db5715d67ee1296db8f8d1264b56804eada73f5501a5b2d244a286a56a51e69e lamps.gen.cpp=sha256:7389168e73e113b6a28469ce8d3452fe0c1570ca7663a151a69bb2ad320b8ebe lamps.in=sha256:f9c86e2b52ee0f576a59e35bfe775c629463362b2b8f2331f73ce8eafd96f37b lamps.teach.cpp=sha256:dda65057ec30331480f296eb989133fbc2e064b48f97058ee256865f6ed8a623 leap.brute.cpp=sha256:028587b115a7f0b38b5e8c6a70e7807c38c89ecdec5bc64af29f647d2074a906 leap.contest.cpp=sha256:0d6eefbf3ab1d600ebc727c170e978775a56cfc68fd98b16dd5da416d95407d4 leap.edge.txt=sha256:80a8dcea43ebb268d2c043d623bc341734645a05a5f8bcdec87e91a9ccb03a0b leap.gen.cpp=sha256:70f81d4a1ceb64ed4dfe703bdd61b19d48bc29f676275b4b13dc98461c69413a leap.in=sha256:d95de32e35db0930d05bbacd357308bc936397e2dc515baed89b59f51a5211e4 leap.teach.cpp=sha256:02d87ddc26ed896442c6f33cd96ef0e4673ca40bb134b9e3cbffd5aad045791b mixed.cpp=sha256:20af26cf5f1c671ec39025596d7e8b89fc5668a9f0bd297c8ba3e44f04471b47 museum.brute.cpp=sha256:7faae11bd287d0e258e9d19b0f9611c29041ecb33e605e36161c9f927b6eb389 museum.contest.cpp=sha256:1a93a3e25ab2252195eff7160a533623bf84878cb8fb50261098fc5163a68531 museum.edge.txt=sha256:5f45ae780e3766319f1b41f5b989a8d7f3eedc47191364a42a0948da74513f85 museum.gen.cpp=sha256:61df4ec19f9ccffee619c57f61c90da89ad658cac4faca92d5801d1f1202f17c museum.in=sha256:cf1586e4b46fabc87c04186620e64ec6ea974c5599130c65c69237a1088800fd museum.teach.cpp=sha256:02d54feb01162625d860b815ef30db234334c99c77bd039ae765d62debdaabd0 named.cpp=sha256:10bd46c6e46a8ac29105be62762fdcfa3148c2dbecefdeaa80b6e0c9be70cc9b opposite.trace.cpp=sha256:0023089f0716a0d201b4b6379c0e706b321bd44ff266b882c73cf70242870182 or-bug.cpp=sha256:5ae5b67b2f9f9ca02ed560e909e0c9471f6311a9fca2f8a711b301c3b0268ae2 order.trace.cpp=sha256:85c32ee8e9475a145c0664ed5ac086a61b2b4b562fe1a84e47ae497cf834c15e path.brute.cpp=sha256:45c5fb462ca314bf39b940ae425b3562d47e0309a078e561b73a5d46764baefa path.contest.cpp=sha256:988840e5a96fa0441a62f31fe98b1343de9e9c6b7894eda1f41bf082812f305f path.edge.txt=sha256:08500a150016007dc0ecba107df087939147c72f8604b8056fb1269d5404503b path.gen.cpp=sha256:ca9dd4f63401cdf3db3f04c0851f7ce95ea9d2c0bb3ba4fb6d0c22bc5f3728f2 path.in=sha256:5c8d65d8ec6267936403f2cd1b65d46521ea7911e6fe47e5aad49351080842db path.teach.cpp=sha256:36ec24712ef0953dc06b29c13c6498b471f3461626f406491e323db37a3b25e1 plant-bug.cpp=sha256:e67828b4708220b68da53762461e16d80a3f1549eb44ad4fa69c8b306bfc8d45 plant.brute.cpp=sha256:b0b2f56155c23fe3c1ef6ebbf35e83db740b5fa3e9f23378cb7fdd4f5c0fde29 plant.contest.cpp=sha256:8df8f6a28904f5e93c7c5f1975ab810d067052539c21064de39d6b923ebd4968 plant.edge.txt=sha256:e2d4c6c76a9cde98c32df490ff83a02d59410ae57a4443f0a4013947d0c07da8 plant.gen.cpp=sha256:12c536c88e9ffd06e3ec6ca7a3b5b1e3a92a05f07bf53f71e0e0b82c32de2b76 plant.in=sha256:1ba96990b11ce0e194b03776716c923c1d17e9470cb605e43883cfe7622d912c plant.teach.cpp=sha256:320c8d0248c9c70f27b885e713abeacb93d1c573f4446cd090863fe7b4a47eb1 rank.brute.cpp=sha256:606d6f5e498a36a245dc39dd6e2c68e2dced93888665efabf066b186d9737aaf rank.contest.cpp=sha256:ee9a23a91cb4ad391affb4b1a9c2a6adadf309cb5c7cb55b0e53fb0d3626afeb rank.edge.txt=sha256:b1b3d2ea9df7286e01ca6a08dcd3f7c18b93c40fabb04fa3c2fe582b51516f84 rank.gen.cpp=sha256:1ebc6bcffe299eb1d92c7fa60fcb2e5c1d0241c6b7555f65d9b5f237754db6c3 rank.in=sha256:1d89646f251e6fa4e7ccc1dd21517cf0e7f915f7983f8075ad933f2d5cce9970 rank.teach.cpp=sha256:df20b0c3989fe9924aa4fe9bdc8da2653cee10b068e14277b7bc26f0cd8f7386 readings.trace.cpp=sha256:5f87448f1ec91d52d887874c9fb38d2d6f963fae4f9277cd4ae059a81e11c25d ride.brute.cpp=sha256:5313f1e1e1efd307beb2eadb48d6824128c8bfa263e342f964697cbe122f5cae ride.contest.cpp=sha256:f45a82b8d0ce2272b3579f98403f7c1e6ff1cfb842f0e4dd75ddec2327dd5877 ride.edge.txt=sha256:8738247839a4a8a63fba59ae37a4fcac0038811c4a9ec49ada6ca7efa833b762 ride.gen.cpp=sha256:bdf47768bc1a1d4fd687c5ae336174384abd7ee26c23d6666f25071a20b2a17f ride.in=sha256:fb788c146777b51d9eda70bcfbe21bd3f97b514553acf9dbece6efd39ced5b86 ride.teach.cpp=sha256:da4b19b627e948d54767f92c04ba2dc0ba51aea554117d286dd0595d5636b07a right.trace.cpp=sha256:32e5a370e14c4e123742d0117f3ab2fc7916a681eb4fcceb5bc17765bfafda6d seat-bug.cpp=sha256:2e5e79c9171a9ee6aae23ac73917434920ba87ec6bd0e85e67bad601c6c712b4 seat.brute.cpp=sha256:c0c0f4206d08e17bfa889591164fa20dd8925bf86f80874507863b2c4e51f455 seat.contest.cpp=sha256:ecdebb16518c13614ee188e8dcfeccc6d0c40151a4f4e4a1778f9f10fedbe199 seat.edge.txt=sha256:44d0e17f599c3fcaf07a6de7a6b8dde52956cf48e5ca23fbe1f1d64f09771de0 seat.gen.cpp=sha256:1988faf49146e24b300bef2a6f1a262211143fb839dc89ffacb3d67ded574bee seat.in=sha256:2a4f7b799b84976366af1d0aa4305169df26fd908c2f04a794b2ab39353ec0ee seat.teach.cpp=sha256:515998175e2f0704abed424b770bafb2a3a6c371c177fd024724e5a5df95b32e seat48.in=sha256:f98d6a5b4602e44062fa5e13512f6c2f6975e894fe53044a38a4d4798e9d5674 shift.cpp=sha256:8462737908904605c315a709d961b542ade7c1b5fedaaa27a497c93fb01c7a3c shown.cpp=sha256:2ce350e4faabe15a72e0b3747eab93061e9c3928568d4d5a72ef58da6c8c10ed sides.trace.cpp=sha256:603ff1623b22a1d16f7bf02f76eb802548dc5e41b17409ca9329595acc3e6b8e sign.cpp=sha256:9987a9668e342717b731e4e7769b51e37227ede1e3d1977c187a36e949eec288 single.cpp=sha256:e6460d0a362a5ad8305f51549db1ff4610e1eb273004fc46430db369429490a9 tanks-bug.cpp=sha256:4b4925bb14203ac5c215115805b6855f71afb05edded65e97febf3ad36a5371c tanks.brute.cpp=sha256:562e2bc599bd4bedd7e96f0f88f3216de3755b96a336c761b5e1dc4d0ceaa07a tanks.contest.cpp=sha256:3e05e620cef5aa12ec00329ef99536a8d2ff10c7c723f86a0a727cbfd0aaccce tanks.edge.txt=sha256:7248e1b5d62c23176c4991d79bd9bcd4295789b7b6d31d080cc7eb832f98769a tanks.gen.cpp=sha256:bf6958b7d6df4160b3b1fbf777ed44bc98e2ebec0e229b963788838810dfc6a0 tanks.in=sha256:3d7bbc016aa9bdb5f1c7a5de6230f5a4fc292b826d70e8690cb6996ee2c346ac tanks.teach.cpp=sha256:7d0d16c90f56759532399b4a7b18f2ca3f3ba533596f2572ea19d09f587a78be taps-bug.cpp=sha256:dd33f609105896eab26069c32e63dc80269886c5c7951228b4da99ae4df3167a taps.brute.cpp=sha256:1367134adffbd17076818b9c20783524be2dcf7cd6ccefc0479815893f6eb89b taps.contest.cpp=sha256:b50e96767c36126e032c3187476bcf561bf09aae09724bfb195a5e96140fab2d taps.edge.txt=sha256:188117280ab571e74ba79f2458c0ef24b9925f9cefec65513c607f7deb39b965 taps.gen.cpp=sha256:56546f9d2c51915d88b64b9b44bff43ff36e03948b13474fda700f56d071e508 taps.in=sha256:605d30550bb93654ddcf400a11ecd3d135552d2bc853dbb9d2588af32bd0e092 taps.teach.cpp=sha256:2ccee9abc765c79da4a46feb4251700ae50a3fc4fc6846d76b6019b99cfd158c texts.cpp=sha256:bbe4e12a773f8a8a3785dfd226134572c5c5a2b9eac63c8211819b94c2420852 truth.trace.cpp=sha256:312337d57401f9ce063cc950a26bea84353877739a0f0285a8eb91d8bf3e6b87 twice.cpp=sha256:d88f75cc5703b966334b5de3e2c85ecff6505586568f0b3c1c330c1c936ad055 units.cpp=sha256:b3a0aecc47969b7b51dd21d2e0b6ebaef831dc57b9b8a0707fb95102c2354ba5 up.trace.cpp=sha256:ea86bebd1e519e8d57f2a440be5ee9d7fc64db0fa29e068774416b77b5df83cc useless.cpp=sha256:ad0a991675ffb4ae924c6e9bd899fe8b55a4eb13d02a12cfad9105f11031a4a2
+testedAt: 2026-12-21T00:40:49Z
+# suite chapter: 1000 random + 4 edge, targets chapter.teach.cpp, chapter.contest.cpp vs chapter.brute.cpp
+# suite path: 1000 random + 4 edge, targets path.teach.cpp, path.contest.cpp vs path.brute.cpp
+# suite seat: 1000 random + 5 edge, targets seat.teach.cpp, seat.contest.cpp vs seat.brute.cpp
+# suite carousel: 1000 random + 5 edge, targets carousel.teach.cpp, carousel.contest.cpp vs carousel.brute.cpp
+# suite taps: 1000 random + 4 edge, targets taps.teach.cpp, taps.contest.cpp vs taps.brute.cpp
+# suite buses: 1000 random + 5 edge, targets buses.teach.cpp, buses.contest.cpp vs buses.brute.cpp
+# suite ferry: 1000 random + 5 edge, targets ferry.teach.cpp, ferry.contest.cpp vs ferry.brute.cpp
+# suite lamps: 1000 random + 5 edge, targets lamps.teach.cpp, lamps.contest.cpp vs lamps.brute.cpp
+# suite museum: 1000 random + 3 edge, targets museum.teach.cpp, museum.contest.cpp vs museum.brute.cpp
+# suite plant: 1000 random + 5 edge, targets plant.teach.cpp, plant.contest.cpp vs plant.brute.cpp
+# suite ride: 1000 random + 3 edge, targets ride.teach.cpp, ride.contest.cpp vs ride.brute.cpp
+# suite rank: 1000 random + 3 edge, targets rank.teach.cpp, rank.contest.cpp vs rank.brute.cpp
+# suite booking: 1000 random + 1 edge, targets booking.teach.cpp, booking.contest.cpp vs booking.brute.cpp
+# suite leap: 1000 random + 6 edge, targets leap.teach.cpp, leap.contest.cpp vs leap.brute.cpp
+# suite gap: 1000 random + 1 edge, targets gap.teach.cpp, gap.contest.cpp vs gap.brute.cpp
+# suite tanks: 1000 random + 6 edge, targets tanks.teach.cpp, tanks.contest.cpp vs tanks.brute.cpp
+# compile+run basics.cpp: release and checking builds clean
+# compile+run named.cpp: release and checking builds clean
+# compile+run units.cpp: release and checking builds clean
+# compile+run texts.cpp: release and checking builds clean
+# compile+run sign.cpp: release and checking builds clean
+# compile+run guard.cpp: release and checking builds clean
+# compile+run choose.cpp: release and checking builds clean
+# compile+run chain.cpp: release and checking builds clean
+# build-only seat-bug.cpp: compiles (buggy on purpose, not run)
+# build-only taps-bug.cpp: compiles (buggy on purpose, not run)
+# build-only shift.cpp: compiles (buggy on purpose, not run)
+# build-only ceil-bug.cpp: compiles (buggy on purpose, not run)
+# build-only plant-bug.cpp: compiles (buggy on purpose, not run)
+# build-only chain-bug.cpp: compiles (buggy on purpose, not run)
+# build-only or-bug.cpp: compiles (buggy on purpose, not run)
+# build-only gap-bug.cpp: compiles (buggy on purpose, not run)
+# build-only tanks-bug.cpp: compiles (buggy on purpose, not run)
+# build-only kinds.cpp: compiles (buggy on purpose, not run)
+# build-only useless.cpp: compiles (buggy on purpose, not run)
+# build-only mixed.cpp: compiles (buggy on purpose, not run)
+# build-only assign-bug.cpp: compiles (buggy on purpose, not run)
+# build-only single.cpp: compiles (buggy on purpose, not run)
+# build-only twice.cpp: compiles (buggy on purpose, not run)
+# build-only comma.cpp: compiles (buggy on purpose, not run)
+# trace horses.trace.md regenerated from horses.trace.cpp
+# trace readings.trace.md regenerated from readings.trace.cpp
+# trace up.trace.md regenerated from up.trace.cpp
+# trace clicker.trace.md regenerated from clicker.trace.cpp
+# trace right.trace.md regenerated from right.trace.cpp
+# trace sides.trace.md regenerated from sides.trace.cpp
+# trace truth.trace.md regenerated from truth.trace.cpp
+# trace opposite.trace.md regenerated from opposite.trace.cpp
+# trace asked.trace.md regenerated from asked.trace.cpp
+# trace order.trace.md regenerated from order.trace.cpp
+# diagnostics useless.diag.md regenerated from useless.cpp (compile ok as expected)
+# diagnostics shown.diag.md regenerated from shown.cpp (compile failed as expected)
+# diagnostics mixed.diag.md regenerated from mixed.cpp (compile ok as expected)
+# diagnostics gaps-bug.diag.md regenerated from gaps-bug.cpp (compile failed as expected)
+# diagnostics chain-bug.diag.md regenerated from chain-bug.cpp (compile ok as expected)
+# diagnostics assign-bug.diag.md regenerated from assign-bug.cpp (compile ok as expected)
+# diagnostics twice.diag.md regenerated from twice.cpp (compile ok as expected)
+# diagnostics comma.diag.md regenerated from comma.cpp (compile ok as expected)
+# run basics.run.md regenerated from basics.cpp (exit 0)
+# run named.run.md regenerated from named.cpp (exit 0)
+# run units.run.md regenerated from units.cpp (exit 0)
+# run shift.run.md regenerated from shift.cpp (exit 0)
+# run ceil-bug.run.md regenerated from ceil-bug.cpp (exit 0)
+# run kinds.run.md regenerated from kinds.cpp (exit 0)
+# run chain.run.md regenerated from chain.cpp (exit 0)
+# run chain-bug.run.md regenerated from chain-bug.cpp (exit 0)
+# run assign-bug.run.md regenerated from assign-bug.cpp (exit 0)
+# run texts.run.md regenerated from texts.cpp (exit 0)
+# run sign.run.md regenerated from sign.cpp (exit 0)
+# run guard.run.md regenerated from guard.cpp (exit 0)
+# run or-bug.run.md regenerated from or-bug.cpp (exit 0)
+# run choose.run.md regenerated from choose.cpp (exit 0)
+# run useless.run.md regenerated from useless.cpp (exit 0)
+# run seat-bug.run.md regenerated from seat-bug.cpp (exit 0)
+# run seat48.run.md regenerated from seat.teach.cpp (exit 0)
+# run taps-bug.run.md regenerated from taps-bug.cpp (exit 0)
+# run plant-bug.run.md regenerated from plant-bug.cpp (exit 0)
+# run gap-bug.run.md regenerated from gap-bug.cpp (exit 0)
+# run tanks-bug.run.md regenerated from tanks-bug.cpp (exit 0)
+# run mixed.run.md regenerated from mixed.cpp (exit 0)
+# run chapter.run.md regenerated from chapter.teach.cpp (exit 0)
+# run path.run.md regenerated from path.teach.cpp (exit 0)
+# run seat.run.md regenerated from seat.teach.cpp (exit 0)
+# run carousel.run.md regenerated from carousel.teach.cpp (exit 0)
+# run taps.run.md regenerated from taps.teach.cpp (exit 0)
+# run buses.run.md regenerated from buses.teach.cpp (exit 0)
+# run ferry.run.md regenerated from ferry.teach.cpp (exit 0)
+# run lamps.run.md regenerated from lamps.teach.cpp (exit 0)
+# run museum.run.md regenerated from museum.teach.cpp (exit 0)
+# run plant.run.md regenerated from plant.teach.cpp (exit 0)
+# run ride.run.md regenerated from ride.teach.cpp (exit 0)
+# run rank.run.md regenerated from rank.teach.cpp (exit 0)
+# run booking.run.md regenerated from booking.teach.cpp (exit 0)
+# run leap.run.md regenerated from leap.teach.cpp (exit 0)
+# run gap.run.md regenerated from gap.teach.cpp (exit 0)
+# run tanks.run.md regenerated from tanks.teach.cpp (exit 0)

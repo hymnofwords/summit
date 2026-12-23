@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" role="img" aria-label="Every high power is rewritten with low powers">
+<title>Every high power is rewritten with low powers</title>
+<desc>A chain showing x to the 1, 3, 6 and 13 reduced to two numbers each.</desc>
+<rect x="10" y="40" width="120" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="68" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">x^1</text>
+<text x="70" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0 + 1x</text>
+<line x1="132" y1="70" x2="173" y2="70" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="167,64 173,70 167,76" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">square ·x</text>
+<rect x="175" y="40" width="120" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="235" y="68" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">x^3</text>
+<text x="235" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1 + 2x</text>
+<line x1="297" y1="70" x2="338" y2="70" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="332,64 338,70 332,76" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="317" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">square</text>
+<rect x="340" y="40" width="120" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="68" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">x^6</text>
+<text x="400" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5 + 8x</text>
+<line x1="462" y1="70" x2="503" y2="70" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="497,64 503,70 497,76" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="482" y="30" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">square ·x</text>
+<rect x="505" y="40" width="120" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="565" y="68" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">x^13</text>
+<text x="565" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">144 + 233x</text>
+<text x="320" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rule x² = x + 1, so two numbers always suffice</text>
+<text x="320" y="168" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">a13 = 144·a0 + 233·a1</text>
+</svg>

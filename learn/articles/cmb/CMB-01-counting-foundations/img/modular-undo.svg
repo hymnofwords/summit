@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 374">
+<title>Multiplication and its inverse modulo seven</title>
+<desc>Multiplying residues one to six by three modulo seven permutes them. Multiplying each result by five modulo seven returns the original residue. Three times five leaves remainder one.</desc>
+<text x="16" y="25" font-size="18" fill="var(--dg-text)" text-anchor="start" font-weight="700">Multiply by 3, then by its inverse 5</text>
+<text x="80" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">Start</text>
+<text x="240" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">After ×3 mod 7</text>
+<text x="400" y="56" font-size="14" fill="var(--dg-muted)" text-anchor="middle">After ×5 mod 7</text>
+<rect x="54" y="68" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="80" y="89" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">1</text>
+<rect x="214" y="68" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="240" y="89" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">3</text>
+<rect x="374" y="68" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="400" y="89" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">1</text>
+<line x1="106" y1="83" x2="214" y2="83" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 208 78 L 214 83 L 208 88" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="266" y1="83" x2="374" y2="83" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 368 78 L 374 83 L 368 88" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="54" y="110" width="52" height="31" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="80" y="131" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">2</text>
+<rect x="214" y="110" width="52" height="31" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="240" y="131" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">6</text>
+<rect x="374" y="110" width="52" height="31" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="400" y="131" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">2</text>
+<line x1="106" y1="125" x2="214" y2="125" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<path d="M 208 120 L 214 125 L 208 130" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<line x1="266" y1="125" x2="374" y2="125" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<path d="M 368 120 L 374 125 L 368 130" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<rect x="54" y="152" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="80" y="173" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">3</text>
+<rect x="214" y="152" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="240" y="173" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">2</text>
+<rect x="374" y="152" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="400" y="173" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">3</text>
+<line x1="106" y1="167" x2="214" y2="167" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 208 162 L 214 167 L 208 172" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="266" y1="167" x2="374" y2="167" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 368 162 L 374 167 L 368 172" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="54" y="194" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="80" y="215" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">4</text>
+<rect x="214" y="194" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="240" y="215" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">5</text>
+<rect x="374" y="194" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="400" y="215" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">4</text>
+<line x1="106" y1="209" x2="214" y2="209" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 208 204 L 214 209 L 208 214" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="266" y1="209" x2="374" y2="209" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 368 204 L 374 209 L 368 214" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="54" y="236" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="80" y="257" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">5</text>
+<rect x="214" y="236" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="240" y="257" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">1</text>
+<rect x="374" y="236" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="400" y="257" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">5</text>
+<line x1="106" y1="251" x2="214" y2="251" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 208 246 L 214 251 L 208 256" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="266" y1="251" x2="374" y2="251" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 368 246 L 374 251 L 368 256" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="54" y="278" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="80" y="299" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">6</text>
+<rect x="214" y="278" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="240" y="299" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">4</text>
+<rect x="374" y="278" width="52" height="31" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="400" y="299" font-size="17" fill="var(--dg-text)" text-anchor="middle" font-weight="700">6</text>
+<line x1="106" y1="293" x2="214" y2="293" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 208 288 L 214 293 L 208 298" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="266" y1="293" x2="374" y2="293" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<path d="M 368 288 L 374 293 L 368 298" fill="none" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="16" y="336" font-size="15" fill="var(--dg-muted)" text-anchor="start">Every starting residue returns to itself.</text>
+<text x="16" y="358" font-size="17" fill="var(--dg-accent)" text-anchor="start" font-weight="700">3 × 5 ≡ 1 (mod 7)</text>
+</svg>

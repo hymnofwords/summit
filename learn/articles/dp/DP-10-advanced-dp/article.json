@@ -1,0 +1,181 @@
+{
+  "id": "DP-10",
+  "title": "Advanced DP",
+  "aliases": [
+    "Aliens trick",
+    "WQS binary search",
+    "Lagrangian relaxation",
+    "exactly k parts",
+    "penalty per part",
+    "convex in k",
+    "slope trick",
+    "convex piecewise linear DP",
+    "priority queue of breakpoints",
+    "make array non-decreasing",
+    "sum of absolute values",
+    "broken profile DP",
+    "count domino tilings",
+    "bitmask over a column",
+    "cell by cell transitions",
+    "small height grid",
+    "connected component DP",
+    "insert values in increasing order",
+    "skyscrapers",
+    "sum of adjacent differences",
+    "count blocks not positions",
+    "insertion DP",
+    "relative rank",
+    "permutation with up-down pattern",
+    "prefix sums over ranks",
+    "count permutations by comparisons",
+    "sum over subsets",
+    "SOS DP applications",
+    "count pairs with AND zero",
+    "submask sums",
+    "superset sums",
+    "bitset DP",
+    "subset sum speed up",
+    "word parallelism",
+    "shift and or",
+    "reachability with bits",
+    "expected value with cycles",
+    "Gaussian elimination",
+    "system of linear equations",
+    "random walk hitting time",
+    "cyclic DP",
+    "matrix exponentiation DP",
+    "walks of length k",
+    "linear recurrence huge n",
+    "transfer matrix",
+    "repeated squaring"
+  ],
+  "summaryLine": "the Aliens trick (WQS binary search, Lagrangian relaxation), slope trick, broken-profile DP (counting tilings), connected-component DP, insertion DP over permutations, SOS applications, bitset DP, expected-valu…, open groups over sorted values",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "dp"
+  ],
+  "ladderBlocks": [
+    127
+  ],
+  "modules": [
+    "G01"
+  ],
+  "sectionOrder": [
+    "DP-10.01",
+    "DP-10.02",
+    "DP-10.03",
+    "DP-10.04",
+    "DP-10.05",
+    "DP-10.06",
+    "DP-10.07",
+    "DP-10.08",
+    "DP-10.09",
+    "DP-10.10"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "6.2.5 Counting tilings (94–96)",
+      "pages": [
+        94,
+        96
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "\"Counting tilings\" (85–86)",
+      "pages": [
+        85,
+        86
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "8.3 (147–155)",
+      "pages": [
+        147,
+        155
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "148–155",
+      "pages": [
+        148,
+        155
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:739/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1279/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:383/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:24/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:222/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:865/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1208/F",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide - Slope trick",
+      "url": "https://usaco.guide/adv/slope-trick",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Lagrangian relaxation",
+      "url": "https://usaco.guide/adv/lagrange",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - DP on broken profile",
+      "url": "https://cp-algorithms.com/dynamic_programming/profile-dynamics.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Gaussian elimination",
+      "url": "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DP-08",
+    "DP-09",
+    "DP-06"
+  ]
+}

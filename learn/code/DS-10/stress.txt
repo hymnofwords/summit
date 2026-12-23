@@ -1,0 +1,27 @@
+result: PASS
+tests: 10000
+edgeCases: 30
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: 01.cpp=sha256:67c7d8eaf36476586bdb30e961d50a267d1dbd86fae0057f16ee94b5829e96c7 01.edge=sha256:10f0f474fd6d78634693eefdf6b79b807c49bc5c5b93e8efaa9a8992d0eccc7c 01b.cpp=sha256:95c5d7e24458105c23e1995550ff3c4f0ac0c4267fc2e1b7d2c5f8f6635f79c5 01br.cpp=sha256:a6cda6285e1d5787587db60e0d64cfd0a01ba616981aa1a03ed33622ad0f3f15 01br.edge=sha256:2040b708ef73a999406faddda85f39cf4209aaf5f7dca3091862e4a2df4e5f29 01brb.cpp=sha256:2f65d53e6111dbd0241d167e9da8973d15dea69a5399bd44c03124b1fbb37865 01brg.cpp=sha256:a496dc439f13197eb5a4a8a98e4e1d4f2495baec68c309deb163b69f52241614 01g.cpp=sha256:8ce0c8e9c5aec073703bc29480dcb9a23cc7814173006075ee8f77495fb41854 01t.cpp=sha256:bd5d12bc5383dab1ed061ca266f52c5f9b12f6b71d1fe5ad159d094d5aec2e6a 02.cpp=sha256:b7dbd350a4307d92b9bbd8940fcd838ba768151ca61c65d691d1bac8bd7acc64 02.edge=sha256:59e8f9a3598174ef07f1f7d74e23a8b6162757a4a7c0319c60d5b2485995ffe6 02b.cpp=sha256:3bc2f77d8e075dd408b5fbf1163ff66b5ae48c8597f7a2faab7db71c4b3e6029 02g.cpp=sha256:f4c43ba0dcb36032bb96b25be467a1a3ad596d3ced7076831b12887e45edba00 02k.cpp=sha256:69df0ddd945fe0b7820c55b8b10b3871ec8fe0695430b004cbebe7a8ef762ac4 02k.edge=sha256:bada4fa363a16e9441018a991cc82a94b4c2faae65f322c61d4c9dcd2e250b91 02kb.cpp=sha256:e5d27de062e7bc69665a1ef3f162343d662a1d079308cf94c64a16d22d80edee 02kg.cpp=sha256:03e0247d4600336030501b6b577b01479f7ab620fc59d9a9003e2122de41b684 02t.cpp=sha256:b0b04414897140f09149b8ee10ff56b45ec5cf51aa8b3796c04d3e06f1c52875 03.cpp=sha256:4999d6393ad92e27ddcca81c7c16689ad814fa989576e1739ca15a814aeaa67b 03.edge=sha256:2dc2b9170b1f2576049361ff2912a8e151439801f467fb455fa29f8dd2e6554a 03b.cpp=sha256:5f94c99b8b11f5abed19c40cfa9468542a6c49007a1c6e34f4799db482ce72b1 03g.cpp=sha256:36bff78c96869b3ff8b20837e4d09f34d50f4c58289f2453da8d82476f7ab64b 03t.cpp=sha256:6919440b897a60bd48b5688c5c175b0f75ad7d48418087e1a8edbeed23a647f9 04.cpp=sha256:6fe333c8e3628e805fb22f0977c563bbf65e404bccdf12806a6bd179d5d15187 04.edge=sha256:6bc9c21caea09a5162767582848b10a769bf3a5fa78016108f5818fda12db51a 04b.cpp=sha256:4e3af7e5c1624f36fca39a2bf047179380560c42483799c4064f34d3fe4c3571 04g.cpp=sha256:b5bd1b1b635faa35d3705cd6c64298ec8cae8cefc706a45da71f2523b46f80ad 04t.cpp=sha256:6921f8b49acb67a5d581120f3a6efbd5d4efc61448adcfe16c3eb6feaac7699f 05.cpp=sha256:ccebfc18221ee7d2485589a533c2ac7a9214b23f796af62bc30a2e4fb177d7a6 05.edge=sha256:48e239ecbbd8e76b6025eaf2154b26e1eb2c52ee8fd5d912eb3d41b4c04c1fb6 05b.cpp=sha256:a48716d7c4e9ad176a4302cda928ef6e207843fb3688a890f646897a85ec3558 05g.cpp=sha256:97bc5dce50e64a4d757290eb5ee8e26f877ac8b7bb7073fb6db5d5f7860ac0b9 05t.cpp=sha256:f44784b9a2aa460a8e3a7bcb977d01da7425eaf0aaeba1996f35ff1385669c7c 06.cpp=sha256:d9c5ea5c93d65f9e3901c89d43d2c589bc2e0058d520810580a0f104b24faf74 06.edge=sha256:d14ca8d7e744ec7874d0a5e8f151926cb432214a78e1dc08a33301ac6de7dc8a 06b.cpp=sha256:ea04f4acea2e8a36dc16439c691f6a5addee96a5fe02d84b8de92e9400502b20 06g.cpp=sha256:c8837c64fb35f6bfa3d4e67f412d74a64ed96d56cbd0705e8a3c424cabdc7149 06t.cpp=sha256:ad2083a574db0f5e71e7bb994b71b478ca766afad2e1aae4412ffe1db20d48a4 07.cpp=sha256:399b8b393394892db87f056b86fbf67bb07786915d6b2b580704fe5b588f95e7 07.edge=sha256:48ab5a988a3cbf5d0bc34353d90322106c58f39f0e39f2e038028e60c93d4f12 07b.cpp=sha256:1720756d18624339bcf10ef0f0f3c43cd3eede7833fbb98c40b28c445b905c6d 07g.cpp=sha256:d83ea53dc2048980fb9efe40a15d78153dae257ed2e75d5a62271f9b5901f47f 07t.cpp=sha256:2582ecd0674d1f13699657549406e92432794adcb09e35a740c2c819c686c0b3 08.cpp=sha256:4950a447e0d11a20b77f095675fd0caf357eb2972c78c233ab8c99c08a28db86 08.edge=sha256:8af42a8d64a34d09068b69d53ab0c5a02eca5444bdc91a3e442a567e43ed179a 08b.cpp=sha256:c1784b4ceed2e2334d70bbcf91d2c2377e3629a968f423a359b2668d50616d38 08g.cpp=sha256:9a15de57543aa73f6e0b563009238ddda40f00a1f3021615ce1f9158f885d8f0 08t.cpp=sha256:3fb1bb4a55b84fab3e25c187fdb2d79693cb6dc4feac72a9645775a3b1cf6cdd
+testedAt: 2026-12-22T10:53:48Z
+# suite runs: 1000 random + 4 edge, targets 01.cpp vs 01b.cpp
+# suite brackets: 1000 random + 3 edge, targets 01br.cpp vs 01brb.cpp
+# suite prefix walk: 1000 random + 3 edge, targets 02.cpp vs 02b.cpp
+# suite block walk: 1000 random + 4 edge, targets 02k.cpp vs 02kb.cpp
+# suite distinct: 1000 random + 3 edge, targets 03.cpp vs 03b.cpp
+# suite merge sort tree: 1000 random + 3 edge, targets 04.cpp vs 04b.cpp
+# suite value tree: 1000 random + 3 edge, targets 05.cpp vs 05b.cpp
+# suite dominance: 1000 random + 3 edge, targets 06.cpp vs 06b.cpp
+# suite node maps: 1000 random + 2 edge, targets 07.cpp vs 07b.cpp
+# suite grid: 1000 random + 2 edge, targets 08.cpp vs 08b.cpp
+# trace 01.trace.md regenerated from 01t.cpp
+# trace 02.trace.md regenerated from 02t.cpp
+# trace 03.trace.md regenerated from 03t.cpp
+# trace 04.trace.md regenerated from 04t.cpp
+# trace 05.trace.md regenerated from 05t.cpp
+# trace 06.trace.md regenerated from 06t.cpp
+# trace 07.trace.md regenerated from 07t.cpp
+# trace 08.trace.md regenerated from 08t.cpp

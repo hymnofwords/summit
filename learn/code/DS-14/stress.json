@@ -1,0 +1,137 @@
+{
+ "seed": 20271313,
+ "suites": [
+  {
+   "name": "sorting",
+   "targets": [
+    "sorting.teach.cpp",
+    "sorting.contest.cpp"
+   ],
+   "brute": "sorting.brute.cpp",
+   "gen": "sorting.gen.cpp",
+   "edge": "sorting.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dsu",
+   "targets": [
+    "dsu.teach.cpp",
+    "dsu.contest.cpp"
+   ],
+   "brute": "dsu.brute.cpp",
+   "gen": "dsu.gen.cpp",
+   "edge": "dsu.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "connectivity",
+   "targets": [
+    "connectivity.teach.cpp",
+    "connectivity.contest.cpp"
+   ],
+   "brute": "connectivity.brute.cpp",
+   "gen": "connectivity.gen.cpp",
+   "edge": "connectivity.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "parallel",
+   "targets": [
+    "parallel.teach.cpp",
+    "parallel.contest.cpp"
+   ],
+   "brute": "parallel.brute.cpp",
+   "gen": "parallel.gen.cpp",
+   "edge": "parallel.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "reverse",
+   "targets": [
+    "reverse.teach.cpp",
+    "reverse.contest.cpp"
+   ],
+   "brute": "reverse.brute.cpp",
+   "gen": "reverse.gen.cpp",
+   "edge": "reverse.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "divide",
+   "targets": [
+    "divide.teach.cpp",
+    "divide.contest.cpp"
+   ],
+   "brute": "divide.brute.cpp",
+   "gen": "divide.gen.cpp",
+   "edge": "divide.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "tree.teach.cpp",
+    "tree.contest.cpp"
+   ],
+   "brute": "tree.brute.cpp",
+   "gen": "tree.gen.cpp",
+   "edge": "tree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "undoqueue",
+   "targets": [
+    "undoqueue.main.cpp"
+   ],
+   "brute": "undoqueue.brute.cpp",
+   "gen": "undoqueue.gen.cpp",
+   "edge": "undoqueue.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "sorting.trace.cpp",
+   "out": "sorting.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dsu.trace.cpp",
+   "out": "dsu.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "connectivity.trace.cpp",
+   "out": "connectivity.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "parallel.trace.cpp",
+   "out": "parallel.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "reverse.trace.cpp",
+   "out": "reverse.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "divide.trace.cpp",
+   "out": "divide.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tree.trace.cpp",
+   "out": "tree.trace.md",
+   "build": "release"
+  }
+ ]
+}

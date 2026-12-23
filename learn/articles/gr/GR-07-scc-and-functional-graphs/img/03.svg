@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Best reward from each group">
+<title>Best reward from each group</title>
+<desc>Component graph: A leads to B, B to C and D, both lead to E. Weights 5, 5, 6, 2, 5. Best totals: E 5, C 11, D 7, B 16, A 21. The path A, B, C, E is thick.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Best reward from each group</text>
+<line x1="136" y1="140" x2="171" y2="140" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="163.1,144.3 171.0,140.0 163.1,135.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="286" y1="119" x2="331" y2="102.1" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="325.1,108.9 331.0,102.1 322.1,100.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="446" y1="101" x2="491" y2="117.9" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="482.1,119.1 491.0,117.9 485.1,111.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="286" y1="162.8" x2="331" y2="181" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="322.1,182.1 331.0,181.0 325.3,174.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="446" y1="182.2" x2="491" y2="164" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="485.3,170.9 491.0,164.0 482.1,162.9" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">best[B] = 5 + max(11, 7) = 16</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">fill from right to left: E, then C and D, then B, then A</text>
+<rect x="24" y="114" width="112" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="80" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A: weight 5</text>
+<text x="80" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best 21</text>
+<rect x="174" y="114" width="112" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B: weight 5</text>
+<text x="230" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best 16</text>
+<rect x="334" y="54" width="112" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="390" y="78" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C: weight 6</text>
+<text x="390" y="97" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best 11</text>
+<rect x="334" y="179" width="112" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="390" y="203" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D: weight 2</text>
+<text x="390" y="222" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best 7</text>
+<rect x="494" y="114" width="112" height="52" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">E: weight 5</text>
+<text x="550" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best 5</text>
+</svg>

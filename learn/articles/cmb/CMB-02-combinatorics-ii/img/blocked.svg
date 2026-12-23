@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Paths that meet a blocked cell">
+<title>Paths that meet a blocked cell</title>
+<desc>A 3 by 4 grid with cells (1,3) and (2,2) blocked. Path counts are written in the open cells; the goal shows 1.</desc>
+<rect x="180" y="30" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="211" y="68.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="250" y="30" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="281" y="68.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="320" y="30" width="62" height="62" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="351" y="68.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">X</text>
+<rect x="390" y="30" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="421" y="68.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="180" y="100" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="211" y="138.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="250" y="100" width="62" height="62" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="281" y="138.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">X</text>
+<rect x="320" y="100" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="351" y="138.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="390" y="100" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="421" y="138.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="180" y="170" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="211" y="208.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="250" y="170" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="281" y="208.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="320" y="170" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="351" y="208.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="390" y="170" width="62" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="421" y="208.92" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="120" y="66" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">start</text>
+<text x="500" y="206" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">goal</text>
+<text x="320" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">only one path gets through: down, down, right, right, right</text>
+</svg>

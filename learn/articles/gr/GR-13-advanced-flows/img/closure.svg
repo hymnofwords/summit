@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Cut what you give up">
+<title>Cut what you give up</title>
+<desc>Source side is the chosen set.</desc>
+<rect x="40" y="100" width="80" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="80" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="210" y="40" width="80" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">gain</text>
+<rect x="360" y="160" width="80" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cost</text>
+<rect x="520" y="100" width="80" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="560" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t</text>
+<line x1="120" y1="112" x2="210" y2="66" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="204,60 210,66 204,72" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="290" y1="70" x2="370" y2="165" stroke="var(--dg-bad)" stroke-width="3"/>
+<polyline points="364,159 370,165 376,159" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="440" y1="176" x2="520" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="514,122 520,128 514,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">infinite</text>
+</svg>

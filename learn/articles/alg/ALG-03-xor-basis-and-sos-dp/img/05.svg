@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Sum over subsets, one bit per round">
+<title>Sum over subsets, one bit per round</title>
+<desc>The eight masks of three bits drawn as a cube. Each round adds values along edges in one direction.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">each round pushes along one direction of the cube</text>
+<line x1="150" y1="235" x2="330" y2="235" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="150" y1="235" x2="150" y2="120" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="150" y1="235" x2="250" y2="185" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="330" y1="235" x2="330" y2="120" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="330" y1="235" x2="430" y2="185" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="150" y1="120" x2="330" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="150" y1="120" x2="250" y2="70" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="330" y1="120" x2="430" y2="70" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="250" y1="185" x2="430" y2="185" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="250" y1="185" x2="250" y2="70" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="430" y1="185" x2="430" y2="70" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="250" y1="70" x2="430" y2="70" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="124" y="219" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="240.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">000</text>
+<rect x="304" y="219" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="240.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">001</text>
+<rect x="124" y="104" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">010</text>
+<rect x="304" y="104" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">011</text>
+<rect x="224" y="169" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="190.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">100</text>
+<rect x="404" y="169" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="190.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">101</text>
+<rect x="224" y="54" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="75.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">110</text>
+<rect x="404" y="54" width="52" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="75.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">111</text>
+<text x="560" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">gold: bit 0</text>
+<text x="560" y="145" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">green: bit 1</text>
+<text x="560" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">dashed: bit 2</text>
+<text x="320" y="280" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">low end gives, high end receives</text>
+</svg>

@@ -1,0 +1,200 @@
+{
+  "id": "LNG-16",
+  "title": "Recursion basics",
+  "aliases": [
+    "recursion",
+    "recursive function",
+    "base case",
+    "recursive case",
+    "termination condition",
+    "call stack",
+    "stack frame",
+    "stack overflow",
+    "infinite recursion",
+    "recursion depth",
+    "factorial",
+    "fibonacci",
+    "memoisation",
+    "memo",
+    "fast power",
+    "binary exponentiation",
+    "exponentiation by squaring",
+    "tower of hanoi",
+    "all subsets",
+    "generate subsets",
+    "all strings",
+    "backtracking basics",
+    "choose and un-choose",
+    "tail recursion",
+    "recursion to iteration",
+    "explicit stack",
+    "bitmask subsets",
+    "peasant multiplication",
+    "euclid gcd"
+  ],
+  "summaryLine": "Base case and recursive case, the call stack and its frames, factorial, Fibonacci and fast power (and why plain Fibonacci repeats its work), building all subsets and strings by choose-recurse-un-choose, stack depth limits and stack overflow, and turning recursion into loops and explicit stacks.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-09",
+    "LNG-10",
+    "LNG-13"
+  ],
+  "cfTags": [
+    "recursion",
+    "brute force",
+    "implementation"
+  ],
+  "ladderBlocks": [
+    15
+  ],
+  "modules": [
+    "A08"
+  ],
+  "sectionOrder": [
+    "LNG-16.01",
+    "LNG-16.02",
+    "LNG-16.03",
+    "LNG-16.04",
+    "LNG-16.05",
+    "LNG-16.06"
+  ],
+  "sources": [
+    {
+      "book": "ERK",
+      "section": "Ch.1 Recursion: reductions, Simplify and Delegate, the Recursion Fairy, Tower of Hanoi",
+      "pages": [
+        39,
+        44
+      ],
+      "role": "required",
+      "note": "Recursion as reduction to smaller copies, base cases, Hanoi plan and move-count recurrence"
+    },
+    {
+      "book": "PAPS",
+      "section": "10.1 Inductive Constructions",
+      "pages": [
+        181,
+        188
+      ],
+      "role": "also",
+      "note": "Building objects by induction, the shape of the recursive step"
+    },
+    {
+      "book": "CM",
+      "section": "1.1 The Tower of Hanoi",
+      "pages": [
+        14,
+        16
+      ],
+      "role": "also",
+      "note": "T(0) = 0, T(n) = 2T(n\u22121) + 1, closed form 2^n \u2212 1 by induction"
+    },
+    {
+      "book": "MC",
+      "section": "7.3 Recursive functions",
+      "pages": [
+        111,
+        116
+      ],
+      "role": "also",
+      "note": "Euclid gcd call levels, check the termination condition first, preconditions in a wrapper, multiple recursion may be exponential"
+    },
+    {
+      "book": "MCS",
+      "section": "1003",
+      "pages": [
+        1003,
+        1003
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc079_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc190_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc167_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc128_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc029_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc114_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc165_c",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc054_c",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "learncpp \u2014 Recursion",
+      "url": "https://www.learncpp.com/cpp-tutorial/recursion/",
+      "kind": "reading"
+    },
+    {
+      "title": "learncpp \u2014 The stack and the heap",
+      "url": "https://www.learncpp.com/cpp-tutorial/the-stack-and-the-heap/",
+      "kind": "reading"
+    },
+    {
+      "title": "cppreference \u2014 Functions",
+      "url": "https://en.cppreference.com/w/cpp/language/function",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia \u2014 Tail call",
+      "url": "https://en.wikipedia.org/wiki/Tail_call",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia \u2014 Stack overflow",
+      "url": "https://en.wikipedia.org/wiki/Stack_overflow",
+      "kind": "reference"
+    },
+    {
+      "title": "cp-algorithms \u2014 Binary exponentiation",
+      "url": "https://cp-algorithms.com/algebra/binary-exp.html",
+      "kind": "reading"
+    },
+    {
+      "title": "cp-algorithms \u2014 Fibonacci numbers",
+      "url": "https://cp-algorithms.com/algebra/fibonacci-numbers.html",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "LNG-09",
+    "LNG-10",
+    "LNG-13",
+    "LNG-15",
+    "LNG-17",
+    "SRC-04",
+    "ALG-01",
+    "GR-01"
+  ]
+}

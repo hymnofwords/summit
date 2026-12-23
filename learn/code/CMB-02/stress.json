@@ -1,0 +1,119 @@
+{
+ "seed": 20270901,
+ "suites": [
+  {
+   "name": "stars",
+   "targets": [
+    "stars.teach.cpp",
+    "stars.contest.cpp"
+   ],
+   "brute": "stars.brute.cpp",
+   "gen": "stars.gen.cpp",
+   "edge": "stars.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "catalan",
+   "targets": [
+    "catalan.teach.cpp",
+    "catalan.contest.cpp"
+   ],
+   "brute": "catalan.brute.cpp",
+   "gen": "catalan.gen.cpp",
+   "edge": "catalan.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sets",
+   "targets": [
+    "sets.teach.cpp",
+    "sets.contest.cpp"
+   ],
+   "brute": "sets.brute.cpp",
+   "gen": "sets.gen.cpp",
+   "edge": "sets.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "nsets",
+   "targets": [
+    "nsets.teach.cpp",
+    "nsets.contest.cpp"
+   ],
+   "brute": "nsets.brute.cpp",
+   "gen": "nsets.gen.cpp",
+   "edge": "nsets.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "derange",
+   "targets": [
+    "derange.teach.cpp",
+    "derange.contest.cpp"
+   ],
+   "brute": "derange.brute.cpp",
+   "gen": "derange.gen.cpp",
+   "edge": "derange.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "multi",
+   "targets": [
+    "multi.teach.cpp",
+    "multi.contest.cpp"
+   ],
+   "brute": "multi.brute.cpp",
+   "gen": "multi.gen.cpp",
+   "edge": "multi.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "grid",
+   "targets": [
+    "grid.teach.cpp",
+    "grid.contest.cpp"
+   ],
+   "brute": "grid.brute.cpp",
+   "gen": "grid.gen.cpp",
+   "edge": "grid.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "stars.trace.cpp",
+   "out": "stars.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "catalan.trace.cpp",
+   "out": "catalan.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sets.trace.cpp",
+   "out": "sets.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "nsets.trace.cpp",
+   "out": "nsets.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "derange.trace.cpp",
+   "out": "derange.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "multi.trace.cpp",
+   "out": "multi.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "grid.trace.cpp",
+   "out": "grid.trace.md",
+   "build": "release"
+  }
+ ]
+}

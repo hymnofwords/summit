@@ -1,0 +1,143 @@
+{
+  "id": "SRC-06",
+  "title": "Two pointers, deeper",
+  "aliases": [
+    "two pointers deeper",
+    "sliding window",
+    "caterpillar method",
+    "count good subarrays",
+    "shortest subarray with a property",
+    "longest subarray with a property",
+    "window with a frequency map",
+    "monotone pointers",
+    "amortised two pointers",
+    "window maximum and minimum",
+    "two pointers proof",
+    "count windows"
+  ],
+  "summaryLine": "counting good segments, shortest and longest segments with a property, windows with a table of counts and a counter of kinds, and the monotone-pointer proof (with the two-deque window extremes and the negative-number trap)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "SRC-02"
+  ],
+  "cfTags": [
+    "two pointers",
+    "implementation",
+    "data structures"
+  ],
+  "ladderBlocks": [
+    39
+  ],
+  "modules": [
+    "B02",
+    "B06"
+  ],
+  "sectionOrder": [
+    "SRC-06.01",
+    "SRC-06.02",
+    "SRC-06.03",
+    "SRC-06.04"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "8.2.1 Two pointers method",
+      "pages": [
+        132,
+        133
+      ],
+      "role": "required",
+      "note": "Subarray with a given sum for positive numbers, and the 2SUM idea, with the amortised argument"
+    },
+    {
+      "book": "CPH",
+      "section": "8.1 Two pointers method (Amortized analysis)",
+      "pages": [
+        87,
+        88
+      ],
+      "role": "also",
+      "note": "The same two examples with the pointer-move count argument"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:arc098_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc381_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc452_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc444_e",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc407_f",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc165_b",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:arc169_b",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc484_e",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::deque",
+      "url": "https://en.cppreference.com/cpp/container/deque",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::multiset",
+      "url": "https://en.cppreference.com/cpp/container/multiset",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unordered_map",
+      "url": "https://en.cppreference.com/cpp/container/unordered_map",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unique",
+      "url": "https://en.cppreference.com/cpp/algorithm/unique",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::lower_bound",
+      "url": "https://en.cppreference.com/cpp/algorithm/lower_bound",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Amortized analysis",
+      "url": "https://en.wikipedia.org/wiki/Amortized_analysis",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SRC-02",
+    "SRC-03",
+    "SRC-05",
+    "DS-01",
+    "DS-02",
+    "DS-12",
+    "LNG-17",
+    "SRC-07"
+  ]
+}

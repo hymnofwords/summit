@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="A forbidden pair is a clause">
+<title>A forbidden pair is a clause</title>
+<desc>A two by two table for the choices of A and B. The cell A first and B first is forbidden, the other three are allowed. The clause is not A or not B.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A forbidden pair is a clause</text>
+<text x="120" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">A first</text>
+<text x="240" y="66" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">B first</text>
+<rect x="185" y="80" width="110" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="240" y="110.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">clash</text>
+<text x="360" y="66" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">B second</text>
+<rect x="305" y="80" width="110" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="110.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">fine</text>
+<text x="120" y="172" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">A second</text>
+<rect x="185" y="140" width="110" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="170.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">fine</text>
+<rect x="305" y="140" width="110" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="170.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">fine</text>
+<text x="450" y="105" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">forbidden: A and B</text>
+<text x="450" y="133" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">negate both:</text>
+<text x="450" y="161" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">not A  or  not B</text>
+<text x="320" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A first forces B second; B first forces A second</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one clause removes one cell of the table and leaves the other three</text>
+</svg>

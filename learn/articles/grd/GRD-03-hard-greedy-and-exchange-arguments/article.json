@@ -1,0 +1,195 @@
+{
+  "id": "GRD-03",
+  "title": "Hard greedy and exchange arguments",
+  "aliases": [
+    "exchange argument",
+    "interval scheduling",
+    "earliest end first",
+    "proof of greedy",
+    "stays ahead",
+    "greedy with regret",
+    "priority queue greedy",
+    "stock trading",
+    "undo a choice",
+    "min heap",
+    "greedy on trees",
+    "leaf first",
+    "tree matching",
+    "dominating set",
+    "bottom up",
+    "matroid",
+    "XOR basis greedy",
+    "independent sets",
+    "Kruskal as greedy",
+    "maximum weight independent",
+    "binary search on answer",
+    "greedy check",
+    "minimise the maximum",
+    "split array",
+    "monotone predicate",
+    "scheduling with deadlines",
+    "drop the smallest",
+    "unit jobs",
+    "Moore-Hodgson",
+    "heap scheduling",
+    "potential function",
+    "lower bound proof",
+    "balancing by adjacent moves",
+    "invariant",
+    "prefix flow",
+    "greedy on strings",
+    "smallest subsequence",
+    "monotonic stack",
+    "lexicographic order",
+    "remove k digits",
+    "custom comparator",
+    "sort by ratio",
+    "largest concatenation",
+    "weighted completion time",
+    "transitivity",
+    "minimum arborescence",
+    "Chu-Liu Edmonds",
+    "directed spanning tree",
+    "contract cycle",
+    "reduced cost"
+  ],
+  "summaryLine": "exchange arguments, greedy with a priority queue and \"regret\", greedy on trees, matroids and matroid-style greedy, greedy with binary search, scheduling with deadlines, potential-based proofs, greedy on strings…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "greedy",
+    "schedules"
+  ],
+  "ladderBlocks": [
+    148
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "GRD-03.01",
+    "GRD-03.02",
+    "GRD-03.03",
+    "GRD-03.04",
+    "GRD-03.05",
+    "GRD-03.06",
+    "GRD-03.07",
+    "GRD-03.08",
+    "GRD-03.09",
+    "GRD-03.10"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "4.2–4.3 Exchange arguments (151–162) and 4.9 Minimum-cost arborescences (203–213)",
+      "pages": [
+        151,
+        162
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "KT",
+      "section": "KT continuation",
+      "pages": [
+        203,
+        213
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "15.2, 15.4 (563–569, 581–592)",
+      "pages": [
+        563,
+        569
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        581,
+        592
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "(182)",
+      "pages": [
+        182,
+        182
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "151–163, 203–213",
+      "pages": [
+        151,
+        163
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "563–592",
+      "pages": [
+        563,
+        592
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1029/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1132/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:730/I",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1203/F2",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1148/E",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Scheduling jobs",
+      "url": "https://cp-algorithms.com/schedules/schedule_one_machine.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Greedy with sorting",
+      "url": "https://usaco.guide/silver/greedy-sorting",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GRD-01",
+    "GR-05"
+  ]
+}

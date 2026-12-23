@@ -1,0 +1,58 @@
+{
+ "seed": 20272181,
+ "suites": [
+  {
+   "name": "workshop",
+   "targets": [
+    "workshop.teach.cpp",
+    "workshop.contest.cpp"
+   ],
+   "brute": "workshop.brute.cpp",
+   "gen": "workshop.gen.cpp",
+   "edge": "workshop.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-4"
+  },
+  {
+   "name": "twophase",
+   "targets": [
+    "twophase.teach.cpp",
+    "twophase.contest.cpp"
+   ],
+   "brute": "twophase.brute.cpp",
+   "gen": "twophase.gen.cpp",
+   "edge": "twophase.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-4"
+  },
+  {
+   "name": "game",
+   "targets": [
+    "game.teach.cpp",
+    "game.contest.cpp"
+   ],
+   "brute": "game.brute.cpp",
+   "gen": "game.gen.cpp",
+   "edge": "game.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-4"
+  }
+ ],
+ "traces": [
+  {
+   "src": "workshop.trace.cpp",
+   "out": "workshop.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "twophase.trace.cpp",
+   "out": "twophase.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "game.trace.cpp",
+   "out": "game.trace.md",
+   "build": "release"
+  }
+ ]
+}

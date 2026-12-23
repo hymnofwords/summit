@@ -1,0 +1,269 @@
+{
+  "id": "MTH-02",
+  "title": "Proof basics for programmers",
+  "aliases": [
+    "proof",
+    "proofs",
+    "implication",
+    "if then",
+    "contrapositive",
+    "converse",
+    "vacuous truth",
+    "truth table",
+    "quantifier",
+    "for all",
+    "there exists",
+    "counterexample",
+    "proof by cases",
+    "case analysis",
+    "contradiction",
+    "proof by contradiction",
+    "induction",
+    "strong induction",
+    "base case",
+    "inductive step",
+    "well-ordering",
+    "smallest counterexample",
+    "invariant",
+    "loop invariant",
+    "termination",
+    "measure",
+    "pigeonhole",
+    "exchange argument",
+    "correctness proof"
+  ],
+  "summaryLine": "Propositions, implication and its four related sentences (converse, inverse, contrapositive) with quantifiers and counterexample hunting, proof by contrapositive, by cases (remainders and the six-people theorem), by contradiction (no fraction squares to 2, no largest prime, pigeonhole), induction ordinary and strong with a faulty example, the well-ordering principle and termination measures, invariants of a process (jugs, lamps, fast power), and a four-line one-paragraph proof of an algorithm.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "math"
+  ],
+  "ladderBlocks": [
+    19
+  ],
+  "modules": [
+    "A05",
+    "A11"
+  ],
+  "sectionOrder": [
+    "MTH-02.01",
+    "MTH-02.02",
+    "MTH-02.03",
+    "MTH-02.04",
+    "MTH-02.05",
+    "MTH-02.06",
+    "MTH-02.07",
+    "MTH-02.08"
+  ],
+  "sources": [
+    {
+      "book": "MCS",
+      "section": "ch.1 What is a Proof? Propositions, implication, contrapositive, iff, cases, contradiction, good proofs",
+      "pages": [
+        13,
+        36
+      ],
+      "role": "required",
+      "note": "Proof patterns: implication, contrapositive, cases, contradiction"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.2 Well Ordering: template for proofs, factoring into primes",
+      "pages": [
+        37,
+        54
+      ],
+      "role": "also",
+      "note": "Well-ordering principle and the smallest-counterexample template"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.5 Induction: ordinary and strong, template, faulty proof, making change",
+      "pages": [
+        145,
+        180
+      ],
+      "role": "also",
+      "note": "Induction templates and the faulty-induction warning"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.6 State Machines: invariant principle, partial correctness, termination",
+      "pages": [
+        181,
+        224
+      ],
+      "role": "also",
+      "note": "Invariants and termination of a process"
+    },
+    {
+      "book": "ZTZ",
+      "section": "2.3 Methods of argument",
+      "pages": [
+        53,
+        64
+      ],
+      "role": "also",
+      "note": "Methods of argument from a problem-solving view"
+    },
+    {
+      "book": "ENG",
+      "section": "Ch.8 The Induction Principle (opening page)",
+      "pages": [
+        219,
+        219
+      ],
+      "role": "also",
+      "note": "Invariants as a problem-solving strategy"
+    },
+    {
+      "book": "PAPS",
+      "section": "1.2 Algorithms: describing an algorithm precisely",
+      "pages": [
+        19,
+        19
+      ],
+      "role": "also",
+      "note": "Why precise algorithm descriptions make correctness checkable"
+    },
+    {
+      "book": "PAPS",
+      "section": "Appendix A Discrete Mathematics: logic, quantifiers, sets, sums",
+      "pages": [
+        333,
+        344
+      ],
+      "role": "also",
+      "note": "Logic and quantifiers in the notation of problem solving"
+    },
+    {
+      "book": "ADM",
+      "section": "1.3 Reasoning about correctness, 1.4 Induction and recursion, 1.6 Proof by contradiction",
+      "pages": [
+        28,
+        39
+      ],
+      "role": "also",
+      "note": "Correctness proofs and hunting for counterexamples"
+    },
+    {
+      "book": "ERK",
+      "section": "Introduction: describing an algorithm precisely",
+      "pages": [
+        32,
+        32
+      ],
+      "role": "also",
+      "note": "What a precise algorithm description must contain"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc109_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc117_b",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc104_b",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc110_b",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc135_b",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc106_b",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc108_b",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc103_b",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::all_of, any_of, none_of",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/all_any_none_of",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — assert",
+      "url": "https://en.cppreference.com/w/cpp/error/assert",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::gcd",
+      "url": "https://en.cppreference.com/w/cpp/numeric/gcd",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::lower_bound",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/lower_bound",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Mathematical induction",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_induction",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Proof by contradiction",
+      "url": "https://en.wikipedia.org/wiki/Proof_by_contradiction",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Loop invariant",
+      "url": "https://en.wikipedia.org/wiki/Loop_invariant",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Pigeonhole principle",
+      "url": "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Well-ordering principle",
+      "url": "https://en.wikipedia.org/wiki/Well-ordering_principle",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Collatz conjecture",
+      "url": "https://en.wikipedia.org/wiki/Collatz_conjecture",
+      "kind": "reading"
+    },
+    {
+      "title": "MIT OpenCourseWare — Mathematics for Computer Science",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "LNG-03",
+    "LNG-16",
+    "MTH-01",
+    "MTH-03",
+    "MTH-04",
+    "CON-03",
+    "CON-08",
+    "CPX-01",
+    "ADH-01",
+    "SRC-01"
+  ]
+}

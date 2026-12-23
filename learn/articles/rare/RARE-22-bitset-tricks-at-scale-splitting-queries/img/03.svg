@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" role="img" aria-label="The reachability table cut into column bands">
+<title>The reachability table cut into column bands</title>
+<desc>The whole table has one column per target. Only one band of columns is stored at a time; a running total per vertex survives.</desc>
+<text x="230" y="28" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">targets (columns)</text>
+<rect x="60" y="40" width="114" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="117" y="139.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">band 1: done</text>
+<rect x="180" y="40" width="114" height="190" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="237" y="139.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">band 2: in memory</text>
+<rect x="300" y="40" width="114" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="357" y="139.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">band 3: later</text>
+<text x="30" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">v</text>
+<line x1="422" y1="135" x2="470" y2="135" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="464,129 470,135 464,141" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="474" y="40" width="150" height="190" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="549" y="133" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">total[v]</text>
+<text x="549" y="152" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">kept for good</text>
+</svg>

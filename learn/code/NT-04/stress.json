@@ -1,0 +1,135 @@
+{
+ "seed": 20270801,
+ "suites": [
+  {
+   "name": "bezout",
+   "targets": [
+    "bezout.teach.cpp",
+    "bezout.contest.cpp"
+   ],
+   "brute": "bezout.brute.cpp",
+   "gen": "bezout.gen.cpp",
+   "edge": "bezout.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "coins",
+   "targets": [
+    "coins.teach.cpp",
+    "coins.contest.cpp"
+   ],
+   "brute": "coins.brute.cpp",
+   "gen": "coins.gen.cpp",
+   "edge": "coins.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cong",
+   "targets": [
+    "cong.teach.cpp",
+    "cong.contest.cpp"
+   ],
+   "brute": "cong.brute.cpp",
+   "gen": "cong.gen.cpp",
+   "edge": "cong.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sieve",
+   "targets": [
+    "sieve.teach.cpp",
+    "sieve.contest.cpp"
+   ],
+   "brute": "sieve.brute.cpp",
+   "gen": "sieve.gen.cpp",
+   "edge": "sieve.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "phi",
+   "targets": [
+    "phi.teach.cpp",
+    "phi.contest.cpp"
+   ],
+   "brute": "phi.brute.cpp",
+   "gen": "phi.gen.cpp",
+   "edge": "phi.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mult",
+   "targets": [
+    "mult.teach.cpp",
+    "mult.contest.cpp"
+   ],
+   "brute": "mult.brute.cpp",
+   "gen": "mult.gen.cpp",
+   "edge": "mult.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "floor",
+   "targets": [
+    "floor.teach.cpp",
+    "floor.contest.cpp"
+   ],
+   "brute": "floor.brute.cpp",
+   "gen": "floor.gen.cpp",
+   "edge": "floor.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tower",
+   "targets": [
+    "tower.teach.cpp",
+    "tower.contest.cpp"
+   ],
+   "brute": "tower.brute.cpp",
+   "gen": "tower.gen.cpp",
+   "edge": "tower.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "bezout.trace.cpp",
+   "out": "bezout.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "coins.trace.cpp",
+   "out": "coins.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cong.trace.cpp",
+   "out": "cong.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sieve.trace.cpp",
+   "out": "sieve.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "phi.trace.cpp",
+   "out": "phi.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mult.trace.cpp",
+   "out": "mult.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "floor.trace.cpp",
+   "out": "floor.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tower.trace.cpp",
+   "out": "tower.trace.md",
+   "build": "release"
+  }
+ ]
+}

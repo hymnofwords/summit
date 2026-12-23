@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="A walk that cannot go further">
+<title>A walk that cannot go further</title>
+<desc>A path of five vertices. The last vertex has three neighbours, all on the path. The earliest of them closes a cycle of four vertices.</desc>
+<text x="320" y="22" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">stuck at the end: every neighbour of the last vertex is already on the path</text>
+<rect x="35" y="100" width="50" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v1</text>
+<rect x="160" y="100" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="185" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v2</text>
+<rect x="285" y="100" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="310" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v3</text>
+<rect x="410" y="100" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="435" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v4</text>
+<rect x="535" y="100" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="560" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v5</text>
+<line x1="85" y1="120" x2="160" y2="120" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="210" y1="120" x2="285" y2="120" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="335" y1="120" x2="410" y2="120" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="460" y1="120" x2="535" y2="120" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="560" y1="140" x2="560" y2="185" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="560" y1="185" x2="185" y2="185" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="185" y1="185" x2="185" y2="140" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="560" y1="140" x2="560" y2="165" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="560" y1="165" x2="310" y2="165" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="310" y1="165" x2="310" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="120" y="80" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">v1 is left outside</text>
+<text x="400" y="203" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">earliest neighbour v2 gives the longest cycle: v2 v3 v4 v5</text>
+</svg>

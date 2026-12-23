@@ -1,0 +1,20 @@
+result: PASS
+tests: 4000
+edgeCases: 25
+seed: 20261228
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: anagram.cpp=sha256:c4ba4f4185ef0d4fdf19948258e9c65beb889eed6cba73612169848aa235fe1c counting.cpp=sha256:cb4d3d7a99abf4305a11ecfdc24f6d16d89c62ae7d9bdc598c506ec8a1327676 freq.brute.cpp=sha256:f0c25eea8fcc25f87237615021a990314ffd46f26aaed9216b95a4a1683341aa freq.contest.cpp=sha256:30841717dcb3b5aed3bbe65d3edc81ff2d87177f47577826143ffe3435a8a6fb freq.edge.txt=sha256:c3f16bc320f7515703a54a5bf548d3e3345da1c7066b830356b3e149f3e2e106 freq.gen.cpp=sha256:a86aa7943e8779da05e49b59cbbe1bcb120124a05cd3b3788a15bc5b5e73ff5a freq.teach.cpp=sha256:5c82f412ec62d77eff5a298335a7533a8901914d34a1739cef2ccf2ff465cf27 join.brute.cpp=sha256:73263773fa0897fbe0d12ab05d22b838944949cc927f15a3bdaa8906ea2444b1 join.contest.cpp=sha256:60371cb8c06ff764a314b9f9425f3b5a9052fbe9dc2bb2932820263ea2bdc671 join.edge.txt=sha256:ed6917e4ad3f3dd7ae4469239974e001aa680d606b66eabceaca16a021cf2682 join.gen.cpp=sha256:dd28339ee53be367f9abb01f9f8f8f5311f4d7da20e8ef913e26e95dd7458aaf join.teach.cpp=sha256:7328991d0b26ffd8951c2dfcd4ff0d28df9ae140c1ee4bdba1e40f59b724f963 order.cpp=sha256:27ae5c6896ef9e88f014199a8db66b4be462203ee20cfd9d324fa1722083d215 pal.brute.cpp=sha256:9de5a7e751747c321798207f00fcb79099aae78b133104006b7c1ed03d9a1b48 pal.contest.cpp=sha256:5045335a263cfd79e0543bfd3c820f040be00946c0c88e9fb1d5ae548c2c2c3e pal.edge.txt=sha256:a2fed314ede56b3a68c19dc070df1d7397fbc6ce36dbd918ef726568bd0023be pal.gen.cpp=sha256:5f89b16988b5d11ed7b329d091dac4f1244b06ca35c65d3f42bcc9854f653488 pal.teach.cpp=sha256:2cb6f0cb3174041e4bd645f0d7e0c31eec847e9ac5a661ef05311082c747028b palin.cpp=sha256:1025046a3443d40fc9512b70c9cedfdf76bc4726d1d519eed806866a5aca41a9 snippets.cpp=sha256:107cc77e1b453a0c19ed8b967339443562fed4530dfb3936001df1137560e311 subseq.cpp=sha256:e9b7c2d02cd7077e230fb12f717f15aabfb108ae21c7b3fbd0ca03ec32a34e73 twoidx.cpp=sha256:ad80bbbe23480a01b71d910c2923a89d567e28dfb057b5446b806664996723e7 win.brute.cpp=sha256:35c0434830111e77f52f4b4b4b5a74df64371fd6bc14b2fa268edfaf75c65952 win.contest.cpp=sha256:d0e1db3f554b34e3f2499e4eaef2b925a80db5074d6d58832a9c8ea2cb4d6bb9 win.edge.txt=sha256:9ffb72ebd7473caef61f6194729cb6d5742d9595d50a7897f27d30c82dcbd58d win.gen.cpp=sha256:0c6a8603d4f85125f26d9026014836a52d1ee26cacf2bd339b1ad92f575485d0 win.teach.cpp=sha256:12164ebdae29ba9433d0f336ef6a7f0e8f88592c210abe0875fcc14b3bbed1b8
+testedAt: 2026-12-20T22:36:11Z
+# suite freq: 1000 random + 6 edge, targets freq.teach.cpp, freq.contest.cpp vs freq.brute.cpp
+# suite win: 1000 random + 6 edge, targets win.teach.cpp, win.contest.cpp vs win.brute.cpp
+# suite pal: 1000 random + 7 edge, targets pal.teach.cpp, pal.contest.cpp vs pal.brute.cpp
+# suite join: 1000 random + 6 edge, targets join.teach.cpp, join.contest.cpp vs join.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace counting.trace.md regenerated from counting.cpp
+# trace anagram.trace.md regenerated from anagram.cpp
+# trace palin.trace.md regenerated from palin.cpp
+# trace subseq.trace.md regenerated from subseq.cpp
+# trace twoidx.trace.md regenerated from twoidx.cpp
+# trace order.trace.md regenerated from order.cpp

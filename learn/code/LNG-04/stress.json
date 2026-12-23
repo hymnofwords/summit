@@ -1,0 +1,389 @@
+{
+ "seed": 20261218,
+ "suites": [
+  {
+   "name": "rotate",
+   "targets": [
+    "rotate.teach.cpp",
+    "rotate.contest.cpp"
+   ],
+   "brute": "rotate.brute.cpp",
+   "gen": "rotate.gen.cpp",
+   "edge": "rotate.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pond",
+   "targets": [
+    "pond.teach.cpp",
+    "pond.contest.cpp"
+   ],
+   "brute": "pond.brute.cpp",
+   "gen": "pond.gen.cpp",
+   "edge": "pond.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "afford",
+   "targets": [
+    "afford.teach.cpp",
+    "afford.contest.cpp"
+   ],
+   "brute": "afford.brute.cpp",
+   "gen": "afford.gen.cpp",
+   "edge": "afford.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lastnine",
+   "targets": [
+    "lastnine.teach.cpp"
+   ],
+   "brute": "lastnine.brute.cpp",
+   "gen": "lastnine.gen.cpp",
+   "edge": "lastnine.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "progress",
+   "targets": [
+    "progress.teach.cpp"
+   ],
+   "brute": "progress.brute.cpp",
+   "gen": "progress.gen.cpp",
+   "edge": "progress.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "frost",
+   "targets": [
+    "frost.teach.cpp",
+    "frost.contest.cpp"
+   ],
+   "brute": "frost.brute.cpp",
+   "gen": "frost.gen.cpp",
+   "edge": "frost.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tiles",
+   "targets": [
+    "tiles.teach.cpp",
+    "tiles.contest.cpp"
+   ],
+   "brute": "tiles.brute.cpp",
+   "gen": "tiles.gen.cpp",
+   "edge": "tiles.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "faster",
+   "targets": [
+    "faster.teach.cpp"
+   ],
+   "brute": "faster.brute.cpp",
+   "gen": "faster.gen.cpp",
+   "edge": "faster.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "product",
+   "targets": [
+    "product.teach.cpp",
+    "product.contest.cpp"
+   ],
+   "brute": "product.brute.cpp",
+   "gen": "product.gen.cpp",
+   "edge": "product.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mulmod",
+   "targets": [
+    "mulmod.teach.cpp",
+    "mulmod.contest.cpp"
+   ],
+   "brute": "mulmod.brute.cpp",
+   "gen": "mulmod.gen.cpp",
+   "edge": "mulmod.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pages",
+   "targets": [
+    "pages.teach.cpp"
+   ],
+   "brute": "pages.brute.cpp",
+   "gen": "pages.gen.cpp",
+   "edge": "pages.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "compileOnly": [
+  "types.cpp",
+  "later.cpp",
+  "chars.cpp",
+  "literals.cpp",
+  "hours.cpp",
+  "edges.cpp",
+  "cents.cpp",
+  "nan.cpp",
+  "snips.cpp"
+ ],
+ "buildOnly": [
+  "hall.cpp",
+  "afford-bug.cpp",
+  "unsigned.cpp",
+  "mirror.cpp",
+  "zero.cpp",
+  "tiles-bug.cpp",
+  "faster-bug.cpp",
+  "late-bug.cpp",
+  "ids.cpp",
+  "endless.cpp"
+ ],
+ "diagnostics": [
+  {
+   "src": "const-bug.cpp",
+   "flags": "release",
+   "expect": "fail",
+   "out": "const-bug.diag.md"
+  },
+  {
+   "src": "twice-bug.cpp",
+   "flags": "release",
+   "expect": "fail",
+   "out": "twice-bug.diag.md"
+  },
+  {
+   "src": "uninit-bug.cpp",
+   "flags": "demo",
+   "expect": "ok",
+   "out": "uninit-bug.diag.md"
+  },
+  {
+   "src": "braces-bug.cpp",
+   "flags": [
+    "-Wall",
+    "-Wextra"
+   ],
+   "expect": "fail",
+   "out": "braces-bug.diag.md"
+  },
+  {
+   "src": "door-bug.cpp",
+   "flags": [
+    "-fmax-errors=1"
+   ],
+   "expect": "fail",
+   "out": "door-bug.diag.md"
+  }
+ ],
+ "runs": [
+  {
+   "src": "types.cpp",
+   "out": "types.run.md"
+  },
+  {
+   "src": "later.cpp",
+   "out": "later.run.md"
+  },
+  {
+   "src": "chars.cpp",
+   "out": "chars.run.md"
+  },
+  {
+   "src": "rotate.teach.cpp",
+   "input": "rotate.in",
+   "out": "rotate.run.md"
+  },
+  {
+   "src": "literals.cpp",
+   "out": "literals.run.md"
+  },
+  {
+   "src": "pond.teach.cpp",
+   "input": "pond.in",
+   "out": "pond.run.md"
+  },
+  {
+   "src": "hall.cpp",
+   "input": "hall.in",
+   "out": "hall.run.md"
+  },
+  {
+   "src": "hall.cpp",
+   "build": "checking",
+   "input": "hall.in",
+   "out": "hall.checking.run.md"
+  },
+  {
+   "src": "afford.teach.cpp",
+   "input": "afford.in",
+   "out": "afford.run.md"
+  },
+  {
+   "src": "afford-bug.cpp",
+   "input": "afford.in",
+   "out": "afford-bug.run.md"
+  },
+  {
+   "src": "lastnine.teach.cpp",
+   "input": "lastnine.in",
+   "out": "lastnine.run.md"
+  },
+  {
+   "src": "unsigned.cpp",
+   "build": "demo",
+   "out": "unsigned.run.md"
+  },
+  {
+   "src": "mirror.cpp",
+   "input": "mirror.in",
+   "out": "mirror.run.md"
+  },
+  {
+   "src": "progress.teach.cpp",
+   "input": "progress.in",
+   "out": "progress.run.md"
+  },
+  {
+   "src": "frost.teach.cpp",
+   "input": "frost.in",
+   "out": "frost.run.md"
+  },
+  {
+   "src": "hours.cpp",
+   "out": "hours.run.md"
+  },
+  {
+   "src": "zero.cpp",
+   "input": "zero.in",
+   "out": "zero.run.md"
+  },
+  {
+   "src": "ids.cpp",
+   "input": "ids.in",
+   "out": "ids.run.md"
+  },
+  {
+   "src": "tiles.teach.cpp",
+   "input": "tiles.in",
+   "out": "tiles.run.md"
+  },
+  {
+   "src": "tiles-bug.cpp",
+   "input": "tiles.in",
+   "out": "tiles-bug.run.md"
+  },
+  {
+   "src": "edges.cpp",
+   "out": "edges.run.md"
+  },
+  {
+   "src": "faster.teach.cpp",
+   "input": "faster.in",
+   "out": "faster.run.md"
+  },
+  {
+   "src": "faster-bug.cpp",
+   "input": "faster.in",
+   "out": "faster-bug.run.md"
+  },
+  {
+   "src": "cents.cpp",
+   "out": "cents.run.md"
+  },
+  {
+   "src": "nan.cpp",
+   "out": "nan.run.md"
+  },
+  {
+   "src": "product.teach.cpp",
+   "input": "product.in",
+   "out": "product.run.md"
+  },
+  {
+   "src": "mulmod.teach.cpp",
+   "input": "mulmod.in",
+   "out": "mulmod.run.md"
+  },
+  {
+   "src": "late-bug.cpp",
+   "input": "product.in",
+   "out": "late-bug.run.md",
+   "build": "plain"
+  },
+  {
+   "src": "pages.teach.cpp",
+   "input": "pages.in",
+   "out": "pages.run.md"
+  }
+ ],
+ "traces": [
+  {
+   "src": "boxes.trace.cpp",
+   "out": "boxes.trace.md"
+  },
+  {
+   "src": "sizes.trace.cpp",
+   "out": "sizes.trace.md"
+  },
+  {
+   "src": "powers.trace.cpp",
+   "out": "powers.trace.md"
+  },
+  {
+   "src": "where.trace.cpp",
+   "out": "where.trace.md"
+  },
+  {
+   "src": "middle.trace.cpp",
+   "out": "middle.trace.md"
+  },
+  {
+   "src": "eggs.trace.cpp",
+   "out": "eggs.trace.md"
+  },
+  {
+   "src": "order.trace.cpp",
+   "out": "order.trace.md"
+  },
+  {
+   "src": "convert.trace.cpp",
+   "out": "convert.trace.md"
+  },
+  {
+   "src": "stored.trace.cpp",
+   "out": "stored.trace.md"
+  },
+  {
+   "src": "gaps.trace.cpp",
+   "out": "gaps.trace.md"
+  },
+  {
+   "src": "adding.trace.cpp",
+   "out": "adding.trace.md"
+  },
+  {
+   "src": "cancel.trace.cpp",
+   "out": "cancel.trace.md"
+  },
+  {
+   "src": "tenths.trace.cpp",
+   "out": "tenths.trace.md"
+  },
+  {
+   "src": "pairs.trace.cpp",
+   "out": "pairs.trace.md"
+  },
+  {
+   "src": "near.trace.cpp",
+   "out": "near.trace.md"
+  },
+  {
+   "src": "digits128.trace.cpp",
+   "out": "digits128.trace.md"
+  }
+ ]
+}

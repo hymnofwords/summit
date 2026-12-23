@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 230" role="img" aria-label="A guess at a fork">
+<title>A guess at a fork</title>
+<desc>The processor guesses which way a branch goes; a wrong guess throws away the work already started.</desc>
+<rect x="40" y="90" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="105" y="117.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x &gt;= t ?</text>
+<rect x="280" y="40" width="140" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">add x</text>
+<rect x="280" y="140" width="140" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">skip</text>
+<line x1="170" y1="105" x2="280" y2="62" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="274,56 280,62 274,68" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="170" y1="120" x2="280" y2="162" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="274,156 280,162 274,168" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="68" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">guessed</text>
+<text x="520" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">guess wrong: redo</text>
+</svg>

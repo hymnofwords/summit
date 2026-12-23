@@ -1,0 +1,108 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "distinct",
+   "targets": [
+    "distinct.main.cpp"
+   ],
+   "brute": "distinct.brute.cpp",
+   "gen": "moupd.gen.cpp",
+   "edge": "moupd.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pairs",
+   "targets": [
+    "pairs.main.cpp"
+   ],
+   "brute": "pairs.brute.cpp",
+   "gen": "moupd.gen.cpp",
+   "edge": "moupd.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "tree.main.cpp"
+   ],
+   "brute": "tree.brute.cpp",
+   "gen": "tree.gen.cpp",
+   "edge": "tree.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "reach",
+   "targets": [
+    "reach.main.cpp"
+   ],
+   "brute": "reach.brute.cpp",
+   "gen": "reach.gen.cpp",
+   "edge": "reach.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sums",
+   "targets": [
+    "sums.main.cpp"
+   ],
+   "brute": "sums.brute.cpp",
+   "gen": "sums.gen.cpp",
+   "edge": "sums.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "grid",
+   "targets": [
+    "grid.main.cpp"
+   ],
+   "brute": "grid.brute.cpp",
+   "gen": "grid.gen.cpp",
+   "edge": "grid.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lamps",
+   "targets": [
+    "lamps.main.cpp"
+   ],
+   "brute": "lamps.brute.cpp",
+   "gen": "lamps.gen.cpp",
+   "edge": "lamps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rollback",
+   "targets": [
+    "rollback.main.cpp"
+   ],
+   "brute": "rollback.brute.cpp",
+   "gen": "rollback.gen.cpp",
+   "edge": "rollback.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  }
+ ]
+}

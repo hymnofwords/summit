@@ -1,0 +1,19 @@
+result: PASS
+tests: 5000
+edgeCases: 26
+seed: 20270606
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: coins.brute.cpp=sha256:43c7914d5700377c301c8d4c3ee31240caf5bf4a6d17aebb8382ef24c3660258 coins.contest.cpp=sha256:17f8736c8820950a32ad71743f0cb3bec5fde00627504d0d3a7bc080076ece9b coins.edge.txt=sha256:5306567e40115eb38dec02436477fb8f9f474e5bce94a9575c0167abfffbdb2f coins.gen.cpp=sha256:46d2606b66d292724d6e09b28cc0f285690fbfe90c8116383d322feed79985cc coins.teach.cpp=sha256:3630a1775860ab530b77ace63998c5083fecf39ea5e6ab8c5544d296a0dad6ad coins.trace.cpp=sha256:03c6a3383adfa366ca9e53c6ecfa5a1e178867b5309b7d7e06e4e0a9802b872a dice.brute.cpp=sha256:971dcb38dab80ff3f6c82e852044be55f1f8dcdd4ce3c60b326362afd7881539 dice.contest.cpp=sha256:ec73d7ac2c43b1db70ab2e63a796570d0dbe6a5a914a57d22553ef7075ac9795 dice.edge.txt=sha256:ee3f365f68114a389ccb230415caa22a39f18710b31fb560fd69df84337b8103 dice.gen.cpp=sha256:93633727f45f78f22b93dab9817d3f6afae5b13c56a53f0940781910872588f0 dice.teach.cpp=sha256:a78dd713b71cfbd0b9cf86fbd492aa204a6839b319f635d9a3016d675c1b51a1 dice.trace.cpp=sha256:833afffd62015b01731269c6f350997f9a48b64cbdbc7d8ea2995199b64a3547 grid.brute.cpp=sha256:6a59aaca1c7258fad6260685532ae6e313f8b2f822eb77b33d50dcabbdf34abd grid.contest.cpp=sha256:2471c008b310518413fe42197f91bd44e46f603efc544c751d3ad0c4879d5c50 grid.edge.txt=sha256:9c7224ec2ceedf89e97e0988524eda5f2da487e2903ec826bd49c82c23ec11c7 grid.gen.cpp=sha256:e00b74c49f0d198a9491126c3b41b1da91133b648baad3bf26f60a48d14217af grid.teach.cpp=sha256:d72fac327946ea2dcb51113ad31be51497df8079ef89fd374d2cbbe13546cc14 grid.trace.cpp=sha256:6d55dd7d31100e6680f9d49225b810fc69294454a4aaa822c18499816b2b20d8 jars.brute.cpp=sha256:b53cf2bfefe157c47756dfcc55a8d41516efd77efa1c694c5245c7f242777e18 jars.contest.cpp=sha256:882bd8785d6666237a723072b26b479edc2c82a2006a02217eb7a48d3b5df356 jars.edge.txt=sha256:c36d8b80495a5785f41bf0fc702d5a7d810e096d94810ad9bd8985b532585538 jars.gen.cpp=sha256:68aaf43cf954ee67e7f3d46a4549800e853100ffe53a4a588599db67589752a4 jars.teach.cpp=sha256:0c65bb035ebeb9581d07e43442f50367267822ce6326f0f57f7dcec512c0865a jars.trace.cpp=sha256:3fe331021687bd33ac5e12cb4655cb37cb633b207faf4728e4007a7bd4f68f41 perm.brute.cpp=sha256:9ea6389d00f4bac4a38aa6d134ddfeab1aca3a001d99a5b10b3645725c948662 perm.contest.cpp=sha256:c7ad743c0b2d48084706078bd13e9753bfa13882e954b916e2d952ef63bc3b6d perm.edge.txt=sha256:9be24efdd55d64cf33dc84102ea5600790c01b0b2a1f75203f97c48678c8c943 perm.gen.cpp=sha256:3d2f2d66ca127efa191642a289a6c9570ded94675d9be9ed9bb68c4e368419ae perm.teach.cpp=sha256:7729d9a759053036df260916715ef7a3a371233be7fcb6913a271dad6c335f7f perm.trace.cpp=sha256:82ce8b8e7cc75b6e5db151e27e735de5fe0fc2fcb7067bc6124f4e9c5e4fb2e5
+testedAt: 2026-12-22T11:24:12Z
+# suite jars: 1000 random + 5 edge, targets jars.teach.cpp, jars.contest.cpp vs jars.brute.cpp
+# suite coins: 1000 random + 5 edge, targets coins.teach.cpp, coins.contest.cpp vs coins.brute.cpp
+# suite grid: 1000 random + 6 edge, targets grid.teach.cpp, grid.contest.cpp vs grid.brute.cpp
+# suite perm: 1000 random + 5 edge, targets perm.teach.cpp, perm.contest.cpp vs perm.brute.cpp
+# suite dice: 1000 random + 5 edge, targets dice.teach.cpp, dice.contest.cpp vs dice.brute.cpp
+# trace jars.trace.md regenerated from jars.trace.cpp
+# trace coins.trace.md regenerated from coins.trace.cpp
+# trace grid.trace.md regenerated from grid.trace.cpp
+# trace perm.trace.md regenerated from perm.trace.cpp
+# trace dice.trace.md regenerated from dice.trace.cpp

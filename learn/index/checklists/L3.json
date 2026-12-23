@@ -1,0 +1,522 @@
+[
+  {
+    "section": "LNG-04.07",
+    "text": "LNG-04 · __int128"
+  },
+  {
+    "section": "LNG-11.10",
+    "text": "LNG-11 · string_view"
+  },
+  {
+    "section": "LNG-14.06",
+    "text": "LNG-14 · The <=> operator"
+  },
+  {
+    "section": "CPX-01.06",
+    "text": "CPX-01 · Constant factors"
+  },
+  {
+    "section": "CPX-01.07",
+    "text": "CPX-01 · Formal definitions"
+  },
+  {
+    "section": "LNG-18.01",
+    "text": "LNG-18 · Lower_bound on a set"
+  },
+  {
+    "section": "LNG-18.02",
+    "text": "LNG-18 · Erasing one copy from a multiset"
+  },
+  {
+    "section": "LNG-18.03",
+    "text": "LNG-18 · Maps with pair or struct keys"
+  },
+  {
+    "section": "LNG-18.04",
+    "text": "LNG-18 · Prev/next"
+  },
+  {
+    "section": "LNG-18.05",
+    "text": "LNG-18 · Priority_queue as a min-heap and with custom comparators"
+  },
+  {
+    "section": "LNG-18.06",
+    "text": "LNG-18 · Unordered_map traps (anti-hash tests, custom hash such as splitmix64)"
+  },
+  {
+    "section": "LNG-18.07",
+    "text": "LNG-18 · Coordinate compression"
+  },
+  {
+    "section": "LNG-18.08",
+    "text": "LNG-18 · pb_ds preview"
+  },
+  {
+    "section": "LNG-18.09",
+    "text": "LNG-18 · emplace"
+  },
+  {
+    "section": "LNG-19.01",
+    "text": "LNG-19 · auto"
+  },
+  {
+    "section": "LNG-19.02",
+    "text": "LNG-19 · Range-for"
+  },
+  {
+    "section": "LNG-19.03",
+    "text": "LNG-19 · Structured bindings"
+  },
+  {
+    "section": "LNG-19.04",
+    "text": "LNG-19 · Lambdas (captures, recursive lambdas)"
+  },
+  {
+    "section": "LNG-19.05",
+    "text": "LNG-19 · Templates and concepts basics"
+  },
+  {
+    "section": "LNG-19.06",
+    "text": "LNG-19 · constexpr"
+  },
+  {
+    "section": "LNG-19.07",
+    "text": "LNG-19 · Move semantics (why copies are slow)"
+  },
+  {
+    "section": "LNG-19.08",
+    "text": "LNG-19 · __int128"
+  },
+  {
+    "section": "LNG-19.09",
+    "text": "LNG-19 · mt19937 with chrono seeding"
+  },
+  {
+    "section": "LNG-19.10",
+    "text": "LNG-19 · <bit> utilities"
+  },
+  {
+    "section": "DS-04.01",
+    "text": "DS-04 · Binary heap (sift up and down, build in O(n))"
+  },
+  {
+    "section": "DS-04.02",
+    "text": "DS-04 · Heapsort"
+  },
+  {
+    "section": "DS-04.03",
+    "text": "DS-04 · What a balanced BST guarantees (red-black idea)"
+  },
+  {
+    "section": "DS-04.04",
+    "text": "DS-04 · Why set is O(log n)"
+  },
+  {
+    "section": "DS-04.05",
+    "text": "DS-04 · Linked lists and when std::list helps"
+  },
+  {
+    "section": "SRT-02.01",
+    "text": "SRT-02 · Custom comparators"
+  },
+  {
+    "section": "SRT-02.02",
+    "text": "SRT-02 · stable_sort"
+  },
+  {
+    "section": "SRT-02.03",
+    "text": "SRT-02 · Sorting by a derived key (such as a − b)"
+  },
+  {
+    "section": "SRT-02.04",
+    "text": "SRT-02 · Coordinate compression"
+  },
+  {
+    "section": "SRT-02.05",
+    "text": "SRT-02 · Sweeping over sorted start and end events (most overlaps at once)"
+  },
+  {
+    "section": "SRT-02.06",
+    "text": "SRT-02 · Scheduling events"
+  },
+  {
+    "section": "SRT-02.07",
+    "text": "SRT-02 · Tasks and deadlines"
+  },
+  {
+    "section": "GRD-02.01",
+    "text": "GRD-02 · Activity selection and \"greedy stays ahead\""
+  },
+  {
+    "section": "GRD-02.02",
+    "text": "GRD-02 · Exchange arguments, and scheduling by deadline or length"
+  },
+  {
+    "section": "GRD-02.03",
+    "text": "GRD-02 · Greedy with a priority queue, and the smallest string in dictionary order"
+  },
+  {
+    "section": "GRD-02.04",
+    "text": "GRD-02 · Two-key sorting and Huffman coding"
+  },
+  {
+    "section": "GRD-02.05",
+    "text": "GRD-02 · Minimising sums, and optimal caching"
+  },
+  {
+    "section": "GRD-02.06",
+    "text": "GRD-02 · When greedy fails"
+  },
+  {
+    "section": "SRC-05.01",
+    "text": "SRC-05 · A yes/no function that changes once"
+  },
+  {
+    "section": "SRC-05.02",
+    "text": "SRC-05 · Minimise the maximum or maximise the minimum"
+  },
+  {
+    "section": "SRC-05.03",
+    "text": "SRC-05 · Greedy check: split into k parts"
+  },
+  {
+    "section": "SRC-05.04",
+    "text": "SRC-05 · Real-valued answers"
+  },
+  {
+    "section": "SRC-05.05",
+    "text": "SRC-05 · Check functions with prefix sums"
+  },
+  {
+    "section": "SRC-06.01",
+    "text": "SRC-06 · Counting good segments"
+  },
+  {
+    "section": "SRC-06.02",
+    "text": "SRC-06 · Shortest and longest segments with a property"
+  },
+  {
+    "section": "SRC-06.03",
+    "text": "SRC-06 · Windows with a frequency map (distinct values)"
+  },
+  {
+    "section": "SRC-06.04",
+    "text": "SRC-06 · The monotone-pointer proof"
+  },
+  {
+    "section": "DS-05.01",
+    "text": "DS-05 · 2D prefix sums"
+  },
+  {
+    "section": "DS-05.02",
+    "text": "DS-05 · Prefix sums plus a hash map (subarrays with sum k)"
+  },
+  {
+    "section": "DS-05.03",
+    "text": "DS-05 · Prefix sums modulo m"
+  },
+  {
+    "section": "DS-05.04",
+    "text": "DS-05 · 2D difference arrays"
+  },
+  {
+    "section": "DS-05.05",
+    "text": "DS-05 · Prefix XOR"
+  },
+  {
+    "section": "DS-05.06",
+    "text": "DS-05 · Maximum-sum submatrix"
+  },
+  {
+    "section": "NT-02.01",
+    "text": "NT-02 · Sieve of Eratosthenes (time and memory)"
+  },
+  {
+    "section": "NT-02.02",
+    "text": "NT-02 · Smallest-prime-factor sieve"
+  },
+  {
+    "section": "NT-02.03",
+    "text": "NT-02 · Fast factorisation of many numbers"
+  },
+  {
+    "section": "NT-02.04",
+    "text": "NT-02 · D(n) and σ(n) from the factorisation"
+  },
+  {
+    "section": "NT-02.05",
+    "text": "NT-02 · gcd of arrays and of differences"
+  },
+  {
+    "section": "NT-02.06",
+    "text": "NT-02 · Divisor lists for all n by a harmonic loop (n ln n)"
+  },
+  {
+    "section": "NT-02.07",
+    "text": "NT-02 · Prime-factor thinking (perfect squares)"
+  },
+  {
+    "section": "NT-03.01",
+    "text": "NT-03 · Why answers are printed modulo 10^9+7 or 998244353"
+  },
+  {
+    "section": "NT-03.02",
+    "text": "NT-03 · Adding under a modulus"
+  },
+  {
+    "section": "NT-03.03",
+    "text": "NT-03 · Subtracting and multiplying under a modulus"
+  },
+  {
+    "section": "NT-03.04",
+    "text": "NT-03 · Binary exponentiation"
+  },
+  {
+    "section": "NT-03.05",
+    "text": "NT-03 · Inverse by Fermat's little theorem"
+  },
+  {
+    "section": "NT-03.06",
+    "text": "NT-03 · Modular division"
+  },
+  {
+    "section": "NT-03.07",
+    "text": "NT-03 · A mint type"
+  },
+  {
+    "section": "CMB-01.01",
+    "text": "CMB-01 · Sum and product rules"
+  },
+  {
+    "section": "CMB-01.02",
+    "text": "CMB-01 · Orders, seatings and dividing out repeats"
+  },
+  {
+    "section": "CMB-01.04",
+    "text": "CMB-01 · Counting modulo a prime"
+  },
+  {
+    "section": "CMB-01.06",
+    "text": "CMB-01 · Binomial identities and the binomial theorem"
+  },
+  {
+    "section": "CMB-01.07",
+    "text": "CMB-01 · The pigeonhole principle"
+  },
+  {
+    "section": "CMB-01.01",
+    "text": "CMB-01 · Counting the complement"
+  },
+  {
+    "section": "CMB-01.03",
+    "text": "CMB-01 · Choosing without order"
+  },
+  {
+    "section": "CMB-01.05",
+    "text": "CMB-01 · Double counting"
+  },
+  {
+    "section": "CMB-01.05",
+    "text": "CMB-01 · Bijections"
+  },
+  {
+    "section": "BITS-02.01",
+    "text": "BITS-02 · Lowest set bit (x & −x)"
+  },
+  {
+    "section": "BITS-02.02",
+    "text": "BITS-02 · Popcount and builtins"
+  },
+  {
+    "section": "BITS-02.03",
+    "text": "BITS-02 · Removing the lowest bit"
+  },
+  {
+    "section": "BITS-02.04",
+    "text": "BITS-02 · Building an answer from the highest bit down"
+  },
+  {
+    "section": "BITS-02.05",
+    "text": "BITS-02 · XOR of subarrays"
+  },
+  {
+    "section": "BITS-02.06",
+    "text": "BITS-02 · Iterating over subsets and over submasks (3^n total)"
+  },
+  {
+    "section": "SRC-07.01",
+    "text": "SRC-07 · Pruning"
+  },
+  {
+    "section": "SRC-07.02",
+    "text": "SRC-07 · Ordering choices so bad branches fail early"
+  },
+  {
+    "section": "SRC-07.03",
+    "text": "SRC-07 · Grid path search with strong pruning"
+  },
+  {
+    "section": "SRC-07.04",
+    "text": "SRC-07 · Heuristic functions"
+  },
+  {
+    "section": "SRC-07.05",
+    "text": "SRC-07 · Splitting the search into two halves"
+  },
+  {
+    "section": "GR-01.01",
+    "text": "GR-01 · Vocabulary (directed, weighted, degree, path, cycle, connected, bipartite)"
+  },
+  {
+    "section": "GR-01.02",
+    "text": "GR-01 · Adjacency lists"
+  },
+  {
+    "section": "GR-01.03",
+    "text": "GR-01 · Adjacency matrices"
+  },
+  {
+    "section": "GR-01.04",
+    "text": "GR-01 · Edge lists"
+  },
+  {
+    "section": "GR-01.05",
+    "text": "GR-01 · Implicit graphs"
+  },
+  {
+    "section": "GR-01.06",
+    "text": "GR-01 · Reading graph input correctly"
+  },
+  {
+    "section": "GR-02.01",
+    "text": "GR-02 · Recursive and iterative DFS"
+  },
+  {
+    "section": "GR-02.02",
+    "text": "GR-02 · Connected components"
+  },
+  {
+    "section": "GR-02.03",
+    "text": "GR-02 · Flood fill on grids"
+  },
+  {
+    "section": "GR-02.04",
+    "text": "GR-02 · BFS shortest paths when every edge has length 1"
+  },
+  {
+    "section": "GR-02.05",
+    "text": "GR-02 · Rebuilding the path from parent links"
+  },
+  {
+    "section": "GR-02.06",
+    "text": "GR-02 · Bipartite check with two colours"
+  },
+  {
+    "section": "TR-01.01",
+    "text": "TR-01 · Properties (n − 1 edges, unique paths)"
+  },
+  {
+    "section": "TR-01.02",
+    "text": "TR-01 · Rooting a tree"
+  },
+  {
+    "section": "TR-01.03",
+    "text": "TR-01 · Parent"
+  },
+  {
+    "section": "TR-01.04",
+    "text": "TR-01 · Depth and subtree size by DFS"
+  },
+  {
+    "section": "TR-01.05",
+    "text": "TR-01 · Simple counting on trees"
+  },
+  {
+    "section": "TR-01.06",
+    "text": "TR-01 · Binary trees and traversals"
+  },
+  {
+    "section": "DP-01.01",
+    "text": "DP-01 · States and transitions"
+  },
+  {
+    "section": "DP-01.02",
+    "text": "DP-01 · Memoisation vs a table"
+  },
+  {
+    "section": "DP-01.03",
+    "text": "DP-01 · Counting ways"
+  },
+  {
+    "section": "DP-01.04",
+    "text": "DP-01 · Minimum and maximum cost"
+  },
+  {
+    "section": "DP-01.05",
+    "text": "DP-01 · When the order matters"
+  },
+  {
+    "section": "DP-01.06",
+    "text": "DP-01 · Steps and digits"
+  },
+  {
+    "section": "DP-01.07",
+    "text": "DP-01 · Grid DP"
+  },
+  {
+    "section": "DP-01.08",
+    "text": "DP-01 · More than one state per position"
+  },
+  {
+    "section": "DP-01.09",
+    "text": "DP-01 · Writing what the state means before coding"
+  },
+  {
+    "section": "ADH-04.01",
+    "text": "ADH-04 · Finding the key observation"
+  },
+  {
+    "section": "ADH-04.02",
+    "text": "ADH-04 · Invariants"
+  },
+  {
+    "section": "ADH-04.03",
+    "text": "ADH-04 · Small cases then a pattern"
+  },
+  {
+    "section": "ADH-04.04",
+    "text": "ADH-04 · Constructions on strings and permutations"
+  },
+  {
+    "section": "ADH-04.05",
+    "text": "ADH-04 · Reasoning from what any answer must look like"
+  },
+  {
+    "section": "ADH-05.01",
+    "text": "ADH-05 · How the protocol works"
+  },
+  {
+    "section": "ADH-05.02",
+    "text": "ADH-05 · Flushing"
+  },
+  {
+    "section": "ADH-05.03",
+    "text": "ADH-05 · Query limits"
+  },
+  {
+    "section": "ADH-05.04",
+    "text": "ADH-05 · Binary search by asking questions"
+  },
+  {
+    "section": "CON-06.01",
+    "text": "CON-06 · How to run a sweep"
+  },
+  {
+    "section": "CON-06.02",
+    "text": "CON-06 · A map from every CSES section to Learn articles"
+  },
+  {
+    "section": "CON-06.03",
+    "text": "CON-06 · Logging what you missed"
+  }
+]

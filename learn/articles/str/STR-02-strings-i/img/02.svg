@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Binary search for the common prefix">
+<title>Binary search for the common prefix</title>
+<desc>Lengths one to three match between the two pieces and lengths four and above do not.</desc>
+<text x="320" y="22" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">&quot;banana...&quot; against &quot;bandana&quot;: which lengths agree?</text>
+<rect x="150" y="40" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="168" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<text x="168" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="190" y="40" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="208" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="208" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="230" y="40" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="248" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n</text>
+<text x="248" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="270" y="40" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="288" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="288" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="310" y="40" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="328" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n</text>
+<text x="328" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="350" y="40" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="368" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="368" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="390" y="40" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="408" y="63.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">_</text>
+<text x="408" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<text x="138" y="63" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">from 0</text>
+<rect x="150" y="110" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="168" y="133.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<rect x="190" y="110" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="208" y="133.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="230" y="110" width="36" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="248" y="133.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n</text>
+<rect x="270" y="110" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="288" y="133.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">d</text>
+<rect x="310" y="110" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="328" y="133.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="350" y="110" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="368" y="133.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n</text>
+<rect x="390" y="110" width="36" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="408" y="133.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<text x="138" y="133" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">from 7</text>
+<rect x="150" y="175" width="36" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="168" y="197.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="190" y="175" width="36" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="208" y="197.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="230" y="175" width="36" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="248" y="197.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="270" y="175" width="36" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="288" y="197.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="310" y="175" width="36" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="328" y="197.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="350" y="175" width="36" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="368" y="197.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="390" y="175" width="36" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="408" y="197.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="138" y="197" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">length</text>
+<text x="320" y="236" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes, yes, yes, then no for ever: one flip, so binary search finds it</text>
+</svg>

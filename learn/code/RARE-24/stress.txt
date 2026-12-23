@@ -1,0 +1,15 @@
+result: PASS
+tests: 9500
+edgeCases: 15
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: edge.txt=sha256:97bc0f774469215f7f7ba0bcbfccc00ca7b922f3802513e59356365b9c4cfddd fewest.cpp=sha256:db5612a02f8b8860335e50647ce7d1e13f87665e39d92c329c8b4ec676a46ae3 fewest_brute.cpp=sha256:a030a6e705910ca46dc976daacc0506bf30b9a2d75aaa818e79ad1c8c268d00e gen.cpp=sha256:040af27c6fe99870899ff94f1fe6dac245035e62eb6b15946932236cfc513cbf guards.cpp=sha256:187a89b784a88b0142bc7faf0818fd898edf60656f4fc29c5e85e3f100d4dec0 guards.in=sha256:7c8227f484e2c1fcbf97ebf3780da347bfea27f667828ec840de5761d6e9f915 kernel.cpp=sha256:2046cdd0acf4886bf36d1e3429cc0794d5d28fb841efa4006ff783343c04023c kernel_brute.cpp=sha256:0d56cc827378662799968cba7ac67a9d93f54662527bf03277a4a771736ae255 ok.cpp=sha256:0ab51a102f7302a2937feac74f9e337d35de02b08d8f3dba4a9c0df93621a108 task01.cpp=sha256:03b79fc7763234fad22e940f117d4d0e43a3ddfdda5a17c8e252c04d4385efd8 task01.in=sha256:99ace532ffeed944f11ece8b724a63400f6622eb9483586f06e94b0310757303 trace.cpp=sha256:f9fdab71f397e66bf64eb76dc95f821b33d35d9919dccf045f25593b649a18ec verify.cpp=sha256:5a11339acddef81bfd3d5e13d4280ecdb73283fbbc3558a631b1ddbd72b07a16
+testedAt: 2026-12-22T18:49:19Z
+# suite guards: 3000 random + 5 edge, targets verify.cpp vs ok.cpp
+# suite kernel: 5000 random + 5 edge, targets kernel.cpp vs kernel_brute.cpp
+# suite fewest: 1500 random + 5 edge, targets fewest.cpp vs fewest_brute.cpp
+# compile+run guards.cpp: release and checking builds clean
+# compile+run task01.cpp: release and checking builds clean
+# trace guards.trace.md regenerated from trace.cpp

@@ -1,0 +1,92 @@
+{
+ "seed": 20271212,
+ "suites": [
+  {
+   "name": "path",
+   "targets": [
+    "path.teach.cpp",
+    "path.contest.cpp"
+   ],
+   "brute": "path.brute.cpp",
+   "gen": "path.gen.cpp",
+   "edge": "path.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "kth",
+   "targets": [
+    "kth.teach.cpp",
+    "kth.contest.cpp"
+   ],
+   "brute": "kth.brute.cpp",
+   "gen": "kth.gen.cpp",
+   "edge": "kth.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "versions",
+   "targets": [
+    "versions.teach.cpp",
+    "versions.contest.cpp"
+   ],
+   "brute": "versions.brute.cpp",
+   "gen": "versions.gen.cpp",
+   "edge": "versions.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dsu",
+   "targets": [
+    "dsu.teach.cpp",
+    "dsu.contest.cpp"
+   ],
+   "brute": "dsu.brute.cpp",
+   "gen": "dsu.gen.cpp",
+   "edge": "dsu.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "wavelet",
+   "targets": [
+    "wavelet.teach.cpp",
+    "wavelet.contest.cpp"
+   ],
+   "brute": "wavelet.brute.cpp",
+   "gen": "wavelet.gen.cpp",
+   "edge": "wavelet.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "path.trace.cpp",
+   "out": "path.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "kth.trace.cpp",
+   "out": "kth.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "versions.trace.cpp",
+   "out": "versions.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dsu.trace.cpp",
+   "out": "dsu.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "wavelet.trace.cpp",
+   "out": "wavelet.trace.md",
+   "build": "release"
+  }
+ ]
+}

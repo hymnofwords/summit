@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="The richest route across a small grid">
+<title>The richest route across a small grid</title>
+<desc>A grid with three rows and four columns. Row one holds one, two, minus three, four. Row two holds minus five, six, one, minus two. Row three holds two, minus one, five, three. The best route one, two, six, one, five, three adds up to eighteen and is highlighted.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the state is a cell: best[r][c] = best sum of a route that ends there</text>
+<rect x="120" y="60" width="90" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="165" y="88" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="165" y="106" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 1</text>
+<rect x="230" y="60" width="90" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="275" y="88" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<text x="275" y="106" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 3</text>
+<rect x="340" y="60" width="90" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="385" y="88" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-3</text>
+<text x="385" y="106" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 0</text>
+<rect x="450" y="60" width="90" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="495" y="88" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="495" y="106" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 4</text>
+<rect x="120" y="140" width="90" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="168" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-5</text>
+<text x="165" y="186" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best -4</text>
+<rect x="230" y="140" width="90" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="275" y="168" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<text x="275" y="186" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 9</text>
+<rect x="340" y="140" width="90" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="385" y="168" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="385" y="186" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 10</text>
+<rect x="450" y="140" width="90" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="495" y="168" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-2</text>
+<text x="495" y="186" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 8</text>
+<rect x="120" y="220" width="90" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="248" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="165" y="266" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best -2</text>
+<rect x="230" y="220" width="90" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="248" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-1</text>
+<text x="275" y="266" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 8</text>
+<rect x="340" y="220" width="90" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="385" y="248" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<text x="385" y="266" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 15</text>
+<rect x="450" y="220" width="90" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="495" y="248" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<text x="495" y="266" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">best 18</text>
+<text x="360" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each cell looks only at the cell above and the cell to its left</text>
+</svg>

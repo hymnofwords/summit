@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="A leaderboard that answers place questions">
+<title>A leaderboard that answers place questions</title>
+<desc>A sorted list of runners with scores 12, 25, 31, 47 and 60. find_by_order of 2 points at 31, the third smallest counting from zero. order_of_key of 31 returns 2, the number of runners with a smaller score.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">two questions: who is at place k, and what place does x have</text>
+<rect x="40" y="70" width="100" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<text x="90" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 0</text>
+<rect x="160" y="70" width="100" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">25</text>
+<text x="210" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 1</text>
+<rect x="280" y="70" width="100" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="330" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">31</text>
+<text x="330" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 2</text>
+<rect x="400" y="70" width="100" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="450" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">47</text>
+<text x="450" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 3</text>
+<rect x="520" y="70" width="100" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">60</text>
+<text x="570" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">place 4</text>
+<text x="340" y="190" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">find_by_order(2) returns an iterator to 31</text>
+<text x="340" y="216" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">order_of_key(31) returns 2: two scores are smaller</text>
+<text x="340" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">both in O(log n), but only with the GNU tree: not in standard C++</text>
+</svg>

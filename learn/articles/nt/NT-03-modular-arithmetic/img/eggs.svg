@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Egg boxes of ten">
+<title>Egg boxes of ten</title>
+<desc>Seven trays of eight eggs make fifty-six eggs. Packed into boxes of ten that is five full boxes and six loose eggs, so seven times eight is six modulo ten. For subtraction, three minus five borrows a whole box: thirteen minus five is eight.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">multiply: 7 x 8 = 56 eggs, packed in boxes of 10</text>
+<rect x="60" y="50" width="86" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="103" y="73" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="103" y="90" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">full box</text>
+<rect x="160" y="50" width="86" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="203" y="73" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="203" y="90" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">full box</text>
+<rect x="260" y="50" width="86" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="303" y="73" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="303" y="90" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">full box</text>
+<rect x="360" y="50" width="86" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="403" y="73" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="403" y="90" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">full box</text>
+<rect x="460" y="50" width="86" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="503" y="73" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="503" y="90" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">full box</text>
+<rect x="580" y="50" width="86" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="623" y="73" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<text x="623" y="90" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">loose</text>
+<text x="360" y="128" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">the full boxes go away; the loose eggs are the answer: 56 mod 10 = 6</text>
+<text x="360" y="178" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">subtract: 3 - 5 loose eggs?</text>
+<rect x="150" y="200" width="120" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="223" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="210" y="240" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">what you have</text>
+<rect x="300" y="200" width="120" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="223" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">+ 10</text>
+<text x="360" y="240" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">borrow a box</text>
+<rect x="450" y="200" width="120" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="223" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8</text>
+<text x="510" y="240" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after taking 5</text>
+<text x="360" y="282" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(3 - 5) mod 10 = 8:  add the modulus back when you drop below zero</text>
+</svg>

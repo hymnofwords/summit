@@ -1,0 +1,93 @@
+{
+  "id": "TR-10",
+  "title": "Hard tree patterns",
+  "aliases": [],
+  "summaryLine": "Hard tree patterns",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "trees"
+  ],
+  "ladderBlocks": [
+    150
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "TR-10.01"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "10.1.3 All Longest Paths",
+      "pages": [
+        154,
+        154
+      ],
+      "role": "also",
+      "note": "Longest path from every node, by direction"
+    },
+    {
+      "book": "GCP",
+      "section": "10.3.1 Centroid Decomposition",
+      "pages": [
+        163,
+        163
+      ],
+      "role": "also",
+      "note": "Splitting a tree at its centroids"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.5 Heavy-Light Decomposition",
+      "pages": [
+        229,
+        229
+      ],
+      "role": "also",
+      "note": "Paths as a few contiguous segments"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1140/G",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1904/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:983/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:986/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1827/D",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide: Virtual Tree",
+      "url": "https://usaco.guide/plat/VT?lang=cpp"
+    },
+    {
+      "title": "USACO Guide: Centroid Decomposition",
+      "url": "https://usaco.guide/plat/centroid?lang=java"
+    },
+    {
+      "title": "USACO Guide: Heavy-Light Decomposition",
+      "url": "https://usaco.guide/plat/hld"
+    }
+  ],
+  "related": []
+}

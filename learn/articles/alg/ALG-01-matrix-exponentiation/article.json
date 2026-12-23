@@ -1,0 +1,202 @@
+{
+  "id": "ALG-01",
+  "title": "Matrix exponentiation",
+  "aliases": [
+    "matrix multiplication",
+    "row times column",
+    "associative product",
+    "identity matrix",
+    "combine two transitions",
+    "multiply matrices modulo",
+    "n up to 10^18",
+    "nth term of a linear recurrence",
+    "Fibonacci modulo",
+    "companion matrix",
+    "fast exponentiation of a matrix",
+    "each term is a combination of previous terms",
+    "number of paths of length k",
+    "walks with exactly k edges",
+    "adjacency matrix power",
+    "k up to 10^18 on a small graph",
+    "repeated vertices allowed",
+    "count routes",
+    "shortest path with exactly k edges",
+    "min plus matrix",
+    "tropical semiring",
+    "cheapest walk of fixed length",
+    "k up to 10^9",
+    "max plus",
+    "dice throws summing to n",
+    "number of compositions with parts 1..6",
+    "sum of the last six terms",
+    "n up to 10^18 dice",
+    "order of throws matters",
+    "compositions",
+    "DP with huge n and few states",
+    "automaton transition matrix",
+    "count strings without forbidden pairs",
+    "column by column tiling",
+    "length up to 10^18",
+    "same transition at every step"
+  ],
+  "summaryLine": "matrix multiplication, linear recurrences as matrix powers (Fibonacci in O(log n)), counting walks of length k, the min-plus product (shortest walk with exactly k edges), dice-sum recurrences, DP sped up with m…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "matrices"
+  ],
+  "ladderBlocks": [
+    88
+  ],
+  "modules": [
+    "F06"
+  ],
+  "sectionOrder": [
+    "ALG-01.01",
+    "ALG-01.02",
+    "ALG-01.03",
+    "ALG-01.04",
+    "ALG-01.05",
+    "ALG-01.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.23 Matrices (227–233)",
+      "pages": [
+        227,
+        233
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.3.1–11.3.3 (183–188)",
+      "pages": [
+        183,
+        188
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "5.8 Matrix power (51–56)",
+      "pages": [
+        51,
+        56
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Funny Matrix Multiplication\" (334–335)",
+      "pages": [
+        334,
+        335
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "125–137, 841–848",
+      "pages": [
+        125,
+        137
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        841,
+        848
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "435–438",
+      "pages": [
+        435,
+        438
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:450/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:185/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:678/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:691/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:621/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:514/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1117/D",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1182/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Binary exponentiation",
+      "url": "https://cp-algorithms.com/algebra/binary-exp.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Paths of fixed length",
+      "url": "https://cp-algorithms.com/graph/fixed_length_paths.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Fibonacci numbers",
+      "url": "https://cp-algorithms.com/algebra/fibonacci-numbers.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Matrix exponentiation",
+      "url": "https://usaco.guide/plat/matrix-expo",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DP-03",
+    "STR-02",
+    "CMB-03",
+    "GR-04"
+  ]
+}

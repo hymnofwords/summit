@@ -1,0 +1,239 @@
+{
+  "id": "ALG-04",
+  "title": "FFT and NTT",
+  "aliases": [
+    "polynomial multiplication",
+    "convolution",
+    "O(n^2)",
+    "Karatsuba",
+    "coefficient pairs",
+    "discrete Fourier transform",
+    "roots of unity",
+    "evaluation and interpolation",
+    "pointwise multiplication",
+    "inverse DFT",
+    "FFT",
+    "Cooley-Tukey",
+    "butterfly",
+    "bit reversal",
+    "O(n log n)",
+    "FFT precision",
+    "rounding error",
+    "long double",
+    "splitting coefficients",
+    "error bound",
+    "NTT",
+    "998244353",
+    "primitive root",
+    "number theoretic transform",
+    "exact convolution modulo",
+    "count pairs with sum",
+    "sumset",
+    "histogram convolution",
+    "distances in a set",
+    "ordered pairs",
+    "wildcard matching",
+    "FFT string matching",
+    "sum of squared differences",
+    "don't care characters",
+    "convolution for alignment",
+    "AtCoder convolution",
+    "polynomial power",
+    "dice sums",
+    "binary exponentiation of polynomials",
+    "truncation",
+    "any modulus convolution",
+    "three primes CRT",
+    "Garner algorithm",
+    "10^9+7",
+    "MTT",
+    "real input FFT",
+    "two sequences one transform",
+    "packing into imaginary part",
+    "FFT optimisation",
+    "butterfly network"
+  ],
+  "summaryLine": "why naive multiplication is O(n²), roots of unity and the DFT, iterative FFT, precision limits, NTT modulo 998244353 (primitive roots), convolution for counting pair sums, wildcard string matching, AtCoder Libr…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "fft",
+    "chinese remainder theorem"
+  ],
+  "ladderBlocks": [
+    122
+  ],
+  "modules": [
+    "G04"
+  ],
+  "sectionOrder": [
+    "ALG-04.01",
+    "ALG-04.02",
+    "ALG-04.03",
+    "ALG-04.04",
+    "ALG-04.05",
+    "ALG-04.06",
+    "ALG-04.07",
+    "ALG-04.08",
+    "ALG-04.09",
+    "ALG-04.10"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "ch.30 Polynomials and the FFT (1132–1163)",
+      "pages": [
+        1132,
+        1163
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.6 (203–207)",
+      "pages": [
+        203,
+        207
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.11 (244–263)",
+      "pages": [
+        244,
+        263
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "5.6 (260–271)",
+      "pages": [
+        260,
+        271
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "Fourier transform and NTTs (422–470, 547–554)",
+      "pages": [
+        422,
+        470
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        547,
+        554
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "178–181, 512–514",
+      "pages": [
+        178,
+        181
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ADM continuation",
+      "pages": [
+        512,
+        514
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        570,
+        573
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "138–143",
+      "pages": [
+        138,
+        143
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:528/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:827/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:754/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:300/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:993/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1096/G",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:632/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1334/G",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - FFT",
+      "url": "https://cp-algorithms.com/algebra/fft.html",
+      "kind": "guide"
+    },
+    {
+      "title": "AtCoder Library - convolution",
+      "url": "https://atcoder.github.io/ac-library/production/document_en/convolution.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ALG-01",
+    "DP-09"
+  ]
+}

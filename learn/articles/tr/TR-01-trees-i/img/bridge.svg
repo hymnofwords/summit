@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Cutting one road splits the tree in two">
+<title>Cutting one road splits the tree in two</title>
+<desc>A tree of seven nodes with the road between one and three drawn dashed and marked as cut. The left piece holds nodes one, two, four, five: four nodes. The right piece holds three, six and seven: three nodes. Twelve pairs of nodes have one end on each side.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">every road is used by the pairs that sit on opposite sides of it: size x (n - size)</text>
+<rect x="10" y="50" width="210" height="270" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="350" y="50" width="230" height="160" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="150" y1="80" x2="80" y2="180" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="80" y1="180" x2="40" y2="280" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="80" y1="180" x2="130" y2="280" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="470" y1="80" x2="400" y2="180" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="470" y1="80" x2="540" y2="180" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="150" y1="80" x2="470" y2="80" stroke="var(--dg-bad)" stroke-width="2.2" stroke-dasharray="5 4"/>
+<text x="310" y="66" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">cut</text>
+<rect x="130" y="60" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="60" y="160" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="20" y="260" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="40" y="285.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="110" y="260" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="285.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="450" y="60" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="380" y="160" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="520" y="160" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="115" y="312" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">a = 4 nodes</text>
+<text x="465" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">n - a = 3 nodes</text>
+<text x="640" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4 x 3 = 12 pairs</text>
+<text x="640" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cross this road</text>
+<text x="640" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">add this over every</text>
+<text x="640" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">road: the sum of all</text>
+<text x="640" y="186" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">distances</text>
+</svg>

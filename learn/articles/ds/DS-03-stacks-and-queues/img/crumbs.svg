@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="A trail of breadcrumbs: undo walks back, redo walks forward">
+<title>A trail of breadcrumbs: undo walks back, redo walks forward</title>
+<desc>A row of four stones for states 0 to 3. A marker stands on state 2. An arrow back is undo, an arrow forward is redo. A new action from state 2 starts a new stone and the old stone 3 is dropped from the trail.</desc>
+<text x="340" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">every state is a stone on the trail</text>
+<rect x="60" y="110" width="80" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="142.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">state 0</text>
+<line x1="142" y1="137" x2="186" y2="137" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="180,131 186,137 180,143" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="190" y="110" width="80" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="142.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">state 1</text>
+<line x1="272" y1="137" x2="316" y2="137" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="310,131 316,137 310,143" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="320" y="110" width="80" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="142.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">state 2</text>
+<line x1="402" y1="137" x2="446" y2="137" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="440,131 446,137 440,143" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="110" width="80" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="490" y="142.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">state 3</text>
+<text x="330" y="98" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">you are here</text>
+<line x1="330" y1="102" x2="330" y2="108" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="324,102 330,108 336,102" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="250" y1="188" x2="150" y2="188" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="156,182 150,188 156,194" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="214" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">undo: step back</text>
+<line x1="420" y1="188" x2="520" y2="188" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="514,182 520,188 514,194" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470" y="214" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">redo: step forward</text>
+<text x="340" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a new action from state 2 starts a new trail</text>
+<rect x="320" y="268" width="80" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="293.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new</text>
+<rect x="520" y="268" width="80" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="560" y="293.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">old 3</text>
+<text x="560" y="322" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">dropped</text>
+<line x1="404" y1="288" x2="514" y2="288" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="508,282 514,288 508,294" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

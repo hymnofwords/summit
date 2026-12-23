@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Character classification checks (&lt;cctype&gt;)">
+<title>Character classification checks (&lt;cctype&gt;)</title>
+<desc>Four sorting trays labelled isdigit, isalpha, isupper/islower, and isspace showing sample characters and the unsigned char cast rule.</desc>
+<rect x="20" y="42" width="142" height="108" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="91" y="68" font-size="11.8" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">isdigit</text>
+<text x="91" y="98" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&#x27;0&#x27;..&#x27;9&#x27;</text>
+<text x="91" y="128" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0..9</text>
+<rect x="174" y="42" width="142" height="108" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="68" font-size="11.8" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">isalpha</text>
+<text x="245" y="98" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&#x27;A&#x27;..&#x27;Z&#x27;, &#x27;a&#x27;..&#x27;z&#x27;</text>
+<text x="245" y="128" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">letters</text>
+<rect x="328" y="42" width="142" height="108" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="399" y="68" font-size="11.8" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">islower / isupper</text>
+<text x="399" y="98" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&#x27;a&#x27;..&#x27;z&#x27; / &#x27;A&#x27;..&#x27;Z&#x27;</text>
+<text x="399" y="128" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">case</text>
+<rect x="482" y="42" width="142" height="108" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="553" y="68" font-size="11.8" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">isspace</text>
+<text x="553" y="98" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&#x27; &#x27;, &#x27;\t&#x27;, &#x27;\n&#x27;</text>
+<text x="553" y="128" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">blanks</text>
+<text x="320" y="178" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">Always cast (unsigned char)c before passing a char to &lt;cctype&gt; functions.</text>
+</svg>

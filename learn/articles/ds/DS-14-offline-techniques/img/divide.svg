@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Halve the job">
+<title>Halve the job</title>
+<desc>To solve the left half, unite the edges of the right half first, then undo.</desc>
+<rect x="220" y="30" width="200" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="53.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">all edges</text>
+<rect x="70" y="120" width="210" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="175" y="147.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">left half, right united</text>
+<rect x="360" y="120" width="210" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="465" y="147.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">right half, left united</text>
+<line x1="320" y1="66" x2="175" y2="118" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="181,112 175,118 181,124" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="320" y1="66" x2="465" y2="118" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="459,112 465,118 459,124" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="210" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">undo before the other half</text>
+</svg>

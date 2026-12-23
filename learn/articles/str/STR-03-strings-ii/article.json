@@ -1,0 +1,128 @@
+{
+  "id": "STR-03",
+  "title": "Strings II",
+  "aliases": [
+    "trie",
+    "prefix tree",
+    "binary trie",
+    "xor trie",
+    "maximum xor",
+    "Manacher",
+    "longest palindromic substring",
+    "palindrome queries",
+    "automaton composition",
+    "minimal rotation",
+    "necklace"
+  ],
+  "summaryLine": "Tries and DP over them, XOR tries, Manacher, palindrome queries with hashing, automaton blocks and minimal rotation",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03",
+    "STR-02"
+  ],
+  "cfTags": [
+    "strings"
+  ],
+  "ladderBlocks": [
+    90
+  ],
+  "modules": [
+    "E10"
+  ],
+  "sectionOrder": [
+    "STR-03.01",
+    "STR-03.02",
+    "STR-03.03",
+    "STR-03.04",
+    "STR-03.05",
+    "STR-03.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Trie structure\" (254)",
+      "pages": [
+        254,
+        254
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Tries\" (243–248)",
+      "pages": [
+        243,
+        248
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "14.1 (253–254)",
+      "pages": [
+        253,
+        254
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "6.7.2 Palindrome (95–98)",
+      "pages": [
+        95,
+        98
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "74–75, 95–98",
+      "pages": [
+        74,
+        75
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc353_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc331_f",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc377_g",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:enumerate_palindromes",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc308_g",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc268_g",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": [
+    "STR-02",
+    "STR-04",
+    "STR-05"
+  ]
+}

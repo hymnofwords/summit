@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A minus may not enter the right side of a times">
+<title>A minus may not enter the right side of a times</title>
+<desc>The tokens 8 - 2 * 3 - 1. The call with minimum 2 reads 2 * 3 and stops at the second minus, whose strength is 1. The outer call with minimum 1 then goes on.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A minus may not enter the right side of a times</text>
+<rect x="110" y="78" width="54" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="137" y="105.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="137" y="136" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)"></text>
+<rect x="170" y="78" width="54" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="197" y="105.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="197" y="136" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">strength 1</text>
+<rect x="230" y="78" width="54" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="257" y="105.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="257" y="136" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)"></text>
+<rect x="290" y="78" width="54" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="317" y="105.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">*</text>
+<text x="317" y="136" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">strength 2</text>
+<rect x="350" y="78" width="54" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="377" y="105.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="377" y="136" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)"></text>
+<rect x="410" y="78" width="54" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="437" y="105.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="437" y="136" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">strength 1</text>
+<rect x="470" y="78" width="54" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="497" y="105.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="497" y="136" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)"></text>
+<path d="M230 146 v6 H404 v-6" fill="none" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="317" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">minimum 2: reads 2 * 3 = 6</text>
+<line x1="437" y1="146" x2="437" y2="176" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="432.7,168.1 437.0,176.0 441.3,168.1" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="505" y="196" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">strength 1 is below 2: stop here</text>
+<path d="M110 212 v6 H524 v-6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="317" y="234" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">minimum 1: 8 - 6 = 2, then 2 - 1 = 1</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the right side of a minus starts with minimum 2, so equal minus signs group from the left</text>
+</svg>

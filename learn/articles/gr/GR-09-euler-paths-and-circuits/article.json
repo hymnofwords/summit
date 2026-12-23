@@ -1,0 +1,151 @@
+{
+  "id": "GR-09",
+  "title": "Euler paths and circuits",
+  "aliases": [],
+  "summaryLine": "when an Euler circuit or path exists (undirected and directed), Hierholzer's algorithm, De Bruijn sequences, Hamiltonian paths for contrast, knight's tours, the Chinese postman problem (L6)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "graphs"
+  ],
+  "ladderBlocks": [
+    84
+  ],
+  "modules": [
+    "F02"
+  ],
+  "sectionOrder": [
+    "GR-09.01",
+    "GR-09.02",
+    "GR-09.03",
+    "GR-09.04",
+    "GR-09.05",
+    "GR-09.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.19 Paths and circuits (183–189)",
+      "pages": [
+        183,
+        189
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "12.2 (215–219)",
+      "pages": [
+        215,
+        219
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.6.4 (290–292)",
+      "pages": [
+        290,
+        292
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.10 De Bruijn sequence (241–243)",
+      "pages": [
+        241,
+        243
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        316,
+        317
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "531",
+      "pages": [
+        531,
+        531
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "124–126",
+      "pages": [
+        124,
+        126
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "574",
+      "pages": [
+        574,
+        574
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "389",
+      "pages": [
+        389,
+        389
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:267/B",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:eulerian_trail_undirected",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:eulerian_trail_directed",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:agc035_b",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc286_g",
+      "order": 5
+    },
+    {
+      "id": "Library Checker:counting_eulerian_circuits",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

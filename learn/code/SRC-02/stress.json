@@ -1,0 +1,15 @@
+{
+  "seed": 20270102,
+  "suites": [
+    {"name": "giftpairs", "targets": ["giftpairs.teach.cpp", "giftpairs.contest.cpp"], "brute": "giftpairs.brute.cpp", "gen": "giftpairs.gen.cpp", "edge": "giftpairs.edge.txt", "tests": 1000},
+    {"name": "calm", "targets": ["calm.teach.cpp", "calm.contest.cpp"], "brute": "calm.brute.cpp", "gen": "calm.gen.cpp", "edge": "calm.edge.txt", "tests": 1000},
+    {"name": "lists", "targets": ["lists.teach.cpp", "lists.contest.cpp"], "brute": "lists.brute.cpp", "gen": "lists.gen.cpp", "edge": "lists.edge.txt", "tests": 1000},
+    {"name": "triples", "targets": ["triples.teach.cpp", "triples.contest.cpp"], "brute": "triples.brute.cpp", "gen": "triples.gen.cpp", "edge": "triples.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "pair.cpp", "out": "pair.trace.md", "build": "release"},
+    {"src": "window.cpp", "out": "window.trace.md", "build": "release"},
+    {"src": "merge.cpp", "out": "merge.trace.md", "build": "release"},
+    {"src": "triple.cpp", "out": "triple.trace.md", "build": "release"}
+  ]
+}

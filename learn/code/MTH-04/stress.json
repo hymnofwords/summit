@@ -1,0 +1,199 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "trade",
+   "targets": [
+    "task01.cpp"
+   ],
+   "brute": "trade.brute.cpp",
+   "gen": "trade.gen.cpp",
+   "edge": "trade.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "degen",
+   "targets": [
+    "task02.cpp"
+   ],
+   "brute": "degen.brute.cpp",
+   "gen": "graph.gen.cpp",
+   "edge": "graph.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cut",
+   "targets": [
+    "cut.main.cpp"
+   ],
+   "brute": "cut.brute.cpp",
+   "gen": "graph.gen.cpp",
+   "edge": "graph.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "king",
+   "targets": [
+    "king.main.cpp"
+   ],
+   "brute": "king.brute.cpp",
+   "gen": "tour.gen.cpp",
+   "edge": "tour.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "repeat",
+   "targets": [
+    "task03.cpp"
+   ],
+   "brute": "repeat.brute.cpp",
+   "gen": "repeat.gen.cpp",
+   "edge": "repeat.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mono",
+   "targets": [
+    "mono.main.cpp"
+   ],
+   "brute": "mono.brute.cpp",
+   "gen": "perm.gen.cpp",
+   "edge": "perm.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bricks",
+   "targets": [
+    "task04.cpp"
+   ],
+   "brute": "bricks.brute.cpp",
+   "gen": "bricks.gen.cpp",
+   "edge": "bricks.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "spread",
+   "targets": [
+    "task05.cpp"
+   ],
+   "brute": "spread.brute.cpp",
+   "gen": "spread.gen.cpp",
+   "edge": "spread.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "path",
+   "targets": [
+    "path.main.cpp"
+   ],
+   "brute": "path.brute.cpp",
+   "gen": "tour.gen.cpp",
+   "edge": "tour.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "split",
+   "targets": [
+    "task06.cpp"
+   ],
+   "brute": "split.brute.cpp",
+   "gen": "split.gen.cpp",
+   "edge": "split.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pairs",
+   "targets": [
+    "pairs.main.cpp"
+   ],
+   "brute": "pairs.brute.cpp",
+   "gen": "pairs.gen.cpp",
+   "edge": "pairs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cards",
+   "targets": [
+    "task07.cpp"
+   ],
+   "brute": "cards.brute.cpp",
+   "gen": "cards.gen.cpp",
+   "edge": "cards.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "chips",
+   "targets": [
+    "chips.main.cpp"
+   ],
+   "brute": "chips.brute.cpp",
+   "gen": "chips.gen.cpp",
+   "edge": "chips.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "machine",
+   "targets": [
+    "task08.cpp"
+   ],
+   "brute": "machine.brute.cpp",
+   "gen": "machine.gen.cpp",
+   "edge": "machine.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "paint",
+   "targets": [
+    "paint.main.cpp"
+   ],
+   "brute": "paint.brute.cpp",
+   "gen": "paint.gen.cpp",
+   "edge": "paint.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "votes",
+   "targets": [
+    "votes.main.cpp"
+   ],
+   "brute": "votes.brute.cpp",
+   "gen": "votes.gen.cpp",
+   "edge": "votes.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "t07.trace.cpp",
+   "out": "07.trace.md"
+  },
+  {
+   "src": "t08.trace.cpp",
+   "out": "08.trace.md"
+  }
+ ]
+}

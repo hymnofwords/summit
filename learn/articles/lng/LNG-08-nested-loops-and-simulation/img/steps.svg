@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="How inner loop steps add up for n = 8">
+<title>How inner loop steps add up for n = 8</title>
+<desc>Three bar shapes showing work per outer iteration i for n = 8. A square loop j = 0..n-1 does 8 steps on every row (64 total). A triangular loop j = i+1..n-1 shrinks linearly (28 total). A harmonic loop j = i, 2i, 3i... up to n shrinks like n/i (20 total).</desc>
+<text x="114" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Square: j = 0..n-1</text>
+<rect x="26" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="33.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1</text>
+<rect x="47" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="54.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2</text>
+<rect x="68" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="75.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">3</text>
+<rect x="89" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="96.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4</text>
+<rect x="110" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="117.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">5</text>
+<rect x="131" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="138.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">6</text>
+<rect x="152" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="159.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">7</text>
+<rect x="173" y="46" width="15" height="128" rx="3" fill="var(--dg-bad)" stroke="none"/>
+<text x="180.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">8</text>
+<line x1="22" y1="175" x2="198" y2="175" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="114" y="212" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">64 steps (n^2)</text>
+<text x="318" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Triangle: j = i+1..n-1</text>
+<rect x="230" y="62" width="15" height="112" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="237.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1</text>
+<rect x="251" y="78" width="15" height="96" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="258.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2</text>
+<rect x="272" y="94" width="15" height="80" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="279.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">3</text>
+<rect x="293" y="110" width="15" height="64" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="300.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4</text>
+<rect x="314" y="126" width="15" height="48" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="321.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">5</text>
+<rect x="335" y="142" width="15" height="32" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="342.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">6</text>
+<rect x="356" y="158" width="15" height="16" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="363.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">7</text>
+<rect x="377" y="174" width="15" height="0" rx="3" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="384.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">8</text>
+<line x1="226" y1="175" x2="402" y2="175" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="318" y="212" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">28 steps (n(n-1)/2)</text>
+<text x="522" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Harmonic: j += i</text>
+<rect x="434" y="46" width="15" height="128" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="441.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1</text>
+<rect x="455" y="110" width="15" height="64" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="462.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2</text>
+<rect x="476" y="142" width="15" height="32" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="483.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">3</text>
+<rect x="497" y="142" width="15" height="32" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="504.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4</text>
+<rect x="518" y="158" width="15" height="16" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="525.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">5</text>
+<rect x="539" y="158" width="15" height="16" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="546.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">6</text>
+<rect x="560" y="158" width="15" height="16" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="567.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">7</text>
+<rect x="581" y="158" width="15" height="16" rx="3" fill="var(--dg-ok)" stroke="none"/>
+<text x="588.5" y="190" font-size="10.5" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">8</text>
+<line x1="430" y1="175" x2="606" y2="175" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="522" y="212" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">20 steps (~n ln n)</text>
+<text x="320" y="238" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">At n = 100,000: square = 10^10 (TLE), triangle = 5·10^9 (TLE), harmonic = 1.2·10^6 (fast).</text>
+</svg>

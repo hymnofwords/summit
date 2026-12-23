@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Squash the loops">
+<title>Squash the loops</title>
+<desc>Each strong component becomes one node with its total.</desc>
+<rect x="60" y="100" width="150" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="135" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">loop 3 and 4</text>
+<rect x="300" y="100" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sum 7</text>
+<rect x="470" y="100" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="520" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">then DAG</text>
+<line x1="210" y1="120" x2="300" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="294,114 300,120 294,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400" y1="120" x2="470" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="464,114 470,120 464,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

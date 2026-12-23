@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Output waits in a buffer until it is flushed">
+<title>Output waits in a buffer until it is flushed</title>
+<desc>Two lanes. Top lane: your program writes question five, the text sits in a buffer box, the flush opens the gate, and the judge receives the line. Bottom lane: your program writes question five and waits for the reply, but no flush happens, so the text stays in the buffer and the judge never sees it; both sides wait.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">writing is not sending: the line leaves the program only when the buffer is flushed</text>
+<text x="40" y="70" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">with a flush (endl)</text>
+<rect x="40" y="90" width="130" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="116" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">program</text>
+<text x="105" y="134" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">writes &quot;? 5&quot;</text>
+<rect x="270" y="90" width="130" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="335" y="116" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">buffer</text>
+<text x="335" y="134" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">&quot;? 5\n&quot;</text>
+<rect x="520" y="90" width="130" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="585" y="116" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">judge</text>
+<text x="585" y="134" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">reads &quot;? 5&quot;</text>
+<line x1="170" y1="118" x2="270" y2="118" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="264,112 270,118 264,124" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400" y1="118" x2="520" y2="118" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="514,112 520,118 514,124" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="106" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">flush</text>
+<text x="40" y="205" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">without a flush (&quot;\n&quot; only, cin not tied)</text>
+<rect x="40" y="225" width="130" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="251" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">program</text>
+<text x="105" y="269" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">waits for the reply</text>
+<rect x="270" y="225" width="130" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="335" y="251" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">buffer</text>
+<text x="335" y="269" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">still holds &quot;? 5\n&quot;</text>
+<rect x="520" y="225" width="130" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="585" y="251" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">judge</text>
+<text x="585" y="269" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">waits for a question</text>
+<line x1="170" y1="253" x2="270" y2="253" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="264,247 270,253 264,259" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="400" y1="253" x2="520" y2="253" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="460" y="241" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">nothing</text>
+<text x="360" y="318" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">both sides wait for the other for ever: the verdict is &quot;time limit exceeded&quot; or &quot;idleness limit&quot;</text>
+</svg>

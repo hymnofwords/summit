@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="Range-for stamps the book, or a photocopy of it">
+<title>Range-for stamps the book, or a photocopy of it</title>
+<desc>A shelf of three books. With auto and no ampersand the librarian stamps photocopies and the books stay clean. With auto ampersand the librarian stamps the books themselves. With const auto ampersand the librarian only reads them.</desc>
+<text x="340" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">for (auto b : shelf) works on copies, for (auto&amp; b : shelf) works on the books</text>
+<rect x="40" y="56" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="68" y="80.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">book</text>
+<rect x="110" y="56" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="138" y="80.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">book</text>
+<rect x="180" y="56" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="208" y="80.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">book</text>
+<text x="145" y="122" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the shelf</text>
+<text x="30" y="150" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">for (auto b : shelf)</text>
+<text x="330" y="150" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">stamp a photocopy: the shelf is unchanged</text>
+<text x="30" y="190" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">for (auto&amp; b : shelf)</text>
+<text x="330" y="190" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">stamp the real book: the shelf changes</text>
+<text x="30" y="230" font-size="13" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">for (const auto&amp; b : shelf)</text>
+<text x="330" y="230" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">read the real book, no stamp allowed</text>
+<text x="340" y="280" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a copy of a big book costs time: use const auto&amp; to read big things</text>
+</svg>

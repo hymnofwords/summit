@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 358" role="img" aria-label="What the limit on n allows">
+<title>What the limit on n allows</title>
+<desc>n up to 10 allows n factorial, up to 20 allows 2 to the n, up to 500 allows n cubed, up to 5000 allows n squared, up to a million allows n log n or n, and larger inputs need log n or constant time.</desc>
+<text x="320" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">read the limit on n, pick the method</text>
+<text x="90" y="60" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">limit</text>
+<text x="280" y="60" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">method that fits</text>
+<text x="520" y="60" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">steps at the limit</text>
+<rect x="20" y="70" width="140" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="93.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n ≤ 10</text>
+<rect x="170" y="70" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="93.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n!</text>
+<rect x="400" y="70" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="93.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3.6 million</text>
+<rect x="20" y="114" width="140" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="137.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n ≤ 20</text>
+<rect x="170" y="114" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="137.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2^n</text>
+<rect x="400" y="114" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="137.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a million</text>
+<rect x="20" y="158" width="140" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="181.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n ≤ 500</text>
+<rect x="170" y="158" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="181.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n^3</text>
+<rect x="400" y="158" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="181.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">125 million</text>
+<rect x="20" y="202" width="140" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="225.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n ≤ 5000</text>
+<rect x="170" y="202" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="225.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n^2</text>
+<rect x="400" y="202" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="225.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">25 million</text>
+<rect x="20" y="246" width="140" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="269.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n ≤ 10^6</text>
+<rect x="170" y="246" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="269.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n log n  or  n</text>
+<rect x="400" y="246" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="269.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20 million</text>
+<rect x="20" y="290" width="140" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="313.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">n is huge</text>
+<rect x="170" y="290" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="280" y="313.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">log n  or  1</text>
+<rect x="400" y="290" width="220" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="313.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a handful</text>
+<text x="320" y="346" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">budget: about 10^8 simple steps in one second</text>
+</svg>

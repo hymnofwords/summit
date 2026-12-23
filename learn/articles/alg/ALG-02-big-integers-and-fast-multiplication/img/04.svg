@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="23 * 45 by values instead of digits">
+<title>23 * 45 by values instead of digits</title>
+<desc>A has values 3, 5, 7 at x = 0, 1, 2 and B has values 5, 9, 13. The products 15, 45, 91 belong to the coefficients 15, 22, 8.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">23 * 45 by values instead of digits</text>
+<line x1="150" y1="90" x2="207" y2="90" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="199.1,94.3 207.0,90.0 199.1,85.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178.5" y="83.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">evaluate</text>
+<line x1="150" y1="190" x2="207" y2="190" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="199.1,194.3 207.0,190.0 199.1,185.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="178.5" y="183.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">evaluate</text>
+<line x1="330" y1="110" x2="357" y2="119" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="348.1,120.6 357.0,119.0 350.9,112.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="330" y1="170" x2="357" y2="161" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="350.9,167.6 357.0,161.0 348.1,159.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="480" y1="140" x2="502" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="494.1,144.3 502.0,140.0 494.1,135.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">carry: 15, 22, 8 becomes 1035</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">three unknown coefficients need three points; with too few points the high ones wrap round</text>
+<rect x="40" y="66" width="110" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3 + 2x</text>
+<text x="95" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">23</text>
+<rect x="40" y="166" width="110" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="188" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5 + 4x</text>
+<text x="95" y="207" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">45</text>
+<rect x="210" y="66" width="120" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3   5   7</text>
+<text x="270" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 0, 1, 2</text>
+<rect x="210" y="166" width="120" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="188" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5   9   13</text>
+<text x="270" y="207" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 0, 1, 2</text>
+<rect x="360" y="116" width="120" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="420" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">15   45   91</text>
+<text x="420" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">value by value</text>
+<rect x="505" y="116" width="120" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="565" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">15   22   8</text>
+<text x="565" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">coefficients</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Many binary searches, one sweep">
+<title>Many binary searches, one sweep</title>
+<desc>All queries whose middle is the same step are checked during one pass over the edges.</desc>
+<line x1="40" y1="80" x2="600" y2="80" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="594,74 600,80 594,86" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="160" y1="70" x2="160" y2="120" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="105" y="120" width="110" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="160" y="143.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q1, q3</text>
+<line x1="340" y1="70" x2="340" y2="120" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="285" y="120" width="110" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="340" y="143.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q2</text>
+<line x1="500" y1="70" x2="500" y2="120" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="445" y="120" width="110" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="500" y="143.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q4</text>
+<text x="320" y="190" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one pass per round, about log rounds</text>
+</svg>

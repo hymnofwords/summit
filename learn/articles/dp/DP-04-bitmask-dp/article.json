@@ -1,0 +1,248 @@
+{
+  "id": "DP-04",
+  "title": "Bitmask DP",
+  "aliases": [
+    "n at most 20",
+    "bitmask DP",
+    "dp over subsets",
+    "assign n jobs to n people",
+    "which items are already used",
+    "state is a set",
+    "minimum cost assignment",
+    "visit a set of things in some order",
+    "travelling salesman",
+    "visit all cities once and return",
+    "shortest route through all points",
+    "dp[mask][last]",
+    "Held-Karp",
+    "n up to 18 cities",
+    "order matters only through the last item",
+    "minimum number of rides",
+    "bin packing small n",
+    "pack people into groups with a weight limit",
+    "dp value is a pair",
+    "fewest boxes",
+    "lexicographically compare (count, load)",
+    "n up to 20 items",
+    "pair up all players",
+    "perfect matching small n",
+    "maximum weight matching in a general graph",
+    "split into pairs",
+    "lowest unset bit",
+    "count ways to match",
+    "n up to 20 pair them up",
+    "visit every node exactly once",
+    "count Hamiltonian paths",
+    "count routes through all cities",
+    "Hamiltonian cycle small n",
+    "path that uses each vertex once",
+    "n up to 20 directed graph",
+    "enumerate submasks",
+    "partition a set into groups",
+    "split into teams",
+    "3^n",
+    "(sub - 1) & mask",
+    "best grouping of up to 16 items",
+    "cover a set with disjoint subsets",
+    "sum over subsets",
+    "SOS DP",
+    "for every mask sum over its submasks",
+    "count elements that are submasks of x",
+    "pairs with a AND b equal to zero",
+    "n * 2^n",
+    "zeta transform",
+    "set cover",
+    "cover all skills with fewest people",
+    "minimum cost to cover all requirements",
+    "each item covers some features",
+    "requirements up to 20 and many candidates",
+    "knapsack over masks",
+    "buy bundles to get everything",
+    "broken profile",
+    "domino tiling count",
+    "grid with small width",
+    "fill a board with 1x2 tiles",
+    "DP cell by cell with a mask of the frontier",
+    "plug DP preview",
+    "width up to 12 height large"
+  ],
+  "summaryLine": "Store one answer per subset: assignment, travelling salesman, lift rides, pairing, Hamiltonian paths, submask loops, sum over subsets, set cover and tiling a narrow grid.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "dp",
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    78
+  ],
+  "modules": [
+    "E02"
+  ],
+  "sectionOrder": [
+    "DP-04.01",
+    "DP-04.02",
+    "DP-04.03",
+    "DP-04.04",
+    "DP-04.05",
+    "DP-04.06",
+    "DP-04.07",
+    "DP-04.08",
+    "DP-04.09"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.10 \"Dynamic programming\" (111–114)",
+      "pages": [
+        111,
+        114
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "6.2.4 (92–94)",
+      "pages": [
+        92,
+        94
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Subset DP\", \"Set Cover\" (169–170, 177–179)",
+      "pages": [
+        169,
+        170
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "PAPS continuation",
+      "pages": [
+        177,
+        179
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "8.3.1, 8.6.3 (147, 179–181)",
+      "pages": [
+        147,
+        147
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        179,
+        181
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        179,
+        182
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "353–355",
+      "pages": [
+        353,
+        355
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:580/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:16/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:453/B",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:8/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1102/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:11/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:165/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1215/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "CSES Elevator Rides",
+      "url": "https://cses.fi/problemset/task/1653",
+      "kind": "problem"
+    },
+    {
+      "title": "CSES Hamiltonian Flights",
+      "url": "https://cses.fi/problemset/task/1690",
+      "kind": "problem"
+    },
+    {
+      "title": "cp-algorithms: enumerating submasks",
+      "url": "https://cp-algorithms.com/algebra/all-submasks.html",
+      "kind": "article"
+    },
+    {
+      "title": "cp-algorithms: dynamic programming on broken profile",
+      "url": "https://cp-algorithms.com/dynamic_programming/profile-dynamics.html",
+      "kind": "article"
+    },
+    {
+      "title": "USACO Guide: bitmask DP",
+      "url": "https://usaco.guide/gold/dp-bitmasks",
+      "kind": "article"
+    }
+  ],
+  "related": [
+    "DP-02",
+    "CON-06",
+    "CPX-03",
+    "CMB-02"
+  ]
+}

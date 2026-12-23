@@ -1,0 +1,143 @@
+{
+ "seed": 20271717,
+ "suites": [
+  {
+   "name": "prime",
+   "targets": [
+    "prime.teach.cpp",
+    "prime.contest.cpp"
+   ],
+   "brute": "prime.brute.cpp",
+   "gen": "prime.gen.cpp",
+   "edge": "prime.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "factor",
+   "targets": [
+    "factor.teach.cpp",
+    "factor.contest.cpp"
+   ],
+   "brute": "factor.brute.cpp",
+   "gen": "factor.gen.cpp",
+   "edge": "factor.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "root",
+   "targets": [
+    "root.teach.cpp",
+    "root.contest.cpp"
+   ],
+   "brute": "root.brute.cpp",
+   "gen": "root.gen.cpp",
+   "edge": "root.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tonelli",
+   "targets": [
+    "tonelli.teach.cpp",
+    "tonelli.contest.cpp"
+   ],
+   "brute": "tonelli.brute.cpp",
+   "gen": "tonelli.gen.cpp",
+   "edge": "tonelli.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dusieve",
+   "targets": [
+    "dusieve.teach.cpp",
+    "dusieve.contest.cpp"
+   ],
+   "brute": "dusieve.brute.cpp",
+   "gen": "dusieve.gen.cpp",
+   "edge": "dusieve.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "floorsum",
+   "targets": [
+    "floorsum.teach.cpp",
+    "floorsum.contest.cpp"
+   ],
+   "brute": "floorsum.brute.cpp",
+   "gen": "floorsum.gen.cpp",
+   "edge": "floorsum.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "montgomery",
+   "targets": [
+    "montgomery.teach.cpp",
+    "montgomery.contest.cpp"
+   ],
+   "brute": "montgomery.brute.cpp",
+   "gen": "montgomery.gen.cpp",
+   "edge": "montgomery.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "mulmod",
+   "targets": [
+    "mulmod.teach.cpp",
+    "mulmod.contest.cpp"
+   ],
+   "brute": "mulmod.brute.cpp",
+   "gen": "mulmod.gen.cpp",
+   "edge": "mulmod.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "prime.trace.cpp",
+   "out": "prime.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "factor.trace.cpp",
+   "out": "factor.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "root.trace.cpp",
+   "out": "root.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tonelli.trace.cpp",
+   "out": "tonelli.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dusieve.trace.cpp",
+   "out": "dusieve.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "floorsum.trace.cpp",
+   "out": "floorsum.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "montgomery.trace.cpp",
+   "out": "montgomery.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mulmod.trace.cpp",
+   "out": "mulmod.trace.md",
+   "build": "release"
+  }
+ ]
+}

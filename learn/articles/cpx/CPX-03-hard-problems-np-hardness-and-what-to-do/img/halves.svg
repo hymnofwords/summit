@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Meet in the middle">
+<title>Meet in the middle</title>
+<desc>Forty items split into two halves of twenty; a million sums each instead of a trillion subsets.</desc>
+<rect x="40" y="40" width="260" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">left 20 items</text>
+<rect x="340" y="40" width="260" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">right 20 items</text>
+<rect x="60" y="130" width="220" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="170" y="160.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">about 10^6 sums</text>
+<rect x="360" y="130" width="220" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="160.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10^6 sums, sorted</text>
+<line x1="170" y1="80" x2="170" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="164,124 170,130 176,124" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="470" y1="80" x2="470" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="464,124 470,130 476,124" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="280" y1="155" x2="360" y2="155" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="354,149 360,155 354,161" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="220" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">for each left sum, binary search its best partner</text>
+</svg>

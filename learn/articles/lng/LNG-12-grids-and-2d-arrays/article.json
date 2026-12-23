@@ -1,0 +1,129 @@
+{
+  "id": "LNG-12",
+  "title": "Grids and 2D arrays",
+  "aliases": [
+    "2D array",
+    "grid",
+    "vector<string>",
+    "character grid",
+    "row-major",
+    "transpose",
+    "rotate 90",
+    "diagonals",
+    "dr dc",
+    "dx dy",
+    "direction array",
+    "knight moves",
+    "turn right",
+    "turn left",
+    "inBounds",
+    "sentinel border",
+    "padding",
+    "torus wrap",
+    "Manhattan distance",
+    "Chebyshev distance",
+    "hollow rectangle",
+    "checkerboard",
+    "diamond pattern",
+    "concentric rings",
+    "grid simulation",
+    "mirror bounce",
+    "Game of Life",
+    "simultaneous update"
+  ],
+  "summaryLine": "Reading character and integer grids safely with vector<string>; row-major orientation, diagonals, transpose and 90° rotation; clockwise dr/dc direction arrays and safe modulo turns; short-circuit inBounds guards, sentinel padding and torus wrap; rule-per-cell ASCII patterns; and grid simulation with mirror bounces, cycle detection and simultaneous cur/nxt buffers.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-08",
+    "LNG-10",
+    "LNG-11"
+  ],
+  "cfTags": [
+    "implementation"
+  ],
+  "ladderBlocks": [
+    11
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "LNG-12.01",
+    "LNG-12.02",
+    "LNG-12.03",
+    "LNG-12.04",
+    "LNG-12.05",
+    "LNG-12.06"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "2.11 Arrays",
+      "pages": [
+        47,
+        47
+      ],
+      "role": "required",
+      "note": "0-based array indexing, out-of-range behaviour, and global zero-initialisation vs local garbage"
+    },
+    {
+      "book": "PAPS",
+      "section": "Chapter 4 Implementation Problems",
+      "pages": [
+        81,
+        86
+      ],
+      "role": "required",
+      "note": "vector<string> board representation, direction tables (CROSS, DIAGONAL, ALL_MOVES, KNIGHT), isValid bounds check, refactoring duplicated move code, and Kattis grid exercises"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.2.5 Flood Fill (Implicit 2D Grid Graph)",
+      "pages": [
+        199,
+        199
+      ],
+      "role": "also",
+      "note": "8-direction dr[]/dc[] offset tables, bounds checking before indexing grid[r][c], and marking visited cells"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "PAPS",
+      "ref": "4.1 Additional Exercises (funhouse, juryjeopardy, cross, settlers2)",
+      "page": 86
+    }
+  ],
+  "practice": [
+    { "id": "AtCoder:abc280_a", "order": 1 },
+    { "id": "AtCoder:abc237_b", "order": 2 },
+    { "id": "AtCoder:abc250_a", "order": 3 },
+    { "id": "AtCoder:abc075_b", "order": 4 },
+    { "id": "AtCoder:abc096_c", "order": 5 },
+    { "id": "AtCoder:abc250_b", "order": 6 },
+    { "id": "AtCoder:abc264_b", "order": 7 },
+    { "id": "AtCoder:abc364_b", "order": 8 },
+    { "id": "Kattis:funhouse", "order": 9 },
+    { "id": "Kattis:juryjeopardy", "order": 10 }
+  ],
+  "external": [
+    {
+      "title": "LearnCpp 17.12 — Multidimensional C-style Arrays",
+      "url": "https://www.learncpp.com/cpp-tutorial/multidimensional-c-style-arrays/",
+      "kind": "reading"
+    },
+    {
+      "title": "LearnCpp 17.13 — Multidimensional std::array",
+      "url": "https://www.learncpp.com/cpp-tutorial/multidimensional-std-array/",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "LNG-08",
+    "LNG-10",
+    "LNG-11",
+    "GR-01"
+  ]
+}

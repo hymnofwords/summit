@@ -1,0 +1,225 @@
+{
+  "id": "LNG-19",
+  "title": "Modern C++ for contest code",
+  "aliases": [
+    "auto",
+    "auto deduction",
+    "range-based for",
+    "range for",
+    "structured bindings",
+    "auto [a, b]",
+    "lambda",
+    "lambda capture",
+    "mutable lambda",
+    "recursive lambda",
+    "std::function",
+    "generic lambda",
+    "template",
+    "function template",
+    "class template",
+    "concepts",
+    "requires",
+    "integral",
+    "constexpr",
+    "consteval",
+    "constinit",
+    "static_assert",
+    "compile-time table",
+    "move semantics",
+    "std::move",
+    "copy elision",
+    "noexcept move",
+    "__int128",
+    "128-bit integer",
+    "gnu++20",
+    "mt19937",
+    "mt19937_64",
+    "chrono seeding",
+    "steady_clock",
+    "uniform_int_distribution",
+    "shuffle",
+    "rand",
+    "bit header",
+    "popcount",
+    "countr_zero",
+    "countl_zero",
+    "bit_width",
+    "bit_ceil",
+    "rotl",
+    "Gosper's hack",
+    "submask loop",
+    "lowbit"
+  ],
+  "summaryLine": "`auto` and its traps (the type of the start value, unsigned `size()`, proxies), range-for with `auto`, `auto&` and `const auto&`, structured bindings, lambdas with captures and recursive lambdas, templates and concepts, `constexpr` tables checked by `static_assert`, move semantics and why copies are slow, `__int128` with its flag trap and measured cost, `mt19937` seeded from `chrono` with a fair range and a random pivot, and the `<bit>` header with the lowest-bit, submask and Gosper tricks.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01",
+    "LNG-17"
+  ],
+  "cfTags": [
+    "implementation",
+    "data structures",
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    35
+  ],
+  "modules": [
+    "B04"
+  ],
+  "sectionOrder": [
+    "LNG-19.01",
+    "LNG-19.02",
+    "LNG-19.03",
+    "LNG-19.04",
+    "LNG-19.05",
+    "LNG-19.06",
+    "LNG-19.07",
+    "LNG-19.08",
+    "LNG-19.09",
+    "LNG-19.10"
+  ],
+  "sources": [
+    {
+      "book": "TOUR",
+      "section": "ch.6 Essential Operations (6.2.2 moving containers, copy elision), ch.7 Templates (7.2.1 concepts, 7.3.3 lambdas)",
+      "chapter": "OEBPS/xhtml/ch06.xhtml",
+      "role": "required",
+      "note": "Copy, move and elision; concepts and lambdas"
+    },
+    {
+      "book": "EMC",
+      "section": "ch.1–2, items 1–6: type deduction, auto and the explicitly typed initializer idiom",
+      "pages": [
+        27,
+        66
+      ],
+      "role": "also",
+      "note": "What auto copies, proxy types such as vector<bool>, the three deduction cases"
+    },
+    {
+      "book": "EMC",
+      "section": "ch.6 Lambda expressions, items 31–34",
+      "pages": [
+        233,
+        258
+      ],
+      "role": "also",
+      "note": "Capture modes, dangling references, init capture, generic lambdas, lambdas against bind"
+    },
+    {
+      "book": "TOUR",
+      "section": "ch.1 (1.6 constants), ch.8 concepts, ch.17 (17.5 random numbers)",
+      "chapter": "OEBPS/xhtml/ch01.xhtml",
+      "role": "also",
+      "note": "constexpr and consteval, concept definitions, random engines and distributions"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc343_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc258_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc253_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc233_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc213_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc301_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc356_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc347_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — auto placeholder",
+      "url": "https://en.cppreference.com/cpp/language/auto",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — range-based for loop",
+      "url": "https://en.cppreference.com/cpp/language/range-for",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — structured binding declaration",
+      "url": "https://en.cppreference.com/cpp/language/structured_binding",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — lambda expressions",
+      "url": "https://en.cppreference.com/cpp/language/lambda",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — constraints and concepts",
+      "url": "https://en.cppreference.com/cpp/language/constraints",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — constexpr specifier",
+      "url": "https://en.cppreference.com/cpp/language/constexpr",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — move constructors",
+      "url": "https://en.cppreference.com/cpp/language/move_constructor",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::mersenne_twister_engine",
+      "url": "https://en.cppreference.com/cpp/numeric/random/mersenne_twister_engine",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — header bit",
+      "url": "https://en.cppreference.com/cpp/header/bit",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::bit_width",
+      "url": "https://en.cppreference.com/cpp/numeric/bit_width",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Mersenne Twister",
+      "url": "https://en.wikipedia.org/wiki/Mersenne_Twister",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-04",
+    "LNG-15",
+    "LNG-17",
+    "LNG-18",
+    "LNG-20",
+    "DS-04",
+    "BITS-01",
+    "BITS-02",
+    "DP-04",
+    "SRC-05"
+  ]
+}

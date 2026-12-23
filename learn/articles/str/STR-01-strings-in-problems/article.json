@@ -1,0 +1,205 @@
+{
+  "id": "STR-01",
+  "title": "Strings in problems",
+  "aliases": [
+    "strings",
+    "string problems",
+    "letter frequency",
+    "count letters",
+    "array of 26",
+    "frequency array",
+    "anagram",
+    "anagrams",
+    "group anagrams",
+    "palindrome",
+    "palindrome check",
+    "make palindrome",
+    "substring",
+    "subsequence",
+    "is subsequence",
+    "count subsequences",
+    "two pointers on strings",
+    "sliding window on strings",
+    "dictionary order",
+    "lexicographic order",
+    "lexicographically smallest",
+    "smallest concatenation",
+    "string comparison",
+    "smallest rotation"
+  ],
+  "summaryLine": "Strings in problems: counting letters with an array of 26 (slot c - 'a', alphabetical tie-break for free), anagrams by counts or sorted key and anagram windows, palindromes (two-end check, fewest changes, shortest extension by appending), substrings versus subsequences (greedy subsequence test, overlapping occurrences, one-pass counts), two indexes and sliding windows, and dictionary order including the smallest join with x + y < y + x.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "strings"
+  ],
+  "ladderBlocks": [
+    23
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "STR-01.01",
+    "STR-01.02",
+    "STR-01.03",
+    "STR-01.04",
+    "STR-01.05",
+    "STR-01.06"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "6.2 Ad hoc string (62–64), 6.7 Anagram and palindrome (95–98)",
+      "pages": [
+        62,
+        64
+      ],
+      "role": "required",
+      "note": "Ad hoc string problems: encoding, parsing, comparison"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        95,
+        98
+      ],
+      "role": "required",
+      "note": "Anagram and palindrome checks"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.5 (61–62)",
+      "pages": [
+        61,
+        62
+      ],
+      "role": "also",
+      "note": "Basic string processing skills: reading, concatenating, searching"
+    },
+    {
+      "book": "CP4-1",
+      "section": "61",
+      "pages": [
+        61,
+        61
+      ],
+      "role": "also",
+      "note": "Basic string processing skills"
+    },
+    {
+      "book": "PAPS",
+      "section": "75",
+      "pages": [
+        75,
+        75
+      ],
+      "role": "also",
+      "note": "Lexicographic order and next_permutation in C++"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc071_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc137_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc066_b",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc053_b",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc043_b",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc076_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc042_b",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc122_c",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::basic_string::compare",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string/compare",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::basic_string::find",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string/find",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::reverse",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/reverse",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::is_permutation",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/is_permutation",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::lexicographical_compare",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/lexicographical_compare",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Anagram",
+      "url": "https://en.wikipedia.org/wiki/Anagram",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Palindrome",
+      "url": "https://en.wikipedia.org/wiki/Palindrome",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Substring",
+      "url": "https://en.wikipedia.org/wiki/Substring",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Subsequence",
+      "url": "https://en.wikipedia.org/wiki/Subsequence",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Lexicographic order",
+      "url": "https://en.wikipedia.org/wiki/Lexicographic_order",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — ASCII",
+      "url": "https://en.wikipedia.org/wiki/ASCII",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "LNG-11",
+    "LNG-10",
+    "SRT-01",
+    "GRD-01",
+    "SRC-02",
+    "CON-03"
+  ]
+}

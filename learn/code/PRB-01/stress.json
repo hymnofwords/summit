@@ -1,0 +1,152 @@
+{
+ "seed": 20271001,
+ "suites": [
+  {
+   "name": "dice",
+   "targets": [
+    "dice.teach.cpp",
+    "dice.contest.cpp"
+   ],
+   "brute": "dice.brute.cpp",
+   "gen": "dice.gen.cpp",
+   "edge": "dice.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "urn",
+   "targets": [
+    "urn.teach.cpp",
+    "urn.contest.cpp"
+   ],
+   "brute": "urn.brute.cpp",
+   "gen": "urn.gen.cpp",
+   "edge": "urn.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cond",
+   "targets": [
+    "cond.teach.cpp",
+    "cond.contest.cpp"
+   ],
+   "brute": "cond.brute.cpp",
+   "gen": "cond.gen.cpp",
+   "edge": "cond.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "factory",
+   "targets": [
+    "factory.teach.cpp",
+    "factory.contest.cpp"
+   ],
+   "brute": "factory.brute.cpp",
+   "gen": "factory.gen.cpp",
+   "edge": "factory.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "maxdie",
+   "targets": [
+    "maxdie.teach.cpp",
+    "maxdie.contest.cpp"
+   ],
+   "brute": "maxdie.brute.cpp",
+   "gen": "maxdie.gen.cpp",
+   "edge": "maxdie.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pairs",
+   "targets": [
+    "pairs.teach.cpp",
+    "pairs.contest.cpp"
+   ],
+   "brute": "pairs.brute.cpp",
+   "gen": "pairs.gen.cpp",
+   "edge": "pairs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "race",
+   "targets": [
+    "race.teach.cpp",
+    "race.contest.cpp"
+   ],
+   "brute": "race.brute.cpp",
+   "gen": "race.gen.cpp",
+   "edge": "race.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  },
+  {
+   "name": "coins",
+   "targets": [
+    "coins.teach.cpp",
+    "coins.contest.cpp"
+   ],
+   "brute": "coins.brute.cpp",
+   "gen": "coins.gen.cpp",
+   "edge": "coins.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "classic",
+   "targets": [
+    "classic.teach.cpp",
+    "classic.contest.cpp"
+   ],
+   "brute": "classic.brute.cpp",
+   "gen": "classic.gen.cpp",
+   "edge": "classic.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "dice.trace.cpp",
+   "out": "dice.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "urn.trace.cpp",
+   "out": "urn.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cond.trace.cpp",
+   "out": "cond.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "factory.trace.cpp",
+   "out": "factory.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "maxdie.trace.cpp",
+   "out": "maxdie.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pairs.trace.cpp",
+   "out": "pairs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "race.trace.cpp",
+   "out": "race.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "coins.trace.cpp",
+   "out": "coins.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "classic.trace.cpp",
+   "out": "classic.trace.md",
+   "build": "release"
+  }
+ ]
+}

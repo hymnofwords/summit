@@ -1,0 +1,185 @@
+{
+  "id": "ADH-01",
+  "title": "How to attack a problem",
+  "aliases": [
+    "problem solving",
+    "how to solve it",
+    "Polya",
+    "Pólya's four phases",
+    "solving routine",
+    "I'm stuck",
+    "stuck ladder",
+    "small cases",
+    "find the pattern",
+    "brute force first",
+    "counterexample",
+    "hunt for a counterexample",
+    "work backwards",
+    "related problem",
+    "look back",
+    "reading editorials",
+    "upsolving one problem",
+    "understand the problem",
+    "restate the problem",
+    "specialise",
+    "generalise",
+    "make it easier",
+    "heuristics"
+  ],
+  "summaryLine": "A routine for any problem: understand it (read twice, samples by hand), find a plan (small cases, patterns, related problems, working backwards), check the idea (one-sentence reason, counterexample hunt, brute force) before and while coding, look back, and climb the stuck ladder when nothing works.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [
+    "LNG-10"
+  ],
+  "cfTags": [
+    "brute force",
+    "math",
+    "implementation"
+  ],
+  "ladderBlocks": [
+    19
+  ],
+  "modules": [
+    "B11"
+  ],
+  "sources": [
+    {
+      "book": "POLYA",
+      "chapter": "fm4.html",
+      "section": "The \"How to Solve It\" list",
+      "role": "required",
+      "note": "The four phases and their questions on two pages"
+    },
+    {
+      "book": "POLYA",
+      "chapter": "part1.html",
+      "section": "Part I. In the Classroom",
+      "role": "required",
+      "note": "Understanding, devising a plan, carrying out, looking back, with worked dialogues"
+    },
+    {
+      "book": "POLYA",
+      "chapter": "part3.html",
+      "section": "Part III. Short Dictionary of Heuristic",
+      "role": "also",
+      "note": "Entries on analogy, auxiliary problems, specialisation, generalisation, working backwards, signs of progress and more"
+    },
+    {
+      "book": "ZTZ",
+      "section": "2 Strategies for Investigating Problems",
+      "pages": [
+        28,
+        73
+      ],
+      "role": "also",
+      "note": "Mental toughness, getting started (orientation, hands dirty, penultimate step, make it easier), methods of argument, pictures and recasting"
+    },
+    {
+      "book": "ADM",
+      "section": "1 Introduction to Algorithm Design",
+      "pages": [
+        20,
+        47
+      ],
+      "role": "also",
+      "note": "Heuristics versus algorithms, hunting counterexamples, modelling, estimation"
+    },
+    {
+      "book": "ADM",
+      "section": "13 How to Design Algorithms",
+      "pages": [
+        442,
+        447
+      ],
+      "role": "also",
+      "note": "The question list for designing an algorithm, interview advice"
+    },
+    {
+      "book": "PEARLS",
+      "section": "Columns 1 and 2: Cracking the Oyster; Aha! Algorithms",
+      "pages": [
+        16,
+        33
+      ],
+      "role": "also",
+      "note": "Finding the real problem, precise statements, aha insights, estimating before choosing"
+    },
+    {
+      "book": "PAPS",
+      "section": "1 Algorithms and Problems",
+      "pages": [
+        15,
+        21
+      ],
+      "role": "also",
+      "note": "Problems and instances, correctness, testing an unproved idea in a contest"
+    },
+    {
+      "book": "ENG",
+      "section": "Preface; 14 Further Strategies (introduction)",
+      "pages": [
+        387,
+        387
+      ],
+      "role": "also",
+      "note": "Ideas as a way of classifying problems"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "ZTZ",
+      "ref": "Problems 2.2.9 to 2.2.30 (experiment and conjecture; do not prove yet)",
+      "page": 50
+    },
+    {
+      "book": "ADM",
+      "ref": "Exercises 1-1 to 1-6 (find counterexamples)",
+      "page": 44
+    }
+  ],
+  "practice": [
+    {
+      "id": "Codeforces:1415/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1343/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1107/B",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:777/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:479/A",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:268/B",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1832/B",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1891/B",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide: Introduction to competitive programming",
+      "url": "https://usaco.guide/general/intro-cp"
+    }
+  ],
+  "related": [],
+  "sectionOrder": null
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="A DP array is a list of coefficients">
+<title>A DP array is a list of coefficients</title>
+<desc>Multiplying by one plus x squared adds to each cell the old cell two places to the left, so the loop must run downwards.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">multiply by (1 + x^2): new[s] = old[s] + old[s - 2]</text>
+<rect x="120" y="50" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="153" y="74.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="120" y="140" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="153" y="164.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="153" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x^0</text>
+<line x1="153" y1="90" x2="153" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="147,132 153,138 159,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="210" y="50" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="243" y="74.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="210" y="140" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="243" y="164.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="243" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x^1</text>
+<line x1="243" y1="90" x2="243" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="237,132 243,138 249,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="50" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="333" y="74.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="300" y="140" width="66" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="333" y="164.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="333" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x^2</text>
+<line x1="333" y1="90" x2="333" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="327,132 333,138 339,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="390" y="50" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="423" y="74.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="390" y="140" width="66" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="423" y="164.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="423" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x^3</text>
+<line x1="423" y1="90" x2="423" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="417,132 423,138 429,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="480" y="50" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="513" y="74.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="480" y="140" width="66" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="513" y="164.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="513" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x^4</text>
+<line x1="513" y1="90" x2="513" y2="138" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="507,132 513,138 519,132" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="90" x2="330" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="240" y1="90" x2="420" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="70" y="74" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">old</text>
+<text x="70" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new</text>
+</svg>

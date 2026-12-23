@@ -1,0 +1,36 @@
+result: PASS
+tests: 4000
+edgeCases: 40
+seed: 20261220
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: assert-demo.cpp=sha256:89a4762413dcac27a2040ad6bb02ee4b5db43a41ad8052996725899d133e54da assert-demo.in=sha256:c3684b39ab70b33e85abfd516afd12b607053fad73990f9c1a78861b4a6c5f6a brokenstep.brute.cpp=sha256:f9d1dbb9177a3d75461e881b170c5d49483eec9fc94612a378515a50d9e45936 brokenstep.contest.cpp=sha256:619078bf841eb305e886467f29a8ba9ec2d1eb51f726932c1d49286f49d17938 brokenstep.edge.txt=sha256:6116d15a7065edd8521ddfe0dda10d99f0e0969ce54805cd5c4051e84ce9bd46 brokenstep.gen.cpp=sha256:dc9513c08f77d045dc495fd75829af5031e151a5a7d540b72af6f4f0ae7b56a9 brokenstep.teach.cpp=sha256:c717d474ac33dc29095c48d350870c661673948445843bada219eb23f405d071 crash-div.cpp=sha256:fbb7dbf36c53ce17de7675718d3cfb0ad758d93a030f4ce6d5c1f60aeb59c655 crash-div.in=sha256:13316410c3243a6b30a5a799aabf36a1e1a8f2aec49fd3af6869c33441dabea7 crash-range.cpp=sha256:2e93a0e36974190fffd26ad398ff0198c9f436dac3bfe22b4b76e429072c5c12 crash-range.in=sha256:1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2 dbg-search.cpp=sha256:15c7b5d71c0865764356b9a7efd345acfa2c3306c44784ecb04dea11797b1ded dbg-search.in=sha256:1c609d565b5c11fb17a53c0f79adc9dca8f7d1d65984d8ab95256c093d075a96 diffpos.brute.cpp=sha256:abf047d58e58f8353c690aa37742047149f8c9411d5b2168cd0f2a96f40afc92 diffpos.contest.cpp=sha256:40475f430492a19e64f4f6872d4a0d96986c9d7df900239f188c24cad4b7251e diffpos.edge.txt=sha256:5597aabae41796b4d4eae4e93d9e092ab0e138075297e33324f504e6750b619b diffpos.gen.cpp=sha256:594df5d69d5355ffa722a2139cf7ab1b8b0bb738917b0569763672006eb987a3 diffpos.teach.cpp=sha256:386262b3bbcadda26ddb35d721fadb13504d916d67c0e57e520c4eee844e3d64 edge-cases.trace.cpp=sha256:945e136373ce2726862a656ac9132ae0ef6425a09bffc241a16c2c417f5eb9a9 gdb-session.trace.cpp=sha256:e49d1cbd7a910facd20444c979c8f6228c76f5403b17ace2cf5d77383357d9da harness.trace.cpp=sha256:3c6b49c580968c7b563395ef2a8d0b5600d2580db1db3b01e7e253612fe2fa4a reset-bug.cpp=sha256:57c402a9960305b364025f43e2752f4e0ace3c46885ab089e96c3b7687f47f27 reset-bug.one.in=sha256:469d69e95cc2fecc572a06de4fe0b51df901f2492d5c19a3732909a96197e27e reset-bug.two.in=sha256:05debaac1df7da0a467e3568fdacce94e38a3144edcbd5e78a08a647162ac5ef sanity-table.trace.cpp=sha256:66cbc13b79342ee6fbda03f6479854070f749592189e938205eed209d27cf341 sanity.cpp=sha256:51c76f30e19a4ee84783a709974cc30b48c2abd7c198c9272cca18388554100b shrink.trace.cpp=sha256:98657cfc2c2882e7c916af45c997521c0fcfaa8612bf42dc183a33bca658d60a snippets.cpp=sha256:edf2d4556b4800d95cfa35d7b27944cf0284a08d7d87c5c29b60ad876f42d2f6 unit-demo.cpp=sha256:5ba4045b65e15e1e5317162343c166f7f2208e2a38d1ac71fc5ed4d3c86b4f1c validate.brute.cpp=sha256:efc5e503fed8d8d0170b7b653cdd98fbba59a5ac803bf05f62f6880976d10373 validate.contest.cpp=sha256:60e8db110498c87efdcf625c401bad3880ecf260230ef5fda6abfc7e4881008f validate.edge.txt=sha256:d9b89b63413d221da887fba9b4e2c3e3977f49c298236600d633a60200c7ed14 validate.gen.cpp=sha256:50e2f241294819c3eddb5ea0bdd299ab77ce0239e0f7191154d131181e93d89e validate.teach.cpp=sha256:2345dc7f9a0999eff34b12b40c9b41ad2eb1389a1740bd559691f33c960d4266 verifysort.brute.cpp=sha256:efa5967c57334aa4a287434cccef234a44e87208ec8e8f25346f0dec9f517ee9 verifysort.contest.cpp=sha256:a82d561b034892bfbbf1ae6f496f7b8339e54f6225209b0122b488b57c042b0b verifysort.edge.txt=sha256:f6bc13803c97c7d86c684b29cd7ff37bc0c7fcc15ed8a50b7b05f4ea138f037a verifysort.gen.cpp=sha256:559ed785429d17137940fba027ce15de72df2c3d5fbd9cfb7f8e8104089159aa verifysort.teach.cpp=sha256:83867ee90c1a75ea4bc4788112095b330f95113c19f0a0b6803b1201328cf030 wa-overflow.cpp=sha256:d4b5325410442b8dc0d65ca4d7c86a2a0bb7d2ca403147630584291d61c8d515 wa-overflow.in=sha256:cb535bbd5cc73d5ecc97e28e9c88002f096d29be7838e76e0c761ec74e655d8f warn-tour.cpp=sha256:1566927a6fe88729ee0ff3e831d0f89b647c7646708a8595490bfa4d57cf9cb6
+testedAt: 2026-12-20T23:01:42Z
+# suite diffpos: 1000 random + 9 edge, targets diffpos.teach.cpp, diffpos.contest.cpp vs diffpos.brute.cpp
+# suite verifysort: 1000 random + 9 edge, targets verifysort.teach.cpp, verifysort.contest.cpp vs verifysort.brute.cpp
+# suite brokenstep: 1000 random + 10 edge, targets brokenstep.teach.cpp, brokenstep.contest.cpp vs brokenstep.brute.cpp
+# suite validate: 1000 random + 12 edge, targets validate.teach.cpp, validate.contest.cpp vs validate.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace sanity-table.trace.md regenerated from sanity-table.trace.cpp
+# trace edge-cases.trace.md regenerated from edge-cases.trace.cpp
+# trace shrink.trace.md regenerated from shrink.trace.cpp
+# trace gdb-session.trace.md regenerated from gdb-session.trace.cpp
+# trace harness.trace.md regenerated from harness.trace.cpp
+# diagnostics warn-tour.plain.diag.md regenerated from warn-tour.cpp (compile ok as expected)
+# diagnostics warn-tour.wall.diag.md regenerated from warn-tour.cpp (compile ok as expected)
+# diagnostics warn-tour.o0.diag.md regenerated from warn-tour.cpp (compile ok as expected)
+# diagnostics asan.diag.md regenerated from sanity.cpp (compile failed as expected)
+# diagnostics ubsan.diag.md regenerated from sanity.cpp (compile failed as expected)
+# run wa-overflow.run.md regenerated from wa-overflow.cpp (exit 0)
+# run crash-range.checking.run.md regenerated from crash-range.cpp (exit 3221226505 (0xC0000409))
+# run crash-range.release.run.md regenerated from crash-range.cpp (exit 0)
+# run crash-div.run.md regenerated from crash-div.cpp (exit 3221225620 (0xC0000094))
+# run warn-tour.run.md regenerated from warn-tour.cpp (exit 0)
+# run dbg-search.run.md regenerated from dbg-search.cpp (exit 0)
+# run assert-demo.on.run.md regenerated from assert-demo.cpp (exit 3221226505 (0xC0000409))
+# run assert-demo.ndebug.run.md regenerated from assert-demo.cpp (exit 0)
+# run unit-demo.run.md regenerated from unit-demo.cpp (exit 1 (0x1))
+# run snippets.local.run.md regenerated from snippets.cpp (exit 0)
+# run reset-bug.one.run.md regenerated from reset-bug.cpp (exit 0)
+# run reset-bug.two.run.md regenerated from reset-bug.cpp (exit 0)

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Covering skills">
+<title>Covering skills</title>
+<desc>Three skills and four people with different skill sets and prices. The cheapest cover is A and B at cost 9, or D alone at cost 9.</desc>
+<rect x="30" y="40" width="130" height="90" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="95" y="83" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A: cost 5</text>
+<text x="95" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">skills 1 2</text>
+<rect x="180" y="40" width="130" height="90" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="245" y="83" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B: cost 4</text>
+<text x="245" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">skills 2 3</text>
+<rect x="330" y="40" width="130" height="90" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="83" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C: cost 6</text>
+<text x="395" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">skills 3</text>
+<rect x="480" y="40" width="130" height="90" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="545" y="83" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D: cost 9</text>
+<text x="545" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">skills 1 2 3</text>
+<text x="320" y="180" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">A + B costs 9 and covers 1, 2, 3</text>
+<text x="320" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">D alone also costs 9; the table only keeps the price</text>
+</svg>

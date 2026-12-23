@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 372" role="img" aria-label="The best left end never decreases as the right end grows">
+<title>The best left end never decreases as the right end grows</title>
+<desc>A staircase graph. The horizontal axis is the right end r from zero to ten. The vertical axis is the smallest left end l that keeps the window good. The staircase never goes down.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">l(r) = the smallest left end that keeps [l, r] good: it climbs like a staircase and never falls</text>
+<line x1="90" y1="290" x2="618" y2="290" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="90" y1="290" x2="90" y2="70" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="108" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="156" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="204" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="252" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="300" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="348" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="396" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<text x="444" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="492" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<text x="540" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">9</text>
+<text x="588" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="76" y="284" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="76" y="254" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="76" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="76" y="194" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="76" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="76" y="134" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="76" y="104" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<text x="354" y="334" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">right end r</text>
+<text x="34" y="185" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">l(r)</text>
+<rect x="94" y="280" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="142" y="280" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="190" y="250" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<line x1="186" y1="285" x2="186" y2="255" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="238" y="250" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="286" y="250" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="334" y="220" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<line x1="330" y1="255" x2="330" y2="225" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="382" y="160" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<line x1="378" y1="225" x2="378" y2="165" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="430" y="160" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="478" y="130" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<line x1="474" y1="165" x2="474" y2="135" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="526" y="100" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<line x1="522" y1="135" x2="522" y2="105" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="574" y="100" width="40" height="10" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="350" y="362" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each step of the staircase is one move of the left pointer: at most n of them, plus n of the right pointer</text>
+</svg>

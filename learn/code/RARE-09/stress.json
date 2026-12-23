@@ -1,0 +1,15 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "Min and max weighted assignments",
+      "targets": [
+        "main.cpp"
+      ],
+      "brute": "brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 1000
+    }
+  ]
+}

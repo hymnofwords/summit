@@ -1,0 +1,493 @@
+{
+ "seed": 20261219,
+ "suites": [
+  {
+   "name": "chapter",
+   "targets": [
+    "chapter.teach.cpp",
+    "chapter.contest.cpp"
+   ],
+   "brute": "chapter.brute.cpp",
+   "gen": "chapter.gen.cpp",
+   "edge": "chapter.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "path",
+   "targets": [
+    "path.teach.cpp",
+    "path.contest.cpp"
+   ],
+   "brute": "path.brute.cpp",
+   "gen": "path.gen.cpp",
+   "edge": "path.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "seat",
+   "targets": [
+    "seat.teach.cpp",
+    "seat.contest.cpp"
+   ],
+   "brute": "seat.brute.cpp",
+   "gen": "seat.gen.cpp",
+   "edge": "seat.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "carousel",
+   "targets": [
+    "carousel.teach.cpp",
+    "carousel.contest.cpp"
+   ],
+   "brute": "carousel.brute.cpp",
+   "gen": "carousel.gen.cpp",
+   "edge": "carousel.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "taps",
+   "targets": [
+    "taps.teach.cpp",
+    "taps.contest.cpp"
+   ],
+   "brute": "taps.brute.cpp",
+   "gen": "taps.gen.cpp",
+   "edge": "taps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "buses",
+   "targets": [
+    "buses.teach.cpp",
+    "buses.contest.cpp"
+   ],
+   "brute": "buses.brute.cpp",
+   "gen": "buses.gen.cpp",
+   "edge": "buses.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ferry",
+   "targets": [
+    "ferry.teach.cpp",
+    "ferry.contest.cpp"
+   ],
+   "brute": "ferry.brute.cpp",
+   "gen": "ferry.gen.cpp",
+   "edge": "ferry.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lamps",
+   "targets": [
+    "lamps.teach.cpp",
+    "lamps.contest.cpp"
+   ],
+   "brute": "lamps.brute.cpp",
+   "gen": "lamps.gen.cpp",
+   "edge": "lamps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "museum",
+   "targets": [
+    "museum.teach.cpp",
+    "museum.contest.cpp"
+   ],
+   "brute": "museum.brute.cpp",
+   "gen": "museum.gen.cpp",
+   "edge": "museum.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "plant",
+   "targets": [
+    "plant.teach.cpp",
+    "plant.contest.cpp"
+   ],
+   "brute": "plant.brute.cpp",
+   "gen": "plant.gen.cpp",
+   "edge": "plant.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ride",
+   "targets": [
+    "ride.teach.cpp",
+    "ride.contest.cpp"
+   ],
+   "brute": "ride.brute.cpp",
+   "gen": "ride.gen.cpp",
+   "edge": "ride.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rank",
+   "targets": [
+    "rank.teach.cpp",
+    "rank.contest.cpp"
+   ],
+   "brute": "rank.brute.cpp",
+   "gen": "rank.gen.cpp",
+   "edge": "rank.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "booking",
+   "targets": [
+    "booking.teach.cpp",
+    "booking.contest.cpp"
+   ],
+   "brute": "booking.brute.cpp",
+   "gen": "booking.gen.cpp",
+   "edge": "booking.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "leap",
+   "targets": [
+    "leap.teach.cpp",
+    "leap.contest.cpp"
+   ],
+   "brute": "leap.brute.cpp",
+   "gen": "leap.gen.cpp",
+   "edge": "leap.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "gap",
+   "targets": [
+    "gap.teach.cpp",
+    "gap.contest.cpp"
+   ],
+   "brute": "gap.brute.cpp",
+   "gen": "gap.gen.cpp",
+   "edge": "gap.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tanks",
+   "targets": [
+    "tanks.teach.cpp",
+    "tanks.contest.cpp"
+   ],
+   "brute": "tanks.brute.cpp",
+   "gen": "tanks.gen.cpp",
+   "edge": "tanks.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "compileOnly": [
+  "basics.cpp",
+  "named.cpp",
+  "units.cpp",
+  "texts.cpp",
+  "sign.cpp",
+  "guard.cpp",
+  "choose.cpp",
+  "chain.cpp"
+ ],
+ "buildOnly": [
+  "seat-bug.cpp",
+  "taps-bug.cpp",
+  "shift.cpp",
+  "ceil-bug.cpp",
+  "plant-bug.cpp",
+  "chain-bug.cpp",
+  "or-bug.cpp",
+  "gap-bug.cpp",
+  "tanks-bug.cpp",
+  "kinds.cpp",
+  "useless.cpp",
+  "mixed.cpp",
+  "assign-bug.cpp",
+  "single.cpp",
+  "twice.cpp",
+  "comma.cpp"
+ ],
+ "diagnostics": [
+  {
+   "src": "useless.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "useless.diag.md"
+  },
+  {
+   "src": "shown.cpp",
+   "flags": [
+    "-fmax-errors=1"
+   ],
+   "expect": "fail",
+   "out": "shown.diag.md"
+  },
+  {
+   "src": "mixed.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "mixed.diag.md"
+  },
+  {
+   "src": "gaps-bug.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "fail",
+   "out": "gaps-bug.diag.md"
+  },
+  {
+   "src": "chain-bug.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "chain-bug.diag.md"
+  },
+  {
+   "src": "assign-bug.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "assign-bug.diag.md"
+  },
+  {
+   "src": "twice.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "twice.diag.md"
+  },
+  {
+   "src": "comma.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "comma.diag.md"
+  }
+ ],
+ "runs": [
+  {
+   "src": "basics.cpp",
+   "out": "basics.run.md"
+  },
+  {
+   "src": "named.cpp",
+   "out": "named.run.md"
+  },
+  {
+   "src": "units.cpp",
+   "out": "units.run.md"
+  },
+  {
+   "src": "shift.cpp",
+   "out": "shift.run.md"
+  },
+  {
+   "src": "ceil-bug.cpp",
+   "out": "ceil-bug.run.md"
+  },
+  {
+   "src": "kinds.cpp",
+   "out": "kinds.run.md"
+  },
+  {
+   "src": "chain.cpp",
+   "out": "chain.run.md"
+  },
+  {
+   "src": "chain-bug.cpp",
+   "out": "chain-bug.run.md"
+  },
+  {
+   "src": "assign-bug.cpp",
+   "out": "assign-bug.run.md"
+  },
+  {
+   "src": "texts.cpp",
+   "out": "texts.run.md"
+  },
+  {
+   "src": "sign.cpp",
+   "out": "sign.run.md"
+  },
+  {
+   "src": "guard.cpp",
+   "out": "guard.run.md"
+  },
+  {
+   "src": "or-bug.cpp",
+   "out": "or-bug.run.md"
+  },
+  {
+   "src": "choose.cpp",
+   "out": "choose.run.md"
+  },
+  {
+   "src": "useless.cpp",
+   "out": "useless.run.md"
+  },
+  {
+   "src": "seat-bug.cpp",
+   "input": "seat48.in",
+   "out": "seat-bug.run.md"
+  },
+  {
+   "src": "seat.teach.cpp",
+   "input": "seat48.in",
+   "out": "seat48.run.md"
+  },
+  {
+   "src": "taps-bug.cpp",
+   "input": "taps.in",
+   "out": "taps-bug.run.md"
+  },
+  {
+   "src": "plant-bug.cpp",
+   "input": "plant.in",
+   "out": "plant-bug.run.md"
+  },
+  {
+   "src": "gap-bug.cpp",
+   "input": "gap.in",
+   "out": "gap-bug.run.md"
+  },
+  {
+   "src": "tanks-bug.cpp",
+   "input": "tanks.in",
+   "out": "tanks-bug.run.md"
+  },
+  {
+   "src": "mixed.cpp",
+   "out": "mixed.run.md"
+  },
+  {
+   "src": "chapter.teach.cpp",
+   "input": "chapter.in",
+   "out": "chapter.run.md"
+  },
+  {
+   "src": "path.teach.cpp",
+   "input": "path.in",
+   "out": "path.run.md"
+  },
+  {
+   "src": "seat.teach.cpp",
+   "input": "seat.in",
+   "out": "seat.run.md"
+  },
+  {
+   "src": "carousel.teach.cpp",
+   "input": "carousel.in",
+   "out": "carousel.run.md"
+  },
+  {
+   "src": "taps.teach.cpp",
+   "input": "taps.in",
+   "out": "taps.run.md"
+  },
+  {
+   "src": "buses.teach.cpp",
+   "input": "buses.in",
+   "out": "buses.run.md"
+  },
+  {
+   "src": "ferry.teach.cpp",
+   "input": "ferry.in",
+   "out": "ferry.run.md"
+  },
+  {
+   "src": "lamps.teach.cpp",
+   "input": "lamps.in",
+   "out": "lamps.run.md"
+  },
+  {
+   "src": "museum.teach.cpp",
+   "input": "museum.in",
+   "out": "museum.run.md"
+  },
+  {
+   "src": "plant.teach.cpp",
+   "input": "plant.in",
+   "out": "plant.run.md"
+  },
+  {
+   "src": "ride.teach.cpp",
+   "input": "ride.in",
+   "out": "ride.run.md"
+  },
+  {
+   "src": "rank.teach.cpp",
+   "input": "rank.in",
+   "out": "rank.run.md"
+  },
+  {
+   "src": "booking.teach.cpp",
+   "input": "booking.in",
+   "out": "booking.run.md"
+  },
+  {
+   "src": "leap.teach.cpp",
+   "input": "leap.in",
+   "out": "leap.run.md"
+  },
+  {
+   "src": "gap.teach.cpp",
+   "input": "gap.in",
+   "out": "gap.run.md"
+  },
+  {
+   "src": "tanks.teach.cpp",
+   "input": "tanks.in",
+   "out": "tanks.run.md"
+  }
+ ],
+ "traces": [
+  {
+   "src": "horses.trace.cpp",
+   "out": "horses.trace.md"
+  },
+  {
+   "src": "readings.trace.cpp",
+   "out": "readings.trace.md"
+  },
+  {
+   "src": "up.trace.cpp",
+   "out": "up.trace.md"
+  },
+  {
+   "src": "clicker.trace.cpp",
+   "out": "clicker.trace.md"
+  },
+  {
+   "src": "right.trace.cpp",
+   "out": "right.trace.md"
+  },
+  {
+   "src": "sides.trace.cpp",
+   "out": "sides.trace.md"
+  },
+  {
+   "src": "truth.trace.cpp",
+   "out": "truth.trace.md"
+  },
+  {
+   "src": "opposite.trace.cpp",
+   "out": "opposite.trace.md"
+  },
+  {
+   "src": "asked.trace.cpp",
+   "out": "asked.trace.md"
+  },
+  {
+   "src": "order.trace.cpp",
+   "out": "order.trace.md"
+  }
+ ]
+}

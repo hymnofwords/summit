@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Bookings on a timeline with a recharge gap">
+<title>Bookings on a timeline with a recharge gap</title>
+<desc>Five bookings A to E. Booking D starts at 7, so with a gap of 1 an earlier booking must end by 6: that is A and B.</desc>
+<rect x="50" y="30" width="176" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="138" y="49.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A  pays 5</text>
+<rect x="138" y="68" width="176" height="28" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="226" y="87.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B  pays 7</text>
+<rect x="270" y="106" width="132" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="336" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C  pays 4</text>
+<rect x="358" y="144" width="132" height="28" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="424" y="163.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D  pays 6</text>
+<rect x="446" y="182" width="132" height="28" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="512" y="201.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">E  pays 3</text>
+<line x1="314" y1="22" x2="314" y2="224" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="314" y="16" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">latest end allowed before D</text>
+<text x="50" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="94" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="138" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="182" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="226" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="270" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="314" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<text x="358" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="402" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<text x="446" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">9</text>
+<text x="490" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="534" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">11</text>
+<text x="578" y="244" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<text x="320" y="264" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sorted by end, the bookings that fit before D form a block at the top: A, B</text>
+</svg>

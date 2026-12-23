@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Flips per bit over eight increments">
+<title>Flips per bit over eight increments</title>
+<desc>Bars for bits 0 to 3 of a counter incremented eight times: bit 0 flips 8 times, bit 1 flips 4, bit 2 flips 2, bit 3 flips once, total 15.</desc>
+<text x="70" y="54" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 0</text>
+<rect x="110" y="30" width="440" height="34" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="560" y="53" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">8</text>
+<text x="70" y="106" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 1</text>
+<rect x="110" y="82" width="220" height="34" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="340" y="105" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">4</text>
+<text x="70" y="158" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 2</text>
+<rect x="110" y="134" width="110" height="34" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="230" y="157" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">2</text>
+<text x="70" y="210" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 3</text>
+<rect x="110" y="186" width="55" height="34" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="175" y="209" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">1</text>
+<text x="320" y="270" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">8 + 4 + 2 + 1 = 15 flips, always below 2n</text>
+</svg>

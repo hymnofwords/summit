@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Sums subtract, minima may overlap">
+<title>Sums subtract, minima may overlap</title>
+<desc>Array 5 2 8 1 6 3. The sum of places 1 to 4 is prefix 22 minus prefix 5. The minimum of places 1 to 3 comes from two blocks of length two that share place 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Sums subtract, minima may overlap</text>
+<rect x="170" y="44" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="194" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="194" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="224" y="44" width="48" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="248" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="248" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="278" y="44" width="48" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="302" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="302" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="332" y="44" width="48" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="356" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="356" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="386" y="44" width="48" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="410" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="410" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="440" y="44" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="464" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="464" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<path d="M170 112 v6 H218 v-6" fill="none" stroke="var(--dg-bad)" stroke-width="2"/>
+<text x="120" y="122" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">p[1] = 5</text>
+<path d="M170 128 v6 H434 v-6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="446" y="138" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">p[5] = 22</text>
+<text x="320" y="166" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">sum of places 1 to 4 = 22 - 5 = 17</text>
+<line x1="224" y1="192" x2="326" y2="192" stroke="var(--dg-accent)" stroke-width="6"/>
+<line x1="278" y1="206" x2="380" y2="206" stroke="var(--dg-ok)" stroke-width="6"/>
+<text x="400" y="204" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">min(2, 1) = 1</text>
+<text x="150" y="204" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">blocks of 2</text>
+<text x="320" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">place 2 is in both blocks: harmless for a minimum, wrong for a sum</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">neither works after a change: then every prefix or block behind it is stale</text>
+</svg>

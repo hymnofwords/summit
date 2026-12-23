@@ -1,0 +1,258 @@
+{
+  "id": "GR-03",
+  "title": "BFS variants and cycles",
+  "aliases": [
+    "multi-source BFS",
+    "multisource BFS",
+    "super source",
+    "0-1 BFS",
+    "zero one BFS",
+    "deque BFS",
+    "free and paid steps",
+    "BFS over states",
+    "state space search",
+    "implicit graph",
+    "state graph",
+    "layered graph",
+    "cycle detection",
+    "detect a cycle",
+    "three colours",
+    "white grey black",
+    "back edge",
+    "parent edge",
+    "forest check",
+    "deadlock",
+    "printing a cycle",
+    "unicyclic graph",
+    "leaf peeling",
+    "functional graph",
+    "rho shape",
+    "tail and cycle",
+    "graph modelling",
+    "river crossing puzzle",
+    "two jugs",
+    "combination lock",
+    "fewest moves puzzle"
+  ],
+  "summaryLine": "multi-source BFS, 0-1 BFS with a deque, BFS over states (position plus extra information), cycle detection (undirected, and directed with three colours), printing a cycle, modelling a story as a graph",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "graphs",
+    "shortest paths"
+  ],
+  "ladderBlocks": [
+    53
+  ],
+  "modules": [
+    "C08"
+  ],
+  "sectionOrder": [
+    "GR-03.01",
+    "GR-03.02",
+    "GR-03.03",
+    "GR-03.04",
+    "GR-03.05",
+    "GR-03.06"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "8.2.2 State-space search with BFS or Dijkstra's (141–142)",
+      "pages": [
+        141,
+        142
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "130, 165",
+      "pages": [
+        130,
+        130
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "CPH continuation",
+      "pages": [
+        165,
+        165
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Detecting Cycles\" (249)",
+      "pages": [
+        249,
+        249
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.2.8, 4.4.2 (233, 253–256)",
+      "pages": [
+        233,
+        233
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "CP4-1 continuation",
+      "pages": [
+        253,
+        256
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "106, 119",
+      "pages": [
+        106,
+        106
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        119,
+        119
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "CP4-1 continuation",
+      "pages": [
+        253,
+        257
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "223, 249",
+      "pages": [
+        223,
+        223
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "231–243",
+      "pages": [
+        231,
+        243
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:253/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1681/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:2041/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1027/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:877/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:821/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1520/G",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:590/C",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1486/E",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1472/G",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Double-ended queue",
+      "url": "https://en.wikipedia.org/wiki/Double-ended_queue",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Cycle (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Cycle_(graph_theory)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Cycle detection",
+      "url": "https://en.wikipedia.org/wiki/Cycle_detection",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Wolf, goat and cabbage problem",
+      "url": "https://en.wikipedia.org/wiki/Wolf,_goat_and_cabbage_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Water pouring puzzle",
+      "url": "https://en.wikipedia.org/wiki/Water_pouring_puzzle",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "GR-02",
+    "GR-04",
+    "GR-06",
+    "GR-07",
+    "DS-06",
+    "SRC-07"
+  ]
+}

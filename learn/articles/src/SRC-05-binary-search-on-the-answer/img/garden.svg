@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 370" role="img" aria-label="Four lookups give the count in any rectangle">
+<title>Four lookups give the count in any rectangle</title>
+<desc>A grid with four rows and five columns of flowerbeds. The target is the two by two square in rows two and three, columns three and four. Its count equals the big rectangle from the top-left corner down to row three and column four, minus the strip above, minus the strip to the left, plus the corner that was removed twice.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">count in a square = big rectangle - strip above - strip left + corner counted twice</text>
+<rect x="20" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="44" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="68" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="92" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="116" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="20" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="44" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="68" y="80" width="22" height="22" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<rect x="92" y="80" width="22" height="22" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<rect x="116" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="20" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="44" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="68" y="104" width="22" height="22" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<rect x="92" y="104" width="22" height="22" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<rect x="116" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="20" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="44" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="68" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="92" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="116" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<text x="80" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the target square</text>
+<text x="170" y="180" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">= </text>
+<rect x="195" y="56" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="219" y="56" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="243" y="56" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="267" y="56" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="291" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="195" y="80" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="219" y="80" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="243" y="80" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="267" y="80" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="291" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="195" y="104" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="219" y="104" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="243" y="104" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="267" y="104" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="291" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="195" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="219" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="243" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="267" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="291" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<text x="255" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">+ rows 1-3, cols 1-4</text>
+<rect x="340" y="56" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="364" y="56" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="388" y="56" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="412" y="56" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="436" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="340" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="364" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="388" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="412" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="436" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="340" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="364" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="388" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="412" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="436" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="340" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="364" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="388" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="412" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="436" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<text x="400" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">- rows 1-1, cols 1-4</text>
+<rect x="485" y="56" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="509" y="56" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="533" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="557" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="581" y="56" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="485" y="80" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="509" y="80" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="533" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="557" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="581" y="80" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="485" y="104" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="509" y="104" width="22" height="22" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<rect x="533" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="557" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="581" y="104" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="485" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="509" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="533" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="557" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="581" y="128" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<text x="545" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">- rows 1-3, cols 1-2</text>
+<rect x="195" y="200" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="219" y="200" width="22" height="22" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<rect x="243" y="200" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="267" y="200" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="291" y="200" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="195" y="224" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="219" y="224" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="243" y="224" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="267" y="224" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="291" y="224" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="195" y="248" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="219" y="248" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="243" y="248" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="267" y="248" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="291" y="248" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="195" y="272" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="219" y="272" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="243" y="272" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="267" y="272" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<rect x="291" y="272" width="22" height="22" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<text x="255" y="314" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">+ rows 1-1, cols 1-2</text>
+<text x="500" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">that corner was subtracted twice,</text>
+<text x="500" y="282" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">so it is added back once</text>
+<text x="350" y="352" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">pre[3][4] - pre[1][4] - pre[3][2] + pre[1][2]: four numbers, whatever the size of the square</text>
+</svg>

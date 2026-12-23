@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Comparing strings — first mismatch wins (ASCII order)">
+<title>Comparing strings — first mismatch wins (ASCII order)</title>
+<desc>Two aligned pairs: &quot;apple&quot; vs &quot;apricot&quot; mismatching at index 2 where p &lt; r, and &quot;ab&quot; vs &quot;abc&quot; where shorter prefix is smaller.</desc>
+<text x="36" y="36" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">Case 1: first differing index decides</text>
+<rect x="36" y="48" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="58" y="70.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="36" y="90" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="58" y="112.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="88" y="48" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="70.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">p</text>
+<rect x="88" y="90" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="112.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">p</text>
+<rect x="140" y="48" width="44" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="162" y="70.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">p</text>
+<rect x="140" y="90" width="44" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="162" y="112.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">r</text>
+<rect x="192" y="48" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="214" y="70.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">l</text>
+<rect x="192" y="90" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="214" y="112.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">i</text>
+<rect x="244" y="48" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="266" y="70.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">e</text>
+<rect x="244" y="90" width="44" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="266" y="112.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
+<text x="320" y="86" font-size="12.5" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">&#x27;p&#x27; (112) &lt; &#x27;r&#x27; (114)</text>
+<text x="320" y="108" font-size="12.5" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">=&gt; &quot;apple&quot; &lt; &quot;apricot&quot;</text>
+<text x="36" y="154" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">Case 2: prefix rule</text>
+<text x="200" y="154" font-size="12.5" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">&quot;ab&quot; &lt; &quot;abc&quot;  (shorter is smaller)</text>
+<text x="36" y="184" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-bad)">Case 3: numeric trap!</text>
+<text x="200" y="184" font-size="12.5" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">&quot;9&quot; &gt; &quot;10&quot;  because &#x27;9&#x27; (57) &gt; &#x27;1&#x27; (49)!</text>
+</svg>

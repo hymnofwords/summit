@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Three pointers split a row into three colours">
+<title>Three pointers split a row into three colours</title>
+<desc>A row of nine values 0 and 1 and 2 partway through the Dutch national flag pass. Zeros are in front of pointer low, ones are between low and mid, unknown values between mid and high, and twos after high.</desc>
+<text x="320" y="28" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">invariant: 0s | 1s | not yet looked at | 2s</text>
+<rect x="50" y="110" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="77" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0</text>
+<rect x="112" y="110" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="139" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0</text>
+<rect x="174" y="110" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="201" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="236" y="110" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="263" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="298" y="110" width="54" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<rect x="360" y="110" width="54" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="387" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<rect x="422" y="110" width="54" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="449" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0</text>
+<rect x="484" y="110" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="511" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2</text>
+<rect x="546" y="110" width="54" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="573" y="144.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2</text>
+<line x1="50" y1="100" x2="166" y2="100" stroke="var(--dg-ok)" stroke-width="4"/>
+<text x="105" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">zeros</text>
+<line x1="174" y1="100" x2="290" y2="100" stroke="var(--dg-text)" stroke-width="4"/>
+<text x="232" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ones</text>
+<line x1="298" y1="100" x2="476" y2="100" stroke="var(--dg-accent)" stroke-width="4"/>
+<text x="387" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">unknown</text>
+<line x1="484" y1="100" x2="600" y2="100" stroke="var(--dg-bad)" stroke-width="4"/>
+<text x="542" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">twos</text>
+<line x1="201" y1="224" x2="201" y2="172" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="195,178 201,172 207,178" fill="none" stroke="var(--dg-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="201" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">low</text>
+<line x1="325" y1="224" x2="325" y2="172" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="319,178 325,172 331,178" fill="none" stroke="var(--dg-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="325" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">mid</text>
+<line x1="449" y1="224" x2="449" y2="172" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="443,178 449,172 455,178" fill="none" stroke="var(--dg-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="449" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">high</text>
+<text x="320" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">look at a[mid]: 0 goes left, 1 stays, 2 goes right; the row is sorted when mid passes high</text>
+</svg>

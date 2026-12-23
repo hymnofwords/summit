@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="The seed is the page where you open a book of random digits">
+<title>The seed is the page where you open a book of random digits</title>
+<desc>A thick book of random digits. Opening at page 12345 twice gives the same digits in the same order. Opening at a page chosen from the clock gives a different run of digits each time.</desc>
+<text x="340" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the seed is the page where you open the book; the numbers are read in order</text>
+<rect x="20" y="54" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="81.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">open at page 12345</text>
+<rect x="224" y="54" width="180" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="314" y="81.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">346  521  285  ...</text>
+<text x="420" y="80" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">same page, same digits: repeat a failing run</text>
+<rect x="20" y="118" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="145.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">open at page 12345</text>
+<rect x="224" y="118" width="180" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="314" y="145.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">346  521  285  ...</text>
+<text x="420" y="144" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">a second program with the same seed agrees</text>
+<rect x="20" y="182" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="209.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">page from the clock</text>
+<rect x="224" y="182" width="180" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="314" y="209.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">different each run</text>
+<text x="420" y="208" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-accent)">no test can be written to aim at it</text>
+<text x="340" y="262" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a fair draw uses every digit equally: rand() % k does not when k does not divide the range</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Three terminals and a hub">
+<title>Three terminals and a hub</title>
+<desc>Three spokes of cost 4 beat two direct roads of cost 7.</desc>
+<line x1="90" y1="250" x2="320" y2="40" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="320" y1="40" x2="550" y2="250" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="90" y1="250" x2="550" y2="250" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="90" y1="250" x2="320" y2="180" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="320" y1="40" x2="320" y2="180" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="550" y1="250" x2="320" y2="180" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<rect x="62" y="230" width="56" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="255.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="292" y="20" width="56" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="45.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="522" y="230" width="56" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="255.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<rect x="292" y="160" width="56" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">hub</text>
+<text x="245" y="205" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4</text>
+<text x="335" y="110" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4</text>
+<text x="400" y="205" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4</text>
+<text x="180" y="130" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="460" y="130" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="320" y="272" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+</svg>

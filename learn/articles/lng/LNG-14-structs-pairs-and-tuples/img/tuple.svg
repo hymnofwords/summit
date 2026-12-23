@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="A tuple has numbered places, a struct has named ones">
+<title>A tuple has numbered places, a struct has named ones</title>
+<desc>Tuple (1, 2, 5) read with get 0, get 1, get 2, or unpacked into h, m, s.</desc>
+<rect x="200" y="60" width="80" height="48" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="240" y="89.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="240" y="46" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">get&lt;0&gt;(t)</text>
+<line x1="240" y1="110" x2="240" y2="138" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="234,132 240,138 246,132" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240" y="156" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">h</text>
+<rect x="280" y="60" width="80" height="48" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="89.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="320" y="46" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">get&lt;1&gt;(t)</text>
+<line x1="320" y1="110" x2="320" y2="138" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="314,132 320,138 326,132" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="156" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">m</text>
+<rect x="360" y="60" width="80" height="48" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="89.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">5</text>
+<text x="400" y="46" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">get&lt;2&gt;(t)</text>
+<line x1="400" y1="110" x2="400" y2="138" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="394,132 400,138 406,132" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="156" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">s</text>
+<text x="186" y="89" font-size="15" font-weight="600" text-anchor="end" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">t</text>
+<text x="320" y="188" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">auto [h, m, s] = t;</text>
+</svg>

@@ -1,0 +1,578 @@
+[
+  {
+    "section": "DS-17.08",
+    "text": "DS-17 · Updates that die out: roots, remainders and other shrinking changes"
+  },
+  {
+    "section": "GAM-02.07",
+    "text": "GAM-02 · Famous games worth knowing by sight"
+  },
+  {
+    "section": "GR-05.11",
+    "text": "GR-05 · Cheapest networks when there are too many roads"
+  },
+  {
+    "section": "GR-09.06",
+    "text": "GR-09 · The Chinese postman problem"
+  },
+  {
+    "section": "DS-11.08",
+    "text": "DS-11 · Hilbert-curve order"
+  },
+  {
+    "section": "DP-08.01",
+    "text": "DP-08 · Recognising transitions of the form min over j of (m_j·x + b_j)"
+  },
+  {
+    "section": "DP-08.02",
+    "text": "DP-08 · Monotone CHT with a deque"
+  },
+  {
+    "section": "DP-08.03",
+    "text": "DP-08 · Li Chao tree for any order"
+  },
+  {
+    "section": "DP-08.04",
+    "text": "DP-08 · Spotting CHT in a formula"
+  },
+  {
+    "section": "DP-09.01",
+    "text": "DP-09 · When the best split point only moves one way"
+  },
+  {
+    "section": "DP-09.02",
+    "text": "DP-09 · Recursive O(k·n log n)"
+  },
+  {
+    "section": "DP-09.03",
+    "text": "DP-09 · Knuth's optimisation for interval DP"
+  },
+  {
+    "section": "DP-09.04",
+    "text": "DP-09 · The quadrangle inequality and Monge arrays (how to tell which applies)"
+  },
+  {
+    "section": "TR-06.01",
+    "text": "TR-06 · Every element moves O(log n) times"
+  },
+  {
+    "section": "TR-06.02",
+    "text": "TR-06 · The \"sack\" technique"
+  },
+  {
+    "section": "TR-06.03",
+    "text": "TR-06 · Tree knapsack in O(n²) total"
+  },
+  {
+    "section": "TR-06.04",
+    "text": "TR-06 · Counting paths by merging child data"
+  },
+  {
+    "section": "TR-06.05",
+    "text": "TR-06 · Merging maps of depths"
+  },
+  {
+    "section": "TR-07.01",
+    "text": "TR-07 · Heavy and light edges"
+  },
+  {
+    "section": "TR-07.02",
+    "text": "TR-07 · Why any path crosses O(log n) light edges"
+  },
+  {
+    "section": "TR-07.03",
+    "text": "TR-07 · Positions for a segment tree"
+  },
+  {
+    "section": "TR-07.04",
+    "text": "TR-07 · Path queries and path updates"
+  },
+  {
+    "section": "TR-07.05",
+    "text": "TR-07 · Subtree queries with the same positions"
+  },
+  {
+    "section": "TR-07.06",
+    "text": "TR-07 · HLD vs binary lifting vs Euler tour"
+  },
+  {
+    "section": "TR-08.01",
+    "text": "TR-08 · Finding a centroid"
+  },
+  {
+    "section": "TR-08.02",
+    "text": "TR-08 · The centroid tree"
+  },
+  {
+    "section": "TR-08.03",
+    "text": "TR-08 · Counting paths of length k or between k1 and k2"
+  },
+  {
+    "section": "TR-08.04",
+    "text": "TR-08 · Nearest-marked-node queries"
+  },
+  {
+    "section": "TR-08.05",
+    "text": "TR-08 · Why the cost is O(n log n) or O(n log² n)"
+  },
+  {
+    "section": "DS-13.01",
+    "text": "DS-13 · A persistent segment tree by copying one path"
+  },
+  {
+    "section": "DS-13.02",
+    "text": "DS-13 · The k-th smallest value in a range"
+  },
+  {
+    "section": "DS-13.03",
+    "text": "DS-13 · Versioned arrays"
+  },
+  {
+    "section": "DS-13.04",
+    "text": "DS-13 · Rollback DSU"
+  },
+  {
+    "section": "DS-13.05",
+    "text": "DS-13 · Wavelet tree (overview)"
+  },
+  {
+    "section": "DS-14.01",
+    "text": "DS-14 · Sorting queries and events together"
+  },
+  {
+    "section": "DS-14.02",
+    "text": "DS-14 · DSU with rollback"
+  },
+  {
+    "section": "DS-14.03",
+    "text": "DS-14 · Offline dynamic connectivity with a segment tree over time"
+  },
+  {
+    "section": "DS-14.04",
+    "text": "DS-14 · Parallel binary search"
+  },
+  {
+    "section": "DS-14.05",
+    "text": "DS-14 · Processing time backwards for deletions"
+  },
+  {
+    "section": "DS-14.06",
+    "text": "DS-14 · Divide and conquer on time (intro)"
+  },
+  {
+    "section": "DS-14.07",
+    "text": "DS-14 · Offline tree queries"
+  },
+  {
+    "section": "GR-10.01",
+    "text": "GR-10 · Flow networks, residual graphs and augmenting paths"
+  },
+  {
+    "section": "GR-10.02",
+    "text": "GR-10 · Ford–Fulkerson and Edmonds–Karp"
+  },
+  {
+    "section": "GR-10.03",
+    "text": "GR-10 · Dinic's algorithm, max-flow = min-cut and finding the cut"
+  },
+  {
+    "section": "GR-10.04",
+    "text": "GR-10 · Bipartite matching and Hopcroft–Karp"
+  },
+  {
+    "section": "GR-10.05",
+    "text": "GR-10 · Disjoint paths, path covers in DAGs and Dilworth's theorem"
+  },
+  {
+    "section": "GR-10.06",
+    "text": "GR-10 · Hall's theorem and König's theorem"
+  },
+  {
+    "section": "GR-10.07",
+    "text": "GR-10 · Flow modelling, and the AtCoder Library's maxflow"
+  },
+  {
+    "section": "GR-11.01",
+    "text": "GR-11 · The implication graph"
+  },
+  {
+    "section": "GR-11.02",
+    "text": "GR-11 · SCCs"
+  },
+  {
+    "section": "GR-11.03",
+    "text": "GR-11 · Recovering an assignment"
+  },
+  {
+    "section": "GR-11.04",
+    "text": "GR-11 · Spotting a 2-SAT model"
+  },
+  {
+    "section": "GR-11.05",
+    "text": "GR-11 · AtCoder Library two_sat"
+  },
+  {
+    "section": "GR-11.06",
+    "text": "GR-11 · SAT in general (why 3-SAT is hard)"
+  },
+  {
+    "section": "STR-04.01",
+    "text": "STR-04 · Suffix array by prefix doubling"
+  },
+  {
+    "section": "STR-04.02",
+    "text": "STR-04 · LCP array (Kasai)"
+  },
+  {
+    "section": "STR-04.03",
+    "text": "STR-04 · Counting distinct substrings"
+  },
+  {
+    "section": "STR-04.04",
+    "text": "STR-04 · Substring search"
+  },
+  {
+    "section": "STR-04.05",
+    "text": "STR-04 · The longest repeated substring"
+  },
+  {
+    "section": "STR-04.06",
+    "text": "STR-04 · The k-th substring"
+  },
+  {
+    "section": "STR-04.07",
+    "text": "STR-04 · Building the Aho–Corasick automaton"
+  },
+  {
+    "section": "STR-04.08",
+    "text": "STR-04 · Counting occurrences"
+  },
+  {
+    "section": "STR-04.09",
+    "text": "STR-04 · First positions of many patterns"
+  },
+  {
+    "section": "STR-04.10",
+    "text": "STR-04 · AtCoder Library string tools"
+  },
+  {
+    "section": "NT-06.01",
+    "text": "NT-06 · Möbius inversion (formula and proof)"
+  },
+  {
+    "section": "NT-06.02",
+    "text": "NT-06 · Coprime pairs and gcd sums"
+  },
+  {
+    "section": "NT-06.03",
+    "text": "NT-06 · Prefix sums of φ by sieve"
+  },
+  {
+    "section": "NT-06.04",
+    "text": "NT-06 · Dirichlet convolution"
+  },
+  {
+    "section": "NT-06.05",
+    "text": "NT-06 · Discrete logarithm by baby-step giant-step"
+  },
+  {
+    "section": "NT-06.06",
+    "text": "NT-06 · Floor sums Σ⌊(ai+b)/m⌋"
+  },
+  {
+    "section": "CMB-05.01",
+    "text": "CMB-05 · Burnside in depth and Pólya counting"
+  },
+  {
+    "section": "CMB-05.02",
+    "text": "CMB-05 · Inclusion–exclusion with DP over the excluded set"
+  },
+  {
+    "section": "CMB-05.03",
+    "text": "CMB-05 · The ballot problem and the reflection trick"
+  },
+  {
+    "section": "CMB-05.04",
+    "text": "CMB-05 · Cayley's formula and Prüfer sequences"
+  },
+  {
+    "section": "CMB-05.05",
+    "text": "CMB-05 · Counting functional graphs and permutations by cycle type"
+  },
+  {
+    "section": "CMB-05.06",
+    "text": "CMB-05 · Stirling numbers of both kinds"
+  },
+  {
+    "section": "CMB-05.07",
+    "text": "CMB-05 · Bell numbers"
+  },
+  {
+    "section": "CMB-05.08",
+    "text": "CMB-05 · The generating-function view of DP"
+  },
+  {
+    "section": "ALG-03.01",
+    "text": "ALG-03 · Linear basis over GF(2): insert and test"
+  },
+  {
+    "section": "ALG-03.02",
+    "text": "ALG-03 · Maximum subset XOR"
+  },
+  {
+    "section": "ALG-03.03",
+    "text": "ALG-03 · Number of distinct XORs"
+  },
+  {
+    "section": "ALG-03.04",
+    "text": "ALG-03 · The k-th smallest"
+  },
+  {
+    "section": "ALG-03.05",
+    "text": "ALG-03 · Sum over subsets in O(n·2^n)"
+  },
+  {
+    "section": "ALG-03.06",
+    "text": "ALG-03 · Superset sums"
+  },
+  {
+    "section": "ALG-03.07",
+    "text": "ALG-03 · Zeta and Möbius transforms"
+  },
+  {
+    "section": "ALG-03.08",
+    "text": "ALG-03 · AND, OR and XOR convolutions"
+  },
+  {
+    "section": "ALG-03.09",
+    "text": "ALG-03 · The vector-space theory behind the XOR basis"
+  },
+  {
+    "section": "DS-15.01",
+    "text": "DS-15 · Treap split and merge"
+  },
+  {
+    "section": "DS-15.02",
+    "text": "DS-15 · Implicit treap (cut and paste, range reverse with a lazy flag, range sums)"
+  },
+  {
+    "section": "DS-15.03",
+    "text": "DS-15 · pb_ds order-statistics tree"
+  },
+  {
+    "section": "DS-15.04",
+    "text": "DS-15 · String editing with an implicit treap"
+  },
+  {
+    "section": "DS-15.05",
+    "text": "DS-15 · Augmented trees (order statistics, interval trees)"
+  },
+  {
+    "section": "DS-15.06",
+    "text": "DS-15 · Treap vs segment tree"
+  },
+  {
+    "section": "DS-16.01",
+    "text": "DS-16 · Mo's algorithm with updates"
+  },
+  {
+    "section": "DS-16.02",
+    "text": "DS-16 · Mo's on trees (Euler tour order)"
+  },
+  {
+    "section": "DS-16.03",
+    "text": "DS-16 · Bitset speed-ups (reachability, subset sums)"
+  },
+  {
+    "section": "DS-16.04",
+    "text": "DS-16 · Bitsets for grid patterns"
+  },
+  {
+    "section": "DS-16.05",
+    "text": "DS-16 · Splitting graph nodes into heavy and light by degree"
+  },
+  {
+    "section": "GR-12.01",
+    "text": "GR-12 · Dijkstra on product graphs (node × state)"
+  },
+  {
+    "section": "GR-12.02",
+    "text": "GR-12 · The k shortest paths"
+  },
+  {
+    "section": "GR-12.03",
+    "text": "GR-12 · The shortest-path DAG"
+  },
+  {
+    "section": "GR-12.04",
+    "text": "GR-12 · Nodes and edges on every shortest path"
+  },
+  {
+    "section": "GR-12.05",
+    "text": "GR-12 · Constraints as extra state"
+  },
+  {
+    "section": "GR-12.06",
+    "text": "GR-12 · Johnson's reweighting"
+  },
+  {
+    "section": "GR-12.07",
+    "text": "GR-12 · Systems of difference constraints"
+  },
+  {
+    "section": "GR-12.08",
+    "text": "GR-12 · Shortest paths over remainders"
+  },
+  {
+    "section": "GEO-02.01",
+    "text": "GEO-02 · Convex hull (monotone chain, Graham)"
+  },
+  {
+    "section": "GEO-02.02",
+    "text": "GEO-02 · Closest pair (sweep, divide and conquer, randomised)"
+  },
+  {
+    "section": "GEO-02.03",
+    "text": "GEO-02 · Intersections by sweeping segments"
+  },
+  {
+    "section": "GEO-02.04",
+    "text": "GEO-02 · Area of a union of rectangles with a segment tree"
+  },
+  {
+    "section": "GEO-02.05",
+    "text": "GEO-02 · Rotating calipers (diameter, width)"
+  },
+  {
+    "section": "GEO-02.06",
+    "text": "GEO-02 · Precision rules (epsilon, integer-only geometry)"
+  },
+  {
+    "section": "GEO-02.07",
+    "text": "GEO-02 · Quadratic equations and circle intersection done stably"
+  },
+  {
+    "section": "PRB-03.01",
+    "text": "PRB-03 · Hashing sets and multisets (random values, XOR hashing)"
+  },
+  {
+    "section": "PRB-03.02",
+    "text": "PRB-03 · Random pivots and random order"
+  },
+  {
+    "section": "PRB-03.03",
+    "text": "PRB-03 · Failure probability"
+  },
+  {
+    "section": "PRB-03.04",
+    "text": "PRB-03 · The birthday paradox"
+  },
+  {
+    "section": "PRB-03.05",
+    "text": "PRB-03 · Las Vegas vs Monte Carlo"
+  },
+  {
+    "section": "PRB-03.06",
+    "text": "PRB-03 · mt19937 seeding against hacks"
+  },
+  {
+    "section": "PRB-03.07",
+    "text": "PRB-03 · Universal hashing"
+  },
+  {
+    "section": "PRB-03.08",
+    "text": "PRB-03 · Bloom filters and min-wise hashing"
+  },
+  {
+    "section": "PRB-03.09",
+    "text": "PRB-03 · Chernoff bounds"
+  },
+  {
+    "section": "ADH-10.01",
+    "text": "ADH-10 · Invariants at 2000+"
+  },
+  {
+    "section": "ADH-10.02",
+    "text": "ADH-10 · Induction constructions"
+  },
+  {
+    "section": "ADH-10.03",
+    "text": "ADH-10 · Graph constructions"
+  },
+  {
+    "section": "ADH-10.04",
+    "text": "ADH-10 · Bitwise constructions"
+  },
+  {
+    "section": "ADH-10.05",
+    "text": "ADH-10 · Parity and colouring arguments"
+  },
+  {
+    "section": "ADH-10.06",
+    "text": "ADH-10 · Greedy with a clever order"
+  },
+  {
+    "section": "ADH-10.07",
+    "text": "ADH-10 · Grids"
+  },
+  {
+    "section": "ADH-10.08",
+    "text": "ADH-10 · Permutations and cycles"
+  },
+  {
+    "section": "ADH-10.09",
+    "text": "ADH-10 · Answer-first thinking"
+  },
+  {
+    "section": "MTH-04.01",
+    "text": "MTH-04 · Invariants"
+  },
+  {
+    "section": "MTH-04.02",
+    "text": "MTH-04 · The extremal principle"
+  },
+  {
+    "section": "MTH-04.03",
+    "text": "MTH-04 · Advanced pigeonhole"
+  },
+  {
+    "section": "MTH-04.04",
+    "text": "MTH-04 · Colouring proofs"
+  },
+  {
+    "section": "MTH-04.05",
+    "text": "MTH-04 · Induction for constructions"
+  },
+  {
+    "section": "MTH-04.06",
+    "text": "MTH-04 · Inequalities (AM–GM, Cauchy–Schwarz, rearrangement)"
+  },
+  {
+    "section": "MTH-04.07",
+    "text": "MTH-04 · Potential-function and exchange arguments"
+  },
+  {
+    "section": "MTH-04.08",
+    "text": "MTH-04 · The invariant principle for state machines"
+  },
+  {
+    "section": "CMB-06.01",
+    "text": "CMB-06 · Minimal-change orders"
+  },
+  {
+    "section": "CMB-06.02",
+    "text": "CMB-06 · Gray codes and their uses in constructive problems"
+  },
+  {
+    "section": "CMB-06.03",
+    "text": "CMB-06 · Generating partitions and set partitions"
+  },
+  {
+    "section": "CMB-06.04",
+    "text": "CMB-06 · Necklaces and Lyndon words"
+  },
+  {
+    "section": "CON-10.01",
+    "text": "CON-10 · Mixed practice at 2000–2200: CSES advanced, strings and maths"
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "id": "GR-12",
+  "title": "Shortest paths II",
+  "aliases": [
+    "shortest path where you may use k coupons, tickets or free edges",
+    "the cost of an edge depends on what you did before",
+    "n is large but k is at most about 10",
+    "find the k cheapest ways, not only the cheapest",
+    "second shortest path or k-th best price",
+    "flights problem asking for the k smallest total costs",
+    "count the number of shortest paths",
+    "which edges can belong to some shortest route",
+    "after finding distances, do a DP along shortest paths",
+    "which roads or cities are on every shortest route",
+    "closing this road makes the trip longer: find all such roads",
+    "compulsory edges of shortest paths",
+    "no two consecutive edges of the same kind",
+    "turn restrictions, cooldowns, or alternate between two types",
+    "the rule involves the previous move",
+    "all pairs shortest paths on a sparse graph with negative edges",
+    "run Dijkstra many times but some weights are negative",
+    "reweight edges with potentials",
+    "constraints of the form x_b - x_a <= c",
+    "schedule events with minimum and maximum gaps",
+    "decide whether a set of inequalities between positions can all hold"
+  ],
+  "summaryLine": "Dijkstra on product graphs (node × state), the k shortest paths, the shortest-path DAG, nodes and edges on every shortest path, constraints as extra state, Johnson's reweighting, systems of difference constrain…, shortest paths over remainders",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "graphs",
+    "shortest paths"
+  ],
+  "ladderBlocks": [
+    115
+  ],
+  "modules": [
+    "D14"
+  ],
+  "sectionOrder": [
+    "GR-12.01",
+    "GR-12.02",
+    "GR-12.03",
+    "GR-12.04",
+    "GR-12.05",
+    "GR-12.06",
+    "GR-12.07",
+    "GR-12.08"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "22.4 Difference constraints (812–819)",
+      "pages": [
+        812,
+        819
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "23.3 Johnson (858–868)",
+      "pages": [
+        858,
+        868
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Reweighting\", \"Johnson's Algorithm\" (329–331)",
+      "pages": [
+        329,
+        331
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LFC1",
+      "section": "task Sums (printed 235–239)",
+      "pages": [
+        11,
+        13
+      ],
+      "role": "also",
+      "note": "Used in the section added on 23 December 2026"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:954/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:229/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1076/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:676/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1343/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:567/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1450/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1163/F",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Dijkstra on sparse graphs",
+      "url": "https://cp-algorithms.com/graph/dijkstra_sparse.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Bellman-Ford",
+      "url": "https://cp-algorithms.com/graph/bellman_ford.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Finding a negative cycle",
+      "url": "https://cp-algorithms.com/graph/finding-negative-cycle-in-graph.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Shortest paths",
+      "url": "https://usaco.guide/gold/shortest-paths",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DS-09",
+    "GR-05",
+    "GR-06"
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="A lock with one dial for each prime of 360">
+<title>A lock with one dial for each prime of 360</title>
+<desc>Three dials for the prime factors of 360 which is two cubed times three squared times five. The dial for two has four positions zero to three, the dial for three has three positions zero to two, and the dial for five has two positions zero and one. The setting two, one, one gives sixty. Four times three times two is twenty-four settings, so 360 has twenty-four divisors.</desc>
+<text x="320" y="28" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">360 = 2^3 x 3^2 x 5: one dial per prime, a dial shows the exponent used</text>
+<rect x="60" y="55" width="150" height="160" rx="12" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="135" y="82" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">dial for 2</text>
+<rect x="75" y="96" width="38" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="94" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<rect x="119" y="96" width="38" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="138" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="163" y="96" width="38" height="38" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="182" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="75" y="148" width="38" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="94" y="173.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="135" y="200" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4 positions</text>
+<rect x="250" y="55" width="150" height="160" rx="12" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="325" y="82" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">dial for 3</text>
+<rect x="265" y="96" width="38" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="284" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<rect x="309" y="96" width="38" height="38" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="328" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="353" y="96" width="38" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="372" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="325" y="200" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3 positions</text>
+<rect x="440" y="55" width="150" height="160" rx="12" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="515" y="82" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">dial for 5</text>
+<rect x="455" y="96" width="38" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="474" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<rect x="499" y="96" width="38" height="38" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="518" y="121.48" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="515" y="200" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2 positions</text>
+<text x="320" y="248" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">setting (2, 1, 1) means 2^2 x 3^1 x 5^1 = 60</text>
+<text x="320" y="278" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">every setting is a different divisor: 4 x 3 x 2 = 24 divisors</text>
+<text x="320" y="304" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the count is the product of (exponent + 1)</text>
+</svg>

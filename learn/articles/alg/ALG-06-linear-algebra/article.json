@@ -1,0 +1,186 @@
+{
+  "id": "ALG-06",
+  "title": "Linear algebra",
+  "aliases": [
+    "Gaussian elimination",
+    "system of linear equations",
+    "modulo a prime",
+    "pivot",
+    "free variables",
+    "Gaussian elimination over GF(2)",
+    "bitset",
+    "XOR equations",
+    "lights out",
+    "parity constraints",
+    "determinant",
+    "row operations",
+    "sign of permutation",
+    "modular determinant",
+    "singular matrix",
+    "rank",
+    "linear independence",
+    "dimension of row space",
+    "pivot count",
+    "rank nullity",
+    "matrix inverse",
+    "Gauss-Jordan",
+    "augmented matrix",
+    "solve many right sides",
+    "matrix-tree theorem",
+    "Kirchhoff",
+    "Laplacian",
+    "spanning tree count",
+    "number of networks",
+    "expected number of steps",
+    "random walk",
+    "linear system for expectation",
+    "Markov chain",
+    "absorbing state",
+    "XOR basis",
+    "maximum subset XOR",
+    "dimension argument",
+    "how many distinct values"
+  ],
+  "summaryLine": "Gaussian elimination modulo p, over GF(2) with bitsets, determinant, rank, matrix inverse, the matrix-tree theorem (Kirchhoff), linear systems for expected values, rank and independence arguments in problems",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "matrices"
+  ],
+  "ladderBlocks": [
+    131
+  ],
+  "modules": [
+    "F05"
+  ],
+  "sectionOrder": [
+    "ALG-06.01",
+    "ALG-06.02",
+    "ALG-06.03",
+    "ALG-06.04",
+    "ALG-06.05",
+    "ALG-06.06",
+    "ALG-06.07",
+    "ALG-06.08"
+  ],
+  "sources": [
+    {
+      "book": "SHP",
+      "section": "ch.14 Matrices, Gaussian elimination (395–416)",
+      "pages": [
+        395,
+        416
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.3.4 (188–189)",
+      "pages": [
+        188,
+        189
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.17 (279–281)",
+      "pages": [
+        279,
+        281
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "1060–1097, 1557–1572",
+      "pages": [
+        1060,
+        1097
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        1557,
+        1572
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "376–416",
+      "pages": [
+        376,
+        416
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "478–488",
+      "pages": [
+        478,
+        488
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1101/G",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:895/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:662/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:504/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:963/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:113/D",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Gaussian elimination",
+      "url": "https://cp-algorithms.com/linear_algebra/linear-system-gauss.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Kirchhoff theorem",
+      "url": "https://cp-algorithms.com/graph/kirchhoff-theorem.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ALG-01",
+    "PRB-01"
+  ]
+}

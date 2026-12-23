@@ -1,0 +1,225 @@
+{
+  "id": "LNG-17",
+  "title": "The STL toolbox",
+  "aliases": [
+    "stl",
+    "standard template library",
+    "vector",
+    "string",
+    "pair",
+    "set",
+    "multiset",
+    "map",
+    "unordered_map",
+    "unordered_set",
+    "stack",
+    "queue",
+    "deque",
+    "priority_queue",
+    "min heap",
+    "iterator",
+    "begin end",
+    "erase remove",
+    "erase_if",
+    "reserve",
+    "lower_bound",
+    "upper_bound",
+    "accumulate",
+    "next_permutation",
+    "count",
+    "find",
+    "max_element",
+    "min_element",
+    "insert",
+    "hash table",
+    "anti-hash",
+    "container cost",
+    "time budget",
+    "operations per second"
+  ],
+  "summaryLine": "`vector` and its costs (erase\u2013remove, reserve), `string` as a container and as a key, `pair` as the card the containers pass around, `set` and `multiset`, `map` and `unordered_map` with the hash trap, `stack`/`queue`/`deque`/`priority_queue`, iterators and invalidation, the main algorithms (`accumulate`, `lower_bound`, `next_permutation`), and a cost table with measured speed and memory.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-10",
+    "LNG-11",
+    "LNG-14",
+    "LNG-15"
+  ],
+  "cfTags": [
+    "data structures",
+    "implementation",
+    "sortings"
+  ],
+  "ladderBlocks": [
+    16
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "LNG-17.01",
+    "LNG-17.02",
+    "LNG-17.03",
+    "LNG-17.04",
+    "LNG-17.05",
+    "LNG-17.06",
+    "LNG-17.07",
+    "LNG-17.08",
+    "LNG-17.09"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "Ch.4 Data structures: dynamic arrays, sets, maps, iterators, deque, stack, queue, priority queue, comparison to sorting",
+      "pages": [
+        45,
+        55
+      ],
+      "role": "required",
+      "note": "Core containers, half-open ranges, lower_bound nearest value, set versus sorting experiment"
+    },
+    {
+      "book": "GCP",
+      "section": "Ch.5 Data structures: vectors, iterators, sets, maps, priority queues, experiments",
+      "pages": [
+        71,
+        82
+      ],
+      "role": "also",
+      "note": "Set versus sorting, map versus array and priority queue versus multiset timings"
+    },
+    {
+      "book": "PAPS",
+      "section": "Ch.3 The C++ Standard Library: vector, queue, stack, priority_queue, set and map, algorithms, strings",
+      "pages": [
+        63,
+        80
+      ],
+      "role": "also",
+      "note": "Container interfaces and the algorithms used in contests"
+    },
+    {
+      "book": "TOUR",
+      "section": "ch.12\u201313",
+      "chapter": "OEBPS/xhtml/ch12.xhtml",
+      "role": "also",
+      "note": "Containers (ch.12) and algorithms (ch.13)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2 Linear and 2.3 non-linear data structures with built-in libraries",
+      "pages": [
+        85,
+        124
+      ],
+      "role": "also",
+      "note": "Library structures: array, stack, heap, hash table, balanced tree"
+    },
+    {
+      "book": "ADM",
+      "section": "Ch.3 Data structures: containers, stacks and queues, dictionaries",
+      "pages": [
+        85,
+        103
+      ],
+      "role": "also",
+      "note": "Contiguous versus linked structures, dictionaries and their costs"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc216_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc164_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc251_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc273_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc217_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc241_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc141_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc248_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference \u2014 Containers library",
+      "url": "https://en.cppreference.com/w/cpp/container",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::vector",
+      "url": "https://en.cppreference.com/w/cpp/container/vector",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::set",
+      "url": "https://en.cppreference.com/w/cpp/container/set",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::map",
+      "url": "https://en.cppreference.com/w/cpp/container/map",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::unordered_map",
+      "url": "https://en.cppreference.com/w/cpp/container/unordered_map",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 std::priority_queue",
+      "url": "https://en.cppreference.com/w/cpp/container/priority_queue",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference \u2014 Algorithms library",
+      "url": "https://en.cppreference.com/w/cpp/algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "learncpp \u2014 Introduction to iterators",
+      "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-iterators/",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "LNG-10",
+    "LNG-11",
+    "LNG-14",
+    "LNG-15",
+    "LNG-16",
+    "LNG-18",
+    "LNG-20",
+    "SRC-03",
+    "DS-03",
+    "DS-04",
+    "DS-07",
+    "DS-12",
+    "DS-15",
+    "GR-02"
+  ]
+}

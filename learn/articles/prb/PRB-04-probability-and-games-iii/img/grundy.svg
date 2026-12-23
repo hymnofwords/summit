@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Values flow backwards">
+<title>Values flow backwards</title>
+<desc>A vertex takes the smallest value missing among its successors.</desc>
+<rect x="80" y="100" width="110" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="135" y="127.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0: value 2</text>
+<rect x="270" y="40" width="110" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="325" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1: value 1</text>
+<rect x="460" y="100" width="110" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="515" y="127.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2: value 0</text>
+<line x1="190" y1="110" x2="270" y2="70" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="264,64 270,70 264,76" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="380" y1="70" x2="460" y2="110" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="454,104 460,110 454,116" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="190" y1="130" x2="460" y2="130" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="454,124 460,130 454,136" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

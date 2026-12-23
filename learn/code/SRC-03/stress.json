@@ -1,0 +1,35 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {"name": "search", "targets": ["search.teach.cpp", "search.contest.cpp"], "brute": "search.brute.cpp", "gen": "search.gen.cpp", "edge": "search.edge.txt", "tests": 1000},
+    {"name": "badges", "targets": ["badges.teach.cpp"], "brute": "badges.slow.cpp", "gen": "badges.gen.cpp", "edge": "badges.edge.txt", "tests": 1000},
+    {"name": "bounds", "targets": ["bounds.teach.cpp"], "brute": "bounds.brute.cpp", "gen": "bounds.gen.cpp", "edge": "bounds.edge.txt", "tests": 1000},
+    {"name": "chapters", "targets": ["chapters.teach.cpp"], "brute": "chapters.brute.cpp", "gen": "chapters.gen.cpp", "edge": "chapters.edge.txt", "tests": 1000},
+    {"name": "pairs", "targets": ["pairs.teach.cpp"], "brute": "pairs.brute.cpp", "gen": "pairs.gen.cpp", "edge": "pairs.edge.txt", "tests": 1000},
+    {"name": "firsttrue", "targets": ["firsttrue.teach.cpp", "firsttrue.contest.cpp"], "brute": "firsttrue.brute.cpp", "gen": "bounds.gen.cpp", "edge": "bounds.edge.txt", "tests": 1000},
+    {"name": "jump", "targets": ["jump.teach.cpp"], "brute": "jump.brute.cpp", "gen": "bounds.gen.cpp", "edge": "bounds.edge.txt", "tests": 1000},
+    {"name": "isqrt", "targets": ["isqrt.teach.cpp"], "brute": "isqrt.brute.cpp", "gen": "isqrt.gen.cpp", "edge": "isqrt.edge.txt", "tests": 1000},
+    {"name": "triangle", "targets": ["triangle.teach.cpp"], "brute": "triangle.brute.cpp", "gen": "triangle.gen.cpp", "edge": "triangle.edge.txt", "tests": 1000},
+    {"name": "loan", "targets": ["loan.teach.cpp", "loan.contest.cpp"], "brute": "loan.brute.cpp", "gen": "loan.gen.cpp", "edge": "loan.edge.txt", "tests": 1000, "compare": "float:1e-6"},
+    {"name": "variants", "targets": ["variants.teach.cpp"], "brute": "variants.brute.cpp", "gen": "variants.gen.cpp", "edge": "variants.edge.txt", "tests": 1000}
+  ],
+  "compileOnly": ["localmin.teach.cpp"],
+  "buildOnly": ["bug-overflow.cpp", "bug-stuck.cpp"],
+  "traces": [
+    {"src": "search.trace.cpp", "out": "search.trace.md"},
+    {"src": "looks.trace.cpp", "out": "looks.trace.md"},
+    {"src": "bounds.trace.cpp", "out": "bounds.trace.md"},
+    {"src": "pairs.trace.cpp", "out": "pairs.trace.md"},
+    {"src": "carton.trace.cpp", "out": "carton.trace.md"},
+    {"src": "infinite.trace.cpp", "out": "infinite.trace.md"},
+    {"src": "midpoint.trace.cpp", "out": "midpoint.trace.md"},
+    {"src": "jump.trace.cpp", "out": "jump.trace.md"},
+    {"src": "sqrt2.trace.cpp", "out": "sqrt2.trace.md"},
+    {"src": "epsloop.trace.cpp", "out": "epsloop.trace.md"},
+    {"src": "rounds.trace.cpp", "out": "rounds.trace.md"},
+    {"src": "precision.trace.cpp", "out": "precision.trace.md"},
+    {"src": "loan.trace.cpp", "out": "loan.trace.md"},
+    {"src": "peak.trace.cpp", "out": "peak.trace.md"},
+    {"src": "gallop.trace.cpp", "out": "gallop.trace.md"}
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "SRT-02",
+  "title": "Custom orders, compression and event sweep",
+  "aliases": [
+    "comparator",
+    "custom comparator",
+    "strict weak ordering",
+    "stable_sort",
+    "stable sorting",
+    "sort by key",
+    "derived key",
+    "sort by a - b",
+    "coordinate compression",
+    "compress coordinates",
+    "discretisation",
+    "sweep line",
+    "event sweep",
+    "scanline",
+    "maximum overlap",
+    "interval scheduling",
+    "activity selection",
+    "earliest end first",
+    "minimum points to stab intervals",
+    "tasks and deadlines",
+    "shortest job first",
+    "exchange argument",
+    "Smith's rule",
+    "weighted completion time"
+  ],
+  "summaryLine": "custom comparators, `stable_sort`, sorting by a derived key (such as a − b), coordinate compression, sweeping over sorted start and end events (most overlaps at once), scheduling events, tasks and deadlines",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "sortings",
+    "greedy",
+    "schedules",
+    "implementation"
+  ],
+  "ladderBlocks": [
+    36
+  ],
+  "modules": [
+    "B01",
+    "B04"
+  ],
+  "sectionOrder": [
+    "SRT-02.01",
+    "SRT-02.02",
+    "SRT-02.03",
+    "SRT-02.04",
+    "SRT-02.05",
+    "SRT-02.06",
+    "SRT-02.07"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "4.2 Solving problems by sorting (4.2.1 sweep line, 4.2.2 scheduling events, 4.2.3 tasks and deadlines)",
+      "pages": [
+        64,
+        67
+      ],
+      "role": "required",
+      "note": "Sweep line over start and end events, earliest-end-first scheduling, shortest job first with the swap argument"
+    },
+    {
+      "book": "CPH",
+      "section": "ch.30 Sweep line (30.1 intersection points, 30.2 closest pair)",
+      "pages": [
+        285,
+        286
+      ],
+      "role": "also",
+      "note": "Event sweep on a line and in the plane, with a structure for the active objects"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2.2 Sorting (stable sort, counting sort, radix sort)",
+      "pages": [
+        89,
+        91
+      ],
+      "role": "also",
+      "note": "Why stability matters and how counting sort and radix sort use it"
+    },
+    {
+      "book": "EPI",
+      "section": "Intersecting sorted arrays, rendering a calendar",
+      "pages": [
+        57,
+        57
+      ],
+      "role": "also",
+      "note": "Event-based calendar rendering with a counter"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc254_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc207_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc107_b",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc355_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc466_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc217_e",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc377_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc435_e",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::sort",
+      "url": "https://en.cppreference.com/cpp/algorithm/sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::stable_sort",
+      "url": "https://en.cppreference.com/cpp/algorithm/stable_sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::nth_element",
+      "url": "https://en.cppreference.com/cpp/algorithm/nth_element",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::unique",
+      "url": "https://en.cppreference.com/cpp/algorithm/unique",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::lower_bound",
+      "url": "https://en.cppreference.com/cpp/algorithm/lower_bound",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::tie",
+      "url": "https://en.cppreference.com/cpp/utility/tuple/tie",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Strict weak ordering",
+      "url": "https://en.wikipedia.org/wiki/Strict_weak_ordering",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Stable sort",
+      "url": "https://en.wikipedia.org/wiki/Stable_sort",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Sweep line algorithm",
+      "url": "https://en.wikipedia.org/wiki/Sweep_line_algorithm",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Interval scheduling",
+      "url": "https://en.wikipedia.org/wiki/Interval_scheduling",
+      "kind": "article"
+    }
+  ],
+  "related": [
+    "SRT-01",
+    "SRT-03",
+    "LNG-18",
+    "LNG-19",
+    "DS-02",
+    "DS-07",
+    "GRD-01",
+    "GRD-02",
+    "DS-04"
+  ]
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="A subtree is a range, a Fenwick tree adds it up">
+<title>A subtree is a range, a Fenwick tree adds it up</title>
+<desc>Values 8 -2 6 3 5 -4 7 in preorder. Fenwick nodes 1 to 7 hold 8, 6, 6, 15, 5, 1, 7. Adding 4 at place 2 changes nodes 3 and 4. The subtree of vertex 1 is places 1 to 3 with sum 11.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A subtree is a range, a Fenwick tree adds it up</text>
+<rect x="80" y="44" width="64" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="112" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="112" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">vertex 0</text>
+<rect x="150" y="44" width="64" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="182" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-2</text>
+<text x="182" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">vertex 1</text>
+<rect x="220" y="44" width="64" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="252" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="252" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">vertex 3</text>
+<rect x="290" y="44" width="64" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="322" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="322" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">vertex 4</text>
+<rect x="360" y="44" width="64" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="392" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="392" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">vertex 2</text>
+<rect x="430" y="44" width="64" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-4</text>
+<text x="462" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">vertex 5</text>
+<rect x="500" y="44" width="64" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="532" y="67.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="532" y="96" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">vertex 6</text>
+<rect x="80" y="116" width="64" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="112" y="138.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="80" y="158" width="134" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="147" y="180.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="220" y="116" width="64" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="252" y="138.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6 + 4</text>
+<rect x="80" y="200" width="274" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="217" y="222.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">15 + 4 = 19</text>
+<rect x="360" y="116" width="64" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="392" y="138.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="360" y="158" width="134" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="427" y="180.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="500" y="116" width="64" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="532" y="138.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="320" y="264" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">add 4 to vertex 3 (place 2): only nodes 3 and 4 change</text>
+<text x="320" y="288" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">subtree of 1 = first four - first one = 19 - 8 = 11</text>
+<text x="320" y="320" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">preorder puts a whole subtree next to each other</text>
+</svg>

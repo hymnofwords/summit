@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="A pile of plates and a line at a counter">
+<title>A pile of plates and a line at a counter</title>
+<desc>On the left a pile of plates 1 to 4 with plate 4 on top, and the arrow showing that plates are added to and taken from the top. On the right a line of people 1 to 4 with person 1 at the front, where people join at the back and leave from the front.</desc>
+<text x="170" y="28" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">stack: last on, first off</text>
+<rect x="95" y="262" width="150" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="286.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">plate 1</text>
+<rect x="95" y="216" width="150" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">plate 2</text>
+<rect x="95" y="170" width="150" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="194.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">plate 3</text>
+<rect x="95" y="124" width="150" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="170" y="148.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">plate 4</text>
+<text x="170" y="322" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bottom</text>
+<line x1="120" y1="62" x2="120" y2="118" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="114,112 120,118 126,112" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="220" y1="118" x2="220" y2="62" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="214,68 220,62 226,68" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="120" y="52" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">push</text>
+<text x="220" y="52" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">pop</text>
+<text x="510" y="28" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">queue: first in, first out</text>
+<rect x="390" y="150" width="56" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="418" y="184.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="454" y="150" width="56" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="482" y="184.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="518" y="150" width="56" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="546" y="184.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="582" y="150" width="56" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="184.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="418" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">front</text>
+<text x="582" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">back</text>
+<line x1="418" y1="130" x2="418" y2="146" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="412,140 418,146 424,140" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="418" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">leaves</text>
+<line x1="582" y1="146" x2="582" y2="130" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="576,136 582,130 588,136" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">joins</text>
+<text x="510" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a stack has one open end, a queue has two</text>
+</svg>

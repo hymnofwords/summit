@@ -1,0 +1,14 @@
+result: PASS
+tests: 5800
+edgeCases: 14
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: 01.in=sha256:a6410cccc314851e0e17cee8159a797b5d64465b7c7f044038e81a321e7547f3 brute.cpp=sha256:fe9c10f2a5f29cdb53e4217b5ec69c8548701b90b2a03f58453f562d651a865a e1.cpp=sha256:28241e43b41b257cc3d5001d58d57605038ae6152ea4a061db208545738d84b0 e1_brute.cpp=sha256:2679dad1bd4198ebfe7866c4306dfb87571e9811386e8cefe496fc2adeca32b9 edge.txt=sha256:38ddd4872c40d600efb678254735452b9da11780d886de4533aecc4090888cd6 fast.cpp=sha256:f007febe1a001f34dcfdf1ac13043470af9a7f632268be3ee2abe448d1aab006 gen.cpp=sha256:9a30b07d71ae54d6819423d7adf1e8609d8371d0d83524095f1cf273e2efdf08 kuhn.cpp=sha256:b94b6cbf0afe23907cef23094c3b6ac56f3073b68c81062a5112c65e46e8544c main.cpp=sha256:b36a8ca36727675400bfb91bae55a888faaf59d194334ef1d29684ce065ee7cd matching.cpp=sha256:59aa730de55baf6060ca18a8f0a303d46b5c4f57e150180f35c1d47ebf7e203b matching_gen.cpp=sha256:f6aba29e6db0ac4fc4f1f31ab1686aaf09ffe7f21a95e0ee80f7258ae0d3b9b4 trace.cpp=sha256:30d13736a6a12057063b042323730a5baea4d7fb5dff3223a1c17d165bfe0fb5 weighted.cpp=sha256:a75d540f4eddcb7622d0b08661e0160c56cc306c019304f20af31cd0449fc792 weighted_brute.cpp=sha256:835ef89f48743dc7ffd944997ade0bb47239444d8dd8555d325394693b01856f weighted_gen.cpp=sha256:f33da7938a2aaffef4cd6fb02d0c4a29b48f688d31c082410e2e2415d10561e8
+testedAt: 2026-12-22T18:06:50Z
+# suite general: 2500 random + 7 edge, targets main.cpp, fast.cpp vs brute.cpp
+# suite spanning: 800 random + 7 edge, targets e1.cpp vs e1_brute.cpp
+# suite weighted: 1500 random + 0 edge, targets weighted.cpp vs weighted_brute.cpp
+# suite matching: 1000 random + 0 edge, targets matching.cpp vs kuhn.cpp
+# trace 01.trace.md regenerated from trace.cpp

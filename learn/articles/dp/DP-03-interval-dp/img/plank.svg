@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="The first cut leaves two independent planks">
+<title>The first cut leaves two independent planks</title>
+<desc>A plank of length 10 with marks at 2, 4 and 7. Level one: the whole plank is cut at 4, costing 10. Level two: the piece 0 to 4 is cut at 2, costing 4, and the piece 4 to 10 is cut at 7, costing 6. The total is 20.</desc>
+<rect x="60" y="50" width="520" height="34" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="72.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">plank 0 to 10</text>
+<text x="268" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">cut at 4 - cost 10</text>
+<line x1="268" y1="84" x2="268" y2="96" stroke="var(--dg-accent)" stroke-width="3"/>
+<rect x="60" y="122" width="208" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="164" y="144.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">piece 0 to 4</text>
+<rect x="268" y="122" width="312" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="424" y="144.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">piece 4 to 10</text>
+<text x="164" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">cut at 2 - cost 4</text>
+<text x="424" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">cut at 7 - cost 6</text>
+<rect x="60" y="196" width="104" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="112" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0-2</text>
+<rect x="164" y="196" width="104" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="216" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2-4</text>
+<rect x="268" y="196" width="156" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="346" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4-7</text>
+<rect x="424" y="196" width="156" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="502" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7-10</text>
+<text x="60" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="164" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="268" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="424" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="580" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="320" y="290" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">total = 10 + 4 + 6 = 20; the two halves never meet again</text>
+</svg>

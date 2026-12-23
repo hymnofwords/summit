@@ -1,0 +1,159 @@
+{
+  "id": "ADH-03",
+  "title": "Constructive problems: first steps",
+  "aliases": [
+    "constructive problems",
+    "construction problems",
+    "print any valid answer",
+    "construct an example",
+    "special checker",
+    "small cases",
+    "find the pattern",
+    "invariant",
+    "parity argument",
+    "double counting",
+    "colouring argument",
+    "permutation construction",
+    "magic square",
+    "derangement"
+  ],
+  "summaryLine": "Constructive problems, first steps: print any valid answer with a checker, the laziest candidate and a repair, small cases by hand with a brute-force explorer, generalising a table into a rule (wrap-around, doubling, zigzag, walking rule), proving impossibility by an invariant, counting two ways or a colouring, and permutation patterns (rotation, exactly k ascents, the smallest list within k swaps).",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "constructive algorithms"
+  ],
+  "ladderBlocks": [
+    30
+  ],
+  "modules": [
+    "B09"
+  ],
+  "sectionOrder": [
+    "ADH-03.01",
+    "ADH-03.02",
+    "ADH-03.03",
+    "ADH-03.04",
+    "ADH-03.05"
+  ],
+  "sources": [
+    {
+      "book": "ZTZ",
+      "section": "2.2 Strategies for getting started (39–52)",
+      "pages": [
+        39,
+        52
+      ],
+      "role": "required",
+      "note": "Wishful thinking, making a table, and experimenting to form a conjecture: the habits behind building small cases and generalising them"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.30 Constructive problem (318–320)",
+      "pages": [
+        318,
+        320
+      ],
+      "role": "also",
+      "note": "Constructive tasks with 'print any' answers, with the odd-size magic square built by a walking rule and a grid construction"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc124_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:agc015_a",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:agc022_a",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:agc026_a",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:agc007_a",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:agc035_a",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:agc032_a",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:agc032_b",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Constructive proof",
+      "url": "https://en.wikipedia.org/wiki/Constructive_proof",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Invariant (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Invariant_(mathematics)",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Mutilated chessboard problem",
+      "url": "https://en.wikipedia.org/wiki/Mutilated_chessboard_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Double counting (proof technique)",
+      "url": "https://en.wikipedia.org/wiki/Double_counting_(proof_technique)",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Magic square",
+      "url": "https://en.wikipedia.org/wiki/Magic_square",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Permutation",
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Derangement",
+      "url": "https://en.wikipedia.org/wiki/Derangement",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Parity (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Parity_(mathematics)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Lexicographic order",
+      "url": "https://en.wikipedia.org/wiki/Lexicographic_order",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-03",
+    "ADH-01",
+    "ADH-02",
+    "ADH-04",
+    "SRC-01",
+    "SRT-01",
+    "CMB-01",
+    "BITS-01",
+    "NT-01"
+  ]
+}

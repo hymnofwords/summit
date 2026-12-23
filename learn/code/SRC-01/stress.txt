@@ -1,0 +1,21 @@
+result: PASS
+tests: 4000
+edgeCases: 32
+seed: 20261225
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: checker.cpp=sha256:56590f16678e9a18589acdba604c676ee855e2cd6cfda1bd56e84038b02e0d33 clock.cpp=sha256:ddb97f9e295a5a77855acf7a17e375f36fac49cba714f7900caf9a944f3b9162 pairs.cpp=sha256:391b83edf5df405cfabfb00304115bfee6f791bfad864180a71ab15d14d12c45 params.cpp=sha256:34b3e8afb29ac735257fa55475aa6dab74c3ad136d1ffbda3b19fbd16ac92cea perms.cpp=sha256:c8ae08a340a99dc2f6c346515a2fc0d3ebf226fcf3640760ea0ee7bb3f1abe25 price.brute.cpp=sha256:46882c1565364a486ea7a0631af5cdf7d835c9f42847b1611b6898efc1e4dbe7 price.contest.cpp=sha256:f5db715b040cfe02d8a1d386755f1eb61d2b6512bd4392dee051f0e4019cceb0 price.edge.txt=sha256:2b02e278270fb2b2be0ecfa2097505ae789cdae71eec6b616e4ecb21a7d93ba8 price.gen.cpp=sha256:8702fa269a96aa30ed2cd83216338dbfd0489d458f519b51bd90d7feb21a8333 price.teach.cpp=sha256:7b29e77c617b2b01624522ce4c002789ec42040029f7498be74cc5e48e06f911 route.brute.cpp=sha256:cb85c6c0f68f5981a7581a2afd7a5ae62c1c50b5ca8ecdbd4b9ea67ce3223d0e route.contest.cpp=sha256:546cd601d1d22ab0cd748676c27a56c89fab3662b94a7d4c21cd072915fec4f6 route.edge.txt=sha256:56154acfda9ed856d1a4ee27d4bf6c454f5390bfb22bdc318d66c386b8040277 route.gen.cpp=sha256:82a0e8c7c94a49947fc882a77b8f83b0a91739fb7320988880165839a378621b route.teach.cpp=sha256:f19d40cf54a9ef577e5027a7a3382cb5ca448a2ccad73d9369fbf138ea0c1936 snippets.cpp=sha256:32a2effdb778b7ebf291002b2fe72cb7525fe159e7329a04a8a22edb12106c4a steps.cpp=sha256:f4dfd337486b7598ea0dbc177df1f9eb8256a92ba044c72579f3419d76f6447c subsets.cpp=sha256:9ca27918c303c8fab4e731706deaadf60e077850a92a50332558f70b8cc82b5f subsetsum.brute.cpp=sha256:d8e4bec5c29196fb8d140487cad31bef11e034c7b36be34b7434cd644047a50d subsetsum.contest.cpp=sha256:8cbde88d693c47ce35e5b8c66babff5264f9b331ac00c791815cb03fc0fa7893 subsetsum.edge.txt=sha256:96cc76d727af954c1c30818907b236a217dff86811eb9b5320cdbd69cc46c80f subsetsum.gen.cpp=sha256:0ee075fde6bf12bc77583f1a8bf5dcb172d73aabd09ed7a39c1955fbb49382a9 subsetsum.teach.cpp=sha256:e4b84a970ae26e55a3fb591961b70ae5a7a330c63ca9a3345b3dd72a93f9e9a0 triples.brute.cpp=sha256:e005366e7742a0615563ba6fc2a4adc0b31fed2e6b85d2d3bdb12f31c3175ade triples.contest.cpp=sha256:218783e39742915dfb66e5834efb7a6dfd5122b04e0de61ee45e96483d203d68 triples.edge.txt=sha256:3a167952f92809f8768eb2115292db2b9acd595b76a17efcdea821f8fd16de9b triples.gen.cpp=sha256:daa3de910380028d6200f13d6f301256d9e101b9eb8d80aa8765a600db8dc809 triples.teach.cpp=sha256:932300adda126589141a00394b767556e8ce7f316d68392db6a25030105a2e6a
+testedAt: 2026-12-20T22:46:52Z
+# suite triples: 1000 random + 8 edge, targets triples.teach.cpp, triples.contest.cpp vs triples.brute.cpp
+# suite subsetsum: 1000 random + 8 edge, targets subsetsum.teach.cpp, subsetsum.contest.cpp vs subsetsum.brute.cpp
+# suite route: 1000 random + 8 edge, targets route.teach.cpp, route.contest.cpp vs route.brute.cpp
+# suite price: 1000 random + 8 edge, targets price.teach.cpp, price.contest.cpp vs price.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace clock.trace.md regenerated from clock.cpp
+# trace steps.trace.md regenerated from steps.cpp
+# trace pairs.trace.md regenerated from pairs.cpp
+# trace subsets.trace.md regenerated from subsets.cpp
+# trace perms.trace.md regenerated from perms.cpp
+# trace params.trace.md regenerated from params.cpp
+# trace checker.trace.md regenerated from checker.cpp

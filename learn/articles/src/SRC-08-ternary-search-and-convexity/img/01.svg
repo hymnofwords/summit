@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="A valley: steps go from minus to plus">
+<title>A valley: steps go from minus to plus</title>
+<desc>Points at x = -1, 0, 1, 2, 3 with costs 4, 1, 0, 1, 4. The differences are -3, -1, +1, +3.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A valley: steps go from minus to plus</text>
+<line x1="110" y1="68" x2="215" y2="182" stroke="var(--dg-bad)" stroke-width="2.6"/>
+<line x1="215" y1="182" x2="320" y2="220" stroke="var(--dg-bad)" stroke-width="2.6"/>
+<line x1="320" y1="220" x2="425" y2="182" stroke="var(--dg-ok)" stroke-width="2.6"/>
+<line x1="425" y1="182" x2="530" y2="68" stroke="var(--dg-ok)" stroke-width="2.6"/>
+<text x="180.5" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">-3</text>
+<text x="285.5" y="193" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">-1</text>
+<text x="354.5" y="193" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">+1</text>
+<text x="459.5" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">+3</text>
+<circle cx="110" cy="68" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="110" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = -1</text>
+<text x="110" y="54" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<circle cx="215" cy="182" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="215" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 0</text>
+<text x="215" y="182" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)"></text>
+<circle cx="320" cy="220" r="6" fill="var(--dg-accent)" stroke="none"/>
+<text x="320" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 1</text>
+<text x="320" y="220" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)"></text>
+<circle cx="425" cy="182" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="425" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 2</text>
+<text x="425" y="182" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)"></text>
+<circle cx="530" cy="68" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="530" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 3</text>
+<text x="530" y="54" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="320" y="206" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">minimum</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">binary search for the first step that is not negative</text>
+</svg>

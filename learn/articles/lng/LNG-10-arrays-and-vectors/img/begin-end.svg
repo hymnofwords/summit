@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" role="img" aria-label="begin points at the first element, end points behind the last">
+<title>begin points at the first element, end points behind the last</title>
+<desc>Five boxes with 10, 20, 30, 40 and 50, and a dashed box after them. The iterator begin points at 10. The iterator begin plus 2 points at 30. The iterator end points at the dashed box, which holds nothing.</desc>
+<rect x="90" y="76" width="78" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="129" y="106.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="178" y="76" width="78" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="106.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<rect x="266" y="76" width="78" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="305" y="106.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<rect x="354" y="76" width="78" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="393" y="106.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">40</text>
+<rect x="442" y="76" width="78" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="481" y="106.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">50</text>
+<rect x="530" y="76" width="78" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="569" y="104.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">nothing</text>
+<text x="129" y="34" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">v.begin()</text>
+<line x1="129" y1="42" x2="129" y2="70" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="123,64 129,70 135,64" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="305" y="34" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">v.begin() + 2</text>
+<line x1="305" y1="42" x2="305" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="299,64 305,70 311,64" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="569" y="34" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">v.end()</text>
+<line x1="569" y1="42" x2="569" y2="70" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="563,64 569,70 575,64" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="154" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a range runs from the first to just before the second mark</text>
+<text x="350" y="182" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">so end() minus begin() is the number of elements, and *end() must never be read</text>
+</svg>

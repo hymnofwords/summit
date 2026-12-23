@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 385" role="img" aria-label="A dendrogram and a cut">
+<title>A dendrogram and a cut</title>
+<desc>A merge tree over towns one to six. Towns two and three merge at cost two, town one joins them at three, towns four and five merge at four, town six joins them at four, and the two groups merge at five. A dashed line at height four and a half cuts the tree into two clusters: one two three and four five six.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Kruskal merges as a tree: cut it at a height and the pieces left are the clusters</text>
+<rect x="45" y="309" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="329.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="135" y="309" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="329.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="225" y="309" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="329.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="365" y="309" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="380" y="329.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="455" y="309" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="329.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="585" y="309" width="30" height="30" rx="15" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="600" y="329.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<line x1="150" y1="309" x2="150" y2="248" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="240" y1="309" x2="240" y2="248" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="150" y1="248" x2="240" y2="248" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="60" y1="309" x2="60" y2="212" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="195" y1="248" x2="195" y2="212" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="60" y1="212" x2="195" y2="212" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="380" y1="309" x2="380" y2="176" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="470" y1="309" x2="470" y2="176" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="380" y1="176" x2="470" y2="176" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="425" y1="176" x2="425" y2="165.2" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="600" y1="309" x2="600" y2="165.2" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="425" y1="165.2" x2="600" y2="165.2" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="127.5" y1="212" x2="127.5" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="512.5" y1="165.2" x2="512.5" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="127.5" y1="140" x2="512.5" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<text x="211" y="264" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="143.5" y="228" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="441" y="192" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="528.5" y="181.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="336" y="156" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<line x1="30" y1="152.6" x2="690" y2="152.6" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="690" y="144.6" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-accent)">cut: k = 2 clusters</text>
+<text x="360" y="376" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the spacing is the cost of the next merge above the cut (here 5); the heights below are the gaps already paid</text>
+</svg>

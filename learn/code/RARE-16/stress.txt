@@ -1,0 +1,15 @@
+result: PASS
+tests: 4500
+edgeCases: 24
+seed: 20272216
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: fast.brute.cpp=sha256:60e35421455b5f17b62365fb879fcb35e82449acd70384cf5a41ef2ce8e89843 fast.contest.cpp=sha256:8cedfdc0cf1697862dd99527b957e25bf901dacf92c16317e202f52e44d1f945 fast.edge.txt=sha256:e8cfe8c1288c281f8e8d6951ee2d54caf03bf6f0f578dccc7e42b999ebb91a59 fast.gen.cpp=sha256:51783d04d4810b6483fa98d6df9c2288c92f011963a17dd6065051974fc82328 fast.teach.cpp=sha256:3530f8a4f25f1cfae5e8a43e0446ec1a4a2cc21f8518beefb1c02347aebf1d0c fast.trace.cpp=sha256:e0309c615bee8106135468b12858ae58e0eb869d777722e8829e161e92c6787a recover.brute.cpp=sha256:60e35421455b5f17b62365fb879fcb35e82449acd70384cf5a41ef2ce8e89843 recover.contest.cpp=sha256:44fef44b50ed9b1763b6ee1aae44b1a49ead0dea23b0d46b090ba1c2f091e3f2 recover.edge.txt=sha256:e8cfe8c1288c281f8e8d6951ee2d54caf03bf6f0f578dccc7e42b999ebb91a59 recover.gen.cpp=sha256:51783d04d4810b6483fa98d6df9c2288c92f011963a17dd6065051974fc82328 recover.teach.cpp=sha256:09315193fbf7213fd7f4d3fc80c8d8272a17202a641ae45c5b5fbacfbb43ba6a recover.trace.cpp=sha256:1cd92b1cc0f612c96c4141fb28295a48b23cf57d3d73a64a0db11e5e9c7db4ea value.brute.cpp=sha256:4f0b4f51603e597346aaef3fcb1b49347b8fc7b2e5ebcc8ca49bda695740a0ad value.contest.cpp=sha256:16b45c44c06483b1c7877f6f7656ae957ae05d3357f0b814144b9c17380767ba value.edge.txt=sha256:e8cfe8c1288c281f8e8d6951ee2d54caf03bf6f0f578dccc7e42b999ebb91a59 value.gen.cpp=sha256:51783d04d4810b6483fa98d6df9c2288c92f011963a17dd6065051974fc82328 value.teach.cpp=sha256:06d50f504c3452984b1f9f9c4d726f14514fa118ee844c991bc77874e9d7b787 value.trace.cpp=sha256:86da565076631539c1c2c3ccc9839101972e2b51c7d9fa897081f0c51f81b341
+testedAt: 2026-12-22T18:33:02Z
+# suite value: 1500 random + 8 edge, targets value.teach.cpp, value.contest.cpp vs value.brute.cpp
+# suite recover: 1500 random + 8 edge, targets recover.teach.cpp, recover.contest.cpp vs recover.brute.cpp
+# suite fast: 1500 random + 8 edge, targets fast.teach.cpp, fast.contest.cpp vs fast.brute.cpp
+# trace value.trace.md regenerated from value.trace.cpp
+# trace recover.trace.md regenerated from recover.trace.cpp
+# trace fast.trace.md regenerated from fast.trace.cpp

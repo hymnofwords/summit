@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Moving a parameter into the stored value">
+<title>Moving a parameter into the stored value</title>
+<desc>A three-dimensional yes-or-no table over job count, A time and B time becomes a row over A time storing the smallest B time.</desc>
+<rect x="20" y="45" width="260" height="90" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="88" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">can[i][A][B]</text>
+<text x="150" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">yes or no for every pair</text>
+<line x1="292" y1="90" x2="348" y2="90" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="342,84 348,90 342,96" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="45" width="260" height="90" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="88" font-size="18" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">least[A]</text>
+<text x="490" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">smallest B time that goes with A</text>
+<text x="150" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n × total × total cells</text>
+<text x="490" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">total + 1 cells</text>
+<text x="320" y="190" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">for the same A, a smaller B is never worse</text>
+</svg>

@@ -1,0 +1,72 @@
+{
+  "id": "DS-18",
+  "title": "Dynamic trees and connectivity",
+  "aliases": [],
+  "summaryLine": "splay trees, link-cut trees (access, link, cut, path aggregates), Euler tour trees (overview), offline dynamic connectivity revisited, dynamic MST (overview)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09",
+    "DS-14",
+    "DS-15"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    126
+  ],
+  "modules": [
+    "G10"
+  ],
+  "sectionOrder": [
+    "DS-18.01",
+    "DS-18.02",
+    "DS-18.03",
+    "DS-18.04",
+    "DS-18.05"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.6.4 Dynamic connectivity (302\u2013304)",
+      "pages": [
+        302,
+        304
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:dynamic_tree_vertex_add_path_sum",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:dynamic_tree_vertex_add_subtree_sum",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:dynamic_tree_vertex_set_path_composite",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:dynamic_graph_vertex_add_component_sum",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:incremental_minimum_spanning_forest",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc350_g",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

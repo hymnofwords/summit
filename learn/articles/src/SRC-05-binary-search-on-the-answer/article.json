@@ -1,0 +1,204 @@
+{
+  "id": "SRC-05",
+  "title": "Binary search on the answer",
+  "aliases": [
+    "binary search the answer",
+    "BSTA",
+    "parametric search",
+    "search on the answer",
+    "decision version",
+    "feasibility check",
+    "minimise the maximum",
+    "maximise the minimum",
+    "min-max binary search",
+    "bisection with a check",
+    "fixed rounds binary search",
+    "generalised binary search",
+    "binary search with prefix sums",
+    "monotone predicate",
+    "first true last true"
+  ],
+  "summaryLine": "a yes/no check that changes once, minimise the maximum or maximise the minimum, a greedy check that counts parts (split into k parts), real-valued answers with a fixed number of rounds, and cheap checks with prefix sums or a graph test, the k-th smallest pair, averages and medians of blocks",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": false,
+  "prereqs": [
+    "SRC-03"
+  ],
+  "cfTags": [
+    "binary search",
+    "greedy",
+    "prefix sums"
+  ],
+  "ladderBlocks": [
+    38
+  ],
+  "modules": [
+    "B08",
+    "C13"
+  ],
+  "sectionOrder": [
+    "SRC-05.01",
+    "SRC-05.02",
+    "SRC-05.03",
+    "SRC-05.04",
+    "SRC-05.05",
+    "SRC-05.06",
+    "SRC-05.07"
+  ],
+  "sources": [
+    {
+      "book": "CP4-1",
+      "section": "3.3.1 Interesting usages of binary search (My Ancestor, bisection method, binary search the answer)",
+      "pages": [
+        178,
+        181
+      ],
+      "role": "required",
+      "note": "Binary search on a sorted path, the bisection method and binary search the answer with a simulation check"
+    },
+    {
+      "book": "PAPS",
+      "section": "10.3 Binary search: optimisation problems and generalised binary search",
+      "pages": [
+        194,
+        199
+      ],
+      "role": "also",
+      "note": "Inverting a monotone optimisation problem and binary searching for every start of a window"
+    },
+    {
+      "book": "CP4-2",
+      "section": "8.7.1 Binary search the answer and other algorithms",
+      "pages": [
+        201,
+        202
+      ],
+      "role": "also",
+      "note": "Binary search the answer combined with greedy, connectivity, shortest paths, flow and geometry"
+    },
+    {
+      "book": "CPH",
+      "section": "3.3 Binary search: finding the smallest solution",
+      "pages": [
+        42,
+        43
+      ],
+      "role": "also",
+      "note": "The jump-halving loop for the smallest x with ok(x)"
+    },
+    {
+      "book": "GCP",
+      "section": "4.3 Binary search: finding optimal solutions",
+      "pages": [
+        69,
+        70
+      ],
+      "role": "also",
+      "note": "valid(x) with a monotone verdict and the running time O(n log z)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc205_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc174_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc216_e",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc144_e",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc023_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc236_e",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc330_f",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc366_e",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::lower_bound",
+      "url": "https://en.cppreference.com/cpp/algorithm/lower_bound",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::partition_point",
+      "url": "https://en.cppreference.com/cpp/algorithm/partition_point",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::binary_search",
+      "url": "https://en.cppreference.com/cpp/algorithm/binary_search",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::partial_sum",
+      "url": "https://en.cppreference.com/cpp/algorithm/partial_sum",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Binary search",
+      "url": "https://en.wikipedia.org/wiki/Binary_search",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Bisection method",
+      "url": "https://en.wikipedia.org/wiki/Bisection_method",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Parametric search",
+      "url": "https://en.wikipedia.org/wiki/Parametric_search",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Monotonic function",
+      "url": "https://en.wikipedia.org/wiki/Monotonic_function",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Decision problem",
+      "url": "https://en.wikipedia.org/wiki/Decision_problem",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Summed-area table",
+      "url": "https://en.wikipedia.org/wiki/Summed-area_table",
+      "kind": "article"
+    },
+    {
+      "title": "Wikipedia — Floating-point arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Floating-point_arithmetic",
+      "kind": "article"
+    }
+  ],
+  "related": [
+    "SRC-03",
+    "GRD-02",
+    "GRD-03",
+    "DS-02",
+    "DS-05",
+    "SRC-02",
+    "GR-05",
+    "SRC-08"
+  ]
+}

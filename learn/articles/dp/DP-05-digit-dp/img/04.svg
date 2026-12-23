@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Only the remainder is kept">
+<title>Only the remainder is kept</title>
+<desc>With D equal to 3, a prefix is stored in one of three boxes by its digit sum remainder. Adding digit 4 moves box 0 to 1, box 1 to 2 and box 2 to 0.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">D = 3, next digit 4: every prefix in a box moves together</text>
+<rect x="60" y="45" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="155" y="65" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">remainder 0</text>
+<text x="155" y="84" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 0, 3, 6, …</text>
+<rect x="390" y="45" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="65" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">remainder 0</text>
+<text x="485" y="84" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 0, 3, 6, …</text>
+<rect x="60" y="110" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="155" y="130" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">remainder 1</text>
+<text x="155" y="149" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 1, 4, 7, …</text>
+<rect x="390" y="110" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="130" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">remainder 1</text>
+<text x="485" y="149" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 1, 4, 7, …</text>
+<rect x="60" y="175" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="155" y="195" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">remainder 2</text>
+<text x="155" y="214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 2, 5, 8, …</text>
+<rect x="390" y="175" width="190" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="195" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">remainder 2</text>
+<text x="485" y="214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum 2, 5, 8, …</text>
+<line x1="250" y1="67" x2="390" y2="132" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="272" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0 to 1</text>
+<line x1="250" y1="132" x2="390" y2="197" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="272" y="133" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1 to 2</text>
+<line x1="250" y1="197" x2="390" y2="67" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="272" y="177" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2 to 0</text>
+<text x="320" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">The box number fixes every future move, so the exact sum is forgotten.</text>
+</svg>

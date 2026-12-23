@@ -1,0 +1,143 @@
+{
+ "seed": 20271919,
+ "suites": [
+  {
+   "name": "mcmf",
+   "targets": [
+    "mcmf.teach.cpp",
+    "mcmf.contest.cpp"
+   ],
+   "brute": "mcmf.brute.cpp",
+   "gen": "mcmf.gen.cpp",
+   "edge": "mcmf.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "slope",
+   "targets": [
+    "slope.teach.cpp",
+    "slope.contest.cpp"
+   ],
+   "brute": "slope.brute.cpp",
+   "gen": "slope.gen.cpp",
+   "edge": "slope.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "assign",
+   "targets": [
+    "assign.teach.cpp",
+    "assign.contest.cpp"
+   ],
+   "brute": "assign.brute.cpp",
+   "gen": "assign.gen.cpp",
+   "edge": "assign.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bounds",
+   "targets": [
+    "bounds.teach.cpp",
+    "bounds.contest.cpp"
+   ],
+   "brute": "bounds.brute.cpp",
+   "gen": "bounds.gen.cpp",
+   "edge": "bounds.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "closure",
+   "targets": [
+    "closure.teach.cpp",
+    "closure.contest.cpp"
+   ],
+   "brute": "closure.brute.cpp",
+   "gen": "closure.gen.cpp",
+   "edge": "closure.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "mis",
+   "targets": [
+    "mis.teach.cpp",
+    "mis.contest.cpp"
+   ],
+   "brute": "mis.brute.cpp",
+   "gen": "mis.gen.cpp",
+   "edge": "mis.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pathcover",
+   "targets": [
+    "pathcover.teach.cpp",
+    "pathcover.contest.cpp"
+   ],
+   "brute": "pathcover.brute.cpp",
+   "gen": "pathcover.gen.cpp",
+   "edge": "pathcover.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pushrelabel",
+   "targets": [
+    "pushrelabel.teach.cpp",
+    "pushrelabel.contest.cpp"
+   ],
+   "brute": "pushrelabel.brute.cpp",
+   "gen": "pushrelabel.gen.cpp",
+   "edge": "pushrelabel.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "mcmf.trace.cpp",
+   "out": "mcmf.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "assign.trace.cpp",
+   "out": "assign.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bounds.trace.cpp",
+   "out": "bounds.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "closure.trace.cpp",
+   "out": "closure.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mis.trace.cpp",
+   "out": "mis.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pathcover.trace.cpp",
+   "out": "pathcover.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pushrelabel.trace.cpp",
+   "out": "pushrelabel.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "slope.trace.cpp",
+   "out": "slope.trace.md",
+   "build": "release"
+  }
+ ]
+}

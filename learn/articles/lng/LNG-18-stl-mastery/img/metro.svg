@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="Compression squeezes the real distances into 0, 1, 2, 3">
+<title>Compression squeezes the real distances into 0, 1, 2, 3</title>
+<desc>A number line with the values 7, 30, 500 and 90000 spread by their real distances above, and the same four stations equally spaced below with ranks 0, 1, 2 and 3. Lines join each value to its rank.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">real values on top, ranks below: the order survives, the gaps do not</text>
+<rect x="10" y="56" width="72" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="46" y="79.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<line x1="46" y1="92" x2="46" y2="112" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<rect x="94" y="56" width="72" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="79.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<line x1="130" y1="92" x2="130" y2="112" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<rect x="214" y="56" width="72" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="79.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">500</text>
+<line x1="250" y1="92" x2="250" y2="112" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<rect x="574" y="56" width="72" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="79.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">90000</text>
+<line x1="610" y1="92" x2="610" y2="112" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="20" y1="112" x2="660" y2="112" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="46" y1="112" x2="100" y2="176" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="64" y="176" width="72" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="202.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<line x1="130" y1="112" x2="250" y2="176" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="214" y="176" width="72" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="202.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<line x1="250" y1="112" x2="400" y2="176" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="364" y="176" width="72" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="202.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<line x1="610" y1="112" x2="550" y2="176" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="514" y="176" width="72" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="202.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="340" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the rank of v = lower_bound(distinct, v) - begin</text>
+<text x="340" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">arrays and counters now need 4 cells, not 90001</text>
+</svg>

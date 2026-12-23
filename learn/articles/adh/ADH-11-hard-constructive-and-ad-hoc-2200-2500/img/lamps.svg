@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="A search tree and one spare switch">
+<title>A search tree and one spare switch</title>
+<desc>Five lamps; lamps 3 and 4 are lit. Four switches form a tree; switch 5-1 or one other is spare.</desc>
+<line x1="320" y1="40" x2="200" y2="110" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="320" y1="40" x2="440" y2="110" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="440" y1="110" x2="440" y2="190" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="200" y1="110" x2="200" y2="190" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="200" y1="110" x2="440" y2="190" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="303" y="23" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="45.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="183" y="93" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="115.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="423" y="93" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="115.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="423" y="173" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="183" y="173" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="320" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">spare: left alone</text>
+<text x="320" y="230" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">highlighted lamps are lit; decide each switch from the bottom up</text>
+<text x="320" y="255" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">solid lines: tree switches (forced)   dashed: spare</text>
+</svg>

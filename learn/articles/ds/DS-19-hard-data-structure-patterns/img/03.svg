@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="A block keeps two readings">
+<title>A block keeps two readings</title>
+<desc>A block stores the combined booth in both directions, so reversing swaps two fields.</desc>
+<rect x="60" y="30" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A3</text>
+<rect x="160" y="30" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
+<rect x="260" y="30" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="295" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A1</text>
+<text x="20" y="55" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5</text>
+<line x1="30" y1="50" x2="57" y2="50" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="51,44 57,50 51,56" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="132" y1="50" x2="157" y2="50" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="151,44 157,50 151,56" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="232" y1="50" x2="257" y2="50" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="251,44 257,50 251,56" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="332" y1="50" x2="362" y2="50" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="356,44 362,50 356,56" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="385" y="55" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">17</text>
+<rect x="60" y="100" width="270" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="195" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">forward: 5 -&gt; 17</text>
+<rect x="60" y="150" width="270" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">backward: 5 -&gt; 15</text>
+<line x1="345" y1="145" x2="395" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="389,139 395,145 389,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="135" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">reverse = swap</text>
+<text x="520" y="158" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the two boxes</text>
+</svg>

@@ -1,0 +1,107 @@
+{
+  "id": "DS-16",
+  "title": "Sqrt tricks and bitsets",
+  "aliases": [],
+  "summaryLine": "Mo's algorithm with updates, Mo's on trees (Euler tour order), bitset speed-ups (reachability, subset sums), bitsets for grid patterns, splitting graph nodes into heavy and light by degree, Mo without removals",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "data structures",
+    "bitmasks"
+  ],
+  "ladderBlocks": [
+    114
+  ],
+  "modules": [
+    "E14",
+    "D13"
+  ],
+  "sectionOrder": [
+    "DS-16.01",
+    "DS-16.02",
+    "DS-16.03",
+    "DS-16.04",
+    "DS-16.05",
+    "DS-16.06"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.1.2 Subalgorithms (272–275) and 8.1 Bit-parallel algorithms (128–132)",
+      "pages": [
+        272,
+        275
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        128,
+        132
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ARN",
+      "section": "\"Words as bitsets\", \"Bit-array\" (35–37, 176–177)",
+      "pages": [
+        35,
+        37
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        176,
+        177
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc335_f",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc242_g",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:86/D",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc258_g",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:static_range_mode_query",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:852/I",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc219_g",
+      "order": 7
+    }
+  ],
+  "external": [],
+  "related": []
+}

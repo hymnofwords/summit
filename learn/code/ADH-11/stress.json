@@ -1,0 +1,81 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "lamps",
+   "targets": [
+    "lamps.main.cpp"
+   ],
+   "brute": "lamps.brute.cpp",
+   "gen": "lamps.gen.cpp",
+   "edge": "lamps.edge.txt",
+   "tests": 1200
+  },
+  {
+   "name": "orient",
+   "targets": [
+    "orient.main.cpp"
+   ],
+   "brute": "orient.brute.cpp",
+   "gen": "orient.gen.cpp",
+   "edge": "orient.edge.txt",
+   "tests": 1200
+  },
+  {
+   "name": "rounds",
+   "targets": [
+    "rounds.main.cpp"
+   ],
+   "brute": "rounds.brute.cpp",
+   "gen": "rounds.gen.cpp",
+   "edge": "rounds.edge.txt",
+   "tests": 1200
+  },
+  {
+   "name": "path",
+   "targets": [
+    "path.main.cpp"
+   ],
+   "brute": "path.brute.cpp",
+   "gen": "path.gen.cpp",
+   "edge": "path.edge.txt",
+   "tests": 1200
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "tree.main.cpp"
+   ],
+   "brute": "tree.brute.cpp",
+   "gen": "tree.gen.cpp",
+   "edge": "tree.edge.txt",
+   "tests": 1200
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  }
+ ],
+ "compileOnly": [],
+ "buildOnly": [
+  "snips.cpp"
+ ]
+}

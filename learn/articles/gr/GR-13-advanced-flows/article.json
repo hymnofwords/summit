@@ -1,0 +1,209 @@
+{
+  "id": "GR-13",
+  "title": "Advanced flows",
+  "aliases": [
+    "min cost max flow",
+    "successive shortest paths",
+    "SPFA",
+    "Bellman-Ford on residual",
+    "negative reverse edges",
+    "assignment problem",
+    "Hungarian algorithm",
+    "minimum cost perfect matching",
+    "potentials",
+    "n cubed",
+    "lower bounds flow",
+    "circulation with demands",
+    "feasible circulation",
+    "demand and supply",
+    "supersource",
+    "project selection",
+    "maximum closure",
+    "min cut modelling",
+    "profits and dependencies",
+    "infinite capacity edge",
+    "maximum independent set bipartite",
+    "minimum vertex cover",
+    "Konig theorem",
+    "alternating paths",
+    "conflict pairs",
+    "minimum path cover DAG",
+    "split vertices",
+    "bipartite matching paths",
+    "Dilworth",
+    "chain decomposition",
+    "push-relabel",
+    "preflow",
+    "height function",
+    "excess",
+    "gap heuristic",
+    "AtCoder mincostflow",
+    "slope function",
+    "Dijkstra with potentials",
+    "reduced cost",
+    "convex cost curve"
+  ],
+  "summaryLine": "min-cost max-flow (SPFA, then Dijkstra with potentials), the assignment problem (Hungarian vs min-cost flow), flows with lower bounds and circulations with demands, min-cut modelling (project selection, closure…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "graphs",
+    "flows",
+    "graph matchings"
+  ],
+  "ladderBlocks": [
+    124
+  ],
+  "modules": [
+    "G05",
+    "F13"
+  ],
+  "sectionOrder": [
+    "GR-13.01",
+    "GR-13.02",
+    "GR-13.03",
+    "GR-13.04",
+    "GR-13.05",
+    "GR-13.06",
+    "GR-13.07",
+    "GR-13.08"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "12.5 Minimum cost flows (232–237)",
+      "pages": [
+        232,
+        237
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "KT",
+      "section": "7.7, 7.13 (404–409, 430–440)",
+      "pages": [
+        404,
+        409
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "KT continuation",
+      "pages": [
+        430,
+        440
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "25.3 Hungarian algorithm (936–963)",
+      "pages": [
+        936,
+        963
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.24–9.27 (302–312)",
+      "pages": [
+        302,
+        312
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "383–392, 404–409, 430–440",
+      "pages": [
+        383,
+        392
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "384–385",
+      "pages": [
+        384,
+        385
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:808/F",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:237/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:311/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:863/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1009/G",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1061/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1187/G",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1437/C",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Min-cost flow",
+      "url": "https://cp-algorithms.com/graph/min_cost_flow.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Hungarian algorithm",
+      "url": "https://cp-algorithms.com/graph/hungarian-algorithm.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Flow with demands",
+      "url": "https://cp-algorithms.com/graph/flow_with_demands.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Push-relabel",
+      "url": "https://cp-algorithms.com/graph/push-relabel.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-10",
+    "GR-12"
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Alternating weights cancel every move">
+<title>Alternating weights cancel every move</title>
+<desc>Five cells carry weights plus one, minus one, alternating. A move adds d to cells two and three, changing the weighted sum by minus d plus d, which is zero.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">one move adds the same d to two neighbours</text>
+<rect x="110" y="45" width="70" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="145" y="73.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="145" y="120" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">+1</text>
+<rect x="200" y="45" width="70" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="235" y="73.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="235" y="120" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-1</text>
+<rect x="290" y="45" width="70" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="73.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="325" y="120" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">+1</text>
+<rect x="380" y="45" width="70" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="415" y="73.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="415" y="120" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-1</text>
+<rect x="470" y="45" width="70" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="505" y="73.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="505" y="120" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">+1</text>
+<text x="60" y="75" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">value</text>
+<text x="60" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">weight</text>
+<line x1="235" y1="140" x2="325" y2="140" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="320" y="170" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">change in weighted sum: (-1)(d) + (+1)(d) = 0</text>
+</svg>

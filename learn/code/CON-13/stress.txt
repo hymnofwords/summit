@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20272171
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: mix.brute.cpp=sha256:1a3ecd004ec0fe951c6174bb28927850c886e64609eac088122565cf736c1826 mix.contest.cpp=sha256:1e9c474585f96d93fc6d89f9b8f207673f2f87cb5a6b818437889adc5a1cb16a mix.edge.txt=sha256:459160ef78d366b48c407b9a2e54632e94f9522a4ef96cad15cc6fd0c3a852ec mix.gen.cpp=sha256:2c78abe46753df04fd430c94207870d3b26f9dfa2c0c753b80786d57d8f8e340 mix.teach.cpp=sha256:59291c2d87e14310198f42c4f931a356947a0049bbd2f430d6f5d7c73722e355 mix.trace.cpp=sha256:9a95b50a2d950bd91441b0b656e7e2d33bd62f160afc8f7b15113197c16c4aa3 order.brute.cpp=sha256:13b67a41de5e3cb3bc99ef999c42689a22013ab18e8a9619e8c3c173ba7f382f order.contest.cpp=sha256:e8ffeef0c85ed78837b48af7ae2aefd2c6497d69ba5163c24b92e3e40438aa25 order.edge.txt=sha256:a7d3713aa5e4013419991df9856b215440460661fb42f1f8b225e3a05d26cede order.gen.cpp=sha256:28b207125526d1a6f0e33fb4b01b40ac2227b1a93de4e10e839641d4f01ba512 order.teach.cpp=sha256:b63325f95a331fe626b64166f0b1261eb224cdd8ac8f7ef9b618d8436a944c0f order.trace.cpp=sha256:fb8f48523c235b65c27947d6f14b0acfb9e2909f52a5c575f88c10519e82946e ratio.brute.cpp=sha256:a3ecc55942186cd9a0e8d31bfc1c054bd4cefd9e6c0feebef416667e054d0114 ratio.contest.cpp=sha256:ece80e0877bf1d7ed597aec037a599fe9236394d3b1d1ed3346169c2c89ccd4c ratio.edge.txt=sha256:44da372cf32bb35c534b7544a1ad24cb7a2e1dc2599e6084ff4731bf6d209511 ratio.gen.cpp=sha256:7046b4dd5230936cef495e49c7134bc8ae302317f970b1d25220e0139f080021 ratio.teach.cpp=sha256:f03014f298996ac400c37c7e0af57db810e1eefddc417b199fcd00382cc4290c ratio.trace.cpp=sha256:c9864a16d2f339b86c8f5ac589fce934a8aecf14b56558b0804d512dfd2e2b11
+testedAt: 2026-12-22T17:27:55Z
+# suite order: 1000 random + 5 edge, targets order.teach.cpp, order.contest.cpp vs order.brute.cpp
+# suite ratio: 1000 random + 5 edge, targets ratio.teach.cpp, ratio.contest.cpp vs ratio.brute.cpp
+# suite mix: 1000 random + 5 edge, targets mix.teach.cpp, mix.contest.cpp vs mix.brute.cpp
+# trace order.trace.md regenerated from order.trace.cpp
+# trace ratio.trace.md regenerated from ratio.trace.cpp
+# trace mix.trace.md regenerated from mix.trace.cpp

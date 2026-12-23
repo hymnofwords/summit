@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Merging two sparse trees">
+<title>Merging two sparse trees</title>
+<desc>Where only one tree has a branch it is reused whole; where both have it the merge goes down.</desc>
+<text x="100" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">tree A</text>
+<rect x="60" y="34" width="80" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="62.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root</text>
+<rect x="30" y="110" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="61" y="138.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">col 1</text>
+<line x1="85" y1="80" x2="61" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="108" y="110" width="62" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="139" y="138.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">col 6</text>
+<line x1="115" y1="80" x2="139" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">tree B</text>
+<rect x="280" y="34" width="80" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="62.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root</text>
+<rect x="328" y="110" width="62" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="359" y="138.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">col 6,7</text>
+<line x1="335" y1="80" x2="359" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="540" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">merged</text>
+<rect x="500" y="34" width="80" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="62.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root</text>
+<rect x="470" y="110" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="501" y="138.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">col 1</text>
+<line x1="525" y1="80" x2="501" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="548" y="110" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="579" y="138.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">col 6,7</text>
+<line x1="555" y1="80" x2="579" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="205" y="130" font-size="30" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">+</text>
+<line x1="410" y1="130" x2="460" y2="130" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="454,124 460,130 454,136" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="196" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">highlighted: present in both, so the merge must visit it</text>
+<text x="320" y="220" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">every such visit throws one node of B away</text>
+</svg>

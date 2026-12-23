@@ -1,0 +1,192 @@
+{
+ "seed": 20272121,
+ "suites": [
+  {
+   "name": "calipers",
+   "targets": [
+    "calipers.teach.cpp",
+    "calipers.contest.cpp"
+   ],
+   "brute": "calipers.brute.cpp",
+   "gen": "calipers.gen.cpp",
+   "edge": "calipers.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "rectangle",
+   "targets": [
+    "rectangle.teach.cpp",
+    "rectangle.contest.cpp"
+   ],
+   "brute": "rectangle.brute.cpp",
+   "gen": "rectangle.gen.cpp",
+   "edge": "rectangle.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-5"
+  },
+  {
+   "name": "halfplane",
+   "targets": [
+    "halfplane.teach.cpp",
+    "halfplane.contest.cpp"
+   ],
+   "brute": "halfplane.brute.cpp",
+   "gen": "halfplane.gen.cpp",
+   "edge": "halfplane.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-5"
+  },
+  {
+   "name": "rectunion",
+   "targets": [
+    "rectunion.teach.cpp",
+    "rectunion.contest.cpp"
+   ],
+   "brute": "rectunion.brute.cpp",
+   "gen": "rectunion.gen.cpp",
+   "edge": "rectunion.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "below",
+   "targets": [
+    "below.teach.cpp",
+    "below.contest.cpp"
+   ],
+   "brute": "below.brute.cpp",
+   "gen": "below.gen.cpp",
+   "edge": "below.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cover",
+   "targets": [
+    "cover.teach.cpp",
+    "cover.contest.cpp"
+   ],
+   "brute": "cover.brute.cpp",
+   "gen": "cover.gen.cpp",
+   "edge": "cover.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "inscribed",
+   "targets": [
+    "inscribed.teach.cpp",
+    "inscribed.contest.cpp"
+   ],
+   "brute": "inscribed.brute.cpp",
+   "gen": "inscribed.gen.cpp",
+   "edge": "inscribed.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-4"
+  },
+  {
+   "name": "tangent",
+   "targets": [
+    "tangent.teach.cpp",
+    "tangent.contest.cpp"
+   ],
+   "brute": "tangent.brute.cpp",
+   "gen": "tangent.gen.cpp",
+   "edge": "tangent.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "delaunay",
+   "targets": [
+    "delaunay.teach.cpp",
+    "delaunay.contest.cpp"
+   ],
+   "brute": "delaunay.brute.cpp",
+   "gen": "delaunay.gen.cpp",
+   "edge": "delaunay.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "hull3d",
+   "targets": [
+    "hull3d.teach.cpp",
+    "hull3d.contest.cpp"
+   ],
+   "brute": "hull3d.brute.cpp",
+   "gen": "hull3d.gen.cpp",
+   "edge": "hull3d.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "kdtree",
+   "targets": [
+    "kdtree.teach.cpp",
+    "kdtree.contest.cpp"
+   ],
+   "brute": "kdtree.brute.cpp",
+   "gen": "kdtree.gen.cpp",
+   "edge": "kdtree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "sphere",
+   "targets": [
+    "sphere.teach.cpp",
+    "sphere.contest.cpp"
+   ],
+   "brute": "sphere.brute.cpp",
+   "gen": "sphere.gen.cpp",
+   "edge": "sphere.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-2"
+  },
+  {
+   "name": "discs",
+   "targets": [
+    "discs.main.cpp"
+   ],
+   "brute": "discs.brute.cpp",
+   "gen": "discs.gen.cpp",
+   "edge": "discs.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  }
+ ],
+ "traces": [
+  {
+   "src": "calipers.trace.cpp",
+   "out": "calipers.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "halfplane.trace.cpp",
+   "out": "halfplane.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "below.trace.cpp",
+   "out": "below.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "inscribed.trace.cpp",
+   "out": "inscribed.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "delaunay.trace.cpp",
+   "out": "delaunay.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "hull3d.trace.cpp",
+   "out": "hull3d.trace.md",
+   "build": "release"
+  }
+ ]
+}

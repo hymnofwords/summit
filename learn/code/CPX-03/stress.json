@@ -1,0 +1,143 @@
+{
+ "seed": 20270311,
+ "suites": [
+  {
+   "name": "sat",
+   "targets": [
+    "sat.teach.cpp",
+    "sat.contest.cpp"
+   ],
+   "brute": "sat.brute.cpp",
+   "gen": "sat.gen.cpp",
+   "edge": "sat.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "clique",
+   "targets": [
+    "clique.teach.cpp",
+    "clique.contest.cpp"
+   ],
+   "brute": "clique.brute.cpp",
+   "gen": "clique.gen.cpp",
+   "edge": "clique.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tsp",
+   "targets": [
+    "tsp.teach.cpp",
+    "tsp.contest.cpp"
+   ],
+   "brute": "tsp.brute.cpp",
+   "gen": "tsp.gen.cpp",
+   "edge": "tsp.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "mitm",
+   "targets": [
+    "mitm.teach.cpp",
+    "mitm.contest.cpp"
+   ],
+   "brute": "mitm.brute.cpp",
+   "gen": "mitm.gen.cpp",
+   "edge": "mitm.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bnb",
+   "targets": [
+    "bnb.teach.cpp",
+    "bnb.contest.cpp"
+   ],
+   "brute": "bnb.brute.cpp",
+   "gen": "bnb.gen.cpp",
+   "edge": "bnb.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pseudo",
+   "targets": [
+    "pseudo.teach.cpp",
+    "pseudo.contest.cpp"
+   ],
+   "brute": "pseudo.brute.cpp",
+   "gen": "pseudo.gen.cpp",
+   "edge": "pseudo.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "tree.teach.cpp",
+    "tree.contest.cpp"
+   ],
+   "brute": "tree.brute.cpp",
+   "gen": "tree.gen.cpp",
+   "edge": "tree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bipartite",
+   "targets": [
+    "bipartite.teach.cpp",
+    "bipartite.contest.cpp"
+   ],
+   "brute": "bipartite.brute.cpp",
+   "gen": "bipartite.gen.cpp",
+   "edge": "bipartite.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "sat.trace.cpp",
+   "out": "sat.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "clique.trace.cpp",
+   "out": "clique.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tsp.trace.cpp",
+   "out": "tsp.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mitm.trace.cpp",
+   "out": "mitm.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bnb.trace.cpp",
+   "out": "bnb.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pseudo.trace.cpp",
+   "out": "pseudo.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tree.trace.cpp",
+   "out": "tree.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bipartite.trace.cpp",
+   "out": "bipartite.trace.md",
+   "build": "release"
+  }
+ ]
+}

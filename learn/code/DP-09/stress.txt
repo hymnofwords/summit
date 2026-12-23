@@ -1,0 +1,19 @@
+result: PASS
+tests: 5000
+edgeCases: 25
+seed: 20271212
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: knuth.brute.cpp=sha256:be54e51da8835a5901d3fe2fc6a24ee7adfb145524544a9714356f7351ef50c5 knuth.contest.cpp=sha256:c62d632c54689bd1d2d232cb1ca3bcc8f593245791b899f98ab51860dae020e4 knuth.edge.txt=sha256:7b15ee846c5ec3116a931d80fd76107fa58c4819d979ac3c913944da30dd5915 knuth.gen.cpp=sha256:af90797550b19def75793801f885fedb97ac693f600923c401706641cb8e7d9e knuth.teach.cpp=sha256:3cc0e3768fc738cfd98c5787e0b52b3dd615fe81b45bc700a455774f39911a91 knuth.trace.cpp=sha256:4005806e23dc40784a78d69efbca653e2c537f4f9cf9e3d020f01a841fa2f8b1 monge.brute.cpp=sha256:9afc27d53872b8750fb1d565d636fadc836e1604de59d546e3ce7143d1610209 monge.contest.cpp=sha256:0166b9e3192516277b0c227bb3af7821ec15deac09f0b512a0611043df46e827 monge.edge.txt=sha256:e8d8a8b2dbd07d22eaf302b5593e856185ea85b3d19ea6ed6fd3c2106f152835 monge.gen.cpp=sha256:9d1fb2ad0739920ebc3966e85e29e4d0a3c7bafb4635692e39d9062e88aa6ee5 monge.teach.cpp=sha256:189525706d858a029ed229b1733ce9fa5c73d217d1dff0374726431a3df28727 monge.trace.cpp=sha256:eb87edfefe878d9b236999fd9c557ba1c2f620571fccbc6a5a883091c9ab4f37 pairs.brute.cpp=sha256:791f9d523e79e4b2ebbad3ef911955558a253617690c8b05cb30bbead936d63e pairs.contest.cpp=sha256:94888056531cb8cc17d94d2edf44d0408dac3d4a7fc76436a611aab2dd304ca2 pairs.edge.txt=sha256:37ff96ee935cbc7d9decbb622aafce144fc4bc38d0baf70812a197cabaa65558 pairs.gen.cpp=sha256:e203fd9e6b0e512550e8c07fbd838f48de2d10e7c0e961f110dfd53752ac3950 pairs.teach.cpp=sha256:78d0c98371afb9dbdac3aa94d85a5fce4bcbd4f3d1cbf486a4f724a57f9536da pairs.trace.cpp=sha256:3bda9c31dbcd5d4beeebfc866ff5ab1fc8a133dc0b2ea2ab1f1ea945a26da934 quadrangle.brute.cpp=sha256:c41ec896975162b452e63ef47cc0519c6cc2b4b01d6bf4cde552d7f3f73a7dc6 quadrangle.contest.cpp=sha256:8b247a4ef95e3efd4961ff54f31c23bd6bd4379bdff71fe700fd73b2a3989c1e quadrangle.edge.txt=sha256:95bf69df24f3656948394046434eb1c5b2f61f7a5b17bf3c72fe040acb4bcca5 quadrangle.gen.cpp=sha256:fb6f3eb2ff49e6c185aabf045e3c79f95df2b0b78df7f5795a74297e9175bdb1 quadrangle.teach.cpp=sha256:aaaf73b6001d76288c9c5453fba861f3feed026b257917bbd989cf57fd5395df quadrangle.trace.cpp=sha256:8ce337f9ad74cff1f365526cd8f77999bdc12e404bac6291110654d4f9893078 split.brute.cpp=sha256:07e774feb1a712949792e58bba08509ccb5a8303e0b9ca6b6c0c9af8c391a0ce split.contest.cpp=sha256:138ba33ee8aa477d506ecc7a66b857a35e050f7d09e491cafb4107ce3b15f192 split.edge.txt=sha256:5f1de572db4f65f3d87a8ec194e52e1d705ca3b1db4f3dd1a2b14ab4b790cd30 split.gen.cpp=sha256:4ab15401588accf065ca7838adadbdd67ccd762d03e85af8e1e9e227354555ca split.teach.cpp=sha256:a2514fe0e5e1eb650873544f84300a6e683455c0b301ffca4cfe0a7d0d778106 split.trace.cpp=sha256:bf01ea01acf4ef7c1d7704cb9a733836e7d1e1f3a5a0c052229625fea1cb8e5a
+testedAt: 2026-12-22T14:03:49Z
+# suite split: 1000 random + 5 edge, targets split.teach.cpp, split.contest.cpp vs split.brute.cpp
+# suite pairs: 1000 random + 5 edge, targets pairs.teach.cpp, pairs.contest.cpp vs pairs.brute.cpp
+# suite knuth: 1000 random + 5 edge, targets knuth.teach.cpp, knuth.contest.cpp vs knuth.brute.cpp
+# suite quadrangle: 1000 random + 5 edge, targets quadrangle.teach.cpp, quadrangle.contest.cpp vs quadrangle.brute.cpp
+# suite monge: 1000 random + 5 edge, targets monge.teach.cpp, monge.contest.cpp vs monge.brute.cpp
+# trace split.trace.md regenerated from split.trace.cpp
+# trace pairs.trace.md regenerated from pairs.trace.cpp
+# trace knuth.trace.md regenerated from knuth.trace.cpp
+# trace quadrangle.trace.md regenerated from quadrangle.trace.cpp
+# trace monge.trace.md regenerated from monge.trace.cpp

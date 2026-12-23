@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Three games with numbers 2, 1, 1">
+<title>Three games with numbers 2, 1, 1</title>
+<desc>Before the XOR of 2, 1, 1 is 2. Component A moves from 2 to 0. Afterwards 0, 1, 1 have XOR 0.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Three games with numbers 2, 1, 1</text>
+<text x="150" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">game A</text>
+<rect x="120" y="66" width="60" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="93.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="120" y="156" width="60" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="183.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<line x1="150" y1="112" x2="150" y2="150" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="145.7,142.1 150.0,150.0 154.3,142.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="260" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">game B</text>
+<rect x="230" y="66" width="60" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="93.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="230" y="156" width="60" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="183.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<line x1="260" y1="112" x2="260" y2="150" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="370" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">game C</text>
+<rect x="340" y="66" width="60" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="93.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="340" y="156" width="60" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="183.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<line x1="370" y1="112" x2="370" y2="150" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="470" y="93" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">XOR = 2: win</text>
+<text x="470" y="183" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">XOR = 0: opponent loses</text>
+<text x="164" y="136" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">move</text>
+<text x="320" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 XOR 2 = 0 is smaller than 2, so a move from 2 to 0 must exist in game A</text>
+</svg>

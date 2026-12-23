@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 328" role="img" aria-label="From vertex labels to array indices">
+<title>From vertex labels to array indices</title>
+<desc>Labels 1 through 4 map to indices 1 through 4 if slot 0 is unused, or to 0 through 3 if we subtract one from each label.</desc>
+<text x="360" y="34" font-size="25" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Where does vertex 4 go?</text>
+<text x="22" y="89" font-size="21" font-weight="600" text-anchor="start" fill="var(--dg-text)">Input label</text>
+<rect x="304" y="59" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="347" y="90.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="406" y="59" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="449" y="90.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="508" y="59" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="551" y="90.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="610" y="59" width="86" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="653" y="90.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="22" y="166" font-size="21" font-weight="600" text-anchor="start" fill="var(--dg-text)">5 slots</text>
+<rect x="304" y="136" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="347" y="167.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="406" y="136" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="449" y="167.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="508" y="136" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="551" y="167.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="610" y="136" width="86" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="653" y="167.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="22" y="243" font-size="21" font-weight="600" text-anchor="start" fill="var(--dg-text)">4 slots</text>
+<rect x="304" y="213" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="347" y="244.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="406" y="213" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="449" y="244.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="508" y="213" width="86" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="551" y="244.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="610" y="213" width="86" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="653" y="244.28" font-size="23" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="193" y="136" width="96" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="241" y="165.84" font-size="19" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">unused</text>
+<text x="360" y="307" font-size="21" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">Convert labels only. Keep weights unchanged.</text>
+</svg>

@@ -1,0 +1,84 @@
+{
+  "seed": 20261227,
+  "suites": [
+    {
+      "name": "jobs",
+      "targets": [
+        "jobs.teach.cpp",
+        "jobs.contest.cpp"
+      ],
+      "brute": "jobs.brute.cpp",
+      "gen": "jobs.gen.cpp",
+      "edge": "jobs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "fuel",
+      "targets": [
+        "fuel.teach.cpp",
+        "fuel.contest.cpp"
+      ],
+      "brute": "fuel.brute.cpp",
+      "gen": "fuel.gen.cpp",
+      "edge": "fuel.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "pairs",
+      "targets": [
+        "pairs.teach.cpp",
+        "pairs.contest.cpp"
+      ],
+      "brute": "pairs.brute.cpp",
+      "gen": "pairs.gen.cpp",
+      "edge": "pairs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ranges",
+      "targets": [
+        "ranges.teach.cpp",
+        "ranges.contest.cpp"
+      ],
+      "brute": "ranges.brute.cpp",
+      "gen": "ranges.gen.cpp",
+      "edge": "ranges.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "traces": [
+    {
+      "src": "sortfirst.cpp",
+      "out": "sortfirst.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "greedy.cpp",
+      "out": "greedy.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "matching.cpp",
+      "out": "matching.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "keys.cpp",
+      "out": "keys.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "swap.cpp",
+      "out": "swap.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "counter.cpp",
+      "out": "counter.trace.md",
+      "build": "release"
+    }
+  ]
+}

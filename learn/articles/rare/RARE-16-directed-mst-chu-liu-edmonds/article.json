@@ -1,0 +1,66 @@
+{
+  "id": "RARE-16",
+  "title": "Directed MST (Chu–Liu/Edmonds)",
+  "aliases": [
+    "minimum arborescence",
+    "directed MST",
+    "Chu-Liu Edmonds",
+    "cycle contraction",
+    "reduced cost",
+    "unknown root",
+    "mergeable heap",
+    "rollback union-find"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "graphs"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-16.01"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "203–213",
+      "pages": [
+        203,
+        213
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:directedmst",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:240/E",
+      "order": 2
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Kruskal (undirected contrast)",
+      "url": "https://cp-algorithms.com/graph/mst_kruskal.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-05",
+    "GRD-03"
+  ]
+}

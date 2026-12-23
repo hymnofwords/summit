@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="A cable that closes a loop">
+<title>A cable that closes a loop</title>
+<desc>A small tree on rooms one to five, with room two joined to rooms one, three and four, and room four joined to room five. A dashed new cable joins room five to room three. The route five, four, two, three, found through the parent pointers, together with the new cable makes a loop of four rooms.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the new cable 5-3 meets rooms that are already connected: the route between them plus the cable is the loop</text>
+<rect x="120" y="70" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="240" y="170" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="260" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<rect x="380" y="70" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<rect x="360" y="250" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="275.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<rect x="520" y="170" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="540" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<rect x="590" y="60" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<rect x="660" y="130" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="680" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<line x1="156.901" y1="104.084" x2="243.099" y2="175.916" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="277.902" y1="177.213" x2="382.098" y2="102.787" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="278.305" y1="202.203" x2="361.695" y2="257.797" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="399.677" y1="260.161" x2="520.323" y2="199.839" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="625.556" y1="95.5563" x2="664.444" y2="134.444" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="522.098" y1="177.213" x2="417.902" y2="102.787" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="510" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">new cable</text>
+<text x="150" y="315" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">route found by the search from 5: 5, 4, 2, 3.  Loop: 5 - 4 - 2 - 3 - back to 5 by the new cable</text>
+</svg>

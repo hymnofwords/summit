@@ -1,0 +1,43 @@
+{
+  "id": "LNG-10",
+  "title": "Arrays and vectors",
+  "aliases": ["array", "arrays", "vector", "std::vector", "dynamic array", "frequency array", "count array", "2D vector", "vector of vectors", "push_back", "out of range", "index out of bounds", "iterators"],
+  "summaryLine": "Store many values under one name, reach any of them in one step, and let the row grow when you need more room.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": ["CON-01"],
+  "cfTags": ["implementation"],
+  "ladderBlocks": [9, 11],
+  "modules": ["A03"],
+  "sources": [
+    { "book": "PAPS", "section": "2.11 Arrays", "pages": [59, 59], "role": "required", "note": "Declaring arrays, 0-indexing, zero-initialised globals" },
+    { "book": "PAPS", "section": "3.1 vector and 3.1.1 Iterators", "pages": [63, 67], "role": "required", "note": "push_back, size, iterators, insert and erase" },
+    { "book": "CPH", "section": "Dynamic arrays", "pages": [45, 46], "role": "also", "note": "The compact contest view of vector, with back and pop_back" },
+    { "book": "GCP", "section": "5.1 Dynamic Arrays", "pages": [71, 74], "role": "also", "note": "Iterators and ranges, lower_bound, sort-unique-erase" },
+    { "book": "CP4-1", "section": "2.2.1 Array", "pages": [85, 86], "role": "also", "note": "Static versus resizeable arrays in contests; reserve, at, comparison" },
+    { "book": "MC", "section": "6.1 Arrays", "pages": [89, 95], "role": "also", "note": "What an array really is: no values, no assignment, decay, sizeof" },
+    { "book": "TOUR", "chapter": "ch12.xhtml", "section": "12.2 vector", "role": "also", "note": "How vector is built, capacity and reserve, range checking" }
+  ],
+  "exercises": [],
+  "practice": [
+    { "id": "Codeforces:1130/A", "order": 1 },
+    { "id": "Codeforces:1487/A", "order": 2 },
+    { "id": "Codeforces:1669/B", "order": 3 },
+    { "id": "Codeforces:937/A", "order": 4 },
+    { "id": "Codeforces:1220/A", "order": 5 },
+    { "id": "Codeforces:397/A", "order": 6 },
+    { "id": "Codeforces:1430/B", "order": 7 },
+    { "id": "Codeforces:807/A", "order": 8 },
+    { "id": "Codeforces:1675/B", "order": 9 },
+    { "id": "Codeforces:1197/B", "order": 10 }
+  ],
+  "external": [
+    { "title": "cppreference: std::vector", "url": "https://en.cppreference.com/w/cpp/container/vector" },
+    { "title": "learncpp: Introduction to std::vector and list constructors", "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-stdvector-and-list-constructors/" },
+    { "title": "USACO Guide: Introduction to Data Structures", "url": "https://usaco.guide/bronze/intro-ds" }
+  ],
+  "related": [],
+  "sectionOrder": null
+}

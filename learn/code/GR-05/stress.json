@@ -1,0 +1,314 @@
+{
+ "seed": 20270405,
+ "suites": [
+  {
+   "name": "stations",
+   "targets": [
+    "stations.teach.cpp",
+    "stations.contest.cpp"
+   ],
+   "brute": "stations.brute.cpp",
+   "gen": "stations.gen.cpp",
+   "edge": "stations.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "islands",
+   "targets": [
+    "islands.teach.cpp",
+    "islands.contest.cpp"
+   ],
+   "brute": "islands.brute.cpp",
+   "gen": "islands.gen.cpp",
+   "edge": "islands.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pylons",
+   "targets": [
+    "pylons.teach.cpp",
+    "pylons.contest.cpp"
+   ],
+   "brute": "pylons.brute.cpp",
+   "gen": "pylons.gen.cpp",
+   "edge": "pylons.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "order",
+   "targets": [
+    "order.teach.cpp",
+    "order.contest.cpp"
+   ],
+   "brute": "order.brute.cpp",
+   "gen": "order.gen.cpp",
+   "edge": "order.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rounds",
+   "targets": [
+    "rounds.teach.cpp",
+    "rounds.contest.cpp"
+   ],
+   "brute": "rounds.brute.cpp",
+   "gen": "rounds.gen.cpp",
+   "edge": "rounds.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "hubs",
+   "targets": [
+    "hubs.teach.cpp",
+    "hubs.contest.cpp"
+   ],
+   "brute": "hubs.brute.cpp",
+   "gen": "hubs.gen.cpp",
+   "edge": "hubs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "unique",
+   "targets": [
+    "unique.teach.cpp",
+    "unique.contest.cpp"
+   ],
+   "brute": "unique.brute.cpp",
+   "gen": "unique.gen.cpp",
+   "edge": "unique.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "dismantle",
+   "targets": [
+    "dismantle.teach.cpp",
+    "dismantle.contest.cpp"
+   ],
+   "brute": "dismantle.brute.cpp",
+   "gen": "dismantle.gen.cpp",
+   "edge": "dismantle.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "howmany",
+   "targets": [
+    "howmany.teach.cpp",
+    "howmany.contest.cpp"
+   ],
+   "brute": "howmany.brute.cpp",
+   "gen": "howmany.gen.cpp",
+   "edge": "howmany.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "unify",
+   "targets": [
+    "unify.teach.cpp",
+    "unify.contest.cpp"
+   ],
+   "brute": "unify.brute.cpp",
+   "gen": "unify.gen.cpp",
+   "edge": "unify.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "forest",
+   "targets": [
+    "forest.teach.cpp",
+    "forest.contest.cpp"
+   ],
+   "brute": "forest.brute.cpp",
+   "gen": "forest.gen.cpp",
+   "edge": "forest.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "spread",
+   "targets": [
+    "spread.teach.cpp",
+    "spread.contest.cpp"
+   ],
+   "brute": "spread.brute.cpp",
+   "gen": "spread.gen.cpp",
+   "edge": "spread.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "convoy",
+   "targets": [
+    "convoy.teach.cpp",
+    "convoy.contest.cpp"
+   ],
+   "brute": "convoy.brute.cpp",
+   "gen": "convoy.gen.cpp",
+   "edge": "convoy.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "allpairs",
+   "targets": [
+    "allpairs.teach.cpp",
+    "allpairs.contest.cpp"
+   ],
+   "brute": "allpairs.brute.cpp",
+   "gen": "allpairs.gen.cpp",
+   "edge": "allpairs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "runnerup",
+   "targets": [
+    "runnerup.teach.cpp",
+    "runnerup.contest.cpp"
+   ],
+   "brute": "runnerup.brute.cpp",
+   "gen": "runnerup.gen.cpp",
+   "edge": "runnerup.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "strictly",
+   "targets": [
+    "strictly.teach.cpp",
+    "strictly.contest.cpp"
+   ],
+   "brute": "strictly.brute.cpp",
+   "gen": "strictly.gen.cpp",
+   "edge": "strictly.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "spacing",
+   "targets": [
+    "spacing.teach.cpp",
+    "spacing.contest.cpp"
+   ],
+   "brute": "spacing.brute.cpp",
+   "gen": "spacing.gen.cpp",
+   "edge": "spacing.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "thresholds",
+   "targets": [
+    "thresholds.teach.cpp",
+    "thresholds.contest.cpp"
+   ],
+   "brute": "thresholds.brute.cpp",
+   "gen": "thresholds.gen.cpp",
+   "edge": "thresholds.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "reach",
+   "targets": [
+    "reach.teach.cpp",
+    "reach.contest.cpp"
+   ],
+   "brute": "reach.brute.cpp",
+   "gen": "reach.gen.cpp",
+   "edge": "reach.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lcaminimax",
+   "targets": [
+    "lcaminimax.teach.cpp",
+    "lcaminimax.contest.cpp"
+   ],
+   "brute": "lcaminimax.brute.cpp",
+   "gen": "lcaminimax.gen.cpp",
+   "edge": "lcaminimax.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "implicit",
+   "targets": [
+    "implicit.main.cpp"
+   ],
+   "brute": "implicit.brute.cpp",
+   "gen": "implicit.gen.cpp",
+   "edge": "implicit.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "kruskal.trace.cpp",
+   "out": "kruskal.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "prim.trace.cpp",
+   "out": "prim.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "boruvka.trace.cpp",
+   "out": "boruvka.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cut.trace.cpp",
+   "out": "cut.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "classes.trace.cpp",
+   "out": "classes.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "maxtree.trace.cpp",
+   "out": "maxtree.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "minimax.trace.cpp",
+   "out": "minimax.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "second.trace.cpp",
+   "out": "second.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cluster.trace.cpp",
+   "out": "cluster.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "krt.trace.cpp",
+   "out": "krt.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "sort.run.cpp",
+   "out": "sort.run.md",
+   "build": "release"
+  },
+  {
+   "src": "prim.run.cpp",
+   "out": "prim.run.md",
+   "build": "release"
+  },
+  {
+   "src": "rounds.run.cpp",
+   "out": "rounds.run.md",
+   "build": "release"
+  },
+  {
+   "src": "ties.run.cpp",
+   "out": "ties.run.md",
+   "build": "release"
+  }
+ ]
+}

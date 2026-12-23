@@ -1,0 +1,293 @@
+{
+  "id": "SRT-01",
+  "title": "How sorting works",
+  "aliases": [
+    "sorting algorithms",
+    "bubble sort",
+    "insertion sort",
+    "merge sort",
+    "quick sort",
+    "quicksort",
+    "quickselect",
+    "counting sort",
+    "radix sort",
+    "inversions",
+    "count inversions",
+    "comparison lower bound",
+    "n log n",
+    "stable sort",
+    "partition",
+    "Dutch national flag",
+    "three-way partition",
+    "nth_element",
+    "k-th smallest",
+    "which sort to use"
+  ],
+  "summaryLine": "How sorting works: bubble sort and inversions (every neighbour swap removes one), insertion sort (n plus inversions, good for nearly sorted data), merge sort (n log n on every input, stable, counts inversions during the merge), quick sort with a random pivot and quickselect for the k-th value, counting and radix sort for small whole numbers, the n log n lower bound for comparison sorts, choosing between sort, stable_sort, nth_element and counting, and partitioning with the Dutch national flag and three-way quick sort.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "sortings",
+    "divide and conquer"
+  ],
+  "ladderBlocks": [
+    22,
+    36
+  ],
+  "modules": [
+    "B01"
+  ],
+  "sectionOrder": [
+    "SRT-01.01",
+    "SRT-01.02",
+    "SRT-01.03",
+    "SRT-01.04",
+    "SRT-01.05",
+    "SRT-01.06",
+    "SRT-01.07",
+    "SRT-01.08"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.3 Sorting theory (35–38) and ch.6 \"Coin problem\", \"Scheduling\" (67–69)",
+      "pages": [
+        35,
+        38
+      ],
+      "role": "required",
+      "note": "Sorting theory: bubble sort, inversions, merge sort, the comparison lower bound, counting sort"
+    },
+    {
+      "book": "CPH",
+      "section": "CPH continuation",
+      "pages": [
+        67,
+        69
+      ],
+      "role": "required",
+      "note": "Greedy algorithms: coin problem and scheduling (used in GRD-01)"
+    },
+    {
+      "book": "GCP",
+      "section": "4.1–4.2 (58–67)",
+      "pages": [
+        58,
+        67
+      ],
+      "role": "also",
+      "note": "Sorting algorithms, sorting in C++, and using sorting as a tool"
+    },
+    {
+      "book": "PAPS",
+      "section": "ch. Greedy Algorithms (153–157)",
+      "pages": [
+        153,
+        157
+      ],
+      "role": "also",
+      "note": "Greedy algorithms: optimal substructure and locally optimal choices"
+    },
+    {
+      "book": "CLRS",
+      "section": "2.1 Insertion sort (44–52)",
+      "pages": [
+        44,
+        52
+      ],
+      "role": "also",
+      "note": "Insertion sort and its analysis"
+    },
+    {
+      "book": "GCP",
+      "section": "58–62",
+      "pages": [
+        58,
+        62
+      ],
+      "role": "also",
+      "note": "Bubble, merge and counting sort; the lower bound"
+    },
+    {
+      "book": "CLRS",
+      "section": "44–64, 229–310",
+      "pages": [
+        44,
+        64
+      ],
+      "role": "also",
+      "note": "Insertion sort and merge sort"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        229,
+        310
+      ],
+      "role": "also",
+      "note": "Quick sort, sorting in linear time, order statistics"
+    },
+    {
+      "book": "ADM",
+      "section": "125–156",
+      "pages": [
+        125,
+        156
+      ],
+      "role": "also",
+      "note": "Sorting and its applications, heapsort, mergesort, quicksort, lower bounds"
+    },
+    {
+      "book": "ERK",
+      "section": "44–49",
+      "pages": [
+        44,
+        49
+      ],
+      "role": "also",
+      "note": "Recursion: merge sort and quick sort as examples"
+    },
+    {
+      "book": "KT",
+      "section": "236",
+      "pages": [
+        236,
+        236
+      ],
+      "role": "also",
+      "note": "Divide and conquer: counting inversions"
+    },
+    {
+      "book": "PEARLS",
+      "section": "128",
+      "pages": [
+        128,
+        128
+      ],
+      "role": "also",
+      "note": "Sorting in practice"
+    },
+    {
+      "book": "EPI",
+      "section": "13",
+      "pages": [
+        13,
+        13
+      ],
+      "role": "also",
+      "note": "Sorting and partitioning interview problems"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc082_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc067_b",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc132_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc142_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc073_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc155_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc137_c",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:arc082_a",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::stable_sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/stable_sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::nth_element",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/nth_element",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::partial_sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/partial_sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::partition",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/partition",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::merge",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/merge",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::is_sorted",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/is_sorted",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Sorting algorithm",
+      "url": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Merge sort",
+      "url": "https://en.wikipedia.org/wiki/Merge_sort",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Quicksort",
+      "url": "https://en.wikipedia.org/wiki/Quicksort",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Counting sort",
+      "url": "https://en.wikipedia.org/wiki/Counting_sort",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Dutch national flag problem",
+      "url": "https://en.wikipedia.org/wiki/Dutch_national_flag_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Inversion (discrete mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Inversion_(discrete_mathematics)",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "LNG-15",
+    "LNG-17",
+    "CPX-01",
+    "SRC-03",
+    "GRD-01",
+    "SRC-01",
+    "CON-03"
+  ]
+}

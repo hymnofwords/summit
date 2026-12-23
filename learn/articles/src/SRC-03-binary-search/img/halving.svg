@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" role="img" aria-label="Searching 23: each look removes half of what is left">
+<title>Searching 23: each look removes half of what is left</title>
+<desc>Ten sorted values in three rows. In round one the middle is 16 at index 4, so indices 0 to 4 go. In round two the middle is 56 at index 7, so indices 7 to 9 go. In round three the middle is 23 at index 5, which is the value wanted.</desc>
+<text x="350" y="22" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">looking for 23; the marked box is the middle, dashed boxes are out of the race</text>
+<text x="52" y="72" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 1</text>
+<rect x="100" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="120" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="146" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="166" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="192" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="212" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="238" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="258" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<rect x="284" y="44" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="304" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">16</text>
+<rect x="330" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">23</text>
+<rect x="376" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="396" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">38</text>
+<rect x="422" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="442" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">56</text>
+<rect x="468" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="488" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">72</text>
+<rect x="514" y="44" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="534" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">91</text>
+<text x="304" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">16 is too small</text>
+<text x="632" y="70" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10 left</text>
+<text x="52" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 2</text>
+<rect x="100" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="120" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="146" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="166" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="192" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="212" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<rect x="238" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="258" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<rect x="284" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="304" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">16</text>
+<rect x="330" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">23</text>
+<rect x="376" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="396" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">38</text>
+<rect x="422" y="122" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="442" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">56</text>
+<rect x="468" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="488" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">72</text>
+<rect x="514" y="122" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="534" y="147.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">91</text>
+<text x="442" y="180" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">56 is too big</text>
+<text x="632" y="148" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5 left</text>
+<text x="52" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 3</text>
+<rect x="100" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="120" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="146" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="166" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="192" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="212" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<rect x="238" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="258" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<rect x="284" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="304" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">16</text>
+<rect x="330" y="200" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="350" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">23</text>
+<rect x="376" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="396" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">38</text>
+<rect x="422" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="442" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">56</text>
+<rect x="468" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="488" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">72</text>
+<rect x="514" y="200" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="534" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">91</text>
+<text x="350" y="258" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">found</text>
+<text x="632" y="226" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 left</text>
+<text x="350" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sizes 10, 5, 2: a million values would need at most 20 rounds</text>
+</svg>

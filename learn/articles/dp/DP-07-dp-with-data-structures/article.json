@@ -1,0 +1,90 @@
+{
+  "id": "DP-07",
+  "title": "DP with data structures",
+  "aliases": [
+    "DP optimisation with data structures",
+    "LIS with Fenwick tree",
+    "memo with unordered_map"
+  ],
+  "summaryLine": "Speed up or shrink a DP: running minima, value trees, sorted events, range-add trees, offsets, dropped parameters and hash-map memos.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "dp"
+  ],
+  "ladderBlocks": [
+    81
+  ],
+  "modules": [
+    "E04"
+  ],
+  "sectionOrder": [
+    "DP-07.01",
+    "DP-07.02",
+    "DP-07.03",
+    "DP-07.04",
+    "DP-07.05",
+    "DP-07.06",
+    "DP-07.07"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "8.3.2–8.3.9 DP techniques (148–155)",
+      "pages": [
+        148,
+        155
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "ch.9 (93–104)",
+      "pages": [
+        93,
+        104
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc339_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abl_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc354_f",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:474/E",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc165_f",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1437/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1762/F",
+      "order": 7
+    }
+  ],
+  "external": [],
+  "related": []
+}

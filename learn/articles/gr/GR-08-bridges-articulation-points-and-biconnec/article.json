@@ -1,0 +1,220 @@
+{
+  "id": "GR-08",
+  "title": "Bridges, articulation points and biconnectivity",
+  "aliases": [
+    "DFS tree",
+    "back edge",
+    "tree edge",
+    "ancestor and descendant",
+    "cycle in undirected graph",
+    "why there are no cross edges",
+    "low-link",
+    "low values",
+    "how high can a subtree reach",
+    "tin and low",
+    "Tarjan low array",
+    "one back edge",
+    "bridge",
+    "critical connection",
+    "edge whose removal disconnects",
+    "single point of failure link",
+    "cut edge",
+    "which cable must not break",
+    "articulation point",
+    "cut vertex",
+    "router whose failure splits the network",
+    "critical node",
+    "root with two children",
+    "vertex removal disconnects",
+    "2-edge-connected components",
+    "bridge tree",
+    "compress cycles",
+    "add edges to remove all bridges",
+    "zones that survive any one cable cut",
+    "condense the graph",
+    "biconnected components",
+    "blocks of a graph",
+    "vertex-disjoint paths",
+    "do two edges lie on a common simple cycle",
+    "stack of edges",
+    "survive any one node failure",
+    "make all roads one-way",
+    "strongly connected orientation",
+    "Robbins theorem",
+    "direct every edge",
+    "one-way streets everywhere reachable",
+    "orient undirected graph",
+    "Eulerian subgraph",
+    "every vertex even degree",
+    "cycle space",
+    "count edge subsets",
+    "2^(m-n+c)",
+    "choose edges to fix parity",
+    "T-join on a tree",
+    "block-cut tree",
+    "which vertices lie on every path",
+    "round-square tree",
+    "tree of blocks and cut vertices",
+    "queries about mandatory vertices",
+    "compress biconnected components"
+  ],
+  "summaryLine": "DFS tree, low-link values, bridges, cut vertices, 2-edge-connected and biconnected components, strong orientation, even subgraphs, block-cut tree",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "graphs",
+    "dfs and similar"
+  ],
+  "ladderBlocks": [
+    83
+  ],
+  "modules": [
+    "F02"
+  ],
+  "sectionOrder": [
+    "GR-08.01",
+    "GR-08.02",
+    "GR-08.03",
+    "GR-08.04",
+    "GR-08.05",
+    "GR-08.06",
+    "GR-08.07",
+    "GR-08.08",
+    "GR-08.09"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "12.4 Depth-first search trees: biconnectivity (229–231)",
+      "pages": [
+        229,
+        231
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.2.9 (235–237)",
+      "pages": [
+        235,
+        237
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Classifying Vertices and Edges\" (246–248)",
+      "pages": [
+        246,
+        248
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "7.9 (238–243)",
+      "pages": [
+        238,
+        243
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ADM continuation",
+      "pages": [
+        577,
+        577
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "533",
+      "pages": [
+        533,
+        533
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:118/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1000/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:231/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:732/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:652/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:962/F",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:555/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:487/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Finding bridges",
+      "url": "https://cp-algorithms.com/graph/bridge-searching.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Finding articulation points",
+      "url": "https://cp-algorithms.com/graph/cutpoints.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Strong orientation",
+      "url": "https://cp-algorithms.com/graph/strong-orientation.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Bridges online",
+      "url": "https://cp-algorithms.com/graph/bridge-searching-online.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Biconnected components",
+      "url": "https://usaco.guide/adv/BCC-2CC",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GR-03",
+    "GR-09",
+    "TR-03",
+    "TR-07"
+  ]
+}

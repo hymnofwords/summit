@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-label="Depth on the left, subtree size beside each node">
+<title>Depth on the left, subtree size beside each node</title>
+<desc>A tree of eight nodes. Node one is the root at depth zero with subtree size eight. Its children two, three and four are at depth one with sizes three, one and three. Two has children five and six, size one each. Four has child seven with size two, which has child eight with size one.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">depth = steps down from the root, size = how many nodes hang from it (itself included)</text>
+<line x1="330" y1="80" x2="190" y2="170" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="330" y1="80" x2="330" y2="170" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="330" y1="80" x2="500" y2="170" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="190" y1="170" x2="120" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="190" y1="170" x2="260" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="500" y1="170" x2="500" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="500" y1="260" x2="500" y2="340" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<rect x="310" y="60" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="330" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="360" y="68" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=8</text>
+<rect x="170" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="220" y="158" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=3</text>
+<rect x="310" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="360" y="158" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=1</text>
+<rect x="480" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="500" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="530" y="158" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=3</text>
+<rect x="100" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="120" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="150" y="248" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=1</text>
+<rect x="240" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="290" y="248" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=1</text>
+<rect x="480" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="500" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="530" y="248" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=2</text>
+<rect x="480" y="320" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="500" y="345.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="530" y="328" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">s=1</text>
+<text x="40" y="85" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">depth 0</text>
+<text x="40" y="175" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">depth 1</text>
+<text x="40" y="265" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">depth 2</text>
+<text x="40" y="345" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">depth 3</text>
+<text x="40" y="300" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">sum of sizes = 20</text>
+<text x="40" y="322" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">sum of (depth + 1) = 20</text>
+</svg>

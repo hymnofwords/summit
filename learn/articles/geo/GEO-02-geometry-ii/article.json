@@ -1,0 +1,236 @@
+{
+  "id": "GEO-02",
+  "title": "Geometry II",
+  "aliases": [
+    "convex hull",
+    "monotone chain",
+    "Graham scan",
+    "outer boundary of points",
+    "rubber band around nails",
+    "collinear points on the hull",
+    "closest pair of points",
+    "minimum distance between points",
+    "sweep with a set",
+    "divide and conquer strip",
+    "randomised grid",
+    "sweep line intersections",
+    "count crossing segments",
+    "horizontal and vertical segments",
+    "Fenwick over y",
+    "does any pair of segments intersect",
+    "Shamos-Hoey",
+    "area of union of rectangles",
+    "segment tree with cover count",
+    "covered length",
+    "sweep over x",
+    "overlapping rectangles counted once",
+    "rotating calipers",
+    "diameter of a point set",
+    "farthest pair",
+    "minimum width",
+    "antipodal pairs",
+    "two pointers on a hull",
+    "precision in geometry",
+    "epsilon",
+    "integer only geometry",
+    "sort by polar angle",
+    "compare fractions exactly",
+    "avoid floating point",
+    "quadratic formula stability",
+    "catastrophic cancellation",
+    "circle circle intersection",
+    "circle line intersection",
+    "discriminant",
+    "numerically stable roots"
+  ],
+  "summaryLine": "convex hull (monotone chain, Graham), closest pair (sweep, divide and conquer, randomised), intersections by sweeping segments, area of a union of rectangles with a segment tree, rotating calipers (diameter, wi…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "geometry"
+  ],
+  "ladderBlocks": [
+    116
+  ],
+  "modules": [
+    "E11"
+  ],
+  "sectionOrder": [
+    "GEO-02.01",
+    "GEO-02.02",
+    "GEO-02.03",
+    "GEO-02.04",
+    "GEO-02.05",
+    "GEO-02.06",
+    "GEO-02.07"
+  ],
+  "sources": [
+    {
+      "book": "LEC",
+      "section": "ch. Precision issues and epsilons (7–27)",
+      "pages": [
+        7,
+        27
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "ch.30 (285–290)",
+      "pages": [
+        285,
+        290
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "13.2 (247–251)",
+      "pages": [
+        247,
+        251
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "7.3.7 (126–131)",
+      "pages": [
+        126,
+        131
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "251–256, 767–775",
+      "pages": [
+        251,
+        256
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        283,
+        283
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "KT continuation",
+      "pages": [
+        767,
+        775
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "634–637, 656–659",
+      "pages": [
+        634,
+        637
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ADM continuation",
+      "pages": [
+        656,
+        659
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:166/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:598/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1142/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:70/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:50/C",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:682/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:598/F",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:610/D",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Convex hull",
+      "url": "https://cp-algorithms.com/geometry/convex-hull.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Nearest pair of points",
+      "url": "https://cp-algorithms.com/geometry/nearest_points.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Segment intersection sweep",
+      "url": "https://cp-algorithms.com/geometry/intersecting_segments.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Circle-circle intersection",
+      "url": "https://cp-algorithms.com/geometry/circle-circle-intersection.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Sweep line",
+      "url": "https://usaco.guide/plat/sweep-line",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Rotating calipers",
+      "url": "https://en.wikipedia.org/wiki/Rotating_calipers",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GEO-01",
+    "DS-09",
+    "DS-14"
+  ]
+}

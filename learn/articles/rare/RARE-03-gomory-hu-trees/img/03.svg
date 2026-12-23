@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="The third flow: vertex 3 takes the place of vertex 2">
+<title>The third flow: vertex 3 takes the place of vertex 2</title>
+<desc>Before: 2 hangs under 1. The cut between 3 and 2 puts 1 on the side of 3, so 3 takes over the edge to 1 and 2 hangs under 3.</desc>
+<text x="150" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">after two flows</text>
+<line x1="100" y1="70" x2="100" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="118" y="105" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<line x1="100" y1="130" x2="100" y2="190" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="118" y="165" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3</text>
+<rect x="84" y="54" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="84" y="114" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="84" y="174" width="32" height="32" rx="16" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="202" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3 and 5 wait with 2</text>
+<text x="202" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4 waits with 1</text>
+<text x="490" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">after the flow 3 → 2</text>
+<line x1="440" y1="70" x2="440" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="458" y="105" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3</text>
+<line x1="440" y1="130" x2="440" y2="190" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="458" y="165" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4</text>
+<rect x="424" y="54" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="424" y="114" width="32" height="32" rx="16" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="424" y="174" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="520" y="70" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(1 under 0)</text>
+<text x="520" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5 waits with 2</text>
+<line x1="270" y1="130" x2="370" y2="130" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="364,124 370,130 364,136" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="235" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Source side of the third flow: 0, 1, 3, 4. Its cost is 4.</text>
+</svg>

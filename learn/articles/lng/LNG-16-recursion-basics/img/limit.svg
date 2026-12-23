@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="How deep can the pile go?">
+<title>How deep can the pile go?</title>
+<desc>A 2 MiB stack holds roughly 35,000 frames of 60 bytes each before overhead. Both red bars extend beyond the chart.</desc>
+<line x1="410" y1="36" x2="410" y2="220" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="410" y="28" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2 MiB limit</text>
+<text x="120" y="72" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">10,000 levels</text>
+<rect x="130" y="54" width="80.1086" height="26" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="482" y="72" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">0.6 MB</text>
+<text x="120" y="112" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">34,000 levels</text>
+<rect x="130" y="94" width="272.369" height="26" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<text x="482" y="112" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">2.04 MB</text>
+<text x="120" y="152" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">100,000 levels</text>
+<rect x="130" y="134" width="340" height="26" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="482" y="152" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">6 MB (continues)</text>
+<text x="120" y="192" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">1,000,000 levels</text>
+<rect x="130" y="174" width="340" height="26" rx="4" fill="var(--dg-bad)" stroke="none"/>
+<text x="482" y="192" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">60 MB (continues)</text>
+<text x="320" y="262" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Estimate: 60 bytes per frame. Both red bars continue past the scale.</text>
+</svg>

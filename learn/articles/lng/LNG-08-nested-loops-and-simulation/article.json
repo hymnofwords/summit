@@ -1,0 +1,134 @@
+{
+  "id": "LNG-08",
+  "title": "Nested loops and simulation",
+  "aliases": [
+    "nested loops",
+    "all pairs",
+    "(i, j)",
+    "j = i + 1",
+    "unordered pairs",
+    "ordered pairs",
+    "n squared",
+    "harmonic loop",
+    "step counting",
+    "10^8 operations per second",
+    "simulation",
+    "implementation problems",
+    "state machine",
+    "clamping",
+    "update order",
+    "simultaneous update",
+    "snapshot buffer",
+    "off-by-one",
+    "fencepost",
+    "sliding window bounds",
+    "unsigned underflow",
+    "0-based vs 1-based"
+  ],
+  "summaryLine": "How to pick the right inner loop shape for all pairs (i, j), estimate nested-loop step counts against 10^8 operations per second (including harmonic loops and overflow), design bug-free step-by-step simulations with clamping and assert invariants, separate simultaneous snapshot updates from sequential rules, and eliminate off-by-one fencepost errors.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-07"
+  ],
+  "cfTags": [
+    "implementation",
+    "brute force"
+  ],
+  "ladderBlocks": [
+    7
+  ],
+  "modules": [
+    "A02"
+  ],
+  "sectionOrder": [
+    "LNG-08.01",
+    "LNG-08.02",
+    "LNG-08.03",
+    "LNG-08.04",
+    "LNG-08.05"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "ch. 4 Implementation Problems",
+      "pages": [
+        81,
+        98
+      ],
+      "role": "required",
+      "note": "Clamping shortfalls to zero (The Recipe principle), reading every rule literally (Game Rank lesson), structuring simulations with small helper functions, checking invariants with assert(), and avoiding duplicated legality checks (Mate in One lesson)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.6 The Ad Hoc Problems",
+      "pages": [
+        63,
+        70
+      ],
+      "role": "also",
+      "note": "Eight ad-hoc simulation families, mapping awkward symbols (cards, directions) to integers, trusting the statement over real-world game memory (footnote 42), and designing tedious simulations cleanly before typing"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "PAPS",
+      "ref": "ch. 4 Kattis Exercises (gamerank, mateinone, flexiblespaces, sortofsorting, permutationencryption, juryjeopardy, funhouse, settlers, cross, basicinterpreter, catcoat)",
+      "page": 98
+    }
+  ],
+  "practice": [
+    {
+      "id": "Codeforces:14/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:16/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:177/A1",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1569/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1649/A",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1669/B",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1487/A",
+      "order": 7
+    },
+    {
+      "id": "Kattis:juryjeopardy",
+      "order": 8
+    },
+    {
+      "id": "Kattis:funhouse",
+      "order": 9
+    }
+  ],
+  "external": [
+    {
+      "title": "learncpp.com: For statements (Nested for-loops)",
+      "url": "https://www.learncpp.com/cpp-tutorial/for-statements/"
+    }
+  ],
+  "related": [
+    "LNG-07",
+    "LNG-06",
+    "LNG-05",
+    "LNG-10",
+    "CON-01"
+  ]
+}

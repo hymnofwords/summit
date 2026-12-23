@@ -1,0 +1,263 @@
+{
+  "id": "CPX-01",
+  "title": "Time complexity and reading constraints",
+  "aliases": [
+    "big o",
+    "big-o",
+    "time complexity",
+    "complexity",
+    "big o notation",
+    "complexity class",
+    "log n",
+    "n log n",
+    "sqrt n",
+    "polynomial",
+    "exponential",
+    "harmonic sum",
+    "10^8 operations per second",
+    "time limit",
+    "constraints",
+    "constraint table",
+    "limits on n",
+    "memory limit",
+    "memory estimate",
+    "bytes per element",
+    "padding",
+    "cache",
+    "cache line",
+    "constant factor",
+    "endl",
+    "amortised",
+    "amortized",
+    "omega",
+    "theta",
+    "witness",
+    "recurrence",
+    "master theorem",
+    "binary counter",
+    "comparison sort lower bound"
+  ],
+  "summaryLine": "Big-O and the calculation rules (loops multiply, phases add, recursion), the nine complexity classes with measured growth, the budget of about 10^8 simple steps per second with measured step speeds, the constraint table that links limits on n to the method, memory estimates (bytes, padding, container overhead, stack versus global), constant factors (cache lines, loop order, endl, copies, remainders), and the formal definitions with witnesses, amortised counting, recurrences and the log n! lower bound.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01"
+  ],
+  "cfTags": [
+    "implementation",
+    "math",
+    "sortings"
+  ],
+  "ladderBlocks": [
+    17
+  ],
+  "modules": [
+    "A04"
+  ],
+  "sectionOrder": [
+    "CPX-01.01",
+    "CPX-01.02",
+    "CPX-01.03",
+    "CPX-01.04",
+    "CPX-01.05",
+    "CPX-01.06",
+    "CPX-01.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "Ch.2 Time complexity: calculation rules, common classes, estimating efficiency, formal definitions",
+      "pages": [
+        27,
+        34
+      ],
+      "role": "required",
+      "note": "Calculation rules, class table, the limits-on-n estimating table and the formal definitions"
+    },
+    {
+      "book": "GCP",
+      "section": "3.1 Time complexity: loops, phases, recursion, classes, estimating efficiency",
+      "pages": [
+        43,
+        48
+      ],
+      "role": "also",
+      "note": "Same material from a second author; ladder of n limits"
+    },
+    {
+      "book": "PAPS",
+      "section": "Ch.5 Time complexity: T(N) counting, O/Omega/Theta with c and n0, tables of n for one second, amortised counting, constant factors",
+      "pages": [
+        99,
+        112
+      ],
+      "role": "also",
+      "note": "Witness definitions, counting steps in insertion sort, table of largest n"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.3.3 Estimating the running time: 10^8 operations per second and the table of limits",
+      "pages": [
+        40,
+        44
+      ],
+      "role": "also",
+      "note": "Operations per second and the n-limit table"
+    },
+    {
+      "book": "PEARLS",
+      "section": "Column 7: The back of the envelope: units, Rule of 72, safety factors, quick calculations",
+      "pages": [
+        80,
+        89
+      ],
+      "role": "also",
+      "note": "Estimating habits: round numbers, doubling, safety factors"
+    },
+    {
+      "book": "CLRS",
+      "section": "Ch.3 Growth of functions: asymptotic notation and standard functions",
+      "pages": [
+        85,
+        118
+      ],
+      "role": "also",
+      "note": "Formal O, Omega, Theta, o, omega and logarithm facts"
+    },
+    {
+      "book": "ERK",
+      "section": "Running time of a program and big-O",
+      "pages": [
+        32,
+        32
+      ],
+      "role": "also",
+      "note": "Short gentle statement of the idea"
+    },
+    {
+      "book": "KT",
+      "section": "Ch.2 Basics of algorithm analysis: common running times, asymptotic order",
+      "pages": [
+        55,
+        83
+      ],
+      "role": "also",
+      "note": "Common running times and the dominance of classes"
+    },
+    {
+      "book": "ADM",
+      "section": "Ch.2 Algorithm analysis: RAM model, big Oh, growth rates, logarithms, dominance relations",
+      "pages": [
+        48,
+        75
+      ],
+      "role": "also",
+      "note": "Growth-rate comparisons and log facts"
+    },
+    {
+      "book": "MCS",
+      "section": "14.7 Asymptotic notation",
+      "pages": [
+        638,
+        638
+      ],
+      "role": "also",
+      "note": "Formal definition of O and Theta in a mathematical text"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc144_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc146_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc149_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc143_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc130_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc172_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc142_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc161_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::chrono::steady_clock",
+      "url": "https://en.cppreference.com/w/cpp/chrono/steady_clock",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/sort",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::vector::reserve",
+      "url": "https://en.cppreference.com/w/cpp/container/vector/reserve",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — sizeof operator",
+      "url": "https://en.cppreference.com/w/cpp/language/sizeof",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::bitset",
+      "url": "https://en.cppreference.com/w/cpp/utility/bitset",
+      "kind": "reference"
+    },
+    {
+      "title": "Big-O Cheat Sheet",
+      "url": "https://www.bigocheatsheet.com/",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Amortized analysis",
+      "url": "https://en.wikipedia.org/wiki/Amortized_analysis",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "LNG-08",
+    "LNG-10",
+    "LNG-12",
+    "LNG-13",
+    "LNG-15",
+    "LNG-16",
+    "LNG-17",
+    "LNG-20",
+    "SRC-01",
+    "SRC-02",
+    "SRC-03",
+    "MTH-03",
+    "DS-01"
+  ]
+}

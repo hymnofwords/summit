@@ -1,0 +1,109 @@
+{
+ "seed": 20272161,
+ "suites": [
+  {
+   "name": "domino",
+   "targets": [
+    "domino.teach.cpp",
+    "domino.contest.cpp"
+   ],
+   "brute": "domino.brute.cpp",
+   "gen": "domino.gen.cpp",
+   "edge": "domino.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "permk",
+   "targets": [
+    "permk.teach.cpp",
+    "permk.contest.cpp"
+   ],
+   "brute": "permk.brute.cpp",
+   "gen": "permk.gen.cpp",
+   "edge": "permk.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "stones",
+   "targets": [
+    "stones.teach.cpp",
+    "stones.contest.cpp"
+   ],
+   "brute": "stones.brute.cpp",
+   "gen": "stones.gen.cpp",
+   "edge": "stones.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "landau",
+   "targets": [
+    "landau.teach.cpp",
+    "landau.contest.cpp"
+   ],
+   "brute": "landau.brute.cpp",
+   "gen": "landau.gen.cpp",
+   "edge": "landau.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "slide",
+   "targets": [
+    "slide.teach.cpp",
+    "slide.contest.cpp"
+   ],
+   "brute": "slide.brute.cpp",
+   "gen": "slide.gen.cpp",
+   "edge": "slide.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "split",
+   "targets": [
+    "split.teach.cpp",
+    "split.contest.cpp"
+   ],
+   "brute": "split.brute.cpp",
+   "gen": "split.gen.cpp",
+   "edge": "split.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "domino.trace.cpp",
+   "out": "domino.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "permk.trace.cpp",
+   "out": "permk.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "stones.trace.cpp",
+   "out": "stones.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "landau.trace.cpp",
+   "out": "landau.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "slide.trace.cpp",
+   "out": "slide.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "split.trace.cpp",
+   "out": "split.trace.md",
+   "build": "release"
+  }
+ ]
+}

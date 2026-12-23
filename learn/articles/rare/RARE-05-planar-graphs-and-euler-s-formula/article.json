@@ -1,0 +1,67 @@
+{
+  "id": "RARE-05",
+  "title": "Planar graphs and Euler's formula",
+  "aliases": [
+    "planar graph",
+    "Euler's formula",
+    "faces of a planar graph",
+    "dual graph",
+    "K5 and K3,3",
+    "face traversal"
+  ],
+  "summaryLine": "Vertices minus edges plus faces: counting regions, why planar graphs are sparse, and walking the faces in code.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-05.01"
+  ],
+  "sources": [
+    {
+      "book": "MCS",
+      "section": "583–608",
+      "pages": [
+        583,
+        608
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "590",
+      "pages": [
+        590,
+        590
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:agc015_c",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:933/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:223/E",
+      "order": 3
+    }
+  ],
+  "external": [],
+  "related": []
+}

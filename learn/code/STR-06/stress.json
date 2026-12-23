@@ -1,0 +1,169 @@
+{
+ "seed": 20271919,
+ "suites": [
+  {
+   "name": "sa",
+   "targets": [
+    "sa.teach.cpp",
+    "sa.contest.cpp"
+   ],
+   "brute": "sa.brute.cpp",
+   "gen": "sa.gen.cpp",
+   "edge": "sa.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "sam",
+   "targets": [
+    "sam.teach.cpp",
+    "sam.contest.cpp"
+   ],
+   "brute": "sam.brute.cpp",
+   "gen": "sam.gen.cpp",
+   "edge": "sam.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "aho",
+   "targets": [
+    "aho.teach.cpp",
+    "aho.contest.cpp"
+   ],
+   "brute": "aho.brute.cpp",
+   "gen": "aho.gen.cpp",
+   "edge": "aho.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "eertree",
+   "targets": [
+    "eertree.teach.cpp",
+    "eertree.contest.cpp"
+   ],
+   "brute": "eertree.brute.cpp",
+   "gen": "eertree.gen.cpp",
+   "edge": "eertree.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "hash",
+   "targets": [
+    "hash.teach.cpp",
+    "hash.contest.cpp"
+   ],
+   "brute": "hash.brute.cpp",
+   "gen": "hash.gen.cpp",
+   "edge": "hash.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "palin",
+   "targets": [
+    "palin.teach.cpp",
+    "palin.contest.cpp"
+   ],
+   "brute": "palin.brute.cpp",
+   "gen": "palin.gen.cpp",
+   "edge": "palin.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lyndon",
+   "targets": [
+    "lyndon.teach.cpp",
+    "lyndon.contest.cpp"
+   ],
+   "brute": "lyndon.brute.cpp",
+   "gen": "lyndon.gen.cpp",
+   "edge": "lyndon.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "debruijn",
+   "targets": [
+    "debruijn.teach.cpp",
+    "debruijn.contest.cpp"
+   ],
+   "brute": "debruijn.brute.cpp",
+   "gen": "debruijn.gen.cpp",
+   "edge": "debruijn.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "fft",
+   "targets": [
+    "fft.teach.cpp",
+    "fft.contest.cpp"
+   ],
+   "brute": "fft.brute.cpp",
+   "gen": "fft.gen.cpp",
+   "edge": "fft.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "period",
+   "targets": [
+    "period.teach.cpp",
+    "period.contest.cpp"
+   ],
+   "brute": "period.brute.cpp",
+   "gen": "period.gen.cpp",
+   "edge": "period.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "runs",
+   "targets": [
+    "runs.teach.cpp",
+    "runs.contest.cpp"
+   ],
+   "brute": "runs.brute.cpp",
+   "gen": "runs.gen.cpp",
+   "edge": "runs.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "sa.trace.cpp",
+   "out": "sa.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "aho.trace.cpp",
+   "out": "aho.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "hash.trace.cpp",
+   "out": "hash.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lyndon.trace.cpp",
+   "out": "lyndon.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "fft.trace.cpp",
+   "out": "fft.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "runs.trace.cpp",
+   "out": "runs.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "SRC-01",
+  "title": "Complete search",
+  "aliases": [
+    "complete search",
+    "brute force",
+    "exhaustive search",
+    "generate and test",
+    "try everything",
+    "all pairs",
+    "all triples",
+    "all subsets",
+    "bitmask enumeration",
+    "submask",
+    "all permutations",
+    "next_permutation",
+    "fixing a parameter",
+    "brute force checker",
+    "stress test idea",
+    "counterexample",
+    "pruning",
+    "take or leave"
+  ],
+  "summaryLine": "Complete search: the four parts (candidates, test, score, keep), turning a problem around, counting candidates times test cost before coding, pairs and triples with i < j < k, all subsets by recursion or bitmask for n up to about 20 with safe pruning, all orders with next_permutation for n up to about 10, fixing one parameter and shrinking its range, and using a brute force to test ideas, find patterns and check solutions.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "brute force"
+  ],
+  "ladderBlocks": [
+    21
+  ],
+  "modules": [
+    "A08"
+  ],
+  "sectionOrder": [
+    "SRC-01.01",
+    "SRC-01.02",
+    "SRC-01.03",
+    "SRC-01.04",
+    "SRC-01.05",
+    "SRC-01.06",
+    "SRC-01.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.5 \"Generating subsets\", \"Generating permutations\" (57–59)",
+      "pages": [
+        57,
+        59
+      ],
+      "role": "required",
+      "note": "Generating subsets and permutations by recursion, bit representation, next_permutation"
+    },
+    {
+      "book": "GCP",
+      "section": "2.2 (32–35)",
+      "pages": [
+        32,
+        35
+      ],
+      "role": "also",
+      "note": "Complete search with subsets and permutations; pruning"
+    },
+    {
+      "book": "PAPS",
+      "section": "ch. Brute Force: Generate and Test, Fixing Parameters (135–149)",
+      "pages": [
+        135,
+        149
+      ],
+      "role": "also",
+      "note": "Generate and test, backtracking and pruning, fixing parameters, the simplest correct solution that is fast enough"
+    },
+    {
+      "book": "CP4-1",
+      "section": "3.2 (160–177)",
+      "pages": [
+        160,
+        177
+      ],
+      "role": "also",
+      "note": "Iterative and recursive complete search, filter against generator, keep it simple, brute force as a verifier"
+    },
+    {
+      "book": "ADM",
+      "section": "295–303",
+      "pages": [
+        295,
+        303
+      ],
+      "role": "also",
+      "note": "Backtracking: subsets, permutations, pruning"
+    },
+    {
+      "book": "EPI",
+      "section": "66",
+      "pages": [
+        66,
+        66
+      ],
+      "role": "also",
+      "note": "Brute force as a first solution and as a baseline"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc087_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc085_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc079_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:arc061_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc128_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc096_a",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc150_c",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc054_c",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — std::next_permutation",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/next_permutation",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::popcount",
+      "url": "https://en.cppreference.com/w/cpp/numeric/popcount",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::min_element",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/min_element",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::sort",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/sort",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Brute-force search",
+      "url": "https://en.wikipedia.org/wiki/Brute-force_search",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Power set",
+      "url": "https://en.wikipedia.org/wiki/Power_set",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Permutation",
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Bit manipulation",
+      "url": "https://en.wikipedia.org/wiki/Bit_manipulation",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "LNG-16",
+    "LNG-08",
+    "LNG-19",
+    "CPX-01",
+    "CON-03",
+    "ADH-02",
+    "MTH-02",
+    "SRC-02",
+    "SRC-04"
+  ]
+}

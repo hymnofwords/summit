@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Deepening by the bound">
+<title>Deepening by the bound</title>
+<desc>Each round is a depth first search that stops where f passes the bound.</desc>
+<text x="70" y="66" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bound 3</text>
+<rect x="140" y="40" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="202" y="40" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="228" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cut</text>
+<line x1="192" y1="60" x2="202" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="196,54 202,60 196,66" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="136" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bound 4</text>
+<rect x="140" y="110" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="202" y="110" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="192" y1="130" x2="202" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="196,124 202,130 196,136" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="264" y="110" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="254" y1="130" x2="264" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="258,124 264,130 258,136" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="326" y="110" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="352" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cut</text>
+<line x1="316" y1="130" x2="326" y2="130" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="320,124 326,130 320,136" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="206" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bound 5</text>
+<rect x="140" y="180" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="202" y="180" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="192" y1="200" x2="202" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="196,194 202,200 196,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="264" y="180" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="254" y1="200" x2="264" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="258,194 264,200 258,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="326" y="180" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="316" y1="200" x2="326" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="320,194 326,200 320,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="388" y="180" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="378" y1="200" x2="388" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="382,194 388,200 382,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="180" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="440" y1="200" x2="450" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="444,194 450,200 444,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="512" y="180" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="538" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">found</text>
+<line x1="502" y1="200" x2="512" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="506,194 512,200 506,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

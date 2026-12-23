@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Two machines, ten thousand items">
+<title>Two machines, ten thousand items</title>
+<desc>A flow of 10000 items: 6000 to machine A with 60 defective, 4000 to machine B with 120 defective. Of 180 defective items two thirds come from B.</desc>
+<rect x="250" y="20" width="140" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="47.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10000 items</text>
+<line x1="175" y1="100" x2="175" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="169,114 175,120 181,114" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="110" y="120" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="175" y="147.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A: 6000</text>
+<line x1="175" y1="164" x2="175" y2="194" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="169,188 175,194 181,188" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="110" y="194" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="175" y="221.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">60 defective</text>
+<line x1="465" y1="100" x2="465" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="459,114 465,120 471,114" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="120" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="465" y="147.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B: 4000</text>
+<line x1="465" y1="164" x2="465" y2="194" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="459,188 465,194 471,188" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="194" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="221.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">120 defective</text>
+<line x1="320" y1="64" x2="320" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="175" y1="100" x2="465" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="320" y="275" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a defective item is from B with probability 120 / 180 = 2/3</text>
+</svg>

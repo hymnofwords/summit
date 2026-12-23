@@ -1,0 +1,151 @@
+{
+ "seed": 20270301,
+ "suites": [
+  {
+   "name": "maxrow",
+   "targets": [
+    "maxrow.teach.cpp",
+    "maxrow.contest.cpp"
+   ],
+   "brute": "maxrow.brute.cpp",
+   "gen": "maxrow.gen.cpp",
+   "edge": "maxrow.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tournament",
+   "targets": [
+    "tournament.teach.cpp",
+    "tournament.contest.cpp"
+   ],
+   "brute": "tournament.brute.cpp",
+   "gen": "tournament.gen.cpp",
+   "edge": "tournament.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "totals",
+   "targets": [
+    "totals.teach.cpp",
+    "totals.contest.cpp"
+   ],
+   "brute": "totals.brute.cpp",
+   "gen": "totals.gen.cpp",
+   "edge": "totals.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "firstclosed",
+   "targets": [
+    "firstclosed.teach.cpp",
+    "firstclosed.contest.cpp"
+   ],
+   "brute": "firstclosed.brute.cpp",
+   "gen": "firstclosed.gen.cpp",
+   "edge": "firstclosed.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "balance",
+   "targets": [
+    "balance.teach.cpp",
+    "balance.contest.cpp"
+   ],
+   "brute": "balance.brute.cpp",
+   "gen": "balance.gen.cpp",
+   "edge": "balance.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mastermind",
+   "targets": [
+    "mastermind.teach.cpp",
+    "mastermind.contest.cpp"
+   ],
+   "brute": "mastermind.brute.cpp",
+   "gen": "mastermind.gen.cpp",
+   "edge": "mastermind.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "peak",
+   "targets": [
+    "peak.teach.cpp",
+    "peak.contest.cpp"
+   ],
+   "brute": "peak.brute.cpp",
+   "gen": "peak.gen.cpp",
+   "edge": "peak.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "spoiled",
+   "targets": [
+    "spoiled.teach.cpp",
+    "spoiled.contest.cpp"
+   ],
+   "brute": "spoiled.brute.cpp",
+   "gen": "spoiled.gen.cpp",
+   "edge": "spoiled.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "maxrow.trace.cpp",
+   "out": "maxrow.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tournament.trace.cpp",
+   "out": "tournament.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "totals.trace.cpp",
+   "out": "totals.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "balance.trace.cpp",
+   "out": "balance.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mastermind.trace.cpp",
+   "out": "mastermind.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "peak.trace.cpp",
+   "out": "peak.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "spoiled.trace.cpp",
+   "out": "spoiled.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "flush.run.cpp",
+   "out": "flush.run.md",
+   "build": "release"
+  },
+  {
+   "src": "worst.run.cpp",
+   "out": "worst.run.md",
+   "build": "release"
+  },
+  {
+   "src": "splits.run.cpp",
+   "out": "splits.run.md",
+   "build": "release"
+  }
+ ]
+}

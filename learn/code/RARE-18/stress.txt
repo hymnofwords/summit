@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 17
+seed: 20272181
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: game.brute.cpp=sha256:8bb5e3c9028ae8aa6f2524aee8606332ab7d2b7ca61421ed496396c51ae2e5f8 game.contest.cpp=sha256:ab7c46367147bfebd2e18b4eb38154ff122e07580eb6e94c751b5345f5a3b80a game.edge.txt=sha256:cec9b45c3b4715307b1413a6043048ae0b59440ba185b793d60144845460d1d4 game.gen.cpp=sha256:76a978d4b22d70520e19e2e6a992fd62f2068451301a7f26441bda3d8b691eb9 game.teach.cpp=sha256:32712e45fb6a6ae09c164f071fd797b5e12b3fbe0f8308b3f784811dc1571503 game.trace.cpp=sha256:a4596f7958c4d70f631aa0113a4dd3f4dfbb75b85ff9a1a892c8cc09111da553 twophase.brute.cpp=sha256:568a64ca5ff5de324f273ca4f51e718047002e154dd73a6f480f591d15cd493a twophase.contest.cpp=sha256:b90afde650785c17b01ce1aee5aede85521c541dcdadc7c26b5db2bd30abe15e twophase.edge.txt=sha256:8a0b2a77a74c7c73701d23c9de802bb717d3fa19bd990571099fbee89b86d28b twophase.gen.cpp=sha256:3538987f0f5bea2a571505572778a695a70f895221bcfe42e503aeacaa581d37 twophase.teach.cpp=sha256:b8caf406ea3dd2e1c31ff4deea88b01b43da1a7f74d2c0806612cfee4f2ecc40 twophase.trace.cpp=sha256:bdf96f9ea9a91c22967c9323f026063c14e4ffae6f565c11a729a19ff43f0762 workshop.brute.cpp=sha256:5c057406b2c7b2b668d03eeeebac2d638f39f6d3760f63f57859d8e28f8635df workshop.contest.cpp=sha256:3d7e615a94ce59f66cec50f219306430f1fffa301dc4f134b2ec7fc1e0be93db workshop.edge.txt=sha256:b9a3eee726c4db7dbf4ed86def4a3c9b52f4cc7fedf4a3e0f415f3b9eb265692 workshop.gen.cpp=sha256:55b2ddad19f60b77e69d5d4950c81d7eedc320300fa26f80d4e9c04a48df8801 workshop.teach.cpp=sha256:f7cd3df597b6f58d587c6bcf1ddc63a96fc433ca6e546285efec303163576370 workshop.trace.cpp=sha256:49096d311d2a09b61367a1dff38ed4729810913249a7092116ce38dfe2847090
+testedAt: 2026-12-22T18:42:41Z
+# suite workshop: 1000 random + 6 edge, targets workshop.teach.cpp, workshop.contest.cpp vs workshop.brute.cpp
+# suite twophase: 1000 random + 6 edge, targets twophase.teach.cpp, twophase.contest.cpp vs twophase.brute.cpp
+# suite game: 1000 random + 5 edge, targets game.teach.cpp, game.contest.cpp vs game.brute.cpp
+# trace workshop.trace.md regenerated from workshop.trace.cpp
+# trace twophase.trace.md regenerated from twophase.trace.cpp
+# trace game.trace.md regenerated from game.trace.cpp

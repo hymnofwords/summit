@@ -1,0 +1,198 @@
+{
+ "seed": 20270215,
+ "suites": [
+  {
+   "name": "raise",
+   "targets": [
+    "raise.teach.cpp",
+    "raise.contest.cpp"
+   ],
+   "brute": "raise.brute.cpp",
+   "gen": "raise.gen.cpp",
+   "edge": "raise.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "kings",
+   "targets": [
+    "kings.teach.cpp",
+    "kings.contest.cpp"
+   ],
+   "brute": "kings.brute.cpp",
+   "gen": "kings.gen.cpp",
+   "edge": "kings.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lamps",
+   "targets": [
+    "lamps.teach.cpp",
+    "lamps.contest.cpp"
+   ],
+   "brute": "lamps.brute.cpp",
+   "gen": "lamps.gen.cpp",
+   "edge": "lamps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "exactswaps",
+   "targets": [
+    "exactswaps.teach.cpp",
+    "exactswaps.contest.cpp"
+   ],
+   "brute": "exactswaps.brute.cpp",
+   "gen": "exactswaps.gen.cpp",
+   "edge": "exactswaps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "quotients",
+   "targets": [
+    "quotients.teach.cpp",
+    "quotients.contest.cpp"
+   ],
+   "brute": "quotients.brute.cpp",
+   "gen": "quotients.gen.cpp",
+   "edge": "quotients.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "doors",
+   "targets": [
+    "doors.teach.cpp",
+    "doors.contest.cpp"
+   ],
+   "brute": "doors.brute.cpp",
+   "gen": "doors.gen.cpp",
+   "edge": "doors.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "derange",
+   "targets": [
+    "derange.teach.cpp",
+    "derange.contest.cpp"
+   ],
+   "brute": "derange.brute.cpp",
+   "gen": "derange.gen.cpp",
+   "edge": "derange.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sparse",
+   "targets": [
+    "sparse.teach.cpp",
+    "sparse.contest.cpp"
+   ],
+   "brute": "sparse.brute.cpp",
+   "gen": "sparse.gen.cpp",
+   "edge": "sparse.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bitsort",
+   "targets": [
+    "bitsort.teach.cpp",
+    "bitsort.contest.cpp"
+   ],
+   "brute": "bitsort.brute.cpp",
+   "gen": "bitsort.gen.cpp",
+   "edge": "bitsort.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ring",
+   "targets": [
+    "ring.teach.cpp",
+    "ring.contest.cpp"
+   ],
+   "brute": "ring.brute.cpp",
+   "gen": "ring.gen.cpp",
+   "edge": "ring.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "raise.trace.cpp",
+   "out": "raise.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "kings.trace.cpp",
+   "out": "kings.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lamps.trace.cpp",
+   "out": "lamps.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "swaps.trace.cpp",
+   "out": "swaps.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "quotients.trace.cpp",
+   "out": "quotients.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "derange.trace.cpp",
+   "out": "derange.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sparse.trace.cpp",
+   "out": "sparse.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bitsort.trace.cpp",
+   "out": "bitsort.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ring.trace.cpp",
+   "out": "ring.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "kings.run.cpp",
+   "out": "kings.run.md",
+   "build": "release"
+  },
+  {
+   "src": "lamps.run.cpp",
+   "out": "lamps.run.md",
+   "build": "release"
+  },
+  {
+   "src": "quotients.run.cpp",
+   "out": "quotients.run.md",
+   "build": "release"
+  },
+  {
+   "src": "derange.run.cpp",
+   "out": "derange.run.md",
+   "build": "release"
+  },
+  {
+   "src": "bitsort.run.cpp",
+   "out": "bitsort.run.md",
+   "build": "release"
+  },
+  {
+   "src": "ring.run.cpp",
+   "out": "ring.run.md",
+   "build": "release"
+  }
+ ]
+}

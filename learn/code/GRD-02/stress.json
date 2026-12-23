@@ -1,0 +1,171 @@
+{
+  "seed": 20270111,
+  "suites": [
+    {
+      "name": "cover",
+      "targets": [
+        "cover.teach.cpp",
+        "cover.contest.cpp"
+      ],
+      "brute": "cover.brute.cpp",
+      "gen": "cover.gen.cpp",
+      "edge": "cover.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lateness",
+      "targets": [
+        "lateness.teach.cpp",
+        "lateness.contest.cpp"
+      ],
+      "brute": "lateness.brute.cpp",
+      "gen": "lateness.gen.cpp",
+      "edge": "lateness.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "jobs",
+      "targets": [
+        "jobs.teach.cpp",
+        "jobs.contest.cpp"
+      ],
+      "brute": "jobs.brute.cpp",
+      "gen": "jobs.gen.cpp",
+      "edge": "jobs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "digits",
+      "targets": [
+        "digits.teach.cpp",
+        "digits.contest.cpp"
+      ],
+      "brute": "digits.brute.cpp",
+      "gen": "digits.gen.cpp",
+      "edge": "digits.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "flow",
+      "targets": [
+        "flow.teach.cpp",
+        "flow.contest.cpp"
+      ],
+      "brute": "flow.brute.cpp",
+      "gen": "flow.gen.cpp",
+      "edge": "flow.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "huffman",
+      "targets": [
+        "huffman.teach.cpp",
+        "huffman.contest.cpp"
+      ],
+      "brute": "huffman.brute.cpp",
+      "gen": "huffman.gen.cpp",
+      "edge": "huffman.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "cache",
+      "targets": [
+        "cache.teach.cpp",
+        "cache.contest.cpp"
+      ],
+      "brute": "cache.brute.cpp",
+      "gen": "cache.gen.cpp",
+      "edge": "cache.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "coins",
+      "targets": [
+        "coins.teach.cpp",
+        "coins.contest.cpp"
+      ],
+      "brute": "coins.brute.cpp",
+      "gen": "coins.gen.cpp",
+      "edge": "coins.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "stays-ahead.trace.cpp",
+      "out": "stays-ahead.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "cover.trace.cpp",
+      "out": "cover.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "lateness.trace.cpp",
+      "out": "lateness.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "exchange.trace.cpp",
+      "out": "exchange.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "jobs.trace.cpp",
+      "out": "jobs.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "digits.trace.cpp",
+      "out": "digits.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "flow.trace.cpp",
+      "out": "flow.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "huffman.trace.cpp",
+      "out": "huffman.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "cache.trace.cpp",
+      "out": "cache.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "median.trace.cpp",
+      "out": "median.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "coins.trace.cpp",
+      "out": "coins.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "keys-compare.cpp",
+      "build": "release",
+      "out": "keys-compare.run.md"
+    },
+    {
+      "src": "lru-vs-opt.cpp",
+      "build": "release",
+      "out": "lru-vs-opt.run.md"
+    },
+    {
+      "src": "greedy-fails.cpp",
+      "build": "release",
+      "out": "greedy-fails.run.md"
+    }
+  ]
+}

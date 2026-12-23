@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
+  <title>A 3 by 4 table: how you picture it, and how two kinds of C++ table sit in memory</title>
+  <desc>Top: a table of 3 rows and 4 columns with cell g[1][2] highlighted. Middle: a plain C++ array int a[3][4] stores the 12 cells in one strip, row 0 then row 1 then row 2, so cell [1][2] is at position 1 times 4 plus 2, which is 6. Bottom: a vector of vectors stores an outer row of 3 handles, each pointing to its own separate block of 4 cells.</desc>
+  <defs>
+    <marker id="gm-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--dg-edge)"/>
+    </marker>
+  </defs>
+  <text x="20" y="24" font-size="14" font-weight="700">How you picture it: rows and columns</text>
+  <g font-size="12" fill="var(--dg-muted)" text-anchor="middle">
+    <text x="105" y="46">c = 0</text><text x="155" y="46">c = 1</text><text x="205" y="46">c = 2</text><text x="255" y="46">c = 3</text>
+  </g>
+  <g font-size="12" fill="var(--dg-muted)" text-anchor="end">
+    <text x="74" y="74">r = 0</text><text x="74" y="114">r = 1</text><text x="74" y="154">r = 2</text>
+  </g>
+  <g fill="var(--dg-node)" stroke="var(--dg-node-line)">
+    <rect x="82" y="54" width="46" height="34" rx="4"/><rect x="132" y="54" width="46" height="34" rx="4"/><rect x="182" y="54" width="46" height="34" rx="4"/><rect x="232" y="54" width="46" height="34" rx="4"/>
+    <rect x="82" y="94" width="46" height="34" rx="4"/><rect x="132" y="94" width="46" height="34" rx="4"/><rect x="232" y="94" width="46" height="34" rx="4"/>
+    <rect x="82" y="134" width="46" height="34" rx="4"/><rect x="132" y="134" width="46" height="34" rx="4"/><rect x="182" y="134" width="46" height="34" rx="4"/><rect x="232" y="134" width="46" height="34" rx="4"/>
+  </g>
+  <rect x="182" y="94" width="46" height="34" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="205" y="116" text-anchor="middle" font-size="12" font-weight="700">[1][2]</text>
+  <text x="300" y="116" font-size="13" fill="var(--dg-accent)">g[1][2]: row 1, then column 2 inside it</text>
+
+  <text x="20" y="208" font-size="14" font-weight="700">int a[3][4]: one strip, row after row</text>
+  <g fill="var(--dg-node)" stroke="var(--dg-node-line)">
+    <rect x="20" y="220" width="50" height="30"/><rect x="70" y="220" width="50" height="30"/><rect x="120" y="220" width="50" height="30"/><rect x="170" y="220" width="50" height="30"/>
+    <rect x="230" y="220" width="50" height="30"/><rect x="280" y="220" width="50" height="30"/><rect x="380" y="220" width="50" height="30"/>
+    <rect x="440" y="220" width="50" height="30"/><rect x="490" y="220" width="50" height="30"/><rect x="540" y="220" width="50" height="30"/><rect x="590" y="220" width="50" height="30"/>
+  </g>
+  <rect x="330" y="220" width="50" height="30" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <g font-size="11" text-anchor="middle">
+    <text x="45" y="240">0</text><text x="95" y="240">1</text><text x="145" y="240">2</text><text x="195" y="240">3</text>
+    <text x="255" y="240">4</text><text x="305" y="240">5</text><text x="355" y="240" font-weight="700">6</text><text x="405" y="240">7</text>
+    <text x="465" y="240">8</text><text x="515" y="240">9</text><text x="565" y="240">10</text><text x="615" y="240">11</text>
+  </g>
+  <g font-size="11" fill="var(--dg-muted)" text-anchor="middle">
+    <text x="120" y="266">row 0</text><text x="330" y="266">row 1</text><text x="540" y="266">row 2</text>
+  </g>
+  <text x="380" y="208" font-size="13" fill="var(--dg-accent)">cell [1][2] is box 1 × 4 + 2 = 6</text>
+
+  <text x="20" y="300" font-size="14" font-weight="700">vector&lt;vector&lt;int&gt;&gt;: a row of handles, each row its own block</text>
+  <g fill="var(--dg-node)" stroke="var(--dg-node-line)">
+    <rect x="20" y="316" width="60" height="26" rx="4"/><rect x="20" y="344" width="60" height="26" rx="4"/><rect x="20" y="372" width="60" height="26" rx="4"/>
+  </g>
+  <g font-size="11" text-anchor="middle"><text x="50" y="333">row 0</text><text x="50" y="361">row 1</text><text x="50" y="389">row 2</text></g>
+  <g stroke="var(--dg-edge)" stroke-width="1.5" marker-end="url(#gm-arrow)">
+    <path d="M 82 329 L 196 329"/><path d="M 82 357 L 336 357"/><path d="M 82 385 L 476 385"/>
+  </g>
+  <g fill="var(--dg-node)" stroke="var(--dg-node-line)">
+    <rect x="200" y="318" width="120" height="22" rx="3"/><rect x="340" y="346" width="120" height="22" rx="3"/><rect x="480" y="374" width="120" height="22" rx="3"/>
+  </g>
+  <g font-size="11" fill="var(--dg-muted)" text-anchor="middle">
+    <text x="260" y="333">4 cells</text><text x="400" y="361">4 cells</text><text x="540" y="389">4 cells</text>
+  </g>
+  <text x="620" y="333" font-size="12" fill="var(--dg-muted)">blocks may lie</text>
+  <text x="620" y="349" font-size="12" fill="var(--dg-muted)">anywhere, and rows</text>
+  <text x="620" y="365" font-size="12" fill="var(--dg-muted)">may differ in length</text>
+</svg>

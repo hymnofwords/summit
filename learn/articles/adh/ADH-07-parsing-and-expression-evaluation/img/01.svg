@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Which function reads which part of 2*(3+4)-5">
+<title>Which function reads which part of 2*(3+4)-5</title>
+<desc>A call tree. expression reads all, term reads 2*(3+4) and 5, factor reads 2 and the bracket, and the bracket calls expression again for 3+4.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Which function reads which part of 2*(3+4)-5</text>
+<line x1="280.6" y1="89" x2="244.6" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="249.2,102.3 244.6,110.0 253.6,109.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="369.3" y1="89" x2="422" y2="113.6" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="413.0,114.2 422.0,113.6 416.7,106.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="167.1" y1="159" x2="137.1" y2="180" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="141.1,171.9 137.1,180.0 146.1,179.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="229.6" y1="159" x2="256.6" y2="180" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="247.7,178.6 256.6,180.0 253.0,171.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="290" y1="229" x2="290" y2="254" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="285.7,246.1 290.0,254.0 294.3,246.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="266" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">inside a bracket the</text>
+<text x="400" y="286" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">first function is called again</text>
+<text x="320" y="330" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">every function eats exactly its own part and leaves the cursor behind it</text>
+<rect x="235" y="43" width="170" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="64" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">expression</text>
+<text x="320" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2*(3+4)-5</text>
+<rect x="130" y="113" width="140" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="134" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">term</text>
+<text x="200" y="153" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2*(3+4)</text>
+<rect x="425" y="113" width="90" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="134" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">term</text>
+<text x="470" y="153" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="55" y="183" width="90" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">factor</text>
+<text x="100" y="223" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="230" y="183" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">factor</text>
+<text x="290" y="223" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(3+4)</text>
+<rect x="225" y="257" width="130" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="290" y="278" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">expression</text>
+<text x="290" y="297" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3+4</text>
+</svg>

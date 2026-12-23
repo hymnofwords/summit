@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="State = visited set and last vertex">
+<title>State = visited set and last vertex</title>
+<desc>Left a graph with edges 0-1, 1-2, 2-3 and 0-2, with the path 0 1 2 3 thick. Right the states that build this path: set 0 ending at 0, set 0 1 ending at 1, set 0 1 2 ending at 2, set 0 1 2 3 ending at 3.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">State = visited set and last vertex</text>
+<line x1="60" y1="109" x2="60" y2="178" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="55.7,170.1 60.0,178.0 64.3,170.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="77" y1="191.5" x2="150.3" y2="154.8" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="145.2,162.2 150.3,154.8 141.3,154.5" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="189" y1="145" x2="248" y2="145" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="240.1,149.3 248.0,145.0 240.1,140.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="77" y1="98.5" x2="153" y2="136.5" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="556" y="71" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">at 0</text>
+<text x="556" y="125" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">at 1</text>
+<line x1="470" y1="83" x2="470" y2="100" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="465.7,92.1 470.0,100.0 474.3,92.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="556" y="179" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">at 2</text>
+<line x1="470" y1="137" x2="470" y2="154" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="465.7,146.1 470.0,154.0 474.3,146.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="556" y="233" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">at 3</text>
+<line x1="470" y1="191" x2="470" y2="208" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="465.7,200.1 470.0,208.0 474.3,200.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one arrow adds one new vertex, joined to the last one by an edge</text>
+<rect x="41" y="71" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="41" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="151" y="126" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="150.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="251" y="126" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="270" y="150.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="395" y="49" width="150" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="71.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">{0}</text>
+<rect x="395" y="103" width="150" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">{0, 1}</text>
+<rect x="395" y="157" width="150" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="179.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">{0, 1, 2}</text>
+<rect x="395" y="211" width="150" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">{0, 1, 2, 3}</text>
+</svg>

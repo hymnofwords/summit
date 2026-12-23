@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Four kinds of extreme input">
+<title>Four kinds of extreme input</title>
+<desc>Four cards: nothing or zero; the smallest n; all values equal or two equal; the largest values the statement allows. Each shows an example input that broke a program in this section.</desc>
+<rect x="20" y="30" width="140" height="150" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="62" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">zero, empty</text>
+<text x="90" y="104" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">0 0 0</text>
+<text x="90" y="146" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">division by 0,</text>
+<text x="90" y="164" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">an empty answer</text>
+<rect x="172" y="30" width="140" height="150" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="242" y="62" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">smallest n</text>
+<text x="242" y="104" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">n = 1</text>
+<text x="242" y="146" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">no second value</text>
+<text x="242" y="164" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">to compare with</text>
+<rect x="324" y="30" width="140" height="150" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="394" y="62" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ties</text>
+<text x="394" y="104" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">4 4 9</text>
+<text x="394" y="146" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">strict &lt; misses</text>
+<text x="394" y="164" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">the middle one</text>
+<rect x="476" y="30" width="140" height="150" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="546" y="62" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">largest values</text>
+<text x="546" y="104" font-size="11.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">9·10^18  9·10^18</text>
+<text x="546" y="146" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">a + b does</text>
+<text x="546" y="164" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">not fit</text>
+<text x="320" y="226" font-size="13.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Read the limits line of the statement; each limit gives at least one of these tests.</text>
+</svg>

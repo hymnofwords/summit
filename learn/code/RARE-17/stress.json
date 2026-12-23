@@ -1,0 +1,58 @@
+{
+ "seed": 20271217,
+ "suites": [
+  {
+   "name": "astar",
+   "targets": [
+    "astar.teach.cpp",
+    "astar.contest.cpp"
+   ],
+   "brute": "astar.brute.cpp",
+   "gen": "astar.gen.cpp",
+   "edge": "astar.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "idastar",
+   "targets": [
+    "idastar.teach.cpp",
+    "idastar.contest.cpp"
+   ],
+   "brute": "idastar.brute.cpp",
+   "gen": "idastar.gen.cpp",
+   "edge": "idastar.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pancake",
+   "targets": [
+    "pancake.teach.cpp",
+    "pancake.contest.cpp"
+   ],
+   "brute": "pancake.brute.cpp",
+   "gen": "pancake.gen.cpp",
+   "edge": "pancake.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "astar.trace.cpp",
+   "out": "astar.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "idastar.trace.cpp",
+   "out": "idastar.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pancake.trace.cpp",
+   "out": "pancake.trace.md",
+   "build": "release"
+  }
+ ]
+}

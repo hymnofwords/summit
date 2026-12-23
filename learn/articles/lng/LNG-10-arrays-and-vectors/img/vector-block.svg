@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <title>Inside a vector: size, capacity, and the move to a bigger block</title>
+  <desc>Top: a block of 8 boxes in which 8 are used, so size and capacity are both 8. Bottom: after one more push_back, a new block of 16 boxes holds the 8 carried values plus the new one, so size is 9 and capacity is 16; the old block is freed.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--dg-edge-hi)"/>
+    </marker>
+  </defs>
+  <text x="20" y="30" font-size="14" font-weight="700">Before push_back(9): the block is full</text>
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="20" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="40" y="70">1</text>
+    <rect x="62" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="82" y="70">2</text>
+    <rect x="104" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="124" y="70">3</text>
+    <rect x="146" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="166" y="70">4</text>
+    <rect x="188" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="208" y="70">5</text>
+    <rect x="230" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="250" y="70">6</text>
+    <rect x="272" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="292" y="70">7</text>
+    <rect x="314" y="44" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="334" y="70">8</text>
+  </g>
+  <g font-size="13" fill="var(--dg-muted)">
+    <text x="372" y="60">size() = 8</text>
+    <text x="372" y="78">capacity() = 8: no free box</text>
+  </g>
+  <path d="M 187 96 C 187 130, 187 140, 187 160" stroke="var(--dg-edge-hi)" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="200" y="134" font-size="13" fill="var(--dg-accent)">get a block of 16, carry all 8 values across, free the old block</text>
+  <text x="20" y="186" font-size="14" font-weight="700">After push_back(9): a new block, twice as big</text>
+  <g font-size="15" font-weight="700" text-anchor="middle">
+    <rect x="20" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="40" y="226">1</text>
+    <rect x="62" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="82" y="226">2</text>
+    <rect x="104" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="124" y="226">3</text>
+    <rect x="146" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="166" y="226">4</text>
+    <rect x="188" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="208" y="226">5</text>
+    <rect x="230" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="250" y="226">6</text>
+    <rect x="272" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="292" y="226">7</text>
+    <rect x="314" y="200" width="40" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)"/><text x="334" y="226">8</text>
+    <rect x="356" y="200" width="40" height="40" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/><text x="376" y="226">9</text>
+  </g>
+  <g fill="none" stroke="var(--dg-node-line)" stroke-dasharray="4 3">
+    <rect x="398" y="200" width="40" height="40" rx="5"/><rect x="440" y="200" width="40" height="40" rx="5"/>
+    <rect x="482" y="200" width="40" height="40" rx="5"/><rect x="524" y="200" width="40" height="40" rx="5"/>
+    <rect x="566" y="200" width="40" height="40" rx="5"/><rect x="608" y="200" width="40" height="40" rx="5"/>
+    <rect x="650" y="200" width="40" height="40" rx="5"/>
+  </g>
+  <path d="M 20 256 L 396 256" stroke="var(--dg-accent)" stroke-width="2"/>
+  <text x="208" y="276" text-anchor="middle" font-size="13" fill="var(--dg-accent)">size() = 9: these boxes hold values</text>
+  <path d="M 20 292 L 690 292" stroke="var(--dg-muted)" stroke-width="2"/>
+  <text x="355" y="314" text-anchor="middle" font-size="13" fill="var(--dg-muted)">capacity() = 16: the block has room for 7 more before the next move (dashed boxes are not yours to read yet)</text>
+</svg>

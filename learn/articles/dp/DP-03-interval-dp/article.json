@@ -1,0 +1,225 @@
+{
+  "id": "DP-03",
+  "title": "Interval DP",
+  "aliases": [
+    "interval DP",
+    "range DP",
+    "DP on intervals",
+    "dp[l][r]",
+    "fill by length",
+    "game on an interval",
+    "optimal play on a row",
+    "stick cutting",
+    "cut a stick",
+    "merge stones",
+    "merging neighbours",
+    "circular merge",
+    "matrix chain multiplication",
+    "matrix-chain order",
+    "bracketing",
+    "parenthesization",
+    "triangulation of a polygon",
+    "polygon triangulation",
+    "optimal binary search tree",
+    "Knuth optimization",
+    "Knuth's speed-up",
+    "RNA folding",
+    "Nussinov",
+    "secondary structure",
+    "CYK",
+    "Cocke-Younger-Kasami",
+    "parsing",
+    "context-free grammar",
+    "Chomsky normal form",
+    "burst balloons style"
+  ],
+  "summaryLine": "dp[l][r] filled by interval length, games on an interval, cutting problems, merging neighbours with a cost on a row and a ring, matrix-chain multiplication, optimal binary search trees with Knuth's speed-up, RNA folding, parsing with CYK",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "DP-02"
+  ],
+  "cfTags": [
+    "dp",
+    "games"
+  ],
+  "ladderBlocks": [
+    60
+  ],
+  "modules": [
+    "E01"
+  ],
+  "sectionOrder": [
+    "DP-03.01",
+    "DP-03.02",
+    "DP-03.03",
+    "DP-03.04",
+    "DP-03.05",
+    "DP-03.06",
+    "DP-03.07",
+    "DP-03.08"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "14.2 Matrix-chain multiplication, 14.5 Optimal binary search trees (495–505, 529–551)",
+      "pages": [
+        495,
+        505
+      ],
+      "role": "required",
+      "note": "The structure of an optimal bracketing, the table by chain length and the optimal binary search tree; Knuth's bounds are stated without proof here"
+    },
+    {
+      "book": "CLRS",
+      "section": "14.5 Optimal binary search trees, continued",
+      "pages": [
+        529,
+        551
+      ],
+      "role": "required",
+      "note": "Optimal trees with gaps for failed searches; this article uses successful lookups only"
+    },
+    {
+      "book": "KT",
+      "section": "6.5 RNA, DP over intervals (298–303)",
+      "pages": [
+        298,
+        303
+      ],
+      "role": "also",
+      "note": "The nested-pairs table for RNA with a minimum distance between paired positions"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.7 (233–234)",
+      "pages": [
+        233,
+        234
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "10.7–10.8 (347–352)",
+      "pages": [
+        347,
+        352
+      ],
+      "role": "also",
+      "note": "Dynamic programming over a sequence of choices; compare the cubic tables"
+    },
+    {
+      "book": "CP4-2",
+      "section": "233",
+      "pages": [
+        233,
+        233
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "109–110, 135–137",
+      "pages": [
+        109,
+        110
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ERK continuation",
+      "pages": [
+        135,
+        137
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1114/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1132/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:149/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1312/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:245/H",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1107/E",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide - Dynamic programming on ranges",
+      "url": "https://usaco.guide/gold/dp-ranges",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Knuth's optimization",
+      "url": "https://cp-algorithms.com/dynamic_programming/knuth-optimization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Matrix chain multiplication",
+      "url": "https://en.wikipedia.org/wiki/Matrix_chain_multiplication",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Optimal binary search tree",
+      "url": "https://en.wikipedia.org/wiki/Optimal_binary_search_tree",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Nussinov algorithm",
+      "url": "https://en.wikipedia.org/wiki/Nussinov_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - CYK algorithm",
+      "url": "https://en.wikipedia.org/wiki/CYK_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Chomsky normal form",
+      "url": "https://en.wikipedia.org/wiki/Chomsky_normal_form",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Catalan number",
+      "url": "https://en.wikipedia.org/wiki/Catalan_number",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "DP-02",
+    "DP-04",
+    "DP-07",
+    "DP-10",
+    "SRC-03",
+    "GRD-02",
+    "GAM-01",
+    "CMB-03"
+  ]
+}

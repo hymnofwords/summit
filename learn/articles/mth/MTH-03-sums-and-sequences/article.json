@@ -1,0 +1,240 @@
+{
+  "id": "MTH-03",
+  "title": "Sums and sequences",
+  "aliases": [
+    "sums and sequences",
+    "series",
+    "arithmetic series",
+    "arithmetic progression",
+    "geometric series",
+    "geometric progression",
+    "sum of i",
+    "sum of squares",
+    "sum of cubes",
+    "closed form",
+    "closed form for a sum",
+    "telescoping",
+    "telescoping sum",
+    "harmonic sum",
+    "harmonic number",
+    "ln n",
+    "n log n sieve",
+    "finite calculus",
+    "forward difference",
+    "falling factorial",
+    "falling power",
+    "summation by parts",
+    "Abel summation",
+    "power sums",
+    "Faulhaber",
+    "sum of i times 2^i",
+    "difference table"
+  ],
+  "summaryLine": "Sums that show up in running times and counting: arithmetic and geometric series (term counts, doubling and halving loops, geometric sums modulo any m), power sums Σi, Σi² and Σi³ with overflow-safe evaluation, telescoping sums and products, harmonic numbers and why a multiples loop costs n ln n, and finite calculus with falling powers and summation by parts for weighted sums.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "math"
+  ],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "MTH-03.01",
+    "MTH-03.02",
+    "MTH-03.03",
+    "MTH-03.04",
+    "MTH-03.05"
+  ],
+  "sources": [
+    {
+      "book": "CM",
+      "section": "ch.2 Sums, 2.1–2.3 (34–46)",
+      "pages": [
+        34,
+        46
+      ],
+      "role": "required",
+      "note": "Sums: notation, sums and recurrences, manipulation of sums; the perturbation method and the difference operator"
+    },
+    {
+      "book": "MCS",
+      "section": "14.1–14.2 (614–621)",
+      "pages": [
+        614,
+        621
+      ],
+      "role": "also",
+      "note": "Sums and asymptotics: closed forms for geometric and arithmetic sums, harmonic numbers, the integral bound"
+    },
+    {
+      "book": "GCP",
+      "section": "A.1 (346)",
+      "pages": [
+        346,
+        346
+      ],
+      "role": "also",
+      "note": "Appendix sums: the formulas for common series in contest form"
+    },
+    {
+      "book": "CPH",
+      "section": "Sums (20)",
+      "pages": [
+        20,
+        20
+      ],
+      "role": "also",
+      "note": "Sum formulas for contest programming (page holds only front matter in this copy)"
+    },
+    {
+      "book": "CM",
+      "section": "34–79",
+      "pages": [
+        34,
+        79
+      ],
+      "role": "also",
+      "note": "Chapter 2 in full: sums, multiple sums, general methods, finite and infinite calculus"
+    },
+    {
+      "book": "MCS",
+      "section": "613–637",
+      "pages": [
+        613,
+        637
+      ],
+      "role": "also",
+      "note": "Sums, approximations and asymptotic notation, a longer treatment"
+    },
+    {
+      "book": "CLRS",
+      "section": "Appendix A, summations (1469–1483)",
+      "pages": [
+        1469,
+        1483
+      ],
+      "role": "also",
+      "note": "Summation formulas and bounds: arithmetic, geometric, harmonic, telescoping"
+    },
+    {
+      "book": "ZTZ",
+      "section": "173–179",
+      "pages": [
+        173,
+        179
+      ],
+      "role": "also",
+      "note": "Sums and sequences problems at several levels"
+    },
+    {
+      "book": "ADM",
+      "section": "63",
+      "pages": [
+        63,
+        63
+      ],
+      "role": "also",
+      "note": "Summations in the analysis of algorithms"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc099_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc153_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc126_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc172_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:arc059_a",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc097_b",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc100_b",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc116_b",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Arithmetic progression",
+      "url": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Geometric series",
+      "url": "https://en.wikipedia.org/wiki/Geometric_series",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Telescoping series",
+      "url": "https://en.wikipedia.org/wiki/Telescoping_series",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Harmonic series",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_series_(mathematics)",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Faulhaber's formula",
+      "url": "https://en.wikipedia.org/wiki/Faulhaber%27s_formula",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Summation by parts",
+      "url": "https://en.wikipedia.org/wiki/Summation_by_parts",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Finite difference",
+      "url": "https://en.wikipedia.org/wiki/Finite_difference",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Falling and rising factorials",
+      "url": "https://en.wikipedia.org/wiki/Falling_and_rising_factorials",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Euler–Mascheroni constant",
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Mascheroni_constant",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Coupon collector's problem",
+      "url": "https://en.wikipedia.org/wiki/Coupon_collector%27s_problem",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "MTH-01",
+    "MTH-02",
+    "NT-01",
+    "SRC-01",
+    "CMB-01",
+    "CON-03"
+  ]
+}

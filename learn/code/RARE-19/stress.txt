@@ -1,0 +1,17 @@
+result: PASS
+tests: 4800
+edgeCases: 22
+seed: 20272219
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: chordal.brute.cpp=sha256:8e7449a241b8bffb9ba822daf9b97a6d5bc6140edd4523b5e3ff9341b3ef64e2 chordal.contest.cpp=sha256:9c2b72621f5ec786b053f562385b4e2ffea6f32559294e77b70efb3617dc3779 chordal.edge.txt=sha256:093070b01e524393e6959bd8783a39412d76527e7eb9ebf7d8a925114f768352 chordal.gen.cpp=sha256:33f652c013904c9996aac4f258a32cfc96e31130903adcd57e8d7065685cdcfe chordal.teach.cpp=sha256:c28f0c54d4e70ef183da2f566aa1571c9ef777acbf829a92cbfb30cddf8fc48e chordal.trace.cpp=sha256:108f6e53f19de8747a4b331ccf01232ad4e23d7bb47b2d5d22239160ab66b034 cliques.brute.cpp=sha256:856ab0104608fa91bcc27129627dac214685c770c2c1eb2a5fd14b5afab3d0e3 cliques.contest.cpp=sha256:e4aa2bf9c3906de2dff28041894b86974d97b28a7f9c3c24e591447444ec1e1e cliques.edge.txt=sha256:abeb8d4f1387f1d5a8b6f26e74e6e4267714a5a5437d4889583d04620765586f cliques.gen.cpp=sha256:75d0eff71404746d1daab29187f696923d686c5afcdfa8547d83228150b2fd49 cliques.teach.cpp=sha256:b693609854c143894e14ec4097b5710a0784c979abd1f8c87717eaabe9fe55c8 cliques.trace.cpp=sha256:093b5979879196d0b96fb318483c67fce4be5008a1b3d25915e5ab4819a8716e colour.brute.cpp=sha256:d88f313356a3653d1905141989845a738471e5f5a40fcf2fcbcf2506e1d1fa52 colour.contest.cpp=sha256:83af08eb1d6281042c8364aba05440adf166ddb1f30b00bbfdea66a8bb2cb6cf colour.edge.txt=sha256:ded555b34f0dc26068d8f976ebbac3dff2172cdf89af8ab33390a522f81b5f86 colour.gen.cpp=sha256:38c9e4414b6a2fba4895cd3dc71601971daff682c41ac303268c7a692967f32d colour.teach.cpp=sha256:897e4c91663284289992aa41fa1868dd436e59d323fcdf330ca270da52da1509 colour.trace.cpp=sha256:5c0c533ff8f3699237d2d99efca43cb2f206db0c5915e6fd18f6bc1a8e83d725 independent.brute.cpp=sha256:2d068a66242fc9c65fb415041ff9b8e09684be856c0327ce37bb9e483750e019 independent.contest.cpp=sha256:7d9141389f44477f5d5c361b6ce84d3a01ef9657f07095d2aa7e4ab7f9062cd1 independent.edge.txt=sha256:8c033c2017583881be2dad301af27218154aad8dc99df731ebfa89dc87b656a2 independent.gen.cpp=sha256:75d0eff71404746d1daab29187f696923d686c5afcdfa8547d83228150b2fd49 independent.teach.cpp=sha256:b3155c0311070650f81fd9ef1917097c6103e4d456d0d927fc3d9527736d37ba independent.trace.cpp=sha256:d886e4031325acfee7ba00d8b6851d7421ce08835aabe4b637782d1bd980f1e9
+testedAt: 2026-12-22T18:44:15Z
+# suite chordal: 1200 random + 6 edge, targets chordal.teach.cpp, chordal.contest.cpp vs chordal.brute.cpp
+# suite colour: 1200 random + 6 edge, targets colour.teach.cpp, colour.contest.cpp vs colour.brute.cpp
+# suite independent: 1200 random + 5 edge, targets independent.teach.cpp, independent.contest.cpp vs independent.brute.cpp
+# suite cliques: 1200 random + 5 edge, targets cliques.teach.cpp, cliques.contest.cpp vs cliques.brute.cpp
+# trace chordal.trace.md regenerated from chordal.trace.cpp
+# trace colour.trace.md regenerated from colour.trace.cpp
+# trace independent.trace.md regenerated from independent.trace.cpp
+# trace cliques.trace.md regenerated from cliques.trace.cpp

@@ -1,0 +1,120 @@
+{
+ "seed": 20270808,
+ "suites": [
+  {
+   "name": "exclude",
+   "targets": [
+    "exclude.teach.cpp",
+    "exclude.contest.cpp"
+   ],
+   "brute": "exclude.brute.cpp",
+   "gen": "exclude.gen.cpp",
+   "edge": "exclude.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "necklace",
+   "targets": [
+    "necklace.teach.cpp",
+    "necklace.contest.cpp"
+   ],
+   "brute": "necklace.brute.cpp",
+   "gen": "necklace.gen.cpp",
+   "edge": "necklace.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bracket",
+   "targets": [
+    "bracket.teach.cpp",
+    "bracket.contest.cpp"
+   ],
+   "brute": "bracket.brute.cpp",
+   "gen": "bracket.gen.cpp",
+   "edge": "bracket.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "grid",
+   "targets": [
+    "grid.teach.cpp",
+    "grid.contest.cpp"
+   ],
+   "brute": "grid.brute.cpp",
+   "gen": "grid.gen.cpp",
+   "edge": "grid.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "identity",
+   "targets": [
+    "identity.teach.cpp",
+    "identity.contest.cpp"
+   ],
+   "brute": "identity.brute.cpp",
+   "gen": "identity.gen.cpp",
+   "edge": "identity.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "band",
+   "targets": [
+    "band.teach.cpp",
+    "band.contest.cpp"
+   ],
+   "brute": "band.brute.cpp",
+   "gen": "band.gen.cpp",
+   "edge": "band.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "exactly",
+   "targets": [
+    "exactly.main.cpp"
+   ],
+   "brute": "exactly.brute.cpp",
+   "gen": "exactly.gen.cpp",
+   "edge": "exactly.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "exclude.trace.cpp",
+   "out": "exclude.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "necklace.trace.cpp",
+   "out": "necklace.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bracket.trace.cpp",
+   "out": "bracket.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "grid.trace.cpp",
+   "out": "grid.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "identity.trace.cpp",
+   "out": "identity.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "band.trace.cpp",
+   "out": "band.trace.md",
+   "build": "release"
+  }
+ ]
+}

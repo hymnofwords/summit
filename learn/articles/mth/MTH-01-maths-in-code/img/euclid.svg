@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Euclid cuts off squares until none is left">
+<title>Euclid cuts off squares until none is left</title>
+<desc>A 252 by 105 rectangle is cut into squares of side 105 twice, leaving 42 by 105; then 42 squares, leaving 21 by 42; then squares of side 21 fill it exactly so gcd is 21.</desc>
+<text x="320" y="26" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">gcd(252, 105) = 21</text>
+<rect x="30" y="44" width="277.2" height="115.5" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="30" y="44" width="115.5" height="115.5" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="87.75" y="106.43" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">105</text>
+<rect x="145.5" y="44" width="115.5" height="115.5" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="203.25" y="106.43" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">105</text>
+<rect x="261" y="44" width="46.2" height="115.5" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="261" y="44" width="46.2" height="46.2" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="284.1" y="71.06" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">42</text>
+<rect x="261" y="90.2" width="46.2" height="46.2" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="284.1" y="117.26" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">42</text>
+<rect x="261" y="136.4" width="46.2" height="23.1" rx="2" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="284.1" y="151.55" font-size="10" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">21</text>
+<text x="320" y="190" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">252 = 2 * 105 + 42</text>
+<text x="320" y="210" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">105 = 2 * 42 + 21</text>
+<text x="320" y="230" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)"> 42 = 2 * 21 + 0   stop: the last non-zero is 21</text>
+<text x="320" y="256" font-size="12.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">gcd(a, b) = gcd(b, a % b);  lcm(a, b) = a / gcd(a, b) * b</text>
+</svg>

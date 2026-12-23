@@ -1,0 +1,147 @@
+{
+  "id": "SRC-10",
+  "title": "Divide and conquer, advanced",
+  "aliases": [
+    "divide and conquer",
+    "recursion tree",
+    "count inversions",
+    "closest pair of points",
+    "master theorem",
+    "CDQ divide and conquer",
+    "3D partial order",
+    "offline dominance counting",
+    "Fenwick tree",
+    "dimension reduction",
+    "divide and conquer on queries",
+    "exclude one item knapsack",
+    "offline queries",
+    "add all but one",
+    "segment of time",
+    "centroid decomposition",
+    "paths in a tree",
+    "count pairs within distance",
+    "small to large",
+    "DSU on tree",
+    "online convolution",
+    "relaxed convolution",
+    "semi-online FFT",
+    "divide and conquer NTT",
+    "self-referential recurrence"
+  ],
+  "summaryLine": "the divide-and-conquer pattern and recursion trees, CDQ divide and conquer (3D partial order), divide and conquer on queries, D&C on trees vs centroid decomposition, online convolution by D&C plus FFT",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "divide and conquer"
+  ],
+  "ladderBlocks": [
+    134
+  ],
+  "modules": [
+    "G02",
+    "G13"
+  ],
+  "sectionOrder": [
+    "SRC-10.01",
+    "SRC-10.02",
+    "SRC-10.03",
+    "SRC-10.04",
+    "SRC-10.05"
+  ],
+  "sources": [
+    {
+      "book": "ERK",
+      "section": "ch.1 \"The Pattern\", \"Recursion Trees\" (49–57)",
+      "pages": [
+        49,
+        57
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.4 (119–183)",
+      "pages": [
+        119,
+        183
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "ch.5 (235–271)",
+      "pages": [
+        235,
+        271
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "39–62",
+      "pages": [
+        39,
+        62
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "1017–1029",
+      "pages": [
+        1017,
+        1029
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:848/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:293/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:601/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1156/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:97/B",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Closest pair",
+      "url": "https://cp-algorithms.com/geometry/nearest_points.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Centroid decomposition",
+      "url": "https://usaco.guide/plat/centroid",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "SRC-01",
+    "ALG-04"
+  ]
+}

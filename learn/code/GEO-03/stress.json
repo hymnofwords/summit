@@ -1,0 +1,165 @@
+{
+ "seed": 20271616,
+ "suites": [
+  {
+   "name": "halfplane",
+   "targets": [
+    "halfplane.teach.cpp",
+    "halfplane.contest.cpp"
+   ],
+   "brute": "halfplane.brute.cpp",
+   "gen": "halfplane.gen.cpp",
+   "edge": "halfplane.edge.txt",
+   "tests": 1000,
+   "compare": "float:0.002"
+  },
+  {
+   "name": "inside",
+   "targets": [
+    "inside.teach.cpp",
+    "inside.contest.cpp"
+   ],
+   "brute": "inside.brute.cpp",
+   "gen": "inside.gen.cpp",
+   "edge": "inside.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "minkowski",
+   "targets": [
+    "minkowski.teach.cpp",
+    "minkowski.contest.cpp"
+   ],
+   "brute": "minkowski.brute.cpp",
+   "gen": "minkowski.gen.cpp",
+   "edge": "minkowski.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "circle",
+   "targets": [
+    "circle.teach.cpp",
+    "circle.contest.cpp"
+   ],
+   "brute": "circle.brute.cpp",
+   "gen": "circle.gen.cpp",
+   "edge": "circle.edge.txt",
+   "tests": 1000,
+   "compare": "float:0.002"
+  },
+  {
+   "name": "enclosing",
+   "targets": [
+    "enclosing.teach.cpp",
+    "enclosing.contest.cpp"
+   ],
+   "brute": "enclosing.brute.cpp",
+   "gen": "enclosing.gen.cpp",
+   "edge": "enclosing.edge.txt",
+   "tests": 1000,
+   "compare": "float:0.002"
+  },
+  {
+   "name": "polar",
+   "targets": [
+    "polar.teach.cpp",
+    "polar.contest.cpp"
+   ],
+   "brute": "polar.brute.cpp",
+   "gen": "polar.gen.cpp",
+   "edge": "polar.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cut",
+   "targets": [
+    "cut.teach.cpp",
+    "cut.contest.cpp"
+   ],
+   "brute": "cut.brute.cpp",
+   "gen": "cut.gen.cpp",
+   "edge": "cut.edge.txt",
+   "tests": 1000,
+   "compare": "float:0.002"
+  },
+  {
+   "name": "space",
+   "targets": [
+    "space.teach.cpp",
+    "space.contest.cpp"
+   ],
+   "brute": "space.brute.cpp",
+   "gen": "space.gen.cpp",
+   "edge": "space.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "simpson",
+   "targets": [
+    "simpson.main.cpp"
+   ],
+   "brute": "simpson.brute.cpp",
+   "gen": "simpson.gen.cpp",
+   "edge": "simpson.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  },
+  {
+   "name": "helly",
+   "targets": [
+    "helly.main.cpp"
+   ],
+   "brute": "helly.brute.cpp",
+   "gen": "helly.gen.cpp",
+   "edge": "helly.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  }
+ ],
+ "traces": [
+  {
+   "src": "halfplane.trace.cpp",
+   "out": "halfplane.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "inside.trace.cpp",
+   "out": "inside.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "minkowski.trace.cpp",
+   "out": "minkowski.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "circle.trace.cpp",
+   "out": "circle.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "enclosing.trace.cpp",
+   "out": "enclosing.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "polar.trace.cpp",
+   "out": "polar.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cut.trace.cpp",
+   "out": "cut.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "space.trace.cpp",
+   "out": "space.trace.md",
+   "build": "release"
+  }
+ ]
+}

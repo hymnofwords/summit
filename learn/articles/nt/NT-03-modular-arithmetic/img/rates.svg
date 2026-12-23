@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A money-changer&#x27;s rate card modulo thirteen">
+<title>A money-changer&#x27;s rate card modulo thirteen</title>
+<desc>A rate card lists, for each divisor from two to six, the number to multiply by instead: two becomes seven, three becomes nine, four becomes ten, five becomes eight and six becomes eleven. To divide three by four, multiply three by ten, thirty, which is four modulo thirteen.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">dividing by b = multiplying by the rate on the card (modulo 13)</text>
+<rect x="40" y="56" width="112" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="96" y="85" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">/2  -&gt;  x7</text>
+<text x="96" y="103" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 x 7 = 14 = 1</text>
+<rect x="170" y="56" width="112" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="226" y="85" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">/3  -&gt;  x9</text>
+<text x="226" y="103" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3 x 9 = 27 = 1</text>
+<rect x="300" y="56" width="112" height="62" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="356" y="85" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">/4  -&gt;  x10</text>
+<text x="356" y="103" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4 x 10 = 40 = 1</text>
+<rect x="430" y="56" width="112" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="486" y="85" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">/5  -&gt;  x8</text>
+<text x="486" y="103" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5 x 8 = 40 = 1</text>
+<rect x="560" y="56" width="112" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="616" y="85" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">/6  -&gt;  x11</text>
+<text x="616" y="103" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6 x 11 = 66 = 1</text>
+<text x="360" y="168" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">example: 3 / 4  =  3 x 10  =  30  =  4  (mod 13)</text>
+<text x="360" y="200" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">check by multiplying back: 4 x 4 = 16 = 3 (mod 13)</text>
+<text x="360" y="236" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">no rate for 0 (and for 13): nobody can undo a multiplication by zero</text>
+<text x="360" y="272" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one rate per divisor: look it up once, use it for every sum</text>
+</svg>

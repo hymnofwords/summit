@@ -1,0 +1,20 @@
+{
+  "name": "summit-2",
+  "version": "2.0.0",
+  "description": "Summit 2.0 — Competitive Programming Training Platform (Curriculum 2.0, Windows x64)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "build-catalog": "node scripts/build-catalog-db.js",
+    "build-ladder": "node scripts/build-ladder-2600.js",
+    "build-books": "node scripts/build-book-registry.js",
+    "build-learn": "node scripts/build-learn.js --draft",
+    "build-learn:strict": "node scripts/build-learn.js --strict",
+    "test": "node --test test/*.test.js",
+    "test:learn-perf": "node scripts/test-learn-perf.js",
+    "verify-cpp": "node scripts/verify-cpp.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

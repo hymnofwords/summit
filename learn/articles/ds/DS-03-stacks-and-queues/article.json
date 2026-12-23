@@ -1,0 +1,238 @@
+{
+  "id": "DS-03",
+  "title": "Stacks and queues",
+  "aliases": [
+    "stack",
+    "queue",
+    "deque",
+    "LIFO",
+    "FIFO",
+    "bracket matching",
+    "balanced parentheses",
+    "undo redo",
+    "monotonic stack",
+    "next greater element",
+    "largest rectangle in a histogram",
+    "queue from two stacks",
+    "stack with max",
+    "min queue",
+    "postfix calculator",
+    "round robin"
+  ],
+  "summaryLine": "Stacks and queues: LIFO and FIFO with arrays and rings and the C++ containers, bracket matching with positions, depth and a postfix calculator, undo and redo with two stacks of records, processing in arrival order (single server, round robin, search by layers, deque), the monotonic stack for next greater element, price spans and the largest rectangle, and a stack with max and a queue with min built from two stacks.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "data structures",
+    "expression parsing"
+  ],
+  "ladderBlocks": [
+    31
+  ],
+  "modules": [
+    "C01"
+  ],
+  "sectionOrder": [
+    "DS-03.01",
+    "DS-03.02",
+    "DS-03.03",
+    "DS-03.04",
+    "DS-03.05",
+    "DS-03.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Other structures\" (51–53)",
+      "pages": [
+        51,
+        53
+      ],
+      "role": "required",
+      "note": "Stack, queue, deque and priority queue in the C++ library, with the small operations of each"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Stacks\", \"Queues\" (121–122)",
+      "pages": [
+        121,
+        122
+      ],
+      "role": "also",
+      "note": "Stack and queue as ordered lists, and how a queue can be kept in a vector with a moving front"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2.6 (101–107)",
+      "pages": [
+        101,
+        107
+      ],
+      "role": "also",
+      "note": "Bracket matching and the postfix calculator as stack problems, plus list and queue exercises"
+    },
+    {
+      "book": "CLRS",
+      "section": "10.1 (344–351)",
+      "pages": [
+        344,
+        351
+      ],
+      "role": "also",
+      "note": "Array implementations of a stack and of a circular queue, with overflow and underflow"
+    },
+    {
+      "book": "CPH",
+      "section": "CPH continuation",
+      "pages": [
+        89,
+        89
+      ],
+      "role": "also",
+      "note": "Nearest smaller elements with a stack and the amortised counting argument"
+    },
+    {
+      "book": "GCP",
+      "section": "74, 134",
+      "pages": [
+        74,
+        74
+      ],
+      "role": "also",
+      "note": "Deque, stack and queue in the standard library"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        134,
+        134
+      ],
+      "role": "also",
+      "note": "Nearest smaller elements with a stack, traced step by step"
+    },
+    {
+      "book": "ARN",
+      "section": "165–171",
+      "pages": [
+        165,
+        171
+      ],
+      "role": "also",
+      "note": "Stack, ring buffer, queue and deque implementations with step-by-step operation tables"
+    },
+    {
+      "book": "EPI",
+      "section": "26–31",
+      "pages": [
+        26,
+        31
+      ],
+      "role": "also",
+      "note": "A stack with a max operation by caching the maximum with each item, and the library calls"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:agc005_a",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc128_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc007_3",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc088_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc151_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc005_3",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc176_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc160_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Stack (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Queue (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Double-ended queue",
+      "url": "https://en.wikipedia.org/wiki/Double-ended_queue",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Circular buffer",
+      "url": "https://en.wikipedia.org/wiki/Circular_buffer",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Reverse Polish notation",
+      "url": "https://en.wikipedia.org/wiki/Reverse_Polish_notation",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Call stack",
+      "url": "https://en.wikipedia.org/wiki/Call_stack",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Round-robin scheduling",
+      "url": "https://en.wikipedia.org/wiki/Round-robin_scheduling",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — All nearest smaller values",
+      "url": "https://en.wikipedia.org/wiki/All_nearest_smaller_values",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Amortized analysis",
+      "url": "https://en.wikipedia.org/wiki/Amortized_analysis",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-03",
+    "LNG-17",
+    "CPX-02",
+    "DS-04",
+    "DS-12",
+    "GR-02",
+    "SRC-02",
+    "SRC-04",
+    "ADH-02"
+  ]
+}

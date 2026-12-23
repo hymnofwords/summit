@@ -1,0 +1,152 @@
+{
+ "seed": 20270421,
+ "suites": [
+  {
+   "name": "completable",
+   "targets": [
+    "completable.teach.cpp",
+    "completable.contest.cpp"
+   ],
+   "brute": "completable.brute.cpp",
+   "gen": "completable.gen.cpp",
+   "edge": "completable.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "crew",
+   "targets": [
+    "crew.teach.cpp",
+    "crew.contest.cpp"
+   ],
+   "brute": "crew.brute.cpp",
+   "gen": "crew.gen.cpp",
+   "edge": "crew.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "unique",
+   "targets": [
+    "unique.teach.cpp",
+    "unique.contest.cpp"
+   ],
+   "brute": "unique.brute.cpp",
+   "gen": "unique.gen.cpp",
+   "edge": "unique.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "buildplan",
+   "targets": [
+    "buildplan.teach.cpp",
+    "buildplan.contest.cpp"
+   ],
+   "brute": "buildplan.brute.cpp",
+   "gen": "buildplan.gen.cpp",
+   "edge": "buildplan.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "critical",
+   "targets": [
+    "critical.teach.cpp",
+    "critical.contest.cpp"
+   ],
+   "brute": "critical.brute.cpp",
+   "gen": "critical.gen.cpp",
+   "edge": "critical.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "through",
+   "targets": [
+    "through.teach.cpp",
+    "through.contest.cpp"
+   ],
+   "brute": "through.brute.cpp",
+   "gen": "through.gen.cpp",
+   "edge": "through.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "oneless",
+   "targets": [
+    "oneless.teach.cpp",
+    "oneless.contest.cpp"
+   ],
+   "brute": "oneless.brute.cpp",
+   "gen": "oneless.gen.cpp",
+   "edge": "oneless.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "firstclash",
+   "targets": [
+    "firstclash.teach.cpp",
+    "firstclash.contest.cpp"
+   ],
+   "brute": "firstclash.brute.cpp",
+   "gen": "firstclash.gen.cpp",
+   "edge": "firstclash.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tidy",
+   "targets": [
+    "tidy.main.cpp"
+   ],
+   "brute": "tidy.brute.cpp",
+   "gen": "tidy.gen.cpp",
+   "edge": "tidy.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "kahn.trace.cpp",
+   "out": "kahn.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dfs.trace.cpp",
+   "out": "dfs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dp.trace.cpp",
+   "out": "dp.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cycle.trace.cpp",
+   "out": "cycle.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "waves.run.cpp",
+   "out": "waves.run.md",
+   "build": "release"
+  },
+  {
+   "src": "paths.run.cpp",
+   "out": "paths.run.md",
+   "build": "release"
+  },
+  {
+   "src": "depth.run.cpp",
+   "out": "depth.run.md",
+   "build": "release"
+  },
+  {
+   "src": "cycle.run.cpp",
+   "out": "cycle.run.md",
+   "build": "release"
+  }
+ ]
+}

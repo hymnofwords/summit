@@ -1,0 +1,67 @@
+{
+  "id": "TR-08",
+  "title": "Centroid decomposition",
+  "aliases": [],
+  "summaryLine": "finding a centroid, the centroid tree, counting paths of length k or between k1 and k2, nearest-marked-node queries, why the cost is O(n log n) or O(n log² n)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "trees",
+    "divide and conquer"
+  ],
+  "ladderBlocks": [
+    104
+  ],
+  "modules": [
+    "F04"
+  ],
+  "sectionOrder": [
+    "TR-08.01",
+    "TR-08.02",
+    "TR-08.03",
+    "TR-08.04",
+    "TR-08.05"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "10.3.1 Centroid decomposition (163–164)",
+      "pages": [
+        163,
+        164
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:frequency_table_of_tree_distance",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc291_h",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:vertex_add_range_contour_sum_on_tree",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:715/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:833/D",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

@@ -1,0 +1,131 @@
+{
+  "id": "ALG-02",
+  "title": "Big integers and fast multiplication",
+  "aliases": [],
+  "summaryLine": "big-number add, subtract and multiply in C++, Karatsuba, why FFT multiplication exists (preview of L7)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "fft"
+  ],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ALG-02.01",
+    "ALG-02.02",
+    "ALG-02.03",
+    "ALG-02.04"
+  ],
+  "sources": [
+    {
+      "book": "ERK",
+      "section": "\"Fast Multiplication\" (58–59)",
+      "pages": [
+        58,
+        59
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.2.4 (96–98)",
+      "pages": [
+        96,
+        98
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Karatsuba's algorithm\" (200–202)",
+      "pages": [
+        200,
+        202
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "3.3 (73–81)",
+      "pages": [
+        73,
+        81
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "257–259",
+      "pages": [
+        257,
+        259
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "73–89",
+      "pages": [
+        73,
+        89
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "562–575",
+      "pages": [
+        562,
+        575
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "504",
+      "pages": [
+        504,
+        504
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:addition_of_big_integers",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:multiplication_of_big_integers",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:division_of_big_integers",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:convolution_mod",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:nikkei2019_final_b",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

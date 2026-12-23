@@ -1,0 +1,94 @@
+{
+  "seed": 20261226,
+  "suites": [
+    {
+      "name": "inv",
+      "targets": [
+        "inv.teach.cpp",
+        "inv.contest.cpp"
+      ],
+      "brute": "inv.brute.cpp",
+      "gen": "inv.gen.cpp",
+      "edge": "inv.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rank",
+      "targets": [
+        "rank.teach.cpp",
+        "rank.contest.cpp"
+      ],
+      "brute": "rank.brute.cpp",
+      "gen": "rank.gen.cpp",
+      "edge": "rank.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "kth",
+      "targets": [
+        "kth.teach.cpp",
+        "kth.contest.cpp"
+      ],
+      "brute": "kth.brute.cpp",
+      "gen": "kth.gen.cpp",
+      "edge": "kth.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "baskets",
+      "targets": [
+        "baskets.teach.cpp",
+        "baskets.contest.cpp"
+      ],
+      "brute": "baskets.brute.cpp",
+      "gen": "baskets.gen.cpp",
+      "edge": "baskets.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "traces": [
+    {
+      "src": "bubble.cpp",
+      "out": "bubble.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "insertion.cpp",
+      "out": "insertion.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "merge.cpp",
+      "out": "merge.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "quick.cpp",
+      "out": "quick.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "counting.cpp",
+      "out": "counting.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "lowerbound.cpp",
+      "out": "lowerbound.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "chooser.cpp",
+      "out": "chooser.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "dutch.cpp",
+      "out": "dutch.trace.md",
+      "build": "release"
+    }
+  ]
+}

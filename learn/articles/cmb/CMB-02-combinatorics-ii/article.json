@@ -1,0 +1,311 @@
+{
+  "id": "CMB-02",
+  "title": "Combinatorics II",
+  "aliases": [
+    "stars and bars",
+    "distribute identical items",
+    "into distinct boxes",
+    "number of solutions of x1 + x2 + ... = n",
+    "non-negative integer solutions",
+    "choose with repetition",
+    "at least one in each box",
+    "non-decreasing sequences",
+    "Catalan number",
+    "balanced bracket sequences",
+    "Dyck path",
+    "never go below zero",
+    "count binary trees",
+    "ways to triangulate",
+    "non-crossing handshakes",
+    "stack-sortable sequences",
+    "ballot problem",
+    "inclusion-exclusion",
+    "at least one of",
+    "divisible by a or b or c",
+    "count the union",
+    "overlapping sets",
+    "either or both",
+    "Venn diagram counting",
+    "divisible by none",
+    "n up to 20 conditions",
+    "iterate over subsets",
+    "bitmask inclusion exclusion",
+    "count surjections",
+    "at least one of many",
+    "upper bounds in stars and bars",
+    "coprime count in a range",
+    "derangement",
+    "nobody gets their own",
+    "no fixed points",
+    "permutation with exactly k fixed points",
+    "secret santa",
+    "hat check problem",
+    "no element in original position",
+    "multinomial",
+    "permutations with repeated letters",
+    "anagrams of a word",
+    "distinct rearrangements",
+    "split n people into labelled groups",
+    "grid paths in three dimensions",
+    "expand (x+y+z)^n",
+    "grid paths with obstacles",
+    "large grid few blocked cells",
+    "first bad cell",
+    "count paths avoiding",
+    "H W up to 100000",
+    "right and down moves",
+    "inclusion exclusion on paths"
+  ],
+  "summaryLine": "stars and bars, Catalan numbers, inclusion–exclusion for two, three and n sets, derangements, multinomials, grid paths that avoid blocked cells",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "combinatorics"
+  ],
+  "ladderBlocks": [
+    62
+  ],
+  "modules": [
+    "C11"
+  ],
+  "sectionOrder": [
+    "CMB-02.01",
+    "CMB-02.02",
+    "CMB-02.03",
+    "CMB-02.04",
+    "CMB-02.05",
+    "CMB-02.06",
+    "CMB-02.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.22 \"Catalan numbers\", \"Inclusion-exclusion\" (220–223)",
+      "pages": [
+        220,
+        223
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.2.2–11.2.3 (177–180)",
+      "pages": [
+        177,
+        180
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(276–287)",
+      "pages": [
+        276,
+        287
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "15.6, 15.9 (675–678, 693–697)",
+      "pages": [
+        675,
+        678
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "MCS continuation",
+      "pages": [
+        693,
+        697
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "6.3–6.4 (223–235)",
+      "pages": [
+        223,
+        235
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "5.1 (166–184)",
+      "pages": [
+        166,
+        184
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "218–223",
+      "pages": [
+        218,
+        223
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "175–180",
+      "pages": [
+        175,
+        180
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "35–40",
+      "pages": [
+        35,
+        40
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "675–697",
+      "pages": [
+        675,
+        697
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "219–235",
+      "pages": [
+        219,
+        235
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "99",
+      "pages": [
+        99,
+        99
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "166–208",
+      "pages": [
+        166,
+        208
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "343",
+      "pages": [
+        343,
+        343
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:57/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:630/G",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1312/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:991/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:340/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:439/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:451/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:559/C",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Stars and bars",
+      "url": "https://cp-algorithms.com/combinatorics/stars_and_bars.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Catalan numbers",
+      "url": "https://cp-algorithms.com/combinatorics/catalan-numbers.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Balanced bracket sequences",
+      "url": "https://cp-algorithms.com/combinatorics/bracket_sequences.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Inclusion-exclusion",
+      "url": "https://cp-algorithms.com/combinatorics/inclusion-exclusion.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Derangement",
+      "url": "https://en.wikipedia.org/wiki/Derangement",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Multinomial theorem",
+      "url": "https://en.wikipedia.org/wiki/Multinomial_theorem",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "CMB-01",
+    "CMB-03",
+    "CMB-04",
+    "NT-04",
+    "DP-02"
+  ]
+}

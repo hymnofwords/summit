@@ -1,0 +1,197 @@
+{
+  "id": "TR-02",
+  "title": "Trees II",
+  "aliases": [
+    "tree diameter",
+    "diameter of a tree",
+    "longest path in a tree",
+    "two BFS diameter",
+    "centre of a tree",
+    "tree center",
+    "radius of a tree",
+    "eccentricity",
+    "farthest node from every node",
+    "all longest paths",
+    "maxLength1 and maxLength2",
+    "toLeaf",
+    "tree DP",
+    "dynamic programming on trees",
+    "take or skip",
+    "maximum independent set on a tree",
+    "maximum weight independent set on a tree",
+    "vertex cover on a tree",
+    "maximum matching on a tree",
+    "minimum dominating set on a tree",
+    "pairs of nodes in a tree",
+    "paths through a node",
+    "number of paths through a vertex",
+    "sum of squares trick",
+    "count paths with length divisible by k",
+    "iterative DFS",
+    "explicit stack DFS",
+    "avoid recursion depth",
+    "subtree sizes",
+    "sum of distances in a tree",
+    "rerooting basics",
+    "centroid as best meeting point",
+    "tree knapsack",
+    "connected subtree of size k",
+    "O(nk) tree knapsack"
+  ],
+  "summaryLine": "Diameter by two searches and by the two best chains, the farthest town from every town, take-or-skip DP (independent set, matching, lamps), counting pairs through a town, iterative DFS for deep trees, subtree sizes (sums of distances, tree knapsack cut at k)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "TR-01"
+  ],
+  "cfTags": [
+    "dfs and similar",
+    "trees",
+    "dp"
+  ],
+  "ladderBlocks": [
+    58
+  ],
+  "modules": [
+    "D06"
+  ],
+  "sectionOrder": [
+    "TR-02.01",
+    "TR-02.02",
+    "TR-02.03",
+    "TR-02.04",
+    "TR-02.05",
+    "TR-02.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Diameter\", \"All longest paths\" (145–148)",
+      "pages": [
+        145,
+        148
+      ],
+      "role": "required",
+      "note": "Shortest statement of both diameter methods (heights with two best chains, and two searches) and the maxLength1/maxLength2 trick for every town"
+    },
+    {
+      "book": "GCP",
+      "section": "10.1.2–10.1.3 (153–155)",
+      "pages": [
+        153,
+        155
+      ],
+      "role": "also",
+      "note": "The same two diameter algorithms with figures, and the drawing of the diameter as a horizontal path that explains the two-search proof"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Dynamic Programming on Trees\" (138–140)",
+      "pages": [
+        138,
+        140
+      ],
+      "role": "also",
+      "note": "Memoised independent set on a tree: the grandchild version and the cleaner take/skip pair of functions"
+    },
+    {
+      "book": "KT",
+      "section": "584–588",
+      "pages": [
+        584,
+        588
+      ],
+      "role": "also",
+      "note": "Section 10.2: why trees are easy for NP-hard problems, the greedy leaf rule and its exchange proof, and weighted independent set by DP"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:580/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:839/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1946/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:161/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1244/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:14/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:2050/G",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1328/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide - DP on Trees",
+      "url": "https://usaco.guide/gold/dp-trees",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Graph center",
+      "url": "https://en.wikipedia.org/wiki/Graph_center",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Longest path problem",
+      "url": "https://en.wikipedia.org/wiki/Longest_path_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Independent set (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Independent_set_(graph_theory)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Matching (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Matching_(graph_theory)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Kőnig's theorem (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/K%C5%91nig%27s_theorem_(graph_theory)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Dominating set",
+      "url": "https://en.wikipedia.org/wiki/Dominating_set",
+      "kind": "reference"
+    },
+    {
+      "title": "cp-algorithms - Depth First Search",
+      "url": "https://cp-algorithms.com/graph/depth-first-search.html",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "TR-01",
+    "GR-02",
+    "GR-06",
+    "DP-01",
+    "DP-02",
+    "TR-03",
+    "TR-05",
+    "TR-08"
+  ]
+}

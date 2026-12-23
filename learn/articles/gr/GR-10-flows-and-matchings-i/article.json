@@ -1,0 +1,278 @@
+{
+  "id": "GR-10",
+  "title": "Flows and matchings I",
+  "aliases": [
+    "maximum flow in a network",
+    "capacities on directed edges",
+    "how much can travel from source to sink",
+    "can this plan be improved",
+    "residual graph",
+    "augmenting path",
+    "undo an earlier choice",
+    "augmenting path method",
+    "Ford Fulkerson",
+    "shortest augmenting path",
+    "breadth first search for a path with room",
+    "small network maximum flow",
+    "integer capacities give integer flow",
+    "exponential worst case",
+    "large maximum flow",
+    "minimum cut",
+    "cheapest set of edges to remove",
+    "separate the source from the sink",
+    "find the cut edges",
+    "layered graph",
+    "blocking flow",
+    "assign each worker at most one job",
+    "pair up two groups",
+    "largest number of pairs",
+    "bipartite matching",
+    "Kuhn augmenting path",
+    "Hopcroft Karp",
+    "grid domino tiling",
+    "routes that share no road",
+    "routes that share no junction",
+    "node splitting",
+    "vertex capacity",
+    "cover all nodes with fewest paths",
+    "longest set of mutually incomparable items",
+    "Dilworth",
+    "can everyone be assigned",
+    "smallest set of rows and columns that covers all marks",
+    "minimum vertex cover",
+    "largest independent set in a bipartite graph",
+    "Hall condition",
+    "why is it impossible",
+    "certificate of no perfect matching",
+    "choose a set with dependencies to maximise profit",
+    "each item goes to one of two sides with a penalty",
+    "project selection",
+    "can the team still win",
+    "schedule exams into slots",
+    "AtCoder Library maxflow",
+    "lower bounds on edges"
+  ],
+  "summaryLine": "flow networks and residual graphs, augmenting paths, Ford–Fulkerson, Edmonds–Karp, Dinic, max-flow = min-cut and finding the cut, bipartite matching (Kuhn), Hopcroft–Karp, edge- and vertex-disjoint paths (node …",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "graphs",
+    "flows",
+    "graph matchings",
+    "schedules"
+  ],
+  "ladderBlocks": [
+    107
+  ],
+  "modules": [
+    "F01",
+    "F13"
+  ],
+  "sectionOrder": [
+    "GR-10.01",
+    "GR-10.02",
+    "GR-10.03",
+    "GR-10.04",
+    "GR-10.05",
+    "GR-10.06",
+    "GR-10.07"
+  ],
+  "sources": [
+    {
+      "book": "ERK",
+      "section": "ch.10–11 Maximum Flows & Minimum Cuts, Applications of Flows and Cuts (345–396)",
+      "pages": [
+        345,
+        396
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "ch.20 (191–203)",
+      "pages": [
+        191,
+        203
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "12.3 (220–228)",
+      "pages": [
+        220,
+        228
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "7.1–7.12 (364–429)",
+      "pages": [
+        364,
+        429
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "8.4–8.5 (156–176)",
+      "pages": [
+        156,
+        176
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.24–25 (869–926)",
+      "pages": [
+        869,
+        926
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "233–242",
+      "pages": [
+        233,
+        242
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        309,
+        309
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "363–429",
+      "pages": [
+        363,
+        429
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "281–286, 571, 580",
+      "pages": [
+        281,
+        286
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ADM continuation",
+      "pages": [
+        571,
+        571
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ADM continuation",
+      "pages": [
+        580,
+        580
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "517–521",
+      "pages": [
+        517,
+        521
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:546/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:498/C",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:510/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:653/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1082/G",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1139/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1473/F",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1404/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Maximum flow, Ford-Fulkerson and Edmonds-Karp",
+      "url": "https://cp-algorithms.com/graph/edmonds_karp.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Dinic",
+      "url": "https://cp-algorithms.com/graph/dinic.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Kuhn's matching",
+      "url": "https://cp-algorithms.com/graph/kuhn_maximum_bipartite_matching.html",
+      "kind": "guide"
+    },
+    {
+      "title": "AtCoder Library - MaxFlow",
+      "url": "https://atcoder.github.io/ac-library/production/document_en/maxflow.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DS-09",
+    "GR-08"
+  ]
+}

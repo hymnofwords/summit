@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" role="img" aria-label="After shrinking the ring">
+<title>After shrinking the ring</title>
+<desc>The ring 2-3-4 has become one outer vertex B, joined to 1 by a matched edge and to 5 by an unmatched edge.</desc>
+<line x1="80" y1="70" x2="220" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="220" y1="70" x2="360" y2="70" stroke="var(--dg-edge-hi)" stroke-width="6"/>
+<line x1="360" y1="70" x2="520" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="63" y="53" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="203" y="53" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="343" y="53" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="503" y="53" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="520" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="80" y="45" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">root</text>
+<text x="220" y="45" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">inner</text>
+<text x="360" y="45" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">outer</text>
+<text x="520" y="45" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">free</text>
+<text x="320" y="140" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">In the small graph the path 0, 1, B, 5 is ordinary.</text>
+<text x="320" y="160" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Opening B gives 0, 1, 2, 4, 3, 5.</text>
+</svg>

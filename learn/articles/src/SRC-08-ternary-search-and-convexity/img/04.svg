@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Stand on the middle house">
+<title>Stand on the middle house</title>
+<desc>Houses at 1, 2, 3, 10, 14. The median is 3. Lines from the median to the others have lengths 2, 1, 7, 11, total 21. Moving to 4 adds 3 and saves 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Stand on the middle house</text>
+<line x1="60" y1="130" x2="600" y2="130" stroke="var(--dg-muted)" stroke-width="1.4"/>
+<line x1="132" y1="102" x2="168" y2="102" stroke="var(--dg-accent)" stroke-width="2.4"/>
+<text x="80" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<line x1="96" y1="78" x2="168" y2="78" stroke="var(--dg-accent)" stroke-width="2.4"/>
+<text x="80" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<line x1="420" y1="158" x2="168" y2="158" stroke="var(--dg-accent)" stroke-width="2.4"/>
+<text x="294" y="153" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">7</text>
+<line x1="564" y1="180" x2="168" y2="180" stroke="var(--dg-accent)" stroke-width="2.4"/>
+<text x="366" y="175" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">11</text>
+<text x="320" y="212" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">at 3: 2 + 1 + 0 + 7 + 11 = 21</text>
+<text x="320" y="232" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">at 4: three houses get further away, only two get closer: 22</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the median has as many houses on the left as on the right</text>
+<rect x="80" y="114" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="96" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="116" y="114" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="132" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="152" y="114" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="168" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="404" y="114" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="548" y="114" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="564" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">14</text>
+</svg>

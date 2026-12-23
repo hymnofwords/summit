@@ -1,0 +1,37 @@
+result: PASS
+tests: 5000
+edgeCases: 35
+seed: 20261220
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: calls.trace.cpp=sha256:b57b7f6953c1911fa294e52486eae5800c4c941c310b5180bfd0084f440d7253 closepairs.brute.cpp=sha256:b1dfa1dfa3f638dd2ea2eb1babf7cf4eed254728a68b0828cd4eb416d6fd9d19 closepairs.contest.cpp=sha256:80584e01c7b31166b54b2192296c8a0822105bd0a6ba1441a5985b85bd2278eb closepairs.edge.txt=sha256:6103c0f49d922969def63efc7facf01f736e4135384be7a7e26918816929567c closepairs.gen.cpp=sha256:a2fb0dc4c33625753eb3612970af4d4a4aa94a4536afe4befc5be4a24bfcedeb closepairs.teach.cpp=sha256:640fb8a56ed2eaa9fe62a008ab8c7f9b17cfd9cddcccb4f07bebad6abe3361c9 closest.cpp=sha256:a6b96ea8dfe64a28101f902b5c8ef5211bcf485786fd24c377b76b465005c155 columns.cpp=sha256:954098dce31ea0b7e21c5f8b192fcdcee717635e49c4a914b5624c8cdbc76865 constants.cpp=sha256:cf52dcbba7e61e4da37ce77892a256afb28e28951fb3bdb49ded51bc7fa92a5c counter.trace.cpp=sha256:cd64b8ac2adedde4fb19fe1be410670633558583d5f62ba94fffd9fcdcebb550 fitlimit.brute.cpp=sha256:1c62a569a9c2a3448a5d475e7333a3d66a97159425a74652967b88a05ec48b8c fitlimit.contest.cpp=sha256:2a067b4dd0bc2fc624f91148a48599768e0a49363df8b0a3dda9ec3c456be75e fitlimit.edge.txt=sha256:5035432e3917523ff545fe454b4047c55a1a3f5c62f798cd7da4151108feda5c fitlimit.gen.cpp=sha256:8e0e991e8251138265ba9473d7b872be49b8d0ba3925ffe8e922f0a36d743c74 fitlimit.teach.cpp=sha256:4cb51167c8d3f3e743dec71c9f90e0dd1504afdfad8d6562b662e3c1edfe7d2e flags.cpp=sha256:f36fa09735f725682321164a8e5cbd80d7ffb38a34899e9c813b44da68f29435 gap.brute.cpp=sha256:f505af3d3900ea13954e854427cf373afbf35a51b98686f78aed00dff1122369 gap.contest.cpp=sha256:4aad55ee71fcf5747c6a6308c248ade6daa837f694ad6b6e7d0a0dd6da124bc6 gap.edge.txt=sha256:516b1c85c5e4e142e667c8e16fdcaceb202ce1925265ddb75b769699dc67d2b5 gap.gen.cpp=sha256:8dcc8a1c2f84173d779e108cd342c401c90c607059df2a2fa8a754e5f2ded75b gap.teach.cpp=sha256:3441efc479eae9d4b3e97ce40df525299b4c0d35fa15d75a48f08111a575bbd1 global-array.cpp=sha256:6cba8f869898da71977dcdff612d8c6598c63451c07d0c339679d515f454e462 growth.cpp=sha256:d51ff59f5b1ad04d966db003a6b2f6ddd39759841d0aaf325733821ec1083962 halving.trace.cpp=sha256:f24db0f56edbe03eb0334086907fa81e425f869de1b07fef44d9aaca67c127c8 handshakes.trace.cpp=sha256:0d276eaa022d6afd68cd964e80c12a499a392ff452550feea8f2f5d6fb76a4a8 harmonic.cpp=sha256:ef99d9a22182685bded577dabbce0521e8fdcad47d14b8c1bd1a34770e4dc604 limits.cpp=sha256:5cf307b87735fbfaf09b5701de0359c7d8c4b293190c35fcf54779c780657b7b logfact.trace.cpp=sha256:232790577deda0f3b4e16a71b36653fb968ca6cfb69a446a3487bc56fe4c4e28 looper.brute.cpp=sha256:6b36fd24bcf5d940454daa2bc6095160aafcb574a8473697e530649fa2031dea looper.contest.cpp=sha256:c111e17e83e91289cf920a8d50b88e4e138af86b619f76ed1f1b6a04d3140167 looper.edge.txt=sha256:938b4b67c88c310fb789f5923f04ae878917bf7a958610c3d82067593b800064 looper.gen.cpp=sha256:29358ec84deb592248cff94da14f75e30127ab892816e5112c6159516eaf435d looper.teach.cpp=sha256:b94c73a18cbe74d30cd64e388ec9ce44d8d4be9ae497a9074b689e42afbf24f8 memory.trace.cpp=sha256:eab6faa50b2f20666ed46dc478eccf3193bbc17cb70864928716b044e8a2bbcf pairsmod.brute.cpp=sha256:9ccfbad3dfb05b2bdf20a00f6707ef90028ebba6fd1a219ef0d0a8e25e3e5977 pairsmod.contest.cpp=sha256:5cc3f2cd1e58f37dce8682d310b54d1ca508239ea611dbf607e3d8ad207913ae pairsmod.edge.txt=sha256:767d3290581dc737159ea215b0217d685175e4f662c106876c0008e4ba5280df pairsmod.gen.cpp=sha256:ef2f9274e534a3cbc173d9f827655b0b88ad2e20f0a09118c8b8ad4d33a3efb4 pairsmod.teach.cpp=sha256:7dcfde3e6c3e8156ebe99dbef15cd9f2b285ab65e95bb854f87abde63be40c08 recurrence.trace.cpp=sha256:180c8caf6d47736f310f0709c3d510d5beaab977ba6ced7c01652eae8955c617 scaling.cpp=sha256:6f35e7c1a78f84cc2ecde746aa21bb18b563978a69ebcf17e5bbcc7df4d0cd5e sizes.cpp=sha256:014863c81abe373e6433f3f4d4099ce7fd53c5a270dcf37b4bfb5af0fb9da1c6 snippets.cpp=sha256:c5759789b4e383b3bbcd092013d6c0025f4299e117625f4e59fbdfab4b7ae76f speed.cpp=sha256:4f5b3674e717ac605bc477186f38150627b78186f613f430cb5939bc06b82113 stack-array.cpp=sha256:54f6b6eef11cac39878058dc46aab8d95d5c84d13664a44ac9b42845f51ee8f4 witness.trace.cpp=sha256:fb10581072064db869396279e81c453d471f703ab5c2f5cd6b09c297c4c30450
+testedAt: 2026-12-20T23:06:34Z
+# suite gap: 1000 random + 6 edge, targets gap.teach.cpp, gap.contest.cpp vs gap.brute.cpp
+# suite pairsmod: 1000 random + 7 edge, targets pairsmod.teach.cpp, pairsmod.contest.cpp vs pairsmod.brute.cpp
+# suite looper: 1000 random + 5 edge, targets looper.teach.cpp, looper.contest.cpp vs looper.brute.cpp
+# suite closepairs: 1000 random + 7 edge, targets closepairs.teach.cpp, closepairs.contest.cpp vs closepairs.brute.cpp
+# suite fitlimit: 1000 random + 10 edge, targets fitlimit.teach.cpp, fitlimit.contest.cpp vs fitlimit.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace handshakes.trace.md regenerated from handshakes.trace.cpp
+# trace calls.trace.md regenerated from calls.trace.cpp
+# trace halving.trace.md regenerated from halving.trace.cpp
+# trace counter.trace.md regenerated from counter.trace.cpp
+# trace recurrence.trace.md regenerated from recurrence.trace.cpp
+# trace witness.trace.md regenerated from witness.trace.cpp
+# trace logfact.trace.md regenerated from logfact.trace.cpp
+# trace memory.trace.md regenerated from memory.trace.cpp
+# run scaling.run.md regenerated from scaling.cpp (exit 0)
+# run speed.run.md regenerated from speed.cpp (exit 0)
+# run closest.run.md regenerated from closest.cpp (exit 0)
+# run constants.run.md regenerated from constants.cpp (exit 0)
+# run columns.run.md regenerated from columns.cpp (exit 0)
+# run growth.run.md regenerated from growth.cpp (exit 0)
+# run limits.run.md regenerated from limits.cpp (exit 0)
+# run harmonic.run.md regenerated from harmonic.cpp (exit 0)
+# run sizes.run.md regenerated from sizes.cpp (exit 0)
+# run global-array.run.md regenerated from global-array.cpp (exit 0)
+# run stack-array.run.md regenerated from stack-array.cpp (exit 3221225725 (0xC00000FD))
+# run flags-release.run.md regenerated from flags.cpp (exit 0)
+# run flags-plain.run.md regenerated from flags.cpp (exit 0)
+# run flags-checking.run.md regenerated from flags.cpp (exit 0)

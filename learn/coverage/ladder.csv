@@ -1,0 +1,1266 @@
+day,learnText,sectionIds
+1,"Install a C++ compiler and an editor. On Windows use MSYS2 (g++) or WSL, plus VS Code with the C/C++ extension. Compile ",LNG-01.02;LNG-01.01
+2,"Create accounts on Codeforces, AtCoder and CSES (cses.fi). In Codeforces settings, turn on 'hide tags for unsolved probl",CON-01.06
+3,"Learn how online judges work: input and output format, sample tests, time limits, and the verdicts (Accepted, Wrong Answ",CON-01.01;CON-01.05
+4,"Set up your two logs (templates at the end of this file): a Lessons log and a Rating log, in Obsidian or a notebook. Rea",CON-02.03
+5,"Make your contest template file (#include <bits/stdc++.h>, fast input/output, main) and one folder per site. Pick a fixe",LNG-02.01;LNG-02.04;CON-02.01
+8,"Printing with cout, '\n' versus endl, reading numbers with cin. Compile, run, and test with the sample input. Read: lear",LNG-03.01;LNG-03.02
+9,Reading t test cases with a loop around your solution. Add the fast I/O line: ios::sync_with_stdio(false); cin.tie(nullp,LNG-03.03;LNG-03.06
+10,"int, long long, double, char, bool, string: what each holds. int overflows above about 2.1 billion, so use long long for",LNG-04.01;LNG-04.02;LNG-04.03
+11,Integer division versus floating-point division. Printing decimals with fixed and setprecision. Why comparing doubles wi,LNG-04.04;LNG-04.06;LNG-03.07
+12,"Arithmetic operators, % (remainder), ++ and --, +=. Operator precedence. Rounding up a division with (a + b - 1) / b. Re",LNG-05.01;LNG-05.02;LNG-05.03;LNG-05.04;LNG-05.05
+15,"Comparison and logical operators (&&, ||, !) and short-circuit evaluation. Write the condition on paper before coding it",LNG-05.06;LNG-05.07
+16,if / else if / else and nested conditions. Test every branch with your own small inputs. Read: learncpp.com: 'Introducti,LNG-06.01;LNG-06.02;LNG-06.06
+17,The ternary operator and switch. Turning a word problem into a clear list of cases.,LNG-06.03;LNG-06.04;LNG-06.05
+18,"Edge cases: n = 1, all values equal, zero, the largest allowed input. Make testing them a habit.",LNG-06.07
+19,"for loops: counting, summing, finding the minimum and maximum of n numbers. Read: learncpp.com: 'Introduction to loops a",LNG-07.01;LNG-07.03
+22,while loops and loops that stop on a condition. Processing a number digit by digit with % 10 and / 10.,LNG-07.01;LNG-07.02
+23,"Loop patterns: counting how many items satisfy a condition, running totals, checking 'does any' and 'do all'.",LNG-07.03
+24,break and continue. Tracing a loop by hand on a small input to find bugs.,LNG-07.04;LNG-07.05
+25,"Nested loops and looping over all pairs (i, j). How the number of steps grows: n² for two loops. Read: learncpp.com: 'Ne",LNG-08.01;LNG-08.02
+26,"Simulation: do exactly what the statement says, step by step.",LNG-08.03
+29,"Careful simulation: off-by-one errors, and updating values in the right order.",LNG-08.04;LNG-08.05
+30,Writing functions: parameters and return values. Why small functions make debugging easier. Read: learncpp.com: 'Introdu,LNG-09.01
+31,Pass by value versus pass by reference (&). const references for big inputs. Where a variable exists (scope).,LNG-09.02;LNG-09.03
+32,"Helper functions: is_prime(n) in O(√n), digit sum, gcd with a loop. Test each function on its own.",LNG-09.06
+33,"Arrays and std::vector: reading n numbers, indexes start at 0, size(). Read: learncpp.com: 'Introduction to std::vector'",LNG-10.01;LNG-10.02
+36,"Common array tasks: sum, maximum, counting, reversing, finding the position of an element.",LNG-10.03
+37,Frequency arrays: counting how often each value appears (for values up to about 10^6).,LNG-10.04
+38,"Vectors of vectors, push_back, resize. What an out-of-range error looks like and how to find it.",LNG-10.05;LNG-10.02;LNG-10.06
+39,"std::string: reading words and whole lines, length, indexing, looping over characters. Read: learncpp.com: 'Introduction",LNG-11.01;LNG-11.02
+40,"Characters are numbers (ASCII): 'a' to 'z', c - 'a', changing case, isdigit and isalpha.",LNG-11.03;LNG-11.04
+43,"Building strings: +=, substr, comparing strings, reversing. Checking palindromes.",LNG-11.05;LNG-11.06;LNG-11.07;LNG-11.08
+44,Counting letters with an array of 26. Simple string simulations.,STR-01.01;LNG-11.03
+45,2D arrays and vector<vector<int>>. Reading a grid of characters; rows and columns. Read: learncpp.com: 'Multidimensional,LNG-12.01;LNG-12.02
+46,"Moving in a grid: the four directions with dr/dc arrays, staying inside the borders.",LNG-12.03;LNG-12.04
+47,Printing patterns and grids. Simulating on a grid.,LNG-12.05;LNG-12.06
+50,"Divisibility, remainders of negative numbers, even and odd tricks. Read: CPH ch. 21 (first pages).",MTH-01.01;MTH-01.02;MTH-01.03
+51,Primes: checking one number in O(√n). Listing all divisors in O(√n).,MTH-01.04;MTH-01.05
+52,"gcd and lcm (std::gcd, std::lcm), and why lcm can overflow.",MTH-01.06;MTH-01.07
+53,What a pointer and a reference are; memory addresses. Why passing big vectors by reference is faster. Read: learncpp.com,LNG-13.01;LNG-13.02
+54,Stack versus heap memory. Global arrays for large sizes. Memory limits: 256 MB is about 64 million ints.,LNG-13.03;LNG-13.04;LNG-13.05
+57,"std::sort on vectors; sorting in reverse. pair<int,int> and how pairs compare. Read: learncpp.com: 'Introduction to stru",LNG-15.01;LNG-15.02;LNG-14.02
+58,A struct with several fields. Sorting with your own comparator (a lambda).,LNG-14.01;LNG-15.03
+59,"Sort, then scan: many easy problems become simple once the data is sorted.",LNG-15.06
+60,"Recursion: a base case and a recursive case. Factorial, Fibonacci, power. What the call stack is. Read: learncpp.com: 'R",LNG-16.01;LNG-16.03;LNG-16.02
+61,"Recursion that builds things: printing all subsets, or all strings of length n.",LNG-16.04
+64,Recursion depth and stack overflow. Turning simple recursion into a loop.,LNG-16.05;LNG-16.06
+65,"vector, string and pair again. sort, reverse, min, max, accumulate, count, find. Read: CPH ch. 4 (Data structures); cppr",LNG-17.01;LNG-17.02;LNG-17.03;LNG-17.08
+66,"set and multiset: unique sorted values; insert, erase, find, count.",LNG-17.04
+67,map and unordered_map: counting things by key; looping over a map in sorted order.,LNG-17.05
+68,"stack, queue, deque, priority_queue: what each one is good for.",LNG-17.06
+71,lower_bound and upper_bound on a sorted vector: binary search with the STL.,SRC-03.02;LNG-17.08
+72,"Big-O: O(1), O(log n), O(n), O(n log n), O(n²). About 10^8 simple steps run in one second. Read: CPH ch. 2 (Time complex",CPX-01.01;CPX-01.03
+73,Reading constraints: n ≤ 10^5 needs O(n log n) or better; n ≤ 500 allows n³; n ≤ 20 allows 2^n. CPH chapter 2.,CPX-01.04;CON-04.02
+74,"Reading verdicts. Compiler warnings (-Wall -Wextra). Sanitizers (-fsanitize=address,undefined) catch out-of-range errors",CON-03.01;CON-03.02;CON-03.03
+75,Testing with your own cases. Printing values to cerr while debugging. assert. Writing a tiny brute force to compare agai,CON-03.06;CON-03.04;CON-03.05;CON-03.07
+85,"The solving routine: read twice, work the samples by hand, write the brute-force idea, look for a pattern, then code. Re",ADH-01.01
+86,"Make small examples on paper to find patterns: what happens when n = 1, 2, 3, 4?",ADH-01.03
+87,"Check your idea before coding: say in one sentence why it works, then hunt for a counterexample.",ADH-01.05
+88,"Reading editorials the right way: read only the first hint, then try again for 15 minutes before reading more.",ADH-01.07
+89,"Reading long statements carefully. Turning each rule into code, line by line. Read: USACO Guide Bronze: Simulation.",ADH-02.01;ADH-02.02
+92,Simulation with counters and flags. Tracing small cases by hand.,ADH-02.03
+93,"Clean-code habits: good names, one function per job, no copy-paste.",ADH-02.04
+94,"Simulation on arrays: positions, swaps, rotations.",ADH-02.05
+95,Speed: aim to solve an 800 problem in under 20 minutes.,ADH-02.06
+96,"Practice day (no new theory). First write the “Implementation and simulation” notes page in your own words: key idea, wh",ADH-02.01
+99,"Try every possibility: when n is small, loop over all options. Read: CPH ch. 5 (Complete search); USACO Guide Bronze: Ba",SRC-01.01;SRC-01.02
+100,Brute force over pairs and triples; count the steps to see if it is fast enough.,SRC-01.03;SRC-01.01
+101,Brute force over all subsets with recursion or bitmasks (n ≤ 20).,SRC-01.04
+102,Brute force over all permutations with next_permutation (n ≤ 8 to 10).,SRC-01.05
+103,Use brute force to check a smarter idea on small inputs.,SRC-01.07
+106,"Sort first: sorted data makes many problems easy (pairs, gaps, matching). Read: CPH ch. 3 and ch. 6; USACO Guide Bronze:",GRD-01.01
+107,The greedy idea: take the best choice at each step. Check it by hunting for a counterexample.,GRD-01.02;GRD-01.07
+108,"Greedy after sorting: match smallest with smallest, or largest with smallest.",GRD-01.03;GRD-01.04
+109,"Sort keys: sort by one value, break ties with another.",GRD-01.05
+110,One-sentence greedy proofs: 'swapping two items never makes it better'.,GRD-01.06
+113,"Practice day (no new theory). First write the “Sorting and simple greedy” notes page in your own words: key idea, when t",SRT-01.01;GRD-01.01
+114,Counting characters with an array of 26. Checking anagrams. Read: USACO Guide Bronze: Ad Hoc Problems.,STR-01.01;STR-01.02
+115,"Palindromes: checking them, building them, counting the changes needed.",STR-01.03
+116,Substrings versus subsequences; brute force over all substrings when n is small.,STR-01.04
+117,Working through a string with two indexes. Comparing strings in dictionary order.,STR-01.05;STR-01.06
+120,"Practice day (no new theory). First write the “Strings in problems” notes page in your own words: key idea, when to use ",STR-01.01
+121,Parity tricks: sums and products of odd and even numbers. Using parity to prove something is impossible. Read: CPH ch. 2,NT-01.01
+122,Floor and ceiling with integers; remainders; fast divisibility checks.,NT-01.02;NT-01.01
+123,"Digits of a number: digit sums, building numbers from digits.",NT-01.03
+124,"gcd and lcm facts: gcd(a, b) = gcd(a, b - a); lcm(a, b) = a / gcd(a, b) * b.",NT-01.04
+127,Primes and divisors in O(√n); counting divisors.,NT-01.05;NT-01.06
+128,"Practice day (no new theory). First write the “Number basics for contests” notes page in your own words: key idea, when ",NT-01.01
+129,Frequency arrays for small values; map for large values. Read: USACO Guide Bronze: Introduction to Sets & Maps.,DS-01.01;DS-01.02
+130,"Counting pairs of equal values: for each value seen c times, add c·(c-1)/2.",DS-01.03
+131,"Grouping by a key, for example by remainder or by first letter.",DS-01.04
+134,"Practice day (no new theory). First write the “Counting with arrays and maps” notes page in your own words: key idea, wh",DS-01.01
+135,Prefix sums: the sum of any range in O(1) after O(n) setup. Read: USACO Guide Silver: Introduction to Prefix Sums; CPH c,DS-02.01
+136,Counting with prefix sums: how many items in a range satisfy something.,DS-02.02
+137,Difference arrays: add a value to a whole range in O(1).,DS-02.03
+138,"Practice day (no new theory). First write the “Prefix sums” notes page in your own words: key idea, when to use it, and ",DS-02.01
+141,Two pointers on a sorted array: find a pair with a given sum. Read: USACO Guide Silver: Two Pointers; CPH ch. 8.1.,SRC-02.01
+142,Sliding window: the longest segment that satisfies a condition.,SRC-02.02
+143,Two pointers on two arrays: merging and comparing.,SRC-02.03
+144,"Practice day (no new theory). First write the “Two pointers and sliding windows” notes page in your own words: key idea,",SRC-02.01
+145,Binary search on a sorted array; lower_bound and upper_bound. Read: CPH ch. 3.3; Codeforces EDU (ITMO Academy) course 'B,SRC-03.01;SRC-03.02
+148,A binary search that never goes off by one: the lo/hi loop with a clear rule for what each side means.,SRC-03.03
+149,"Binary search on the answer: 'can we do it with X?' is false, false, …, true, true.",SRC-05.01
+150,Binary search on real numbers: a fixed number of iterations (for example 100).,SRC-03.04
+151,"Practice day (no new theory). First write the “Binary search” notes page in your own words: key idea, when to use it, an",SRC-03.01
+152,"Binary representation. &, |, ^, ~, <<, >>. Checking and setting bit i. Read: CPH ch. 10; Bitwise Operations for Competit",BITS-01.01;BITS-01.04
+155,"XOR facts: a^a = 0, a^0 = a; XOR over a range with prefix XOR.",BITS-01.05;BITS-01.06
+156,Masks: list all subsets of n items (n ≤ 20).,BITS-01.07
+157,"Practice day (no new theory). First write the “Binary and bit operations” notes page in your own words: key idea, when t",BITS-01.01
+158,What 'print any valid answer' problems look like. Start from the simplest pattern. Read: Codeforces problemset filtered ,ADH-03.01
+159,"Build answers for small n by hand, then generalise.",ADH-03.02;ADH-03.03
+162,Impossibility: find when no answer exists (often a parity or counting argument).,ADH-03.04
+163,"Patterns with permutations, such as 2 4 6 … 1 3 5 ….",ADH-03.05
+164,Practice day (no new theory). First write the “Constructive problems: first steps” notes page in your own words: key ide,ADH-03.01
+165,A stack for matching brackets and for undo; a queue for processing in order. Read: USACO Guide Silver: Stacks.,DS-03.01;DS-03.02;DS-03.03;DS-03.04
+166,Monotonic stack idea: the nearest smaller element to the left.,DS-03.05
+169,"Practice day (no new theory). First write the “Stacks and queues in problems” notes page in your own words: key idea, wh",DS-03.01
+170,Backtracking: build a solution step by step and undo the last step. Read: CPH ch. 5.2 to 5.4; USACO Guide Bronze: Comple,SRC-04.01
+171,N-queens style search; cutting off branches that can't work (pruning).,SRC-04.02;SRC-04.03
+172,"Generating permutations, subsets and combinations recursively.",SRC-04.04;SRC-04.05
+173,"Practice day (no new theory). First write the “Recursion and backtracking” notes page in your own words: key idea, when ",SRC-04.01
+176,Finish the CSES Introductory Problems you have not solved yet. Re-solve any you needed help with. Read: cses.fi/problems,CON-06.01
+177,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-04.01;CON-05.01;CON-06.01
+178,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-04.01;CON-05.01;CON-06.01
+179,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-04.01;CON-05.01;CON-06.01
+180,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-04.01;CON-05.01;CON-06.01
+183,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-04.01;CON-05.01;CON-06.01
+184,Speed drill: three 800 problems in 45 minutes.,CON-05.01
+185,"Virtual Codeforces Div. 4 at home (A to D), then upsolve.",CON-04.01;CON-05.01
+186,"Virtual AtCoder ABC (A to C), then upsolve.",CON-04.01;CON-05.01
+187,Phase review: list the 5 ideas you used most and add them to your notes.,CON-04.01;CON-05.01
+197,set and multiset: lower_bound on a set; erase one copy from a multiset with s.erase(s.find(x)). Read: CPH ch. 4; USACO G,LNG-18.01;LNG-18.02
+198,map with pair or struct keys; looping in order; prev and next iterators.,LNG-18.03;LNG-18.04
+199,priority_queue as a min-heap (greater<>) and with pairs; comparators for structs.,LNG-18.05
+200,"unordered_map traps (anti-hash tests, slow worst case) and when to use map instead.",LNG-18.06
+201,Coordinate compression with a sorted vector + lower_bound.,LNG-18.07
+204,"Practice day (no new theory). First write the “STL mastery” notes page in your own words: key idea, when to use it, and ",LNG-18.01
+205,Custom sort orders and stable_sort. Read: CPH ch. 3; USACO Guide Silver: Custom Comparators and Coordinate Compression.,SRT-02.01;SRT-02.02
+206,"Event sweep: sort start and end points, then scan (for example, the most overlaps at once).",SRT-02.05
+207,Coordinate compression: map huge values to 0..k-1.,SRT-02.04
+208,Sorting by a derived key (for example a - b) so that a greedy works.,SRT-02.03
+211,"Practice day (no new theory). First write the “Sorting deeper and sweep line” notes page in your own words: key idea, wh",LNG-15.01;SRT-01.01;SRT-02.01
+212,Greedy by earliest finishing time: activity selection. Read: CPH ch. 6; USACO Guide Silver: Greedy Algorithms with Sorti,GRD-02.01
+213,Exchange argument: prove a greedy by swapping two neighbouring choices.,GRD-02.02
+214,Deadlines and scheduling: sort by length or by deadline.,GRD-02.02;SRT-02.07
+215,Greedy with a priority queue: always take the current best option.,GRD-02.03
+218,Greedy on strings: build the smallest answer in dictionary order.,GRD-02.03
+219,When greedy fails: find a counterexample fast with a brute force.,GRD-02.06;GRD-01.07
+220,Greedy with sorting on two keys.,GRD-02.04
+221,"Practice day (no new theory). First write the “Greedy algorithms” notes page in your own words: key idea, when to use it",GRD-02.01
+222,"Recap: a yes/no function that changes only once; the lo/hi template you trust. Read: Codeforces EDU 'Binary Search', Ste",SRC-05.01
+225,"Codeforces EDU Binary Search, Step 2 lessons.",SRC-05.02
+226,"Minimise the maximum, or maximise the minimum, with binary search.",SRC-05.02
+227,"Binary search plus a greedy check (for example, split an array into k parts).",SRC-05.03
+228,Binary search on real values.,SRC-05.04
+229,Binary search with prefix sums.,SRC-05.05
+232,"Codeforces EDU Binary Search, Step 3 lessons.",SRC-05.05
+233,"Practice day (no new theory). First write the “Binary search on the answer” notes page in your own words: key idea, when",SRC-05.01
+234,"Codeforces EDU Two Pointers Method, Step 1: merging and counting. Read: Codeforces EDU 'Two Pointers Method'.",SRC-06.04
+235,Step 2: segments with a good property (the shortest and the longest).,SRC-06.02
+236,Counting good segments with two pointers.,SRC-06.01
+239,Two pointers plus a frequency map (distinct values in a window).,SRC-06.03
+240,"Codeforces EDU Two Pointers Method, Step 3.",SRC-06.04
+241,"Practice day (no new theory). First write the “Two pointers deeper” notes page in your own words: key idea, when to use ",SRC-06.01
+242,2D prefix sums for rectangle sums. Read: USACO Guide Silver: More on Prefix Sums.,DS-05.01
+243,Prefix sums + a hash map: count subarrays whose sum is k.,DS-05.02
+246,Prefix sums modulo m: subarrays whose sum is divisible by m.,DS-05.03
+247,"Prefix XOR, and difference arrays in 2D.",DS-05.05;DS-05.04
+248,"Practice day (no new theory). First write the “Prefix sums 2.0” notes page in your own words: key idea, when to use it, ",DS-05.01
+249,Sieve of Eratosthenes up to 10^7: time and memory. Read: CPH ch. 21; cp-algorithms: Sieve of Eratosthenes; USACO Guide G,NT-02.01
+250,Smallest-prime-factor sieve: factorise many numbers fast.,NT-02.02
+253,Number of divisors and sum of divisors from the prime factorisation.,NT-02.04
+254,"gcd tricks: gcd of an array, gcd of differences.",NT-02.05
+255,Divisors of every number up to n with a harmonic loop (n/1 + n/2 + … ≈ n ln n).,NT-02.06
+256,"Prime factor thinking in problems (for example, making a product a perfect square).",NT-02.07
+257,"Practice day (no new theory). First write the “Number theory I” notes page in your own words: key idea, when to use it, ",NT-02.01
+260,Why answers are printed modulo 10^9+7. Adding and multiplying under a modulus. Read: CPH ch. 21.2; cp-algorithms: Binary,NT-03.01;NT-03.02;NT-03.03
+261,Fast exponentiation (binary power) in O(log b).,NT-03.04
+262,Modular inverse with Fermat's little theorem when the modulus is prime.,NT-03.05
+263,Subtraction under a modulus without negative results.,NT-03.03
+264,"Practice day (no new theory). First write the “Modular arithmetic” notes page in your own words: key idea, when to use i",NT-03.01
+274,Counting rules: sum and product; permutations and combinations. Read: CPH ch. 22; Complete Probability/Combinatorics Pra,CMB-01.01;CMB-01.02;CMB-01.03
+275,nCr with precomputed factorials and inverse factorials modulo p.,CMB-01.04
+276,Pascal's triangle for small n; nCr identities.,CMB-01.03;CMB-01.06
+277,The pigeonhole principle in contest problems.,CMB-01.07
+278,Counting the complement: total minus bad.,CMB-01.01
+281,"Practice day (no new theory). First write the “Basic combinatorics” notes page in your own words: key idea, when to use ",CMB-01.01
+282,"Bit tricks: lowest set bit (x & -x), popcount, removing the lowest bit. Read: CPH ch. 10; USACO Guide Silver: Introducti",BITS-02.01;BITS-02.02;BITS-02.03
+283,Building the answer bit by bit from the highest bit.,BITS-02.04
+284,XOR of subarrays with prefix XOR.,BITS-02.05
+285,Looping over all subsets of a mask.,BITS-02.06
+288,"Practice day (no new theory). First write the “Bitmasks deeper” notes page in your own words: key idea, when to use it, ",BITS-02.01
+289,Backtracking with pruning; ordering choices so wrong branches fail early. Read: CPH ch. 5.4 and 5.5.,SRC-07.01;SRC-07.02
+290,Grid path search with strong pruning (the CSES Grid Path Description problem).,SRC-07.03
+291,Meet in the middle: split the search into two halves (preview).,SRC-07.05
+292,"Practice day (no new theory). First write the “Backtracking deeper” notes page in your own words: key idea, when to use ",SRC-07.01
+295,"What a graph is; adjacency lists; reading edges. Read: CPH ch. 11-12; USACO Guide Silver: Depth First Search, Flood Fill",GR-01.01;GR-01.02;GR-01.06
+296,Depth-first search (DFS): visiting everything reachable from a node.,GR-02.01
+297,Connected components and how to count them.,GR-02.02
+298,Grids as graphs; flood fill.,GR-02.03
+299,Breadth-first search (BFS): shortest paths when every edge has length 1.,GR-02.04
+302,Rebuilding the path from BFS parent links.,GR-02.05
+303,Bipartite check with two colours.,GR-02.06
+304,"Practice day (no new theory). First write the “Graphs I: DFS and BFS” notes page in your own words: key idea, when to us",GR-01.01;GR-02.01
+305,"Trees: n nodes, n-1 edges, no cycles. Rooting a tree. Read: CPH ch. 14.1; USACO Guide Silver: Introduction to Tree Algor",TR-01.01;TR-01.02
+306,"DFS on a tree: parent, depth, subtree size.",TR-01.03;TR-01.04
+309,Tree problems with simple DFS counts.,TR-01.05
+310,"Practice day (no new theory). First write the “Trees I” notes page in your own words: key idea, when to use it, and the ",TR-01.01
+311,What DP is: states and transitions. Fibonacci with memoisation versus a table. Read: CPH ch. 7; USACO Guide Gold: Introd,DP-01.01;DP-01.02
+312,Counting ways (Dice Combinations).,DP-01.03
+313,Minimum-cost DP (Minimizing Coins).,DP-01.04
+316,When order matters and when it doesn't (Coin Combinations I versus II).,DP-01.05
+317,DP on steps and digits (Removing Digits).,DP-01.06
+318,"DP on grids (Grid Paths I, Minimal Grid Path).",DP-01.07
+319,"AtCoder EDPC A to C: Frog 1, Frog 2, Vacation.",DP-01.04;DP-01.08
+320,Write the meaning of the state in words before coding any DP.,DP-01.09
+323,"Work through the CSES Sorting and Searching problems you haven't solved. Read: cses.fi/problemset, Sorting and Searching",CON-06.02
+324,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+325,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+326,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+327,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+330,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+331,"Ad-hoc problems: no standard algorithm, just the key observation. Read: Codeforces blog 85172; Codeforces problemset 'co",ADH-04.01
+332,Invariants: something that never changes tells you what is impossible.,ADH-04.02
+333,"Constructive: small cases, then a pattern, then the general rule.",ADH-04.03
+334,Constructions on strings and permutations.,ADH-04.04
+337,Read the problem from the answer's side: what must any valid answer look like?,ADH-04.05
+338,"Practice day (no new theory). First write the “Constructive and ad-hoc” notes page in your own words: key idea, when to ",ADH-04.01
+339,"How interactive problems work: flush after every output, a limited number of questions. Read: Codeforces 'Interactive Pr",ADH-05.01;ADH-05.02;ADH-05.03
+340,Binary search by asking questions.,ADH-05.04
+341,"Virtual Codeforces Div. 3, then list the 5 ideas you used most in this phase.",CON-06.01
+351,Multi-source BFS: start from many nodes at once. Read: CPH ch. 12; cp-algorithms: 0-1 BFS.,GR-03.01
+352,0-1 BFS with a deque (edges of weight 0 or 1).,GR-03.02
+353,BFS on states (position plus extra information).,GR-03.03
+354,Cycle detection in undirected graphs.,GR-03.04
+355,"Cycle detection in directed graphs with three colours (white, grey, black).",GR-03.04
+358,Finding and printing a cycle.,GR-03.05
+359,Graph modelling: turning a story into nodes and edges.,GR-03.06
+360,Practice day (no new theory). First write the “Graphs II: BFS variants and cycles” notes page in your own words: key ide,GR-03.01
+361,Dijkstra with a priority queue; why it fails with negative edges. Read: CPH ch. 13; USACO Guide Gold: Shortest Paths wit,GR-04.01
+362,Dijkstra details: skip outdated queue entries; use long long distances.,GR-04.01
+365,"Dijkstra on states (for example, with one discount coupon).",GR-04.02
+366,Counting shortest paths; fewest and most edges among shortest paths.,GR-04.02;GR-04.03
+367,Bellman-Ford; detecting negative cycles.,GR-04.03
+368,Floyd-Warshall for all pairs (n ≤ 500).,GR-04.04
+369,The k shortest routes with a priority queue.,GR-04.05
+372,Which shortest-path algorithm when: write a decision table in your notes.,GR-04.06
+373,"Practice day (no new theory). First write the “Shortest paths” notes page in your own words: key idea, when to use it, a",GR-04.01
+374,"DSU: find with path compression, union by size. Read: cp-algorithms: Disjoint Set Union; Codeforces EDU 'Disjoint Sets U",DS-06.01
+375,"Codeforces EDU DSU, Step 1.",DS-06.02
+376,"DSU with extra data per set (size, minimum, maximum, sum).",DS-06.03
+379,Offline trick: add edges in reverse to handle deletions.,DS-06.04
+380,"Codeforces EDU DSU, Step 2.",DS-06.05
+381,DSU that tracks parity (is the graph still bipartite?).,DS-06.05
+382,"Practice day (no new theory). First write the “Disjoint set union (DSU)” notes page in your own words: key idea, when to",DS-06.01
+383,Kruskal's algorithm with DSU. Read: CPH ch. 15; USACO Guide Gold: Minimum Spanning Trees.,GR-05.01
+386,Prim's algorithm with a priority queue.,GR-05.02
+387,MST facts: the cut rule and the cycle rule; can a given edge be in some MST?,GR-05.04;GR-05.05
+388,"Practice day (no new theory). First write the “Minimum spanning trees” notes page in your own words: key idea, when to u",GR-05.01
+389,Topological order with Kahn's algorithm (in-degrees). Read: CPH ch. 16; USACO Guide Gold: Topological Sort.,GR-06.01
+390,Topological order with DFS finishing times.,GR-06.02
+393,"DP over a DAG: longest path, counting paths.",GR-06.03
+394,Detecting that no order exists (a cycle).,GR-06.04
+395,"Practice day (no new theory). First write the “DAGs and topological sort” notes page in your own words: key idea, when t",GR-06.01
+396,Tree diameter with two DFS/BFS passes. Read: CPH ch. 14; USACO Guide Gold: DP on Trees - Introduction.,TR-02.01
+397,The farthest node from every node (two passes; preview of rerooting).,TR-02.02
+400,"Tree DP: take a node or skip it (maximum matching, independent set).",TR-02.03
+401,"Counting on trees: pairs of nodes, paths through a node.",TR-02.04
+402,Iterative DFS to avoid stack overflow on very deep trees.,TR-02.05
+403,Tree DP with subtree sizes.,TR-02.06
+404,"Practice day (no new theory). First write the “Trees II” notes page in your own words: key idea, when to use it, and the",TR-02.01
+407,"0/1 knapsack (Book Shop); saving memory with a single row. Read: CPH ch. 7; USACO Guide Gold: Knapsack DP, Paths on Grid",DP-02.01
+408,Knapsack on values instead of weights (EDPC E Knapsack 2).,DP-02.01
+409,Subset sums (Money Sums).,DP-02.02
+410,Array Description: keep the last value in the state.,DP-02.02
+411,Edit distance and LCS: DP on two strings.,DP-02.03
+414,Longest increasing subsequence in O(n log n) with lower_bound.,DP-02.03
+415,Counting Towers: choosing states carefully.,DP-02.04
+416,EDPC D Knapsack 1 and E Knapsack 2 side by side.,DP-02.01
+417,"EDPC F LCS: print the answer, not only its length.",DP-02.03
+418,EDPC H Grid 1 and I Coins (a probability DP).,DP-02.05
+421,EDPC K Stones (a game DP) and L Deque.,DP-02.05
+422,Speeding up transitions with prefix sums (EDPC M Candies).,DP-02.06
+423,Projects: DP + sorting + binary search.,DP-02.04
+424,Two Sets II: counting subsets with a target sum.,DP-02.02
+425,Top-down (memo) versus bottom-up; choosing the order of the loops.,DP-02.06
+428,Debugging a DP: print the table for a tiny input.,DP-02.07
+429,Mountain Range and other mixed DP.,DP-02.05
+430,"Practice day (no new theory). First write the “Dynamic programming II” notes page in your own words: key idea, when to u",DP-02.01
+431,"DP over intervals [l, r]: loop by interval length. Read: USACO Guide Gold: Range DP.",DP-03.01
+432,A game on an interval (Removal Game).,DP-03.02
+435,Cutting problems (Rectangle Cutting).,DP-03.03
+436,Merging neighbours with a cost (EDPC N Slimes).,DP-03.04
+437,"Practice day (no new theory). First write the “Interval DP” notes page in your own words: key idea, when to use it, and ",DP-03.01
+438,"Extended Euclid: solving ax + by = gcd(a, b). Read: cp-algorithms: Extended Euclidean Algorithm, Euler's totient functio",NT-04.01
+439,Modular inverse when the modulus is not prime (with extended Euclid).,NT-04.03
+442,Linear sieve; Euler's totient φ(n) for one number and for all numbers up to n.,NT-04.04;NT-04.05
+443,Divisor sums and multiplicative functions.,NT-04.06
+444,Sum of floor(n / i) in O(√n) by grouping equal values.,NT-04.07
+445,Exponent towers: a^(b^c) mod p with Fermat's little theorem.,NT-04.08
+446,"Practice day (no new theory). First write the “Number theory II” notes page in your own words: key idea, when to use it,",NT-04.01
+456,Stars and bars: sharing identical items. Read: CPH ch. 22; USACO Guide Gold: Combinatorics.,CMB-02.01
+457,Catalan numbers and bracket sequences.,CMB-02.02
+458,"Inclusion-exclusion with 2 and 3 sets, then with any number.",CMB-02.04
+459,Derangements (Christmas Party).,CMB-02.05
+460,Arrangements with repeated letters (Creating Strings II).,CMB-02.06
+463,Counting grid paths that avoid blocked cells (preview).,CMB-02.07
+464,"Practice day (no new theory). First write the “Combinatorics II” notes page in your own words: key idea, when to use it,",CMB-02.01
+465,Probability basics; expected value; linearity of expectation. Read: CPH ch. 24; Codeforces blog 62690 (expected value).,PRB-01.01;PRB-01.05;PRB-01.06
+466,Expected value with DP over states.,PRB-01.07
+467,Probabilities modulo p (a fraction becomes a modular inverse).,PRB-01.08
+470,Classics: expected number of distinct values; expected maximum.,PRB-01.09
+471,"Practice day (no new theory). First write the “Probability and expected value” notes page in your own words: key idea, w",PRB-01.01
+472,"Static queries: prefix sums again; sparse table for range minimum in O(1). Read: CPH ch. 9; cp-algorithms: Fenwick Tree,",DS-07.01
+473,"Fenwick tree (BIT): point update, prefix sum.",DS-07.02
+474,Fenwick tree for range update + point query.,DS-07.02
+477,Counting inversions with a Fenwick tree.,DS-07.03
+478,Finding the k-th element with a Fenwick tree.,DS-07.04
+479,"Choosing between prefix sums, sparse table and BIT.",DS-07.05
+480,"Practice day (no new theory). First write the “Range queries I” notes page in your own words: key idea, when to use it, ",DS-07.01
+481,"The segment tree idea: a tree of ranges. Build, point update, range query. Read: Codeforces EDU 'Segment Tree, part 1'; ",DS-08.01
+484,"Codeforces EDU Segment Tree part 1, Step 1 (sum and minimum).",DS-08.01
+485,Minimum plus how many times it appears.,DS-08.02
+486,"EDU Segment Tree part 1, Step 2 (maximum subarray sum, the k-th one).",DS-08.02
+487,Finding the first element ≥ x by walking down the tree.,DS-08.03
+488,"EDU Segment Tree part 1, Step 3 (inversions, nested segments).",DS-08.04
+491,The iterative (bottom-up) segment tree for speed.,DS-08.05
+492,"Practice day (no new theory). First write the “Segment tree I” notes page in your own words: key idea, when to use it, a",DS-08.01
+493,Polynomial hashing: the hash of any substring in O(1); choosing base and modulus. Read: CPH ch. 26; cp-algorithms: Strin,STR-02.01
+494,Double hashing and surviving anti-hash tests.,STR-02.01
+495,Prefix function (KMP): borders and pattern matching.,STR-02.03
+498,Z-function and its uses.,STR-02.04
+499,Comparing substrings with hashing + binary search (longest common prefix).,STR-02.02
+500,String periods and borders.,STR-02.05
+501,"When to use hashing, KMP or Z.",STR-02.07
+502,"Practice day (no new theory). First write the “Strings I” notes page in your own words: key idea, when to use it, and th",STR-02.01
+505,Bitwise greedy: decide the bits from high to low. Read: CPH ch. 10.,BITS-03.01
+506,AND and OR over ranges: values change at most about 30 times.,BITS-03.02
+507,"XOR tricks in problems (pairs, prefix XOR).",BITS-03.03
+508,"Practice day (no new theory). First write the “Bits II” notes page in your own words: key idea, when to use it, and the ",BITS-03.01
+509,Winning and losing positions; solving small games by DP. Read: CPH ch. 25; Codeforces blog 63054 (game theory).,GAM-01.01;GAM-01.02
+512,Nim: XOR of the pile sizes.,GAM-01.04
+513,Symmetry and pairing strategies.,GAM-01.05
+514,"Practice day (no new theory). First write the “Game theory I” notes page in your own words: key idea, when to use it, an",GAM-01.01
+515,Build the answer backwards from the end. Read: Codeforces problemset 'constructive algorithms'.,ADH-06.01
+516,"Decide possibility first, with parity and counting.",ADH-06.02
+519,Greedy plus an exchange proof at 1500.,ADH-06.03
+520,Constructions on graphs and trees.,ADH-06.04
+521,Permutation constructions.,ADH-06.05
+522,Construction problems from the CSES set.,ADH-06.04
+523,Practice day (no new theory). First write the “Constructive and greedy at 1400-1700” notes page in your own words: key i,ADH-06.01
+526,Practice day (no new theory): harder problems on Constructive and greedy at 1400-1700.,ADH-06.01
+527,"Build a snippet library: DSU, BIT, segment tree, modpow, nCr, Dijkstra. Write each from memory and test it. Read: Snippe",CON-07.02
+528,"Contest routine: read A to C first, check limits, decide order, know when to switch problems.",LNG-02.01;CON-07.01
+529,Stress testing: brute force + random generator + a compare script.,CON-07.03
+530,Finish the CSES Sorting and Searching set and start the Sliding Window set. Read: cses.fi/problemset.,CON-06.02
+533,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+534,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+535,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+536,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+537,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-06.01
+540,Practice day (no new theory).,CON-07.01
+541,Practice day (no new theory).,CON-07.01
+542,Practice day (no new theory).,CON-07.01
+543,Practice day (no new theory).,CON-07.01
+544,Practice day (no new theory).,CON-07.01
+547,Practice day (no new theory).,CON-07.01
+548,Practice day (no new theory).,CON-07.01
+549,Practice day (no new theory).,CON-07.01
+550,Practice day (no new theory).,CON-07.01
+551,Practice day (no new theory).,CON-07.01
+561,"Lazy propagation: put off updates to the children until needed. Read: Codeforces EDU 'Segment Tree, part 2'; USACO Guide",DS-09.01
+562,Range add + range sum.,DS-09.02
+563,Range assign + range sum; combining assign and add.,DS-09.03
+564,"Codeforces EDU Segment Tree part 2, Step 1 (mass changes without push).",DS-09.02
+565,"EDU part 2, Step 2 (lazy propagation).",DS-09.01
+568,Range add + range minimum; counting minimums.,DS-09.02;DS-09.04
+569,Arithmetic-progression updates (Polynomial Queries).,DS-09.05
+570,"EDU part 2, Step 3.",DS-09.03
+571,Write one generic lazy segment tree you can reuse.,DS-09.06
+572,How to use the AtCoder Library lazy segment tree.,DS-09.07
+575,"Practice day (no new theory). First write the “Lazy segment tree” notes page in your own words: key idea, when to use it",DS-09.01
+576,Practice day (no new theory): harder problems on Lazy segment tree.,DS-09.01
+577,"Nodes that carry several values (best prefix, best suffix, best inside). Read: USACO Guide Platinum: Segment Tree Range ",DS-10.01
+578,Walking down the tree to find the k-th element or the first good position.,DS-10.02
+579,Offline queries sorted by right end + BIT (distinct values in a range).,DS-10.03
+582,"Merge sort tree: 'how many values ≤ x in [l, r]'.",DS-10.04
+583,Segment tree indexed by value.,DS-10.05
+584,"2D dominance counting: sort by one coordinate, BIT on the other.",DS-10.06
+585,"Practice day (no new theory). First write the “Segment tree tricks” notes page in your own words: key idea, when to use ",DS-10.01
+586,Practice day (no new theory): harder problems on Segment tree tricks.,DS-10.01
+589,Binary lifting: the table of 2^k-th ancestors. Read: CPH ch. 18; cp-algorithms: Lowest Common Ancestor - Binary Lifting;,TR-03.01
+590,k-th ancestor queries.,TR-03.02
+591,Lowest common ancestor with binary lifting.,TR-03.03
+592,Distance between two nodes with LCA.,TR-03.04
+593,Minimum or maximum on a path with binary lifting.,TR-03.05
+596,Binary lifting on functional graphs (each node has one next node).,TR-03.06
+597,Euler tour + sparse table LCA in O(1) per query.,TR-03.07
+598,"Practice day (no new theory). First write the “Binary lifting and LCA” notes page in your own words: key idea, when to u",TR-03.01
+599,"Euler tour (tin, tout): a subtree becomes one contiguous range. Read: USACO Guide Gold: Euler Tour Technique.",TR-04.01;TR-04.02
+600,Subtree queries with a BIT.,TR-04.03
+603,Root-to-node path queries with range-update tricks.,TR-04.04
+604,Distinct colours in subtrees (preview of small-to-large).,TR-04.05
+605,"Practice day (no new theory). First write the “Euler tour on trees” notes page in your own words: key idea, when to use ",TR-04.01
+606,Practice day (no new theory): harder problems on Euler tour on trees.,TR-04.01
+607,Rerooting: an answer for every possible root in O(n). Read: USACO Guide Gold: DP on Trees - Solving For All Roots.,TR-05.01
+610,Sum of distances to all nodes (Tree Distances II).,TR-05.02
+611,Tree DP that merges children like a knapsack.,TR-05.03
+612,Counting colourings with tree DP (EDPC V Subtree).,TR-05.04
+613,Tree DP with two states (node in or out).,TR-05.05
+614,Path DP: the best path through each node.,TR-05.06
+617,"Practice day (no new theory). First write the “Tree DP II and rerooting” notes page in your own words: key idea, when to",TR-05.01
+618,Practice day (no new theory): harder problems on Tree DP II and rerooting.,TR-05.01
+619,DP over subsets: dp[mask]. Read: CPH ch. 10.5; USACO Guide Gold: Bitmask DP.,DP-04.01
+620,Travelling-salesman style DP: dp[mask][last].,DP-04.02
+621,"Elevator Rides: dp[mask] = (rides, weight in the last ride).",DP-04.03
+624,Matching with bitmasks (EDPC O Matching).,DP-04.04
+625,Looping over all submasks: 3^n in total.,DP-04.06
+626,Sum over subsets (SOS) DP: introduction.,DP-04.07
+627,Grid DP over row profiles (preview of Counting Tilings).,DP-04.09
+628,"Practice day (no new theory). First write the “Bitmask DP” notes page in your own words: key idea, when to use it, and t",DP-04.01
+631,"Digit DP state: position, 'tight' flag, extra information. Read: USACO Guide Gold: Digit DP.",DP-05.01
+632,Counting numbers with no two equal neighbouring digits.,DP-05.05
+633,Digit sums modulo D (EDPC S Digit Sum).,DP-05.04
+634,"Leading zeros, and ranges [a, b] as f(b) - f(a-1).",DP-05.03;DP-05.02
+635,"Practice day (no new theory). First write the “Digit DP” notes page in your own words: key idea, when to use it, and the",DP-05.01
+638,Expected-value DP (EDPC J Sushi) done carefully. Read: AtCoder Educational DP Contest editorials (community).,DP-06.01
+639,Probability DP with attention to precision.,DP-06.02
+640,Counting paths with inclusion-exclusion over obstacles (EDPC Y Grid 2).,DP-06.03
+641,DP over permutations with < and > signs (EDPC T Permutation).,DP-06.04
+642,Counting paths with obstacles using combinatorics.,DP-06.03
+645,Counting DP with large states and the modulus.,DP-06.05
+646,"Practice day (no new theory). First write the “DP: probabilities and counting” notes page in your own words: key idea, w",DP-06.01
+647,Speeding up transitions with prefix minimums. Read: USACO Guide Gold/Platinum DP modules.,DP-07.01
+648,LIS-style DP with a BIT or segment tree (EDPC Q Flowers).,DP-07.02
+649,DP over sorted events with binary search (Projects again).,DP-07.03
+659,Interval DP with a segment tree (EDPC W Intervals).,DP-07.04
+660,"Practice day (no new theory). First write the “DP with data structures” notes page in your own words: key idea, when to ",DP-07.01
+661,Strongly connected components with Kosaraju's algorithm. Read: CPH ch. 17; cp-algorithms: Strongly Connected Components.,GR-07.01
+662,Tarjan's algorithm (low-link values).,GR-07.02
+663,The condensation graph: SCCs form a DAG; DP on it.,GR-07.03
+666,Checking whether a graph is strongly connected.,GR-07.04
+667,Functional graphs: each node has one next node; cycles and tails.,GR-07.05
+668,Cycle lengths and distances in functional graphs.,GR-07.06
+669,Using the AtCoder Library scc.,GR-07.08
+670,Practice day (no new theory). First write the “Graphs III: SCC and functional graphs” notes page in your own words: key ,GR-07.01
+673,Practice day (no new theory): harder problems on Graphs III: SCC and functional graphs.,GR-07.01
+674,"DFS tree, back edges, low-link values. Read: cp-algorithms: Finding bridges, Finding articulation points.",GR-08.01;GR-08.02
+675,Finding bridges.,GR-08.03
+676,Finding articulation points (cut vertices).,GR-08.04
+677,2-edge-connected components; orienting edges to make a graph strongly connected.,GR-08.05;GR-08.07
+680,"Practice day (no new theory). First write the “Bridges and articulation points” notes page in your own words: key idea, ",GR-08.01
+681,Practice day (no new theory): harder problems on Bridges and articulation points.,GR-08.01
+682,When an Euler circuit exists (degrees); Hierholzer's algorithm. Read: CPH ch. 19; cp-algorithms: Finding the Eulerian pa,GR-09.01;GR-09.02
+683,Directed Euler paths.,GR-09.01
+684,De Bruijn sequences.,GR-09.03
+687,"Chinese remainder theorem: two congruences, then many. Read: cp-algorithms: Chinese Remainder Theorem; CPH ch. 21.",NT-05.01
+688,Lucas' theorem for nCr modulo a small prime.,NT-05.02
+689,Multiplicative functions computed with a sieve.,NT-05.03
+690,The Möbius function and counting coprime pairs (introduction).,NT-05.04
+691,"Counting by divisors: for each d, count the multiples of d.",NT-05.05
+694,Josephus-type recurrences.,NT-05.06
+695,Permutation cycles and how many rounds until a permutation repeats (lcm of cycle lengths).,NT-05.07
+696,"Practice day (no new theory). First write the “Number theory III” notes page in your own words: key idea, when to use it",NT-05.01
+697,Inclusion-exclusion over subsets of conditions. Read: CPH ch. 22; cp-algorithms: Burnside's lemma.,CMB-04.01
+698,Counting up to symmetry: Burnside's lemma (introduction).,CMB-04.02
+701,Bracket sequences with a fixed prefix.,CMB-04.03
+702,Necklaces and grids up to rotation.,CMB-04.04
+703,"Identities: hockey stick, Vandermonde.",CMB-04.05
+704,Counting permutations with restrictions by DP.,CMB-04.06
+705,"Practice day (no new theory). First write the “Combinatorics III” notes page in your own words: key idea, when to use it",CMB-04.01
+708,Practice day (no new theory): harder problems on Combinatorics III.,CMB-04.01
+709,Linearity of expectation with indicator variables. Read: CPH ch. 24.,PRB-02.01
+710,Expected maximum and minimum; the contribution technique.,PRB-02.03;PRB-02.02
+711,Expected number of steps in small random processes.,PRB-02.04
+712,"Probability over random permutations (inversions, cycles).",PRB-02.05
+715,"Practice day (no new theory). First write the “Probability II” notes page in your own words: key idea, when to use it, a",PRB-02.01
+716,Practice day (no new theory): harder problems on Probability II.,PRB-02.01
+717,Linear recurrences as matrix powers: Fibonacci in O(log n). Read: CPH ch. 23; USACO Guide Platinum: Matrix Exponentiatio,ALG-01.02
+718,Counting walks of length k in a graph.,ALG-01.03
+719,Min-plus matrix product: the shortest walk with exactly k edges.,ALG-01.04
+722,Dice-sum recurrences with matrices.,ALG-01.05
+723,"Practice day (no new theory). First write the “Matrix exponentiation” notes page in your own words: key idea, when to us",ALG-01.01
+724,The Sprague-Grundy theorem: Grundy numbers and mex. Read: CPH ch. 25; cp-algorithms: Sprague-Grundy theorem.,GAM-02.01;GAM-02.02
+725,Sums of games: XOR of Grundy numbers.,GAM-02.03
+726,Staircase Nim.,GAM-02.04
+729,Computing Grundy values and spotting patterns.,GAM-02.05
+730,"Practice day (no new theory). First write the “Game theory II” notes page in your own words: key idea, when to use it, a",GAM-02.01
+731,"Trie: inserting and searching words. Read: cp-algorithms: Manacher's Algorithm, Prefix function; USACO Guide Gold: Hashi",STR-03.01
+732,DP over a trie (Word Combinations).,STR-03.01
+733,"XOR trie: the maximum XOR of two numbers, or of a subarray.",STR-03.02
+736,Manacher's algorithm: all palindromes in O(n).,STR-03.03
+737,Palindrome checks with hashing (Palindrome Queries).,STR-03.04
+738,Prefix-function automaton (Required Substring).,STR-03.05
+739,Minimal rotation of a string.,STR-03.06
+740,"Practice day (no new theory). First write the “Strings II” notes page in your own words: key idea, when to use it, and t",STR-03.01
+743,Sqrt decomposition: blocks of size √n for updates and queries. Read: CPH ch. 27; cp-algorithms: Sqrt Decomposition (Mo's,DS-11.01
+744,Mo's algorithm: answer offline range queries in a clever order.,DS-11.04
+745,Mo's with add/remove functions; choosing the block size.,DS-11.06;DS-11.05
+746,Sqrt on queries: rebuild every √q queries.,DS-11.03
+747,Practice day (no new theory). First write the “Square-root decomposition and Mo's algorithm” notes page in your own word,DS-11.01
+757,Practice day (no new theory): harder problems on Square-root decomposition and Mo's algorithm.,DS-11.01
+758,"Invariants and monovariants. Read: Arthur Engel, Problem-Solving Strategies, ch. 1 (invariants).",ADH-08.01
+759,Constructions by induction: from n to n + 1.,ADH-08.02
+760,Constructions on graphs.,ADH-08.03
+761,Bit-by-bit constructions.,ADH-08.04
+764,Parity arguments.,ADH-08.05
+765,Greedy proofs on harder problems.,ADH-08.06
+766,Constructions on grids.,ADH-08.07
+767,Start from what any valid answer must look like.,ADH-08.08
+768,Constructions with permutations and their cycles.,ADH-08.09
+771,Practice day (no new theory). First write the “Constructive and ad-hoc at 1700-2000” notes page in your own words: key i,ADH-08.01
+772,Practice day (no new theory): harder problems on Constructive and ad-hoc at 1700-2000.,ADH-08.01
+773,Practice day (no new theory): harder problems on Constructive and ad-hoc at 1700-2000.,ADH-08.01
+774,Designing a question strategy within a query limit. Read: Codeforces problemset 'interactive'.,ADH-09.01
+775,Binary and ternary search through questions.,ADH-09.02
+778,Adaptive judges; never rely on a guess the judge can change.,ADH-09.03
+779,"Practice day (no new theory). First write the “Interactive problems II” notes page in your own words: key idea, when to ",ADH-09.01
+780,Split the input into two halves; combine them with sorting or hashing. Read: CPH ch. 5.5.,SRC-09.01
+781,Counting subset sums with meet in the middle.,SRC-09.02
+782,"Practice day (no new theory). First write the “Meet in the middle” notes page in your own words: key idea, when to use i",SRC-09.01
+785,"Monotonic stack: next greater or smaller element. Read: USACO Guide Silver: Stacks, Sliding Window.",DS-12.01
+786,Largest rectangle in a histogram and in a grid.,DS-12.02
+787,Monotonic deque: sliding-window minimum in O(n).,DS-12.03
+788,DP sped up with a monotonic queue.,DS-12.05
+789,"Practice day (no new theory). First write the “Monotonic stack and queue” notes page in your own words: key idea, when t",DS-12.01
+792,Points and vectors with integer coordinates; the cross product and orientation. Read: CPH ch. 29; cp-algorithms: Geometr,GEO-01.01;GEO-01.02
+793,Which side of a line a point is on.,GEO-01.03
+794,Segment intersection.,GEO-01.04
+795,Polygon area with the shoelace formula.,GEO-01.05
+796,Point in polygon.,GEO-01.05
+799,Pick's theorem: lattice points in a polygon.,GEO-01.06
+800,Manhattan distance tricks (rotate by 45°).,GEO-01.06
+801,"Practice day (no new theory). First write the “Geometry I” notes page in your own words: key idea, when to use it, and t",GEO-01.01
+802,Set up a stress-test script (generator + brute force + compare) and keep it in your template folder. Read: Your own scri,CON-08.02
+803,Use it on 3 problems you once got Wrong Answer on and find the failing tests.,CON-08.03
+806,"Finish the CSES Graph Algorithms, Tree Algorithms and Range Queries problems you haven't solved. Read: cses.fi/problemse",CON-09.01
+807,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+808,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+809,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+810,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+813,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+814,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+815,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+816,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+817,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+820,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+821,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-09.01
+822,Practice day (no new theory).,CON-09.01
+823,Practice day (no new theory).,CON-09.01
+824,Practice day (no new theory).,CON-09.01
+827,Practice day (no new theory).,CON-09.01
+828,Practice day (no new theory).,CON-09.01
+829,Practice day (no new theory).,CON-09.01
+830,Practice day (no new theory).,CON-09.01
+831,Practice day (no new theory).,CON-09.01
+834,Practice day (no new theory).,CON-09.01
+835,Practice day (no new theory).,CON-09.01
+836,Practice day (no new theory).,CON-09.01
+837,Practice day (no new theory).,CON-09.01
+838,Practice day (no new theory).,CON-09.01
+841,Practice day (no new theory).,CON-09.01
+842,Practice day (no new theory).,CON-09.01
+843,Practice day (no new theory).,CON-09.01
+844,Practice day (no new theory).,CON-09.01
+845,Practice day (no new theory).,CON-09.01
+855,Recognise DP transitions that are lines: min over j of (m_j · x + b_j). Read: cp-algorithms: Convex Hull Trick and Li Ch,DP-08.01
+856,Monotone convex hull trick with a deque.,DP-08.02
+857,Li Chao tree for any order of inserts and queries.,DP-08.03
+858,Spotting CHT from the DP formula.,DP-08.04
+859,Monster Game I and II.,DP-08.04
+862,Lines and Queries I and II.,DP-08.03
+863,Practice day (no new theory). First write the “Convex hull trick and Li Chao tree” notes page in your own words: key ide,DP-08.01
+864,Practice day (no new theory): harder problems on Convex hull trick and Li Chao tree.,DP-08.01
+865,Divide-and-conquer DP optimisation: when the best split point only moves one way. Read: cp-algorithms: Divide and Conque,DP-09.01
+866,Implementing it recursively in O(k·n log n).,DP-09.02
+869,Knuth's optimisation for interval DP.,DP-09.03
+870,The quadrangle inequality: how to tell which optimisation applies.,DP-09.04
+871,Subarray Squares with divide and conquer.,DP-09.02
+872,Houses and Schools.,DP-09.02
+873,Knuth Division.,DP-09.03
+876,Practice day (no new theory). First write the “Divide-and-conquer and Knuth optimisation” notes page in your own words: ,DP-09.01
+877,Small-to-large merging: each element moves O(log n) times. Read: USACO Guide Platinum: Small-To-Large Merging.,TR-06.01
+878,DSU on tree (the 'sack' technique).,TR-06.02
+879,Tree knapsack in O(n²) total using subtree sizes.,TR-06.03
+880,Counting paths with a property by merging child data.,TR-06.04
+883,Merging maps of depths.,TR-06.05
+884,"Practice day (no new theory). First write the “Small-to-large and tree DP III” notes page in your own words: key idea, w",TR-06.01
+885,Practice day (no new theory): harder problems on Small-to-large and tree DP III.,TR-06.01
+886,Practice day (no new theory): harder problems on Small-to-large and tree DP III.,TR-06.01
+887,Heavy and light edges; why any path crosses only O(log n) light edges. Read: cp-algorithms: Heavy-light decomposition; U,TR-07.01;TR-07.02
+890,Building HLD with positions for a segment tree.,TR-07.03
+891,Path queries (maximum on a path) with HLD.,TR-07.04
+892,Path updates with HLD + lazy segment tree.,TR-07.04
+893,Subtree queries with the same positions.,TR-07.05
+894,HLD versus binary lifting versus Euler tour: when to use which.,TR-07.06
+897,"Practice day (no new theory). First write the “Heavy-light decomposition” notes page in your own words: key idea, when t",TR-07.01
+898,Practice day (no new theory): harder problems on Heavy-light decomposition.,TR-07.01
+899,Finding a centroid. Read: USACO Guide Platinum: Centroid Decomposition.,TR-08.01
+900,Centroid decomposition: recursion on the centroid tree.,TR-08.02
+901,Counting paths of length exactly k.,TR-08.03
+904,Counting paths with length between k1 and k2.,TR-08.03
+905,Nearest-marked-node queries with the centroid tree.,TR-08.04
+906,"Complexity: O(n log n) or O(n log² n), and why.",TR-08.05
+907,"Practice day (no new theory). First write the “Centroid decomposition” notes page in your own words: key idea, when to u",TR-08.01
+908,Practice day (no new theory): harder problems on Centroid decomposition.,TR-08.01
+911,Persistent segment tree: a new version by copying one path. Read: cp-algorithms: Persistent Segment Tree.,DS-13.01
+912,k-th smallest value in a range with a persistent segment tree.,DS-13.02
+913,Versioned arrays (Range Queries and Copies).,DS-13.03
+914,Rollback DSU.,DS-13.04
+915,Wavelet tree (overview) as an offline alternative.,DS-13.05
+918,"Practice day (no new theory). First write the “Persistent data structures” notes page in your own words: key idea, when ",DS-13.01
+919,Practice day (no new theory): harder problems on Persistent data structures.,DS-13.01
+920,Sorting queries and events together (offline sweep). Read: USACO Guide Platinum (offline techniques modules).,DS-14.01
+921,DSU with rollback.,DS-14.02
+922,Offline dynamic connectivity with a segment tree over time.,DS-14.03
+925,Parallel binary search.,DS-14.04
+926,Handling deletions by processing time backwards.,DS-14.05
+927,Divide and conquer on time (introduction).,DS-14.06
+928,New Roads Queries: when did two nodes become connected?,DS-14.04
+929,"Practice day (no new theory). First write the “Offline techniques” notes page in your own words: key idea, when to use i",DS-14.01
+939,Practice day (no new theory): harder problems on Offline techniques.,DS-14.01
+940,"Max flow: the residual graph and augmenting paths. Read: CPH ch. 20; cp-algorithms: Maximum flow - Dinic's algorithm, Ku",GR-10.01
+941,Dinic's algorithm.,GR-10.03
+942,Min cut = max flow; finding the cut edges.,GR-10.03
+943,Bipartite matching with Kuhn's algorithm.,GR-10.04
+946,Hopcroft-Karp for large graphs.,GR-10.04
+947,Edge-disjoint paths; vertex-disjoint paths by splitting nodes.,GR-10.05
+948,Modelling problems as flows.,GR-10.07
+949,Using the AtCoder Library maxflow.,GR-10.07
+950,"Practice day (no new theory). First write the “Flows and matchings I” notes page in your own words: key idea, when to us",GR-10.01
+953,Practice day (no new theory): harder problems on Flows and matchings I.,GR-10.01
+954,2-SAT: the implication graph and SCCs. Read: cp-algorithms: 2-SAT.,GR-11.01;GR-11.02;GR-11.03
+955,Spotting a 2-SAT model inside a problem.,GR-11.04
+956,Using the AtCoder Library two_sat.,GR-11.05
+957,"Practice day (no new theory). First write the “2-SAT” notes page in your own words: key idea, when to use it, and the co",GR-11.01
+960,"Suffix array in O(n log n) (Codeforces EDU Suffix Array, Step 1). Read: Codeforces EDU 'Suffix Array'; cp-algorithms: Su",STR-04.01
+961,LCP array with Kasai's algorithm (EDU Step 2).,STR-04.02
+962,Counting distinct substrings with the suffix array and LCP.,STR-04.03
+963,Substring search with the suffix array (EDU Step 3).,STR-04.04
+964,Longest repeated substring; the k-th substring in sorted order.,STR-04.05;STR-04.06
+967,"EDU Suffix Array, Steps 4 and 5.",STR-04.03;STR-04.05
+968,Building the Aho-Corasick automaton.,STR-04.07
+969,Counting pattern occurrences with Aho-Corasick.,STR-04.08
+970,First positions of many patterns.,STR-04.09
+971,AtCoder Library string tools.,STR-04.10
+974,"Practice day (no new theory). First write the “Suffix array and Aho-Corasick” notes page in your own words: key idea, wh",STR-04.01
+975,Practice day (no new theory): harder problems on Suffix array and Aho-Corasick.,STR-04.01
+976,"Möbius inversion: the formula and why it works. Read: cp-algorithms: Discrete Log, Möbius-related articles; Codeforces b",NT-06.01
+977,Counting coprime pairs and gcd sums with Möbius.,NT-06.02
+978,Prefix sums of φ and similar functions in O(n) with a sieve.,NT-06.03
+981,Dirichlet convolution basics.,NT-06.04
+982,Discrete logarithm with baby-step giant-step.,NT-06.05
+983,Sums of floor functions (floor sum).,NT-06.06
+984,"Practice day (no new theory). First write the “Number theory IV” notes page in your own words: key idea, when to use it,",NT-06.01
+985,Practice day (no new theory): harder problems on Number theory IV.,NT-06.01
+988,"Burnside's lemma in depth. Read: CPH ch. 22; cp-algorithms: Burnside's lemma, Prüfer code.",CMB-05.01
+989,Inclusion-exclusion with DP over the excluded set.,CMB-05.02
+990,Catalan generalisations: the ballot problem and the reflection trick.,CMB-05.03
+991,Counting labelled trees: Cayley's formula and Prüfer sequences.,CMB-05.04
+992,Counting functional graphs and permutations by cycle type.,CMB-05.05
+995,Stirling numbers of both kinds.,CMB-05.06
+996,Counting with generating functions (the DP view).,CMB-05.08
+997,"Practice day (no new theory). First write the “Combinatorics IV” notes page in your own words: key idea, when to use it,",CMB-05.01
+998,Practice day (no new theory): harder problems on Combinatorics IV.,CMB-05.01
+999,XOR basis (linear basis over GF(2)): insert and check. Read: Codeforces blog 'Linear Basis' tutorials; USACO Guide Plati,ALG-03.01
+1002,Maximum subset XOR; number of distinct subset XORs.,ALG-03.02;ALG-03.03
+1003,The k-th smallest subset XOR.,ALG-03.04
+1004,Sum over subsets (SOS) DP in O(n·2^n).,ALG-03.05
+1005,Superset sums; AND and OR convolutions.,ALG-03.06;ALG-03.08
+1006,"Practice day (no new theory). First write the “Linear basis and SOS DP” notes page in your own words: key idea, when to ",ALG-03.01
+1009,Practice day (no new theory): harder problems on Linear basis and SOS DP.,ALG-03.01
+1010,"Treap: random priorities, split and merge. Read: cp-algorithms: Treap (Cartesian tree).",DS-15.01
+1011,Implicit treap: an array with cut and paste.,DS-15.02
+1012,Reversing ranges with a lazy flag.,DS-15.02
+1013,Range sums with an implicit treap.,DS-15.02
+1023,Order-statistics tree from pb_ds (tree_order_statistics_node_update).,DS-15.03
+1024,Treap versus segment tree: when you need inserts in the middle.,DS-15.06
+1025,String editing with an implicit treap.,DS-15.04
+1026,"Practice day (no new theory). First write the “Treaps and ordered sets” notes page in your own words: key idea, when to ",DS-15.01
+1027,Practice day (no new theory): harder problems on Treaps and ordered sets.,DS-15.01
+1030,Practice day (no new theory): harder problems on Treaps and ordered sets.,DS-15.01
+1031,"Mo's algorithm with updates. Read: USACO Guide Platinum: Bitsets, Sqrt Decomposition.",DS-16.01
+1032,Mo's algorithm on trees (Euler tour order).,DS-16.02
+1033,"Bitset speed-ups: reachability, subset sums.",DS-16.03
+1034,Bitsets for counting patterns in grids.,DS-16.04
+1037,Splitting by degree on graphs (heavy and light nodes).,DS-16.05
+1038,"Practice day (no new theory). First write the “Sqrt tricks and bitsets” notes page in your own words: key idea, when to ",DS-16.01
+1039,Practice day (no new theory): harder problems on Sqrt tricks and bitsets.,DS-16.01
+1040,Dijkstra on product graphs (node × state). Read: cp-algorithms: Dijkstra.,GR-12.01
+1041,"The k shortest paths, revisited.",GR-12.02
+1044,The shortest-path DAG; nodes that lie on every shortest path.,GR-12.03;GR-12.04
+1045,Modelling constraints as extra state.,GR-12.05
+1046,"Practice day (no new theory). First write the “Shortest paths II” notes page in your own words: key idea, when to use it",GR-12.01
+1047,Convex hull with the monotone chain algorithm. Read: CPH ch. 29-30; cp-algorithms: Convex Hull (Monotone chain).,GEO-02.01
+1048,Closest pair of points (sweep or divide and conquer).,GEO-02.02
+1051,Sweep line over segments (intersection points).,GEO-02.03
+1052,Area of a union of rectangles with a segment tree.,GEO-02.04
+1053,Rotating calipers: the diameter of a point set.,GEO-02.05
+1054,Precision: integers versus doubles; epsilon rules.,GEO-02.06
+1055,"Practice day (no new theory). First write the “Geometry II” notes page in your own words: key idea, when to use it, and ",GEO-02.01
+1058,Practice day (no new theory): harder problems on Geometry II.,GEO-02.01
+1059,"Random hashing of sets and multisets (sum of random values, XOR hashing). Read: Codeforces blogs on randomization and XO",PRB-03.01
+1060,"Randomised algorithms: random pivots, random order, the chance of failure.",PRB-03.02
+1061,"Practice day (no new theory). First write the “Randomised techniques” notes page in your own words: key idea, when to us",PRB-03.01
+1062,Focus: Invariants at 2000+. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-10.01
+1065,Focus: Constructions by induction. Pick problems you have never seen and spend at least one full time box before any edi,ADH-10.02
+1066,Focus: Constructions on graphs. Pick problems you have never seen and spend at least one full time box before any editor,ADH-10.03
+1067,Focus: Bitwise constructions. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-10.04
+1068,Focus: Parity and colouring arguments. Pick problems you have never seen and spend at least one full time box before any,ADH-10.05
+1069,Focus: Greedy with a clever order. Pick problems you have never seen and spend at least one full time box before any edi,ADH-10.06
+1072,Focus: Grids. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-10.07
+1073,Focus: Permutations and cycles. Pick problems you have never seen and spend at least one full time box before any editor,ADH-10.08
+1074,Focus: Answer-first thinking: describe every valid answer. Pick problems you have never seen and spend at least one full,ADH-10.09
+1075,Focus: Mixed constructive. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-10.09
+1076,Focus: Invariants at 2000+. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-10.01
+1079,Focus: Constructions by induction. Pick problems you have never seen and spend at least one full time box before any edi,ADH-10.02
+1080,Focus: Constructions on graphs. Pick problems you have never seen and spend at least one full time box before any editor,ADH-10.03
+1081,Focus: Bitwise constructions. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-10.04
+1082,Focus: Parity and colouring arguments. Pick problems you have never seen and spend at least one full time box before any,ADH-10.05
+1083,Focus: Greedy with a clever order. Pick problems you have never seen and spend at least one full time box before any edi,ADH-10.06
+1086,Focus: Grids. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-10.07
+1087,Focus: Permutations and cycles. Pick problems you have never seen and spend at least one full time box before any editor,ADH-10.08
+1088,Focus: Answer-first thinking: describe every valid answer. Pick problems you have never seen and spend at least one full,ADH-10.09
+1089,Focus: Mixed constructive. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-10.09
+1090,"Invariants (Engel, Problem-Solving Strategies, ch. 1). Read: Arthur Engel, Problem-Solving Strategies; Paul Zeitz, The A",MTH-04.01
+1093,The extremal principle.,MTH-04.02
+1094,"The pigeonhole principle, advanced.",MTH-04.03
+1095,Colouring proofs.,MTH-04.04
+1096,Induction for constructions.,MTH-04.05
+1097,"Practice day (no new theory). First write the “Proof skills” notes page in your own words: key idea, when to use it, and",MTH-04.01
+1107,"Finish the CSES Advanced Techniques, String Algorithms and Mathematics problems you haven't solved. Read: cses.fi/proble",CON-10.01
+1108,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1109,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1110,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1111,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1114,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1115,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1116,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1117,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1118,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1121,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1122,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1123,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1124,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1125,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-10.01
+1128,Practice day (no new theory).,CON-10.01
+1129,Practice day (no new theory).,CON-10.01
+1130,Practice day (no new theory).,CON-10.01
+1131,Practice day (no new theory).,CON-10.01
+1132,Practice day (no new theory).,CON-10.01
+1135,Practice day (no new theory).,CON-10.01
+1136,Practice day (no new theory).,CON-10.01
+1137,Practice day (no new theory).,CON-10.01
+1138,Practice day (no new theory).,CON-10.01
+1139,Practice day (no new theory).,CON-10.01
+1142,Practice day (no new theory).,CON-10.01
+1143,Practice day (no new theory).,CON-10.01
+1144,Practice day (no new theory).,CON-10.01
+1145,Practice day (no new theory).,CON-10.01
+1146,Practice day (no new theory).,CON-10.01
+1149,Practice day (no new theory).,CON-10.01
+1150,Practice day (no new theory).,CON-10.01
+1151,Practice day (no new theory).,CON-10.01
+1152,Practice day (no new theory).,CON-10.01
+1153,Practice day (no new theory).,CON-10.01
+1156,Practice day (no new theory).,CON-10.01
+1157,Practice day (no new theory).,CON-10.01
+1158,Practice day (no new theory).,CON-10.01
+1159,Practice day (no new theory).,CON-10.01
+1160,Practice day (no new theory).,CON-10.01
+1163,Practice day (no new theory).,CON-10.01
+1164,Practice day (no new theory).,CON-10.01
+1165,Practice day (no new theory).,CON-10.01
+1166,Practice day (no new theory).,CON-10.01
+1167,Practice day (no new theory).,CON-10.01
+1170,Practice day (no new theory).,CON-10.01
+1171,Practice day (no new theory).,CON-10.01
+1172,Practice day (no new theory).,CON-10.01
+1173,Practice day (no new theory).,CON-10.01
+1174,Practice day (no new theory).,CON-10.01
+1177,Practice day (no new theory).,CON-10.01
+1178,Practice day (no new theory).,CON-10.01
+1179,Practice day (no new theory).,CON-10.01
+1180,Practice day (no new theory).,CON-10.01
+1181,Practice day (no new theory).,CON-10.01
+1191,Polynomial multiplication: why the simple way is O(n²). Read: cp-algorithms: Fast Fourier transform; CPH ch. 30 area (FF,ALG-04.01
+1192,FFT with complex numbers; precision limits.,ALG-04.03;ALG-04.04
+1193,NTT modulo 998244353.,ALG-04.05
+1194,Convolution for counting pair sums.,ALG-04.06
+1195,String matching with wildcards via FFT.,ALG-04.07
+1198,Using the AtCoder Library convolution.,ALG-04.08
+1199,Apples and Bananas (counting with convolution).,ALG-04.06
+1200,One Bit Positions.,ALG-04.06
+1201,Signal Processing.,ALG-04.06
+1202,"Practice day (no new theory). First write the “FFT and NTT” notes page in your own words: key idea, when to use it, and ",ALG-04.01
+1205,Generating functions for counting. Read: cp-algorithms: Operations on polynomials; Codeforces blogs on generating functi,ALG-05.01
+1206,Polynomial inverse with Newton's method.,ALG-05.01
+1207,Polynomial log and exp (overview + using a library).,ALG-05.02
+1208,Lagrange interpolation.,ALG-05.04
+1209,Linear recurrences: Berlekamp-Massey (overview) and Kitamasa.,ALG-05.04;ALG-05.05
+1212,Exponential generating functions.,ALG-05.01
+1213,Practice day (no new theory). First write the “Polynomials and generating functions” notes page in your own words: key i,ALG-05.01
+1214,Practice day (no new theory): harder problems on Polynomials and generating functions.,ALG-05.01
+1215,"Min-cost max-flow (SPFA, then Dijkstra with potentials). Read: cp-algorithms: Minimum-cost flow, Hungarian algorithm.",GR-13.01
+1216,The assignment problem: Hungarian algorithm versus min-cost flow.,GR-13.02
+1219,Flows with lower bounds.,GR-13.03
+1220,Min-cut modelling: project selection (closure problems).,GR-13.04
+1221,König's theorem: maximum independent set in bipartite graphs.,GR-13.05
+1222,Vertex covers and path covers in DAGs.,GR-13.05;GR-13.06
+1223,Using the AtCoder Library mincostflow.,GR-13.08
+1226,"Practice day (no new theory). First write the “Advanced flows” notes page in your own words: key idea, when to use it, a",GR-13.01
+1227,Practice day (no new theory): harder problems on Advanced flows.,GR-13.01
+1228,Practice day (no new theory): harder problems on Advanced flows.,GR-13.01
+1229,Segment tree beats (chmin/chmax with sums). Read: Codeforces blog 'A simple introduction to Segment tree beats'.,DS-17.01
+1230,Dynamic (sparse) segment tree.,DS-17.02
+1233,2D segment tree and BIT of BITs.,DS-17.03
+1234,Li Chao tree on a segment tree.,DS-17.04
+1235,Merging segment trees.,DS-17.05
+1236,Persistent lazy propagation.,DS-17.06
+1237,"Practice day (no new theory). First write the “Advanced segment trees” notes page in your own words: key idea, when to u",DS-17.01
+1240,Practice day (no new theory): harder problems on Advanced segment trees.,DS-17.01
+1241,Practice day (no new theory): harder problems on Advanced segment trees.,DS-17.01
+1242,Practice day (no new theory): harder problems on Advanced segment trees.,DS-17.01
+1243,"Link-cut trees: access, link, cut (overview + a library you understand). Read: Codeforces blogs on link-cut trees.",DS-18.02;DS-18.01
+1244,Path aggregates with link-cut trees.,DS-18.02
+1247,Euler tour trees (overview).,DS-18.03
+1248,Offline dynamic connectivity revisited.,DS-18.04
+1249,Dynamic MST (overview).,DS-18.05
+1250,"Practice day (no new theory). First write the “Dynamic trees and connectivity” notes page in your own words: key idea, w",DS-18.01
+1251,Practice day (no new theory): harder problems on Dynamic trees and connectivity.,DS-18.01
+1254,Practice day (no new theory): harder problems on Dynamic trees and connectivity.,DS-18.01
+1255,"The Aliens trick (WQS binary search / Lagrangian relaxation). Read: Codeforces blogs: 'Slope trick explained', 'Aliens t",DP-10.01
+1256,Slope trick: DP with convex piecewise-linear functions.,DP-10.02
+1257,Broken-profile DP (Counting Tilings).,DP-10.03
+1258,Connected-component DP (inserting elements one by one).,DP-10.04
+1261,DP over permutations by insertion.,DP-10.05
+1262,SOS DP applications.,DP-10.06
+1263,DP with bitsets.,DP-10.07
+1264,Expected-value DP solved with Gaussian elimination.,DP-10.08
+1265,DP with matrix powers and optimisations.,DP-10.09
+1268,CHT with rollback on trees.,DP-08.05
+1269,"Practice day (no new theory). First write the “Advanced DP” notes page in your own words: key idea, when to use it, and ",DP-10.01
+1270,Practice day (no new theory): harder problems on Advanced DP.,DP-10.01
+1271,Practice day (no new theory): harder problems on Advanced DP.,DP-10.01
+1272,Practice day (no new theory): harder problems on Advanced DP.,DP-10.01
+1282,Virtual (auxiliary) trees for queries on subsets of nodes. Read: USACO Guide Platinum: Virtual Tree; Codeforces blogs.,TR-09.01
+1283,HLD + lazy segment tree for path updates.,TR-09.02
+1284,Centroid decomposition with updates.,TR-09.03
+1285,Tree hashing and isomorphism.,TR-09.04
+1286,Rerooting with complex states.,TR-09.05
+1289,Tree centres and diameter tricks.,TR-09.06
+1290,"Practice day (no new theory). First write the “Advanced trees” notes page in your own words: key idea, when to use it, a",TR-09.01
+1291,Practice day (no new theory): harder problems on Advanced trees.,TR-09.01
+1292,Practice day (no new theory): harder problems on Advanced trees.,TR-09.01
+1293,Practice day (no new theory): harder problems on Advanced trees.,TR-09.01
+1296,"Suffix automaton: building it. Read: cp-algorithms: Suffix Automaton, Lyndon factorization.",STR-05.01
+1297,Distinct substrings and occurrences with the suffix automaton.,STR-05.01
+1298,Longest common substring of two strings with the suffix automaton.,STR-05.01
+1299,Palindromic tree (eertree).,STR-05.02
+1300,Lyndon factorisation and minimal rotation.,STR-05.03
+1303,Suffix tree (overview).,STR-05.04
+1304,String problems with hashing + data structures.,STR-06.01
+1305,"Practice day (no new theory). First write the “Strings IV” notes page in your own words: key idea, when to use it, and t",STR-05.01
+1306,Practice day (no new theory): harder problems on Strings IV.,STR-05.01
+1307,Practice day (no new theory): harder problems on Strings IV.,STR-05.01
+1310,"Miller-Rabin primality test. Read: cp-algorithms: Primality tests, Primitive Root, Integer factorization.",NT-07.01
+1311,Pollard's rho factorisation.,NT-07.02
+1312,Primitive roots and discrete roots.,NT-07.03
+1313,Quadratic residues (overview).,NT-07.04
+1314,Prefix sums of multiplicative functions (Du's sieve; Min_25 overview).,NT-07.05
+1317,Floor-sum tricks revisited.,NT-07.06
+1318,"Practice day (no new theory). First write the “Number theory V” notes page in your own words: key idea, when to use it, ",NT-07.01
+1319,Practice day (no new theory): harder problems on Number theory V.,NT-07.01
+1320,Practice day (no new theory): harder problems on Number theory V.,NT-07.01
+1321,"Gaussian elimination modulo p. Read: cp-algorithms: Gauss method for solving system of linear equations, Kirchhoff's the",ALG-06.01
+1324,Gaussian elimination over GF(2) with bitsets.,ALG-06.02
+1325,Determinants; the matrix-tree theorem.,ALG-06.03;ALG-06.06
+1326,Solving linear systems for expected values.,ALG-06.07
+1327,Rank and linear independence in problems.,ALG-06.08
+1328,"Practice day (no new theory). First write the “Linear algebra” notes page in your own words: key idea, when to use it, a",ALG-06.01
+1331,Practice day (no new theory): harder problems on Linear algebra.,ALG-06.01
+1332,Hard expected-value problems: contributions and symmetry. Read: Codeforces blogs on expected value and game theory.,PRB-04.01
+1333,Random walks on graphs.,PRB-04.02
+1334,Games on graphs with Grundy values.,PRB-04.04
+1335,Pairing strategies and strategy stealing.,PRB-04.05
+1338,"Practice day (no new theory). First write the “Probability and games III” notes page in your own words: key idea, when t",PRB-04.01
+1339,Practice day (no new theory): harder problems on Probability and games III.,PRB-04.01
+1340,Half-plane intersection (overview). Read: cp-algorithms geometry section.,GEO-03.01
+1341,Point in a convex polygon in O(log n).,GEO-03.02
+1342,Minkowski sums.,GEO-03.03
+1345,Circle geometry basics.,GEO-03.04
+1346,"Practice day (no new theory). First write the “Geometry III” notes page in your own words: key idea, when to use it, and",GEO-03.01
+1347,Practice day (no new theory): harder problems on Geometry III.,GEO-03.01
+1348,CDQ divide and conquer (3D partial order). Read: Codeforces blogs on CDQ divide and conquer.,SRC-10.02
+1349,Divide and conquer on queries (offline).,SRC-10.03
+1352,D&C on trees versus centroid decomposition.,SRC-10.04
+1353,Online convolution with divide and conquer + FFT (overview).,SRC-10.05
+1354,"Practice day (no new theory). First write the “Divide and conquer, advanced” notes page in your own words: key idea, whe",SRC-10.01
+1355,"Practice day (no new theory): harder problems on Divide and conquer, advanced.",SRC-10.01
+1356,"Work through the CSES Advanced Graph Problems set. Read: cses.fi/problemset, Advanced Graph Problems.",CON-11.01
+1359,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1360,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1361,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1362,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1363,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1373,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1374,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1375,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1376,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1377,Work through CSES Additional Problems I and II. Read: cses.fi/problemset.,CON-11.01
+1380,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1381,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1382,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1383,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1384,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1387,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1388,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1389,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1390,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1391,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1394,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1395,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1396,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1397,"Sweep day: work through today's problems. Give each one a full time box; if you're stuck after that, note it and come ba",CON-11.01
+1398,Focus: Invariants. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.01
+1401,Focus: Constructions on graphs. Pick problems you have never seen and spend at least one full time box before any editor,ADH-11.01;ADH-10.03
+1402,Focus: Bit constructions. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.04
+1403,Focus: Permutations and cycles. Pick problems you have never seen and spend at least one full time box before any editor,ADH-11.01;ADH-10.08
+1404,Focus: Grids. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.07
+1405,Focus: Greedy with exchange arguments. Pick problems you have never seen and spend at least one full time box before any,ADH-11.01;GRD-03.01
+1408,Focus: Answer-first thinking. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-11.01;ADH-10.09
+1409,Focus: Parity and colouring. Pick problems you have never seen and spend at least one full time box before any editorial,ADH-11.01;ADH-10.05
+1410,Focus: Interactive constructions. Pick problems you have never seen and spend at least one full time box before any edit,ADH-11.02
+1411,Focus: Mixed. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-11.02
+1412,Focus: Invariants. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.01
+1415,Focus: Constructions on graphs. Pick problems you have never seen and spend at least one full time box before any editor,ADH-11.01;ADH-10.03
+1416,Focus: Bit constructions. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.04
+1417,Focus: Permutations and cycles. Pick problems you have never seen and spend at least one full time box before any editor,ADH-11.01;ADH-10.08
+1418,Focus: Grids. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.07
+1419,Focus: Greedy with exchange arguments. Pick problems you have never seen and spend at least one full time box before any,ADH-11.01;GRD-03.01
+1422,Focus: Answer-first thinking. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-11.01;ADH-10.09
+1423,Focus: Parity and colouring. Pick problems you have never seen and spend at least one full time box before any editorial,ADH-11.01;ADH-10.05
+1424,Focus: Interactive constructions. Pick problems you have never seen and spend at least one full time box before any edit,ADH-11.02
+1425,Focus: Mixed. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-11.02
+1426,Focus: Invariants. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.01
+1429,Focus: Constructions on graphs. Pick problems you have never seen and spend at least one full time box before any editor,ADH-11.01;ADH-10.03
+1430,Focus: Bit constructions. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.04
+1431,Focus: Permutations and cycles. Pick problems you have never seen and spend at least one full time box before any editor,ADH-11.01;ADH-10.08
+1432,Focus: Grids. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-10.07
+1433,Focus: Greedy with exchange arguments. Pick problems you have never seen and spend at least one full time box before any,ADH-11.01;GRD-03.01
+1436,Focus: Answer-first thinking. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-11.01;ADH-10.09
+1437,Focus: Parity and colouring. Pick problems you have never seen and spend at least one full time box before any editorial,ADH-11.01;ADH-10.05
+1438,Focus: Interactive constructions. Pick problems you have never seen and spend at least one full time box before any edit,ADH-11.02
+1439,Focus: Mixed. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-11.01;ADH-11.02
+1440,Practice day (no new theory).,CON-11.01
+1443,Practice day (no new theory).,CON-11.01
+1444,Practice day (no new theory).,CON-11.01
+1445,Practice day (no new theory).,CON-11.01
+1446,Practice day (no new theory).,CON-11.01
+1447,Practice day (no new theory).,CON-11.01
+1450,Practice day (no new theory).,CON-11.01
+1451,Practice day (no new theory).,CON-11.01
+1452,Practice day (no new theory).,CON-11.01
+1453,Practice day (no new theory).,CON-11.01
+1454,Practice day (no new theory).,CON-11.01
+1464,Practice day (no new theory).,CON-11.01
+1465,Practice day (no new theory).,CON-11.01
+1466,Practice day (no new theory).,CON-11.01
+1467,Practice day (no new theory).,CON-11.01
+1468,Practice day (no new theory).,CON-11.01
+1471,Practice day (no new theory).,CON-11.01
+1472,Practice day (no new theory).,CON-11.01
+1473,Practice day (no new theory).,CON-11.01
+1474,Practice day (no new theory).,CON-11.01
+1475,Practice day (no new theory).,CON-11.01
+1478,Practice day (no new theory).,CON-11.01
+1479,Practice day (no new theory).,CON-11.01
+1480,Practice day (no new theory).,CON-11.01
+1481,Practice day (no new theory).,CON-11.01
+1482,Practice day (no new theory).,CON-11.01
+1485,Practice day (no new theory).,CON-11.01
+1486,Practice day (no new theory).,CON-11.01
+1487,Practice day (no new theory).,CON-11.01
+1488,Practice day (no new theory).,CON-11.01
+1489,Practice day (no new theory).,CON-11.01
+1492,Practice day (no new theory).,CON-11.01
+1493,Practice day (no new theory).,CON-11.01
+1494,Practice day (no new theory).,CON-11.01
+1495,Practice day (no new theory).,CON-11.01
+1496,Practice day (no new theory).,CON-11.01
+1499,Practice day (no new theory).,CON-11.01
+1500,Practice day (no new theory).,CON-11.01
+1501,Practice day (no new theory).,CON-11.01
+1502,Practice day (no new theory).,CON-11.01
+1503,Practice day (no new theory).,CON-11.01
+1506,Practice day (no new theory).,CON-11.01
+1507,Practice day (no new theory).,CON-11.01
+1508,Practice day (no new theory).,CON-11.01
+1509,Practice day (no new theory).,CON-11.01
+1510,Practice day (no new theory).,CON-11.01
+1513,Practice day (no new theory).,CON-11.01
+1514,Practice day (no new theory).,CON-11.01
+1515,Practice day (no new theory).,CON-11.01
+1516,Practice day (no new theory).,CON-11.01
+1517,Practice day (no new theory).,CON-11.01
+1520,Practice day (no new theory).,CON-11.01
+1521,Practice day (no new theory).,CON-11.01
+1522,Practice day (no new theory).,CON-11.01
+1523,Practice day (no new theory).,CON-11.01
+1524,Practice day (no new theory).,CON-11.01
+1527,Practice day (no new theory).,CON-11.01
+1528,Practice day (no new theory).,CON-11.01
+1529,Practice day (no new theory).,CON-11.01
+1530,Practice day (no new theory).,CON-11.01
+1531,Practice day (no new theory).,CON-11.01
+1534,Practice day (no new theory).,CON-11.01
+1535,Practice day (no new theory).,CON-11.01
+1536,Practice day (no new theory).,CON-11.01
+1537,Practice day (no new theory).,CON-11.01
+1538,Practice day (no new theory).,CON-11.01
+1541,Practice day (no new theory).,CON-11.01
+1542,Practice day (no new theory).,CON-11.01
+1543,Practice day (no new theory).,CON-11.01
+1544,Practice day (no new theory).,CON-11.01
+1545,Practice day (no new theory).,CON-11.01
+1555,Focus: DP + meet in the middle for large n. Pick problems you have never seen and spend at least one full time box befor,DP-11.01
+1556,Focus: DP + convex hull trick. Pick problems you have never seen and spend at least one full time box before any editori,DP-11.01
+1557,Focus: DP + divide-and-conquer optimisation. Pick problems you have never seen and spend at least one full time box befo,DP-11.02
+1558,Focus: Aliens trick (WQS binary search). Pick problems you have never seen and spend at least one full time box before a,DP-11.02
+1559,Focus: Slope trick. Pick problems you have never seen and spend at least one full time box before any editorial.,DP-11.03
+1562,Focus: Tree DP with merging. Pick problems you have never seen and spend at least one full time box before any editorial,DP-11.03
+1563,Focus: Counting DP + inclusion-exclusion. Pick problems you have never seen and spend at least one full time box before ,DP-11.04
+1564,Focus: Insertion DP over permutations. Pick problems you have never seen and spend at least one full time box before any,DP-11.04
+1565,Focus: Digit DP with extra state. Pick problems you have never seen and spend at least one full time box before any edit,DP-11.05
+1566,Focus: Mixed hard DP. Pick problems you have never seen and spend at least one full time box before any editorial.,DP-11.06
+1569,Focus: Segment trees with complex merges. Pick problems you have never seen and spend at least one full time box before ,DS-19.01
+1570,Focus: Lazy segment tree with two operations. Pick problems you have never seen and spend at least one full time box bef,DS-19.01
+1571,Focus: Segment tree beats. Pick problems you have never seen and spend at least one full time box before any editorial.,DS-19.02;DS-17.01
+1572,Focus: Persistent structures. Pick problems you have never seen and spend at least one full time box before any editoria,DS-19.02;DS-13.01
+1573,Focus: Treaps. Pick problems you have never seen and spend at least one full time box before any editorial.,DS-19.03
+1576,Focus: Mo's algorithm with updates. Pick problems you have never seen and spend at least one full time box before any ed,DS-19.03
+1577,Focus: Offline divide and conquer. Pick problems you have never seen and spend at least one full time box before any edi,DS-19.04
+1578,Focus: Link-cut trees. Pick problems you have never seen and spend at least one full time box before any editorial.,DS-19.04
+1579,Focus: HLD + segment tree. Pick problems you have never seen and spend at least one full time box before any editorial.,DS-19.05
+1580,Focus: Mixed hard data structures. Pick problems you have never seen and spend at least one full time box before any edi,DS-19.06
+1583,Focus: Shortest paths with extra state. Pick problems you have never seen and spend at least one full time box before an,GR-14.01
+1584,Focus: Flow and min-cut modelling. Pick problems you have never seen and spend at least one full time box before any edi,GR-14.02
+1585,Focus: Matching and König's theorem. Pick problems you have never seen and spend at least one full time box before any e,GR-14.03
+1586,Focus: SCC + DP on the condensation. Pick problems you have never seen and spend at least one full time box before any e,GR-14.04
+1587,Focus: Bridges and block-cut trees. Pick problems you have never seen and spend at least one full time box before any ed,GR-14.05
+1590,Focus: Euler tours and constructions. Pick problems you have never seen and spend at least one full time box before any ,GR-14.06
+1591,Focus: 2-SAT modelling. Pick problems you have never seen and spend at least one full time box before any editorial.,GR-14.07
+1592,"Focus: DSU tricks (rollback, offline). Pick problems you have never seen and spend at least one full time box before any",GR-14.08
+1593,Focus: Graph constructions. Pick problems you have never seen and spend at least one full time box before any editorial.,GR-14.09
+1594,Focus: Mixed hard graphs. Pick problems you have never seen and spend at least one full time box before any editorial.,GR-14.09
+1597,Focus: Möbius inversion. Pick problems you have never seen and spend at least one full time box before any editorial.,NT-08.01
+1598,Focus: Sums of multiplicative functions. Pick problems you have never seen and spend at least one full time box before a,NT-08.01
+1599,Focus: Primitive roots and discrete log. Pick problems you have never seen and spend at least one full time box before a,NT-08.02
+1600,Focus: CRT and linear congruences. Pick problems you have never seen and spend at least one full time box before any edi,NT-08.02
+1601,Focus: Pollard's rho and Miller-Rabin. Pick problems you have never seen and spend at least one full time box before any,NT-08.03
+1604,Focus: gcd/lcm structure problems. Pick problems you have never seen and spend at least one full time box before any edi,NT-08.03
+1605,Focus: Lucas and modular combinatorics. Pick problems you have never seen and spend at least one full time box before an,NT-08.04
+1606,Focus: Floor sums and lattice points. Pick problems you have never seen and spend at least one full time box before any ,NT-08.05
+1607,Focus: Number theory + data structures. Pick problems you have never seen and spend at least one full time box before an,NT-08.03
+1608,Focus: Mixed hard number theory. Pick problems you have never seen and spend at least one full time box before any edito,NT-08.06
+1611,Focus: Burnside and Pólya counting. Pick problems you have never seen and spend at least one full time box before any ed,CMB-07.01
+1612,Focus: Inclusion-exclusion over subsets. Pick problems you have never seen and spend at least one full time box before a,CMB-07.01
+1613,Focus: Generating functions. Pick problems you have never seen and spend at least one full time box before any editorial,CMB-07.02
+1614,Focus: Stirling and Bell numbers. Pick problems you have never seen and spend at least one full time box before any edit,CMB-07.02
+1615,Focus: Catalan numbers and the reflection trick. Pick problems you have never seen and spend at least one full time box ,CMB-07.03
+1618,Focus: Counting labelled graphs and trees. Pick problems you have never seen and spend at least one full time box before,CMB-07.03
+1619,Focus: Combinatorics + DP. Pick problems you have never seen and spend at least one full time box before any editorial.,CMB-07.04
+1620,Focus: Combinatorics + FFT/NTT. Pick problems you have never seen and spend at least one full time box before any editor,CMB-07.04
+1621,Focus: Expected values by counting. Pick problems you have never seen and spend at least one full time box before any ed,CMB-07.04
+1622,Focus: Mixed hard counting. Pick problems you have never seen and spend at least one full time box before any editorial.,CMB-07.07
+1625,Focus: Suffix array + LCP + data structures. Pick problems you have never seen and spend at least one full time box befo,STR-06.01
+1626,Focus: Suffix automaton. Pick problems you have never seen and spend at least one full time box before any editorial.,STR-06.01
+1627,Focus: Aho-Corasick + DP. Pick problems you have never seen and spend at least one full time box before any editorial.,STR-06.02
+1628,Focus: Palindromic tree. Pick problems you have never seen and spend at least one full time box before any editorial.,STR-06.02
+1629,Focus: Hashing + binary search tricks. Pick problems you have never seen and spend at least one full time box before any,STR-06.03
+1632,Focus: Z-function and prefix function on hard problems. Pick problems you have never seen and spend at least one full ti,STR-06.03
+1633,Focus: String constructions. Pick problems you have never seen and spend at least one full time box before any editorial,STR-06.04
+1634,Focus: Lyndon words. Pick problems you have never seen and spend at least one full time box before any editorial.,STR-06.04
+1635,Focus: Strings + FFT. Pick problems you have never seen and spend at least one full time box before any editorial.,STR-06.05
+1636,Focus: Mixed hard strings. Pick problems you have never seen and spend at least one full time box before any editorial.,STR-06.06
+1646,Focus: Invariants. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-12.01
+1647,Focus: Constructions by induction. Pick problems you have never seen and spend at least one full time box before any edi,ADH-12.01
+1648,Focus: Graph constructions. Pick problems you have never seen and spend at least one full time box before any editorial.,GR-14.09;ADH-12.01
+1649,Focus: Permutation and cycle constructions. Pick problems you have never seen and spend at least one full time box befor,ADH-12.01
+1650,Focus: Grid constructions. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-12.01;ADH-10.07
+1653,Focus: Bitwise constructions. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-12.01;ADH-10.04
+1654,Focus: Interactive constructions. Pick problems you have never seen and spend at least one full time box before any edit,ADH-11.02
+1655,Focus: Proving impossibility. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-12.01
+1656,Focus: Answer-first thinking. Pick problems you have never seen and spend at least one full time box before any editoria,ADH-12.01;ADH-10.09
+1657,Focus: Mixed hard constructive. Pick problems you have never seen and spend at least one full time box before any editor,ADH-12.01
+1660,Focus: Binary search against adaptive judges. Pick problems you have never seen and spend at least one full time box bef,ADH-13.01
+1661,Focus: Discovering a hidden graph with few queries. Pick problems you have never seen and spend at least one full time b,ADH-13.02
+1662,Focus: Finding hidden permutations. Pick problems you have never seen and spend at least one full time box before any ed,ADH-13.02
+1663,Focus: Randomised query strategies. Pick problems you have never seen and spend at least one full time box before any ed,ADH-13.03
+1664,Focus: Ternary and golden-section search by queries. Pick problems you have never seen and spend at least one full time ,ADH-13.04
+1667,Focus: Interactive games. Pick problems you have never seen and spend at least one full time box before any editorial.,ADH-13.05
+1668,Focus: Counting information: how many queries are really needed. Pick problems you have never seen and spend at least on,ADH-13.06
+1669,Focus: Interactive problems on trees. Pick problems you have never seen and spend at least one full time box before any ,ADH-13.07
+1670,Focus: Interactive constructions. Pick problems you have never seen and spend at least one full time box before any edit,ADH-11.02;ADH-13.07
+1671,Focus: Mixed hard interactive. Pick problems you have never seen and spend at least one full time box before any editori,ADH-13.07
+1674,Focus: Convex hull applications. Pick problems you have never seen and spend at least one full time box before any edito,GEO-04.01
+1675,Focus: Rotating calipers. Pick problems you have never seen and spend at least one full time box before any editorial.,GEO-04.01
+1676,Focus: Half-plane intersection. Pick problems you have never seen and spend at least one full time box before any editor,GEO-04.02
+1677,Focus: Sweep line. Pick problems you have never seen and spend at least one full time box before any editorial.,GEO-04.02
+1678,Focus: Point location at scale. Pick problems you have never seen and spend at least one full time box before any editor,GEO-04.03
+1681,Focus: Circles. Pick problems you have never seen and spend at least one full time box before any editorial.,GEO-04.03
+1682,Focus: Geometry + binary search. Pick problems you have never seen and spend at least one full time box before any edito,GEO-04.04
+1683,Focus: Minkowski sums. Pick problems you have never seen and spend at least one full time box before any editorial.,GEO-04.04
+1684,Focus: Precision-safe integer geometry. Pick problems you have never seen and spend at least one full time box before an,GEO-04.05
+1685,Focus: Mixed hard geometry. Pick problems you have never seen and spend at least one full time box before any editorial.,GEO-04.06
+1688,Focus: Exchange arguments. Pick problems you have never seen and spend at least one full time box before any editorial.,GRD-03.01
+1689,Focus: Greedy with a priority queue and 'regret'. Pick problems you have never seen and spend at least one full time box,GRD-03.02
+1690,Focus: Greedy on trees. Pick problems you have never seen and spend at least one full time box before any editorial.,GRD-03.03
+1691,Focus: Matroid-style greedy. Pick problems you have never seen and spend at least one full time box before any editorial,GRD-03.04
+1692,Focus: Greedy + binary search. Pick problems you have never seen and spend at least one full time box before any editori,GRD-03.05
+1695,Focus: Scheduling with deadlines. Pick problems you have never seen and spend at least one full time box before any edit,GRD-03.06
+1696,Focus: Greedy proofs with potentials. Pick problems you have never seen and spend at least one full time box before any ,GRD-03.07
+1697,Focus: Greedy on strings. Pick problems you have never seen and spend at least one full time box before any editorial.,GRD-03.08
+1698,Focus: Sorting by a clever key. Pick problems you have never seen and spend at least one full time box before any editor,GRD-03.09
+1699,Focus: Mixed hard greedy. Pick problems you have never seen and spend at least one full time box before any editorial.,GRD-03.10
+1702,Focus: Sprague-Grundy on hard games. Pick problems you have never seen and spend at least one full time box before any e,PRB-05.01
+1703,Focus: Symmetry and strategy stealing. Pick problems you have never seen and spend at least one full time box before any,PRB-05.01;PRB-04.05
+1704,Focus: Games on graphs. Pick problems you have never seen and spend at least one full time box before any editorial.,PRB-05.01
+1705,Focus: Linearity of expectation. Pick problems you have never seen and spend at least one full time box before any edito,PRB-05.01;PRB-04.01
+1706,Focus: Probability DP. Pick problems you have never seen and spend at least one full time box before any editorial.,PRB-05.01
+1709,Focus: Expected values with Gaussian elimination. Pick problems you have never seen and spend at least one full time box,PRB-04.03;DP-10.08
+1710,Focus: Random walks. Pick problems you have never seen and spend at least one full time box before any editorial.,PRB-04.02
+1711,Focus: Probability over permutations. Pick problems you have never seen and spend at least one full time box before any ,PRB-05.01
+1712,Focus: Games + DP. Pick problems you have never seen and spend at least one full time box before any editorial.,PRB-05.01
+1713,Focus: Mixed hard games and probability. Pick problems you have never seen and spend at least one full time box before a,PRB-05.01
+1716,Focus: Rerooting with complex states. Pick problems you have never seen and spend at least one full time box before any ,TR-10.01;TR-09.05
+1717,Focus: Centroid decomposition. Pick problems you have never seen and spend at least one full time box before any editori,TR-10.01;TR-09.03
+1718,Focus: Virtual trees. Pick problems you have never seen and spend at least one full time box before any editorial.,TR-09.01;TR-10.01
+1719,Focus: Small-to-large merging. Pick problems you have never seen and spend at least one full time box before any editori,TR-06.01;DS-17.05
+1720,Focus: HLD with lazy updates. Pick problems you have never seen and spend at least one full time box before any editoria,TR-09.02
+1723,Focus: Tree hashing and isomorphism. Pick problems you have never seen and spend at least one full time box before any e,TR-09.04
+1724,Focus: Tree knapsack bounds. Pick problems you have never seen and spend at least one full time box before any editorial,TR-06.03
+1725,Focus: Euler tour tricks. Pick problems you have never seen and spend at least one full time box before any editorial.,TR-04.01;DS-16.02
+1726,Focus: Tree constructions. Pick problems you have never seen and spend at least one full time box before any editorial.,TR-10.01;ADH-10.03
+1727,Focus: Mixed hard trees. Pick problems you have never seen and spend at least one full time box before any editorial.,TR-10.01
+1737,AtCoder study day.,CON-12.01
+1738,AtCoder study day.,CON-12.01
+1739,AtCoder study day.,CON-12.01
+1740,AtCoder study day.,CON-12.01
+1741,AtCoder study day.,CON-12.01
+1744,AtCoder study day.,CON-12.01
+1745,AtCoder study day.,CON-12.01
+1746,AtCoder study day.,CON-12.01
+1747,AtCoder study day.,CON-12.01
+1748,AtCoder study day.,CON-12.01
+1751,AtCoder study day.,CON-12.01
+1752,AtCoder study day.,CON-12.01
+1753,AtCoder study day.,CON-12.01
+1754,AtCoder study day.,CON-12.01
+1755,AtCoder study day.,CON-12.01
+1758,AtCoder study day.,CON-12.01
+1759,AtCoder study day.,CON-12.01
+1760,AtCoder study day.,CON-12.01
+1761,AtCoder study day.,CON-12.01
+1762,AtCoder study day.,CON-12.01
+1765,AtCoder study day.,CON-12.01
+1766,AtCoder study day.,CON-12.01
+1767,AtCoder study day.,CON-12.01
+1768,AtCoder study day.,CON-12.01
+1769,AtCoder study day.,CON-12.01
+1772,AtCoder study day.,CON-12.01
+1773,AtCoder study day.,CON-12.01
+1774,AtCoder study day.,CON-12.01
+1775,AtCoder study day.,CON-12.01
+1776,AtCoder study day.,CON-12.01
+1779,AtCoder study day.,CON-12.01
+1780,AtCoder study day.,CON-12.01
+1781,AtCoder study day.,CON-12.01
+1782,AtCoder study day.,CON-12.01
+1783,AtCoder study day.,CON-12.01
+1786,AtCoder study day.,CON-12.01
+1787,AtCoder study day.,CON-12.01
+1788,AtCoder study day.,CON-12.01
+1789,AtCoder study day.,CON-12.01
+1790,AtCoder study day.,CON-12.01
+1793,"General matching (Edmonds' blossom): understand it, then use a library. Read: cp-algorithms; Codeforces blogs; your own ",RARE-01.01
+1794,Dominator trees.,RARE-02.01
+1795,Gomory-Hu trees.,RARE-03.01
+1796,Matroid intersection (overview).,RARE-04.01
+1797,Planar graphs and Euler's formula.,RARE-05.01
+1800,Min-plus convolution and SMAWK (overview).,RARE-06.01
+1801,Burnside with colourings of graphs.,CMB-05.01
+1802,Lagrange interpolation for sums of powers.,RARE-07.01
+1803,Berlekamp-Massey in practice.,RARE-08.01
+1804,"The Hungarian algorithm in O(n³), written yourself.",RARE-09.01
+1807,Steiner tree DP.,RARE-10.01
+1808,Fast subset convolution.,RARE-11.01
+1809,Multipoint evaluation of polynomials (overview).,RARE-12.01
+1810,Heuristics and simulated annealing (for optimisation contests).,RARE-13.01
+1811,Bitset tricks at scale.,RARE-22.01
+1814,Splitting queries into small and large.,RARE-22.01
+1815,Kinetic segment tree (overview).,DS-17.07
+1816,Hall's theorem in problems.,RARE-21.01
+1817,Chordal graphs and perfect elimination orders (overview).,RARE-19.01
+1818,Rare-topics review: which ones appeared in contests this year?,CON-13.01
+1828,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1829,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1830,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1831,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1832,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1835,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1836,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1837,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1838,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1839,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1842,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1843,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1844,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1845,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1846,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1849,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1850,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1851,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1852,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1853,"Speed day: the goal is fast, correct code on problems you can already solve.",CON-13.01
+1856,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1857,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1858,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1859,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1860,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1863,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1864,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1865,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1866,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1867,Teaching day: explaining a solution shows you what you don't fully understand yet.,CON-13.01
+1870,Practice day (no new theory).,CON-13.01
+1871,Practice day (no new theory).,CON-13.01
+1872,Practice day (no new theory).,CON-13.01
+1873,Practice day (no new theory).,CON-13.01
+1874,Practice day (no new theory).,CON-13.01
+1877,Practice day (no new theory).,CON-13.01
+1878,Practice day (no new theory).,CON-13.01
+1879,Practice day (no new theory).,CON-13.01
+1880,Practice day (no new theory).,CON-13.01
+1881,Practice day (no new theory).,CON-13.01
+1884,Practice day (no new theory).,CON-13.01
+1885,Practice day (no new theory).,CON-13.01
+1886,Practice day (no new theory).,CON-13.01
+1887,Practice day (no new theory).,CON-13.01
+1888,Practice day (no new theory).,CON-13.01
+1891,Practice day (no new theory).,CON-13.01
+1892,Practice day (no new theory).,CON-13.01
+1893,Practice day (no new theory).,CON-13.01
+1894,Practice day (no new theory).,CON-13.01
+1895,Practice day (no new theory).,CON-13.01
+1898,Practice day (no new theory).,CON-13.01
+1899,Practice day (no new theory).,CON-13.01
+1900,Practice day (no new theory).,CON-13.01
+1901,Practice day (no new theory).,CON-13.01
+1902,Practice day (no new theory).,CON-13.01
+1905,Practice day (no new theory).,CON-13.01
+1906,Practice day (no new theory).,CON-13.01
+1907,Practice day (no new theory).,CON-13.01
+1908,Practice day (no new theory).,CON-13.01
+1909,Practice day (no new theory).,CON-13.01

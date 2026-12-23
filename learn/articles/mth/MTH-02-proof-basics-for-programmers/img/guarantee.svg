@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A promise is broken in only one case">
+<title>A promise is broken in only one case</title>
+<desc>A guarantee card reads: if it breaks within a year, we refund. Four rows show breaks and refunds; only the row where it broke and there was no refund breaks the promise.</desc>
+<rect x="150" y="12" width="340" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="32" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">if it breaks, we refund</text>
+<text x="320" y="50" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the promise  P implies Q</text>
+<rect x="40" y="76" width="170" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="125" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">breaks</text>
+<rect x="230" y="76" width="170" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="315" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">refund</text>
+<line x1="410" y1="96" x2="450" y2="96" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="444,90 450,96 444,102" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="102" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">kept</text>
+<rect x="40" y="128" width="170" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="125" y="153.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">breaks</text>
+<rect x="230" y="128" width="170" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="315" y="153.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">no refund</text>
+<line x1="410" y1="148" x2="450" y2="148" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="444,142 450,148 444,154" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="154" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">BROKEN</text>
+<rect x="40" y="180" width="170" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="125" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">works</text>
+<rect x="230" y="180" width="170" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="315" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">refund</text>
+<line x1="410" y1="200" x2="450" y2="200" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="444,194 450,200 444,206" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="206" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">kept</text>
+<rect x="40" y="232" width="170" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="125" y="257.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">works</text>
+<rect x="230" y="232" width="170" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="315" y="257.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">no refund</text>
+<line x1="410" y1="252" x2="450" y2="252" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="444,246 450,252 444,258" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="258" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">kept</text>
+<text x="125" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">P: it breaks</text>
+<text x="315" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Q: we refund</text>
+<text x="520" y="290" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">nothing to promise when it works</text>
+</svg>

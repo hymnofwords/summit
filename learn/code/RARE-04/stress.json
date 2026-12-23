@@ -1,0 +1,12 @@
+{
+  "seed": 20261222,
+  "suites": [
+    { "name": "general", "targets": ["main.cpp", "fast.cpp"], "brute": "brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 2500 },
+    { "name": "spanning", "targets": ["e1.cpp"], "brute": "e1_brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 800 },
+    { "name": "weighted", "targets": ["weighted.cpp"], "brute": "weighted_brute.cpp", "gen": "weighted_gen.cpp", "tests": 1500 },
+    { "name": "matching", "targets": ["matching.cpp"], "brute": "kuhn.cpp", "gen": "matching_gen.cpp", "tests": 1000 }
+  ],
+  "traces": [
+    { "src": "trace.cpp", "input": "01.in", "out": "01.trace.md" }
+  ]
+}

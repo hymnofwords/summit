@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="A host fixes one guest while two helpers close in on the rest of the sorted queue">
+<title>A host fixes one guest while two helpers close in on the rest of the sorted queue</title>
+<desc>The values in order are minus 7, minus 2, 0, 1, 3, 4, 8, 9. The fixed value is minus 7 at position 0. The two pointers start at position 1 and position 7 and close in on the rest. Their total with the fixed value is 0 while the goal is 5, so the left pointer moves right.</desc>
+<text x="340" y="26" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">fix the first value, then two pointers work on everything to its right</text>
+<rect x="26" y="100" width="62" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="57" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">-7</text>
+<text x="57" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="106" y="100" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="137" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">-2</text>
+<text x="137" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="186" y="100" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<text x="217" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="266" y="100" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="297" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="297" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="346" y="100" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="377" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="377" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="426" y="100" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="457" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="457" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="506" y="100" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="537" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">8</text>
+<text x="537" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<rect x="586" y="100" width="62" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="617" y="129.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<text x="617" y="166" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="57" y="82" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">fixed i</text>
+<text x="137" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">j</text>
+<text x="617" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">k</text>
+<line x1="137" y1="186" x2="137" y2="172" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="617" y1="186" x2="617" y2="172" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="137" y1="224" x2="617" y2="224" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="340" y="248" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the pair search runs only on this part</text>
+<text x="340" y="286" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">-7 + (-2) + 9 = 0, goal 5: too small, so j moves right</text>
+<text x="340" y="314" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n choices of the fixed value, each a linear pair search: O(n squared)</text>
+</svg>

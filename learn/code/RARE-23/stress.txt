@@ -1,0 +1,10 @@
+result: PASS
+tests: 1000
+edgeCases: 5
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:ab244d5acc3986f72f14e174a5a7c306f90be81e2c1dea4905ebd0cd3d512a5e edge.txt=sha256:8160b805fb7a35ade55747dd0ca32db31adb9be06111f8fd4f3b428d90cede96 gen.cpp=sha256:5d8735af4de59620d825fa1383191d9126aa4957285db82195448f4a04fa36c3 main.cpp=sha256:84791f4953b047ee06952a34965ffa2a6ee7aab76f70265856dccc2442dbc34f
+testedAt: 2026-12-22T11:53:27Z
+# suite Puzzle recurrences and state-space searches: 1000 random + 5 edge, targets main.cpp vs brute.cpp

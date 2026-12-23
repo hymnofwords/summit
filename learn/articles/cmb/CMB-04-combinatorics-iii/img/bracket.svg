@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Paths that must not go below zero">
+<title>Paths that must not go below zero</title>
+<desc>A walk of balance heights from 2 down to 0 over six steps, and the mirrored walk after it first dips below zero.</desc>
+<line x1="60" y1="190" x2="600" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="60" y1="235" x2="600" y2="235" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="40" y="195" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="40" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">-1</text>
+<line x1="80" y1="100" x2="160" y2="55" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="160" y1="55" x2="240" y2="100" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="240" y1="100" x2="320" y2="145" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="320" y1="145" x2="400" y2="100" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="400" y1="100" x2="480" y2="145" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="480" y1="145" x2="560" y2="190" stroke="var(--dg-ok)" stroke-width="3"/>
+<line x1="80" y1="100" x2="160" y2="145" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="160" y1="145" x2="240" y2="190" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="240" y1="190" x2="320" y2="235" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="320" y1="235" x2="400" y2="190" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="400" y1="190" x2="480" y2="145" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="480" y1="145" x2="560" y2="190" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="320" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start at balance 2; six steps; end at 0</text>
+<text x="320" y="295" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">green stays at or above 0; red dips to -1 and is counted out</text>
+</svg>

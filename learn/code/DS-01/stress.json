@@ -1,0 +1,15 @@
+{
+  "seed": 20261231,
+  "suites": [
+    {"name": "marks", "targets": ["marks.teach.cpp", "marks.contest.cpp"], "brute": "marks.brute.cpp", "gen": "marks.gen.cpp", "edge": "marks.edge.txt", "tests": 1000},
+    {"name": "bigq", "targets": ["bigq.teach.cpp", "bigq.contest.cpp"], "brute": "bigq.brute.cpp", "gen": "bigq.gen.cpp", "edge": "bigq.edge.txt", "tests": 1000},
+    {"name": "shift", "targets": ["shift.teach.cpp", "shift.contest.cpp"], "brute": "shift.brute.cpp", "gen": "shift.gen.cpp", "edge": "shift.edge.txt", "tests": 1000},
+    {"name": "frac", "targets": ["frac.teach.cpp", "frac.contest.cpp"], "brute": "frac.brute.cpp", "gen": "frac.gen.cpp", "edge": "frac.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "freq.cpp", "out": "freq.trace.md", "build": "release"},
+    {"src": "bigmap.cpp", "out": "bigmap.trace.md", "build": "release"},
+    {"src": "pairs.cpp", "out": "pairs.trace.md", "build": "release"},
+    {"src": "group.cpp", "out": "group.trace.md", "build": "release"}
+  ]
+}

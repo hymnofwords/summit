@@ -1,0 +1,96 @@
+{
+  "id": "PRB-05",
+  "title": "Hard games and probability patterns",
+  "aliases": [
+    "retrograde analysis",
+    "games with cycles",
+    "win lose draw",
+    "expected value with retries",
+    "coupon collector",
+    "optimal stopping"
+  ],
+  "summaryLine": "Hard games and probability",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "probabilities",
+    "games"
+  ],
+  "ladderBlocks": [
+    149
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "PRB-05.01"
+  ],
+  "sources": [
+    {
+      "book": "ENG",
+      "section": "ch.13 (375–386)",
+      "pages": [
+        375,
+        386
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.20–21 (923–998)",
+      "pages": [
+        923,
+        998
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:919/F",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:812/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:850/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:768/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:794/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:601/C",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Games on arbitrary graphs",
+      "url": "https://cp-algorithms.com/game_theory/games_on_graphs.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Sprague-Grundy",
+      "url": "https://cp-algorithms.com/game_theory/sprague-grundy-nim.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "PRB-01",
+    "PRB-04"
+  ]
+}

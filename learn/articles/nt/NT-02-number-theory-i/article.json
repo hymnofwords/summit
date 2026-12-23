@@ -1,0 +1,249 @@
+{
+  "id": "NT-02",
+  "title": "Number theory I",
+  "aliases": [
+    "number theory I",
+    "sieve of Eratosthenes",
+    "smallest prime factor sieve",
+    "spf sieve",
+    "prime factorisation",
+    "factorise many numbers",
+    "number of divisors",
+    "sum of divisors",
+    "gcd of an array",
+    "gcd of differences",
+    "harmonic loop",
+    "divisor lists",
+    "perfect square",
+    "square-free part"
+  ],
+  "summaryLine": "the sieve of Eratosthenes (time and memory, odd-only and segmented), the smallest-prime-factor table, factorising big numbers by trial division with primes, d(n) and sigma(n) from the factorisation, gcd of arrays and of differences, divisor lists by a harmonic loop, and perfect squares through exponent parities",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "number theory"
+  ],
+  "ladderBlocks": [
+    41
+  ],
+  "modules": [
+    "C10"
+  ],
+  "sectionOrder": [
+    "NT-02.01",
+    "NT-02.02",
+    "NT-02.03",
+    "NT-02.04",
+    "NT-02.05",
+    "NT-02.06",
+    "NT-02.07"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "11.1.1–11.1.2 Primes and factors, Sieve of Eratosthenes (167–170)",
+      "pages": [
+        167,
+        170
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "5.3.1–5.3.8 (18–25)",
+      "pages": [
+        18,
+        25
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"Prime Numbers\" (301–305)",
+      "pages": [
+        301,
+        305
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "4.1–4.3 (115–123)",
+      "pages": [
+        115,
+        123
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "19–32, 122–143",
+      "pages": [
+        19,
+        32
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "207–211",
+      "pages": [
+        207,
+        211
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "301–306",
+      "pages": [
+        301,
+        306
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "1166–1173",
+      "pages": [
+        1166,
+        1173
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "SHP continuation",
+      "pages": [
+        122,
+        143
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "782",
+      "pages": [
+        782,
+        782
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "115–128",
+      "pages": [
+        115,
+        128
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "349–369",
+      "pages": [
+        349,
+        369
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc215_d",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc342_d",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc383_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc125_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc254_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc114_a",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc280_d",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc177_e",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Sieve of Eratosthenes",
+      "url": "https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Greatest common divisor",
+      "url": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Divisor function",
+      "url": "https://en.wikipedia.org/wiki/Divisor_function",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Square-free integer",
+      "url": "https://en.wikipedia.org/wiki/Square-free_integer",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Harmonic series",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_series_%28mathematics%29",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::gcd",
+      "url": "https://en.cppreference.com/cpp/numeric/gcd",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::vector<bool>",
+      "url": "https://en.cppreference.com/cpp/container/vector_bool",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "NT-01",
+    "NT-03",
+    "NT-04",
+    "DS-01",
+    "DS-02",
+    "DS-05",
+    "MTH-01"
+  ]
+}

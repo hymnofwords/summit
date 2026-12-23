@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Lamp posts on a ruler with a tape of length 18">
+<title>Lamp posts on a ruler with a tape of length 18</title>
+<desc>Four lamp posts stand at positions 17, 35, 53 and 89 on a number line. Tick marks every 18 units start at 17. Every post sits exactly on a tick, because every gap is a multiple of 18. No longer tape has that property.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the longest tape whose marks hit every post: the gcd of the gaps</text>
+<line x1="40" y1="140" x2="578.4" y2="140" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="40" y1="130" x2="40" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="169.6" y1="130" x2="169.6" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="299.2" y1="130" x2="299.2" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="428.8" y1="130" x2="428.8" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="558.4" y1="130" x2="558.4" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="16" y="70" width="48" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="40" y="94.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">17</text>
+<line x1="40" y1="108" x2="40" y2="130" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="145.6" y="70" width="48" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="169.6" y="94.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">35</text>
+<line x1="169.6" y1="108" x2="169.6" y2="130" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="275.2" y="70" width="48" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="299.2" y="94.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">53</text>
+<line x1="299.2" y1="108" x2="299.2" y2="130" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="534.4" y="70" width="48" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="558.4" y="94.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">89</text>
+<line x1="558.4" y1="108" x2="558.4" y2="130" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="104.8" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">18</text>
+<text x="234.4" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">18</text>
+<text x="364" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">18</text>
+<text x="493.6" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">18</text>
+<text x="360" y="214" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">gaps: 18, 18, 36 (35 -&gt; 89 is two tapes): gcd(18, 36) = 18</text>
+<text x="360" y="242" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a tape of length 36 misses the post at 35; any tape that fits every gap divides 18</text>
+</svg>

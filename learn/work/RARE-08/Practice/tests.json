@@ -1,0 +1,92 @@
+[
+ {
+  "id": "01",
+  "title": "The forecaster's formula",
+  "tests": [
+   {
+    "input": "6\n1 1 2 3 5 8\n",
+    "expected": "2 1 1"
+   },
+   {
+    "input": "1\n0\n",
+    "expected": "0"
+   },
+   {
+    "input": "6\n0 0 0 0 0 1\n",
+    "expected": "6"
+   },
+   {
+    "input": "6\n2 4 8 16 32 64\n",
+    "expected": "1 2"
+   },
+   {
+    "input": "8\n0 1 4 9 16 25 36 49\n",
+    "expected": "3 3 1000000004 1"
+   },
+   {
+    "input": "8\n1 2 4 9 20 44 97 214\n",
+    "expected": "3 2 0 1"
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "title": "The distant reading",
+  "tests": [
+   {
+    "input": "4 10\n1 1 2 3\n",
+    "expected": "89"
+   },
+   {
+    "input": "2 0\n5 5\n",
+    "expected": "5"
+   },
+   {
+    "input": "4 100\n0 0 0 0\n",
+    "expected": "0"
+   },
+   {
+    "input": "6 50\n1 2 4 8 16 32\n",
+    "expected": "898961331"
+   },
+   {
+    "input": "6 1000\n1 2 3 7 12 22\n",
+    "expected": "754345307"
+   },
+   {
+    "input": "8 777\n0 1 4 9 16 25 36 49\n",
+    "expected": "603729"
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "title": "The long stroll",
+  "tests": [
+   {
+    "input": "3 4 8\n0 1\n1 2\n2 0\n0 0\n",
+    "expected": "6"
+   },
+   {
+    "input": "1 0 0\n",
+    "expected": "1"
+   },
+   {
+    "input": "1 1 1000000000000\n0 0\n",
+    "expected": "1"
+   },
+   {
+    "input": "2 1 1\n0 1\n",
+    "expected": "1"
+   },
+   {
+    "input": "3 0 5\n",
+    "expected": "0"
+   },
+   {
+    "input": "4 6 1000000000\n0 1\n1 2\n2 3\n3 0\n0 0\n2 0\n",
+    "expected": "800000021"
+   }
+  ]
+ }
+]

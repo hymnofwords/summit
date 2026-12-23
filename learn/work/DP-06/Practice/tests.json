@@ -1,0 +1,182 @@
+[
+ {
+  "id": "01",
+  "title": "All lamps on",
+  "tests": [
+   {
+    "input": "3 0\n",
+    "expected": "10.000000"
+   },
+   {
+    "input": "3 2\n",
+    "expected": "7.000000"
+   },
+   {
+    "input": "1 1\n",
+    "expected": "0.000000"
+   },
+   {
+    "input": "10 0\n",
+    "expected": "1186.539683"
+   },
+   {
+    "input": "18 17\n",
+    "expected": "262143.000000"
+   },
+   {
+    "input": "18 0\n",
+    "expected": "280075.222660"
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "title": "The series",
+  "tests": [
+   {
+    "input": "1 1 0.3\n",
+    "expected": "0.300000000"
+   },
+   {
+    "input": "2 2 0.6\n",
+    "expected": "0.648000000"
+   },
+   {
+    "input": "1 4 0.5\n",
+    "expected": "0.937500000"
+   },
+   {
+    "input": "12 9 0.45\n",
+    "expected": "0.130764971"
+   },
+   {
+    "input": "200 210 0.5\n",
+    "expected": "0.689485213"
+   },
+   {
+    "input": "300 250 0.47\n",
+    "expected": "0.000198159"
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "title": "Exactly one roadblock",
+  "tests": [
+   {
+    "input": "3 3 1\n2 2\n",
+    "expected": "4"
+   },
+   {
+    "input": "4 4 2\n2 2\n3 3\n",
+    "expected": "8"
+   },
+   {
+    "input": "1 5 2\n1 2\n1 4\n",
+    "expected": "0"
+   },
+   {
+    "input": "7 7 7\n7 4\n4 6\n5 7\n4 5\n2 2\n7 5\n4 7\n",
+    "expected": "278"
+   },
+   {
+    "input": "30 40 25\n3 4\n21 19\n20 26\n30 6\n17 15\n16 1\n27 34\n11 29\n20 1\n29 16\n15 20\n5 6\n14 36\n2 13\n18 3\n15 18\n6 7\n22 6\n25 30\n21 11\n23 17\n15 40\n19 13\n11 15\n20 2\n",
+    "expected": "633176681"
+   },
+   {
+    "input": "60 60 60\n29 17\n7 26\n26 27\n14 1\n36 13\n54 19\n37 9\n50 9\n56 25\n8 9\n2 5\n18 56\n4 30\n55 44\n2 14\n7 1\n9 38\n46 26\n1 27\n1 39\n40 22\n31 25\n5 6\n20 22\n13 47\n13 50\n16 46\n10 14\n7 55\n33 19\n1 14\n52 32\n37 41\n7 3\n27 42\n37 50\n52 38\n22 6\n42 37\n59 4\n14 60\n5 2\n40 30\n29 33\n27 5\n12 26\n1 50\n41 16\n55 39\n25 5\n19 25\n44 18\n49 60\n25 8\n14 38\n31 54\n12 44\n12 41\n20 57\n24 24\n",
+    "expected": "413705218"
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "title": "Some cards are blank",
+  "tests": [
+   {
+    "input": "3\n<>\n",
+    "expected": "2"
+   },
+   {
+    "input": "4\n???\n",
+    "expected": "24"
+   },
+   {
+    "input": "1\n",
+    "expected": "1"
+   },
+   {
+    "input": "7\n<><?<?\n",
+    "expected": "525"
+   },
+   {
+    "input": "8\n<?>?<?>\n",
+    "expected": "2520"
+   },
+   {
+    "input": "8\n<<???<?\n",
+    "expected": "3360"
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "title": "At most the target",
+  "tests": [
+   {
+    "input": "2 4\n3 3\n",
+    "expected": "665496236"
+   },
+   {
+    "input": "2 1\n6 6\n",
+    "expected": "0"
+   },
+   {
+    "input": "1 9\n6\n",
+    "expected": "1"
+   },
+   {
+    "input": "5 1\n4 4 5 1 4\n",
+    "expected": "0"
+   },
+   {
+    "input": "4 12\n2 8 4 10\n",
+    "expected": "42113434"
+   },
+   {
+    "input": "7 8\n1 1 1 5 3 2 4\n",
+    "expected": "291154603"
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "title": "Landing exactly",
+  "tests": [
+   {
+    "input": "3 2\n",
+    "expected": "3.000000"
+   },
+   {
+    "input": "1 6\n",
+    "expected": "6.000000"
+   },
+   {
+    "input": "6 1\n",
+    "expected": "6.000000"
+   },
+   {
+    "input": "10 6\n",
+    "expected": "7.587963"
+   },
+   {
+    "input": "100 6\n",
+    "expected": "33.333333"
+   },
+   {
+    "input": "60 25\n",
+    "expected": "28.301631"
+   }
+  ]
+ }
+]

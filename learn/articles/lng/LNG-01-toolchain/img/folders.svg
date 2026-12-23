@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 252" role="img" aria-label="Where you are, and how paths lead out of it">
+<title>Where you are, and how paths lead out of it</title>
+<desc>Folder lng01 holds hello.cpp and the folder contest. Contest, the current folder, holds c.cpp, hello.cpp and the folder tests.</desc>
+<rect x="240" y="14" width="160" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="40.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lng01</text>
+<rect x="60" y="102" width="160" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="128.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">hello.cpp</text>
+<rect x="330" y="102" width="180" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="420" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">contest</text>
+<line x1="320" y1="56" x2="320" y2="78" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="140" y1="78" x2="420" y2="78" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="140" y1="78" x2="140" y2="102" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="420" y1="78" x2="420" y2="102" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="522" y="120" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">you are here</text>
+<text x="522" y="138" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">path: .</text>
+<text x="140" y="162" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">../hello.cpp</text>
+<text x="412" y="40" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">path: ..</text>
+<rect x="236" y="182" width="120" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="296" y="206.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c.cpp</text>
+<text x="296" y="240" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">c.cpp</text>
+<line x1="296" y1="164" x2="296" y2="182" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="370" y="182" width="120" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="206.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">hello.cpp</text>
+<text x="430" y="240" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">./hello.cpp</text>
+<line x1="430" y1="164" x2="430" y2="182" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="504" y="182" width="120" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="564" y="206.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">tests</text>
+<text x="564" y="240" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">tests</text>
+<line x1="564" y1="164" x2="564" y2="182" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="296" y1="164" x2="564" y2="164" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="420" y1="144" x2="420" y2="164" stroke="var(--dg-edge)" stroke-width="2"/>
+</svg>

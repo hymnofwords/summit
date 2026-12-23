@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Four places the processor can fetch from">
+<title>Four places the processor can fetch from</title>
+<desc>The nearer the place, the faster the fetch: about 1 ns from the first-level cache, a few ns and tens of ns from the next levels, about 100 ns from main memory.</desc>
+<rect x="20" y="50" width="140" height="112" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="104" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">desk</text>
+<text x="90" y="123" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">L1 cache</text>
+<text x="90" y="184" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">about 1 ns</text>
+<text x="90" y="206" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">32 KiB</text>
+<line x1="162" y1="106" x2="172" y2="106" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="166,100 172,106 166,112" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="174" y="50" width="140" height="112" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="244" y="104" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cabinet</text>
+<text x="244" y="123" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">L2 cache</text>
+<text x="244" y="184" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">about 4 ns</text>
+<text x="244" y="206" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">256 KiB to 1 MiB</text>
+<line x1="316" y1="106" x2="326" y2="106" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="320,100 326,106 320,112" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="328" y="50" width="140" height="112" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="398" y="104" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">shelf</text>
+<text x="398" y="123" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">L3 cache</text>
+<text x="398" y="184" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">about 20 ns</text>
+<text x="398" y="206" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">several MiB</text>
+<line x1="470" y1="106" x2="480" y2="106" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="474,100 480,106 474,112" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="482" y="50" width="140" height="112" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="552" y="104" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">storeroom</text>
+<text x="552" y="123" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">main memory</text>
+<text x="552" y="184" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">about 100 ns</text>
+<text x="552" y="206" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">gigabytes</text>
+<text x="320" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">measured here: reading an array in order costs about 0.2 ns per cell;</text>
+<text x="320" y="272" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">a hop to a random place in 64 MiB costs about 110 ns</text>
+</svg>

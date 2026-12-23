@@ -1,0 +1,238 @@
+{
+  "id": "CPX-02",
+  "title": "Amortised analysis and recurrences",
+  "aliases": [
+    "amortised analysis",
+    "aggregate method",
+    "total work over all operations",
+    "one operation can be slow",
+    "pop many at once",
+    "binary counter flips",
+    "each element pushed once",
+    "bound the whole sequence",
+    "accounting method",
+    "potential method",
+    "banker's method",
+    "stored credit",
+    "potential function",
+    "queue from two stacks",
+    "amortised cost proof",
+    "dynamic array",
+    "vector push_back cost",
+    "capacity doubling",
+    "growth factor",
+    "reserve",
+    "shrink at one quarter",
+    "table resizing",
+    "hash table rehash",
+    "two pointers complexity",
+    "sliding window is linear",
+    "nested while inside for",
+    "monotonic stack complexity",
+    "next greater element",
+    "pointer only moves forward",
+    "longest subarray with sum at most",
+    "solve a recurrence",
+    "master theorem",
+    "recursion tree",
+    "substitution method",
+    "T(n) = 2T(n/2) + n",
+    "cost of a recursive function",
+    "divide and conquer complexity",
+    "divide and conquer",
+    "merge sort complexity",
+    "count inversions",
+    "Karatsuba",
+    "quickselect expected linear",
+    "tower of Hanoi moves",
+    "halve and combine",
+    "O(n log^2 n)"
+  ],
+  "summaryLine": "aggregate, accounting and potential methods, dynamic arrays, why two pointers is O(n), recursion trees, the master theorem, divide-and-conquer recurrences",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [
+    "D13"
+  ],
+  "sectionOrder": [
+    "CPX-02.01",
+    "CPX-02.02",
+    "CPX-02.03",
+    "CPX-02.04",
+    "CPX-02.05",
+    "CPX-02.06"
+  ],
+  "sources": [
+    {
+      "book": "CLRS",
+      "section": "ch.16 Amortized Analysis (593–628) and 4.3–4.5 recurrences (138–159)",
+      "pages": [
+        593,
+        628
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        138,
+        159
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Recursion Trees\" (49–52)",
+      "pages": [
+        49,
+        52
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.22 Recurrences (1003–1029)",
+      "pages": [
+        1003,
+        1029
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "ch.1 (14–33)",
+      "pages": [
+        14,
+        33
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "138–183, 593–628",
+      "pages": [
+        138,
+        183
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "240–246",
+      "pages": [
+        240,
+        246
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "107",
+      "pages": [
+        107,
+        107
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "87",
+      "pages": [
+        87,
+        87
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1208/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:602/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1299/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:547/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1313/C2",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:459/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:768/B",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Minimum stack and queue",
+      "url": "https://cp-algorithms.com/data_structures/stack_queue_modification.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Two pointers",
+      "url": "https://usaco.guide/silver/two-pointers",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Stacks",
+      "url": "https://usaco.guide/gold/stacks",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Amortized analysis",
+      "url": "https://en.wikipedia.org/wiki/Amortized_analysis",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Potential method",
+      "url": "https://en.wikipedia.org/wiki/Potential_method",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Dynamic array",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_array",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Master theorem",
+      "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "CPX-01",
+    "LNG-10",
+    "DS-01",
+    "SRT-01"
+  ]
+}

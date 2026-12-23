@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="States for binary strings with no three equal bits">
+<title>States for binary strings with no three equal bits</title>
+<desc>Four states: last bit zero with a run of one, last bit zero with a run of two, last bit one with a run of one, last bit one with a run of two. Adding the same bit moves a run of one to a run of two. Adding the other bit moves any state to a run of one on the other bit. A run of two cannot grow.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the state remembers only what the future needs of the past: the last bit and how long its run is</text>
+<rect x="85" y="82" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="108" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 0</text>
+<text x="140" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">run 1</text>
+<rect x="85" y="202" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="228" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 0</text>
+<text x="140" y="247" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">run 2</text>
+<rect x="525" y="82" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="580" y="108" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 1</text>
+<text x="580" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">run 1</text>
+<rect x="525" y="202" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="580" y="228" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit 1</text>
+<text x="580" y="247" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">run 2</text>
+<line x1="140" y1="138" x2="140" y2="202" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="134,196 140,202 146,196" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="175" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">add 0</text>
+<line x1="580" y1="138" x2="580" y2="202" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="574,196 580,202 586,196" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="175" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-ok)">add 1</text>
+<line x1="195" y1="100" x2="525" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="519,94 525,100 519,106" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="90" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">add 1 (switch)</text>
+<line x1="525" y1="125" x2="195" y2="125" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="201,119 195,125 201,131" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="145" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">add 0 (switch)</text>
+<line x1="196" y1="212" x2="528" y2="137" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="522,131 528,137 522,143" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="524" y1="212" x2="192" y2="137" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="198,131 192,137 198,143" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="205" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">add the other bit (switch)</text>
+<text x="360" y="275" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">no arrow leaves a run of two by repeating the bit: that would make three in a row</text>
+</svg>

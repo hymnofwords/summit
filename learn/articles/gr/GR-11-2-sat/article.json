@@ -1,0 +1,107 @@
+{
+  "id": "GR-11",
+  "title": "2-SAT",
+  "aliases": [],
+  "summaryLine": "the implication graph, SCCs, recovering an assignment, spotting a 2-SAT model, AtCoder Library `two_sat`, SAT in general (why 3-SAT is hard)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "graphs",
+    "2-sat"
+  ],
+  "ladderBlocks": [
+    108
+  ],
+  "modules": [
+    "E07"
+  ],
+  "sectionOrder": [
+    "GR-11.01",
+    "GR-11.02",
+    "GR-11.03",
+    "GR-11.04",
+    "GR-11.05",
+    "GR-11.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"2SAT problem\" (170–171)",
+      "pages": [
+        170,
+        171
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "12.1.2 (214–215)",
+      "pages": [
+        214,
+        215
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "8.6.9 (191–192)",
+      "pages": [
+        191,
+        192
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "70",
+      "pages": [
+        70,
+        70
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:468/B",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:two_sat",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1215/F",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1697/F",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc210_f",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc069_d",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "AtCoder Library: 2-SAT official documentation",
+      "url": "https://atcoder.github.io/ac-library/production/document_en/twosat.html"
+    }
+  ],
+  "related": []
+}

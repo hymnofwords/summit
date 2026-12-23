@@ -1,0 +1,126 @@
+{
+  "id": "PRB-02",
+  "title": "Probability II",
+  "aliases": [
+    "linearity of expectation",
+    "contribution technique",
+    "Markov chain",
+    "Chebyshev"
+  ],
+  "summaryLine": "indicator variables, the contribution technique, expected max and min, expected steps of small random processes (Markov chains), inversions and cycles of random permutations, variance and Markov/Chebyshev bounds",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "PRB-01"
+  ],
+  "cfTags": [
+    "probabilities"
+  ],
+  "ladderBlocks": [
+    87
+  ],
+  "modules": [
+    "D09"
+  ],
+  "sectionOrder": [
+    "PRB-02.01",
+    "PRB-02.02",
+    "PRB-02.03",
+    "PRB-02.04",
+    "PRB-02.05",
+    "PRB-02.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Random variables\", \"Markov chains\" (238\u2013241)",
+      "pages": [
+        238,
+        241
+      ],
+      "role": "required",
+      "note": "Required reading (\u00a716)"
+    },
+    {
+      "book": "MCS",
+      "section": "19.5, ch.20 (889\u2013960)",
+      "pages": [
+        889,
+        960
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.4.2\u201311.4.3 (192\u2013195)",
+      "pages": [
+        192,
+        195
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    },
+    {
+      "book": "CLRS",
+      "section": "5.4 (202\u2013220)",
+      "pages": [
+        202,
+        220
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    },
+    {
+      "book": "CPH",
+      "section": "238\u2013243",
+      "pages": [
+        238,
+        243
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    },
+    {
+      "book": "CM",
+      "section": "400\u2013413",
+      "pages": [
+        400,
+        413
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc360_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc280_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc263_e",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc314_e",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:513/G2",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1842/G",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

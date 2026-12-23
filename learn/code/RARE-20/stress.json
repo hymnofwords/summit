@@ -1,0 +1,13 @@
+{
+  "seed": 20261223,
+  "suites": [
+    { "name": "heaviest set", "targets": ["mis.slow.cpp", "mis.fast.cpp"], "brute": "mis.brute.cpp", "gen": "gen.cpp", "edge": "mis.edge.txt", "tests": 2000 },
+    { "name": "thin network", "targets": ["e1.cpp"], "brute": "e1.brute.cpp", "gen": "gen.cpp", "edge": "mis.edge.txt", "tests": 1500 },
+    { "name": "builders", "targets": ["build.test.cpp"], "brute": "build.brute.cpp", "gen": "gen.cpp", "edge": "mis.edge.txt", "tests": 1500 },
+    { "name": "checker", "targets": ["valid.cpp"], "brute": "valid.brute.cpp", "gen": "valid.gen.cpp", "edge": "valid.edge.txt", "tests": 2500 },
+    { "name": "counting sets", "targets": ["count.cpp"], "brute": "count.brute.cpp", "gen": "gen.cpp", "edge": "mis.edge.txt", "tests": 1000 },
+    { "name": "three colours", "targets": ["task02.cpp"], "brute": "task02.brute.cpp", "gen": "task02.gen.cpp", "edge": "task02.edge.txt", "tests": 1500 },
+    { "name": "thin counting", "targets": ["task03.cpp"], "brute": "task03.brute.cpp", "gen": "task03.gen.cpp", "edge": "plain.edge.txt", "tests": 1500 }
+  ],
+  "traces": [ { "src": "order.trace.cpp", "out": "order.trace.md", "build": "release" }, { "src": "table.trace.cpp", "out": "table.trace.md", "build": "release" } ]
+}

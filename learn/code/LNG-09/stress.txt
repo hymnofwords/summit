@@ -1,0 +1,44 @@
+result: PASS
+tests: 6000
+edgeCases: 22
+seed: 20261219
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: ambig-bug.cpp=sha256:abe9e58a4b3b560a209da2f9537350c48a1b718a444c384d22712d4fb0c893f3 areaov.brute.cpp=sha256:588ad5df1e98af99f66422197c40c4316bdab88abe2722465700747ee5d2f4fe areaov.contest.cpp=sha256:05069e5f882319eb3db64b310e1920af670ec043ed02dea3eabd0a290e53bd8d areaov.edge.txt=sha256:2b05c85a53a5a4111b7d3349b099cddde2475d0a646b2bc90ed5825a7ea64767 areaov.gen.cpp=sha256:b168e183b13916d7f892618b9c74a17c2e53e326383c62e6d2c97c3a8ec14ebb areaov.in=sha256:abb1bc292d0a625b6c5a24ddc169ec5b4ff3064be86f270a48a2afd1cac843cf areaov.teach.cpp=sha256:81e70f613795466fa9f94f43779d6ae4a27d37a483184e13e3663b2caf74f842 dangling-ref.cpp=sha256:062323187ee8f36cba489756c0d937558d1029eef85ae2161cadf245dbf02612 default-ambig-bug.cpp=sha256:9e22e4a7d8c536717a7bf44e963d9f15df248b13fcdbd31146e6675516fca8ad default-gap-bug.cpp=sha256:b81dc93e26bef6b8d080af8e42d49f11ab77edabb6167dec60b47919e1541d8b format.brute.cpp=sha256:fd20515bb347b8c150eb0fdb7d4a482ac18ad42c1c41c2e33979477c6488257f format.contest.cpp=sha256:fe25e5047d8396b10b574798e0ee20fed3754d3ac9c568a93147317847bed0b3 format.edge.txt=sha256:ed3e2ae79d5737c15e34967d31db5575df1b7d6a1e98ced24eb9ff3cf21d4466 format.gen.cpp=sha256:b0cc43c92297a66e968830768c9d22965aa7b33c8941aa5ba2c80c294c18bb26 format.in=sha256:7cc7251d45659e42036d6bcf67df6b5873c121701a31b5fe39e38b907874eef9 format.teach.cpp=sha256:15fd36fed170c79aa1866d58836c7dfda0310b05bd264d0cef178a5dc744cb7c gcd.trace.cpp=sha256:21da1999c3ba27b426e9a1e4e1852ac0d4a2ee377d342e3148181b2a43092d9f global-bug.cpp=sha256:611d668abfa8d3dee207d55fb84decd563f001c0e2b588b8b340cbd93ca9a3e4 global-fixed.cpp=sha256:dd4bbb5b95b9e5eed24327fe2dd886f3291540ebb13be2ff2b7f649a62b97149 helper-assert.cpp=sha256:fe5904786ef383ee23d60a81aefa8a55b9b813d23085ee15000370f3f116c44f loop-scope-bug.cpp=sha256:eece75c7743b7c76f5844222a368639cc69dec44944a70d0c0427fd7f0043273 missing-ret.cpp=sha256:eca17f31073d7015d6533f1e0405e2288bf8b2450b62c97caddd15fa8b8764ad numhelp.brute.cpp=sha256:c92b0bc900cb4b11a2cb55c55b4eac7ced6be533a1ee3c47df5e91f767823daf numhelp.contest.cpp=sha256:438691e61e24c7967c70f35e5398118b17573c3b37f3658e48dd6e67be8379d5 numhelp.edge.txt=sha256:deb0120041ad380aea9741567c831f9f7169a9cc90c165bd100a1b44e5b24c3a numhelp.gen.cpp=sha256:31f0ea7c807d99d0d39a8edbfc7b4d14d8a95a4da3d9228a081194110c524774 numhelp.in=sha256:00f448c5a999d0170c7deca83477254e5d84d784ea3fb23dc031c1e2d14105c6 numhelp.teach.cpp=sha256:41838eab8fc2766fdb124a48af2695ef88907d916c962129dd48c4df4213762d prime-bug.cpp=sha256:1b08c5996be3f5340eaeb556dcf713657191c46c3b1c4e1dd343323cc2732f9f primes.brute.cpp=sha256:ba2f1cdf8a4833134fce3ce3731b0e7a5bdf3198b8882d1981ae80ba909ebbda primes.contest.cpp=sha256:a2d7770c5bf5a7b45f96ccf8b6c25feebe1f5e41d24a853dc3f3785e017b0bc0 primes.edge.txt=sha256:98befd487031dae439a9c1e6c80eb0a63a86e79d103c769bfe6e4f2161315a58 primes.gen.cpp=sha256:402851fbcc4b813c672deaa9f549f400e6f3e1a15b381938746b1c1cbb954d47 primes.in=sha256:2e7106edf5b52119f31615f8907d13c06201d9eefe46bc34c6cf67e2efc325d1 primes.teach.cpp=sha256:1943e9cf9304496f9ba4ca3f74d89b41b2b7636cf0677e7911d756d516ee9546 proto.cpp=sha256:3897bd49ca282b6172cf9760511ee2b4b680c877e8c3ff69f2dc695cd796e45d proto.in=sha256:084c799cd551dd1d8d5c5f9a5d593b2e931f5e36122ee5c793c1d08a19839cc0 rect.brute.cpp=sha256:825f0c3d804089d4d2d3f700593564217893f777893abd1cd61eaf3e8610d416 rect.contest.cpp=sha256:b154838e0aa5a7dc6c792218ce85652db33b51ddb0df115c81ed094a5457a21d rect.edge.txt=sha256:2f50567f1f1864a80e961a5faa571e9c5e891a7d2c7914188464649161c23f9e rect.gen.cpp=sha256:cb5de58d2131e8aef20123ee3ab40b1bb54dfe4a6770081da8707dd4c0a1ea4b rect.in=sha256:d02126d65517625f61f064c27561a1f045c88542be6fbbda30e60ac6a9076870 rect.teach.cpp=sha256:16fc59632d7bddbb6f7db137ce57caf7142b58e5aac2d38e5da059ce558ab64e rettype-bug.cpp=sha256:c53b550ee6f5a2d700f5ef48df5b6868b7da32a5f699cfa5db4dade64dc7cb85 rvalue-ref-bug.cpp=sha256:960f80817a5e3f5efaeb19baa72fd541388d4b04b3482a3dd4f58038438acf79 scope.in=sha256:e8c879e1f90e1ef667bb680f91e7f0bed169542aff64fde64ff5bfcf457abb4b snippets.cpp=sha256:0aa8ab7e4d21a2d31c8eae9b58b19be2202209ea16956d0f8266cbd3b49f2e67 swap-bug.cpp=sha256:27d6f0f58e68e1ce8aa762f9ab31301277b5cac247dc93615420a92c6c73dd77 transfer.brute.cpp=sha256:f5d4a51b3a3553863ab398593ea39d1920d63c8c29e1cf9db2fbb01f19c9c72a transfer.contest.cpp=sha256:9f2ff904b419f571f1858dbf92f4461568bee9581c54bb7c3acee9735490a648 transfer.edge.txt=sha256:6c45bbbd1058326a1689a965fa3d9a7da3982e6958d9967e23536a258254e5f3 transfer.gen.cpp=sha256:be7714303c4b88490c8997149254160cd3b1611b2beaee754ad780d059f27b25 transfer.in=sha256:f26f813ef5994c36309a42f6674f456887a5f528cae849dca4c0b976a70bb4a0 transfer.teach.cpp=sha256:eb013c873ef87c4700bbae869a5bcf5a8be258af6c0945ee33805ab5d6693ab9 transfer.trace.cpp=sha256:44e3f70815e85a838d8ebdd1b9903cc8d5f16e89b82517691c800b21ef32eea1
+testedAt: 2026-12-21T00:01:50Z
+# suite rect: 1000 random + 5 edge, targets rect.teach.cpp, rect.contest.cpp vs rect.brute.cpp
+# suite transfer: 1000 random + 5 edge, targets transfer.teach.cpp, transfer.contest.cpp vs transfer.brute.cpp
+# suite areaov: 1000 random + 3 edge, targets areaov.teach.cpp, areaov.contest.cpp vs areaov.brute.cpp
+# suite format: 1000 random + 3 edge, targets format.teach.cpp, format.contest.cpp vs format.brute.cpp
+# suite primes: 1000 random + 3 edge, targets primes.teach.cpp, primes.contest.cpp vs primes.brute.cpp
+# suite numhelp: 1000 random + 3 edge, targets numhelp.teach.cpp, numhelp.contest.cpp vs numhelp.brute.cpp
+# compile+run helper-assert.cpp: release and checking builds clean
+# compile+run snippets.cpp: release and checking builds clean
+# build-only proto.cpp: compiles (buggy on purpose, not run)
+# build-only global-fixed.cpp: compiles (buggy on purpose, not run)
+# build-only swap-bug.cpp: compiles (buggy on purpose, not run)
+# build-only global-bug.cpp: compiles (buggy on purpose, not run)
+# build-only prime-bug.cpp: compiles (buggy on purpose, not run)
+# trace transfer.trace.md regenerated from transfer.trace.cpp
+# trace gcd.trace.md regenerated from gcd.trace.cpp
+# diagnostics missing-ret.diag.md regenerated from missing-ret.cpp (compile failed as expected)
+# diagnostics rvalue-ref-bug.diag.md regenerated from rvalue-ref-bug.cpp (compile failed as expected)
+# diagnostics dangling-ref.diag.md regenerated from dangling-ref.cpp (compile failed as expected)
+# diagnostics loop-scope-bug.diag.md regenerated from loop-scope-bug.cpp (compile failed as expected)
+# diagnostics ambig-bug.diag.md regenerated from ambig-bug.cpp (compile failed as expected)
+# diagnostics rettype-bug.diag.md regenerated from rettype-bug.cpp (compile failed as expected)
+# diagnostics default-gap-bug.diag.md regenerated from default-gap-bug.cpp (compile failed as expected)
+# diagnostics default-ambig-bug.diag.md regenerated from default-ambig-bug.cpp (compile failed as expected)
+# run rect.run.md regenerated from rect.teach.cpp (exit 0)
+# run proto.run.md regenerated from proto.cpp (exit 0)
+# run swap-bug.run.md regenerated from swap-bug.cpp (exit 0)
+# run transfer.run.md regenerated from transfer.teach.cpp (exit 0)
+# run global-bug.run.md regenerated from global-bug.cpp (exit 0)
+# run global-fixed.run.md regenerated from global-fixed.cpp (exit 0)
+# run areaov.run.md regenerated from areaov.teach.cpp (exit 0)
+# run format.run.md regenerated from format.teach.cpp (exit 0)
+# run prime-bug.run.md regenerated from prime-bug.cpp (exit 0)
+# run primes.run.md regenerated from primes.teach.cpp (exit 0)
+# run numhelp.run.md regenerated from numhelp.teach.cpp (exit 0)
+# run helper-assert.run.md regenerated from helper-assert.cpp (exit 0)

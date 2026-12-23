@@ -1,0 +1,126 @@
+{
+ "seed": 20272121,
+ "suites": [
+  {
+   "name": "burnside",
+   "targets": [
+    "burnside.teach.cpp",
+    "burnside.contest.cpp"
+   ],
+   "brute": "burnside.brute.cpp",
+   "gen": "burnside.gen.cpp",
+   "edge": "burnside.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "stirling",
+   "targets": [
+    "stirling.teach.cpp",
+    "stirling.contest.cpp"
+   ],
+   "brute": "stirling.brute.cpp",
+   "gen": "stirling.gen.cpp",
+   "edge": "stirling.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "connected",
+   "targets": [
+    "connected.teach.cpp",
+    "connected.contest.cpp"
+   ],
+   "brute": "connected.brute.cpp",
+   "gen": "connected.gen.cpp",
+   "edge": "connected.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "expected",
+   "targets": [
+    "expected.teach.cpp",
+    "expected.contest.cpp"
+   ],
+   "brute": "expected.brute.cpp",
+   "gen": "expected.gen.cpp",
+   "edge": "expected.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lgv",
+   "targets": [
+    "lgv.teach.cpp",
+    "lgv.contest.cpp"
+   ],
+   "brute": "lgv.brute.cpp",
+   "gen": "lgv.gen.cpp",
+   "edge": "lgv.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "partition",
+   "targets": [
+    "partition.teach.cpp",
+    "partition.contest.cpp"
+   ],
+   "brute": "partition.brute.cpp",
+   "gen": "partition.gen.cpp",
+   "edge": "partition.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "eulerian",
+   "targets": [
+    "eulerian.teach.cpp",
+    "eulerian.contest.cpp"
+   ],
+   "brute": "eulerian.brute.cpp",
+   "gen": "eulerian.gen.cpp",
+   "edge": "eulerian.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "burnside.trace.cpp",
+   "out": "burnside.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "stirling.trace.cpp",
+   "out": "stirling.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "connected.trace.cpp",
+   "out": "connected.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "expected.trace.cpp",
+   "out": "expected.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lgv.trace.cpp",
+   "out": "lgv.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "partition.trace.cpp",
+   "out": "partition.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "eulerian.trace.cpp",
+   "out": "eulerian.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Choosing a shortest-path algorithm">
+<title>Choosing a shortest-path algorithm</title>
+<desc>A list of six situations, each with the algorithm that fits it: equal costs use BFS, costs zero and one use a deque, non-negative costs use Dijkstra, negative costs from one source use Bellman-Ford or SPFA, all pairs on few towns use Floyd-Warshall, and a DAG uses a topological order.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">start from the costs and the question, not from the algorithm you know best</text>
+<rect x="30" y="52" width="330" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="80.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">every road costs the same</text>
+<line x1="364" y1="75" x2="396" y2="75" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="390,69 396,75 390,81" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="52" width="290" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="73" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">BFS</text>
+<text x="545" y="90" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">GR-02</text>
+<rect x="30" y="110" width="330" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="138.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">costs are only 0 or 1</text>
+<line x1="364" y1="133" x2="396" y2="133" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="390,127 396,133 390,139" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="110" width="290" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="131" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0-1 BFS with a deque</text>
+<text x="545" y="148" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">GR-03</text>
+<rect x="30" y="168" width="330" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="196.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">no negative costs, one source</text>
+<line x1="364" y1="191" x2="396" y2="191" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="390,185 396,191 390,197" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="168" width="290" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="189" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">Dijkstra with a heap</text>
+<text x="545" y="206" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">this topic</text>
+<rect x="30" y="226" width="330" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="254.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">negative costs, one source</text>
+<line x1="364" y1="249" x2="396" y2="249" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="390,243 396,249 390,255" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="226" width="290" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="247" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">Bellman-Ford (or SPFA)</text>
+<text x="545" y="264" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">this topic</text>
+<rect x="30" y="284" width="330" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="312.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">every pair, at most about 400 towns</text>
+<line x1="364" y1="307" x2="396" y2="307" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="390,301 396,307 390,313" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="284" width="290" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="305" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">Floyd-Warshall</text>
+<text x="545" y="322" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">this topic</text>
+<rect x="30" y="342" width="330" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="370.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the graph has no cycle</text>
+<line x1="364" y1="365" x2="396" y2="365" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="390,359 396,365 390,371" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="342" width="290" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="363" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">topological order, one pass</text>
+<text x="545" y="380" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">this topic</text>
+</svg>

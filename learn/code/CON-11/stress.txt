@@ -1,0 +1,14 @@
+result: PASS
+tests: 4000
+edgeCases: 17
+seed: 20272211
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: task01.brute.cpp=sha256:9cfcbeeb9e0b4c54bcd7b77b9cc51850ed86c1842b4c1424560f054dd44ccb23 task01.cpp=sha256:ddf63b2bce245c87ea2c24b1d86a7c771defe1bd092fbc28afd19a970ea3bdb8 task01.edge.txt=sha256:36e9834fd904f3c8b23cc9dfbaf88ae1f862afa9c78f7b1f4e09a5bc3341fae5 task01.gen.cpp=sha256:a91f6ac17b6f5207b0f96c9afbcf2d30b6b2d3c6a85822e6b57e4fda99d7e39a task02.brute.cpp=sha256:df12212a480067329ea241c907c331bacc3f23d37e5604bb2e243804cdf80018 task02.cpp=sha256:334042096ae92df3ee8411597b0ef7d3c79cac9d73fb8d9490590074eec13289 task02.edge.txt=sha256:983a757894df4c2ab610fd7c7fa94d521a50c5b1cc8e8b0367a3436f141346df task02.gen.cpp=sha256:e5269fe6880e0774ea621566f5028a47e2c2b87869d83e0f245ba2dba2b83175 task03.brute.cpp=sha256:0f4ae1c2afe1cef3dbfe14a51a52af87df495525c936789557b85abfd70c6546 task03.cpp=sha256:cea25f091f2a0d6beaa24fe22b66500640012ecc7f23cd47ba89ee90b106ddea task03.edge.txt=sha256:a246ee2e0c721eea7c7344224c8951ddb1df58a8b6bb234c3863f329475dc597 task03.gen.cpp=sha256:10c40b24ed4d7775ddf7e01d17d793e6374f7a26dd7f79aa346267709b6de52f toll.brute.cpp=sha256:2e9d997eb8cb83d6434ded4e18aa5fc5d39a05de328681f3109708ac0c93f23f toll.contest.cpp=sha256:db8caf9dafa36bb3ac6bd794891d299a87a2c1569b4e0d4efdba98192a37627a toll.edge.txt=sha256:eb644dfb0e3198f3bce40b90dbdc6c1f7e2b6410fdd8a31d4cc5f0efe279426c toll.gen.cpp=sha256:961f001d8114980c590b777daba5912991f38971d4116eda1c2f86b5ddf36852 toll.teach.cpp=sha256:2534db136f7f8d2c6ac8e1f70197811a3c7c2d39f914d5af16646c0b12c35958 toll.trace.cpp=sha256:1019942ff69c3a8090af996b592fec7ccaa42ac616509f5d209fedc7fcc92982
+testedAt: 2026-12-22T17:06:24Z
+# suite toll: 1000 random + 7 edge, targets toll.teach.cpp, toll.contest.cpp vs toll.brute.cpp
+# suite task01: 1000 random + 4 edge, targets task01.cpp vs task01.brute.cpp
+# suite task02: 1000 random + 3 edge, targets task02.cpp vs task02.brute.cpp
+# suite task03: 1000 random + 3 edge, targets task03.cpp vs task03.brute.cpp
+# trace toll.trace.md regenerated from toll.trace.cpp

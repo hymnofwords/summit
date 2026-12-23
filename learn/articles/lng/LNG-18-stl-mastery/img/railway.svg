@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="Iterators on a line with a buffer stop">
+<title>Iterators on a line with a buffer stop</title>
+<desc>A railway line with four stations A, B, C and D and a buffer stop after D that stands for end. Arrows show next moving right and prev moving left. A cross marks prev of begin, which is not allowed, and a read at the buffer stop, which is not allowed either.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">begin() is the first station, end() is the buffer stop after the last</text>
+<rect x="60" y="70" width="70" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="95" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="180" y="70" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="300" y="70" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<rect x="420" y="70" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="455" y="98.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
+<rect x="540" y="70" width="90" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="585" y="97.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">end()</text>
+<line x1="60" y1="142" x2="630" y2="142" stroke="var(--dg-edge)" stroke-width="3"/>
+<text x="95" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">begin()</text>
+<text x="585" y="170" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">one past the last</text>
+<text x="340" y="206" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">next(it): one station on, never past end()</text>
+<text x="340" y="230" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">prev(it): one station back, never before begin()</text>
+<text x="340" y="264" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">prev(begin()) and *end() are both off the line</text>
+</svg>

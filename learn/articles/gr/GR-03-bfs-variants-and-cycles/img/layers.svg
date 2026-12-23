@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="States as layers">
+<title>States as layers</title>
+<desc>Three copies of the same small grid stacked as layers, labelled zero, one and two breaks used. An ordinary step stays in the same layer. Stepping into a wall cell moves to the next layer. The goal is the bottom right cell in any layer.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a state is (cell, breaks used): one copy of the grid for every value of &quot;breaks used&quot;</text>
+<text x="130" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">breaks used = 0</text>
+<rect x="60" y="76" width="42" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="106" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="127" y="102.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">#</text>
+<rect x="152" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="60" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="106" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="127" y="148.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">#</text>
+<rect x="152" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="60" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="106" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="152" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="235" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">steps on open cells stay here</text>
+<text x="360" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">breaks used = 1</text>
+<rect x="290" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="336" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="357" y="102.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">#</text>
+<rect x="382" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="290" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="336" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="357" y="148.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">#</text>
+<rect x="382" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="290" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="336" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="382" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="235" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">steps on open cells stay here</text>
+<text x="590" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">breaks used = 2</text>
+<rect x="520" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="566" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="587" y="102.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">#</text>
+<rect x="612" y="76" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="520" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="566" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="587" y="148.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">#</text>
+<rect x="612" y="122" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="520" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="566" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="612" y="168" width="42" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="590" y="235" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">steps on open cells stay here</text>
+<line x1="190" y1="160" x2="280" y2="160" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="274,154 280,160 274,166" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236" y="150" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">into a wall</text>
+<line x1="420" y1="160" x2="510" y2="160" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="504,154 510,160 504,166" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="466" y="150" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">into a wall</text>
+<text x="360" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the layers are not drawn as copies in the code: the extra number is part of the index (cell * (k + 1) + used)</text>
+<text x="360" y="320" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">the search is an ordinary BFS on all 3 x 9 = 27 states, so the cost is about (k + 1) times a plain search</text>
+</svg>

@@ -1,0 +1,15 @@
+result: PASS
+tests: 4000
+edgeCases: 20
+seed: 20272171
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: allcuts.trace.cpp=sha256:b725a69961271eb380fc62332796ec152048efc45b8ab8e2620251bc0cce98ec clusters.brute.cpp=sha256:77eafabfd62cf46f265cd3b555673843b184010834c7721ae700465ed6728d57 clusters.contest.cpp=sha256:1a870e43dcca91d88de8e70c23f8e6ee09c2ef888f0f3328203968366587ef16 clusters.edge.txt=sha256:7d38d51057e23cac574ef4e6b4eb01a734c9f94e3c5d46dc38c34388576a7757 clusters.gen.cpp=sha256:f8502dd3f7280f66ca6c1b2a6c530f6184fc1f05ccfca2302b3a1508a6d802a0 clusters.teach.cpp=sha256:3203ba066bcb67aecacc3b495aabddee3addd04ebf2835369407a0c6ad7dbbec count.brute.cpp=sha256:0c456153162042bcfa31d913d328cd6642027721b46cc51906b51a303fc130e9 count.contest.cpp=sha256:f11d82d15cddb00b66799d7e5aaf87735978f1b4b531ab51dc8d5807ccf04219 count.edge.txt=sha256:a3ee6d4692db18315e9b5e6cd7ba3e95ff105156053536100955df3a998835e8 count.gen.cpp=sha256:9653cf80af4cf28e30143872ecdcc548f8a683595050dc9cca17842c1b554136 count.teach.cpp=sha256:75bc9250b989078a632c815bbd69fa86fb3c31bcda9feba5d774dd55c359db7b karger.brute.cpp=sha256:9647d7db39af5ca600a90b9d4b67c295aac787e0075b528be8cb5a5a0371acdd karger.contest.cpp=sha256:6a0223c815c410f0cae4953f134933a867a76a74113d5beda3d6d38e010bc138 karger.edge.txt=sha256:15d15f9db09210bb3088d07e87ef47f16b9f59c7829919b28f3f96f737f77c60 karger.gen.cpp=sha256:998418a2d43b01d7f73c044aa91b70b1028d3dcd8f6c55ea84d9628dd94c9c3b karger.teach.cpp=sha256:bdc572544d260686f6015682a5ad7c6539cda172bcb4672945341e3d18acfb3c phases.trace.cpp=sha256:ec60404a4593230925390237a695c7f94e2e134d7ad3488b3cbb7c8b077b475c stoer.brute.cpp=sha256:9647d7db39af5ca600a90b9d4b67c295aac787e0075b528be8cb5a5a0371acdd stoer.contest.cpp=sha256:2e8cf6a047a478d614822eb18970dc8b2717d49ed127de1b821301ced79777c9 stoer.edge.txt=sha256:2d0964ba1265d0f6c7739d2b3e40bb7b81a4b3985798d545788010d46e11bad9 stoer.gen.cpp=sha256:9d00e458569dbbaca89f71b6544d105c03c576fc1fa3aad71a6347d418c7b4dc stoer.teach.cpp=sha256:70d186b6d6db810db5ac82ce40455deff9a4657254c28bfeada30622eb62cf17
+testedAt: 2026-12-22T18:28:45Z
+# suite stoer: 1000 random + 5 edge, targets stoer.teach.cpp, stoer.contest.cpp vs stoer.brute.cpp
+# suite karger: 1000 random + 5 edge, targets karger.teach.cpp, karger.contest.cpp vs karger.brute.cpp
+# suite count: 1000 random + 5 edge, targets count.teach.cpp, count.contest.cpp vs count.brute.cpp
+# suite clusters: 1000 random + 5 edge, targets clusters.teach.cpp, clusters.contest.cpp vs clusters.brute.cpp
+# trace phases.trace.md regenerated from phases.trace.cpp
+# trace allcuts.trace.md regenerated from allcuts.trace.cpp

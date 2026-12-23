@@ -1,0 +1,301 @@
+{
+ "seed": 20270130,
+ "suites": [
+  {
+   "name": "nonadj",
+   "targets": [
+    "nonadj.teach.cpp",
+    "nonadj.contest.cpp"
+   ],
+   "brute": "nonadj.brute.cpp",
+   "gen": "nonadj.gen.cpp",
+   "edge": "nonadj.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "triangle",
+   "targets": [
+    "triangle.teach.cpp",
+    "triangle.contest.cpp"
+   ],
+   "brute": "triangle.brute.cpp",
+   "gen": "triangle.gen.cpp",
+   "edge": "triangle.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "corridor",
+   "targets": [
+    "corridor.teach.cpp",
+    "corridor.contest.cpp"
+   ],
+   "brute": "corridor.brute.cpp",
+   "gen": "corridor.gen.cpp",
+   "edge": "corridor.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "collatz",
+   "targets": [
+    "collatz.teach.cpp",
+    "collatz.contest.cpp"
+   ],
+   "brute": "collatz.brute.cpp",
+   "gen": "collatz.gen.cpp",
+   "edge": "collatz.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bits3",
+   "targets": [
+    "bits3.teach.cpp",
+    "bits3.contest.cpp"
+   ],
+   "brute": "bits3.brute.cpp",
+   "gen": "bits3.gen.cpp",
+   "edge": "bits3.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "splitwords",
+   "targets": [
+    "splitwords.teach.cpp",
+    "splitwords.contest.cpp"
+   ],
+   "brute": "splitwords.brute.cpp",
+   "gen": "splitwords.gen.cpp",
+   "edge": "splitwords.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rod",
+   "targets": [
+    "rod.teach.cpp",
+    "rod.contest.cpp"
+   ],
+   "brute": "rod.brute.cpp",
+   "gen": "rod.gen.cpp",
+   "edge": "rod.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tickets",
+   "targets": [
+    "tickets.teach.cpp",
+    "tickets.contest.cpp"
+   ],
+   "brute": "tickets.brute.cpp",
+   "gen": "tickets.gen.cpp",
+   "edge": "tickets.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "nodouble",
+   "targets": [
+    "nodouble.teach.cpp",
+    "nodouble.contest.cpp"
+   ],
+   "brute": "nodouble.brute.cpp",
+   "gen": "nodouble.gen.cpp",
+   "edge": "nodouble.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "distinct",
+   "targets": [
+    "distinct.teach.cpp",
+    "distinct.contest.cpp"
+   ],
+   "brute": "distinct.brute.cpp",
+   "gen": "distinct.gen.cpp",
+   "edge": "distinct.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "reach",
+   "targets": [
+    "reach.teach.cpp",
+    "reach.contest.cpp"
+   ],
+   "brute": "reach.brute.cpp",
+   "gen": "reach.gen.cpp",
+   "edge": "reach.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "stepping",
+   "targets": [
+    "stepping.teach.cpp",
+    "stepping.contest.cpp"
+   ],
+   "brute": "stepping.brute.cpp",
+   "gen": "stepping.gen.cpp",
+   "edge": "stepping.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "richpath",
+   "targets": [
+    "richpath.teach.cpp",
+    "richpath.contest.cpp"
+   ],
+   "brute": "richpath.brute.cpp",
+   "gen": "richpath.gen.cpp",
+   "edge": "richpath.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "square",
+   "targets": [
+    "square.teach.cpp",
+    "square.contest.cpp"
+   ],
+   "brute": "square.brute.cpp",
+   "gen": "square.gen.cpp",
+   "edge": "square.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "stock",
+   "targets": [
+    "stock.teach.cpp",
+    "stock.contest.cpp"
+   ],
+   "brute": "stock.brute.cpp",
+   "gen": "stock.gen.cpp",
+   "edge": "stock.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "zigzag",
+   "targets": [
+    "zigzag.teach.cpp",
+    "zigzag.contest.cpp"
+   ],
+   "brute": "zigzag.brute.cpp",
+   "gen": "zigzag.gen.cpp",
+   "edge": "zigzag.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "blocks",
+   "targets": [
+    "blocks.teach.cpp",
+    "blocks.contest.cpp"
+   ],
+   "brute": "blocks.brute.cpp",
+   "gen": "blocks.gen.cpp",
+   "edge": "blocks.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "fence",
+   "targets": [
+    "fence.teach.cpp",
+    "fence.contest.cpp"
+   ],
+   "brute": "fence.brute.cpp",
+   "gen": "fence.gen.cpp",
+   "edge": "fence.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "pick.trace.cpp",
+   "out": "pick.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "memo.trace.cpp",
+   "out": "memo.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "strings.trace.cpp",
+   "out": "strings.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "rod.trace.cpp",
+   "out": "rod.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "order.trace.cpp",
+   "out": "order.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ops.trace.cpp",
+   "out": "ops.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "route.trace.cpp",
+   "out": "route.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "trade.trace.cpp",
+   "out": "trade.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "split.trace.cpp",
+   "out": "split.trace.md",
+   "build": "release"
+  }
+ ],
+ "compileOnly": [
+  "snippets.cpp"
+ ],
+ "buildOnly": [],
+ "runs": [
+  {
+   "src": "blowup.run.cpp",
+   "out": "blowup.run.md",
+   "build": "release"
+  },
+  {
+   "src": "memo.run.cpp",
+   "out": "memo.run.md",
+   "build": "release"
+  },
+  {
+   "src": "counts.run.cpp",
+   "out": "counts.run.md",
+   "build": "release"
+  },
+  {
+   "src": "rodcut.run.cpp",
+   "out": "rodcut.run.md",
+   "build": "release"
+  },
+  {
+   "src": "orders.run.cpp",
+   "out": "orders.run.md",
+   "build": "release"
+  },
+  {
+   "src": "digits.run.cpp",
+   "out": "digits.run.md",
+   "build": "release"
+  },
+  {
+   "src": "squares.run.cpp",
+   "out": "squares.run.md",
+   "build": "release"
+  },
+  {
+   "src": "trading.run.cpp",
+   "out": "trading.run.md",
+   "build": "release"
+  },
+  {
+   "src": "blocks.run.cpp",
+   "out": "blocks.run.md",
+   "build": "release"
+  }
+ ]
+}

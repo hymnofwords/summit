@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="A structured binding names the compartments of a parcel">
+<title>A structured binding names the compartments of a parcel</title>
+<desc>A parcel with three compartments holding 7, seven and 7.5. A packing slip gives them the names n, word and x, so the code reads n, word and x instead of get zero, get one and get two.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">auto [n, word, x] = parcel;   one name for each compartment</text>
+<rect x="50" y="70" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="96" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="130" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">compartment 0</text>
+<line x1="130" y1="128" x2="130" y2="168" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="124,162 130,168 136,162" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="80" y="172" width="100" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="130" y="198.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n</text>
+<rect x="250" y="70" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="96" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&quot;seven&quot;</text>
+<text x="330" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">compartment 1</text>
+<line x1="330" y1="128" x2="330" y2="168" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="324,162 330,168 336,162" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="172" width="100" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="330" y="198.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word</text>
+<rect x="450" y="70" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="96" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7.5</text>
+<text x="530" y="115" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">compartment 2</text>
+<line x1="530" y1="128" x2="530" y2="168" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="524,162 530,168 536,162" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="480" y="172" width="100" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="530" y="198.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x</text>
+<text x="340" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the names are new labels on the same contents: with auto&amp; they point at the originals</text>
+</svg>

@@ -1,0 +1,1334 @@
+[
+  {
+    "phrase": "Answer is yes/no and gets easier (or stays true) as X grows — minimise the maximum / maximise the minimum",
+    "targets": [
+      "SRC-05",
+      "SRC-03"
+    ]
+  },
+  {
+    "phrase": "Need the answer for every root of a tree",
+    "targets": [
+      "TR-05",
+      "TR-02",
+      "TR-09"
+    ]
+  },
+  {
+    "phrase": "Queries ask about a path between two nodes in a tree",
+    "targets": [
+      "TR-03",
+      "TR-04",
+      "TR-07"
+    ]
+  },
+  {
+    "phrase": "Count pairs (i, j) with a property",
+    "targets": [
+      "SRC-02",
+      "DS-07",
+      "DS-01",
+      "PRB-02"
+    ]
+  },
+  {
+    "phrase": "Minimise a sum of |x - a_i| or piecewise-linear convex cost",
+    "targets": [
+      "SRC-08",
+      "GRD-01",
+      "DP-10"
+    ]
+  },
+  {
+    "phrase": "Operations can be undone or reordered; what never changes?",
+    "targets": [
+      "MTH-02",
+      "ADH-04",
+      "ADH-08",
+      "MTH-04"
+    ]
+  },
+  {
+    "phrase": "n <= 20 and choosing a subset or visiting every item once",
+    "targets": [
+      "BITS-01",
+      "BITS-02",
+      "DP-04"
+    ]
+  },
+  {
+    "phrase": "Expected number of steps or expected total score",
+    "targets": [
+      "PRB-01",
+      "PRB-02",
+      "DP-06",
+      "PRB-04"
+    ]
+  },
+  {
+    "phrase": "Need the k-th smallest value in an arbitrary range [l, r]",
+    "targets": [
+      "DS-13",
+      "DS-10",
+      "DS-14"
+    ]
+  },
+  {
+    "phrase": "My O(n^2) loop over pairs or subarrays gets TLE",
+    "targets": [
+      "DS-02",
+      "DS-05",
+      "SRC-02",
+      "DS-08",
+      "DP-07"
+    ]
+  },
+  {
+    "phrase": "Range updates and range queries on an array",
+    "targets": [
+      "DS-09",
+      "DS-07",
+      "DS-17"
+    ]
+  },
+  {
+    "phrase": "Range queries on a static array with no updates (min, max, gcd)",
+    "targets": [
+      "DS-07",
+      "DS-02"
+    ]
+  },
+  {
+    "phrase": "Shortest path when edges have weight 0 or 1 only",
+    "targets": [
+      "GR-03"
+    ]
+  },
+  {
+    "phrase": "Shortest path from multiple starting cells at once",
+    "targets": [
+      "GR-03",
+      "GR-02"
+    ]
+  },
+  {
+    "phrase": "Shortest path with non-negative weights (or with extra state like coupons/parity)",
+    "targets": [
+      "GR-04",
+      "GR-12"
+    ]
+  },
+  {
+    "phrase": "Negative edge weights or detect a negative-weight cycle",
+    "targets": [
+      "GR-04",
+      "GR-12"
+    ]
+  },
+  {
+    "phrase": "Edges are deleted over time and we ask if two nodes are connected",
+    "targets": [
+      "DS-06",
+      "DS-14",
+      "DS-18"
+    ]
+  },
+  {
+    "phrase": "Tasks have dependencies (\"A must happen before B\")",
+    "targets": [
+      "GR-06"
+    ]
+  },
+  {
+    "phrase": "Find whether a graph can be 2-coloured or has an odd cycle",
+    "targets": [
+      "GR-02",
+      "DS-06"
+    ]
+  },
+  {
+    "phrase": "Every node has out-degree 1 (functional graph / jump k steps)",
+    "targets": [
+      "GR-07",
+      "TR-03"
+    ]
+  },
+  {
+    "phrase": "Boolean variables with implications (\"if x then y\" / at least one of two holds)",
+    "targets": [
+      "GR-11",
+      "GR-07"
+    ]
+  },
+  {
+    "phrase": "Choose a subset of items with dependencies and maximise profit minus cost",
+    "targets": [
+      "GR-10",
+      "GR-13"
+    ]
+  },
+  {
+    "phrase": "Match workers to jobs or pair elements across two sides",
+    "targets": [
+      "GR-10",
+      "GR-13",
+      "RARE-14",
+      "RARE-01"
+    ]
+  },
+  {
+    "phrase": "Every edge must be traversed exactly once (Euler path / circuit)",
+    "targets": [
+      "GR-09"
+    ]
+  },
+  {
+    "phrase": "Which edges or vertices disconnect the graph if removed?",
+    "targets": [
+      "GR-08"
+    ]
+  },
+  {
+    "phrase": "Count integers in [L, R] whose digits satisfy a condition",
+    "targets": [
+      "DP-05"
+    ]
+  },
+  {
+    "phrase": "DP transition is min/max over j of (m_j * x + b_j)",
+    "targets": [
+      "DP-08"
+    ]
+  },
+  {
+    "phrase": "DP split point opt[i][j] is monotone across indices",
+    "targets": [
+      "DP-09"
+    ]
+  },
+  {
+    "phrase": "Need exactly k segments/items and optimal answer is convex in k",
+    "targets": [
+      "DP-10"
+    ]
+  },
+  {
+    "phrase": "Count ways modulo 998244353 or 10^9 + 7",
+    "targets": [
+      "NT-03",
+      "CMB-01",
+      "CMB-02",
+      "DP-01",
+      "ALG-04"
+    ]
+  },
+  {
+    "phrase": "Need n-th term of a linear recurrence for n up to 10^18",
+    "targets": [
+      "ALG-01",
+      "ALG-05",
+      "RARE-08"
+    ]
+  },
+  {
+    "phrase": "Count pairs (a, b) with a + b = s for every s (convolution)",
+    "targets": [
+      "ALG-04",
+      "ALG-05"
+    ]
+  },
+  {
+    "phrase": "Count pairs with XOR / AND / OR equal to x, or maximum subset XOR",
+    "targets": [
+      "ALG-03",
+      "STR-03",
+      "BITS-03"
+    ]
+  },
+  {
+    "phrase": "Count coprime pairs or sum over gcd(i, j)",
+    "targets": [
+      "NT-05",
+      "NT-06",
+      "NT-08"
+    ]
+  },
+  {
+    "phrase": "Solve a system of modular congruences x = r_i (mod m_i)",
+    "targets": [
+      "NT-05",
+      "NT-04"
+    ]
+  },
+  {
+    "phrase": "Factorise or test primality of numbers up to 10^18",
+    "targets": [
+      "NT-07"
+    ]
+  },
+  {
+    "phrase": "Find all occurrences of one or many patterns, or longest palindrome substring",
+    "targets": [
+      "STR-02",
+      "STR-03",
+      "STR-04",
+      "STR-05"
+    ]
+  },
+  {
+    "phrase": "Count distinct substrings or find the k-th lexicographical substring",
+    "targets": [
+      "STR-04",
+      "STR-05"
+    ]
+  },
+  {
+    "phrase": "Offline queries on ranges [l, r] where adding/removing one endpoint is easy",
+    "targets": [
+      "DS-11",
+      "DS-16"
+    ]
+  },
+  {
+    "phrase": "Subtree queries on distinct values or merging child maps",
+    "targets": [
+      "TR-04",
+      "TR-06"
+    ]
+  },
+  {
+    "phrase": "Count paths in a tree of exact length k or length in [k1, k2]",
+    "targets": [
+      "TR-08",
+      "TR-06"
+    ]
+  },
+  {
+    "phrase": "Queries mention only a small subset of tree vertices across all queries",
+    "targets": [
+      "TR-09"
+    ]
+  },
+  {
+    "phrase": "Cut/paste/reverse subarrays dynamically or maintain sorted order statistics",
+    "targets": [
+      "DS-15"
+    ]
+  },
+  {
+    "phrase": "Many binary searches that share the same expensive sweep/DSU build",
+    "targets": [
+      "DS-14"
+    ]
+  },
+  {
+    "phrase": "Two-player impartial game — determine who wins under optimal play",
+    "targets": [
+      "GAM-01",
+      "GAM-02",
+      "PRB-04"
+    ]
+  },
+  {
+    "phrase": "n <= 40 and splitting the search into two halves of 20",
+    "targets": [
+      "SRC-09",
+      "SRC-07"
+    ]
+  },
+  {
+    "phrase": "Next greater / smaller element or largest rectangle in a histogram",
+    "targets": [
+      "DS-12",
+      "DS-03"
+    ]
+  },
+  {
+    "phrase": "Unimodal function — find minimum or maximum without derivatives",
+    "targets": [
+      "SRC-08"
+    ]
+  },
+  {
+    "phrase": "Points, segments, polygons, convex hull, or rotating calipers",
+    "targets": [
+      "GEO-01",
+      "GEO-02",
+      "GEO-03",
+      "GEO-04"
+    ]
+  },
+  {
+    "phrase": "Check if two multisets/subtrees are equal fast without sorting",
+    "targets": [
+      "PRB-03",
+      "TR-09",
+      "STR-02"
+    ]
+  },
+  {
+    "phrase": "Ask queries to a hidden judge within a strict query budget",
+    "targets": [
+      "ADH-05",
+      "ADH-09",
+      "ADH-13"
+    ]
+  },
+  {
+    "phrase": "Print any valid construction — not sure whether one even exists",
+    "targets": [
+      "ADH-03",
+      "ADH-04",
+      "ADH-06",
+      "ADH-08",
+      "ADH-10",
+      "ADH-12"
+    ]
+  },
+  {
+    "phrase": "3D partial-order counting (x_i <= x_j, y_i <= y_j, z_i <= z_j)",
+    "targets": [
+      "SRC-10",
+      "DS-10",
+      "DS-17"
+    ]
+  },
+  {
+    "phrase": "Range chmin / chmax updates with range sum queries",
+    "targets": [
+      "DS-17"
+    ]
+  },
+  {
+    "phrase": "System of linear equations or spanning tree counting",
+    "targets": [
+      "ALG-06"
+    ]
+  },
+  {
+    "phrase": "My program prints the right answer for the samples but Wrong Answer on test 2",
+    "targets": [
+      "CON-03.06",
+      "CON-03.07",
+      "CON-07.03"
+    ]
+  },
+  {
+    "phrase": "It works on my computer but crashes on the judge",
+    "targets": [
+      "CON-03.03",
+      "LNG-10.06",
+      "LNG-16.05"
+    ]
+  },
+  {
+    "phrase": "I get Memory Limit Exceeded",
+    "targets": [
+      "CPX-01.05",
+      "LNG-13.05",
+      "DS-16.03"
+    ]
+  },
+  {
+    "phrase": "Sums or products come out negative or far too small",
+    "targets": [
+      "LNG-04.03",
+      "LNG-04.07",
+      "MTH-01.07"
+    ]
+  },
+  {
+    "phrase": "A division that should give a decimal gives a whole number",
+    "targets": [
+      "LNG-04.04",
+      "LNG-03.07"
+    ]
+  },
+  {
+    "phrase": "Comparing two decimals gives the wrong branch",
+    "targets": [
+      "LNG-04.06",
+      "GEO-02.06"
+    ]
+  },
+  {
+    "phrase": "I do not know which algorithm the limits allow",
+    "targets": [
+      "CPX-01.04",
+      "CON-04.02",
+      "CPX-01.03"
+    ]
+  },
+  {
+    "phrase": "sort crashes or gives a strange order with my comparator",
+    "targets": [
+      "LNG-15.04",
+      "SRT-02.01"
+    ]
+  },
+  {
+    "phrase": "unordered_map is suddenly very slow on one test",
+    "targets": [
+      "LNG-18.06",
+      "PRB-03.06"
+    ]
+  },
+  {
+    "phrase": "Deep recursion crashes on a long chain",
+    "targets": [
+      "LNG-16.05",
+      "TR-02.05"
+    ]
+  },
+  {
+    "phrase": "Reading 10^6 numbers is too slow",
+    "targets": [
+      "LNG-03.06",
+      "LNG-20.05"
+    ]
+  },
+  {
+    "phrase": "I have no idea how to start",
+    "targets": [
+      "ADH-01.07",
+      "ADH-01.04",
+      "ADH-01.03"
+    ]
+  },
+  {
+    "phrase": "Many questions about the sum of a range, and the array never changes",
+    "targets": [
+      "DS-02.01",
+      "DS-05.01"
+    ]
+  },
+  {
+    "phrase": "Add a value to many ranges, then print the array once",
+    "targets": [
+      "DS-02.03",
+      "DS-05.04"
+    ]
+  },
+  {
+    "phrase": "Count subarrays whose sum is exactly k, with negative numbers allowed",
+    "targets": [
+      "DS-05.02"
+    ]
+  },
+  {
+    "phrase": "Count subarrays whose sum is divisible by m",
+    "targets": [
+      "DS-05.03"
+    ]
+  },
+  {
+    "phrase": "Find the subarray or submatrix with the largest sum",
+    "targets": [
+      "DS-02.04",
+      "DS-05.06",
+      "DS-10.01"
+    ]
+  },
+  {
+    "phrase": "Longest subarray with at most k distinct values",
+    "targets": [
+      "SRC-06.03",
+      "SRC-06.02"
+    ]
+  },
+  {
+    "phrase": "Count subarrays with exactly k of something",
+    "targets": [
+      "SRC-06.01",
+      "DS-05.02"
+    ]
+  },
+  {
+    "phrase": "Find two numbers with a given sum",
+    "targets": [
+      "SRC-02.01",
+      "DS-01.02"
+    ]
+  },
+  {
+    "phrase": "Find three or four numbers with a given sum",
+    "targets": [
+      "SRC-02.04",
+      "SRC-09.03"
+    ]
+  },
+  {
+    "phrase": "Most intervals that overlap at one moment",
+    "targets": [
+      "SRT-02.05",
+      "DS-02.03"
+    ]
+  },
+  {
+    "phrase": "Choose the most intervals that do not overlap",
+    "targets": [
+      "GRD-02.01"
+    ]
+  },
+  {
+    "phrase": "Choose non-overlapping intervals with the largest total value",
+    "targets": [
+      "DP-02.04",
+      "DP-07.03"
+    ]
+  },
+  {
+    "phrase": "Jobs with deadlines: how many or how much can be done in time?",
+    "targets": [
+      "GRD-02.02",
+      "GRD-03.06",
+      "SRT-02.07"
+    ]
+  },
+  {
+    "phrase": "I need the smallest remaining item again and again, while new ones arrive",
+    "targets": [
+      "DS-04.01",
+      "GRD-02.03",
+      "LNG-18.05"
+    ]
+  },
+  {
+    "phrase": "I took something greedily and may have to give it back later",
+    "targets": [
+      "GRD-03.02",
+      "GRD-02.03"
+    ]
+  },
+  {
+    "phrase": "Which of two items must come first? The cost depends on both",
+    "targets": [
+      "GRD-01.05",
+      "GRD-03.09",
+      "MTH-04.07"
+    ]
+  },
+  {
+    "phrase": "My greedy fails on a small case",
+    "targets": [
+      "GRD-01.07",
+      "GRD-02.06",
+      "DP-01.01"
+    ]
+  },
+  {
+    "phrase": "Coordinates up to 10^9 but only 10^5 of them occur",
+    "targets": [
+      "SRT-02.04",
+      "DS-17.02"
+    ]
+  },
+  {
+    "phrase": "Minimum of every window of length k",
+    "targets": [
+      "DS-12.03",
+      "DS-12.04"
+    ]
+  },
+  {
+    "phrase": "For each element, in how many subarrays is it the maximum?",
+    "targets": [
+      "DS-12.01",
+      "PRB-02.02"
+    ]
+  },
+  {
+    "phrase": "Point updates and prefix sums, as short as possible",
+    "targets": [
+      "DS-07.02"
+    ]
+  },
+  {
+    "phrase": "How many earlier elements are larger than this one?",
+    "targets": [
+      "DS-07.03",
+      "SRT-01.03"
+    ]
+  },
+  {
+    "phrase": "Find the first position whose prefix sum or value reaches x, with updates",
+    "targets": [
+      "DS-08.03",
+      "DS-10.02"
+    ]
+  },
+  {
+    "phrase": "Count distinct values in a range",
+    "targets": [
+      "DS-10.03",
+      "DS-11.04",
+      "DS-13.01"
+    ]
+  },
+  {
+    "phrase": "Set a whole range to one value, and also add to ranges",
+    "targets": [
+      "DS-09.03",
+      "DS-09.06"
+    ]
+  },
+  {
+    "phrase": "A segment tree over 10^9 positions does not fit in memory",
+    "targets": [
+      "DS-17.02",
+      "SRT-02.04"
+    ]
+  },
+  {
+    "phrase": "Insert into the middle of a sequence and move blocks around",
+    "targets": [
+      "DS-15.02",
+      "DS-15.04"
+    ]
+  },
+  {
+    "phrase": "I need an old version of the data structure again",
+    "targets": [
+      "DS-13.01",
+      "DS-13.03",
+      "DS-13.04"
+    ]
+  },
+  {
+    "phrase": "Groups are only ever merged, and I ask whether two items are together",
+    "targets": [
+      "DS-06.01",
+      "DS-06.03"
+    ]
+  },
+  {
+    "phrase": "\"a is d larger than b\" statements that may contradict each other",
+    "targets": [
+      "DS-06.06",
+      "GR-12.07"
+    ]
+  },
+  {
+    "phrase": "Friends and enemies: may the group be split into two sides?",
+    "targets": [
+      "DS-06.05",
+      "GR-02.06"
+    ]
+  },
+  {
+    "phrase": "Edges appear and disappear, and all changes are known in advance",
+    "targets": [
+      "DS-14.03",
+      "DS-18.04"
+    ]
+  },
+  {
+    "phrase": "Merge children's sets quickly in a tree",
+    "targets": [
+      "TR-06.01",
+      "DS-17.05"
+    ]
+  },
+  {
+    "phrase": "Two items collide only when both groups are large: split by size",
+    "targets": [
+      "DS-11.02",
+      "DS-16.05"
+    ]
+  },
+  {
+    "phrase": "Subset sums are possible, but n and the sum are both about 10^5",
+    "targets": [
+      "DS-11.07",
+      "DS-16.03",
+      "DP-10.07"
+    ]
+  },
+  {
+    "phrase": "Fill a knapsack with a small capacity",
+    "targets": [
+      "DP-02.01",
+      "CPX-03.06"
+    ]
+  },
+  {
+    "phrase": "The knapsack capacity is 10^9 but the values are small",
+    "targets": [
+      "DP-02.01",
+      "CPX-03.06"
+    ]
+  },
+  {
+    "phrase": "Change one string into another with the fewest edits",
+    "targets": [
+      "DP-02.03",
+      "DP-02.07"
+    ]
+  },
+  {
+    "phrase": "Longest increasing subsequence",
+    "targets": [
+      "DP-02.03",
+      "DP-07.02"
+    ]
+  },
+  {
+    "phrase": "Merge neighbouring piles at the least cost",
+    "targets": [
+      "DP-03.04",
+      "DP-09.03"
+    ]
+  },
+  {
+    "phrase": "The best answer for a segment depends on where it is split",
+    "targets": [
+      "DP-03.01",
+      "DP-03.03",
+      "DP-09.01"
+    ]
+  },
+  {
+    "phrase": "Assign n people to n jobs with n at most 20",
+    "targets": [
+      "DP-04.04"
+    ]
+  },
+  {
+    "phrase": "Visit all cities once with the cheapest tour, small n",
+    "targets": [
+      "DP-04.02",
+      "CPX-03.03"
+    ]
+  },
+  {
+    "phrase": "Split a set into groups, where any subset may form a group",
+    "targets": [
+      "DP-04.06",
+      "RARE-11.01"
+    ]
+  },
+  {
+    "phrase": "For every mask, combine the values of all its submasks",
+    "targets": [
+      "ALG-03.05",
+      "DP-04.07"
+    ]
+  },
+  {
+    "phrase": "Fill a narrow grid with tiles",
+    "targets": [
+      "DP-04.09",
+      "DP-10.03",
+      "DP-11.06"
+    ]
+  },
+  {
+    "phrase": "Count permutations given by rules for neighbours, such as < and >",
+    "targets": [
+      "DP-06.04",
+      "DP-10.05"
+    ]
+  },
+  {
+    "phrase": "The dp transition adds up a whole range of earlier states",
+    "targets": [
+      "DP-02.06",
+      "DP-07.01"
+    ]
+  },
+  {
+    "phrase": "The expected value refers to itself",
+    "targets": [
+      "DP-10.08",
+      "ALG-06.07",
+      "PRB-04.03"
+    ]
+  },
+  {
+    "phrase": "The rule of the walk is the same for 10^18 steps",
+    "targets": [
+      "ALG-01.03",
+      "ALG-01.04",
+      "DP-10.09"
+    ]
+  },
+  {
+    "phrase": "Shortest route from every vertex to every other one",
+    "targets": [
+      "GR-04.04",
+      "GR-12.06"
+    ]
+  },
+  {
+    "phrase": "Second shortest or k-th shortest route",
+    "targets": [
+      "GR-04.05",
+      "GR-12.02"
+    ]
+  },
+  {
+    "phrase": "Is this edge or vertex on every shortest path?",
+    "targets": [
+      "GR-12.04",
+      "GR-12.03"
+    ]
+  },
+  {
+    "phrase": "The state is a position plus something I carry, such as a key or fuel",
+    "targets": [
+      "GR-03.03",
+      "GR-12.01",
+      "GR-14.01"
+    ]
+  },
+  {
+    "phrase": "Connect everything at the lowest total cost",
+    "targets": [
+      "GR-05.01",
+      "GR-05.02"
+    ]
+  },
+  {
+    "phrase": "The largest edge on the way should be as small as possible",
+    "targets": [
+      "GR-05.07",
+      "GR-05.10"
+    ]
+  },
+  {
+    "phrase": "Does this edge belong to some or to every minimum spanning tree?",
+    "targets": [
+      "GR-05.05"
+    ]
+  },
+  {
+    "phrase": "Longest path in a graph without cycles",
+    "targets": [
+      "GR-06.03"
+    ]
+  },
+  {
+    "phrase": "Groups in which everybody can reach everybody along one-way streets",
+    "targets": [
+      "GR-07.02",
+      "GR-07.03"
+    ]
+  },
+  {
+    "phrase": "Which junction or road is critical for a group of vertices?",
+    "targets": [
+      "GR-08.09",
+      "GR-08.05"
+    ]
+  },
+  {
+    "phrase": "Cover every road at least once and return, as cheaply as possible",
+    "targets": [
+      "GR-09.06"
+    ]
+  },
+  {
+    "phrase": "How many routes have no edge or vertex in common?",
+    "targets": [
+      "GR-10.05"
+    ]
+  },
+  {
+    "phrase": "Separate two places at the lowest cost",
+    "targets": [
+      "GR-10.03",
+      "RARE-03.01",
+      "RARE-15.01"
+    ]
+  },
+  {
+    "phrase": "Assign with costs: cheapest perfect matching",
+    "targets": [
+      "GR-13.02",
+      "RARE-09.01"
+    ]
+  },
+  {
+    "phrase": "Every edge needs a minimum amount of flow",
+    "targets": [
+      "GR-13.03"
+    ]
+  },
+  {
+    "phrase": "Largest group in which no two are connected",
+    "targets": [
+      "GR-13.05",
+      "CPX-03.02",
+      "CPX-03.07"
+    ]
+  },
+  {
+    "phrase": "Sum of the distances from every node to all others",
+    "targets": [
+      "TR-05.02"
+    ]
+  },
+  {
+    "phrase": "Longest path in a tree",
+    "targets": [
+      "TR-02.01",
+      "TR-05.06",
+      "TR-09.06"
+    ]
+  },
+  {
+    "phrase": "Add to or ask about a whole subtree",
+    "targets": [
+      "TR-04.02",
+      "TR-04.03"
+    ]
+  },
+  {
+    "phrase": "Change edges or nodes on a path in a tree",
+    "targets": [
+      "TR-07.04",
+      "TR-09.02"
+    ]
+  },
+  {
+    "phrase": "Nearest marked node in a tree while marks change",
+    "targets": [
+      "TR-08.04",
+      "TR-09.03"
+    ]
+  },
+  {
+    "phrase": "Are these two trees the same up to renaming?",
+    "targets": [
+      "TR-09.04"
+    ]
+  },
+  {
+    "phrase": "The answer is a huge number, to be printed modulo a prime, and I must divide",
+    "targets": [
+      "NT-03.05",
+      "NT-03.06"
+    ]
+  },
+  {
+    "phrase": "The modulus is not prime and I must divide",
+    "targets": [
+      "NT-04.03",
+      "NT-08.04"
+    ]
+  },
+  {
+    "phrase": "Factorise many numbers up to 10^7",
+    "targets": [
+      "NT-02.02",
+      "NT-04.04"
+    ]
+  },
+  {
+    "phrase": "Add up floor(n / i) for n up to 10^12",
+    "targets": [
+      "NT-04.07",
+      "NT-06.06"
+    ]
+  },
+  {
+    "phrase": "Find whole numbers x and y with ax + by = c",
+    "targets": [
+      "NT-04.02",
+      "NT-04.01"
+    ]
+  },
+  {
+    "phrase": "Find x with a^x = b modulo m",
+    "targets": [
+      "NT-06.05",
+      "NT-08.02"
+    ]
+  },
+  {
+    "phrase": "Apply a permutation 10^18 times",
+    "targets": [
+      "NT-05.07",
+      "ADH-08.09"
+    ]
+  },
+  {
+    "phrase": "Distribute equal items over boxes",
+    "targets": [
+      "CMB-02.01"
+    ]
+  },
+  {
+    "phrase": "Count correct bracket sequences or paths that stay above a line",
+    "targets": [
+      "CMB-02.02",
+      "CMB-05.03"
+    ]
+  },
+  {
+    "phrase": "Count objects that avoid several forbidden properties",
+    "targets": [
+      "CMB-04.01",
+      "CMB-02.04"
+    ]
+  },
+  {
+    "phrase": "Colourings that become equal after turning",
+    "targets": [
+      "CMB-04.02",
+      "CMB-05.01"
+    ]
+  },
+  {
+    "phrase": "Count labelled trees or connected graphs",
+    "targets": [
+      "CMB-05.04",
+      "CMB-07.03"
+    ]
+  },
+  {
+    "phrase": "I have the first few terms and want a formula",
+    "targets": [
+      "ALG-05.06",
+      "RARE-08.01"
+    ]
+  },
+  {
+    "phrase": "Test whether two substrings are equal, many times",
+    "targets": [
+      "STR-02.01",
+      "STR-02.02"
+    ]
+  },
+  {
+    "phrase": "Is the string a repetition of a shorter one?",
+    "targets": [
+      "STR-02.05"
+    ]
+  },
+  {
+    "phrase": "Search for thousands of words in one text",
+    "targets": [
+      "STR-04.07",
+      "STR-04.09"
+    ]
+  },
+  {
+    "phrase": "Search for a pattern with unknown letters",
+    "targets": [
+      "ALG-04.07",
+      "STR-06.05"
+    ]
+  },
+  {
+    "phrase": "The smallest rotation of a string",
+    "targets": [
+      "STR-03.06",
+      "STR-05.03"
+    ]
+  },
+  {
+    "phrase": "Evaluate an expression with brackets and operators",
+    "targets": [
+      "ADH-07.01",
+      "ADH-07.02"
+    ]
+  },
+  {
+    "phrase": "Is a point inside this polygon?",
+    "targets": [
+      "GEO-01.05",
+      "GEO-03.02"
+    ]
+  },
+  {
+    "phrase": "The two closest or the two farthest points",
+    "targets": [
+      "GEO-02.02",
+      "GEO-02.05"
+    ]
+  },
+  {
+    "phrase": "Total area covered by overlapping rectangles",
+    "targets": [
+      "GEO-02.04"
+    ]
+  },
+  {
+    "phrase": "Distances are |x1 - x2| + |y1 - y2|",
+    "targets": [
+      "GEO-01.06"
+    ]
+  },
+  {
+    "phrase": "The smallest circle around all points",
+    "targets": [
+      "GEO-03.05"
+    ]
+  },
+  {
+    "phrase": "A pile game where the piles are independent of each other",
+    "targets": [
+      "GAM-01.04",
+      "GAM-02.03"
+    ]
+  },
+  {
+    "phrase": "Something repeats after a while and I need step 10^18",
+    "targets": [
+      "GR-07.05",
+      "GR-07.07",
+      "TR-03.06"
+    ]
+  },
+  {
+    "phrase": "Prove that no solution exists",
+    "targets": [
+      "ADH-03.04",
+      "ADH-10.05",
+      "MTH-04.04"
+    ]
+  },
+  {
+    "phrase": "k-th smallest among all pairs, sums, products or a multiplication table",
+    "targets": [
+      "SRC-05.06"
+    ]
+  },
+  {
+    "phrase": "Largest average or largest median of a block with at least L elements",
+    "targets": [
+      "SRC-05.07"
+    ]
+  },
+  {
+    "phrase": "Sum over all subarrays of the minimum, maximum or max minus min",
+    "targets": [
+      "DS-12.06",
+      "PRB-02"
+    ]
+  },
+  {
+    "phrase": "Paint ranges in one colour, or merge free and taken intervals; coordinates up to 10^18",
+    "targets": [
+      "DS-09.08",
+      "DS-17.02"
+    ]
+  },
+  {
+    "phrase": "How many different subsequences; how many longest increasing subsequences; shortest common supersequence",
+    "targets": [
+      "DP-02.08"
+    ]
+  },
+  {
+    "phrase": "Split a set into groups; the cost of a group is its largest minus its smallest value",
+    "targets": [
+      "DP-10.10"
+    ]
+  },
+  {
+    "phrase": "Which amounts can be paid with unlimited coins when the target is huge; smallest multiple with given digits",
+    "targets": [
+      "GR-12.08"
+    ]
+  },
+  {
+    "phrase": "Minimum spanning tree where every pair is an edge and the cost is a formula (XOR, Manhattan distance)",
+    "targets": [
+      "GR-05.11"
+    ]
+  },
+  {
+    "phrase": "For every subtree a table indexed by depth; pairs of vertices at distance exactly k",
+    "targets": [
+      "TR-06.06",
+      "TR-08"
+    ]
+  },
+  {
+    "phrase": "Tree DP answer after each change of a vertex weight; farthest pair of a changing set of vertices",
+    "targets": [
+      "TR-09.07"
+    ]
+  },
+  {
+    "phrase": "Take from both piles at once, subtract a multiple of the smaller pile, cut branches of a tree",
+    "targets": [
+      "GAM-02.07"
+    ]
+  },
+  {
+    "phrase": "Count objects with exactly k properties; expected time until everything is collected",
+    "targets": [
+      "CMB-04.07"
+    ]
+  },
+  {
+    "phrase": "Smallest number of rounds so that nobody has two meetings in one round; group with the most edges per vertex",
+    "targets": [
+      "GR-14.10"
+    ]
+  },
+  {
+    "phrase": "The program is run twice: the first run encodes, the second decodes",
+    "targets": [
+      "ADH-13.08"
+    ]
+  },
+  {
+    "phrase": "Choose numbers whose product is a perfect square; small values with at most one large prime factor",
+    "targets": [
+      "ALG-03.10"
+    ]
+  },
+  {
+    "phrase": "Offline range queries where adding an element is easy but removing one is hard",
+    "targets": [
+      "DS-16.06"
+    ]
+  },
+  {
+    "phrase": "Range update by square root, modulo or division, with range sums",
+    "targets": [
+      "DS-17.08"
+    ]
+  },
+  {
+    "phrase": "Shortest cycle in an unweighted graph",
+    "targets": [
+      "GR-03.05"
+    ]
+  },
+  {
+    "phrase": "Lexicographically smallest topological order or labelling",
+    "targets": [
+      "GR-06.01"
+    ]
+  },
+  {
+    "phrase": "Sliding window over edges or items, but the structure can only undo the newest update",
+    "targets": [
+      "DS-14.08",
+      "DS-14.02"
+    ]
+  },
+  {
+    "phrase": "Area or volume without a formula, small error allowed",
+    "targets": [
+      "GEO-03.09"
+    ]
+  },
+  {
+    "phrase": "One point, line or moment must satisfy all convex conditions; checking triples is enough",
+    "targets": [
+      "GEO-03.10"
+    ]
+  },
+  {
+    "phrase": "Area covered by many overlapping circles, or covered at least k times",
+    "targets": [
+      "GEO-04.07"
+    ]
+  }
+]

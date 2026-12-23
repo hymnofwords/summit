@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Source side is chosen">
+<title>Source side is chosen</title>
+<desc>Cut edges pay for skipped gains and taken costs.</desc>
+<rect x="40" y="100" width="90" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="85" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">source</text>
+<rect x="200" y="40" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="255" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">gain 10</text>
+<rect x="360" y="150" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="415" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cost 3</text>
+<rect x="520" y="100" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="565" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sink</text>
+<line x1="85" y1="100" x2="255" y2="80" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="249,74 255,80 249,86" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="255" y1="80" x2="415" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="409,144 415,150 409,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="415" y1="150" x2="565" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="559,134 565,140 559,146" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

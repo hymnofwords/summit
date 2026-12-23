@@ -1,0 +1,128 @@
+{
+  "id": "ADH-08",
+  "title": "Constructive and ad hoc (1700–2000)",
+  "aliases": [],
+  "summaryLine": "Force targets with invariants, grow answers by induction, walk graphs, split bits, pair parities, certify greedy choices, colour and cut grids, describe all answers, and follow permutation cycles.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "constructive algorithms"
+  ],
+  "ladderBlocks": [
+    92
+  ],
+  "modules": [
+    "E12"
+  ],
+  "sectionOrder": [
+    "ADH-08.01",
+    "ADH-08.02",
+    "ADH-08.03",
+    "ADH-08.04",
+    "ADH-08.05",
+    "ADH-08.06",
+    "ADH-08.07",
+    "ADH-08.08",
+    "ADH-08.09"
+  ],
+  "sources": [
+    {
+      "book": "ENG",
+      "section": "ch.1 The Invariance Principle (15–38), ch.2 Coloring Proofs (39–52)",
+      "pages": [
+        15,
+        38
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ENG",
+      "section": "ENG continuation",
+      "pages": [
+        39,
+        52
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "3.2–3.4 (86–120)",
+      "pages": [
+        86,
+        120
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(288–295)",
+      "pages": [
+        288,
+        295
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ENG",
+      "section": "15–72",
+      "pages": [
+        15,
+        72
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "74–120",
+      "pages": [
+        74,
+        120
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:agc031_b",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1768/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1178/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1385/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:260/D",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc102_b",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:576/C",
+      "order": 7
+    }
+  ],
+  "external": [],
+  "related": []
+}

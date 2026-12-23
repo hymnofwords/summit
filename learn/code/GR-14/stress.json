@@ -1,0 +1,171 @@
+{
+ "seed": 20272141,
+ "suites": [
+  {
+   "name": "state",
+   "targets": [
+    "state.teach.cpp",
+    "state.contest.cpp"
+   ],
+   "brute": "state.brute.cpp",
+   "gen": "state.gen.cpp",
+   "edge": "state.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "mincut",
+   "targets": [
+    "mincut.teach.cpp",
+    "mincut.contest.cpp"
+   ],
+   "brute": "mincut.brute.cpp",
+   "gen": "mincut.gen.cpp",
+   "edge": "mincut.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "konig",
+   "targets": [
+    "konig.teach.cpp",
+    "konig.contest.cpp"
+   ],
+   "brute": "konig.brute.cpp",
+   "gen": "konig.gen.cpp",
+   "edge": "konig.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "sccdp",
+   "targets": [
+    "sccdp.teach.cpp",
+    "sccdp.contest.cpp"
+   ],
+   "brute": "sccdp.brute.cpp",
+   "gen": "sccdp.gen.cpp",
+   "edge": "sccdp.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "bridges",
+   "targets": [
+    "bridges.teach.cpp",
+    "bridges.contest.cpp"
+   ],
+   "brute": "bridges.brute.cpp",
+   "gen": "bridges.gen.cpp",
+   "edge": "bridges.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "euler",
+   "targets": [
+    "euler.teach.cpp",
+    "euler.contest.cpp"
+   ],
+   "brute": "euler.brute.cpp",
+   "gen": "euler.gen.cpp",
+   "edge": "euler.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "twosat",
+   "targets": [
+    "twosat.teach.cpp",
+    "twosat.contest.cpp"
+   ],
+   "brute": "twosat.brute.cpp",
+   "gen": "twosat.gen.cpp",
+   "edge": "twosat.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "rollback",
+   "targets": [
+    "rollback.teach.cpp",
+    "rollback.contest.cpp"
+   ],
+   "brute": "rollback.brute.cpp",
+   "gen": "rollback.gen.cpp",
+   "edge": "rollback.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "havel",
+   "targets": [
+    "havel.teach.cpp",
+    "havel.contest.cpp"
+   ],
+   "brute": "havel.brute.cpp",
+   "gen": "havel.gen.cpp",
+   "edge": "havel.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "colour",
+   "targets": [
+    "colour.main.cpp"
+   ],
+   "brute": "colour.brute.cpp",
+   "gen": "colour.gen.cpp",
+   "edge": "colour.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "state.trace.cpp",
+   "out": "state.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "mincut.trace.cpp",
+   "out": "mincut.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "konig.trace.cpp",
+   "out": "konig.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sccdp.trace.cpp",
+   "out": "sccdp.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "bridges.trace.cpp",
+   "out": "bridges.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "euler.trace.cpp",
+   "out": "euler.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "twosat.trace.cpp",
+   "out": "twosat.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "rollback.trace.cpp",
+   "out": "rollback.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "havel.trace.cpp",
+   "out": "havel.trace.md",
+   "build": "release"
+  }
+ ]
+}

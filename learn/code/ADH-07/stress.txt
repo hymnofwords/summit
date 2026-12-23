@@ -1,0 +1,10 @@
+result: PASS
+tests: 1000
+edgeCases: 5
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:76eaa9e5364a130f60f759ac59a9774a40006a7be22c1c7670ff3f855d09585b edge.txt=sha256:4072cc8fb408e5f07bee46fb7b8d4b1565c8f21e6528b6a55fd8ca755432f482 gen.cpp=sha256:838a11bf7ef9df6d773caff18e995d5fcbfc16d024200c0d195537979e7aa09f main.cpp=sha256:105663246399fec1b3bf2199303aaeb02258677a4ffb991aed164e2ec177eee5
+testedAt: 2026-12-22T02:49:26Z
+# suite parsing: 1000 random + 5 edge, targets main.cpp vs brute.cpp

@@ -1,0 +1,58 @@
+{
+ "seed": 20272208,
+ "suites": [
+  {
+   "name": "bm",
+   "targets": [
+    "bm.teach.cpp",
+    "bm.contest.cpp"
+   ],
+   "brute": "bm.brute.cpp",
+   "gen": "bm.gen.cpp",
+   "edge": "bm.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "kth",
+   "targets": [
+    "kth.teach.cpp",
+    "kth.contest.cpp"
+   ],
+   "brute": "kth.brute.cpp",
+   "gen": "kth.gen.cpp",
+   "edge": "kth.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "walks",
+   "targets": [
+    "walks.teach.cpp",
+    "walks.contest.cpp"
+   ],
+   "brute": "walks.brute.cpp",
+   "gen": "walks.gen.cpp",
+   "edge": "walks.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "bm.trace.cpp",
+   "out": "bm.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "kth.trace.cpp",
+   "out": "kth.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "walks.trace.cpp",
+   "out": "walks.trace.md",
+   "build": "release"
+  }
+ ]
+}

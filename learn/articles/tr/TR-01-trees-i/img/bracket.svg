@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-label="A binary tree and its three orders">
+<title>A binary tree and its three orders</title>
+<desc>A binary tree with root one. Node one has left child two and right child three. Node two has children four and five. Node three has children six and seven. Below it the three walk orders are written: preorder one two four five three six seven; inorder four two five one six three seven; postorder four five two six seven three one.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a binary tree: each node has a left child, a right child, both, or neither</text>
+<line x1="360" y1="80" x2="220" y2="170" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="360" y1="80" x2="500" y2="170" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="220" y1="170" x2="140" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="220" y1="170" x2="300" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="500" y1="170" x2="420" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="500" y1="170" x2="580" y2="260" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<rect x="340" y="60" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="200" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="480" y="150" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="500" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="120" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="140" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="280" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="300" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="400" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="560" y="240" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="580" y="265.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="300" y="120" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">left</text>
+<text x="420" y="120" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">right</text>
+<text x="120" y="322" font-size="14" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">preorder  (node, left, right):   1 2 4 5 3 6 7</text>
+<text x="120" y="346" font-size="14" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">inorder   (left, node, right):   4 2 5 1 6 3 7</text>
+<text x="120" y="370" font-size="14" font-weight="600" text-anchor="start" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">postorder (left, right, node):   4 5 2 6 7 3 1</text>
+</svg>

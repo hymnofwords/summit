@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Two ways into the same state">
+<title>Two ways into the same state</title>
+<desc>State 2 2 leads to 1 2 and 2 1. Both lead to 1 1, which is solved once. It has a losing result, so both middle states win and 2 2 loses.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two ways into the same state</text>
+<line x1="198" y1="115.9" x2="269" y2="95" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="262.6,101.4 269.0,95.0 260.2,93.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="198" y1="144.1" x2="269" y2="165" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="260.2,166.9 269.0,165.0 262.6,158.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="368" y1="94.1" x2="439" y2="115" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="430.2,116.9 439.0,115.0 432.6,108.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="368" y1="165.9" x2="439" y2="145" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="432.6,151.4 439.0,145.0 430.2,143.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="236" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1, 1) is computed at the first visit and looked up at the second</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">piles sorted by size would even make (1, 2) and (2, 1) one state</text>
+<rect x="102" y="105" width="96" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="128" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(2, 2)</text>
+<text x="150" y="147" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">lose</text>
+<rect x="272" y="55" width="96" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="78" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1, 2)</text>
+<text x="320" y="97" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="272" y="155" width="96" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="178" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(2, 1)</text>
+<text x="320" y="197" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="442" y="105" width="96" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="128" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1, 1)</text>
+<text x="490" y="147" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">lose</text>
+</svg>

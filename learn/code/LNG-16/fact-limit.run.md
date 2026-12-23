@@ -1,0 +1,9 @@
+```output
+largest long long: 9223372036854775807
+19! = 121645100408832000
+20! = 2432902008176640000
+21! = 51090942171709440000   too big for long long
+22! = 1124000727777607680000   too big for long long
+```
+
+Exit code: 0

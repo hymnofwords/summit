@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Simultaneous update — read cur, write nxt, then swap">
+<title>Simultaneous update — read cur, write nxt, then swap</title>
+<desc>Two grids side by side: cur is read-only during a round, nxt receives the new cell states, then cur is swapped with nxt at round end.</desc>
+<rect x="26" y="42" width="232" height="126" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="142" y="68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">cur  (READ ONLY)</text>
+<text x="142" y="102" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">. # .</text>
+<text x="142" y="128" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">. # .</text>
+<text x="142" y="154" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">. # .</text>
+<line x1="266" y1="105" x2="374" y2="105" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="368,99 374,105 368,111" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="90" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">apply rules</text>
+<text x="320" y="124" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">swap(cur, nxt)</text>
+<rect x="382" y="42" width="232" height="126" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="498" y="68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">nxt  (WRITE ONLY)</text>
+<text x="498" y="102" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">. . .</text>
+<text x="498" y="128" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)"># # #</text>
+<text x="498" y="154" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">. . .</text>
+<text x="320" y="196" font-size="11.5" font-weight="500" text-anchor="middle" fill="var(--dg-bad)">Never overwrite cur in place when a cell depends on neighbours from the same tick.</text>
+</svg>

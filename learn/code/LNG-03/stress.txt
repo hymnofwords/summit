@@ -1,0 +1,74 @@
+result: PASS
+tests: 12000
+edgeCases: 48
+seed: 20261218
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: badread-big.in=sha256:3752b8d211d42c8afeee7b48e83e37a6e3178964fd012619112be4c96ea89080 badread-dot.in=sha256:9ca6c9424cc1a6e061f70157f9f8bc235a800449f09e4b8058c1e9404a1e70a6 badread-word.in=sha256:60bf7a872293498b28163b53d5c4a9310d1212c7633539613e4cb6b529919c94 badread.cpp=sha256:4add4193a7b6a964575614f27996fc593698c5b53cf92097ac4be6f6525286c7 basket.trace.cpp=sha256:f2ba2252b4787a7a5bf2bd3896d0cca176bab11969a966040eb433bd4197002a blanks.cpp=sha256:2219f7b6e153207d4d00a4c3ff920478161bbc0e5fa9c59254ebe79535ad5e9a block.cpp=sha256:56e66f994723cf53358b1f18bcbb93c7b03013f38b66d8b491c823f89c4b2505 carriage.cpp=sha256:4160b723bb7341450df6108383282456d70e00d392a4319b4f751744615cbeb7 commas.cpp=sha256:5f4a93ffa6b546cdb169a0f7e660b462dc7e145cc2f323e756ae86ff4b565bb1 crate.trace.cpp=sha256:2bba69d22fdd0d256740cb0b2c876da5aa01a7eddab0eb4cca19f2448236451c defaults.cpp=sha256:c0134742d64cf10db33145cb013154dead96262ef4b8d86bbbf51b41081dcdce digits.trace.cpp=sha256:72f91212106dc101271ffbe52d1d1ea6ec653988a054e76639b72ba44fd58d51 envelopes.trace.cpp=sha256:59b0420f4539b9cf411062894f488e984606ecd28fb00bcc2eb030d077c51fd5 eofbug.cpp=sha256:117cbc2a5681bedacd46a105bc6715286e9793317bf7a5aa6b6fdc9ed42d10d4 eofword-ok.in=sha256:8173b52cda137aff03d1b962c57a266ee82aa7b19e92473afd0a113f329c4190 eofword-word.in=sha256:ef0bbb24d9829240397a740d9a295aeaf34dcb451c6f524bab4f0b16400ddc11 eofword.cpp=sha256:6933a93779b0c7ce6ccf6873e4e486616f27a756195947b77898b0334503c47b escapes.cpp=sha256:2f30dca74c9f2bbb9c4b13e0db433f75db41ad9b4a22c2ac09fddf481563c440 fastread.brute.cpp=sha256:87f5f8637346159385d5de402c7c1ef7bedd2b6e8ac1923b6b303841cdfa29b0 fastread.contest.cpp=sha256:9a414a350bbfcac178b68125b56555b9b2312246bb2b797c9d7a124cc58eed0d fastread.edge.txt=sha256:2c22d48f0b8fd852811af653f0c0c894c3b2d6d4968635c678bae914ee8cc8d6 fastread.gen.cpp=sha256:95f354def79f3e6a8679c348d124b8ca0a8a5fbba7ae11177b49f9b16a3d9a9b fastread.teach.cpp=sha256:b212536b0be7992be1d3c4636916c8fbc267d42b913d05b829b07ecae3ea3185 files.cpp=sha256:931be89afe16cad7384976cc137a830337cdb936f00b10043b0a87cfad9ddbe5 floatdouble.cpp=sha256:69a031099604dfbc4806c31930b41b4ed199fbc9996ca7352d5adfc0ff3cf531 fmt.cpp=sha256:d81d9de2fbba6ab68b6a6b1c8968f03f83643685f6be42d6965ce3f7b6c0b880 fstreams.cpp=sha256:1f6827e8b26ca2a25af0afff945b62b6a80bc6a791743f78615b51c4a31a8b5a hello.cpp=sha256:3c2fad3fccee383f1df58e5c3b77f36f78ab17d17172a780c90e434f3bca71f2 ignore1.cpp=sha256:725d560b12016a7c8314b48575e1ed26e05511577f4121e694ac4b4ca2d17bb1 lines.cpp=sha256:1e696b84d5598ebb081964dea43a00363a0e26f0a5e6387a3d482d12efd3cb60 linesums.brute.cpp=sha256:742f348604c4371439c537f5167d5d8dd372ad0cf42e5e1f0454c44339739809 linesums.contest.cpp=sha256:651928647a427284a7ca2440c60a50b8d84f10bc40324f6c987fd50a6c173f76 linesums.edge.txt=sha256:b7ae34e73ed4b5e00c8e40310448c356d93077888f1b28419b4353fe5dcec2f1 linesums.gen.cpp=sha256:5cb83839476758adace9edf545d41a3f0d0b360ff35f4eddc6cf95ca30838e01 linesums.in=sha256:cb044419f3ec4add3de4a7a2cb48d5215f4978da053e6c58e7f2a167b9fd817c linesums.teach.cpp=sha256:e9cbcc82a29f54a932adbc3c168f6e0ca8cbf52d12920c4ff8b693c5579fa2c4 marks.cpp=sha256:6bcdf456315d65980ced3eee0515a43e5f0cb49e0f0b07e9300074d0abea5932 price-bug.cpp=sha256:ea328a368e6158b1e6077009b0190c7c302127e0f8d8399cf9e7f6048247d00a price.brute.cpp=sha256:2e7cc45bfbee4cf7add5814c2736ecf809a6f2cff2433ea195b390203a4537e4 price.contest.cpp=sha256:cd881a5455c0138b855c040f08a7d4754fcc8d2d4a945d6d525bf4906becf3b0 price.edge.txt=sha256:038a8873ea14b6b9a2bdce0db09ad526bccc3c465c8defd824505f51b946dba9 price.gen.cpp=sha256:de267a451eee272ea7f452534a57c71123a3b3608646a05b35c64b1c5c1542c7 price.in=sha256:24203e5538c061502eb5de2e1da56d1c1cb723f54f39c846301d114ec54688dc price.teach.cpp=sha256:c5a38a53d31c2a3328e337ec2f3dadf579948ee50e05deea0508089ca820ec8d print.cpp=sha256:fcee4e71082c3bed1c0c45952ea2fabb91ad4757c0df97e9a30a2c21967075c2 readsum.cpp=sha256:cf9c17314509c479d49e35ceb33b9d5d18a04b4e5d6fde04c8dc2dd028138280 roll.trace.cpp=sha256:53c90b69653f8fb6132363351bf319d142effbb02bb429a4568f4aa30dd92ee3 rounding.cpp=sha256:a1c126ff741835505b0a2fa2d41a01173a0af492d1ae203344e71d67281b8794 row.brute.cpp=sha256:1bc0739a8c0122dc3d22ebde7e0e8ecadbbba1435c41ebd921ab06c5ea3b5aae row.contest.cpp=sha256:dad6c6004f92ad8d8b2057b4e5baa78921c6d4e69916205d5cd32bc3ef562091 row.edge.txt=sha256:8466017b226cf414170f7a501069f12a3e1d2d2d4cc2b13e40912bc6bad929a8 row.gen.cpp=sha256:cb6aac5678b9f57761ab3971569a4253ea472a8351f626b7887d8209059f6516 row.in=sha256:5e0d7cd17f13f6a9483190f63439b58b3d00241256c175390eee5f60ab301797 row.teach.cpp=sha256:f0286ac8ff2767a8aa690287b0cd980bfa5220d06d558c6b9824c67a6bcea4fa share.brute.cpp=sha256:cc36f3b4d8a368df58807a635b6b79f75c4b62678895935ae37a371948440dd2 share.contest.cpp=sha256:ba0fe6cf461a09b9537e500a5441f0f52e5f3c4a28c06f024efaf02f1cd732ee share.edge.txt=sha256:010fca75644c1bb4eb1d092f693ffe7d5f1dab75a21b760f5dc373616bdfd9c1 share.gen.cpp=sha256:f1f6604836d156dc8323941eb96c4ba712307b3da777835b8399ae7765f4ec29 share.in=sha256:12cf6a17bbb0303c34f2150cae9298ad692e417bc3222d1330b6a1919e5aae46 share.teach.cpp=sha256:e3f1d3897a1b95b8997dfc452d6ddb2ee7d5e41ab8123cca1d0c463031fd7f6d slash.cpp=sha256:a825288f438b91951b1c41a918fb5a226ea117d06a224cf8d23a1a6d9be47892 spread.brute.cpp=sha256:f04d45a3317ce3c533d9a7cd712150b33d79f3dad112c6c70012e79e00857bd3 spread.edge.txt=sha256:ba5ef47c55a29e5e5cbf5d320b9b4feb1f2b60f066a1b9b63bfce230b42c081f spread.gen.cpp=sha256:50be1115fe1bbbf124ecdb10f4e2c9b9d45697749a44c4027016614c3728dec0 spread.teach.cpp=sha256:793a79e6c61cbdebd18d8383a28084ca27ebc96b80d163a2c061d40c1e72b11b stdio.cpp=sha256:520f0dcdff603ff7df002f7b4da74aeef2f49baecdd7ef1f14abbc666a11e452 sticky.cpp=sha256:930e4b975b0afcd4cf19691a8e49bd03d4101fcfb327be852f364a14b40b147c stop0-bug.cpp=sha256:6777c163aed0a50a8ead3ef751b3d40069af486e816f1f4ed4ee64ef89ffdaf1 stop0.brute.cpp=sha256:de5f6945ea8004f7c3553bfbdc70bc728f1b2300f6d63ade101e7437df860548 stop0.contest.cpp=sha256:7bac10a8c4591378d75d014a8331cd13d9b0429f37de8a86918c6df781d35af7 stop0.edge.txt=sha256:ba79a38b903f33fe4158680ed953c65de2265790799934c22dac3566fd1e9365 stop0.gen.cpp=sha256:a6d5093b465122a24a94e19cf415cc7a996c6d2b73cefcde84e04c47ebe726ae stop0.in=sha256:1a03c3b5e10033f585c5d3c26953eff9eb861cbf1ec14970a5bb8b1995311c3e stop0.teach.cpp=sha256:6a31d0eb600764e6570164e6bbb9f355e64efe5957ea56349de91432c97b3535 stopword.brute.cpp=sha256:8075dfea665b1ec93906e812aee0a5cdb648ac7663513f834821117452dd82f1 stopword.contest.cpp=sha256:4ad57fa26fd4dc3edb314f009dcba570f41e0f6d84d10b5c37cf3ecbb3af2311 stopword.edge.txt=sha256:33ca19f879cb7bb625ffd407e07a09562294c1ed6daec4e8a757ec02ecadfe66 stopword.gen.cpp=sha256:ff99d309811a500b90b68f4d0780ea735c43aa007cda48e9bc36c4c5b763eb40 stopword.in=sha256:27264e7d88ee16736d9670dfd2a25f43bd3fd108ba6eb1a9e339a3cee69ea17d stopword.teach.cpp=sha256:2fe0e01de29536d757ddbf7a0dcb309c64986eda6609743b760e6c99c8a3cecd strip.trace.cpp=sha256:379602d3a65365ad2b57e78f084ef559b40b5312d8f46fb87207cf2660709e09 tickets.brute.cpp=sha256:c6dcfbd522c4341eb16309f58ff4529f5f0ae0cae5fdac7b17e3e7099c398374 tickets.contest.cpp=sha256:d457fa9fafcd5ed6774f9e6b8366e05729ee8301dbf60c4761205dcee372cf3b tickets.edge.txt=sha256:746859f5351240386d68b50c04c70524b9e2cdb5695fd9d25eb4c018b395fd26 tickets.gen.cpp=sha256:fdc0a2ea8cf58e49de8d25d4b62bb75ea7912f453fa3ad3f67e3b4ae2d16c87f tickets.in=sha256:bfebfb086edd38b29574bbded1bb1d749f6d8269b72c20f99fec8a7416d890d9 tickets.teach.cpp=sha256:a375d274bc64501fd6aeb29d0a0a5824ac77c1f30065cce52544ebffe38c162c tie.cpp=sha256:caa292c5c370b6c84dcfec9f56f609d949f2a161e781f01fc376226ca89d4f9b tin.trace.cpp=sha256:86f0aec029e01f59c64ab6d15a934a1dd0c2c9836174d0808aaa87deeb5ada67 titles-bug.cpp=sha256:34a65c930d70d7b6504ad54fe73d8ce969836ee4452d39e1424e49fe66788cb9 titles.brute.cpp=sha256:d0491270e3764768b7dc82d0650638c164acf585bded8dca4b34d7d7e2318527 titles.contest.cpp=sha256:b4e3d2bb4e818137071b13d5ae7705471fb401b4c5ebb1e291b9bac83049949e titles.edge.txt=sha256:e07ede331580cba02e47132328b11b06c6d596b13a4037fd4bd5c5d0f2572c4b titles.gen.cpp=sha256:6a8ee212feadeca07178e07c64916b7da94c4694f275b17d8dd2ee4cc6cc5fd6 titles.in=sha256:a0bf000a8b77e824bf38663a25f1e9329eb7bccc011a41cfc204f20958f668ba titles.teach.cpp=sha256:a51bdc370fafab573e6eaff64cfc49ec43409703f8e9f0ea96f4c93d61ca703f trips.brute.cpp=sha256:6ffb495b621ecc2a667ff59843460d05195df3e3b6373889be3f1031ab0fa696 trips.contest.cpp=sha256:35c9cab11d730185fff9a0b7d9b4921153f2fa58a7031a38f94eb6931716e8e4 trips.edge.txt=sha256:33645b6e5e15dafd8c4c4c6bb04b07a1ce0030ae3fec2a55ce3eb9977c83f188 trips.gen.cpp=sha256:c75a4e96c95127d31d716313b751f6d624a0668c1cc6b0f43a5cc84a8e2246e2 trips.in=sha256:bff2d73eedb0c01e7edfc753c4c5a0953dfe10546cff95caee8128200a02057a trips.teach.cpp=sha256:4d1ce3a0d0c3f05aa355d7ba47fec0063b95ad5772ba6ee03f2ef369778904be unread.cpp=sha256:95b86e8d2dbe182f337ca6a7e3b884de884fd1e17298b93e8c928b55e7c6e9b9 unread.in=sha256:383f9c4e2138e2afaa54c5bd57daa5da696e4a0731ba371f48d2891394999683 wallet-skip.cpp=sha256:b7187ed4f8ef4ede3cd3e97eafdef7e7c64697d5a51757f678c3b5f26e75e4d5 wallet.brute.cpp=sha256:7f06448237e197932a047f2b922e2f8384544d1fa5ba104ca261e4d5d7c367ff wallet.contest.cpp=sha256:0f018497b1199fe9bdd7923326945a28a17abca880c03d10bf2c66448b10f01c wallet.edge.txt=sha256:333fd08a584cf0b1d43644c296dc46bd49df3781fb1ea2601544f74d9bf11d07 wallet.gen.cpp=sha256:0f1af893929ec594a815634c287260077b679b322b00d5902c97ac3ae42604e4 wallet.in=sha256:8b5cebcd428906368190669bf44169383fdc479cc5bdda94285b417dde8e3944 wallet.teach.cpp=sha256:97567d84a9509130bdef3db6c75f147a614bd8ca89e02f973382cd4474aba123
+testedAt: 2026-12-21T01:01:46Z
+# suite tickets: 1000 random + 5 edge, targets tickets.teach.cpp, tickets.contest.cpp, stdio.cpp vs tickets.brute.cpp
+# suite row: 1000 random + 4 edge, targets row.teach.cpp, row.contest.cpp vs row.brute.cpp
+# suite wallet: 1000 random + 4 edge, targets wallet.teach.cpp, wallet.contest.cpp vs wallet.brute.cpp
+# suite stop0: 1000 random + 4 edge, targets stop0.teach.cpp, stop0.contest.cpp vs stop0.brute.cpp
+# suite trips: 1000 random + 4 edge, targets trips.teach.cpp, trips.contest.cpp vs trips.brute.cpp
+# suite stopword: 1000 random + 4 edge, targets stopword.teach.cpp, stopword.contest.cpp vs stopword.brute.cpp
+# suite titles: 1000 random + 4 edge, targets titles.teach.cpp, titles.contest.cpp vs titles.brute.cpp
+# suite linesums: 1000 random + 4 edge, targets linesums.teach.cpp, linesums.contest.cpp vs linesums.brute.cpp
+# suite fastread: 1000 random + 4 edge, targets fastread.teach.cpp, fastread.contest.cpp vs fastread.brute.cpp
+# suite spread: 1000 random + 3 edge, targets spread.teach.cpp vs spread.brute.cpp
+# suite share: 1000 random + 3 edge, targets share.teach.cpp, share.contest.cpp vs share.brute.cpp
+# suite price: 1000 random + 5 edge, targets price.teach.cpp, price.contest.cpp vs price.brute.cpp
+# compile+run hello.cpp: release and checking builds clean
+# compile+run blanks.cpp: release and checking builds clean
+# build-only eofbug.cpp: compiles (buggy on purpose, not run)
+# build-only files.cpp: compiles (buggy on purpose, not run)
+# build-only fstreams.cpp: compiles (buggy on purpose, not run)
+# build-only lines.cpp: compiles (buggy on purpose, not run)
+# build-only readsum.cpp: compiles (buggy on purpose, not run)
+# build-only tie.cpp: compiles (buggy on purpose, not run)
+# build-only block.cpp: compiles (buggy on purpose, not run)
+# trace strip.trace.md regenerated from strip.trace.cpp
+# trace crate.trace.md regenerated from crate.trace.cpp
+# trace envelopes.trace.md regenerated from envelopes.trace.cpp
+# trace tin.trace.md regenerated from tin.trace.cpp
+# trace roll.trace.md regenerated from roll.trace.cpp
+# trace basket.trace.md regenerated from basket.trace.cpp
+# trace digits.trace.md regenerated from digits.trace.cpp
+# diagnostics slash.diag.md regenerated from slash.cpp (compile ok as expected)
+# run hello.run.md regenerated from hello.cpp (exit 0)
+# run print.run.md regenerated from print.cpp (exit 0)
+# run tickets.run.md regenerated from tickets.teach.cpp (exit 0)
+# run badread-word.run.md regenerated from badread.cpp (exit 0)
+# run badread-dot.run.md regenerated from badread.cpp (exit 0)
+# run badread-big.run.md regenerated from badread.cpp (exit 0)
+# run row.run.md regenerated from row.teach.cpp (exit 0)
+# run marks.run.md regenerated from marks.cpp (exit 0)
+# run blanks.run.md regenerated from blanks.cpp (exit 0)
+# run escapes.run.md regenerated from escapes.cpp (exit 0)
+# run slash.run.md regenerated from slash.cpp (exit 0)
+# run wallet.run.md regenerated from wallet.teach.cpp (exit 0)
+# run wallet-skip.run.md regenerated from wallet-skip.cpp (exit 0)
+# run unread.run.md regenerated from unread.cpp (exit 0)
+# run stop0.run.md regenerated from stop0.teach.cpp (exit 0)
+# run stop0-bug.run.md regenerated from stop0-bug.cpp (exit 0)
+# run trips.run.md regenerated from trips.teach.cpp (exit 0)
+# run eofbug.run.md regenerated from eofbug.cpp (exit 0)
+# run eofword-word.run.md regenerated from eofword.cpp (exit 0)
+# run eofword-ok.run.md regenerated from eofword.cpp (exit 0)
+# run stopword.run.md regenerated from stopword.teach.cpp (exit 0)
+# run titles.run.md regenerated from titles.teach.cpp (exit 0)
+# run titles-bug.run.md regenerated from titles-bug.cpp (exit 0)
+# run linesums.run.md regenerated from linesums.teach.cpp (exit 0)
+# run ignore-one.run.md regenerated from ignore1.cpp (exit 0)
+# run ignore-all.run.md regenerated from ignore1.cpp (exit 0)
+# run carriage.run.md regenerated from carriage.cpp (exit 0)
+# run commas.run.md regenerated from commas.cpp (exit 0)
+# run defaults.run.md regenerated from defaults.cpp (exit 0)
+# run share.run.md regenerated from share.teach.cpp (exit 0)
+# run price.run.md regenerated from price.teach.cpp (exit 0)
+# run price-bug.run.md regenerated from price-bug.cpp (exit 0)
+# run rounding.run.md regenerated from rounding.cpp (exit 0)
+# run sticky.run.md regenerated from sticky.cpp (exit 0)
+# run fmt.run.md regenerated from fmt.cpp (exit 0)
+# run floatdouble.run.md regenerated from floatdouble.cpp (exit 0)

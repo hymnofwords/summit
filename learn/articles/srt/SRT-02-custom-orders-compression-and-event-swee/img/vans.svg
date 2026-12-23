@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" role="img" aria-label="Sticky notes with the saving decide which boxes go in van A">
+<title>Sticky notes with the saving decide which boxes go in van A</title>
+<desc>Five boxes. Each carries a note with a minus b, the extra cost of van A over van B. Sorted by that note, the two smallest values, minus six and minus four, go to van A. The others stay with van B.</desc>
+<text x="350" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">each box gets a note: cost in van A minus cost in van B. Give the k smallest notes to van A.</text>
+<rect x="50" y="60" width="110" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="105" y="86" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">box 4</text>
+<text x="105" y="104" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a 4 / b 10</text>
+<rect x="65" y="130" width="80" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="105" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-6</text>
+<rect x="175" y="60" width="110" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="86" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">box 2</text>
+<text x="230" y="104" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a 3 / b 7</text>
+<rect x="190" y="130" width="80" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-4</text>
+<rect x="300" y="60" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="355" y="86" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">box 3</text>
+<text x="355" y="104" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a 9 / b 9</text>
+<rect x="315" y="130" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="355" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="425" y="60" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="86" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">box 1</text>
+<text x="480" y="104" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a 8 / b 5</text>
+<rect x="440" y="130" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+3</text>
+<rect x="550" y="60" width="110" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="605" y="86" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">box 5</text>
+<text x="605" y="104" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a 6 / b 2</text>
+<rect x="565" y="130" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="605" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+4</text>
+<text x="350" y="192" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sorted by the note, smallest first</text>
+<line x1="30" y1="206" x2="670" y2="206" stroke="var(--dg-muted)" stroke-width="1"/>
+<rect x="60" y="226" width="250" height="66" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="185" y="257" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">van A</text>
+<text x="185" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">boxes 4 and 2 (notes -6 and -4)</text>
+<rect x="390" y="226" width="250" height="66" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="515" y="257" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">van B</text>
+<text x="515" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">boxes 3, 1 and 5</text>
+<text x="350" y="322" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start with everything in van B (cost 33). Each move to van A changes the total by that box&#x27;s note: 33 - 6 - 4 = 23</text>
+</svg>

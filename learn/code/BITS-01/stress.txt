@@ -1,0 +1,21 @@
+result: PASS
+tests: 4000
+edgeCases: 26
+seed: 20270103
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: binary.cpp=sha256:0cdc1b34bdeab098d3ad6b1513c092f9bedc9b4a6c5c1ebca99e69e852ae5662 bitedit.cpp=sha256:d5e1971336f34598f98eebc6337a181d9acaec384fbf887ea34440fc87aa4954 cover.brute.cpp=sha256:751514c17b90ed6f963dd0a176e5ca138bc9fe506e7ac977778e178e5351b3cf cover.contest.cpp=sha256:00ab822bed2ce6192e2d09e52365fce0a4a487a2ec6b46c46a2840dcf517e766 cover.edge.txt=sha256:413e100e2da3d27cca3903786034a2fe8361c1a0c5206ddb26c661044b8417c3 cover.gen.cpp=sha256:fc114651b172b1088deb96d8b920df8039f8b4aeb830ee788eace512b243097f cover.teach.cpp=sha256:8bf8641808a4f02705f904a16b3418c7c110b79c20f438cf358d920e455504b0 lamps.brute.cpp=sha256:c4e25651ff0a9c6a20ccd135b99211992ee8cd378650e8d0db87320c020854de lamps.contest.cpp=sha256:7b7c4969810851a575c4a9d2a144132bedd0c348b334b0a9b3b1c32bc0846ba3 lamps.edge.txt=sha256:727014f3dbe0e4f1046127596f6926e96541535950bef461552dab830528a8be lamps.gen.cpp=sha256:9516e8151e15fca1e9e5b5a328ddd7d2436e0762373194f73bdbbc4bef11e70b lamps.teach.cpp=sha256:ef4df03e237e1bd1020bf7057aa73b478369cfe81fb36af4fafcd0f09ba5458a masks.cpp=sha256:16a376fdd05f55f2bf4b3a8b5387206b74e4d8d7f5d571b35dc1522ca5bf736a ops.cpp=sha256:38d6e6d7958dfd76a1e6bff2c95a77f7344e9d335f2eb3bd69ebe9dad788775b panel.brute.cpp=sha256:afad6f94748e26378181731b71db6d423cb701318d40a7a39203208c3af48f0b panel.contest.cpp=sha256:48081fda62cc3d420b53169f3f69bca360279bb25ee032fa2b912644ce8a17ab panel.edge.txt=sha256:a706a729085e9261df2c6072d3ba72f71e6d354d81b05bc242569c0ff5fa7472 panel.gen.cpp=sha256:e0f95ad34afae6f5c701492b3023e1804f99d5055c189b6e2c8fd24d6bdd3870 panel.teach.cpp=sha256:0f57d02db9b0335bd9c761ea0a41b55a47b0a44612f86d884604460f3b8ee425 parity.cpp=sha256:61230559fc9166c3cd544eaf26908c89f946f3c7c4b0bd59b7d8e9d210fc2111 prefxor.cpp=sha256:f7ab6e4836b6eee0c24aa812ddd801663855230eb8ea1b046932fbe190c4e88c twos.cpp=sha256:1b9d9c10257f20df7d8b126205bae676ec72a295d6eaecae67a872f6c58d22d2 unpaired.brute.cpp=sha256:2507c83be860ff5a50db11ac3e744e855e71f0978e52a9811b35f8a790e47aec unpaired.contest.cpp=sha256:36885f8dd028109ad26ac31a423e81b65043141be8780ffc4318f90ca3666036 unpaired.edge.txt=sha256:2fb30e81bec53cd07637b0925d5e7c4886d1d915eda05fd299e1eb4a1d448a5c unpaired.gen.cpp=sha256:e40b9b6f249cf89e4d5e4425db8d4fbe1c7fa2f5909a62ba9e6db67f359fa06a unpaired.teach.cpp=sha256:3510c204a38f0550d4713888ab523a7ea5569286fa6bb66b2e988acfcfffefd7 xorfacts.cpp=sha256:4716772a6eab9be77dddbaef8b7ac1e288ad89a56108953aa839e294be5af2bf
+testedAt: 2026-12-20T22:10:24Z
+# suite panel: 1000 random + 7 edge, targets panel.teach.cpp, panel.contest.cpp vs panel.brute.cpp
+# suite unpaired: 1000 random + 6 edge, targets unpaired.teach.cpp, unpaired.contest.cpp vs unpaired.brute.cpp
+# suite lamps: 1000 random + 6 edge, targets lamps.teach.cpp, lamps.contest.cpp vs lamps.brute.cpp
+# suite cover: 1000 random + 7 edge, targets cover.teach.cpp, cover.contest.cpp vs cover.brute.cpp
+# trace binary.trace.md regenerated from binary.cpp
+# trace twos.trace.md regenerated from twos.cpp
+# trace ops.trace.md regenerated from ops.cpp
+# trace bitedit.trace.md regenerated from bitedit.cpp
+# trace xorfacts.trace.md regenerated from xorfacts.cpp
+# trace prefxor.trace.md regenerated from prefxor.cpp
+# trace masks.trace.md regenerated from masks.cpp
+# trace parity.trace.md regenerated from parity.cpp

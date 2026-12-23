@@ -1,0 +1,58 @@
+{
+ "seed": 20261311,
+ "suites": [
+  {
+   "name": "subset",
+   "targets": [
+    "subset.teach.cpp",
+    "subset.contest.cpp"
+   ],
+   "brute": "subset.brute.cpp",
+   "gen": "subset.gen.cpp",
+   "edge": "subset.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cliques",
+   "targets": [
+    "cliques.teach.cpp",
+    "cliques.contest.cpp"
+   ],
+   "brute": "cliques.brute.cpp",
+   "gen": "cliques.gen.cpp",
+   "edge": "cliques.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cover",
+   "targets": [
+    "cover.teach.cpp",
+    "cover.contest.cpp"
+   ],
+   "brute": "cover.brute.cpp",
+   "gen": "cover.gen.cpp",
+   "edge": "cover.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "subset.trace.cpp",
+   "out": "subset.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cliques.trace.cpp",
+   "out": "cliques.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cover.trace.cpp",
+   "out": "cover.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "RARE-01",
+  "title": "General matching (Edmonds' blossom)",
+  "aliases": [],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "graph matchings"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-01.01"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "313",
+      "pages": [
+        313,
+        313
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "571",
+      "pages": [
+        571,
+        571
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:general_matching",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:general_weighted_matching",
+      "order": 2
+    }
+  ],
+  "external": [],
+  "related": []
+}

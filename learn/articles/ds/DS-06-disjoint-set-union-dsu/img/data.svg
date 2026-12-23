@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="Data kept at the root of each set">
+<title>Data kept at the root of each set</title>
+<desc>Two root records on the left, each with size, sum, smallest and largest value. Arrows join them into one record on the right: the sizes and sums are added, the smallest takes the smaller minimum and the largest takes the larger maximum.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">every set keeps one small record at its root; unite combines two records into one</text>
+<rect x="40" y="70" width="210" height="96" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="145" y="116" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root 1</text>
+<text x="145" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 2 · sum 11</text>
+<text x="145" y="150" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">smallest 4 · largest 7</text>
+<rect x="40" y="190" width="210" height="96" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="145" y="236" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root 3</text>
+<text x="145" y="255" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 2 · sum 10</text>
+<text x="145" y="270" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">smallest 1 · largest 9</text>
+<line x1="256" y1="118" x2="380" y2="170" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="374,164 380,170 374,176" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="256" y1="238" x2="380" y2="186" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="374,180 380,186 374,192" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="390" y="110" width="290" height="130" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="535" y="173" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">root 1 after unite</text>
+<text x="535" y="193" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 4 · sum 21</text>
+<text x="535" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">smallest min(4, 1) = 1 · largest max(7, 9) = 9</text>
+<text x="360" y="305" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">merge rule for each field: size and sum add, smallest takes the smaller, largest takes the larger</text>
+</svg>

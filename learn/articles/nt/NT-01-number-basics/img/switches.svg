@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Coins that can only be flipped two at a time">
+<title>Coins that can only be flipped two at a time</title>
+<desc>Three rows of six coins. The first row is all tails with zero heads. The second row has heads at positions two and five after one move, so two heads. The third row has heads at positions one and five, still two heads. A fourth row with a single head is crossed out as unreachable.</desc>
+<text x="320" y="28" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">each move flips exactly two coins</text>
+<text x="70" y="79" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+<rect x="150" y="52" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="172" y="78.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="202" y="52" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="224" y="78.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="254" y="52" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="276" y="78.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="306" y="52" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="328" y="78.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="358" y="52" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="380" y="78.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="410" y="52" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="432" y="78.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<text x="520" y="79" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">0 heads</text>
+<text x="70" y="141" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">flip 2 and 5</text>
+<rect x="150" y="114" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="172" y="140.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="202" y="114" width="44" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="224" y="140.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">H</text>
+<rect x="254" y="114" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="276" y="140.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="306" y="114" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="328" y="140.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="358" y="114" width="44" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="140.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">H</text>
+<rect x="410" y="114" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="432" y="140.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<text x="520" y="141" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">2 heads</text>
+<text x="70" y="203" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">flip 1 and 2</text>
+<rect x="150" y="176" width="44" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="172" y="202.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">H</text>
+<rect x="202" y="176" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="224" y="202.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="254" y="176" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="276" y="202.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="306" y="176" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="328" y="202.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<rect x="358" y="176" width="44" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="202.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">H</text>
+<rect x="410" y="176" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="432" y="202.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">T</text>
+<text x="520" y="203" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">2 heads</text>
+<text x="70" y="265" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">never</text>
+<rect x="150" y="238" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="172" y="264.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">T</text>
+<rect x="202" y="238" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="224" y="264.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">T</text>
+<rect x="254" y="238" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="276" y="264.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">T</text>
+<rect x="306" y="238" width="44" height="40" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="328" y="264.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">H</text>
+<rect x="358" y="238" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="380" y="264.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">T</text>
+<rect x="410" y="238" width="44" height="40" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="432" y="264.84" font-size="19" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">T</text>
+<text x="520" y="265" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-bad)">1 head</text>
+<text x="320" y="312" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">two flips change the heads count by 2, 0 or -2, so its parity never changes</text>
+</svg>

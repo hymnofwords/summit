@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Running sums of tickets">
+<title>Running sums of tickets</title>
+<desc>Six values with two-digit tickets. The running sum modulo 100 is written under each position. The range 4 to 5 and the range 1 to 2 both have difference 87.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">range fingerprint = difference of two running sums</text>
+<rect x="60" y="48" width="70" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="69" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="95" y="88" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket 55</text>
+<text x="95" y="130" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">55</text>
+<rect x="150" y="48" width="70" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="185" y="69" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="185" y="88" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket 32</text>
+<text x="185" y="130" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">87</text>
+<rect x="240" y="48" width="70" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="275" y="69" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="275" y="88" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket 55</text>
+<text x="275" y="130" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">42</text>
+<rect x="330" y="48" width="70" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="365" y="69" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="365" y="88" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket 71</text>
+<text x="365" y="130" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">13</text>
+<rect x="420" y="48" width="70" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="455" y="69" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="455" y="88" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket 32</text>
+<text x="455" y="130" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">45</text>
+<rect x="510" y="48" width="70" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="69" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="545" y="88" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket 55</text>
+<text x="545" y="130" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<text x="30" y="130" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum</text>
+<text x="30" y="75" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">item</text>
+<line x1="150" y1="155" x2="300" y2="155" stroke="var(--dg-ok)" stroke-width="3"/>
+<text x="225" y="175" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">[1, 2]: 42 - 55 = 87 (mod 100)</text>
+<line x1="420" y1="155" x2="570" y2="155" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="495" y="195" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">[4, 5]: 0 - 13 = 87 (mod 100)</text>
+</svg>

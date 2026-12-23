@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="The two ways to build a tree">
+<title>The two ways to build a tree</title>
+<desc>Either two smaller trees meet at a vertex, or a tree grows by one edge to a new vertex.</desc>
+<text x="160" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">merge at v</text>
+<text x="480" y="28" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">grow to u</text>
+<rect x="135" y="60" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="160" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v</text>
+<rect x="50" y="160" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="190.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">set S1</text>
+<rect x="180" y="160" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="190.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">set S2</text>
+<line x1="95" y1="160" x2="148" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="142,106 148,100 154,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="225" y1="160" x2="172" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="166,106 172,100 178,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="60" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">u</text>
+<rect x="455" y="130" width="50" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">v</text>
+<rect x="425" y="200" width="110" height="45" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="228.26" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">set S</text>
+<line x1="480" y1="130" x2="480" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="474,106 480,100 486,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="480" y1="200" x2="480" y2="170" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="474,176 480,170 486,176" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Try first or ask first">
+<title>Try first or ask first</title>
+<desc>Trying to read and then testing gives three rounds for 4, 9, 2. Asking whether the input is over first gives a fourth round with the old value.</desc>
+<text x="20" y="28" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">Try to read, then decide</text>
+<rect x="20" y="42" width="141" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90.5" y="71" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">reads 4</text>
+<text x="90.5" y="89.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">use it</text>
+<line x1="162" y1="73" x2="172" y2="73" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="166,67 172,73 166,79" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="173" y="42" width="141" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="243.5" y="71" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">reads 9</text>
+<text x="243.5" y="89.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">use it</text>
+<line x1="315" y1="73" x2="325" y2="73" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="319,67 325,73 319,79" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="326" y="42" width="141" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="396.5" y="71" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">reads 2</text>
+<text x="396.5" y="89.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">use it</text>
+<line x1="468" y1="73" x2="478" y2="73" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="472,67 478,73 472,79" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="479" y="42" width="141" height="62" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="549.5" y="71" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">finds nothing</text>
+<text x="549.5" y="89.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">leave the loop</text>
+<text x="20" y="126" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">The fourth try fails, and the loop ends before anything is used.</text>
+<text x="20" y="186" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-bad)">Ask &quot;is it over?&quot;, then read</text>
+<rect x="20" y="200" width="141" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90.5" y="229" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">no: reads 4</text>
+<text x="90.5" y="247.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">use it</text>
+<line x1="162" y1="231" x2="172" y2="231" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="166,225 172,231 166,237" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="173" y="200" width="141" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="243.5" y="229" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">no: reads 9</text>
+<text x="243.5" y="247.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">use it</text>
+<line x1="315" y1="231" x2="325" y2="231" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="319,225 325,231 319,237" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="326" y="200" width="141" height="62" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="396.5" y="229" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">no: reads 2</text>
+<text x="396.5" y="247.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">use it</text>
+<line x1="468" y1="231" x2="478" y2="231" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="472,225 478,231 472,237" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="479" y="200" width="141" height="62" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="549.5" y="229" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">no: finds nothing</text>
+<text x="549.5" y="247.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">uses the old 2</text>
+<text x="20" y="284" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">After the 2 there is still a line end, so &quot;over&quot; is not true yet.</text>
+</svg>

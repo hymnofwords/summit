@@ -1,0 +1,92 @@
+{
+ "seed": 20271111,
+ "suites": [
+  {
+   "name": "recognise",
+   "targets": [
+    "recognise.teach.cpp",
+    "recognise.contest.cpp"
+   ],
+   "brute": "recognise.brute.cpp",
+   "gen": "recognise.gen.cpp",
+   "edge": "recognise.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "monotone",
+   "targets": [
+    "monotone.teach.cpp",
+    "monotone.contest.cpp"
+   ],
+   "brute": "monotone.brute.cpp",
+   "gen": "monotone.gen.cpp",
+   "edge": "monotone.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lichao",
+   "targets": [
+    "lichao.teach.cpp",
+    "lichao.contest.cpp"
+   ],
+   "brute": "lichao.brute.cpp",
+   "gen": "lichao.gen.cpp",
+   "edge": "lichao.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "spot",
+   "targets": [
+    "spot.teach.cpp",
+    "spot.contest.cpp"
+   ],
+   "brute": "spot.brute.cpp",
+   "gen": "spot.gen.cpp",
+   "edge": "spot.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "rollback",
+   "targets": [
+    "rollback.teach.cpp",
+    "rollback.contest.cpp"
+   ],
+   "brute": "rollback.brute.cpp",
+   "gen": "rollback.gen.cpp",
+   "edge": "rollback.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "recognise.trace.cpp",
+   "out": "recognise.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "monotone.trace.cpp",
+   "out": "monotone.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lichao.trace.cpp",
+   "out": "lichao.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "spot.trace.cpp",
+   "out": "spot.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "rollback.trace.cpp",
+   "out": "rollback.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "SRC-04",
+  "title": "Recursion and backtracking",
+  "aliases": [
+    "backtracking",
+    "recursion",
+    "recursive search",
+    "n queens",
+    "eight queens",
+    "pruning",
+    "branch cutting",
+    "choose explore undo",
+    "generate permutations",
+    "generate subsets",
+    "generate combinations",
+    "next_permutation",
+    "complete search with recursion",
+    "depth-first search of choices",
+    "used array",
+    "take or skip"
+  ],
+  "summaryLine": "Backtracking: build a solution one choice at a time and undo each choice, the queens problem with column and diagonal flags, pruning with cut-offs and suffix bounds, all permutations (used array, swaps, next_permutation, rules and repeats), and all subsets and combinations by take-or-skip and increasing lists.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "brute force"
+  ],
+  "ladderBlocks": [
+    32
+  ],
+  "modules": [
+    "A08"
+  ],
+  "sectionOrder": [
+    "SRC-04.01",
+    "SRC-04.02",
+    "SRC-04.03",
+    "SRC-04.04",
+    "SRC-04.05"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Backtracking\", \"Pruning the search\", \"Generating permutations\" (59–63)",
+      "pages": [
+        59,
+        63
+      ],
+      "role": "required",
+      "note": "Queens by rows with column and diagonal arrays, how pruning shrinks the tree, and the two ways to list permutations"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.2 Backtracking: N Queens, Game Trees, Subset Sum, The General Pattern (89–111)",
+      "pages": [
+        89,
+        111
+      ],
+      "role": "also",
+      "note": "The recursion-tree view, the general pattern of a backtracking algorithm, and subset sum written as take or skip"
+    },
+    {
+      "book": "PAPS",
+      "section": "7.3 Backtracking (140–146)",
+      "pages": [
+        140,
+        146
+      ],
+      "role": "also",
+      "note": "Backtracking as generate-and-test that also tests partial candidates, with a pruned clique search"
+    },
+    {
+      "book": "CP4-1",
+      "section": "3.2.2 Recursive Complete Search (165–168)",
+      "pages": [
+        165,
+        168
+      ],
+      "role": "also",
+      "note": "Eight queens with a fixed square, early pruning in the loop, and a faster test for harder boards"
+    },
+    {
+      "book": "GCP",
+      "section": "2.2.3 Backtracking (35)",
+      "pages": [
+        35,
+        35
+      ],
+      "role": "also",
+      "note": "A short statement of the method with the queens example"
+    },
+    {
+      "book": "ADM",
+      "section": "9.1–9.3 Backtracking, examples and search pruning (295–303)",
+      "pages": [
+        295,
+        303
+      ],
+      "role": "also",
+      "note": "A generic backtrack routine, constructing subsets and permutations, and the idea of pruning a search"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc215_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc201_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc196_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc183_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc198_d",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc197_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc221_c",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc199_d",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Backtracking",
+      "url": "https://en.wikipedia.org/wiki/Backtracking",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Eight queens puzzle",
+      "url": "https://en.wikipedia.org/wiki/Eight_queens_puzzle",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Branch and bound",
+      "url": "https://en.wikipedia.org/wiki/Branch_and_bound",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Permutation",
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Combination",
+      "url": "https://en.wikipedia.org/wiki/Combination",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Subset sum problem",
+      "url": "https://en.wikipedia.org/wiki/Subset_sum_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Depth-first search",
+      "url": "https://en.wikipedia.org/wiki/Depth-first_search",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Constraint satisfaction problem",
+      "url": "https://en.wikipedia.org/wiki/Constraint_satisfaction_problem",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Derangement",
+      "url": "https://en.wikipedia.org/wiki/Derangement",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference: std::next_permutation",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/next_permutation",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SRC-01",
+    "SRC-07",
+    "SRC-09",
+    "LNG-16",
+    "DS-03",
+    "DP-01"
+  ]
+}

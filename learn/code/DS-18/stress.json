@@ -1,0 +1,87 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "set",
+   "targets": [
+    "set.main.cpp"
+   ],
+   "brute": "set.brute.cpp",
+   "gen": "set.gen.cpp",
+   "edge": "set.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lct",
+   "targets": [
+    "lct.main.cpp"
+   ],
+   "brute": "lct.brute.cpp",
+   "gen": "lct.gen.cpp",
+   "edge": "lct.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ett",
+   "targets": [
+    "ett.main.cpp"
+   ],
+   "brute": "ett.brute.cpp",
+   "gen": "ett.gen.cpp",
+   "edge": "ett.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "offline",
+   "targets": [
+    "offline.main.cpp"
+   ],
+   "brute": "offline.brute.cpp",
+   "gen": "offline.gen.cpp",
+   "edge": "offline.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mst",
+   "targets": [
+    "mst.main.cpp"
+   ],
+   "brute": "mst.brute.cpp",
+   "gen": "mst.gen.cpp",
+   "edge": "mst.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "dynmst",
+   "targets": [
+    "dynmst.main.cpp"
+   ],
+   "brute": "dynmst.brute.cpp",
+   "gen": "dynmst.gen.cpp",
+   "edge": "dynmst.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  }
+ ]
+}

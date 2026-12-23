@@ -1,0 +1,174 @@
+{
+  "id": "DS-13",
+  "title": "Persistent data structures",
+  "aliases": [
+    "persistent segment tree",
+    "path copying",
+    "old versions",
+    "query a previous version",
+    "new root per update",
+    "immutable tree",
+    "k-th smallest in a range",
+    "prefix version trees",
+    "merge sort tree alternative",
+    "count values in range by rank",
+    "subtract two segment trees",
+    "versioned array",
+    "persistent array",
+    "read an old version",
+    "copy on write",
+    "branching history",
+    "undo to any version",
+    "rollback DSU",
+    "union find with undo",
+    "offline dynamic connectivity",
+    "no path compression",
+    "undo log",
+    "deletions over time",
+    "wavelet tree",
+    "k-th smallest with bits",
+    "split by bits",
+    "range rank queries",
+    "memory light order statistics"
+  ],
+  "summaryLine": "a persistent segment tree by copying one path, the k-th smallest value in a range, versioned arrays, rollback DSU, wavelet tree (overview)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "data structures",
+    "dsu"
+  ],
+  "ladderBlocks": [
+    105
+  ],
+  "modules": [
+    "G02",
+    "G10"
+  ],
+  "sectionOrder": [
+    "DS-13.01",
+    "DS-13.02",
+    "DS-13.03",
+    "DS-13.04",
+    "DS-13.05"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.2.2 Dynamic trees: sparse and persistent segment trees (281–283)",
+      "pages": [
+        281,
+        283
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "\"Dynamic trees\" (271–272)",
+      "pages": [
+        271,
+        272
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "15.6.4 union-find with undo (302–304)",
+      "pages": [
+        302,
+        304
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "302–304 (union-find with undo); the wavelet tree is a book gap (§9.2)",
+      "pages": [
+        9,
+        9
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        2,
+        2
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:707/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:813/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:893/F",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:786/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1000/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:484/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:840/D",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1217/F",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide - Persistent data structures",
+      "url": "https://usaco.guide/adv/persistent",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Segment tree (persistent section)",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Disjoint set union",
+      "url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Wavelet tree",
+      "url": "https://en.wikipedia.org/wiki/Wavelet_Tree",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DS-09",
+    "DS-11",
+    "DP-08"
+  ]
+}

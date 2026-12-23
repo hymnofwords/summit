@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="All ranges that end at the last 4">
+<title>All ranges that end at the last 4</title>
+<desc>Array 1 2 2 4. The range from index 3 gives OR 4, from index 2 and 1 gives 6, from index 0 gives 7. Only three different values for four starts.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">All ranges that end at the last 4</text>
+<rect x="220" y="52" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="243" y="75.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="243" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="272" y="52" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="295" y="75.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="295" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="324" y="52" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="347" y="75.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="347" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="376" y="52" width="46" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="399" y="75.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="399" y="104" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<line x1="376" y1="126" x2="422" y2="126" stroke="var(--dg-ok)" stroke-width="5"/>
+<text x="440" y="131" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">OR = 4</text>
+<text x="170" y="131" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start 3</text>
+<line x1="324" y1="154" x2="422" y2="154" stroke="var(--dg-accent)" stroke-width="5"/>
+<text x="440" y="159" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">OR = 6</text>
+<text x="170" y="159" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start 2</text>
+<line x1="272" y1="182" x2="422" y2="182" stroke="var(--dg-accent)" stroke-width="5"/>
+<text x="440" y="187" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">OR = 6</text>
+<text x="170" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start 1</text>
+<line x1="220" y1="210" x2="422" y2="210" stroke="var(--dg-muted)" stroke-width="5"/>
+<text x="440" y="215" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">OR = 7</text>
+<text x="170" y="215" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start 0</text>
+<text x="530" y="168" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">6 twice</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">going left the OR can only gain bits, so at most one new value per bit</text>
+</svg>

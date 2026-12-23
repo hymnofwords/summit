@@ -1,0 +1,143 @@
+{
+ "seed": 20272161,
+ "suites": [
+  {
+   "name": "gauss",
+   "targets": [
+    "gauss.teach.cpp",
+    "gauss.contest.cpp"
+   ],
+   "brute": "gauss.brute.cpp",
+   "gen": "gauss.gen.cpp",
+   "edge": "gauss.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "gf2",
+   "targets": [
+    "gf2.teach.cpp",
+    "gf2.contest.cpp"
+   ],
+   "brute": "gf2.brute.cpp",
+   "gen": "gf2.gen.cpp",
+   "edge": "gf2.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "det",
+   "targets": [
+    "det.teach.cpp",
+    "det.contest.cpp"
+   ],
+   "brute": "det.brute.cpp",
+   "gen": "det.gen.cpp",
+   "edge": "det.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "rank",
+   "targets": [
+    "rank.teach.cpp",
+    "rank.contest.cpp"
+   ],
+   "brute": "rank.brute.cpp",
+   "gen": "rank.gen.cpp",
+   "edge": "rank.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "inverse",
+   "targets": [
+    "inverse.teach.cpp",
+    "inverse.contest.cpp"
+   ],
+   "brute": "inverse.brute.cpp",
+   "gen": "inverse.gen.cpp",
+   "edge": "inverse.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "trees",
+   "targets": [
+    "trees.teach.cpp",
+    "trees.contest.cpp"
+   ],
+   "brute": "trees.brute.cpp",
+   "gen": "trees.gen.cpp",
+   "edge": "trees.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "expected",
+   "targets": [
+    "expected.teach.cpp",
+    "expected.contest.cpp"
+   ],
+   "brute": "expected.brute.cpp",
+   "gen": "expected.gen.cpp",
+   "edge": "expected.edge.txt",
+   "tests": 1000,
+   "compare": "float:0.0001"
+  },
+  {
+   "name": "xorbasis",
+   "targets": [
+    "xorbasis.teach.cpp",
+    "xorbasis.contest.cpp"
+   ],
+   "brute": "xorbasis.brute.cpp",
+   "gen": "xorbasis.gen.cpp",
+   "edge": "xorbasis.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "gauss.trace.cpp",
+   "out": "gauss.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "gf2.trace.cpp",
+   "out": "gf2.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "det.trace.cpp",
+   "out": "det.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "rank.trace.cpp",
+   "out": "rank.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "inverse.trace.cpp",
+   "out": "inverse.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "trees.trace.cpp",
+   "out": "trees.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "expected.trace.cpp",
+   "out": "expected.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "xorbasis.trace.cpp",
+   "out": "xorbasis.trace.md",
+   "build": "release"
+  }
+ ]
+}

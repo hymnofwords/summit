@@ -1,0 +1,58 @@
+{
+ "seed": 20272210,
+ "suites": [
+  {
+   "name": "steiner",
+   "targets": [
+    "steiner.teach.cpp",
+    "steiner.contest.cpp"
+   ],
+   "brute": "steiner.brute.cpp",
+   "gen": "steiner.gen.cpp",
+   "edge": "steiner.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "node",
+   "targets": [
+    "node.teach.cpp",
+    "node.contest.cpp"
+   ],
+   "brute": "node.brute.cpp",
+   "gen": "node.gen.cpp",
+   "edge": "node.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "forest",
+   "targets": [
+    "forest.teach.cpp",
+    "forest.contest.cpp"
+   ],
+   "brute": "forest.brute.cpp",
+   "gen": "forest.gen.cpp",
+   "edge": "forest.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "steiner.trace.cpp",
+   "out": "steiner.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "node.trace.cpp",
+   "out": "node.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "forest.trace.cpp",
+   "out": "forest.trace.md",
+   "build": "release"
+  }
+ ]
+}

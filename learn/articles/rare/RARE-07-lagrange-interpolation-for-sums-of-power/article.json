@@ -1,0 +1,81 @@
+{
+  "id": "RARE-07",
+  "title": "Lagrange interpolation for sums of powers",
+  "aliases": [
+    "Lagrange interpolation",
+    "sum of k-th powers",
+    "Faulhaber",
+    "polynomial from samples",
+    "consecutive points interpolation"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "*special",
+    "probabilities"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-07.01"
+  ],
+  "sources": [
+    {
+      "book": "CM",
+      "section": "296–302 (Bernoulli)",
+      "pages": [
+        296,
+        302
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:622/F",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:sum_of_exponential_times_polynomial",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:sum_of_exponential_times_polynomial_limit",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:shift_of_sampling_points_of_polynomial",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:995/F",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia - Simulated annealing",
+      "url": "https://en.wikipedia.org/wiki/Simulated_annealing",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - 2-opt",
+      "url": "https://en.wikipedia.org/wiki/2-opt",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "SRC-01",
+    "GRD-03"
+  ]
+}

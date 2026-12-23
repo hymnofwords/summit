@@ -1,0 +1,170 @@
+[
+  {
+    "id": "01",
+    "title": "Library fine",
+    "tests": [
+      {
+        "input": "14 24",
+        "expected": "490"
+      },
+      {
+        "input": "14 14",
+        "expected": "ON TIME"
+      },
+      {
+        "input": "14 0",
+        "expected": "ON TIME"
+      },
+      {
+        "input": "10 17",
+        "expected": "140"
+      },
+      {
+        "input": "10 18",
+        "expected": "390"
+      },
+      {
+        "input": "10 40",
+        "expected": "1490"
+      },
+      {
+        "input": "10 41",
+        "expected": "1890"
+      },
+      {
+        "input": "10 100",
+        "expected": "7790"
+      },
+      {
+        "input": "10 101",
+        "expected": "LOST BOOK"
+      },
+      {
+        "input": "365 1000000000",
+        "expected": "LOST BOOK"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Station router",
+    "tests": [
+      {
+        "input": "E 6 1 1",
+        "expected": "PLATFORM 4"
+      },
+      {
+        "input": "e 6 1 0",
+        "expected": "PLATFORM 3"
+      },
+      {
+        "input": "E 6 0 1",
+        "expected": "PLATFORM 3"
+      },
+      {
+        "input": "L 8 0 1",
+        "expected": "PLATFORM 5"
+      },
+      {
+        "input": "l 9 0 1",
+        "expected": "PLATFORM 4"
+      },
+      {
+        "input": "L 9 1 0",
+        "expected": "PLATFORM 5"
+      },
+      {
+        "input": "n 10 1 1",
+        "expected": "PLATFORM 2"
+      },
+      {
+        "input": "N 11 0 0",
+        "expected": "PLATFORM 1"
+      },
+      {
+        "input": "f 12 0 1",
+        "expected": "PLATFORM 6"
+      },
+      {
+        "input": "F 13 0 0",
+        "expected": "SIDING"
+      },
+      {
+        "input": "X 5 0 0",
+        "expected": "UNKNOWN SERVICE"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Parcel lockers",
+    "tests": [
+      {
+        "input": "100 30 1 1",
+        "expected": "M 400 (1 extra day)"
+      },
+      {
+        "input": "120 24 0 1",
+        "expected": "S 200 (no extra days)"
+      },
+      {
+        "input": "121 25 0 0",
+        "expected": "M 500 (1 extra day)"
+      },
+      {
+        "input": "350 48 0 1",
+        "expected": "M 400 (1 extra day)"
+      },
+      {
+        "input": "351 49 1 0",
+        "expected": "L 850 (2 extra days)"
+      },
+      {
+        "input": "600 1 0 0",
+        "expected": "L 550 (no extra days)"
+      },
+      {
+        "input": "601 10 0 1",
+        "expected": "TOO TALL"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Sensor clamp",
+    "tests": [
+      {
+        "input": "10 25 20 50",
+        "expected": "20 LOW 3"
+      },
+      {
+        "input": "0 0 0 0",
+        "expected": "0 INSIDE 0"
+      },
+      {
+        "input": "15 15 15 15",
+        "expected": "15 INSIDE 0"
+      },
+      {
+        "input": "40 41 10 40",
+        "expected": "40 INSIDE 0"
+      },
+      {
+        "input": "41 41 10 40",
+        "expected": "40 HIGH 1"
+      },
+      {
+        "input": "9000000000000000000 9000000000000000000 8999999999999999990 9000000000000000000",
+        "expected": "9000000000000000000 INSIDE 0"
+      },
+      {
+        "input": "9000000000000000000 8999999999999999999 0 8999999999999999995",
+        "expected": "8999999999999999995 HIGH 4"
+      },
+      {
+        "input": "100000000000000001 100000000000000001 100000000000000001 100000000000000005",
+        "expected": "100000000000000001 INSIDE 0"
+      }
+    ]
+  }
+]

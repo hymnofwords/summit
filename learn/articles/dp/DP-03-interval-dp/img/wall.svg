@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 336" role="img" aria-label="A wall of labelled blocks">
+<title>A wall of labelled blocks</title>
+<desc>A pyramid for the word aabb. The bottom row has four letter blocks labelled A, A, B, B. The row above has three blocks: none, S for the letters a b, none. The row above that has two blocks: none, and T for the letters a b b. The top has one block, S, for the whole word.</desc>
+<rect x="70" y="250" width="90" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="278.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="170" y="250" width="90" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="278.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="270" y="250" width="90" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="315" y="278.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="370" y="250" width="90" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="415" y="278.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="120" y="188" width="90" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="216.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">none</text>
+<rect x="220" y="188" width="90" height="46" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="265" y="216.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">S</text>
+<rect x="320" y="188" width="90" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="365" y="216.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">none</text>
+<rect x="170" y="126" width="90" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="154.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">none</text>
+<rect x="270" y="126" width="90" height="46" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="315" y="154.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">T</text>
+<rect x="220" y="64" width="90" height="46" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="265" y="92.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">S</text>
+<text x="320" y="24" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">S -&gt; A B, S -&gt; A T, T -&gt; S B, A -&gt; a, B -&gt; b</text>
+<text x="320" y="326" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each block is built from two neighbours in the row below it</text>
+</svg>

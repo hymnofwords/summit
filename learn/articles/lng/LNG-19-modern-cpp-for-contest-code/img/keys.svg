@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="Eight piano keys show the bit functions">
+<title>Eight piano keys show the bit functions</title>
+<desc>A row of eight piano keys with keys 3 and 5 held down. Popcount counts the held keys. Countr zero counts free keys on the right before the first held key. Countl zero counts free keys on the left before the first held key. Bit width is the position of the leftmost held key plus one.</desc>
+<text x="340" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">x = 40 = 00101000: keys 3 and 5 are held down (counting from the right, from 0)</text>
+<rect x="40" y="56" width="62" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="71" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="71" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 7</text>
+<rect x="115" y="56" width="62" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="146" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="146" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 6</text>
+<rect x="190" y="56" width="62" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="221" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="221" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 5</text>
+<rect x="265" y="56" width="62" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="296" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="296" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 4</text>
+<rect x="340" y="56" width="62" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="371" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="371" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 3</text>
+<rect x="415" y="56" width="62" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="446" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="446" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 2</text>
+<rect x="490" y="56" width="62" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="521" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="521" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 1</text>
+<rect x="565" y="56" width="62" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="596" y="76" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="596" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">key 0</text>
+<text x="340" y="140" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">popcount(40) = 2            keys held down</text>
+<text x="340" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">countr_zero(40) = 3         free keys on the right of the first held key</text>
+<text x="340" y="188" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">countl_zero(40) = 2         free keys on the left of the first held key (8 keys)</text>
+<text x="340" y="212" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">bit_width(40) = 6             keys up to the leftmost held one</text>
+<text x="340" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">x &amp; (x - 1) lifts the lowest held key; x &amp; -x keeps only that key</text>
+</svg>

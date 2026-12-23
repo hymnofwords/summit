@@ -1,0 +1,149 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "trie autocomplete",
+   "targets": [
+    "01.cpp"
+   ],
+   "brute": "01b.cpp",
+   "gen": "01g.cpp",
+   "edge": "01.edge",
+   "tests": 1000
+  },
+  {
+   "name": "trie splits",
+   "targets": [
+    "01c.cpp"
+   ],
+   "brute": "01cb.cpp",
+   "gen": "01cg.cpp",
+   "edge": "01c.edge",
+   "tests": 1000
+  },
+  {
+   "name": "xor pairs",
+   "targets": [
+    "02.cpp"
+   ],
+   "brute": "02b.cpp",
+   "gen": "02g.cpp",
+   "edge": "02.edge",
+   "tests": 1000
+  },
+  {
+   "name": "xor blocks",
+   "targets": [
+    "02m.cpp"
+   ],
+   "brute": "02mb.cpp",
+   "gen": "02mg.cpp",
+   "edge": "02m.edge",
+   "tests": 1000
+  },
+  {
+   "name": "append to palindrome",
+   "targets": [
+    "03.cpp"
+   ],
+   "brute": "03b.cpp",
+   "gen": "03g.cpp",
+   "edge": "03.edge",
+   "tests": 1000
+  },
+  {
+   "name": "manacher queries",
+   "targets": [
+    "03m.cpp"
+   ],
+   "brute": "03mb.cpp",
+   "gen": "03g.cpp",
+   "edge": "03.edge",
+   "tests": 1000
+  },
+  {
+   "name": "one change",
+   "targets": [
+    "04.cpp"
+   ],
+   "brute": "04b.cpp",
+   "gen": "04g.cpp",
+   "edge": "04.edge",
+   "tests": 1000
+  },
+  {
+   "name": "editable",
+   "targets": [
+    "04e.cpp"
+   ],
+   "brute": "04eb.cpp",
+   "gen": "04eg.cpp",
+   "edge": "04e.edge",
+   "tests": 1000
+  },
+  {
+   "name": "blocks",
+   "targets": [
+    "05.cpp"
+   ],
+   "brute": "05b.cpp",
+   "gen": "05g.cpp",
+   "edge": "05.edge",
+   "tests": 1000
+  },
+  {
+   "name": "bracelets",
+   "targets": [
+    "06.cpp"
+   ],
+   "brute": "06b.cpp",
+   "gen": "06g.cpp",
+   "edge": "06.edge",
+   "tests": 1000
+  },
+  {
+   "name": "min rotation",
+   "targets": [
+    "06r.cpp"
+   ],
+   "brute": "06rb.cpp",
+   "gen": "06rg.cpp",
+   "edge": "06r.edge",
+   "tests": 1000
+  }
+ ],
+ "compileOnly": [
+  "teach01.cpp",
+  "teach02.cpp",
+  "teach03.cpp",
+  "teach04.cpp",
+  "teach05.cpp",
+  "teach06.cpp"
+ ],
+ "traces": [
+  {
+   "src": "tr01.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "tr02.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "tr03.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "tr04.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "tr05.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "tr06.cpp",
+   "out": "06.trace.md"
+  }
+ ]
+}

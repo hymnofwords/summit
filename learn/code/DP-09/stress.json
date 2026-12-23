@@ -1,0 +1,92 @@
+{
+ "seed": 20271212,
+ "suites": [
+  {
+   "name": "split",
+   "targets": [
+    "split.teach.cpp",
+    "split.contest.cpp"
+   ],
+   "brute": "split.brute.cpp",
+   "gen": "split.gen.cpp",
+   "edge": "split.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pairs",
+   "targets": [
+    "pairs.teach.cpp",
+    "pairs.contest.cpp"
+   ],
+   "brute": "pairs.brute.cpp",
+   "gen": "pairs.gen.cpp",
+   "edge": "pairs.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "knuth",
+   "targets": [
+    "knuth.teach.cpp",
+    "knuth.contest.cpp"
+   ],
+   "brute": "knuth.brute.cpp",
+   "gen": "knuth.gen.cpp",
+   "edge": "knuth.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "quadrangle",
+   "targets": [
+    "quadrangle.teach.cpp",
+    "quadrangle.contest.cpp"
+   ],
+   "brute": "quadrangle.brute.cpp",
+   "gen": "quadrangle.gen.cpp",
+   "edge": "quadrangle.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "monge",
+   "targets": [
+    "monge.teach.cpp",
+    "monge.contest.cpp"
+   ],
+   "brute": "monge.brute.cpp",
+   "gen": "monge.gen.cpp",
+   "edge": "monge.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "split.trace.cpp",
+   "out": "split.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pairs.trace.cpp",
+   "out": "pairs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "knuth.trace.cpp",
+   "out": "knuth.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "quadrangle.trace.cpp",
+   "out": "quadrangle.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "monge.trace.cpp",
+   "out": "monge.trace.md",
+   "build": "release"
+  }
+ ]
+}

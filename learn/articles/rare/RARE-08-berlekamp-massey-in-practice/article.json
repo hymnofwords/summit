@@ -1,0 +1,68 @@
+{
+  "id": "RARE-08",
+  "title": "Berlekamp–Massey in practice",
+  "aliases": [
+    "Berlekamp-Massey",
+    "Kitamasa",
+    "linear recurrence finder"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "matrices"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-08.01"
+  ],
+  "sources": [
+    {
+      "book": "SHP",
+      "section": "504–518",
+      "pages": [
+        504,
+        518
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:find_linear_recurrence",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:consecutive_terms_of_linear_recurrent_sequence",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:kth_term_of_linearly_recurrent_sequence",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:sparse_matrix_det",
+      "order": 4
+    }
+  ],
+  "external": [
+    {
+      "title": "Library Checker - Find Linear Recurrence",
+      "url": "https://judge.yosupo.jp/problem/find_linear_recurrence",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ALG-04"
+  ]
+}

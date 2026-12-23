@@ -1,0 +1,193 @@
+{
+  "id": "NT-06",
+  "title": "Number theory IV",
+  "aliases": [
+    "Mobius inversion",
+    "sum over divisors to invert",
+    "Mobius function",
+    "count primitive strings",
+    "inclusion exclusion over primes",
+    "exact period",
+    "count coprime pairs",
+    "gcd sum",
+    "sum of gcd over pairs",
+    "divisor blocks",
+    "equal quotient grouping",
+    "phi as divisor sum",
+    "sum of Euler phi up to n",
+    "linear sieve for multiplicative function",
+    "prefix sums of phi",
+    "count reduced fractions",
+    "Farey sequence length",
+    "Dirichlet convolution",
+    "sum over d dividing n of f(d) g(n/d)",
+    "convolution inverse",
+    "multiplicative functions",
+    "harmonic series loop",
+    "discrete logarithm",
+    "baby step giant step",
+    "solve a^x = b mod m",
+    "meet in the middle on exponents",
+    "multiplicative order",
+    "non coprime modulus",
+    "floor sum",
+    "sum of floor((a i + b) / m)",
+    "lattice points under a line",
+    "Euclid like recursion",
+    "count multiples along a line"
+  ],
+  "summaryLine": "Möbius inversion (formula and proof), coprime pairs and gcd sums, prefix sums of φ by sieve, Dirichlet convolution, discrete logarithm by baby-step giant-step, floor sums Σ⌊(ai+b)/m⌋",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "number theory"
+  ],
+  "ladderBlocks": [
+    110
+  ],
+  "modules": [
+    "E09",
+    "F11"
+  ],
+  "sectionOrder": [
+    "NT-06.01",
+    "NT-06.02",
+    "NT-06.03",
+    "NT-06.04",
+    "NT-06.05",
+    "NT-06.06"
+  ],
+  "sources": [
+    {
+      "book": "CM",
+      "section": "4.9 Phi and Mu (146–165)",
+      "pages": [
+        146,
+        165
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CM",
+      "section": "3.5 Floor/ceiling sums (99–114)",
+      "pages": [
+        99,
+        114
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "2.9 (63–67), 11.2 Discrete logarithms (347–351)",
+      "pages": [
+        63,
+        67
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "SHP continuation",
+      "pages": [
+        347,
+        351
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "7.3 (252–257)",
+      "pages": [
+        252,
+        257
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "SHP continuation",
+      "pages": [
+        345,
+        351
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "254–257",
+      "pages": [
+        254,
+        257
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:236/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1106/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1043/F",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1436/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:585/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1285/F",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Discrete logarithm",
+      "url": "https://cp-algorithms.com/algebra/discrete-log.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Euler totient function",
+      "url": "https://cp-algorithms.com/algebra/phi-function.html",
+      "kind": "guide"
+    },
+    {
+      "title": "AtCoder Library - Math (floor_sum)",
+      "url": "https://atcoder.github.io/ac-library/production/document_en/math.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Mobius inversion formula",
+      "url": "https://en.wikipedia.org/wiki/M%C3%B6bius_inversion_formula",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "NT-01",
+    "NT-02",
+    "NT-03",
+    "NT-04",
+    "NT-05"
+  ]
+}

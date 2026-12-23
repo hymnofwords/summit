@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Who is highest, and until when">
+<title>Who is highest, and until when</title>
+<desc>Four lines as leaves; each node keeps the current winner and the first time its result can change.</desc>
+<rect x="250" y="16" width="150" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="37" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">winner 0x+25</text>
+<text x="325" y="55" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">changes at 6</text>
+<rect x="90" y="96" width="160" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">winner 1x+20</text>
+<text x="170" y="135" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">changes at 7</text>
+<rect x="400" y="96" width="160" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">winner 0x+25</text>
+<text x="480" y="135" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">changes at 7</text>
+<rect x="40" y="178" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="206.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1x+20</text>
+<rect x="185" y="178" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="206.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4x+2</text>
+<rect x="330" y="178" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="206.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2x+12</text>
+<rect x="475" y="178" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="206.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0x+25</text>
+<line x1="290" y1="62" x2="170" y2="96" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="360" y1="62" x2="480" y2="96" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="130" y1="142" x2="105" y2="178" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="210" y1="142" x2="250" y2="178" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="440" y1="142" x2="395" y2="178" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="520" y1="142" x2="540" y2="178" stroke="var(--dg-edge)" stroke-width="2"/>
+</svg>

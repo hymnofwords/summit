@@ -1,0 +1,55 @@
+{
+  "id": "RARE-20",
+  "title": "Tree decompositions and treewidth (overview)",
+  "aliases": [
+    "treewidth",
+    "tree decomposition",
+    "elimination order",
+    "DP on bags",
+    "series-parallel"
+  ],
+  "summaryLine": "Rare topics",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "graphs",
+    "dp",
+    "trees"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-20.01"
+  ],
+  "sources": [
+    {
+      "book": "KT",
+      "section": "598–619",
+      "pages": [
+        598,
+        619
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:tree_decomposition_width_2",
+      "order": 1
+    }
+  ],
+  "external": [],
+  "related": [
+    "DP-05",
+    "DP-08"
+  ]
+}

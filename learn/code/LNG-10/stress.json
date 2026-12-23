@@ -1,0 +1,167 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {
+      "name": "array",
+      "targets": [
+        "array.teach.cpp",
+        "array.contest.cpp"
+      ],
+      "brute": "array.brute.cpp",
+      "gen": "array.gen.cpp",
+      "edge": "array.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "above",
+      "targets": [
+        "above.teach.cpp"
+      ],
+      "brute": "above.brute.cpp",
+      "gen": "array.gen.cpp",
+      "edge": "above.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "growvec",
+      "targets": [
+        "growvec.teach.cpp"
+      ],
+      "brute": "vecops.brute.cpp",
+      "gen": "vecops.gen.cpp",
+      "edge": "vecops.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "evens",
+      "targets": [
+        "evens.teach.cpp"
+      ],
+      "brute": "evens.brute.cpp",
+      "gen": "evens.gen.cpp",
+      "edge": "evens.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "tasks",
+      "targets": [
+        "tasks.teach.cpp",
+        "tasks.contest.cpp"
+      ],
+      "brute": "tasks.brute.cpp",
+      "gen": "tasks.gen.cpp",
+      "edge": "tasks.edge.txt",
+      "tests": 1500
+    },
+    {
+      "name": "freq",
+      "targets": [
+        "freq.teach.cpp",
+        "freq.contest.cpp"
+      ],
+      "brute": "freq.brute.cpp",
+      "gen": "freq.gen.cpp",
+      "edge": "freq.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "freqneg",
+      "targets": [
+        "freq.contest.cpp"
+      ],
+      "brute": "freq.brute.cpp",
+      "gen": "freqneg.gen.cpp",
+      "edge": "freqneg.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "grid",
+      "targets": [
+        "grid.teach.cpp",
+        "grid.contest.cpp"
+      ],
+      "brute": "grid.brute.cpp",
+      "gen": "grid.gen.cpp",
+      "edge": "grid.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "marks",
+      "targets": [
+        "marks.teach.cpp"
+      ],
+      "brute": "marks.brute.cpp",
+      "gen": "marks.gen.cpp",
+      "edge": "marks.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lookup",
+      "targets": [
+        "lookup.teach.cpp",
+        "lookup.contest.cpp"
+      ],
+      "brute": "lookup.brute.cpp",
+      "gen": "lookup.gen.cpp",
+      "edge": "lookup.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rises",
+      "targets": [
+        "rises.teach.cpp"
+      ],
+      "brute": "rises.brute.cpp",
+      "gen": "rises.gen.cpp",
+      "edge": "rises.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "iter",
+      "targets": [
+        "iter.teach.cpp"
+      ],
+      "brute": "iter.brute.cpp",
+      "gen": "iter.gen.cpp",
+      "edge": "iter.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "vec.contest.cpp"
+  ],
+  "traces": [
+    {
+      "src": "array.trace.cpp",
+      "out": "array.trace.md"
+    },
+    {
+      "src": "growth.trace.cpp",
+      "out": "growth.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "tasks.trace.cpp",
+      "out": "tasks.trace.md"
+    },
+    {
+      "src": "freq.trace.cpp",
+      "out": "freq.trace.md"
+    },
+    {
+      "src": "grid.trace.cpp",
+      "out": "grid.trace.md"
+    },
+    {
+      "src": "neighbour.trace.cpp",
+      "out": "neighbour.trace.md",
+      "build": "plain"
+    }
+  ],
+  "buildOnly": [
+    "bug-rises.cpp",
+    "bug-unsigned.cpp",
+    "bug-minus-one.cpp",
+    "bug-at.cpp"
+  ]
+}

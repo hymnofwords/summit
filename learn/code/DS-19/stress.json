@@ -1,0 +1,153 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "affine",
+   "targets": [
+    "affine.main.cpp"
+   ],
+   "brute": "affine.brute.cpp",
+   "gen": "affine.gen.cpp",
+   "edge": "affine.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "chain",
+   "targets": [
+    "chain.main.cpp"
+   ],
+   "brute": "chain.brute.cpp",
+   "gen": "chain.gen.cpp",
+   "edge": "chain.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mod",
+   "targets": [
+    "mod.main.cpp"
+   ],
+   "brute": "mod.brute.cpp",
+   "gen": "mod.gen.cpp",
+   "edge": "mod.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "budget",
+   "targets": [
+    "budget.main.cpp"
+   ],
+   "brute": "budget.brute.cpp",
+   "gen": "budget.gen.cpp",
+   "edge": "budget.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "seq",
+   "targets": [
+    "seq.main.cpp"
+   ],
+   "brute": "seq.brute.cpp",
+   "gen": "seq.gen.cpp",
+   "edge": "seq.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pairs",
+   "targets": [
+    "pairs.main.cpp"
+   ],
+   "brute": "pairs.brute.cpp",
+   "gen": "pairs.gen.cpp",
+   "edge": "pairs.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "knap",
+   "targets": [
+    "knap.main.cpp"
+   ],
+   "brute": "knap.brute.cpp",
+   "gen": "knap.gen.cpp",
+   "edge": "knap.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "lct",
+   "targets": [
+    "lct.main.cpp"
+   ],
+   "brute": "lct.brute.cpp",
+   "gen": "lct.gen.cpp",
+   "edge": "lct.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "hld",
+   "targets": [
+    "hld.main.cpp"
+   ],
+   "brute": "hld.brute.cpp",
+   "gen": "hld.gen.cpp",
+   "edge": "hld.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "heaps",
+   "targets": [
+    "leftist.main.cpp",
+    "skew.main.cpp"
+   ],
+   "brute": "heaps.brute.cpp",
+   "gen": "heaps.gen.cpp",
+   "edge": "heaps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pairing",
+   "targets": [
+    "pairing.main.cpp"
+   ],
+   "brute": "heaps.brute.cpp",
+   "gen": "pair.gen.cpp",
+   "edge": "pair.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "static",
+   "targets": [
+    "dst.main.cpp",
+    "sqrttree.main.cpp"
+   ],
+   "brute": "static.brute.cpp",
+   "gen": "static.gen.cpp",
+   "edge": "static.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  }
+ ]
+}

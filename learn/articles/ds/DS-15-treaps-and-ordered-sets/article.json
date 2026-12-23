@@ -1,0 +1,100 @@
+{
+  "id": "DS-15",
+  "title": "Treaps and ordered sets",
+  "aliases": [
+    "treap",
+    "implicit treap",
+    "order statistics tree",
+    "pb_ds",
+    "interval tree",
+    "augmented tree",
+    "rope"
+  ],
+  "summaryLine": "treap split and merge, implicit treap (cut and paste, range reverse with a lazy flag, range sums), pb_ds order-statistics tree, string editing with an implicit treap, augmented trees (order statistics, interval trees), treap vs segment tree",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-04",
+    "DS-09"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    113
+  ],
+  "modules": [
+    "G03"
+  ],
+  "sectionOrder": [
+    "DS-15.01",
+    "DS-15.02",
+    "DS-15.03",
+    "DS-15.04",
+    "DS-15.05",
+    "DS-15.06"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.3 Treaps (284\u2013289)",
+      "pages": [
+        284,
+        289
+      ],
+      "role": "required",
+      "note": "Required reading (\u00a716)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.3.4 Order statistics tree (117\u2013123)",
+      "pages": [
+        117,
+        123
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.17 Augmenting data structures (633\u2013654)",
+      "pages": [
+        633,
+        654
+      ],
+      "role": "also",
+      "note": "Supporting reading (\u00a77 / \u00a716)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:ordered_set",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:range_reverse_range_sum",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:38/G",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:dynamic_sequence_range_affine_range_sum",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:455/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:702/F",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

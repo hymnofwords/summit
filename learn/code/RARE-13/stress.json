@@ -1,0 +1,70 @@
+{
+ "seed": 20271313,
+ "suites": [
+  {
+   "name": "twoopt",
+   "targets": [
+    "twoopt.teach.cpp",
+    "twoopt.contest.cpp"
+   ],
+   "brute": "twoopt.brute.cpp",
+   "gen": "twoopt.gen.cpp",
+   "edge": "twoopt.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "flip",
+   "targets": [
+    "flip.teach.cpp",
+    "flip.contest.cpp"
+   ],
+   "brute": "flip.brute.cpp",
+   "gen": "flip.gen.cpp",
+   "edge": "flip.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "climb",
+   "targets": [
+    "climb.teach.cpp",
+    "climb.contest.cpp"
+   ],
+   "brute": "climb.brute.cpp",
+   "gen": "climb.gen.cpp",
+   "edge": "climb.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "anneal",
+   "targets": [
+    "anneal.teach.cpp",
+    "anneal.contest.cpp"
+   ],
+   "brute": "anneal.brute.cpp",
+   "gen": "anneal.gen.cpp",
+   "edge": "anneal.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "twoopt.trace.cpp",
+   "out": "twoopt.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "flip.trace.cpp",
+   "out": "flip.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "accept.trace.cpp",
+   "out": "accept.trace.md",
+   "build": "release"
+  }
+ ]
+}

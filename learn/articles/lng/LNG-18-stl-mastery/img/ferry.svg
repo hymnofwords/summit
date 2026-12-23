@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="A ferry timetable shows lower_bound and upper_bound">
+<title>A ferry timetable shows lower_bound and upper_bound</title>
+<desc>A row of four departures at 10, 20, 30 and 40 with a query at 25 marked between 20 and 30. Lower bound and upper bound both point at 30. A second query at 20 shows lower bound at 20 and upper bound at 30. The floor is written under the arrow that steps back one place.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">departures 10, 20, 30, 40: the next ferry for a passenger arriving at x</text>
+<rect x="60" y="70" width="80" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="99.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="200" y="70" width="80" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="240" y="99.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<rect x="340" y="70" width="80" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="99.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<rect x="480" y="70" width="80" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="520" y="99.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">40</text>
+<text x="310" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">x = 25</text>
+<line x1="310" y1="158" x2="310" y2="184" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="304,178 310,184 316,178" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lower_bound(25) = upper_bound(25) = 30</text>
+<text x="340" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">floor(25) = prev(upper_bound(25)) = 20</text>
+<text x="340" y="276" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 20 is on the timetable: lower_bound(20) = 20, upper_bound(20) = 30</text>
+</svg>

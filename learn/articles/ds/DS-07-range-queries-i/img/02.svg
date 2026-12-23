@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Which cells node i covers">
+<title>Which cells node i covers</title>
+<desc>Bars for nodes 1 to 8 over the places 1 to 8. Nodes 1, 3, 5, 7 cover one place, 2 and 6 two, 4 four and 8 eight. A change at 3 climbs to 4 and then to 8.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Which cells node i covers</text>
+<text x="98.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="161.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="224.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="287.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="350.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="413.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<text x="476.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="539.5" y="46" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<line x1="226" y1="94" x2="226" y2="154" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<polyline points="221.7,146.1 226.0,154.0 230.3,146.1" fill="none" stroke="var(--dg-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="300" y1="190" x2="330" y2="203" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<polyline points="321.0,203.8 330.0,203.0 324.5,195.9" fill="none" stroke="var(--dg-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="268" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">add at 3: nodes 3, 4, 8. Next node = i + lowest bit of i</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sum of the first 7: nodes 7, 6, 4. Next node = i - lowest bit of i</text>
+<rect x="71" y="60" width="55" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="98.5" y="80.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 1</text>
+<rect x="71" y="108" width="118" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="128.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 2</text>
+<rect x="197" y="60" width="55" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="224.5" y="80.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 3</text>
+<rect x="71" y="156" width="244" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="193" y="176.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 4</text>
+<rect x="323" y="60" width="55" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350.5" y="80.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 5</text>
+<rect x="323" y="108" width="118" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="382" y="128.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 6</text>
+<rect x="449" y="60" width="55" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="476.5" y="80.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 7</text>
+<rect x="71" y="204" width="496" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="319" y="224.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 8</text>
+</svg>

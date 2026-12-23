@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="A barrier that proves the matching is maximum">
+<title>A barrier that proves the matching is maximum</title>
+<desc>Removing vertex 0 leaves three triangles, each of odd size, so at least two vertices stay free.</desc>
+<line x1="320" y1="45" x2="130" y2="120" stroke="var(--dg-edge-hi)" stroke-width="6"/>
+<line x1="320" y1="45" x2="320" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="320" y1="45" x2="510" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="130" y1="120" x2="80" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="130" y1="120" x2="180" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="80" y1="200" x2="180" y2="200" stroke="var(--dg-edge-hi)" stroke-width="6"/>
+<line x1="320" y1="120" x2="270" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="320" y1="120" x2="370" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="270" y1="200" x2="370" y2="200" stroke="var(--dg-edge-hi)" stroke-width="6"/>
+<line x1="510" y1="120" x2="460" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="510" y1="120" x2="560" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="460" y1="200" x2="560" y2="200" stroke="var(--dg-edge-hi)" stroke-width="6"/>
+<rect x="303" y="28" width="34" height="34" rx="17" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="50.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="113" y="103" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="63" y="183" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="163" y="183" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="303" y="103" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="253" y="183" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="353" y="183" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="493" y="103" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="443" y="183" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="543" y="183" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="560" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="320" y="20" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">removed set U</text>
+<text x="356" y="118" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">free</text>
+<text x="546" y="118" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">free</text>
+<text x="320" y="255" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Three odd pieces, one removed vertex: at least 3 - 1 = 2 vertices are left over.</text>
+</svg>

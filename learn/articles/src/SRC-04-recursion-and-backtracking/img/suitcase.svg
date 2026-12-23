@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" role="img" aria-label="Packing a case: for each item decide in or out">
+<title>Packing a case: for each item decide in or out</title>
+<desc>A binary tree of three decisions for items 1, 2, 3. Each level asks whether to skip or take an item, and the eight leaves are the eight subsets from the empty set to the full set.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">each level is one item: skip (left) or take (right)</text>
+<rect x="20" y="290" width="74" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="57" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{}</text>
+<rect x="102" y="290" width="74" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="139" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{3}</text>
+<rect x="184" y="290" width="74" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="221" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{2}</text>
+<rect x="266" y="290" width="74" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="303" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{2,3}</text>
+<rect x="348" y="290" width="74" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="385" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{1}</text>
+<rect x="430" y="290" width="74" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="467" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{1,3}</text>
+<rect x="512" y="290" width="74" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="549" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{1,2}</text>
+<rect x="594" y="290" width="74" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="631" y="312.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">{1,2,3}</text>
+<rect x="300" y="44" width="80" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="340" y="63.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">item 1</text>
+<rect x="150" y="97" width="80" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="116.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">item 2</text>
+<rect x="450" y="97" width="80" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="490" y="116.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">item 2</text>
+<line x1="330" y1="74" x2="190" y2="97" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="350" y1="74" x2="490" y2="97" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="68" y="175" width="80" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="108" y="194.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">item 3</text>
+<rect x="232" y="175" width="80" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="272" y="194.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">item 3</text>
+<rect x="396" y="175" width="80" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="436" y="194.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">item 3</text>
+<rect x="560" y="175" width="80" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="600" y="194.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">item 3</text>
+<line x1="170" y1="127" x2="108" y2="175" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="210" y1="127" x2="272" y2="175" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="470" y1="127" x2="436" y2="175" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="510" y1="127" x2="600" y2="175" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="96" y1="205" x2="57" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="120" y1="205" x2="139" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="260" y1="205" x2="221" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="284" y1="205" x2="303" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="424" y1="205" x2="385" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="448" y1="205" x2="467" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="588" y1="205" x2="549" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="612" y1="205" x2="631" y2="290" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="340" y="350" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 × 2 × 2 = 8 subsets: n items give 2^n leaves</text>
+</svg>

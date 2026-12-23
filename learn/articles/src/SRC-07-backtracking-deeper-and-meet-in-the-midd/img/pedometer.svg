@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="A walker with a pedometer on a small grid">
+<title>A walker with a pedometer on a small grid</title>
+<desc>A five by five grid. The walker started at the top left with seven steps to take and must end on the target in row two, column three. After four steps the walker stands at row zero, column four with three steps left. The distance to the target is three, so the walk is still possible. A walker who stood at row four, column zero would have three steps left and a distance of five, so that walk is cut.</desc>
+<text x="360" y="22" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">seven moves to go from S to T: stand at a cell, compare moves left with distance to T</text>
+<rect x="60" y="48" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="80" y="73.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">S</text>
+<rect x="104" y="48" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="148" y="48" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="192" y="48" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="236" y="48" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="60" y="92" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="104" y="92" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="148" y="92" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="192" y="92" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="236" y="92" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="60" y="136" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="104" y="136" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="148" y="136" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="192" y="136" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="212" y="161.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">T</text>
+<rect x="236" y="136" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="60" y="180" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="104" y="180" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="148" y="180" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="192" y="180" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="236" y="180" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="60" y="224" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="104" y="224" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="148" y="224" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="192" y="224" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="236" y="224" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="254" y="76" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A</text>
+<text x="78" y="252" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">B</text>
+<text x="500" y="90" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">A: after 4 moves, 3 left</text>
+<text x="500" y="112" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">distance to T = 3: keep going</text>
+<text x="500" y="160" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">B: after 4 moves, 3 left</text>
+<text x="500" y="182" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">distance to T = 5: cut</text>
+<text x="500" y="230" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">start: distance 5, L = 7</text>
+<text x="500" y="252" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">7 - 5 = 2 is even: parity fine</text>
+<text x="360" y="316" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a walk with L = 6 would fail at once: 6 - 5 = 1 is odd, whatever the route</text>
+</svg>

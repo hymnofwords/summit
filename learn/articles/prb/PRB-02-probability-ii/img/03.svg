@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Counting a value in levels">
+<title>Counting a value in levels</title>
+<desc>A value of 4 is four stacked level marks: at least 1, at least 2, at least 3, at least 4. Averaging the number of marks equals adding the chance of each mark.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">E[X] = P(X &gt;= 1) + P(X &gt;= 2) + P(X &gt;= 3) + ...</text>
+<rect x="120" y="183" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="165" y="200.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 1</text>
+<rect x="120" y="151" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="165" y="168.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 2</text>
+<rect x="120" y="119" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="165" y="136.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 3</text>
+<rect x="120" y="87" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="165" y="104.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 4</text>
+<rect x="120" y="55" width="90" height="26" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="165" y="72.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 5</text>
+<text x="165" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trial 1: X = 4</text>
+<rect x="270" y="183" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="315" y="200.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 1</text>
+<rect x="270" y="151" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="315" y="168.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 2</text>
+<rect x="270" y="119" width="90" height="26" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="315" y="136.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 3</text>
+<rect x="270" y="87" width="90" height="26" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="315" y="104.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 4</text>
+<rect x="270" y="55" width="90" height="26" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="315" y="72.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 5</text>
+<text x="315" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trial 2: X = 2</text>
+<rect x="420" y="183" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="200.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 1</text>
+<rect x="420" y="151" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="168.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 2</text>
+<rect x="420" y="119" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="136.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 3</text>
+<rect x="420" y="87" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="104.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 4</text>
+<rect x="420" y="55" width="90" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="72.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt;= 5</text>
+<text x="465" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">trial 3: X = 5</text>
+<text x="320" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Gold marks per column = X. Read a row to get one chance.</text>
+</svg>

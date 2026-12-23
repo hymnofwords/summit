@@ -1,0 +1,34 @@
+result: PASS
+tests: 6000
+edgeCases: 42
+seed: 20261218
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: check-estimate.trace.in=sha256:6507142b5eff916fe04ead2873bbc0a84b9d88fc17618de8aa5798af82de0a19 check-product.trace.in=sha256:16bc56ffcea8ddefe2be04509e1b6ba7a6d6bc21b7f4cabb68ab310adcca1534 check-stamps.trace.in=sha256:6a47b66bc5292a90487cfc9656a10e6ed5ce26d6e1202780dac17ff47795f0d5 check.trace.cpp=sha256:f54f1b06bb98e69eb3c37cbfdcb7de6ad795071b016f7b4e667c0f438abbe673 doubler.brute.cpp=sha256:a2e6c581675d666614424c4f1f794d5d060025cb1598717360a70ab4df13a5e1 doubler.edge.txt=sha256:bd9b8ddb1d3cc1e4cd75ea3a93c0e8d3d87ee7c9e447e10bcbc15ab763c94d67 doubler.gen.cpp=sha256:0e8929cb1f8da5e24de66a236fcfe12f3f9c328697c85243e47482a140293e7c doubler.teach.cpp=sha256:1958f791da2488d5d3ee18e2526596f130c0765c7e3ade6df1ca77181ad6616c evenpairs.brute.cpp=sha256:fb05d7546012ed7391b6431c9a9295a173228b2deefd875ffa8724e2669badf5 evenpairs.edge.txt=sha256:a6128060daf977c4366648965c6f2f1179d5111275346d8ec70bbac97ab6f559 evenpairs.gen.cpp=sha256:fa2d5150abd3b09c0fdf56649a1dcabcdc30abbb84a1f258a0a12e02f6dcc86e evenpairs.teach.cpp=sha256:422c654a3fc201209f3356f86981e07c756e5e464f9c0911b4b6314e20e74861 evenprod.brute.cpp=sha256:bbe3ce9b081a8c477c7478aa1919c0ce37d4ac1178e65d2037eec27c8bab3b48 evenprod.edge.txt=sha256:f8b9c9b2dde56c5424ee2cd60a44dd0b70f581ac9fe0fd6dbeee7065c2c5d737 evenprod.gen.cpp=sha256:b036634fe9dfe7e562dffa887999995b07c2b1c0cb55c7bcbc9812ef7889d687 evenprod.teach.cpp=sha256:ade1c0c474d1d5874e454a089cdce56b2ea051d080f4b7ff769721c6b1f6c4fc lookback-checks.trace.in=sha256:c554d69a662f0c1b0667ffdcb8894a5419b45bd4bfea03456539afb29b5d234f lookback-rect.trace.in=sha256:5284d282939d4c8cfb5fa17fef91a125aa87aa43987c4825ab35f8b897e32b6d lookback.trace.cpp=sha256:cee4171e0287ac7a303f023b3bdee4de21ec804ffb3220ee22047327384baf67 mod3pairs.brute.cpp=sha256:741a2618e6896b506bc4ed50b98db68a4ea49cf4e26b22fb768d11a3c55f6729 mod3pairs.edge.txt=sha256:18b1b07c7d434f07cfcfcecc8608db085b3c9bb4f17a8ed1a914b0d334b37d5d mod3pairs.gen.cpp=sha256:49750e3a7a01dd63a0d48488b94ef0ce4232dd3516129c2587ec4de02954b4eb mod3pairs.teach.cpp=sha256:a1f3e84de2ef72fec72ffbefeb5f63271e76e54b4a950620fcf86a112d87ef88 plan-back45.trace.in=sha256:887f669a26f43c8126741c853a03a4b2139bbb418ddd2813d9c60e44d7c882cb plan-mod3.trace.in=sha256:c8d02ca74dd6bc446d0e44b0c21dea2eb0a71485b0d1160fd9f49bcb51e5c804 plan-table.trace.in=sha256:7ed9ac3831f7d8525696b390cde2ece4c1df132a433268072a47b4d42a6e8931 plan.trace.cpp=sha256:ac8ba1bc4b9e2690617f9cae9de8b8d7192d007df423cc8d9881a074a0cc14f5 product.brute.cpp=sha256:ef8970d61382e936274bb8b5d46dffc040e35bda0e0dcd7d2d710d8a04864a6e product.edge.txt=sha256:d02e096ae7358f1a572920a19a40538571bfcc661985e693e3a62dec7a17972f product.gen.cpp=sha256:8ccfa0b10df1557482ecaaffbc24cff400079d0dfff527dceaaa87774e27266c product.teach.cpp=sha256:cdea8ffce8d5e6ed6c032684a6510737465c2e2181f5fbc0537d9538af6e4b76 read-bus.trace.in=sha256:29892acefcdb5bbd2a9fb0f3ee74e1f35c20d1c1feb8d57da439064366492629 read-heights.trace.in=sha256:2d2d02c1d8c5bfc7d957065b9336004479922f8afc49ada0a9007dacdd86a50b read.trace.cpp=sha256:72f422722e0a70ca5e585e72213153f4295d9b7231499884f01506be80ca470c rect.brute.cpp=sha256:545954d2f12452433aea31c29476a8a60552bd80e72414f44fb0f4407239d445 rect.edge.txt=sha256:972901db119dd8b503bf421a6d6b7db674bca892511372fd99d7e744f2a3b5a3 rect.gen.cpp=sha256:ce7063cedd791234c1e32ed1ff641a94e1220dafa67e209773f7b2fefb5ecb6f rect.teach.cpp=sha256:6992ee698e271db023fecb8abbf37c3e81a0e572b97a07c6290061e9bd9e7a8f routine-pairs.trace.in=sha256:4cc7f2e0e2222655a7b966ba213310fbb063a6c44c5dc835c5988bb45b020c87 routine-sizes.trace.in=sha256:54177d1b5c1e45000c73841b1ac267792e45f5bc49f3581a901d39a7b7c3c0f5 routine.trace.cpp=sha256:04885a6004fa8cdd54653eeee7d63c6d2d9c034595727b9b167ba22253c5b0b5 small-bysize.trace.in=sha256:6d3cf8e7b35454f99e39a869a1485cf796c41d29e38624ad6aaf02a92336261b small-digitsum.trace.in=sha256:cc0b1343b6b4e67d59b15eda7f844ef1a2cb208cf6e1590dd75004bfaf7aaed1 small-mersenne.trace.in=sha256:93c4b8eeb7dbf31fd755635341de0f8497b3d7fcf998435fb994352a01609b4b small-table.trace.in=sha256:7ed9ac3831f7d8525696b390cde2ece4c1df132a433268072a47b4d42a6e8931 small.trace.cpp=sha256:7b3371d9b46a34565b42ba3f44c7697159c6788912df8506bdfa809d2eaf3681 squares.brute.cpp=sha256:62b39f271f40e4f74f9731f51c37832b4f4173b5e2a1eccede6363808469536e squares.edge.txt=sha256:351b54aff1b458efa78cddd1afefe45cc392c024b457a7fc0ac313b7443db7cb squares.gen.cpp=sha256:d6012ba2c9186fa9caeffd2cf8016b7dea8a4976980bdd91be7b7e23ef0245b8 squares.teach.cpp=sha256:8b2599c58fccdbace9cb02538f4fca81a2425ee18c33a9178ee29bcb6f2d962f stuck-runs.trace.in=sha256:a42fc9f03015721a08580e0c06e007009d3a9af75b0a1ae706a01bfbb1a2715e stuck-sample.trace.in=sha256:aaf9ff488e0767da5ea1d56118e6f65a16c5633b0cefc1fa089bd3ab1810613d stuck.trace.cpp=sha256:8eb8b13733ce1bb33817ec75789884a689d9ccb58bc07392ab62d2637e9f932e
+testedAt: 2026-12-20T22:57:28Z
+# suite evenpairs: 1000 random + 7 edge, targets evenpairs.teach.cpp vs evenpairs.brute.cpp
+# suite squares: 500 random + 5 edge, targets squares.teach.cpp vs squares.brute.cpp
+# suite doubler: 1000 random + 7 edge, targets doubler.teach.cpp vs doubler.brute.cpp
+# suite mod3pairs: 1000 random + 6 edge, targets mod3pairs.teach.cpp vs mod3pairs.brute.cpp
+# suite product: 1000 random + 7 edge, targets product.teach.cpp vs product.brute.cpp
+# suite rect: 500 random + 4 edge, targets rect.teach.cpp vs rect.brute.cpp
+# suite evenprod: 1000 random + 6 edge, targets evenprod.teach.cpp vs evenprod.brute.cpp
+# trace routine-pairs.trace.md regenerated from routine.trace.cpp
+# trace routine-sizes.trace.md regenerated from routine.trace.cpp
+# trace read-bus.trace.md regenerated from read.trace.cpp
+# trace read-heights.trace.md regenerated from read.trace.cpp
+# trace small-table.trace.md regenerated from small.trace.cpp
+# trace small-bysize.trace.md regenerated from small.trace.cpp
+# trace small-mersenne.trace.md regenerated from small.trace.cpp
+# trace small-digitsum.trace.md regenerated from small.trace.cpp
+# trace plan-back45.trace.md regenerated from plan.trace.cpp
+# trace plan-table.trace.md regenerated from plan.trace.cpp
+# trace plan-mod3.trace.md regenerated from plan.trace.cpp
+# trace check-stamps.trace.md regenerated from check.trace.cpp
+# trace check-product.trace.md regenerated from check.trace.cpp
+# trace check-estimate.trace.md regenerated from check.trace.cpp
+# trace lookback-checks.trace.md regenerated from lookback.trace.cpp
+# trace lookback-rect.trace.md regenerated from lookback.trace.cpp
+# trace stuck-sample.trace.md regenerated from stuck.trace.cpp
+# trace stuck-runs.trace.md regenerated from stuck.trace.cpp

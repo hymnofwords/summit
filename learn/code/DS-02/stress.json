@@ -1,0 +1,15 @@
+{
+  "seed": 20270101,
+  "suites": [
+    {"name": "letters", "targets": ["letters.teach.cpp", "letters.contest.cpp"], "brute": "letters.brute.cpp", "gen": "letters.gen.cpp", "edge": "letters.edge.txt", "tests": 1000},
+    {"name": "balance", "targets": ["balance.teach.cpp", "balance.contest.cpp"], "brute": "balance.brute.cpp", "gen": "balance.gen.cpp", "edge": "balance.edge.txt", "tests": 1000},
+    {"name": "roof", "targets": ["roof.teach.cpp", "roof.contest.cpp"], "brute": "roof.brute.cpp", "gen": "roof.gen.cpp", "edge": "roof.edge.txt", "tests": 1000},
+    {"name": "best", "targets": ["best.teach.cpp", "best.contest.cpp"], "brute": "best.brute.cpp", "gen": "best.gen.cpp", "edge": "best.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "prefix.cpp", "out": "prefix.trace.md", "build": "release"},
+    {"src": "counting.cpp", "out": "counting.trace.md", "build": "release"},
+    {"src": "diff.cpp", "out": "diff.trace.md", "build": "release"},
+    {"src": "kadane.cpp", "out": "kadane.trace.md", "build": "release"}
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "seed": 20272204,
+ "suites": [
+  {
+   "name": "distinct",
+   "targets": [
+    "distinct.teach.cpp",
+    "distinct.contest.cpp"
+   ],
+   "brute": "distinct.brute.cpp",
+   "gen": "distinct.gen.cpp",
+   "edge": "distinct.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "ruin",
+   "targets": [
+    "ruin.teach.cpp",
+    "ruin.contest.cpp"
+   ],
+   "brute": "ruin.brute.cpp",
+   "gen": "ruin.gen.cpp",
+   "edge": "ruin.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "hitting",
+   "targets": [
+    "hitting.teach.cpp",
+    "hitting.contest.cpp"
+   ],
+   "brute": "hitting.brute.cpp",
+   "gen": "hitting.gen.cpp",
+   "edge": "hitting.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "grundy",
+   "targets": [
+    "grundy.teach.cpp",
+    "grundy.contest.cpp"
+   ],
+   "brute": "grundy.brute.cpp",
+   "gen": "grundy.gen.cpp",
+   "edge": "grundy.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "retro",
+   "targets": [
+    "retro.teach.cpp",
+    "retro.contest.cpp"
+   ],
+   "brute": "retro.brute.cpp",
+   "gen": "retro.gen.cpp",
+   "edge": "retro.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "circle",
+   "targets": [
+    "circle.teach.cpp",
+    "circle.contest.cpp"
+   ],
+   "brute": "circle.brute.cpp",
+   "gen": "circle.gen.cpp",
+   "edge": "circle.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "distinct.trace.cpp",
+   "out": "distinct.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ruin.trace.cpp",
+   "out": "ruin.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "hitting.trace.cpp",
+   "out": "hitting.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "grundy.trace.cpp",
+   "out": "grundy.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "retro.trace.cpp",
+   "out": "retro.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "circle.trace.cpp",
+   "out": "circle.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "NT-08",
+  "title": "Hard number-theory patterns",
+  "aliases": [
+    "Mobius inversion",
+    "sum of gcd",
+    "coprime pairs",
+    "multiplicative function prefix sum",
+    "divisor switching",
+    "sum of totient",
+    "discrete logarithm",
+    "baby-step giant-step",
+    "extended BSGS",
+    "Chinese remainder theorem",
+    "linear congruence",
+    "multiplicative order",
+    "Pollard rho",
+    "Miller-Rabin",
+    "gcd lcm structure",
+    "exponent vectors",
+    "pairs with given lcm",
+    "divisor counting",
+    "Lucas theorem",
+    "binomial modulo prime power",
+    "Legendre formula",
+    "Kummer theorem",
+    "Granville",
+    "carries in base p",
+    "floor sum",
+    "lattice points",
+    "Stern-Brocot tree",
+    "continued fractions",
+    "simplest fraction",
+    "Pick theorem",
+    "mediant",
+    "Pell equation",
+    "continued fraction of square root",
+    "fundamental solution",
+    "recurrence of solutions",
+    "x^2 - D y^2 = 1"
+  ],
+  "summaryLine": "Möbius, sums of multiplicative functions, primitive roots and discrete logs, CRT and linear congruences, Pollard's rho and Miller–Rabin, gcd/lcm structure, Lucas and nCr modulo prime powers, Legendre's formula …",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "number theory",
+    "chinese remainder theorem"
+  ],
+  "ladderBlocks": [
+    142
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "NT-08.01",
+    "NT-08.02",
+    "NT-08.03",
+    "NT-08.04",
+    "NT-08.05",
+    "NT-08.06"
+  ],
+  "sources": [
+    {
+      "book": "CM",
+      "section": "4.4–4.5 Factorial factors, Relative primality and the Stern–Brocot tree (124–135)",
+      "pages": [
+        124,
+        135
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CM",
+      "section": "6.7 Continuants (314–332)",
+      "pages": [
+        314,
+        332
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "continued fractions, Pell equation (728–737, 824–826)",
+      "pages": [
+        728,
+        737
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        824,
+        826
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "(whole book)",
+      "pages": [
+        1,
+        1
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1236/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:687/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1717/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1542/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1305/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:516/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:500/G",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:571/E",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Discrete logarithm",
+      "url": "https://cp-algorithms.com/algebra/discrete-log.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Integer factorization",
+      "url": "https://cp-algorithms.com/algebra/factorization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Chinese remainder theorem",
+      "url": "https://cp-algorithms.com/algebra/chinese-remainder-theorem.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "ALG-04",
+    "ALG-05"
+  ]
+}

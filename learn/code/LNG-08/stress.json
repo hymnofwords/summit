@@ -1,0 +1,135 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "closest",
+      "targets": ["closest.teach.cpp", "closest.contest.cpp"],
+      "brute": "closest.brute.cpp",
+      "gen": "closest.gen.cpp",
+      "edge": "closest.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "dominance",
+      "targets": ["dominance.teach.cpp", "dominance.contest.cpp"],
+      "brute": "dominance.brute.cpp",
+      "gen": "dominance.gen.cpp",
+      "edge": "dominance.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "divcount",
+      "targets": ["divcount.teach.cpp", "divcount.contest.cpp"],
+      "brute": "divcount.brute.cpp",
+      "gen": "divcount.gen.cpp",
+      "edge": "divcount.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "countsum",
+      "targets": ["countsum.teach.cpp", "countsum.contest.cpp"],
+      "brute": "countsum.brute.cpp",
+      "gen": "countsum.gen.cpp",
+      "edge": "countsum.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "bakery",
+      "targets": ["bakery.teach.cpp", "bakery.contest.cpp"],
+      "brute": "bakery.brute.cpp",
+      "gen": "bakery.gen.cpp",
+      "edge": "bakery.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rover",
+      "targets": ["rover.teach.cpp", "rover.contest.cpp"],
+      "brute": "rover.brute.cpp",
+      "gen": "rover.gen.cpp",
+      "edge": "rover.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "tanks",
+      "targets": ["tanks.teach.cpp", "tanks.contest.cpp"],
+      "brute": "tanks.brute.cpp",
+      "gen": "tanks.gen.cpp",
+      "edge": "tanks.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "station",
+      "targets": ["station.teach.cpp", "station.contest.cpp"],
+      "brute": "station.brute.cpp",
+      "gen": "station.gen.cpp",
+      "edge": "station.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "rainfall",
+      "targets": ["rainfall.teach.cpp", "rainfall.contest.cpp"],
+      "brute": "rainfall.brute.cpp",
+      "gen": "rainfall.gen.cpp",
+      "edge": "rainfall.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "frame",
+      "targets": ["frame.teach.cpp", "frame.contest.cpp"],
+      "brute": "frame.brute.cpp",
+      "gen": "frame.gen.cpp",
+      "edge": "frame.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "innerbreak.cpp",
+    "starbox.cpp",
+    "skip-bug.cpp",
+    "size-underflow.cpp",
+    "oob-guard.cpp"
+  ],
+  "buildOnly": [
+    "closest-bug.cpp",
+    "bakery-bug.cpp",
+    "tanks-bug.cpp",
+    "rainfall-bug.cpp",
+    "pair-overflow.cpp"
+  ],
+  "diagnostics": [
+    {
+      "src": "reuse-bug.cpp",
+      "flags": ["-Wshadow"],
+      "expect": "ok",
+      "out": "reuse-bug.diag.md"
+    }
+  ],
+  "runs": [
+    { "src": "closest-bug.cpp", "out": "closest-bug.run.md", "input": "closest.in" },
+    { "src": "closest.teach.cpp", "out": "closest.run.md", "input": "closest.in" },
+    { "src": "dominance.teach.cpp", "out": "dominance.run.md", "input": "dominance.in" },
+    { "src": "innerbreak.cpp", "out": "innerbreak.run.md" },
+    { "src": "starbox.cpp", "out": "starbox.run.md" },
+    { "src": "pair-overflow.cpp", "out": "pair-overflow.run.md" },
+    { "src": "bakery-bug.cpp", "out": "bakery-bug.run.md", "input": "bakery.in" },
+    { "src": "bakery.teach.cpp", "out": "bakery.run.md", "input": "bakery.in" },
+    { "src": "rover.teach.cpp", "out": "rover.run.md", "input": "rover.in" },
+    { "src": "tanks-bug.cpp", "out": "tanks-bug.run.md", "input": "tanks.in" },
+    { "src": "tanks.teach.cpp", "out": "tanks.run.md", "input": "tanks.in" },
+    { "src": "station.teach.cpp", "out": "station.run.md", "input": "station.in" },
+    { "src": "skip-bug.cpp", "out": "skip-bug.run.md" },
+    { "src": "rainfall-bug.cpp", "out": "rainfall-bug.run.md", "input": "rainfall.in" },
+    { "src": "rainfall.teach.cpp", "out": "rainfall.run.md", "input": "rainfall.in" },
+    { "src": "frame.teach.cpp", "out": "frame.run.md", "input": "frame.in" },
+    { "src": "size-underflow.cpp", "out": "size-underflow.run.md" },
+    { "src": "oob-guard.cpp", "out": "oob-guard.run.md" }
+  ],
+  "traces": [
+    { "src": "closest.trace.cpp", "out": "closest.trace.md" },
+    { "src": "pairs.trace.cpp", "out": "pairs.trace.md" },
+    { "src": "steps.trace.cpp", "out": "steps.trace.md" },
+    { "src": "rover.trace.cpp", "out": "rover.trace.md" },
+    { "src": "tanks.trace.cpp", "out": "tanks.trace.md" },
+    { "src": "rainfall.trace.cpp", "out": "rainfall.trace.md" }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-label="A lambda is a sticky note that comes with keys">
+<title>A lambda is a sticky note that comes with keys</title>
+<desc>A sticky note saying add one to the counter. A copy of the key lets the note work on its own counter. The real key ring lets the note work on the real counter. A note that outlives the ring points at a dead key.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the note is the lambda body, the keys are the capture list</text>
+<rect x="20" y="56" width="190" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">[counter]</text>
+<text x="115" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a copy of the key</text>
+<rect x="250" y="56" width="190" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="345" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">[&amp;counter]</text>
+<text x="345" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the real key ring</text>
+<rect x="480" y="56" width="180" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="570" y="81" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">[&amp;] after return</text>
+<text x="570" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a key to a locked-up room</text>
+<text x="115" y="138" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">changes stay on the note</text>
+<text x="115" y="160" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(mutable allows them)</text>
+<text x="345" y="138" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">changes reach the real counter</text>
+<text x="570" y="138" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">dangling reference:</text>
+<text x="570" y="160" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">undefined behaviour</text>
+<line x1="30" y1="190" x2="650" y2="190" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="340" y="222" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a note cannot call itself by name: hand it a copy of itself</text>
+<text x="340" y="248" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">auto fact = [] (auto&amp;&amp; self, int k) -&gt; long long { ... self(self, k - 1) ... };</text>
+<text x="340" y="286" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">or write the recursion as a std::function, which has a name</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="A window predicts the next term">
+<title>A window predicts the next term</title>
+<desc>The rule combines the last L terms into the next one.</desc>
+<rect x="40" y="40" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="78" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="136" y="40" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="174" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="232" y="40" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="328" y="40" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="366" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="424" y="40" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="462" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="520" y="40" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="558" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">?</text>
+<rect x="328" y="140" width="172" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="414" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rule: add both</text>
+<line x1="366" y1="84" x2="390" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="462" y1="84" x2="440" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="500" y1="162" x2="558" y2="162" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="558" y1="162" x2="558" y2="84" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="552,90 558,84 564,90" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">two remembered terms are enough here</text>
+</svg>

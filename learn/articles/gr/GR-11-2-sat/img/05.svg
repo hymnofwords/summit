@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="The four calls">
+<title>The four calls</title>
+<desc>A pipeline: two_sat ts of n, add_clause i f j g for each clause, satisfiable, then answer if true or no solution if false.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">The four calls</text>
+<line x1="150" y1="110" x2="182" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="174.1,114.3 182.0,110.0 174.1,105.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="315" y1="110" x2="332" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="324.1,114.3 332.0,110.0 324.1,105.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="465" y1="93.3" x2="517" y2="79.9" stroke="var(--dg-ok)" stroke-width="1.8"/>
+<polyline points="510.4,86.1 517.0,79.9 508.3,77.7" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="487.606" y="80.5466" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">true</text>
+<line x1="465" y1="128.6" x2="517" y2="143.4" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="508.2,145.4 517.0,143.4 510.6,137.1" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="486.173" y="153.1" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">false</text>
+<text x="250" y="158" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">once per clause</text>
+<text x="250" y="194" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">(i, f, j, g) means: x_i = f  or  x_j = g</text>
+<text x="320" y="236" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">call answer() only after satisfiable() returned true</text>
+<rect x="20" y="85" width="130" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">two_sat ts(n)</text>
+<text x="85" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n variables</text>
+<rect x="185" y="85" width="130" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">add_clause</text>
+<text x="250" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(i, f, j, g)</text>
+<rect x="335" y="85" width="130" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">satisfiable()</text>
+<text x="400" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">call it once</text>
+<rect x="520" y="40" width="110" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="575" y="63" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">answer()</text>
+<text x="575" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">n values</text>
+<rect x="520" y="135" width="110" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="575" y="165.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">no solution</text>
+</svg>

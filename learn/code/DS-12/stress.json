@@ -1,0 +1,26 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {
+      "name": "monotonic",
+      "targets": [
+        "main.cpp"
+      ],
+      "brute": "brute.cpp",
+      "gen": "gen.cpp",
+      "edge": "edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "territory",
+      "targets": [
+        "territory.main.cpp"
+      ],
+      "brute": "territory.brute.cpp",
+      "gen": "territory.gen.cpp",
+      "edge": "territory.edge.txt",
+      "tests": 1000,
+      "compare": "tokens"
+    }
+  ]
+}

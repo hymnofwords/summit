@@ -1,0 +1,17 @@
+result: PASS
+tests: 4000
+edgeCases: 25
+seed: 20261231
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: bigmap.cpp=sha256:8671b72044d5b4a661d25dbb6fc8b2bfcf8c99c068455fe08dd89cb160b0b044 bigq.brute.cpp=sha256:320e2f8d159bdf96a954223999d25f6fdce369164c5a2595c490eea836bb617d bigq.contest.cpp=sha256:d0054c84df120a73d88e393e18723691b1af5c28283f1c9e5a81f1a38a1a7488 bigq.edge.txt=sha256:71e7e4627b05572ac879e00a3a4f57be9b24a0b1717cc98094d507da8697fbc4 bigq.gen.cpp=sha256:a7400c48925b65e55031c2fc75a9e874cb36d0d66d08405efabfc020b9e9a2d1 bigq.teach.cpp=sha256:52077f59f5e9b3ac834e47cc5954e5092ad624124ef57c48d3e91ef0b88b8fc1 frac.brute.cpp=sha256:2a1a0741c2149ad2033138fe9d708e3243e0420ce0dc2d1ec1586e0557d1aa91 frac.contest.cpp=sha256:ae08d07c83aa12a2f81740242cd5aa1039107debe5ce60b147c595e9ebfe7ce9 frac.edge.txt=sha256:5f8d4d52425a3fccd15303d21e92de3476757d562ea5dddfeb7cd4fa2ee8c556 frac.gen.cpp=sha256:98f69139ebe40aea37009c9f6e347c4ea42597af9bf37a35dc07d0ac140b8702 frac.teach.cpp=sha256:698dff0f4ae0e53a00dab068e8f7f34b23b1c27d49309a3bbda15db57637c120 freq.cpp=sha256:372980e479e5e95f6114de3f3ff027b3d28aec277ae36c51dcc1cbba73785c54 group.cpp=sha256:5504c2d9f4ea7f86e2309e63754310b59ce38f2c1885cd65b89f9a00fdb3391f marks.brute.cpp=sha256:fd3bf7c468abf684c3148f8e5d8292a38b6d2efb82930beb46d8f33308762379 marks.contest.cpp=sha256:c9a175420761014f435058e5600f3c2cac452fb3470c58ccb4882a66ef68f46a marks.edge.txt=sha256:864e546e7b34001c6fbd6cd28efd8a8552394761eff2d20e7a35c735db425428 marks.gen.cpp=sha256:3dec2b5d45252087a97fbebe45ec921278c9d05ab31badcf9bb30fa4db4b8359 marks.teach.cpp=sha256:9885b3c24ff2ff1fcaa1456c2e250fa99d9de9ef1c399ba785a3daf92b36290f pairs.cpp=sha256:843357256bc822262f432adb26d1071b238f8b0af3c0c087d22a3dd70092dcb5 shift.brute.cpp=sha256:d60422dd69157fcd96e470d7a7947302e5cd1f970ff4735c37e88c66ecf24a40 shift.contest.cpp=sha256:6c6e89c1240a471c0ded71995b6d5cdb899c5a4b67f6d2901ba3b3b26a86861e shift.edge.txt=sha256:818b4d4df7ab31ac44bdd9247fc02173b8d61ead67aa734f7ff7e0008c2470f9 shift.gen.cpp=sha256:c8cf77621bf1740254d7860ea03f00c6855e330babf8afc577dd4cc890796c57 shift.teach.cpp=sha256:382855c8817c8268ed91dfdd374e3d0cd7004338738302d1ef335bee36427c6c
+testedAt: 2026-12-20T22:25:33Z
+# suite marks: 1000 random + 8 edge, targets marks.teach.cpp, marks.contest.cpp vs marks.brute.cpp
+# suite bigq: 1000 random + 5 edge, targets bigq.teach.cpp, bigq.contest.cpp vs bigq.brute.cpp
+# suite shift: 1000 random + 6 edge, targets shift.teach.cpp, shift.contest.cpp vs shift.brute.cpp
+# suite frac: 1000 random + 6 edge, targets frac.teach.cpp, frac.contest.cpp vs frac.brute.cpp
+# trace freq.trace.md regenerated from freq.cpp
+# trace bigmap.trace.md regenerated from bigmap.cpp
+# trace pairs.trace.md regenerated from pairs.cpp
+# trace group.trace.md regenerated from group.cpp

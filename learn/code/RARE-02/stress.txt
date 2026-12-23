@@ -1,0 +1,16 @@
+result: PASS
+tests: 9000
+edgeCases: 31
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:d5791cc1ff45a1ec6dcd6eb2b633b425c115b2a7b9b130f691a9821604884e17 dag.cpp=sha256:5ff6f235a666feb1bf3f384891b8c6a7004b8edc4411f6172fcbed4a7afd7992 e1.brute.cpp=sha256:87b9f700968253ad89c9210e41091cef8daae94ad280dfe4358ca28a837f2559 e1.cpp=sha256:99ef159207f04f295243925b685c1d2f361e62cf0359850190f63fa7b31a5e56 edge.dag.txt=sha256:4c247a47f3371f08bdccc9b0a74440650714a4458037a6520542be972bf12435 edge.txt=sha256:d81c0f475e739e8806188240da621e1a00c0c38901b8dc556a6b11c760b7ef51 gen.cpp=sha256:5bba21d15730647cf209ad4e1fdacb803b6574ee34b9f74f618a26f657f23ca6 gen.dag.cpp=sha256:e8d19952f42f43dffc95beb7dd92cd1c7b2eb8324a7b7da9296f066615382c6d iterative.cpp=sha256:f70edfea32951fe8d1db79d2c32c189323b86fee781e5aad7d4e4df3983458a3 iterative.trace.cpp=sha256:7185b7fdda364697f2aa906537374e0d709e69f5c0b6011ecf1cc7c22c648e46 lt.contest.cpp=sha256:224ef0373f33b7f5d1f22dd361bfe6a72eed2553ef6b8b809358749adfbbb981 lt.teach.cpp=sha256:55443cd68a88fcc945c77210933e3cb237e90cfabe4b50f38b82cf033c068b0e lt.trace.cpp=sha256:8134cd8eb2ceafe7129a2dbf92ec95fbabd5e9801469f008f1a993088277eff7 passes.cpp=sha256:36fbc534f5b1a6fccca23019dd8e904ce15a7867546a727860f4b1c98f129b47 post.brute.cpp=sha256:82543d446952eb9eba8d0753e604700a19e2033d65576b5653d4290d7c8b439b post.cpp=sha256:a0c7f39f4bf7c35919732c8e79488834f7067ca19f7ceec96ec320d021e4b94e tiny.in=sha256:8ac62688d3878fc01643efb7c1bb39a2a1df1b5815dc6cf16f6603784b135667
+testedAt: 2026-12-22T18:04:13Z
+# suite immediate dominators: 3000 random + 9 edge, targets lt.teach.cpp, lt.contest.cpp, iterative.cpp vs brute.cpp
+# suite acyclic: 2000 random + 4 edge, targets dag.cpp, lt.contest.cpp vs brute.cpp
+# suite busiest station: 2000 random + 9 edge, targets e1.cpp vs e1.brute.cpp
+# suite forced stops: 2000 random + 9 edge, targets post.cpp vs post.brute.cpp
+# trace lt.trace.md regenerated from lt.trace.cpp
+# trace iterative.trace.md regenerated from iterative.trace.cpp
+# run passes.run.md regenerated from passes.cpp (exit 0)

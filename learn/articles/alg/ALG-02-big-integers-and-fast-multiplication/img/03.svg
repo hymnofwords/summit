@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="1234 * 5678 with three products instead of four">
+<title>1234 * 5678 with three products instead of four</title>
+<desc>A square cut into four parts for high and low halves. Corners 12*56 = 672 and 34*78 = 2652 are computed. The two cross parts together are 46*134 minus both corners = 2840.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1234 * 5678 with three products instead of four</text>
+<text x="190" y="58" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">56</text>
+<text x="320" y="58" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">78</text>
+<text x="100" y="108" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<text x="100" y="184" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">34</text>
+<rect x="130" y="68" width="124" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="192" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12*56</text>
+<text x="192" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">672</text>
+<rect x="260" y="68" width="124" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="322" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12*78</text>
+<text x="322" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cross</text>
+<rect x="130" y="146" width="124" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="192" y="179" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">34*56</text>
+<text x="192" y="198" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cross</text>
+<rect x="260" y="146" width="124" height="70" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="322" y="179" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">34*78</text>
+<text x="322" y="198" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2652</text>
+<text x="415" y="96" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">third product:</text>
+<text x="415" y="120" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">(12+34) * (56+78)</text>
+<text x="415" y="144" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">= 46*134 = 6164</text>
+<text x="415" y="180" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">cross = 6164 - 672 - 2652</text>
+<text x="415" y="204" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">= 2840</text>
+<text x="320" y="252" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">672 * 10000 + 2840 * 100 + 2652 = 7006652</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the two dashed parts are only needed as a sum, so one product is enough for both</text>
+</svg>

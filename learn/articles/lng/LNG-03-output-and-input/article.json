@@ -1,0 +1,170 @@
+{
+  "id": "LNG-03",
+  "title": "Output and input",
+  "aliases": [
+    "cout",
+    "cin",
+    "endl",
+    "newline",
+    "getline",
+    "stringstream",
+    "setprecision",
+    "fixed",
+    "read until EOF",
+    "end of file",
+    "multiple test cases",
+    "sentinel value",
+    "fast I/O",
+    "sync_with_stdio",
+    "cin.tie",
+    "scanf",
+    "printf",
+    "freopen",
+    "trailing space",
+    "decimal places"
+  ],
+  "summaryLine": "Print and read with cout and cin, end lines without wasting time, read t test cases, read until the input ends, read whole lines, read a million numbers quickly, and print decimals and money the way a statement asks for them.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-01",
+    "LNG-02"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    2
+  ],
+  "modules": [
+    "A01"
+  ],
+  "sectionOrder": [
+    "LNG-03.01",
+    "LNG-03.02",
+    "LNG-03.03",
+    "LNG-03.04",
+    "LNG-03.05",
+    "LNG-03.06",
+    "LNG-03.07"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "2.2 Hello World!",
+      "pages": [
+        32,
+        33
+      ],
+      "role": "required",
+      "note": "The first program line by line, cout, semicolons, main"
+    },
+    {
+      "book": "PAPS",
+      "section": "2.4 Input and output",
+      "pages": [
+        41,
+        42
+      ],
+      "role": "required",
+      "note": "cin, words against whole lines, getline"
+    },
+    {
+      "book": "PAPS",
+      "section": "3.9 Input/Output, with the stringstream examples before it",
+      "pages": [
+        77,
+        80
+      ],
+      "role": "also",
+      "note": "Reading until the input ends, line by line, output precision. Its sentence about a default precision of 10^-6 is corrected in section 07"
+    },
+    {
+      "book": "CPH",
+      "section": "1.1 Input and output",
+      "pages": [
+        14,
+        15
+      ],
+      "role": "also",
+      "note": "Tokens, the two fast lines, newline against endl, scanf and printf, getline"
+    },
+    {
+      "book": "GCP",
+      "section": "2.1.1 Input and Output",
+      "pages": [
+        27,
+        28
+      ],
+      "role": "also",
+      "note": "The same advice in the newer edition, and freopen for file problems"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.4.2 Typical Input/Output Routines",
+      "pages": [
+        53,
+        56
+      ],
+      "role": "also",
+      "note": "Count, stop value and end of file; case numbers; blank lines; a varying number of values per line"
+    },
+    {
+      "book": "TOUR",
+      "section": "ch. 11 Input and Output",
+      "chapter": "OEBPS/xhtml/ch11.xhtml",
+      "role": "also",
+      "note": "Stream state, formatting, format, file and string streams"
+    },
+    {
+      "book": "MC",
+      "section": "8.4 Input, output, and file manipulation",
+      "pages": [
+        127,
+        129
+      ],
+      "role": "also",
+      "note": "puts, putchar and fputs, stdout and stderr, opening files"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1351/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1061/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:884/A",
+      "order": 3
+    },
+    {
+      "id": "Kattis:tarifa",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc344_c",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference: std::getline",
+      "url": "https://en.cppreference.com/w/cpp/string/basic_string/getline"
+    },
+    {
+      "title": "cppreference: std::setprecision",
+      "url": "https://en.cppreference.com/w/cpp/io/manip/setprecision"
+    }
+  ],
+  "related": [
+    "LNG-01",
+    "LNG-02",
+    "CON-01",
+    "LNG-07"
+  ]
+}

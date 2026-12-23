@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 225" role="img" aria-label="Function overloading — one name, distinct parameter lists">
+<title>Function overloading — one name, distinct parameter lists</title>
+<desc>Three function calls printVal(42), printVal(3.14), and printVal(&quot;hi&quot;) routing to three distinct overloads, while ambiguous printVal(0, 0) fails to compile.</desc>
+<rect x="34" y="32" width="185" height="34" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="126.5" y="53.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">printVal(42)</text>
+<line x1="220" y1="49" x2="318" y2="49" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="312,43 318,49 312,55" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="322" y="32" width="280" height="34" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="462" y="53.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">printVal(int)</text>
+<rect x="34" y="78" width="185" height="34" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="126.5" y="99.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">printVal(3.14)</text>
+<line x1="220" y1="95" x2="318" y2="95" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="312,89 318,95 312,101" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="322" y="78" width="280" height="34" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="462" y="99.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">printVal(double)</text>
+<rect x="34" y="124" width="185" height="34" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="126.5" y="145.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">printVal(&quot;hi&quot;)</text>
+<line x1="220" y1="141" x2="318" y2="141" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="312,135 318,141 312,147" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="322" y="124" width="280" height="34" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="462" y="145.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">printVal(string)</text>
+<rect x="34" y="166" width="185" height="34" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="126.5" y="187.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">mix(0, 0)</text>
+<line x1="220" y1="183" x2="318" y2="183" stroke="var(--dg-bad)" stroke-width="2"/>
+<polyline points="312,177 318,183 312,189" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="322" y="166" width="280" height="34" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="462" y="187.32" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-bad)">AMBIGUOUS error!</text>
+<text x="126" y="20" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Call site</text>
+<text x="462" y="20" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Compiler resolution</text>
+<text x="320" y="214" font-size="12.5" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">Return type alone NEVER distinguishes two overloads.</text>
+</svg>

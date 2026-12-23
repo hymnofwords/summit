@@ -1,0 +1,195 @@
+{
+  "id": "GR-07",
+  "title": "SCC and functional graphs",
+  "aliases": [],
+  "summaryLine": "Kosaraju, Tarjan (low-link), the condensation DAG and DP on it, testing strong connectivity, functional graphs (cycles and tails), cycle lengths and distances, Floyd's and Brent's cycle finding, AtCoder Library…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "graphs",
+    "dfs and similar",
+    "2-sat"
+  ],
+  "ladderBlocks": [
+    82
+  ],
+  "modules": [
+    "E07",
+    "D07"
+  ],
+  "sectionOrder": [
+    "GR-07.01",
+    "GR-07.02",
+    "GR-07.03",
+    "GR-07.04",
+    "GR-07.05",
+    "GR-07.06",
+    "GR-07.07",
+    "GR-07.08"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.16 \"Successor paths\", \"Cycle detection\" (164–166) and ch.17 \"Kosaraju's algorithm\" (167–169)",
+      "pages": [
+        164,
+        166
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "CPH continuation",
+      "pages": [
+        167,
+        169
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ERK",
+      "section": "\"Strong Connectivity\" to \"Tarjan's Algorithm\" (255–261)",
+      "pages": [
+        255,
+        261
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "7.5, 12.1.1 (117–119, 211–214)",
+      "pages": [
+        117,
+        119
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        211,
+        214
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "5.6 Cycle-finding (44–47)",
+      "pages": [
+        44,
+        47
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "20.5 (750–761)",
+      "pages": [
+        750,
+        761
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "164–169",
+      "pages": [
+        164,
+        169
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "238–240",
+      "pages": [
+        238,
+        240
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "123–124",
+      "pages": [
+        123,
+        124
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "244–248",
+      "pages": [
+        244,
+        248
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "EPI",
+      "section": "23",
+      "pages": [
+        23,
+        23
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc241_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc256_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc357_e",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc245_f",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:scc",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc295_g",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1515/G",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "AtCoder Library: SCC official documentation",
+      "url": "https://atcoder.github.io/ac-library/production/document_en/scc.html"
+    }
+  ],
+  "related": []
+}

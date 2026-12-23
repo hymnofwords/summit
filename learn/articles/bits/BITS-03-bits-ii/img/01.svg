@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Best AND of two servers, bit by bit">
+<title>Best AND of two servers, bit by bit</title>
+<desc>Rows for the trial masks 1000, 1100, 1010, 1011. A tick marks each server that contains the mask. 1000 has three, 1100 one, 1010 two, 1011 one. The answer is 1010.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Best AND of two servers, bit by bit</text>
+<text x="100" y="71" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">mask</text>
+<text x="182.5" y="71" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">A 1101</text>
+<text x="267.5" y="71" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">B 1011</text>
+<text x="352.5" y="71" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">C 1010</text>
+<text x="437.5" y="71" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">D 0111</text>
+<text x="530" y="71" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">result</text>
+<line x1="60" y1="86" x2="580" y2="86" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="100" y="111" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1000</text>
+<text x="182.5" y="111" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes</text>
+<text x="267.5" y="111" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes</text>
+<text x="352.5" y="111" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes</text>
+<text x="437.5" y="111" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<rect x="482" y="88" width="96" height="36" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="530" y="111" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3: keep</text>
+<line x1="60" y1="126" x2="580" y2="126" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="100" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1100</text>
+<text x="182.5" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes</text>
+<text x="267.5" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="352.5" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="437.5" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="530" y="151" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1: drop</text>
+<line x1="60" y1="166" x2="580" y2="166" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="100" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1010</text>
+<text x="182.5" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<rect x="227" y="168" width="81" height="36" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="267.5" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes</text>
+<rect x="312" y="168" width="81" height="36" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="352.5" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes</text>
+<text x="437.5" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<rect x="482" y="168" width="96" height="36" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="530" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2: keep</text>
+<line x1="60" y1="206" x2="580" y2="206" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="100" y="231" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1011</text>
+<text x="182.5" y="231" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="267.5" y="231" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">yes</text>
+<text x="352.5" y="231" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="437.5" y="231" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<text x="530" y="231" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1: drop</text>
+<text x="320" y="274" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">B AND C = 1010</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a high bit is worth more than all lower bits together, so it is decided first</text>
+</svg>

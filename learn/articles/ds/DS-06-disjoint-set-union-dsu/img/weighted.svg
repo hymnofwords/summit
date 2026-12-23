@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Potentials relative to the root">
+<title>Potentials relative to the root</title>
+<desc>A tree with root hiker one. Each city is labelled with its height above the root: hiker two is five above, hiker three is four above, hiker four is zero above. A query for the gap between two cities in the tree is the difference of their labels.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">store for every city its gap to the parent; after find, its gap to the root</text>
+<line x1="60" y1="280" x2="520" y2="280" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="87" y="280" width="6" height="0.1" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<rect x="70" y="238" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="263.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="90" y="302" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">pot 0</text>
+<rect x="207" y="140" width="6" height="140" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="190" y="98" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="210" y="123.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="210" y="302" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">pot 5</text>
+<rect x="327" y="168" width="6" height="112" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<rect x="310" y="126" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="330" y="151.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="330" y="302" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">pot 4</text>
+<rect x="447" y="280" width="6" height="0.1" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<rect x="430" y="238" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="450" y="263.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="450" y="302" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">pot 0</text>
+<rect x="540" y="90" width="150" height="150" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="615" y="163" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">query</text>
+<text x="615" y="181" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">gap(a, b) = pot[b] - pot[a]</text>
+<text x="615" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">h3 - h2 = 4 - 5 = -1</text>
+<text x="360" y="322" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">two cities in the same tree always have a known gap; cities in different trees have none</text>
+</svg>

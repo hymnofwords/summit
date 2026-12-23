@@ -1,0 +1,80 @@
+[
+  {
+    "id": "01",
+    "title": "Every rectangle",
+    "tests": [
+      {
+        "input": "2",
+        "expected": "9"
+      },
+      {
+        "input": "1",
+        "expected": "1"
+      },
+      {
+        "input": "3",
+        "expected": "36"
+      },
+      {
+        "input": "1000",
+        "expected": "250500250000"
+      },
+      {
+        "input": "60000",
+        "expected": "3240108000900000000"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Fewest stamps",
+    "tests": [
+      {
+        "input": "14",
+        "expected": "2"
+      },
+      {
+        "input": "0",
+        "expected": "0"
+      },
+      {
+        "input": "6",
+        "expected": "6"
+      },
+      {
+        "input": "31",
+        "expected": "4"
+      },
+      {
+        "input": "1000000",
+        "expected": "100000"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Product of three",
+    "tests": [
+      {
+        "input": "5\n-10 -9 1 2 3",
+        "expected": "270"
+      },
+      {
+        "input": "4\n-1 -2 -3 -4",
+        "expected": "-6"
+      },
+      {
+        "input": "3\n-5 0 7",
+        "expected": "0"
+      },
+      {
+        "input": "6\n1 2 3 4 5 -1",
+        "expected": "60"
+      },
+      {
+        "input": "4\n-1000000 -1000000 1000000 0",
+        "expected": "1000000000000000000"
+      }
+    ]
+  }
+]

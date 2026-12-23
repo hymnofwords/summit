@@ -1,0 +1,162 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "nearest",
+      "targets": [
+        "nearest.teach.cpp",
+        "nearest.contest.cpp"
+      ],
+      "brute": "nearest.brute.cpp",
+      "gen": "nearest.gen.cpp",
+      "edge": "nearest.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "words",
+      "targets": [
+        "words.teach.cpp",
+        "words.contest.cpp"
+      ],
+      "brute": "words.brute.cpp",
+      "gen": "words.gen.cpp",
+      "edge": "words.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ropes",
+      "targets": [
+        "ropes.teach.cpp",
+        "ropes.contest.cpp"
+      ],
+      "brute": "ropes.brute.cpp",
+      "gen": "ropes.gen.cpp",
+      "edge": "ropes.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "windows",
+      "targets": [
+        "windows.teach.cpp",
+        "windows.contest.cpp"
+      ],
+      "brute": "windows.brute.cpp",
+      "gen": "windows.gen.cpp",
+      "edge": "windows.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "brackets",
+      "targets": [
+        "brackets.teach.cpp",
+        "brackets.contest.cpp"
+      ],
+      "brute": "brackets.brute.cpp",
+      "gen": "brackets.gen.cpp",
+      "edge": "brackets.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "erasing",
+      "targets": [
+        "erasing.teach.cpp",
+        "erasing.contest.cpp"
+      ],
+      "brute": "erasing.brute.cpp",
+      "gen": "erasing.gen.cpp",
+      "edge": "erasing.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "cards",
+      "targets": [
+        "cards.teach.cpp",
+        "cards.contest.cpp"
+      ],
+      "brute": "cards.brute.cpp",
+      "gen": "cards.gen.cpp",
+      "edge": "cards.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "diagnostics": [],
+  "runs": [
+    {
+      "src": "invalid.cpp",
+      "build": "checking",
+      "out": "invalid.run.md"
+    },
+    {
+      "src": "empty-top.cpp",
+      "build": "checking",
+      "out": "empty-top.run.md"
+    },
+    {
+      "src": "hash-collide.cpp",
+      "build": "release",
+      "out": "hash-collide.run.md"
+    },
+    {
+      "src": "costs.cpp",
+      "build": "release",
+      "out": "costs.run.md"
+    },
+    {
+      "src": "lower-slow.cpp",
+      "build": "release",
+      "out": "lower-slow.run.md"
+    },
+    {
+      "src": "sum-types.cpp",
+      "build": "release",
+      "out": "sum-types.run.md"
+    },
+    {
+      "src": "unsorted.cpp",
+      "build": "release",
+      "out": "unsorted-release.run.md"
+    },
+    {
+      "src": "unsorted.cpp",
+      "build": "checking",
+      "out": "unsorted-checking.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "moves.trace.cpp",
+      "out": "moves.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "key-cost.trace.cpp",
+      "out": "key-cost.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "memory.trace.cpp",
+      "out": "memory.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "pairs.trace.cpp",
+      "out": "pairs.trace.md"
+    },
+    {
+      "src": "heap.trace.cpp",
+      "out": "heap.trace.md"
+    },
+    {
+      "src": "brackets.trace.cpp",
+      "out": "brackets.trace.md"
+    },
+    {
+      "src": "window.trace.cpp",
+      "out": "window.trace.md"
+    }
+  ]
+}

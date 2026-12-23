@@ -1,0 +1,171 @@
+{
+  "id": "ADH-05",
+  "title": "Interactive problems: basics",
+  "aliases": [
+    "interactive problems",
+    "interactive",
+    "interactor",
+    "jury program",
+    "interactive judge",
+    "query limit",
+    "at most n queries",
+    "flush",
+    "flushing output",
+    "endl",
+    "cout flush",
+    "fflush stdout",
+    "idleness limit exceeded",
+    "cin tie",
+    "sync_with_stdio",
+    "binary search with queries",
+    "guess the number",
+    "twenty questions",
+    "information bound",
+    "ask the middle",
+    "local judge",
+    "pretend judge",
+    "weighing",
+    "light coin",
+    "query count",
+    "question budget",
+    "hill climbing by queries",
+    "monotone question"
+  ],
+  "summaryLine": "how the protocol works, flushing, query limits, binary search by asking questions",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "interactive"
+  ],
+  "ladderBlocks": [
+    51
+  ],
+  "modules": [
+    "D12"
+  ],
+  "sectionOrder": [
+    "ADH-05.01",
+    "ADH-05.02",
+    "ADH-05.03",
+    "ADH-05.04"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "9.31 Interactive problem (321)",
+      "pages": [
+        321,
+        321
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "17.3.4 Task interface (337–338)",
+      "pages": [
+        337,
+        338
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "337",
+      "pages": [
+        337,
+        337
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1807/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1167/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:727/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:679/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:2013/C",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1520/F1",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1486/C1",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1407/C",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1479/A",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:1698/D",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Binary search algorithm",
+      "url": "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Twenty questions",
+      "url": "https://en.wikipedia.org/wiki/Twenty_questions",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Information theory",
+      "url": "https://en.wikipedia.org/wiki/Information_theory",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Data buffer",
+      "url": "https://en.wikipedia.org/wiki/Data_buffer",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Balance puzzle",
+      "url": "https://en.wikipedia.org/wiki/Balance_puzzle",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Deadlock (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Deadlock_(computer_science)",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADH-01",
+    "ADH-09",
+    "ADH-13",
+    "SRC-03",
+    "SRC-05"
+  ]
+}

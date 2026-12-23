@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="Shortest paths in a DAG">
+<title>Shortest paths in a DAG</title>
+<desc>Five towns written in topological order one, three, two, four, five from left to right. Arrows only point to the right. Under each town its final distance is written: zero, two, minus one, one and zero.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">write the towns in topological order: every road points to the right, so one pass is enough</text>
+<rect x="68" y="108" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="203" y="108" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="338" y="108" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="473" y="108" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="495" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="608" y="108" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="630" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<line x1="112" y1="130" x2="203" y2="130" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="197,124 203,130 197,136" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="157.5" y="114" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<line x1="247" y1="130" x2="338" y2="130" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="332,124 338,130 332,136" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="292.5" y="114" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-3</text>
+<line x1="382" y1="130" x2="473" y2="130" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="467,124 473,130 467,136" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="427.5" y="114" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<line x1="517" y1="130" x2="608" y2="130" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="602,124 608,130 602,136" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="562.5" y="114" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-1</text>
+<text x="90" y="205" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">dist 0</text>
+<text x="225" y="205" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">dist 2</text>
+<text x="360" y="205" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">dist -1</text>
+<text x="495" y="205" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">dist 1</text>
+<text x="630" y="205" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">dist 0</text>
+<text x="360" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the roads 1 &gt; 2 (4), 3 &gt; 4 (6) and 3 &gt; 5 (5) are tried too, but each is beaten by a cheaper way</text>
+<text x="360" y="295" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">a negative cost is harmless here: no town is processed before all roads into it are done</text>
+</svg>

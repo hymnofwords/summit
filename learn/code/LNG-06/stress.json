@@ -1,0 +1,474 @@
+{
+ "seed": 20261219,
+ "suites": [
+  {
+   "name": "parcel",
+   "targets": [
+    "parcel.teach.cpp",
+    "parcel.contest.cpp"
+   ],
+   "brute": "parcel.brute.cpp",
+   "gen": "parcel.gen.cpp",
+   "edge": "parcel.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "product",
+   "targets": [
+    "product.teach.cpp",
+    "product.contest.cpp"
+   ],
+   "brute": "product.brute.cpp",
+   "gen": "product.gen.cpp",
+   "edge": "product.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "museum",
+   "targets": [
+    "museum.teach.cpp",
+    "museum.contest.cpp"
+   ],
+   "brute": "museum.brute.cpp",
+   "gen": "museum.gen.cpp",
+   "edge": "museum.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "dates",
+   "targets": [
+    "dates.teach.cpp",
+    "dates.contest.cpp"
+   ],
+   "brute": "dates.brute.cpp",
+   "gen": "dates.gen.cpp",
+   "edge": "dates.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "month",
+   "targets": [
+    "month.teach.cpp",
+    "month.contest.cpp"
+   ],
+   "brute": "month.brute.cpp",
+   "gen": "month.gen.cpp",
+   "edge": "month.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "calc",
+   "targets": [
+    "calc.teach.cpp",
+    "calc.contest.cpp"
+   ],
+   "brute": "calc.brute.cpp",
+   "gen": "calc.gen.cpp",
+   "edge": "calc.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "messages",
+   "targets": [
+    "messages.teach.cpp",
+    "messages.contest.cpp"
+   ],
+   "brute": "messages.brute.cpp",
+   "gen": "messages.gen.cpp",
+   "edge": "messages.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "clock",
+   "targets": [
+    "clock.teach.cpp",
+    "clock.contest.cpp"
+   ],
+   "brute": "clock.brute.cpp",
+   "gen": "clock.gen.cpp",
+   "edge": "clock.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "delivery",
+   "targets": [
+    "delivery.teach.cpp",
+    "delivery.contest.cpp"
+   ],
+   "brute": "delivery.brute.cpp",
+   "gen": "delivery.gen.cpp",
+   "edge": "delivery.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rps",
+   "targets": [
+    "rps.teach.cpp",
+    "rps.contest.cpp"
+   ],
+   "brute": "rps.brute.cpp",
+   "gen": "rps.gen.cpp",
+   "edge": "rps.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cinema",
+   "targets": [
+    "cinema.teach.cpp",
+    "cinema.contest.cpp"
+   ],
+   "brute": "cinema.brute.cpp",
+   "gen": "cinema.gen.cpp",
+   "edge": "cinema.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "middle",
+   "targets": [
+    "middle.teach.cpp",
+    "middle.contest.cpp"
+   ],
+   "brute": "middle.brute.cpp",
+   "gen": "middle.gen.cpp",
+   "edge": "middle.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "average",
+   "targets": [
+    "average.teach.cpp",
+    "average.contest.cpp"
+   ],
+   "brute": "average.brute.cpp",
+   "gen": "average.gen.cpp",
+   "edge": "average.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "compileOnly": [
+  "odd.cpp",
+  "scope.cpp",
+  "types.cpp",
+  "choose.cpp",
+  "guard.cpp",
+  "case-jump-fixed.cpp",
+  "dangling-fixed.cpp",
+  "early.cpp",
+  "countdown.cpp"
+ ],
+ "buildOnly": [
+  "parcel-bug.cpp",
+  "parcel-twice.cpp",
+  "product-bug.cpp",
+  "braces-bug.cpp",
+  "empty-body.cpp",
+  "odd-bug.cpp",
+  "true-bug.cpp",
+  "dangling.cpp",
+  "month-bug.cpp",
+  "delivery-bug.cpp",
+  "cinema-bug.cpp",
+  "middle-bug.cpp",
+  "average-bug.cpp"
+ ],
+ "diagnostics": [
+  {
+   "src": "braces-bug.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "braces-bug.diag.md"
+  },
+  {
+   "src": "empty-body.cpp",
+   "flags": [
+    "-Wextra"
+   ],
+   "expect": "ok",
+   "out": "empty-body.diag.md"
+  },
+  {
+   "src": "scope-bug.cpp",
+   "flags": "release",
+   "expect": "fail",
+   "out": "scope-bug.diag.md"
+  },
+  {
+   "src": "true-bug.cpp",
+   "flags": [
+    "-Wall",
+    "-Wextra"
+   ],
+   "expect": "ok",
+   "out": "true-bug.diag.md"
+  },
+  {
+   "src": "dangling.cpp",
+   "flags": [
+    "-Wall"
+   ],
+   "expect": "ok",
+   "out": "dangling.diag.md"
+  },
+  {
+   "src": "month-bug.cpp",
+   "flags": [
+    "-Wextra"
+   ],
+   "expect": "ok",
+   "out": "month-bug.diag.md"
+  },
+  {
+   "src": "switch-string.cpp",
+   "flags": [
+    "-fmax-errors=1"
+   ],
+   "expect": "fail",
+   "out": "switch-string.diag.md"
+  },
+  {
+   "src": "case-var.cpp",
+   "flags": [
+    "-fmax-errors=1"
+   ],
+   "expect": "fail",
+   "out": "case-var.diag.md"
+  },
+  {
+   "src": "case-twice.cpp",
+   "flags": "release",
+   "expect": "fail",
+   "out": "case-twice.diag.md"
+  },
+  {
+   "src": "case-jump.cpp",
+   "flags": "release",
+   "expect": "fail",
+   "out": "case-jump.diag.md"
+  },
+  {
+   "src": "case-range.cpp",
+   "flags": [
+    "-Wpedantic"
+   ],
+   "expect": "ok",
+   "out": "case-range.diag.md"
+  },
+  {
+   "src": "label-end.cpp",
+   "flags": "release",
+   "expect": "fail",
+   "out": "label-end.diag.md"
+  },
+  {
+   "src": "cout-ternary.cpp",
+   "flags": [
+    "-fmax-errors=1"
+   ],
+   "expect": "fail",
+   "out": "cout-ternary.diag.md"
+  },
+  {
+   "src": "max-types.cpp",
+   "flags": [
+    "-fmax-errors=1"
+   ],
+   "expect": "fail",
+   "out": "max-types.diag.md"
+  },
+  {
+   "src": "types.cpp",
+   "flags": [
+    "-Wall",
+    "-Wextra"
+   ],
+   "expect": "ok",
+   "out": "types.diag.md"
+  }
+ ],
+ "runs": [
+  {
+   "src": "parcel-bug.cpp",
+   "out": "parcel-bug.run.md",
+   "input": "parcel.in"
+  },
+  {
+   "src": "parcel-twice.cpp",
+   "out": "parcel-twice.run.md",
+   "input": "parcel.in"
+  },
+  {
+   "src": "product-bug.cpp",
+   "out": "product-bug.run.md",
+   "input": "product.in"
+  },
+  {
+   "src": "product.teach.cpp",
+   "out": "product.run.md",
+   "input": "product.in"
+  },
+  {
+   "src": "braces-bug.cpp",
+   "out": "braces-bug.run.md"
+  },
+  {
+   "src": "empty-body.cpp",
+   "out": "empty-body.run.md"
+  },
+  {
+   "src": "odd-bug.cpp",
+   "out": "odd-bug.run.md"
+  },
+  {
+   "src": "odd.cpp",
+   "out": "odd.run.md"
+  },
+  {
+   "src": "true-bug.cpp",
+   "out": "true-bug.run.md"
+  },
+  {
+   "src": "scope.cpp",
+   "out": "scope.run.md"
+  },
+  {
+   "src": "dangling.cpp",
+   "out": "dangling.run.md"
+  },
+  {
+   "src": "dangling-fixed.cpp",
+   "out": "dangling-fixed.run.md"
+  },
+  {
+   "src": "early.cpp",
+   "out": "early.run.md",
+   "input": "early.in"
+  },
+  {
+   "src": "museum.teach.cpp",
+   "out": "museum.run.md",
+   "input": "museum.in"
+  },
+  {
+   "src": "dates.teach.cpp",
+   "out": "dates.run.md",
+   "input": "dates.in"
+  },
+  {
+   "src": "month.teach.cpp",
+   "out": "month.run.md",
+   "input": "month.in"
+  },
+  {
+   "src": "month-bug.cpp",
+   "out": "month-bug.run.md",
+   "input": "month.in"
+  },
+  {
+   "src": "countdown.cpp",
+   "out": "countdown.run.md",
+   "input": "countdown.in"
+  },
+  {
+   "src": "calc.teach.cpp",
+   "out": "calc.run.md",
+   "input": "calc.in"
+  },
+  {
+   "src": "case-jump-fixed.cpp",
+   "out": "case-jump-fixed.run.md"
+  },
+  {
+   "src": "messages.teach.cpp",
+   "out": "messages.run.md",
+   "input": "messages.in"
+  },
+  {
+   "src": "clock.teach.cpp",
+   "out": "clock.run.md",
+   "input": "clock.in"
+  },
+  {
+   "src": "types.cpp",
+   "out": "types.run.md"
+  },
+  {
+   "src": "choose.cpp",
+   "out": "choose.run.md"
+  },
+  {
+   "src": "guard.cpp",
+   "out": "guard.run.md"
+  },
+  {
+   "src": "delivery-bug.cpp",
+   "out": "delivery-bug.run.md",
+   "input": "delivery-bug.in"
+  },
+  {
+   "src": "delivery.teach.cpp",
+   "out": "delivery.run.md",
+   "input": "delivery-bug.in"
+  },
+  {
+   "src": "middle-bug.cpp",
+   "out": "middle-bug.run.md",
+   "input": "middle.in"
+  },
+  {
+   "src": "middle.teach.cpp",
+   "out": "middle.run.md",
+   "input": "middle.in"
+  },
+  {
+   "src": "average-bug.cpp",
+   "out": "average-bug.run.md",
+   "input": "average.in"
+  },
+  {
+   "src": "average.teach.cpp",
+   "out": "average.run.md",
+   "input": "average.in"
+  },
+  {
+   "src": "parcel.teach.cpp",
+   "out": "parcel.run.md",
+   "input": "parcel.in"
+  }
+ ],
+ "traces": [
+  {
+   "src": "chain.trace.cpp",
+   "out": "chain.trace.md"
+  },
+  {
+   "src": "dates.trace.cpp",
+   "out": "dates.trace.md"
+  },
+  {
+   "src": "month.trace.cpp",
+   "out": "month.trace.md"
+  },
+  {
+   "src": "delivery.trace.cpp",
+   "out": "delivery.trace.md"
+  },
+  {
+   "src": "rps.trace.cpp",
+   "out": "rps.trace.md"
+  },
+  {
+   "src": "cinema.trace.cpp",
+   "out": "cinema.trace.md"
+  },
+  {
+   "src": "edges.trace.cpp",
+   "out": "edges.trace.md"
+  },
+  {
+   "src": "nest-and.cpp",
+   "out": "nest-and.trace.md"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="Three situations while trading">
+<title>Three situations while trading</title>
+<desc>Three boxes: free with nothing, holding a share, and sold today. Free goes to holding by buying and stays free by resting. Holding goes to sold today by selling and stays holding by waiting. Sold today goes to free after one rest day.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">when one number is not enough, give every situation its own number</text>
+<rect x="40" y="122" width="140" height="76" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="158" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free</text>
+<text x="110" y="176" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">nothing owned</text>
+<rect x="290" y="122" width="140" height="76" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="158" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">holding</text>
+<text x="360" y="176" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one share</text>
+<rect x="540" y="122" width="140" height="76" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="158" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sold today</text>
+<text x="610" y="176" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">must rest</text>
+<line x1="180" y1="145" x2="290" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="284,139 290,145 284,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235" y="135" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">buy (-price)</text>
+<line x1="430" y1="145" x2="540" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="534,139 540,145 534,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="485" y="135" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">sell (+price)</text>
+<line x1="610" y1="200" x2="110" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="116,194 110,200 116,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rest one day (sold today -&gt; free)</text>
+<text x="110" y="245" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">free -&gt; free: do nothing</text>
+<text x="360" y="245" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">holding -&gt; holding: wait</text>
+<text x="360" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">each state keeps the largest money possible; the answer is the best of free and sold today at the end</text>
+</svg>

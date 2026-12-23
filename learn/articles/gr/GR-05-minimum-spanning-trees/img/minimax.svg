@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-label="Minimax on the cheapest tree">
+<title>Minimax on the cheapest tree</title>
+<desc>A path of six towns, one to six, along the cheapest tree: the roads cost three, two, five, four and four. The dearest road, three to four with cost five, decides the bottleneck between towns one and six.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the best route between two towns lies on the cheapest tree; its bottleneck is the dearest road on that path</text>
+<rect x="40" y="110" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="60" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="160" y="110" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="280" y="110" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="300" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="400" y="110" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="520" y="110" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="640" y="110" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="660" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<line x1="80" y1="130" x2="160" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="120" y="112" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<line x1="200" y1="130" x2="280" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="240" y="112" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2</text>
+<line x1="320" y1="130" x2="400" y2="130" stroke="var(--dg-accent)" stroke-width="5"/>
+<text x="360" y="112" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5</text>
+<line x1="440" y1="130" x2="520" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="480" y="112" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<line x1="560" y1="130" x2="640" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="600" y="112" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4</text>
+<text x="300" y="180" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">bottleneck(1, 6) = 5</text>
+<rect x="40" y="215" width="300" height="80" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="253" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">group of 1, 2, 3</text>
+<text x="190" y="271" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">built by roads of cost 2 and 3</text>
+<rect x="380" y="215" width="300" height="80" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="253" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">group of 4, 5, 6</text>
+<text x="530" y="271" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">built by roads of cost 4</text>
+<line x1="340" y1="255" x2="380" y2="255" stroke="var(--dg-accent)" stroke-width="4"/>
+<text x="360" y="314" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">road 3-4 (cost 5) joins the two groups</text>
+<text x="360" y="338" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Kruskal tells the same story: towns 1 and 6 first meet when the road of cost 5 joins the two groups</text>
+</svg>

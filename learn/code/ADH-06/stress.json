@@ -1,0 +1,157 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "paint",
+   "targets": [
+    "01.vt.cpp",
+    "01.vc.cpp"
+   ],
+   "brute": "01.brute.cpp",
+   "gen": "01.gen.cpp",
+   "edge": "01.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tiles",
+   "targets": [
+    "02.vt.cpp",
+    "02.vc.cpp"
+   ],
+   "brute": "02.brute.cpp",
+   "gen": "02.gen.cpp",
+   "edge": "02.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "crates",
+   "targets": [
+    "03.teach.cpp",
+    "03.contest.cpp"
+   ],
+   "brute": "03.brute.cpp",
+   "gen": "03.gen.cpp",
+   "edge": "03.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "shifts",
+   "targets": [
+    "04.vt.cpp",
+    "04.vc.cpp"
+   ],
+   "brute": "04.brute.cpp",
+   "gen": "04.gen.cpp",
+   "edge": "04.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tree",
+   "targets": [
+    "05.vt.cpp",
+    "05.vc.cpp"
+   ],
+   "brute": "05.brute.cpp",
+   "gen": "05.gen.cpp",
+   "edge": "05.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "strokes",
+   "targets": [
+    "06.vt.cpp",
+    "06.vc.cpp"
+   ],
+   "brute": "06.brute.cpp",
+   "gen": "06.gen.cpp",
+   "edge": "06.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cards",
+   "targets": [
+    "07.vt.cpp",
+    "07.vc.cpp"
+   ],
+   "brute": "07.brute.cpp",
+   "gen": "07.gen.cpp",
+   "edge": "07.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "beads",
+   "targets": [
+    "08.teach.cpp",
+    "08.contest.cpp"
+   ],
+   "brute": "08.brute.cpp",
+   "gen": "08.gen.cpp",
+   "edge": "08.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "mirror",
+   "targets": [
+    "09.teach.cpp",
+    "09.contest.cpp"
+   ],
+   "brute": "09.brute.cpp",
+   "gen": "09.gen.cpp",
+   "edge": "09.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "compileOnly": [
+  "01.teach.cpp",
+  "01.contest.cpp",
+  "02.teach.cpp",
+  "02.contest.cpp",
+  "04.teach.cpp",
+  "04.contest.cpp",
+  "05.teach.cpp",
+  "05.contest.cpp",
+  "06.teach.cpp",
+  "06.contest.cpp",
+  "07.teach.cpp",
+  "07.contest.cpp"
+ ],
+ "traces": [
+  {
+   "src": "01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "07.trace.cpp",
+   "out": "07.trace.md"
+  },
+  {
+   "src": "08.trace.cpp",
+   "out": "08.trace.md"
+  },
+  {
+   "src": "09.trace.cpp",
+   "out": "09.trace.md"
+  }
+ ],
+ "buildOnly": []
+}

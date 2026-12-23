@@ -1,0 +1,5 @@
+```output
+3
+```
+
+Exit code: 0

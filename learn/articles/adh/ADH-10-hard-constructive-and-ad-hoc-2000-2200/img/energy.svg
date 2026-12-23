@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Gain first, then spend">
+<title>Gain first, then spend</title>
+<desc>Gaining tasks by low need, then costly ones keeping reserve.</desc>
+<rect x="80" y="70" width="115" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="137.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">easy gain</text>
+<rect x="209" y="70" width="115" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="266.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">hard gain</text>
+<line x1="195" y1="91" x2="209" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="203,85 209,91 203,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="338" y="70" width="115" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">loss, high floor</text>
+<line x1="324" y1="91" x2="338" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="332,85 338,91 332,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="467" y="70" width="115" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="524.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">loss, low floor</text>
+<line x1="453" y1="91" x2="467" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="461,85 467,91 461,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

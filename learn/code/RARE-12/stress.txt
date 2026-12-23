@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20272212
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: interpolate.brute.cpp=sha256:e40e1dd503e2346f100ec6558ec3297304cb06c12e0bcadf274028aafa71b8ac interpolate.contest.cpp=sha256:5b04a2d41dc9def679f1c8a3ec0b9d42cd3e1e00adaecfa0f168f0a167ecb887 interpolate.edge.txt=sha256:228a74c427c1882d7191bc10e459fe13b66ca7dd6476eae3ac090e0fb4566ba9 interpolate.gen.cpp=sha256:e20973df0763f2948ca63b51f89ad0409542985fecc50c12c3147a21275f5566 interpolate.teach.cpp=sha256:b11bfd7370eb20deb3a7c0073b1e8d037673b52b680f0c7bac5c6b52d75475f9 interpolate.trace.cpp=sha256:46835fb879fa6059bd08ae9bda81255ef73fe973bde58752438e8f90d4f9cff6 multipoint.brute.cpp=sha256:5ede00096937bbafc092f2fcc9f9fcefc14952226981d0775ebd33603c6c6798 multipoint.contest.cpp=sha256:4922b26cc6a68eb8389effecf2f9ac0b3e297b8a244aa84c51267b15244ffd4c multipoint.edge.txt=sha256:bbba09dd4db92ac1d23617378b02aae1444c3cdd87473c3ec9987c146fc84249 multipoint.gen.cpp=sha256:d88cbf75092d58f4ac56e7444c1afed1e1b819a7ab89efa9c6e37372650f7913 multipoint.teach.cpp=sha256:c8c9feae2e95d4687fbbadd57ad0bde4dda09c4e33c07b8f95142ae5537dd50c multipoint.trace.cpp=sha256:e2696e7933a5f41855ad17357c926e8c9971f22c9c0b6c2b5120fe0675800339 remainder.brute.cpp=sha256:3e7b21322a9c96aed512f57722117090707ea62007674e397f580043617b219b remainder.contest.cpp=sha256:1b4cc98d4476fd092b33008df5e97d9d7985b76f56fc202124298fcbb83b00b1 remainder.edge.txt=sha256:c8d64bcd2ec974437e1db86cfd729f87fe8925f891e4c9e202264382fff9607f remainder.gen.cpp=sha256:ca1a044c604dd90c05f5a97161eb35748e416168574b373c341ffb319f854a22 remainder.teach.cpp=sha256:baa5e9c83aad32e15ee8df71ee5c3dbd5a7378578907ff347245798292cab657 remainder.trace.cpp=sha256:33dd766a7bb46fb82e4d1424a1d1def5617dd53c0533839052d9b133de068b1b
+testedAt: 2026-12-22T18:30:59Z
+# suite multipoint: 1000 random + 5 edge, targets multipoint.teach.cpp, multipoint.contest.cpp vs multipoint.brute.cpp
+# suite remainder: 1000 random + 5 edge, targets remainder.teach.cpp, remainder.contest.cpp vs remainder.brute.cpp
+# suite interpolate: 1000 random + 5 edge, targets interpolate.teach.cpp, interpolate.contest.cpp vs interpolate.brute.cpp
+# trace multipoint.trace.md regenerated from multipoint.trace.cpp
+# trace remainder.trace.md regenerated from remainder.trace.cpp
+# trace interpolate.trace.md regenerated from interpolate.trace.cpp

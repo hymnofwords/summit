@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A ring of prime keys tried on a number">
+<title>A ring of prime keys tried on a number</title>
+<desc>A ring of keys labelled with primes two, three, five, up to seventy-one and beyond. The number six hundred billion and more is tried with each key in turn. Keys seventy-one, eight hundred thirty-nine and one thousand four hundred seventy-one open the lock and divide the number. The search stops when a key squared is bigger than what is left, which is six thousand eight hundred fifty-seven.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">try the keys in order; stop when key x key is bigger than what is left</text>
+<rect x="24" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="51" y="97.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="86" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="113" y="97.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="148" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="175" y="97.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="210" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="237" y="97.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<rect x="272" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="299" y="96.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">...</text>
+<rect x="334" y="70" width="54" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="361" y="97.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">71</text>
+<rect x="396" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="423" y="96.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">...</text>
+<rect x="458" y="70" width="54" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="485" y="97.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">839</text>
+<rect x="520" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="547" y="96.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">...</text>
+<rect x="582" y="70" width="54" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="609" y="97.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1471</text>
+<rect x="644" y="70" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="671" y="96.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">...</text>
+<text x="360" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a key that opens the lock divides the number out completely, then the ring goes on</text>
+<text x="360" y="182" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">what is left:  600851475143  -&gt;  8462696833  -&gt;  10086647  -&gt;  6857</text>
+<text x="360" y="214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-edge)">next key 1481 would need 1481 x 1481 &lt;= 6857 to be worth trying: it is not</text>
+<text x="360" y="252" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">6857 is what no key could open: it is itself prime</text>
+<text x="360" y="280" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">keys needed: the primes up to the square root, never more</text>
+</svg>

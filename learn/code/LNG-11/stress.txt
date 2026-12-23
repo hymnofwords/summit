@@ -1,0 +1,38 @@
+result: PASS
+tests: 4000
+edgeCases: 18
+seed: 20261219
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: append-fast.cpp=sha256:c76cc513e866c5a4f1f829b35b4af7d021066a3d018d41d5225e673c5e941cff caesar.brute.cpp=sha256:a8f47f593aef801a3038e8c087c0283b8a7443fe85a891b04a601a2209d44894 caesar.contest.cpp=sha256:5eed328d1316a67667d7671562445db507c8015fcd11504c33916856a09c8b85 caesar.edge.txt=sha256:67d246da6b06ac1b4b1f57433ce438d43601f238f8a260d087ff978e56ccaad0 caesar.gen.cpp=sha256:fa5fcb8495c2da77cd23ee33b53aaf1417490dc696356c51d09eeddbbdc5ce23 caesar.in=sha256:dd298d41edae5dbeaf9c88d3ee1880fb465a996a3cd019a29b2ffb8e9c90d03e caesar.teach.cpp=sha256:4d0c175880d738a22fc2025bc9d500c078eb8b02c77c01d2e8c2645f663197d1 classify.brute.cpp=sha256:c9e800927fcd65dcbae1a8c1b8ebaf6d1fe6560160c96fede2e2a008014bd92b classify.contest.cpp=sha256:bd0be50b34c36fba53e38ca816feb49b78f23560a658d99c45805629b55e1607 classify.edge.txt=sha256:ad0ed9c8b5dd5e9d89b3bb89280893f555783f8d7e41077310cb43d9f44b18b7 classify.gen.cpp=sha256:0108bfab14168b7ea3148dcb6fc161f62cec0af4dc7f009befd4fce14ce95966 classify.in=sha256:61b0627a05e8dfd4da3058da4392486cdf88d8694e150ee6ab11d2fb6bf12a08 classify.teach.cpp=sha256:a548633678eecec7ee1e365c48d92646fe6ad9c32450579faccc759bdc9453b7 convert-demo.cpp=sha256:0d39d3f1668bfcd95bd6fe2b352c0713c0a9259c6ad7fb97b4693ce365be306d dangling-view.cpp=sha256:724bab393bf0600d450d83aec30a3d121f2794bb303b051231874b2c6f531cc6 findall.brute.cpp=sha256:8e36e26df524e32153700f5b1cec100a36ef50cdea33ee8c034f0819d30a4b92 findall.contest.cpp=sha256:b127692b699f8d518d2e6828414b558f9c4aadb705bdcd8886f63ad8e55d1c88 findall.edge.txt=sha256:bf0fac5d5b3a7a385402fb12b1e6c9b2c1b8c568a0b213ec91e5731ccf5b5ab5 findall.gen.cpp=sha256:24afcea172c9f43dac6346e80681533cfe94eb3bb5bc1a6b878338ae0c6d9bd0 findall.in=sha256:6a467604495e9838a972517e69ca7e3cef345918f9eb6f2a3d6f959d0c0d793e findall.teach.cpp=sha256:63b1988c4f4330d21d9997f1a9f0b56188e39929f5a0abafcd5a72fd087bbf88 getline-bug.cpp=sha256:9179f2957ccc54e3e71f8fa2aab6e8f7c213d7c9a4853fd54518540d9a0ae76d getline-fixed.cpp=sha256:6c8472a009c2086f198eac100f0ce99f894e5cf3ff62574872d7d74c1cb68d0a getline.in=sha256:05ac2304b464ec52b1f0ba3f59a3cf218a0db3beefca64796417d6cebf83972d num-cmp-bug.cpp=sha256:6b2375378676921b6e546ac82609352913312a50c003accbcf9f19a4b8e1f247 num-cmp-fixed.cpp=sha256:b69383a1d69f6b71c5c222667abbe5d6c5d8e8d43424d69a4383ca4ad69f180b palin.brute.cpp=sha256:db99177411add066f3b12a709bce13d426a7421a21cd3e296b50cd332d974287 palin.contest.cpp=sha256:ba6d2f01dab122560ca337ed2fe5a277d164a860b9e4cc12c5d8946308b2a237 palin.edge.txt=sha256:364a0da9397f71e2d2d0ad8c9ecd8753428bc3155edaa9d11640590cb33d287d palin.gen.cpp=sha256:bccf4ed622ddc36fcfd0b97a30523862cf1938e0b9bcb34ad0f56c8cbc56df72 palin.in=sha256:e4ebf65ab7248e8ef3b4c67cdaf2984007d80da02fa79befba34c6444372d200 palin.teach.cpp=sha256:cf855bd25a975f0f156479db2703d29ed7278e5ba66823fd94b4d723515d09b9 palin.trace.cpp=sha256:291a64db4bba9c9a770119efb4fd5a4e67dfa4060b87139be9680db1b788a5e4 snippets.cpp=sha256:da460a2dc5efe0c54ad866ab3f73aa3f8347744d5ec89928adf5131a9d50430e substr-bug.cpp=sha256:2fdae3e189d17866ead32174db4545120b79a4977baa4e858c46605de7c7b2cb substr-fixed.cpp=sha256:873e99c94303106c6ba7a126534b0e5998f72cfe19452f7079ab61173babac71 view-demo.cpp=sha256:7b666e28d781edadb5029301867c38cb94d2c4186bbc4dcf7510be39e96ff321
+testedAt: 2026-12-20T23:46:50Z
+# suite caesar: 1000 random + 4 edge, targets caesar.teach.cpp, caesar.contest.cpp vs caesar.brute.cpp
+# suite classify: 1000 random + 4 edge, targets classify.teach.cpp, classify.contest.cpp vs classify.brute.cpp
+# suite findall: 1000 random + 5 edge, targets findall.teach.cpp, findall.contest.cpp vs findall.brute.cpp
+# suite palin: 1000 random + 5 edge, targets palin.teach.cpp, palin.contest.cpp vs palin.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# compile+run substr-fixed.cpp: release and checking builds clean
+# compile+run num-cmp-fixed.cpp: release and checking builds clean
+# compile+run append-fast.cpp: release and checking builds clean
+# compile+run convert-demo.cpp: release and checking builds clean
+# compile+run view-demo.cpp: release and checking builds clean
+# build-only getline-bug.cpp: compiles (buggy on purpose, not run)
+# build-only getline-fixed.cpp: compiles (buggy on purpose, not run)
+# build-only substr-bug.cpp: compiles (buggy on purpose, not run)
+# build-only num-cmp-bug.cpp: compiles (buggy on purpose, not run)
+# build-only dangling-view.cpp: compiles (buggy on purpose, not run)
+# trace palin.trace.md regenerated from palin.trace.cpp
+# run getline-bug.run.md regenerated from getline-bug.cpp (exit 0)
+# run getline-fixed.run.md regenerated from getline-fixed.cpp (exit 0)
+# run caesar.run.md regenerated from caesar.teach.cpp (exit 0)
+# run classify.run.md regenerated from classify.teach.cpp (exit 0)
+# run append-fast.run.md regenerated from append-fast.cpp (exit 0)
+# run substr-bug.run.md regenerated from substr-bug.cpp (exit 0)
+# run substr-fixed.run.md regenerated from substr-fixed.cpp (exit 0)
+# run findall.run.md regenerated from findall.teach.cpp (exit 0)
+# run num-cmp-bug.run.md regenerated from num-cmp-bug.cpp (exit 0)
+# run num-cmp-fixed.run.md regenerated from num-cmp-fixed.cpp (exit 0)
+# run palin.run.md regenerated from palin.teach.cpp (exit 0)
+# run convert-demo.run.md regenerated from convert-demo.cpp (exit 0)
+# run view-demo.run.md regenerated from view-demo.cpp (exit 0)

@@ -1,0 +1,132 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "rect",
+      "targets": ["rect.teach.cpp", "rect.contest.cpp"],
+      "brute": "rect.brute.cpp",
+      "gen": "rect.gen.cpp",
+      "edge": "rect.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "transfer",
+      "targets": ["transfer.teach.cpp", "transfer.contest.cpp"],
+      "brute": "transfer.brute.cpp",
+      "gen": "transfer.gen.cpp",
+      "edge": "transfer.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "areaov",
+      "targets": ["areaov.teach.cpp", "areaov.contest.cpp"],
+      "brute": "areaov.brute.cpp",
+      "gen": "areaov.gen.cpp",
+      "edge": "areaov.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "format",
+      "targets": ["format.teach.cpp", "format.contest.cpp"],
+      "brute": "format.brute.cpp",
+      "gen": "format.gen.cpp",
+      "edge": "format.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "primes",
+      "targets": ["primes.teach.cpp", "primes.contest.cpp"],
+      "brute": "primes.brute.cpp",
+      "gen": "primes.gen.cpp",
+      "edge": "primes.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "numhelp",
+      "targets": ["numhelp.teach.cpp", "numhelp.contest.cpp"],
+      "brute": "numhelp.brute.cpp",
+      "gen": "numhelp.gen.cpp",
+      "edge": "numhelp.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "helper-assert.cpp",
+    "snippets.cpp"
+  ],
+  "buildOnly": [
+    "proto.cpp",
+    "global-fixed.cpp",
+    "swap-bug.cpp",
+    "global-bug.cpp",
+    "prime-bug.cpp"
+  ],
+  "diagnostics": [
+    {
+      "src": "missing-ret.cpp",
+      "flags": ["-Wall", "-Wextra", "-Werror=return-type"],
+      "expect": "fail",
+      "out": "missing-ret.diag.md"
+    },
+    {
+      "src": "rvalue-ref-bug.cpp",
+      "flags": ["-Wall"],
+      "expect": "fail",
+      "out": "rvalue-ref-bug.diag.md"
+    },
+    {
+      "src": "dangling-ref.cpp",
+      "flags": ["-Wall", "-Werror=return-local-addr"],
+      "expect": "fail",
+      "out": "dangling-ref.diag.md"
+    },
+    {
+      "src": "loop-scope-bug.cpp",
+      "flags": ["-Wall"],
+      "expect": "fail",
+      "out": "loop-scope-bug.diag.md"
+    },
+    {
+      "src": "ambig-bug.cpp",
+      "flags": ["-Wall"],
+      "expect": "fail",
+      "out": "ambig-bug.diag.md"
+    },
+    {
+      "src": "rettype-bug.cpp",
+      "flags": ["-Wall"],
+      "expect": "fail",
+      "out": "rettype-bug.diag.md"
+    },
+    {
+      "src": "default-gap-bug.cpp",
+      "flags": ["-Wall"],
+      "expect": "fail",
+      "out": "default-gap-bug.diag.md"
+    },
+    {
+      "src": "default-ambig-bug.cpp",
+      "flags": ["-Wall"],
+      "expect": "fail",
+      "out": "default-ambig-bug.diag.md"
+    }
+  ],
+  "runs": [
+    { "src": "rect.teach.cpp", "out": "rect.run.md", "input": "rect.in" },
+    { "src": "proto.cpp", "out": "proto.run.md", "input": "proto.in" },
+    { "src": "swap-bug.cpp", "out": "swap-bug.run.md" },
+    { "src": "transfer.teach.cpp", "out": "transfer.run.md", "input": "transfer.in" },
+    { "src": "global-bug.cpp", "out": "global-bug.run.md", "input": "scope.in" },
+    { "src": "global-fixed.cpp", "out": "global-fixed.run.md", "input": "scope.in" },
+    { "src": "areaov.teach.cpp", "out": "areaov.run.md", "input": "areaov.in" },
+    { "src": "format.teach.cpp", "out": "format.run.md", "input": "format.in" },
+    { "src": "prime-bug.cpp", "out": "prime-bug.run.md" },
+    { "src": "primes.teach.cpp", "out": "primes.run.md", "input": "primes.in" },
+    { "src": "numhelp.teach.cpp", "out": "numhelp.run.md", "input": "numhelp.in" },
+    { "src": "helper-assert.cpp", "out": "helper-assert.run.md" }
+  ],
+  "traces": [
+    { "src": "transfer.trace.cpp", "out": "transfer.trace.md" },
+    { "src": "gcd.trace.cpp", "out": "gcd.trace.md" }
+  ]
+}

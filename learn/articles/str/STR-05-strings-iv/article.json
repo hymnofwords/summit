@@ -1,0 +1,166 @@
+{
+  "id": "STR-05",
+  "title": "Strings IV",
+  "aliases": [
+    "suffix automaton",
+    "SAM",
+    "distinct substrings online",
+    "longest common substring",
+    "occurrence counts of substrings",
+    "suffix link tree",
+    "palindromic tree",
+    "eertree",
+    "count distinct palindromes",
+    "count palindromic substrings",
+    "palindrome suffix links",
+    "online palindromes",
+    "Lyndon factorisation",
+    "Duval algorithm",
+    "minimal cyclic shift",
+    "smallest rotation",
+    "necklace canonical form",
+    "lexicographically minimal",
+    "suffix tree",
+    "compressed trie of suffixes",
+    "Ukkonen",
+    "branching substrings",
+    "suffix tree from LCP array",
+    "end marker",
+    "finite automaton",
+    "regular language",
+    "wildcard matching",
+    "NFA simulation",
+    "bitmask states",
+    "KMP automaton DP",
+    "count strings avoiding a pattern"
+  ],
+  "summaryLine": "suffix automaton (building it, distinct substrings, occurrences, longest common substring), palindromic tree (eertree), Lyndon factorisation (Duval) and minimal rotation, suffix tree (overview), regular languag…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DP-08"
+  ],
+  "cfTags": [
+    "strings",
+    "string suffix structures"
+  ],
+  "ladderBlocks": [
+    129
+  ],
+  "modules": [
+    "F14"
+  ],
+  "sectionOrder": [
+    "STR-05.01",
+    "STR-05.02",
+    "STR-05.03",
+    "STR-05.04",
+    "STR-05.05"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "14.5 String automata, including suffix automata (265–270)",
+      "pages": [
+        265,
+        270
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "6.5.2–6.5.3 Suffix tree (76–78)",
+      "pages": [
+        76,
+        78
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "Necklaces and Lyndon words (382–388)",
+      "pages": [
+        382,
+        388
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "460–463",
+      "pages": [
+        460,
+        463
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:235/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:17/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:835/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:932/G",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:526/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:149/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:631/D",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:319/D",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Suffix automaton",
+      "url": "https://cp-algorithms.com/string/suffix-automaton.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Lyndon factorization",
+      "url": "https://cp-algorithms.com/string/lyndon_factorization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Suffix tree (Ukkonen)",
+      "url": "https://cp-algorithms.com/string/suffix-tree-ukkonen.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Palindrome tree",
+      "url": "https://en.wikipedia.org/wiki/Palindrome_tree",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "STR-04",
+    "STR-03",
+    "STR-02"
+  ]
+}

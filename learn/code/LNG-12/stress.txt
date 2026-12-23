@@ -1,0 +1,23 @@
+result: PASS
+tests: 4000
+edgeCases: 19
+seed: 20261219
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: blinker.in=sha256:dfe05a7beaa9043823c5a8b61670018f8f017e0caca13d260de423f073666260 conway-bug.cpp=sha256:051d39f1a6c06e28479ef0fc8f6183f801b8add9466d75f0938fa0a8201a5331 conway.brute.cpp=sha256:5dd155c69690be0d296d534e094d5169d25724548774a2a2ee0870d7df201338 conway.contest.cpp=sha256:475fcb4ac5d21d1d53239b0a2086fca5de70acb70b83dd04265ff06273f711db conway.edge.txt=sha256:0cd020e4d2105806318efc1f84708ce5cc538affec384d626a96ba979fa17f42 conway.gen.cpp=sha256:7be06622c0083e340eeb592cfad6c381bde75d6bfd6f8d4cbdbf2d41274a9f04 conway.teach.cpp=sha256:b8dfa11844d0d02aff0ed3e71fe75176d517baef8f559f1836b7ae20e4ef9d96 mines.brute.cpp=sha256:7293180e620c3074a0aed5e2f3e92d41ce50e3254c7a9a916ec93627991ecc11 mines.contest.cpp=sha256:9e32330e6c322f0f3d9b752bb4264392b74c87e1f658c7bf4402144a26130e0e mines.edge.txt=sha256:9a72d3f33fc1ea9d2791a08a40e7f5429a18ec115a17a2a78448e85269f1cc34 mines.gen.cpp=sha256:e65bf321bddce1198791cf221823fcf79eae2fa1b07db11e76c0f5b396c2eda4 mines.in=sha256:309ca4e63e422ec816a7bd7f33278ee317c39b6689dc64eb0d50c8d08c16b32d mines.teach.cpp=sha256:eb2aceb254b5d2ca2b8a9c9a52caae9eeea497b28bf6dc7c12dd8b6de9075d9f robot.brute.cpp=sha256:e93c405199d5bd1693e53e3ae1e6e87aa7640ad8d800b93140d33a77ef2cb7e2 robot.contest.cpp=sha256:ed77aa4383eb0e55255da6e1b713737a6787734cdc81a7f64f8718de5ff48889 robot.edge.txt=sha256:738c8a34759ebcc2f46b7c0d554b0dfe3a943b419b154c162b1234c980d4c159 robot.gen.cpp=sha256:2d4ce1ac41613d60e148c25b193a28d82459aeaba4e8933b6500699d6f81c3e5 robot.in=sha256:3ee33386cd1f028d2f19a46c3f9a70417466bf03dfc175bf5a29d6a5ae9d5629 robot.teach.cpp=sha256:abb03eaa67ce6c5b62ea628f92d9973dd4ddc4393e53687c00cf4ab7356b0fea robot.trace.cpp=sha256:29a50329dc70b804f97d1ed81c0f5d56e43905de2d06e37fb219c29739d344b3 rotate.brute.cpp=sha256:e9df4940689914433989b10534c358c4899567242b0b7bebadaf7d9988d7775d rotate.contest.cpp=sha256:3526e61f4a9bdf1a19a1cba22ac856ff8dea52fd304232ede46b6be73dda82e8 rotate.edge.txt=sha256:165e14672f2003cb552c9f31d59c913a5170140f7521be40205f22f50618fe4a rotate.gen.cpp=sha256:360f6e1801314dfdd6c1b630638177f67811ddd3cc28e9e0be8b352cc75f31d4 rotate.in=sha256:b043bc52c9483dfb3bd43881a852f336c17423a74fbf3f23cfedb76a73af8323 rotate.teach.cpp=sha256:b9b509ffebefe2897f9884dd0810e094a83b442af384617469f2dad249746b8a snippets.cpp=sha256:96dffeb670cfe5867f55592ff4bc489aa25afd28722f3cd7d742f5f4176bb823 turn-demo.cpp=sha256:de45d5aabd1c7726263a791d4dc7c26f557e5b495544f5f8b5abefcd1e8abb44
+testedAt: 2026-12-21T05:17:47Z
+# suite mines: 1000 random + 6 edge, targets mines.teach.cpp, mines.contest.cpp vs mines.brute.cpp
+# suite rotate: 1000 random + 5 edge, targets rotate.teach.cpp, rotate.contest.cpp vs rotate.brute.cpp
+# suite robot: 1000 random + 4 edge, targets robot.teach.cpp, robot.contest.cpp vs robot.brute.cpp
+# suite conway: 1000 random + 4 edge, targets conway.teach.cpp, conway.contest.cpp vs conway.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# compile+run turn-demo.cpp: release and checking builds clean
+# build-only conway-bug.cpp: compiles (buggy on purpose, not run)
+# trace robot.trace.md regenerated from robot.trace.cpp
+# run mines.run.md regenerated from mines.teach.cpp (exit 0)
+# run rotate.run.md regenerated from rotate.teach.cpp (exit 0)
+# run robot.run.md regenerated from robot.teach.cpp (exit 0)
+# run turn-demo.run.md regenerated from turn-demo.cpp (exit 0)
+# run conway-bug.run.md regenerated from conway-bug.cpp (exit 0)
+# run conway-ok.run.md regenerated from conway.teach.cpp (exit 0)

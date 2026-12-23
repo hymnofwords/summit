@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Split by bits">
+<title>Split by bits</title>
+<desc>At each level values with a 0 bit go left and those with a 1 bit go right, keeping their order.</desc>
+<rect x="200" y="30" width="50" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="53.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="260" y="30" width="50" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="285" y="53.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="320" y="30" width="50" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="53.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="380" y="30" width="50" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="405" y="53.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="120" y="150" width="50" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="145" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="180" y="150" width="50" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="205" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="400" y="150" width="50" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="425" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="460" y="150" width="50" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="485" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<line x1="260" y1="70" x2="170" y2="145" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="176,139 170,145 176,151" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="380" y1="70" x2="450" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="444,139 450,145 456,139" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="175" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bit 0 side</text>
+<text x="455" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bit 1 side</text>
+</svg>

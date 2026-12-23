@@ -1,0 +1,143 @@
+{
+ "seed": 20280110,
+ "suites": [
+  {
+   "name": "residual",
+   "targets": [
+    "residual.teach.cpp",
+    "residual.contest.cpp"
+   ],
+   "brute": "residual.brute.cpp",
+   "gen": "residual.gen.cpp",
+   "edge": "residual.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "edmondskarp",
+   "targets": [
+    "edmondskarp.teach.cpp",
+    "edmondskarp.contest.cpp"
+   ],
+   "brute": "edmondskarp.brute.cpp",
+   "gen": "edmondskarp.gen.cpp",
+   "edge": "edmondskarp.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dinic",
+   "targets": [
+    "dinic.teach.cpp",
+    "dinic.contest.cpp"
+   ],
+   "brute": "dinic.brute.cpp",
+   "gen": "dinic.gen.cpp",
+   "edge": "dinic.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "matching",
+   "targets": [
+    "matching.teach.cpp",
+    "matching.contest.cpp"
+   ],
+   "brute": "matching.brute.cpp",
+   "gen": "matching.gen.cpp",
+   "edge": "matching.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "disjoint",
+   "targets": [
+    "disjoint.teach.cpp",
+    "disjoint.contest.cpp"
+   ],
+   "brute": "disjoint.brute.cpp",
+   "gen": "disjoint.gen.cpp",
+   "edge": "disjoint.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pathcover",
+   "targets": [
+    "pathcover.teach.cpp",
+    "pathcover.contest.cpp"
+   ],
+   "brute": "pathcover.brute.cpp",
+   "gen": "pathcover.gen.cpp",
+   "edge": "pathcover.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "konig",
+   "targets": [
+    "konig.teach.cpp",
+    "konig.contest.cpp"
+   ],
+   "brute": "konig.brute.cpp",
+   "gen": "konig.gen.cpp",
+   "edge": "konig.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "project",
+   "targets": [
+    "project.teach.cpp",
+    "project.contest.cpp"
+   ],
+   "brute": "project.brute.cpp",
+   "gen": "project.gen.cpp",
+   "edge": "project.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "residual.trace.cpp",
+   "out": "residual.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "edmondskarp.trace.cpp",
+   "out": "edmondskarp.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dinic.trace.cpp",
+   "out": "dinic.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "matching.trace.cpp",
+   "out": "matching.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "disjoint.trace.cpp",
+   "out": "disjoint.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pathcover.trace.cpp",
+   "out": "pathcover.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "konig.trace.cpp",
+   "out": "konig.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "project.trace.cpp",
+   "out": "project.trace.md",
+   "build": "release"
+  }
+ ]
+}

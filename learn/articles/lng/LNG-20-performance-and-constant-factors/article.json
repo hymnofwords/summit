@@ -1,0 +1,203 @@
+{
+  "id": "LNG-20",
+  "title": "Performance and constant factors",
+  "aliases": [
+    "cache",
+    "memory layout",
+    "loop order",
+    "why is my matrix loop slow",
+    "row-major",
+    "locality",
+    "branch prediction",
+    "branchless",
+    "why is sorted data faster",
+    "unpredictable if",
+    "conditional move",
+    "what the compiler does",
+    "assembly output",
+    "builtin popcount",
+    "division by a constant",
+    "optimisation level",
+    "undefined behaviour and optimiser",
+    "#pragma GCC target",
+    "pragma optimize",
+    "avx2",
+    "unroll loops",
+    "function target attribute",
+    "fast input",
+    "fread",
+    "time limit because of input",
+    "sync_with_stdio",
+    "custom reader",
+    "getchar is slow",
+    "vectorisation",
+    "auto-vectorise",
+    "SIMD",
+    "loop cannot be vectorised",
+    "independent iterations",
+    "bitset",
+    "subset sum speed up",
+    "word parallelism",
+    "64 at once",
+    "bitset shift or",
+    "reachable sums",
+    "measure running time",
+    "chrono steady_clock",
+    "benchmark",
+    "clock",
+    "time limit estimate",
+    "how fast is my program"
+  ],
+  "summaryLine": "cache-friendly memory layout, avoiding branches, what the compiler produces, `#pragma` targets, fast readers, vectorisation, bitsets, measuring time",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "LNG-20.01",
+    "LNG-20.02",
+    "LNG-20.03",
+    "LNG-20.04",
+    "LNG-20.05",
+    "LNG-20.06",
+    "LNG-20.07",
+    "LNG-20.08"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "3.3 Code optimization (52–56)",
+      "pages": [
+        52,
+        56
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "PEARLS",
+      "section": "col.6–9 (74–111)",
+      "pages": [
+        74,
+        111
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "\"The Importance of Constant Factors\" (110)",
+      "pages": [
+        110,
+        110
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MC",
+      "section": "ch.16 (276–295)",
+      "pages": [
+        276,
+        295
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PEARLS",
+      "section": "74–125",
+      "pages": [
+        74,
+        125
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "37–39, 94",
+      "pages": [
+        37,
+        39
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        94,
+        94
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "EMC",
+      "section": "items 29, 41–42",
+      "pages": [
+        41,
+        42
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:600/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:954/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:919/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:543/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:550/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:755/F",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide - Fast input and output",
+      "url": "https://usaco.guide/general/fast-io",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Bit manipulation",
+      "url": "https://cp-algorithms.com/algebra/bit-manipulation.html",
+      "kind": "guide"
+    },
+    {
+      "title": "GCC manual - x86 function attributes",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/x86-Function-Attributes.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "LNG-19",
+    "LNG-03",
+    "CPX-02"
+  ]
+}

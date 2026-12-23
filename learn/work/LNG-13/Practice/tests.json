@@ -1,0 +1,106 @@
+[
+  {
+    "id": "01",
+    "title": "Jars on a shelf",
+    "tests": [
+      {
+        "input": "4 3\n10 20 30 40\nS 0 3\nR 0 1 2\nA 1 5",
+        "expected": "30 45 20 10"
+      },
+      {
+        "input": "3 1\n1 2 3\nR 2 0 1",
+        "expected": "3 1 2"
+      },
+      {
+        "input": "3 3\n1000000000 1000000000 5\nA 0 1000000000\nA 0 1000000000\nS 0 2",
+        "expected": "5 1000000000 3000000000"
+      },
+      {
+        "input": "5 3\n1 2 3 4 5\nR 0 1 2\nR 0 1 2\nR 0 1 2",
+        "expected": "1 2 3 4 5"
+      },
+      {
+        "input": "3 2\n-1 0 7\nS 1 1\nA 1 -4",
+        "expected": "-1 -4 7"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Will the table fit?",
+    "tests": [
+      {
+        "input": "3\nint 1000 1000 256\nint 10000 10000 256\nshort 10000 10000 256",
+        "expected": "4 YES\n382 NO\n191 YES"
+      },
+      {
+        "input": "2\nint 67108864 1 256\nint 67108865 1 256",
+        "expected": "256 YES\n257 NO"
+      },
+      {
+        "input": "1\nlonglong 1000000000 1000000000 1024",
+        "expected": "7629394531250 NO"
+      },
+      {
+        "input": "2\nchar 1 1 1\nchar 1024 1024 1",
+        "expected": "1 YES\n1 YES"
+      },
+      {
+        "input": "2\nlonglong 5000 5000 190\nlonglong 5000 5000 191",
+        "expected": "191 NO\n191 YES"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Badges at the door",
+    "tests": [
+      {
+        "input": "2\n5\n7 3 7 1 3\n2\n7 3",
+        "expected": "3 1\n2 2"
+      },
+      {
+        "input": "1\n1\n1000000",
+        "expected": "1 1"
+      },
+      {
+        "input": "3\n3\n0 0 0\n1\n0\n2\n0 1",
+        "expected": "1 0\n1 1\n2 2"
+      },
+      {
+        "input": "2\n4\n5 5 6 6\n4\n6 5 8 9",
+        "expected": "2 0\n4 4"
+      },
+      {
+        "input": "2\n3\n1000000 999999 1000000\n2\n999999 1000000",
+        "expected": "2 1\n2 2"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Coupling carriages",
+    "tests": [
+      {
+        "input": "5\nI 4 0\nI 7 4\nI 2 4\nD 4\nI 9 7",
+        "expected": "2 7 9"
+      },
+      {
+        "input": "2\nI 5 0\nD 5",
+        "expected": "EMPTY"
+      },
+      {
+        "input": "4\nI 1 0\nI 2 0\nI 3 2\nD 1",
+        "expected": "2 3"
+      },
+      {
+        "input": "6\nI 1 0\nI 2 1\nI 3 2\nD 2\nD 3\nI 2 1",
+        "expected": "1 2"
+      },
+      {
+        "input": "3\nI 200000 0\nI 100 200000\nI 50 0",
+        "expected": "50 200000 100"
+      }
+    ]
+  }
+]

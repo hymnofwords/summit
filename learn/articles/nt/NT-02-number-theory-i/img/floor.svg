@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Divisors of 12 as a tiled floor">
+<title>Divisors of 12 as a tiled floor</title>
+<desc>A grid with rows labelled one, two and four and columns labelled one and three. The six tiles are one, three, two, six, four and twelve, the six divisors of twelve. The total of all tiles is twenty-eight, equal to seven times four: the row labels added up, times the column labels added up.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">12 = 2^2 x 3: one row for each power of 2, one column for each power of 3</text>
+<text x="250" y="66" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^0 = 1</text>
+<text x="350" y="66" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^1 = 3</text>
+<text x="150" y="112" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">2^0 = 1</text>
+<rect x="200" y="80" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="300" y="80" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="112.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="150" y="170" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">2^1 = 2</text>
+<rect x="200" y="138" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="170.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="300" y="138" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="170.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="150" y="228" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">2^2 = 4</text>
+<rect x="200" y="196" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="228.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="300" y="196" width="90" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="228.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<text x="530" y="110" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">tiles: 6 = 3 x 2</text>
+<text x="530" y="134" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">one row-pick and one column-pick</text>
+<text x="530" y="190" font-size="17" font-weight="600" text-anchor="start" fill="var(--dg-ok)">total = 28</text>
+<text x="530" y="214" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">= (1 + 2 + 4) x (1 + 3)</text>
+<text x="530" y="238" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">= 7 x 4</text>
+<text x="360" y="282" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">count = rows x columns = 3 x 2; sum = (sum of row labels) x (sum of column labels)</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" role="img" aria-label="A range is one prefix minus another">
+<title>A range is one prefix minus another</title>
+<desc>The bar from 0 to b is counted, then the bar from 0 to a minus 1 is removed, leaving a to b.</desc>
+<rect x="60" y="30" width="440" height="20" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="560" y="45" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">f(b)</text>
+<rect x="60" y="70" width="160" height="20" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="560" y="85" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">f(a − 1)</text>
+<rect x="224" y="110" width="276" height="20" rx="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="560" y="125" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">answer</text>
+<text x="60" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="60" y1="26" x2="60" y2="134" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="220" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a − 1</text>
+<line x1="220" y1="26" x2="220" y2="134" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="248" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a</text>
+<line x1="248" y1="26" x2="248" y2="134" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="500" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">b</text>
+<line x1="500" y1="26" x2="500" y2="134" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
+</svg>

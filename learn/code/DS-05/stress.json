@@ -1,0 +1,177 @@
+{
+  "seed": 20270114,
+  "suites": [
+    {
+      "name": "block",
+      "targets": [
+        "block.teach.cpp",
+        "block.contest.cpp"
+      ],
+      "brute": "block.brute.cpp",
+      "gen": "block.gen.cpp",
+      "edge": "block.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "longzero",
+      "targets": [
+        "longzero.teach.cpp",
+        "longzero.contest.cpp"
+      ],
+      "brute": "longzero.brute.cpp",
+      "gen": "longzero.gen.cpp",
+      "edge": "longzero.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "countzero",
+      "targets": [
+        "countzero.teach.cpp",
+        "countzero.contest.cpp"
+      ],
+      "brute": "countzero.brute.cpp",
+      "gen": "countzero.gen.cpp",
+      "edge": "countzero.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "modlong",
+      "targets": [
+        "modlong.teach.cpp",
+        "modlong.contest.cpp"
+      ],
+      "brute": "modlong.brute.cpp",
+      "gen": "modlong.gen.cpp",
+      "edge": "modlong.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sheets",
+      "targets": [
+        "sheets.teach.cpp",
+        "sheets.contest.cpp"
+      ],
+      "brute": "sheets.brute.cpp",
+      "gen": "sheets.gen.cpp",
+      "edge": "sheets.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lamps",
+      "targets": [
+        "lamps.teach.cpp",
+        "lamps.contest.cpp"
+      ],
+      "brute": "lamps.brute.cpp",
+      "gen": "lamps.gen.cpp",
+      "edge": "lamps.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "xorzero",
+      "targets": [
+        "xorzero.teach.cpp",
+        "xorzero.contest.cpp"
+      ],
+      "brute": "xorzero.brute.cpp",
+      "gen": "xorzero.gen.cpp",
+      "edge": "xorzero.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "submax",
+      "targets": [
+        "submax.teach.cpp",
+        "submax.contest.cpp"
+      ],
+      "brute": "submax.brute.cpp",
+      "gen": "submax.gen.cpp",
+      "edge": "submax.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "zerorect",
+      "targets": [
+        "zerorect.teach.cpp",
+        "zerorect.contest.cpp"
+      ],
+      "brute": "zerorect.brute.cpp",
+      "gen": "zerorect.gen.cpp",
+      "edge": "zerorect.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "prefix2d.trace.cpp",
+      "out": "prefix2d.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "block.trace.cpp",
+      "out": "block.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "passbook.trace.cpp",
+      "out": "passbook.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "countzero.trace.cpp",
+      "out": "countzero.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "mod.trace.cpp",
+      "out": "mod.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "diff1d.trace.cpp",
+      "out": "diff1d.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "diff2d.trace.cpp",
+      "out": "diff2d.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "lamps.trace.cpp",
+      "out": "lamps.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "xorzero.trace.cpp",
+      "out": "xorzero.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "compress.trace.cpp",
+      "out": "compress.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "queries.run.cpp",
+      "build": "release",
+      "out": "queries.run.md"
+    },
+    {
+      "src": "negmod.run.cpp",
+      "build": "release",
+      "out": "negmod.run.md"
+    },
+    {
+      "src": "rowpairs.run.cpp",
+      "build": "release",
+      "out": "rowpairs.run.md"
+    }
+  ]
+}

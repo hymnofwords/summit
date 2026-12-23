@@ -1,0 +1,19 @@
+{
+  "seed": 20270103,
+  "suites": [
+    {"name": "panel", "targets": ["panel.teach.cpp", "panel.contest.cpp"], "brute": "panel.brute.cpp", "gen": "panel.gen.cpp", "edge": "panel.edge.txt", "tests": 1000},
+    {"name": "unpaired", "targets": ["unpaired.teach.cpp", "unpaired.contest.cpp"], "brute": "unpaired.brute.cpp", "gen": "unpaired.gen.cpp", "edge": "unpaired.edge.txt", "tests": 1000},
+    {"name": "lamps", "targets": ["lamps.teach.cpp", "lamps.contest.cpp"], "brute": "lamps.brute.cpp", "gen": "lamps.gen.cpp", "edge": "lamps.edge.txt", "tests": 1000},
+    {"name": "cover", "targets": ["cover.teach.cpp", "cover.contest.cpp"], "brute": "cover.brute.cpp", "gen": "cover.gen.cpp", "edge": "cover.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "binary.cpp", "out": "binary.trace.md", "build": "release"},
+    {"src": "twos.cpp", "out": "twos.trace.md", "build": "release"},
+    {"src": "ops.cpp", "out": "ops.trace.md", "build": "release"},
+    {"src": "bitedit.cpp", "out": "bitedit.trace.md", "build": "release"},
+    {"src": "xorfacts.cpp", "out": "xorfacts.trace.md", "build": "release"},
+    {"src": "prefxor.cpp", "out": "prefxor.trace.md", "build": "release"},
+    {"src": "masks.cpp", "out": "masks.trace.md", "build": "release"},
+    {"src": "parity.cpp", "out": "parity.trace.md", "build": "release"}
+  ]
+}

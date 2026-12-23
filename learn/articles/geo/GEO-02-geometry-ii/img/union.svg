@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Strips between events">
+<title>Strips between events</title>
+<desc>Between two events the covered height does not change.</desc>
+<rect x="80" y="100" width="280" height="120" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="220" y="40" width="320" height="120" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="80" y1="25" x2="80" y2="240" stroke="var(--dg-muted)" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="220" y1="25" x2="220" y2="240" stroke="var(--dg-muted)" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="360" y1="25" x2="360" y2="240" stroke="var(--dg-muted)" stroke-width="1" stroke-dasharray="5 4"/>
+<line x1="540" y1="25" x2="540" y2="240" stroke="var(--dg-muted)" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="150" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">strip 1</text>
+<text x="290" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">strip 2</text>
+<text x="450" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">strip 3</text>
+</svg>

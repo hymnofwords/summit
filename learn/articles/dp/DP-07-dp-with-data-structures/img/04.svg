@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="A stretch closes and charges older posts">
+<title>A stretch closes and charges older posts</title>
+<desc>When the scan reaches site 4, the stretch of sites 2 to 3 has ended. Latest posts at 0 or 1 missed it, so their candidate values rise by 4.</desc>
+<rect x="60" y="40" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="65.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start</text>
+<text x="95" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="95" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">+4</text>
+<rect x="60" y="150" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="95" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="160" y="40" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="65.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">site 1</text>
+<text x="195" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="195" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">+4</text>
+<rect x="160" y="150" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="195" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="260" y="40" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="295" y="65.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">site 2</text>
+<text x="295" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<rect x="260" y="150" width="70" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="295" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="360" y="40" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="65.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">site 3</text>
+<text x="395" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<rect x="360" y="150" width="70" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="173.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="460" y="40" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="495" y="65.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">site 4</text>
+<text x="495" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">being built</text>
+<line x1="260" y1="26" x2="430" y2="26" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="260" y1="26" x2="260" y2="36" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="430" y1="26" x2="430" y2="36" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="335" y="16" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">stretch 2..3, penalty 4</text>
+<text x="10" y="102" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">before</text>
+<text x="10" y="174" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">after</text>
+<text x="320" y="215" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a post at site 2 or 3 covers the stretch, so those candidates stay</text>
+</svg>

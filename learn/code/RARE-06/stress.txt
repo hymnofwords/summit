@@ -1,0 +1,16 @@
+result: PASS
+tests: 8000
+edgeCases: 21
+seed: 20272206
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: arbitrary.brute.cpp=sha256:6f35da668ce425303a4585685c825a2a9b674c0bc48cb0f5fa5a9d3f29e8bb52 arbitrary.contest.cpp=sha256:7259ae6f502ddfabfc2164288f78916d08b38acce1221149439f4be0444fbee0 arbitrary.edge.txt=sha256:8efdd15d626ce3c42c06c37bc3e5cac42184b3fa6afd717cbe207711ed322e67 arbitrary.gen.cpp=sha256:d4930cd6408293c188b5f325cd2908d7187f79c557059798bc64e69b26839c79 arbitrary.teach.cpp=sha256:f102a880a33fa9b1d4978804e6040fe49abb421d97d984cab7a03c42982d1231 arbitrary.trace.cpp=sha256:1203c401aa30c9b24879cf091b3529093865aad37aed9967a41e8cc03dad8355 convex.brute.cpp=sha256:6f35da668ce425303a4585685c825a2a9b674c0bc48cb0f5fa5a9d3f29e8bb52 convex.contest.cpp=sha256:7c7307a9974d562ed2b831b61ebb80657c2382f8c5067a441355f74533a68067 convex.edge.txt=sha256:48b9bda54946d0c8eff3fd3ff1af0cadeb99897476c881bf24c2976dd6a3af1a convex.gen.cpp=sha256:b7d2b13fd6024e7bb6f8704f563f96d9ffd2e7eeddbf17712dac43fb3256ab57 convex.teach.cpp=sha256:9d537dceece9cd09d3e7a1157128873703d115a7abb73ed7f651ccd312e9c7e9 convex.trace.cpp=sha256:aff6dd814244167ece9736231869654f9033adcd295619d8a1d97f25aaadbf88 dc.brute.cpp=sha256:6f35da668ce425303a4585685c825a2a9b674c0bc48cb0f5fa5a9d3f29e8bb52 dc.contest.cpp=sha256:fdc37c87db8cacc2b530c9873a12217406496d6d60168fe221490649f2a824b6 dc.edge.txt=sha256:68dc0a95b3b637e75f9eccfd5aa8c74821ad48234acf8af99babca0464f40d98 dc.gen.cpp=sha256:d4930cd6408293c188b5f325cd2908d7187f79c557059798bc64e69b26839c79 dc.teach.cpp=sha256:ce3a5999be8a200c748a42034caadc2ef07df5e02f0db15b18aaa3497df1a7c4 monge.brute.cpp=sha256:c2a3b39a3c5b4fedb9b1151cd3ade4d582858f509e714c67289487589798bb8f monge.contest.cpp=sha256:da99f1eb40be6c43854be9b8bb807c2ae5cc8ed176feae45f2f3245b5b9a3e42 monge.edge.txt=sha256:de78daa00aa69c09e454dd2593011debf55228a307fcd65c06c53717972c938d monge.gen.cpp=sha256:ecf8f1edb2dbbcd45229766340f2c26966aa63ad690816e49cdeca9c22b7cdc6 monge.teach.cpp=sha256:b5820e5768e0a299358296ca5a04282c1c2123defad4f579521a9c427e0043dc monge.trace.cpp=sha256:bec2184874d787f67fb31153fdcbebdd25dd6a1cf5f4dfd49a56ea9e72876799
+testedAt: 2026-12-22T18:16:53Z
+# suite convex: 2000 random + 5 edge, targets convex.teach.cpp, convex.contest.cpp vs convex.brute.cpp
+# suite arbitrary: 2000 random + 6 edge, targets arbitrary.teach.cpp, arbitrary.contest.cpp vs arbitrary.brute.cpp
+# suite dc: 2000 random + 5 edge, targets dc.teach.cpp, dc.contest.cpp vs dc.brute.cpp
+# suite monge: 2000 random + 5 edge, targets monge.teach.cpp, monge.contest.cpp vs monge.brute.cpp
+# trace convex.trace.md regenerated from convex.trace.cpp
+# trace arbitrary.trace.md regenerated from arbitrary.trace.cpp
+# trace monge.trace.md regenerated from monge.trace.cpp

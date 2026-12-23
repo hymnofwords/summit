@@ -1,0 +1,129 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "inv",
+   "targets": [
+    "inv.main.cpp"
+   ],
+   "brute": "inv.brute.cpp",
+   "gen": "inv.gen.cpp",
+   "edge": "inv.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "logexp",
+   "targets": [
+    "logexp.main.cpp"
+   ],
+   "brute": "logexp.brute.cpp",
+   "gen": "logexp.gen.cpp",
+   "edge": "logexp.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "root",
+   "targets": [
+    "root.main.cpp"
+   ],
+   "brute": "root.brute.cpp",
+   "gen": "root.gen.cpp",
+   "edge": "root.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "divide",
+   "targets": [
+    "divide.main.cpp"
+   ],
+   "brute": "divide.brute.cpp",
+   "gen": "divide.gen.cpp",
+   "edge": "divide.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "interp",
+   "targets": [
+    "interp.main.cpp"
+   ],
+   "brute": "interp.brute.cpp",
+   "gen": "interp.gen.cpp",
+   "edge": "interp.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bm",
+   "targets": [
+    "bm.main.cpp"
+   ],
+   "brute": "bm.brute.cpp",
+   "gen": "bm.gen.cpp",
+   "edge": "bm.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "kitamasa",
+   "targets": [
+    "kitamasa.main.cpp"
+   ],
+   "brute": "kitamasa.brute.cpp",
+   "gen": "kitamasa.gen.cpp",
+   "edge": "kitamasa.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "shift",
+   "targets": [
+    "shift.main.cpp"
+   ],
+   "brute": "shift.brute.cpp",
+   "gen": "shift.gen.cpp",
+   "edge": "shift.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "guess",
+   "targets": [
+    "guess.main.cpp"
+   ],
+   "brute": "guess.brute.cpp",
+   "gen": "guess.gen.cpp",
+   "edge": "guess.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  }
+ ],
+ "compileOnly": [
+  "task01.cpp",
+  "task02.cpp",
+  "task03.cpp",
+  "task04.cpp",
+  "task05.cpp",
+  "task06.cpp"
+ ]
+}

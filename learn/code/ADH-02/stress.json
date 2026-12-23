@@ -1,0 +1,84 @@
+{
+  "seed": 20261224,
+  "suites": [
+    {
+      "name": "fare",
+      "targets": [
+        "fare.teach.cpp",
+        "fare.contest.cpp"
+      ],
+      "brute": "fare.brute.cpp",
+      "gen": "fare.gen.cpp",
+      "edge": "fare.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "alarm",
+      "targets": [
+        "alarm.teach.cpp",
+        "alarm.contest.cpp"
+      ],
+      "brute": "alarm.brute.cpp",
+      "gen": "alarm.gen.cpp",
+      "edge": "alarm.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "cups",
+      "targets": [
+        "cups.teach.cpp",
+        "cups.contest.cpp"
+      ],
+      "brute": "cups.brute.cpp",
+      "gen": "cups.gen.cpp",
+      "edge": "cups.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lot",
+      "targets": [
+        "lot.teach.cpp",
+        "lot.contest.cpp"
+      ],
+      "brute": "lot.brute.cpp",
+      "gen": "lot.gen.cpp",
+      "edge": "lot.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "traces": [
+    {
+      "src": "fines.cpp",
+      "out": "fines.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "till.cpp",
+      "out": "till.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "door.cpp",
+      "out": "door.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "robot.cpp",
+      "out": "robot.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "cups.cpp",
+      "out": "cups.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "budget.cpp",
+      "out": "budget.trace.md",
+      "build": "release"
+    }
+  ]
+}

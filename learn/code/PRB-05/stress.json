@@ -1,0 +1,109 @@
+{
+ "seed": 20272171,
+ "suites": [
+  {
+   "name": "retro",
+   "targets": [
+    "retro.teach.cpp",
+    "retro.contest.cpp"
+   ],
+   "brute": "retro.brute.cpp",
+   "gen": "retro.gen.cpp",
+   "edge": "retro.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "grundy",
+   "targets": [
+    "grundy.teach.cpp",
+    "grundy.contest.cpp"
+   ],
+   "brute": "grundy.brute.cpp",
+   "gen": "grundy.gen.cpp",
+   "edge": "grundy.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "staircase",
+   "targets": [
+    "staircase.teach.cpp",
+    "staircase.contest.cpp"
+   ],
+   "brute": "staircase.brute.cpp",
+   "gen": "staircase.gen.cpp",
+   "edge": "staircase.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "reset",
+   "targets": [
+    "reset.teach.cpp",
+    "reset.contest.cpp"
+   ],
+   "brute": "reset.brute.cpp",
+   "gen": "reset.gen.cpp",
+   "edge": "reset.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "coupon",
+   "targets": [
+    "coupon.teach.cpp",
+    "coupon.contest.cpp"
+   ],
+   "brute": "coupon.brute.cpp",
+   "gen": "coupon.gen.cpp",
+   "edge": "coupon.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  },
+  {
+   "name": "stop",
+   "targets": [
+    "stop.teach.cpp",
+    "stop.contest.cpp"
+   ],
+   "brute": "stop.brute.cpp",
+   "gen": "stop.gen.cpp",
+   "edge": "stop.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  }
+ ],
+ "traces": [
+  {
+   "src": "retro.trace.cpp",
+   "out": "retro.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "grundy.trace.cpp",
+   "out": "grundy.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "staircase.trace.cpp",
+   "out": "staircase.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "reset.trace.cpp",
+   "out": "reset.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "coupon.trace.cpp",
+   "out": "coupon.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "stop.trace.cpp",
+   "out": "stop.trace.md",
+   "build": "release"
+  }
+ ]
+}

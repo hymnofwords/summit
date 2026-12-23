@@ -1,0 +1,18 @@
+result: PASS
+tests: 4000
+edgeCases: 37
+seed: 20270106
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: backtrack.cpp=sha256:592fad7d4717f719a4b2cdc96d59c1a13564184a9a4ff428259b343368314d11 choose.brute.cpp=sha256:2de609523692c9b6d8736497040ade028d48add11b882511b37d20544ab5b77d choose.contest.cpp=sha256:39c07eb81536ac6d1a996b135c9a4f41a63b3b832a8a0b25e5380df25e398b39 choose.edge.txt=sha256:98e46d3ae884757ad3a8a67483bedca9a95133cc888b69446805fe75b3125f2f choose.gen.cpp=sha256:c7ab9ce4871f8662256d22ed3b16a17b49300faf5ae72921babb5f3128811e00 choose.teach.cpp=sha256:a8a00e6a88db69fed10584872faff451e3b1ad9a478e667a7bb4c181bf8fa318 displace.brute.cpp=sha256:3c8693800381aa2bdfb3d6a661e557afc6ed6a95a576c83de34ca96bcf61d558 displace.contest.cpp=sha256:aa4e0df5e7e02986bddf4b008dfe63bf4ade837c5401fd243a59acffbe6aa437 displace.edge.txt=sha256:0102f26e83d1c561965dd4bbff0c909e0baecad312a48321a5245218781d97dd displace.gen.cpp=sha256:34fbbbf240c803e541f25310e64f25669fe9f6cae1e94764bce73d00bf9e0e9a displace.teach.cpp=sha256:b811a8f535fd0cc5fee93e3c0dc8e8d1e48d4804dffda0c98b1a9f8e8a292c7c perms.cpp=sha256:3534d66250354770db7c84a4bdb0bb57d91afc2a677392f5c473131102043949 pruning.cpp=sha256:bc0c0703b766f77cd43e97f1c8cbd3ce5c4547a59ed2d1116b5b2b43aba8006e queens.brute.cpp=sha256:56ae46cb5a6bfc53f4d1409060c6f48c6c70933e959f621b8f0f8a26678aed42 queens.contest.cpp=sha256:6f9f252d378690a23e0af2e16e864aa4fe6b4c914508e54c8b9f1a4b97cddd3c queens.cpp=sha256:0bdce3f2cb4578485f8dcdd219b3a3d973b1f3014e8e3c3662c9156f49551582 queens.edge.txt=sha256:21baac9a444cfe569c524cd51c9ab145bc168240d8fbacf26141eb4d56bca13e queens.gen.cpp=sha256:f06821272cea991ec2c6f32804a6d43371274a2de951193decd95fa92d5ccb80 queens.teach.cpp=sha256:63489356017c57c61d3f3b311ab61f923fb90ec80418c0c15680fc0da918b9ce subsets.cpp=sha256:ea7c72a85dfff0622e00dc84dc496cf7648a17a194a9288de93530919910b141 subsetsum.brute.cpp=sha256:8b9349061cda76db1ad121f8876fc74923e124de70fd71b7285eb060577fd898 subsetsum.contest.cpp=sha256:e97278b22d53deb6d6fac3bbef0a1a5dd0197a3c47ab2673d1615765cb7bdcfc subsetsum.edge.txt=sha256:8cfbf915a9a6b2ef30bcbf66e8a2a4676ef9189b61522303f6a08854979eac1d subsetsum.gen.cpp=sha256:fedd4697ff61062c4c29e298bd086d56049b41961b2a3703ed5140419dc5af7f subsetsum.teach.cpp=sha256:3788bb8362e2e4c617ce857d292545a4bd109fe973bfceca045ccf867da913de
+testedAt: 2026-12-20T21:58:55Z
+# suite queens: 1000 random + 12 edge, targets queens.teach.cpp, queens.contest.cpp vs queens.brute.cpp
+# suite subsetsum: 1000 random + 7 edge, targets subsetsum.teach.cpp, subsetsum.contest.cpp vs subsetsum.brute.cpp
+# suite displace: 1000 random + 9 edge, targets displace.teach.cpp, displace.contest.cpp vs displace.brute.cpp
+# suite choose: 1000 random + 9 edge, targets choose.teach.cpp, choose.contest.cpp vs choose.brute.cpp
+# trace backtrack.trace.md regenerated from backtrack.cpp
+# trace queens.trace.md regenerated from queens.cpp
+# trace pruning.trace.md regenerated from pruning.cpp
+# trace perms.trace.md regenerated from perms.cpp
+# trace subsets.trace.md regenerated from subsets.cpp

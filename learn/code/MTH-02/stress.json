@@ -1,0 +1,102 @@
+{
+  "seed": 20261221,
+  "suites": [
+    {
+      "name": "brokenrule",
+      "targets": [
+        "brokenrule.teach.cpp",
+        "brokenrule.contest.cpp"
+      ],
+      "brute": "brokenrule.brute.cpp",
+      "gen": "brokenrule.gen.cpp",
+      "edge": "brokenrule.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "clubs",
+      "targets": [
+        "clubs.teach.cpp",
+        "clubs.contest.cpp"
+      ],
+      "brute": "clubs.brute.cpp",
+      "gen": "clubs.gen.cpp",
+      "edge": "clubs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "firstcomposite",
+      "targets": [
+        "firstcomposite.teach.cpp",
+        "firstcomposite.contest.cpp"
+      ],
+      "brute": "firstcomposite.brute.cpp",
+      "gen": "firstcomposite.gen.cpp",
+      "edge": "firstcomposite.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "flip2",
+      "targets": [
+        "flip2.teach.cpp",
+        "flip2.contest.cpp"
+      ],
+      "brute": "flip2.brute.cpp",
+      "gen": "flip2.gen.cpp",
+      "edge": "flip2.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "diagnostics": [],
+  "runs": [],
+  "traces": [
+    {
+      "src": "truth-table.cpp",
+      "out": "truth-table.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "claim-hunt.cpp",
+      "out": "claim-hunt.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "contrapositive.cpp",
+      "out": "contrapositive.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "cases.cpp",
+      "out": "cases.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "contradiction.cpp",
+      "out": "contradiction.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "induction.cpp",
+      "out": "induction.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "wop.cpp",
+      "out": "wop.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "invariant.cpp",
+      "out": "invariant.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "proved.cpp",
+      "out": "proved.trace.md",
+      "build": "release"
+    }
+  ]
+}

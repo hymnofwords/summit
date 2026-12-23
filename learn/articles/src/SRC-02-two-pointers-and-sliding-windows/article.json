@@ -1,0 +1,184 @@
+{
+  "id": "SRC-02",
+  "title": "Two pointers and sliding windows",
+  "aliases": [
+    "two pointers",
+    "two pointers method",
+    "sliding window",
+    "sliding windows",
+    "pair with a given sum",
+    "2SUM",
+    "3SUM",
+    "3-sum",
+    "longest valid window",
+    "shortest valid window",
+    "count windows",
+    "merge two sorted arrays",
+    "merge step",
+    "set operations on sorted lists",
+    "amortised O(n)",
+    "closing pointers",
+    "fixed size window",
+    "at most k",
+    "count triangles",
+    "k-sum"
+  ],
+  "summaryLine": "Two pointers on sorted data and sliding windows: pointers closing in from both ends for pairs (exact sum, count under a limit, closest total, distinct pairs), same-direction windows for the longest, shortest and number of valid stretches with an amortised O(n) argument, the stable merge of two sorted lists with union, intersection, difference, pair counts and closest values, and fixing one value then two pointers for triples and triangles in O(n^2).",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "two pointers"
+  ],
+  "ladderBlocks": [
+    27
+  ],
+  "modules": [
+    "B02",
+    "B06"
+  ],
+  "sectionOrder": [
+    "SRC-02.01",
+    "SRC-02.02",
+    "SRC-02.03",
+    "SRC-02.04"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Two pointers method\" (87–88)",
+      "pages": [
+        87,
+        88
+      ],
+      "role": "required",
+      "note": "Two pointers in amortised analysis: the subarray with a given sum and the 2SUM problem on a sorted array"
+    },
+    {
+      "book": "GCP",
+      "section": "8.2.1 Two Pointers Method (132–133)",
+      "pages": [
+        132,
+        133
+      ],
+      "role": "also",
+      "note": "The same two examples with figures, and the amortised argument that each pointer moves O(n) steps"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.2 Sliding Window (219–220)",
+      "pages": [
+        219,
+        220
+      ],
+      "role": "also",
+      "note": "Window variants: smallest window with a sum at least S, a window covering a range of values, fixed-size windows and minimum of each window"
+    },
+    {
+      "book": "EPI",
+      "section": "10.1 Intersection of two sorted arrays (56)",
+      "pages": [
+        56,
+        56
+      ],
+      "role": "also",
+      "note": "Intersecting sorted lists in the style of a search-engine index, with duplicates handled"
+    },
+    {
+      "book": "EPI",
+      "section": "Sorted arrays and the pair-sum invariant (77)",
+      "pages": [
+        77,
+        77
+      ],
+      "role": "also",
+      "note": "A pair with a target sum on a sorted array by shrinking a subarray, and how to find the right invariant"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc032_c",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc038_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc124_d",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc229_d",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:arc022_2",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:arc098_d",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:arc084_a",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc189_c",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Merge algorithm",
+      "url": "https://en.wikipedia.org/wiki/Merge_algorithm",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — 3SUM",
+      "url": "https://en.wikipedia.org/wiki/3SUM",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Amortized analysis",
+      "url": "https://en.wikipedia.org/wiki/Amortized_analysis",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Merge sort",
+      "url": "https://en.wikipedia.org/wiki/Merge_sort",
+      "kind": "reading"
+    },
+    {
+      "title": "cppreference — std::merge",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/merge",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::set_intersection",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/set_intersection",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::inplace_merge",
+      "url": "https://en.cppreference.com/w/cpp/algorithm/inplace_merge",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-03",
+    "SRT-01",
+    "SRC-03",
+    "SRC-06",
+    "DS-01",
+    "DS-02",
+    "DS-04",
+    "DS-12"
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" role="img" aria-label="Memory is one long shelf">
+<title>Memory is one long shelf</title>
+<desc>A 3 by 3 matrix lies row after row; reading a row touches neighbours, reading a column jumps by three.</desc>
+<rect x="58" y="60" width="52" height="40" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="84" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0</text>
+<rect x="114" y="60" width="52" height="40" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="140" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<rect x="170" y="60" width="52" height="40" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="196" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<rect x="226" y="60" width="52" height="40" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="252" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="282" y="60" width="52" height="40" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="308" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="338" y="60" width="52" height="40" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="364" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="394" y="60" width="52" height="40" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="450" y="60" width="52" height="40" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="476" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="506" y="60" width="52" height="40" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="532" y="85" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="310" y="40" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">by rows: 0, 1, 2 are neighbours</text>
+<line x1="84" y1="110" x2="252" y2="110" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="246,104 252,110 246,116" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="252" y1="110" x2="420" y2="110" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="414,104 420,110 414,116" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">by columns: every step jumps three places</text>
+</svg>

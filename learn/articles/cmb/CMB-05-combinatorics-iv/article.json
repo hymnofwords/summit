@@ -1,0 +1,151 @@
+{
+  "id": "CMB-05",
+  "title": "Combinatorics IV",
+  "aliases": [],
+  "summaryLine": "Burnside in depth and Pólya counting, inclusion–exclusion with DP over the excluded set, the ballot problem and the reflection trick, Cayley's formula and Prüfer sequences, counting functional graphs and permut…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "combinatorics"
+  ],
+  "ladderBlocks": [
+    111
+  ],
+  "modules": [
+    "F11"
+  ],
+  "sectionOrder": [
+    "CMB-05.01",
+    "CMB-05.02",
+    "CMB-05.03",
+    "CMB-05.04",
+    "CMB-05.05",
+    "CMB-05.06",
+    "CMB-05.07",
+    "CMB-05.08"
+  ],
+  "sources": [
+    {
+      "book": "CM",
+      "section": "6.1 Stirling numbers (270–279) and GFO ch.3 The exponential formula (78–107)",
+      "pages": [
+        270,
+        279
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CM",
+      "section": "CM continuation",
+      "pages": [
+        78,
+        107
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "\"Burnside's lemma\", \"Cayley's formula\" (224–225)",
+      "pages": [
+        224,
+        225
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.2.4–11.2.5 (181)",
+      "pages": [
+        181,
+        181
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "Set partitions (366–381)",
+      "pages": [
+        366,
+        381
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "ch.16 (743–762)",
+      "pages": [
+        743,
+        762
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "270–284",
+      "pages": [
+        270,
+        284
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GFO",
+      "section": "78–107",
+      "pages": [
+        78,
+        107
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc205_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc217_g",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc226_f",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:stirling_number_of_the_second_kind",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:bell_number",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc309_g",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc303_h",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc198_f",
+      "order": 8
+    }
+  ],
+  "external": [],
+  "related": []
+}

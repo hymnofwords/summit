@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="A wall between even and odd counts of lit lamps">
+<title>A wall between even and odd counts of lit lamps</title>
+<desc>Two groups of lamp rows. The left group holds rows with an even number of lit lamps, for example one one zero zero and zero zero zero zero. The right group holds rows with an odd number lit. Moves stay inside a group; an arrow trying to cross from the right group to all dark is marked as impossible.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">an invariant is a wall: every move stays on its side, so a goal on the other side can never be reached</text>
+<rect x="30" y="55" width="300" height="220" rx="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="390" y="55" width="300" height="220" rx="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="180" y="80" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">even number lit</text>
+<text x="540" y="80" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">odd number lit</text>
+<rect x="60" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="76" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="98" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="114" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="136" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="152" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="174" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="212" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="228" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="60" y="160" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="76" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="98" y="160" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="114" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="136" y="160" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="152" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="174" y="160" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="212" y="160" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="228" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="60" y="215" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="76" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="98" y="215" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="114" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="136" y="215" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="152" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="174" y="215" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="212" y="215" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="228" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="420" y="105" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="436" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="458" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="474" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="496" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="512" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="534" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="572" y="105" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="588" y="126.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="420" y="160" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="436" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="458" y="160" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="474" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="496" y="160" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="512" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="534" y="160" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="572" y="160" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="588" y="181.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="420" y="215" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="436" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="458" y="215" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="474" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="496" y="215" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="512" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="534" y="215" width="32" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="572" y="215" width="32" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="588" y="236.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<line x1="240" y1="130" x2="240" y2="160" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="234,154 240,160 246,154" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="240" y1="180" x2="240" y2="215" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="234,209 240,215 246,209" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="600" y1="130" x2="600" y2="160" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="594,154 600,160 606,154" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="600" y1="180" x2="600" y2="215" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="594,209 600,215 606,209" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="330" y1="120" x2="390" y2="120" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="360" y="112" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">no move</text>
+<text x="360" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">crosses</text>
+<text x="360" y="305" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a move toggles two lamps: lit count changes by -2, 0 or +2, so its parity stays</text>
+<text x="360" y="328" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">goal = all dark = 0 lit = even; start with an odd count and the goal sits behind the wall</text>
+</svg>

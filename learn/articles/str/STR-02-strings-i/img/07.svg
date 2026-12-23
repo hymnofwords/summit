@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Choosing a string tool">
+<title>Choosing a string tool</title>
+<desc>A short decision ladder from the question to the tool.</desc>
+<text x="320" y="22" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Ask these in order</text>
+<rect x="20" y="40" width="340" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="64.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Small input?</text>
+<line x1="362" y1="59" x2="396" y2="59" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="390,53 396,59 390,65" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="40" width="220" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="64.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">compare directly</text>
+<rect x="20" y="89" width="340" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="113.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">One pattern, one text?</text>
+<line x1="362" y1="108" x2="396" y2="108" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="390,102 396,108 390,114" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="89" width="220" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="113.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">KMP or Z</text>
+<rect x="20" y="138" width="340" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="162.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Text arrives letter by letter, or DP on it?</text>
+<line x1="362" y1="157" x2="396" y2="157" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="390,151 396,157 390,163" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="138" width="220" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="162.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">automaton / KMP state</text>
+<rect x="20" y="187" width="340" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="211.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Compare many arbitrary pieces?</text>
+<line x1="362" y1="206" x2="396" y2="206" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="390,200 396,206 390,212" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="187" width="220" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="211.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">prefix hashes</text>
+<rect x="20" y="236" width="340" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="260.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Many patterns or many text queries?</text>
+<line x1="362" y1="255" x2="396" y2="255" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="390,249 396,255 390,261" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="236" width="220" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="260.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Aho-Corasick, suffix array</text>
+</svg>

@@ -1,0 +1,133 @@
+{
+  "id": "DP-09",
+  "title": "Divide-and-conquer and Knuth optimisations",
+  "aliases": [
+    "best split point only moves one way",
+    "monotone argmin",
+    "opt is non-decreasing",
+    "split array into k blocks",
+    "layered partition DP",
+    "restrict the scan",
+    "divide and conquer DP optimisation",
+    "O(k n log n)",
+    "compute layer recursively",
+    "two pointers cost function",
+    "k blocks n large",
+    "cost without closed form",
+    "Knuth's optimisation",
+    "interval DP O(n^3) to O(n^2)",
+    "opt between neighbours",
+    "merging adjacent piles",
+    "optimal binary search tree",
+    "two-sided split bound",
+    "quadrangle inequality",
+    "Monge array",
+    "which DP optimisation applies",
+    "row minima of Monge matrix",
+    "totally monotone",
+    "prove opt is monotone"
+  ],
+  "summaryLine": "when the best split point only moves one way, recursive O(k·n log n), Knuth's optimisation for interval DP, the quadrangle inequality and Monge arrays (how to tell which applies)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "dp",
+    "divide and conquer"
+  ],
+  "ladderBlocks": [
+    101
+  ],
+  "modules": [
+    "G01"
+  ],
+  "sectionOrder": [
+    "DP-09.01",
+    "DP-09.02",
+    "DP-09.03",
+    "DP-09.04"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.4.2–15.4.3 (291–294)",
+      "pages": [
+        291,
+        294
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.23 (294–301)",
+      "pages": [
+        294,
+        301
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:833/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:868/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:321/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1527/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1442/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1101/F",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1303/E",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1603/D",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Divide and conquer DP",
+      "url": "https://cp-algorithms.com/dynamic_programming/divide-and-conquer-dp.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Knuth optimisation",
+      "url": "https://cp-algorithms.com/dynamic_programming/knuth-optimization.html",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Monge array",
+      "url": "https://en.wikipedia.org/wiki/Monge_array",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DP-08",
+    "DP-03",
+    "DS-09"
+  ]
+}

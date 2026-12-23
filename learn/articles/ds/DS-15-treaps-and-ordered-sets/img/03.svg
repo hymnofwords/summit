@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Finding position 4 by subtree sizes">
+<title>Finding position 4 by subtree sizes</title>
+<desc>A search tree of seven keys where every node shows its subtree size. To find position 4, counted from 0, skip 3 items of the left side of the root plus the root, then take position 0 on the right.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">find position 4 (the fifth smallest)</text>
+<line x1="320" y1="90" x2="170" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="320" y1="90" x2="470" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="170" y1="160" x2="100" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="170" y1="160" x2="240" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="470" y1="160" x2="400" y2="200" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="470" y1="160" x2="540" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="294" y="50" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="68" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">40</text>
+<text x="320" y="85" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 7</text>
+<rect x="144" y="120" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<text x="170" y="155" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 3</text>
+<rect x="444" y="120" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="470" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">70</text>
+<text x="470" y="155" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 3</text>
+<rect x="74" y="200" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="100" y="218" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<text x="100" y="235" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 1</text>
+<rect x="214" y="200" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="218" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<text x="240" y="235" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 1</text>
+<rect x="374" y="200" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="218" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">60</text>
+<text x="400" y="235" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 1</text>
+<rect x="514" y="200" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="218" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">90</text>
+<text x="540" y="235" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size 1</text>
+<text x="480" y="70" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">3 left + 1 root = 4 skipped</text>
+<text x="320" y="270" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">positions 0 1 2 | 3 | 4 5 6: the answer is 60</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 284" role="img" aria-label="Three possible paths through one iteration of the parcel loop">
+<title>Three possible paths through one iteration of the parcel loop</title>
+<g font-family="Segoe UI, sans-serif" text-anchor="middle">
+<rect x="9" y="49" width="157" height="48" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="87" y="80" font-size="18" font-weight="600" fill="var(--dg-text)">Damaged</text>
+<path d="M170 73 H210 m-7 -6 l7 6 -7 6" fill="none" stroke="var(--dg-edge)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="217" y="49" width="152" height="48" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<text x="293" y="80" font-size="18" font-weight="600" fill="var(--dg-accent)">continue</text>
+<path d="M376 73 H414 m-7 -6 l7 6 -7 6" fill="none" stroke="var(--dg-edge)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="421" y="49" width="190" height="48" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="516" y="80" font-size="18" font-weight="600" fill="var(--dg-ok)">Update position</text>
+<rect x="9" y="115" width="157" height="48" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="87" y="146" font-size="18" font-weight="600" fill="var(--dg-text)">Does not fit</text>
+<path d="M170 139 H210 m-7 -6 l7 6 -7 6" fill="none" stroke="var(--dg-edge)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="217" y="115" width="152" height="48" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<text x="293" y="146" font-size="18" font-weight="600" fill="var(--dg-accent)">break</text>
+<path d="M376 139 H414 m-7 -6 l7 6 -7 6" fill="none" stroke="var(--dg-edge)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="421" y="115" width="190" height="48" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="516" y="146" font-size="18" font-weight="600" fill="var(--dg-bad)">Exit the loop</text>
+<rect x="9" y="181" width="157" height="48" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="87" y="212" font-size="18" font-weight="600" fill="var(--dg-text)">Fits</text>
+<path d="M170 205 H210 m-7 -6 l7 6 -7 6" fill="none" stroke="var(--dg-edge)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="217" y="181" width="152" height="48" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="293" y="212" font-size="18" font-weight="600" fill="var(--dg-text)">Load parcel</text>
+<path d="M376 205 H414 m-7 -6 l7 6 -7 6" fill="none" stroke="var(--dg-edge)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="421" y="181" width="190" height="48" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="516" y="212" font-size="18" font-weight="600" fill="var(--dg-ok)">Update position</text>
+<text x="87" y="27" font-size="17" font-weight="600" fill="var(--dg-muted)">Entry</text>
+<text x="293" y="27" font-size="17" font-weight="600" fill="var(--dg-muted)">Action</text>
+<text x="516" y="27" font-size="17" font-weight="600" fill="var(--dg-muted)">Next instruction</text>
+<text x="310" y="266" font-size="17" font-weight="600" fill="var(--dg-muted)">The zero signal also uses the exit path.</text>
+</g></svg>

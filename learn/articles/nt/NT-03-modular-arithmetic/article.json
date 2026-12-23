@@ -1,0 +1,298 @@
+{
+  "id": "NT-03",
+  "title": "Modular arithmetic",
+  "aliases": [
+    "modular arithmetic",
+    "mod 1e9+7",
+    "modulo 998244353",
+    "modular exponentiation",
+    "fast power",
+    "binary exponentiation",
+    "modular inverse",
+    "Fermat's little theorem",
+    "modular division",
+    "mint",
+    "modint",
+    "negative remainder",
+    "batch inversion"
+  ],
+  "summaryLine": "why answers are printed modulo 10^9+7 or 998244353, adding, subtracting and multiplying residues without overflow, binary exponentiation, the inverse by Fermat's little theorem and the linear inverse table, modular division with batch inversion, and a `Mint` struct",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [
+    "number theory"
+  ],
+  "ladderBlocks": [
+    42
+  ],
+  "modules": [
+    "B10"
+  ],
+  "sectionOrder": [
+    "NT-03.01",
+    "NT-03.02",
+    "NT-03.03",
+    "NT-03.04",
+    "NT-03.05",
+    "NT-03.06",
+    "NT-03.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Modular arithmetic\" (211–212)",
+      "pages": [
+        211,
+        212
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.1.4 (171)",
+      "pages": [
+        171,
+        171
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "9.6–9.9 (370–385)",
+      "pages": [
+        370,
+        385
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "31.3, 31.6 (1181–1189, 1201–1205)",
+      "pages": [
+        1181,
+        1189
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "CLRS continuation",
+      "pages": [
+        1201,
+        1205
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "ch.2 (33–50)",
+      "pages": [
+        33,
+        50
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "171–172",
+      "pages": [
+        171,
+        172
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "313–315",
+      "pages": [
+        313,
+        315
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "26–28, 52",
+      "pages": [
+        26,
+        28
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        52,
+        52
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "SHP",
+      "section": "SHP continuation",
+      "pages": [
+        82,
+        86
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "370–381",
+      "pages": [
+        370,
+        381
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "136",
+      "pages": [
+        136,
+        136
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ZTZ",
+      "section": "248–251",
+      "pages": [
+        248,
+        251
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "60",
+      "pages": [
+        60,
+        60
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "575, 776–779",
+      "pages": [
+        575,
+        575
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "ARN continuation",
+      "pages": [
+        776,
+        779
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc471_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc468_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:arc220_a",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc379_e",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc425_e",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc399_f",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc162_e",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:arc148_a",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Modular arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Modular_arithmetic",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Fermat's little theorem",
+      "url": "https://en.wikipedia.org/wiki/Fermat%27s_little_theorem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Exponentiation by squaring",
+      "url": "https://en.wikipedia.org/wiki/Exponentiation_by_squaring",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Modular multiplicative inverse",
+      "url": "https://en.wikipedia.org/wiki/Modular_multiplicative_inverse",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Horner's method",
+      "url": "https://en.wikipedia.org/wiki/Horner%27s_method",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Montgomery modular multiplication",
+      "url": "https://en.wikipedia.org/wiki/Montgomery_modular_multiplication",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — operator overloading",
+      "url": "https://en.cppreference.com/cpp/language/operators",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "NT-01",
+    "NT-02",
+    "NT-04",
+    "CMB-01",
+    "DS-05",
+    "LNG-04",
+    "MTH-01"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "MTH-01",
+  "title": "Maths in code",
+  "aliases": [
+    "divisibility",
+    "divisor",
+    "factor",
+    "multiple",
+    "remainder",
+    "modulo of negatives",
+    "floor division",
+    "floor mod",
+    "parity",
+    "odd and even",
+    "prime test",
+    "trial division",
+    "sqrt n",
+    "list divisors",
+    "number of divisors",
+    "sum of divisors",
+    "gcd",
+    "lcm",
+    "Euclid's algorithm",
+    "std::gcd",
+    "std::lcm",
+    "lcm overflow",
+    "a/g*b",
+    "__int128",
+    "sum formula",
+    "arithmetic progression",
+    "geometric progression",
+    "n(n+1)/2",
+    "sum of multiples",
+    "digit sum rule",
+    "coprime",
+    "prime factorisation"
+  ],
+  "summaryLine": "Divisibility with %, counting multiples, floor remainders of negative numbers and answers modulo p, parity arguments and invariants, the O(√n) prime test and factorisation, listing and counting divisors from pairs, Euclid's gcd with std::gcd and std::lcm, overflow-safe lcm (divide first, capped, __int128), and the sum formulas for the first n numbers, squares, progressions and multiples.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-04",
+    "LNG-05",
+    "LNG-07"
+  ],
+  "cfTags": [
+    "math"
+  ],
+  "ladderBlocks": [
+    12
+  ],
+  "modules": [
+    "A05"
+  ],
+  "sectionOrder": [
+    "MTH-01.01",
+    "MTH-01.02",
+    "MTH-01.03",
+    "MTH-01.04",
+    "MTH-01.05",
+    "MTH-01.06",
+    "MTH-01.07",
+    "MTH-01.08"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "Mathematics (sum formulas, sets, logic, functions, logarithms)",
+      "pages": [
+        20,
+        24
+      ],
+      "role": "required",
+      "note": "Arithmetic, geometric and harmonic sums with their derivations; floor and ceiling; logarithms"
+    },
+    {
+      "book": "CPH",
+      "section": "21 Number theory",
+      "pages": [
+        207,
+        216
+      ],
+      "role": "required",
+      "note": "Primes and factors, the O(√n) test and factorisation, Euclid's algorithm, lcm, modular arithmetic"
+    },
+    {
+      "book": "PAPS",
+      "section": "16.1 Divisibility",
+      "pages": [
+        297,
+        300
+      ],
+      "role": "also",
+      "note": "Definition d | n, divisors in pairs, the √N loop, bounds on the number of divisors"
+    },
+    {
+      "book": "GCP",
+      "section": "11.1.1 Primes and factors",
+      "pages": [
+        167,
+        170
+      ],
+      "role": "also",
+      "note": "Factor count and sum formulas, prime test, factorisation, the sieve"
+    },
+    {
+      "book": "GCP",
+      "section": "A.1 Sum formulas",
+      "pages": [
+        346,
+        346
+      ],
+      "role": "also",
+      "note": "Sums of powers, arithmetic progressions"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc102_a",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc347_a",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc266_b",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:arc116_a",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc159_a",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc149_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc120_b",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1203/C",
+      "order": 8
+    },
+    {
+      "id": "AtCoder:abc182_b",
+      "order": 9
+    },
+    {
+      "id": "AtCoder:abc162_c",
+      "order": 10
+    },
+    {
+      "id": "AtCoder:arc165_a",
+      "order": 11
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms — Euclidean algorithm for computing the greatest common divisor",
+      "url": "https://cp-algorithms.com/algebra/euclid-algorithm.html",
+      "kind": "reading"
+    },
+    {
+      "title": "cp-algorithms — Primality tests",
+      "url": "https://cp-algorithms.com/algebra/primality_tests.html",
+      "kind": "reading"
+    },
+    {
+      "title": "cp-algorithms — Number of divisors / sum of divisors",
+      "url": "https://cp-algorithms.com/algebra/divisors.html",
+      "kind": "reading"
+    },
+    {
+      "title": "cppreference — std::gcd",
+      "url": "https://en.cppreference.com/w/cpp/numeric/gcd",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::lcm",
+      "url": "https://en.cppreference.com/w/cpp/numeric/lcm",
+      "kind": "reference"
+    },
+    {
+      "title": "GCC — Built-in functions to perform arithmetic with overflow checking",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Integer-Overflow-Builtins.html",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "LNG-04",
+    "LNG-05",
+    "LNG-12",
+    "NT-01",
+    "NT-02",
+    "NT-03",
+    "MTH-02",
+    "MTH-03",
+    "CPX-01"
+  ]
+}

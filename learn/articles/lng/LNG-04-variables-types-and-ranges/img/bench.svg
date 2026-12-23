@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Large only in the middle of the calculation">
+<title>Large only in the middle of the calculation</title>
+<desc>Two values of up to 10 to the 18 are multiplied in 128 bits. The product is up to 10 to the 36. The remainder is small again and fits into a long long. cout accepts only the small values.</desc>
+<rect x="20" y="60" width="104" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="72" y="85.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="20" y="112" width="104" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="72" y="137.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
+<text x="72" y="176" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">64 bits each</text>
+<line x1="130" y1="106" x2="168" y2="106" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="162,100 168,106 162,112" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="174" y="60" width="248" height="92" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="298" y="98" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a · b, up to 10^36</text>
+<text x="298" y="122" font-size="13.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">__int128, 128 bits</text>
+<line x1="428" y1="106" x2="480" y2="106" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="474,100 480,106 474,112" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="454" y="92" font-size="13.5" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">% m</text>
+<rect x="486" y="76" width="130" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="551" y="104" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">rest</text>
+<text x="551" y="122.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">long long again</text>
+<line x1="551" y1="142" x2="551" y2="196" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="545,190 551,196 557,190" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="551" y="220" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">cout works</text>
+<line x1="298" y1="158" x2="298" y2="196" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="292,190 298,196 304,190" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="298" y="220" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">cout: compile error</text>
+<text x="20" y="34" font-size="14" font-weight="500" text-anchor="start" fill="var(--dg-muted)">The answer is small. Only the step in the middle needs the room.</text>
+</svg>

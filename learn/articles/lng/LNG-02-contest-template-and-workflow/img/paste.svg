@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="What you wrote and what the compiler reads">
+<title>What you wrote and what the compiler reads</title>
+<desc>AREA of 2 + 3 and 4 is pasted as 2 + 3 * 4, which is 14. A function receives 5 and 4 and returns 20.</desc>
+<text x="20" y="34" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-bad)">Macro</text>
+<rect x="20" y="46" width="170" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="74.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">AREA(2 + 3, 4)</text>
+<line x1="194" y1="69" x2="260" y2="69" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="254,63 260,69 254,75" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="227" y="60" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">paste</text>
+<rect x="264" y="46" width="150" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="339" y="74.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2 + 3 * 4</text>
+<line x1="418" y1="69" x2="484" y2="69" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="478,63 484,69 478,75" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451" y="60" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">compute</text>
+<rect x="488" y="46" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="548" y="75.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">14</text>
+<text x="20" y="138" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">Function</text>
+<rect x="20" y="150" width="170" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="178.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">area(2 + 3, 4)</text>
+<line x1="194" y1="173" x2="260" y2="173" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="254,167 260,173 254,179" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="227" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">compute</text>
+<rect x="264" y="150" width="150" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="339" y="178.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">w = 5, h = 4</text>
+<line x1="418" y1="173" x2="484" y2="173" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="478,167 484,173 478,179" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451" y="164" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">multiply</text>
+<rect x="488" y="150" width="120" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="548" y="179.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">20</text>
+<text x="320" y="232" font-size="14" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">A macro gets your text. A function gets your values.</text>
+</svg>

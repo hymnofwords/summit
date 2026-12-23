@@ -1,0 +1,18 @@
+result: PASS
+tests: 11600
+edgeCases: 33
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: chords.brute.cpp=sha256:c35afaaea893e249f52b80445950b1e815d9b8efc1ed952e9a1c0ed7660add22 chords.cpp=sha256:83b18442adfe81965f77371a9821da505e9f7ce9ecd9abef4f03fef2649bb4dc chords.edge.txt=sha256:f2923e54347a317641d0e0b0556075467069f262be5b8d73940b26cb25c29910 chords.gen.cpp=sha256:1540aa01ee24baabbc759c348e2a45835e9383ed345d894767e0ae1d64433987 colour.brute.cpp=sha256:14db4c12d649dde117965aaed100113391a5f7675d8c571997cbb77b33211784 colour.cpp=sha256:d2343b4ac2d0b3b9dedd6cdaf16ea5aa0095950f4a9e8b9036a348137a2513b2 colour.gen.cpp=sha256:09c73ac498b9ae01344268d9af0cf58345d0493c1d599a5b3d822d3f6f801c1a exit.brute.cpp=sha256:7eef38d73b22478bcaf7213ff1cfd4d887f3c31f95636fd5b7a90042996114d2 exit.cpp=sha256:d0fd64566e4d440d654c851387a7011d63f3522b74ce7a5db1bfb56ee4ef15bf faces.brute.cpp=sha256:2f3c4070f2fd72ec6093e26df737cf925ea269e08d3a09fe149960ed2f07d7c1 faces.edge.txt=sha256:be65664966ff4718734f973623cb9f7e294cf0a131c07473747356b6909712c1 faces.teach.cpp=sha256:7b760798dc7ef9304ba42438d992c37c04594daa1f3d74781be94947c3d918aa faces.trace.cpp=sha256:e8e690d7ac1f2037a50c74c75bffcf8fd41977fc4c6fc74b4df776e302a8fe39 fences.brute.cpp=sha256:d521e5f4a138ac3cebc0a56c8f77e7a78f3da1206e3eed7e822125a3d4d4fc16 fences.cpp=sha256:6afcada0128a81164de8f77ca8781714920f441700b60f77b35d36c02da566d6 fences.edge.txt=sha256:3a390196b2914fc9c2b0c465746134f48b3dad36edd5e73588c9feee72e8b6a1 fences.gen.cpp=sha256:902a9fd5473e9477d2bfecd8b5ee485e9eea6dd911703a25059df93646f4b64a gen.any.cpp=sha256:2c01c842e4a010c5914d0d45ba7b1f0efe931955da8968dce731de3c863b86b9 gen.cpp=sha256:2102c2c4a38aa92d9ee26ea951ecbd583f9cc0053ec455faced85fcbf325d63d grow.in=sha256:0376bcffa503845db1532e9b7292bbe89ca0dc747e1befdc22ad83467ff9d8cc grow.trace.cpp=sha256:dbaeb864abb8a739c269322df58a7707fdd41e520b420c14615001cb80ba7d05 regions.brute.cpp=sha256:272cccf0ec5bef3f5bbfe60a3ec7556febb2cf1382b9fe75477d784e13a3e436 regions.cpp=sha256:b2663d76e73868a9e7b42ca22c79c763423826c513ee49aff77860f2ff6128a9 snips.cpp=sha256:3aa4fe3afb5c14762736580f1448f6b4e0ece6d8b538810e9aa690938d0b48f2 tiny.in=sha256:86bbebb8ee9b43b6f33bdd9e664b53a58e0eb8c7740c8b16de6038aa75dc5e2b
+testedAt: 2026-12-22T18:28:04Z
+# suite face walks: 3000 random + 6 edge, targets faces.teach.cpp vs faces.brute.cpp
+# suite climbing out: 2000 random + 6 edge, targets exit.cpp vs exit.brute.cpp
+# suite region count: 2000 random + 6 edge, targets regions.cpp vs regions.brute.cpp
+# suite paddocks: 3000 random + 5 edge, targets fences.cpp vs fences.brute.cpp
+# suite chords: 600 random + 4 edge, targets chords.cpp vs chords.brute.cpp
+# suite peeling and colouring: 1000 random + 6 edge, targets colour.cpp vs colour.brute.cpp
+# trace grow.trace.md regenerated from grow.trace.cpp
+# trace faces.trace.md regenerated from faces.trace.cpp
+# run snips.run.md regenerated from snips.cpp (exit 0)

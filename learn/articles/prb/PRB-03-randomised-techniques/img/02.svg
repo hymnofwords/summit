@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" role="img" aria-label="Three-way split around a pivot">
+<title>Three-way split around a pivot</title>
+<desc>A row split into values smaller than the pivot, values equal to it and larger values, with unread values between the equal block and the large block during the scan.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">one scan, four blocks</text>
+<rect x="40" y="55" width="150" height="56" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&lt; pivot</text>
+<text x="115" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">finished</text>
+<rect x="190" y="55" width="120" height="56" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">= pivot</text>
+<text x="250" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">finished</text>
+<rect x="310" y="55" width="160" height="56" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="390" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">unread</text>
+<text x="390" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">still to look at</text>
+<rect x="470" y="55" width="130" height="56" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="535" y="81" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">&gt; pivot</text>
+<text x="535" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">finished</text>
+<line x1="190" y1="148" x2="190" y2="116" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="184,122 190,116 196,122" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="166" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">less</text>
+<line x1="310" y1="148" x2="310" y2="116" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="304,122 310,116 316,122" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310" y="166" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">i</text>
+<line x1="470" y1="148" x2="470" y2="116" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="464,122 470,116 476,122" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470" y="166" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">greater + 1</text>
+</svg>

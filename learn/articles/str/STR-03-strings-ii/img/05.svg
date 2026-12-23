@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Joining two blocks through the middle state">
+<title>Joining two blocks through the middle state</title>
+<desc>Block A turns start state q into state A.to of q. Block B continues from there. The joined block records the final state and adds the hits.</desc>
+<rect x="20" y="90" width="110" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="75" y="122.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start q</text>
+<rect x="190" y="70" width="120" height="94" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="115" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">block A</text>
+<text x="250" y="134" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">to, hits</text>
+<rect x="370" y="90" width="100" height="54" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="122.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">middle</text>
+<rect x="520" y="70" width="100" height="94" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="570" y="115" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">block B</text>
+<text x="570" y="134" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">to, hits</text>
+<line x1="132" y1="117" x2="188" y2="117" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="182,111 188,117 182,123" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="312" y1="117" x2="368" y2="117" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="362,111 368,117 362,123" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="472" y1="117" x2="518" y2="117" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="512,111 518,117 512,123" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="36" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">joined.to[q] = B.to[A.to[q]]</text>
+<text x="320" y="205" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">joined.hits[q] = A.hits[q] + B.hits[A.to[q]]</text>
+<text x="320" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the letters inside A and B are never read again</text>
+</svg>

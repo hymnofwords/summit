@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="A window sum and a few visited states">
+<title>A window sum and a few visited states</title>
+<desc>The stairs 0 to 6 with the number of ways written in each: 1, 1, 2, 4, 0 (broken), 6, 10. A bracket over stairs 3, 4 and 5 shows the window of three stairs for stair 6, and the text says prefix of 6 minus prefix of 3. Below, the numbers 10 to the power 12, half of it, a third of it and a few more are drawn as a small set of boxes the recursion visits.</desc>
+<rect x="80" y="70" width="62" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="111" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="111" y="130" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 0</text>
+<rect x="150" y="70" width="62" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="181" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="181" y="130" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 1</text>
+<rect x="220" y="70" width="62" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="251" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="251" y="130" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 2</text>
+<rect x="290" y="70" width="62" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="321" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="321" y="130" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 3</text>
+<rect x="360" y="70" width="62" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="391" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">0</text>
+<text x="391" y="130" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 4</text>
+<rect x="430" y="70" width="62" height="40" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="461" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="461" y="130" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 5</text>
+<rect x="500" y="70" width="62" height="40" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="531" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">10</text>
+<text x="531" y="130" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stair 6</text>
+<line x1="290" y1="58" x2="492" y2="58" stroke="var(--dg-accent)" stroke-width="3"/>
+<text x="391" y="44" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">window for stair 6: stairs 3, 4, 5</text>
+<text x="320" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ways[6] = prefix[6] - prefix[3] = 14 - 4 = 10 (stair 4 is broken)</text>
+<text x="320" y="172" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">top-down: the numbers the recursion meets for n = 10^12 are of the form n / (2^a 3^b)</text>
+<rect x="60" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="88" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n</text>
+<rect x="126" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="154" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n/2</text>
+<rect x="192" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n/3</text>
+<rect x="258" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="286" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n/4</text>
+<rect x="324" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="352" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n/6</text>
+<rect x="390" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="418" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n/9</text>
+<rect x="456" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="484" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n/8</text>
+<rect x="522" y="192" width="56" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="215.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">...</text>
+<text x="320" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a table over 1..n is impossible, but only about 436 of these values are ever needed</text>
+</svg>

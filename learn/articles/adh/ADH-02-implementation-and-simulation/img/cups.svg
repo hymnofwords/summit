@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Move a marker, not the cups">
+<title>Move a marker, not the cups</title>
+<desc>Six cups stay on the table. A rotation only moves the start marker two cups along, so the row now reads from the third cup.</desc>
+<path d="M40 100 L50 160 L100 160 L110 100 Z" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="75" y="142" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="75" y="182" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 0</text>
+<path d="M132 100 L142 160 L192 160 L202 100 Z" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="167" y="142" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="167" y="182" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 1</text>
+<path d="M224 100 L234 160 L284 160 L294 100 Z" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="259" y="142" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="259" y="182" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 2</text>
+<path d="M316 100 L326 160 L376 160 L386 100 Z" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="351" y="142" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="351" y="182" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 3</text>
+<path d="M408 100 L418 160 L468 160 L478 100 Z" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="443" y="142" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="443" y="182" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 4</text>
+<path d="M500 100 L510 160 L560 160 L570 100 Z" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="535" y="142" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="535" y="182" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 5</text>
+<line x1="75" y1="64" x2="75" y2="92" stroke="var(--dg-muted)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="69,86 75,92 81,86" fill="none" stroke="var(--dg-muted)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="54" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start before</text>
+<line x1="259" y1="64" x2="259" y2="92" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="253,86 259,92 265,86" fill="none" stroke="var(--dg-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="259" y="54" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">start after R 2</text>
+<text x="320" y="226" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">row now reads 3 1 5 6 4 2: slots 2, 3, 4, 5, 0, 1</text>
+<text x="320" y="254" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">swap: change two cups.  rotate: change one number.</text>
+<text x="320" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a step costs 1 whatever the number of cups</text>
+</svg>

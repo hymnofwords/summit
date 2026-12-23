@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="The middle town in Floyd-Warshall">
+<title>The middle town in Floyd-Warshall</title>
+<desc>Three towns i, k and j. A direct road from i to j is compared with the two-part route from i to k and then from k to j. The shorter of the two is kept.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">round k asks: is it cheaper to go from i to j by way of town k?</text>
+<rect x="88" y="168" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">i</text>
+<rect x="338" y="68" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">k</text>
+<rect x="588" y="168" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="610" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">j</text>
+<line x1="132" y1="190" x2="588" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="582,184 588,190 582,196" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">d[i][j] now</text>
+<line x1="130.426" y1="181.829" x2="339.574" y2="98.1706" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="333.574,92.1706 339.574,98.1706 333.574,104.171" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">d[i][k]</text>
+<line x1="380.426" y1="98.1706" x2="589.574" y2="181.829" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="583.574,175.829 589.574,181.829 583.574,187.829" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="519" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">d[k][j]</text>
+<text x="360" y="278" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-ok)">d[i][j] = min(d[i][j], d[i][k] + d[k][j])</text>
+<text x="360" y="305" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after round k, routes may stop only at towns 1 to k</text>
+</svg>

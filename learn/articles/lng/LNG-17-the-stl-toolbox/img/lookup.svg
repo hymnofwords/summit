@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Two ways to look a key up">
+<title>Two ways to look a key up</title>
+<desc>map walks down a sorted tree in log n steps; unordered_map computes a bucket number and looks there.</desc>
+<text x="160" y="28" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">map  —  the phone book</text>
+<rect x="110" y="48" width="100" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="160" y="71.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">m</text>
+<rect x="40" y="120" width="80" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="143.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
+<rect x="200" y="120" width="80" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="143.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">x</text>
+<rect x="10" y="190" width="60" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="40" y="210.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
+<rect x="90" y="190" width="60" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="120" y="210.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">f</text>
+<line x1="150" y1="84" x2="80" y2="120" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="170" y1="84" x2="240" y2="120" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="70" y1="156" x2="40" y2="190" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="90" y1="156" x2="120" y2="190" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="160" y="250" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">sorted; O(log n); can walk in order</text>
+<text x="480" y="28" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">unordered_map  —  the coat check</text>
+<rect x="380" y="50" width="60" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="69.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0</text>
+<rect x="380" y="86" width="60" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="105.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<rect x="380" y="122" width="60" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="410" y="141.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="380" y="158" width="60" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="177.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<rect x="380" y="194" width="60" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="213.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<rect x="460" y="122" width="50" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="485" y="141.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">k₁</text>
+<rect x="520" y="122" width="50" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="141.68" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">k₂</text>
+<line x1="440" y1="137" x2="460" y2="137" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="510" y1="137" x2="520" y2="137" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="480" y="250" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">hash(k) → bucket 2; O(1) on average</text>
+<text x="540" y="190" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">a bad hash puts</text>
+<text x="540" y="208" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">every key in one bucket</text>
+</svg>

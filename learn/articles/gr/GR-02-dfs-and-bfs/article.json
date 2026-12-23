@@ -1,0 +1,290 @@
+{
+  "id": "GR-02",
+  "title": "DFS and BFS",
+  "aliases": [
+    "depth-first search",
+    "DFS",
+    "breadth-first search",
+    "BFS",
+    "connected components",
+    "flood fill",
+    "shortest path in unweighted graph",
+    "parent array",
+    "path reconstruction",
+    "bipartite check",
+    "two colouring",
+    "graph traversal",
+    "reachability",
+    "grid search",
+    "multi-source BFS",
+    "iterative DFS",
+    "explicit stack",
+    "queue search"
+  ],
+  "summaryLine": "recursive and iterative DFS, connected components, flood fill on grids, BFS shortest paths when every edge has length 1, rebuilding the path from parent links, bipartite check with two colours",
+  "status": "review",
+  "version": 2,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01",
+    "GR-01"
+  ],
+  "cfTags": [
+    "graphs",
+    "dfs and similar"
+  ],
+  "ladderBlocks": [
+    46
+  ],
+  "modules": [
+    "C07",
+    "C08"
+  ],
+  "sectionOrder": [
+    "GR-02.01",
+    "GR-02.02",
+    "GR-02.03",
+    "GR-02.04",
+    "GR-02.05",
+    "GR-02.06"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.11–12 Basics of graphs, Graph traversal (119–131)",
+      "pages": [
+        119,
+        131
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "7.1–7.2 (98–106)",
+      "pages": [
+        98,
+        106
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.5–6 (205–249)",
+      "pages": [
+        205,
+        249
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "4.2 (225–232)",
+      "pages": [
+        225,
+        232
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(215–223)",
+      "pages": [
+        215,
+        223
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "127–131",
+      "pages": [
+        127,
+        131
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "103–106",
+      "pages": [
+        103,
+        106
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "CP4-1 continuation",
+      "pages": [
+        253,
+        253
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "217–249, 296",
+      "pages": [
+        217,
+        249
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ERK",
+      "section": "ERK continuation",
+      "pages": [
+        296,
+        296
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "724–745",
+      "pages": [
+        724,
+        745
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "104–123",
+      "pages": [
+        104,
+        123
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "226–243",
+      "pages": [
+        226,
+        243
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "EPI",
+      "section": "31, 83",
+      "pages": [
+        31,
+        31
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "EPI",
+      "section": "EPI continuation",
+      "pages": [
+        83,
+        83
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1829/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:217/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:893/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1033/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:948/A",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:862/B",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:755/C",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1167/C",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1948/C",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:115/A",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Depth-first search",
+      "url": "https://en.wikipedia.org/wiki/Depth-first_search",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Breadth-first search",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Flood fill",
+      "url": "https://en.wikipedia.org/wiki/Flood_fill",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Component (graph theory)",
+      "url": "https://en.wikipedia.org/wiki/Component_(graph_theory)",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Bipartite graph",
+      "url": "https://en.wikipedia.org/wiki/Bipartite_graph",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Queue (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "GR-01",
+    "GR-03",
+    "GR-04",
+    "GR-06",
+    "GR-07",
+    "TR-01",
+    "DS-06",
+    "SRC-07",
+    "ADH-01"
+  ]
+}

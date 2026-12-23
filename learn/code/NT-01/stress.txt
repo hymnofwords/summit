@@ -1,0 +1,20 @@
+result: PASS
+tests: 4000
+edgeCases: 30
+seed: 20261229
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: countdiv.cpp=sha256:7f3e693f1e7a26147fd78b690285e51888a70201332a7737039f568de10ac156 digits.cpp=sha256:4bd4d6a2bc84f83017c73ad1770473e8a0fdd8482a9d2f691b1780e1be0a2eff divisors.cpp=sha256:324eb545c1ade53c7281185f8396f6748242cfc482a8c26f9156550987c30dd2 floorq.brute.cpp=sha256:26082bc23b5e3868f39f023b30bac84d48a2f589525c06de61e52400a6876afd floorq.contest.cpp=sha256:ac7a307b93197f043a07faef090779a6ac1115640044b52523bc9337a0a97a1d floorq.edge.txt=sha256:40d08561fe33fe48fd070b26cbc905b30a697ce2a4bba5bd5579a372f7b00702 floorq.gen.cpp=sha256:2cba9ca5af726e2465144d52e687e17d042a2d1db699bc14fcae266925131d29 floorq.teach.cpp=sha256:d94eeface7e5996697f24d95fa2ab732d139a6460681d9a5eddb0c8251fd50f3 floors.cpp=sha256:2445d6600aef6cbe7509b7637632abdb2a1a12c340a6b7639b0f4c787b85e9f6 gcdlcm.cpp=sha256:60d3d443b759d12e56c8dade1e038c46a5829a953b539b79cd3638d821caa79c harshad.brute.cpp=sha256:06e72d13d00657ae225c358a13c4fb55a607345155560e7d1d561836b4f7ddd0 harshad.contest.cpp=sha256:26797d066d2ff7d79a094d98da962a997bdbe77b0bccc44afe6bcedb22ff36ac harshad.edge.txt=sha256:63ca6ef4f7333b12be89dbffb4dee330d2833c949c474da8c5b15f55948d6f90 harshad.gen.cpp=sha256:6c09d15bc1bf2d237bfd0271e05c6a2c14c5b6456342f224f8800585cb1be279 harshad.teach.cpp=sha256:9aac89dcca7f67e1135b9fd126b2e7973d18c04c85cd2642e39ec388f5ad35bc pairs.brute.cpp=sha256:1c4dbe5253e819a1fb94f2a9d507a2b718ede7e9cef16e2ca64560ea8e13988f pairs.contest.cpp=sha256:abeb4ec9305fdb4864fe49a8bf9209f6f61ab84718a3fa6ea9bb9e026a3a8c41 pairs.edge.txt=sha256:fc8d0d366f5c594950801cbc630aa6d430e936ae5c3d59e50e82b056e0997cd3 pairs.gen.cpp=sha256:bc73fefa8840c3e4131197d11ab9a01ce2c3e201f3256f0e4c8c783fc33bd30f pairs.teach.cpp=sha256:07af7e10b71301d09166f14c49eaf89dd3cd3441a9be3502f48b2cde46063e0a parity.cpp=sha256:dff3600704fff3555040885e2479f3fac7104c3e392fb25ce7d1ed9237cf5e07 snippets.cpp=sha256:9467addcc64810b25e3e97ecafd318f5dde41d60492657ba1669c8edc464f72b tiles.brute.cpp=sha256:bba0af9d4aa522f0df9d71846e2b70624f4410f9fc4274964bd7ec109e0bdc16 tiles.contest.cpp=sha256:e687489c0d8f4197a36981a923f1c853f132af20b6a20989033c9d039a5639de tiles.edge.txt=sha256:48e68dde01359bc03d4f127b99499a6e0a52287b57316316ebde5038b371adb3 tiles.gen.cpp=sha256:de7fd1d37268772fdee54643ef4711e21997658eb422dee023736dd55e022235 tiles.teach.cpp=sha256:e37a4bf248d9f80aaf2953e5dfcb7504e5d3e9618d4e15d750bb20ae403637d5
+testedAt: 2026-12-21T05:10:03Z
+# suite pairs: 1000 random + 7 edge, targets pairs.teach.cpp, pairs.contest.cpp vs pairs.brute.cpp
+# suite floorq: 1000 random + 6 edge, targets floorq.teach.cpp, floorq.contest.cpp vs floorq.brute.cpp
+# suite harshad: 1000 random + 8 edge, targets harshad.teach.cpp, harshad.contest.cpp vs harshad.brute.cpp
+# suite tiles: 1000 random + 9 edge, targets tiles.teach.cpp, tiles.contest.cpp vs tiles.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace parity.trace.md regenerated from parity.cpp
+# trace floors.trace.md regenerated from floors.cpp
+# trace digits.trace.md regenerated from digits.cpp
+# trace gcdlcm.trace.md regenerated from gcdlcm.cpp
+# trace divisors.trace.md regenerated from divisors.cpp
+# trace countdiv.trace.md regenerated from countdiv.cpp

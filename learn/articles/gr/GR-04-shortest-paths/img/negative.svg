@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="A negative road breaks the settled rule">
+<title>A negative road breaks the settled rule</title>
+<desc>Three towns: start S, A and B. The road from S to A costs three, from S to B costs four, and from B to A costs minus three. Dijkstra settles A at distance three before it looks at B, but the route through B costs only one.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Dijkstra settles A at 3 because 3 &lt; 4. The route through B costs 4 - 3 = 1, but A is already closed</text>
+<rect x="98" y="158" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">S</text>
+<rect x="338" y="68" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="338" y="248" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="275.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<line x1="140.599" y1="172.275" x2="339.401" y2="97.7247" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="333.401,91.7247 339.401,97.7247 333.401,103.725" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="226" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<line x1="140.599" y1="187.725" x2="339.401" y2="262.275" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="333.401,256.275 339.401,262.275 333.401,268.275" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="226" y="243" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<line x1="360" y1="248" x2="360" y2="112" stroke="var(--dg-bad)" stroke-width="3"/>
+<polyline points="354,118 360,112 366,118" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="382" y="180" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">-3</text>
+<rect x="500" y="130" width="190" height="80" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="595" y="168" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">settled A = 3</text>
+<text x="595" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the true answer is 1</text>
+<text x="360" y="322" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">with a negative road, a farther town can still lead to a nearer one: the order of settling no longer means anything</text>
+</svg>

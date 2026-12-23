@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="erase(find(x)) takes one marble; erase(x) tips out all of one colour">
+<title>erase(find(x)) takes one marble; erase(x) tips out all of one colour</title>
+<desc>A jar holding four marbles: red, red, red and blue. On the left, erase of find red removes one red and leaves two reds and one blue. On the right, erase of red removes all three reds and leaves one blue.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a multiset is a jar of marbles</text>
+<rect x="20" y="60" width="190" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="88" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R  R  R  B</text>
+<text x="115" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the jar</text>
+<line x1="210" y1="90" x2="470" y2="90" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="464,84 470,90 464,96" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="80" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">erase(find(R))</text>
+<rect x="470" y="60" width="190" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="565" y="88" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R  R  B</text>
+<text x="565" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one marble gone</text>
+<rect x="20" y="160" width="190" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="115" y="188" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R  R  R  B</text>
+<text x="115" y="207" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the jar</text>
+<line x1="210" y1="190" x2="470" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="464,184 470,190 464,196" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">erase(R)</text>
+<rect x="470" y="160" width="190" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="565" y="188" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">B</text>
+<text x="565" y="207" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">every R gone</text>
+<text x="340" y="270" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the second call returns how many were removed: 3</text>
+</svg>

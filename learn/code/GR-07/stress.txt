@@ -1,0 +1,10 @@
+result: PASS
+tests: 1000
+edgeCases: 5
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:f5777aabc9a250a8ad5eec76dfea931c2c2745f7bee139379f4ede6ed199a20f edge.txt=sha256:9895936c411bb726b4cef76c32924fe459bb4af95c91e02c074a359bd4648887 gen.cpp=sha256:caf6fc5c70911348086dd0fa1ef9b0883a8f6364a195046afe1f08b0d9974c1a main.cpp=sha256:4e54d6cf0de37e4823f580c6cebdb3a2d43ec5ed008ef513fc97b54d75ea18a9
+testedAt: 2026-12-22T11:20:09Z
+# suite SCC and functional graphs: 1000 random + 5 edge, targets main.cpp vs brute.cpp

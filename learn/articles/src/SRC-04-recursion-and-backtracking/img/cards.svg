@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="Name cards on a table and a box of unused cards">
+<title>Name cards on a table and a box of unused cards</title>
+<desc>Three card slots. The first slot holds card 2, the other two are empty. A box holds the unused cards 1 and 3. The used flags show 2 as used. Trying card 1 next gives the list 2 1 and the box keeps card 3.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">fill the slots left to right with a card that is still in the box</text>
+<rect x="50" y="60" width="90" height="90" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="95" y="117.24" font-size="34" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="160" y="60" width="90" height="90" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="270" y="60" width="90" height="90" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="95" y="172" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 1</text>
+<text x="205" y="172" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 2</text>
+<text x="315" y="172" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slot 3</text>
+<text x="500" y="76" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">box of unused cards</text>
+<rect x="440" y="96" width="60" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="140.36" font-size="26" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="520" y="96" width="60" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="140.36" font-size="26" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="610" y="96" width="60" height="70" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="640" y="140.36" font-size="26" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="640" y="186" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">used</text>
+<line x1="470" y1="94" x2="320" y2="90" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="326,84 320,90 326,96" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="232" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">choose 1 for slot 2: used[1] = true, list is 2 1</text>
+<text x="340" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">come back: used[1] = false, put the card back in the box, try 3</text>
+<text x="340" y="292" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a list is complete when every slot is filled</text>
+</svg>

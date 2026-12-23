@@ -1,0 +1,84 @@
+{
+  "id": "ADH-13",
+  "title": "Hard interactive",
+  "aliases": [],
+  "summaryLine": "binary search against adaptive judges, discovering hidden graphs and permutations, randomised query strategies, ternary and golden-section search by queries, interactive games, counting the information needed, …, programs that run twice",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "interactive"
+  ],
+  "ladderBlocks": [
+    146
+  ],
+  "modules": [
+    "F09",
+    "G14"
+  ],
+  "sectionOrder": [
+    "ADH-13.01",
+    "ADH-13.02",
+    "ADH-13.03",
+    "ADH-13.04",
+    "ADH-13.05",
+    "ADH-13.06",
+    "ADH-13.07",
+    "ADH-13.08"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "9.31 (321)",
+      "pages": [
+        321,
+        321
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "MCS",
+      "section": "five-card trick (720–726)",
+      "pages": [
+        720,
+        726
+      ],
+      "role": "also",
+      "note": "Used in the section added on 23 December 2026"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1039/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1174/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1354/G",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1364/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1370/F2",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1491/F",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

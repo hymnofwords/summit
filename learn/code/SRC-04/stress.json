@@ -1,0 +1,16 @@
+{
+  "seed": 20270106,
+  "suites": [
+    {"name": "queens", "targets": ["queens.teach.cpp", "queens.contest.cpp"], "brute": "queens.brute.cpp", "gen": "queens.gen.cpp", "edge": "queens.edge.txt", "tests": 1000},
+    {"name": "subsetsum", "targets": ["subsetsum.teach.cpp", "subsetsum.contest.cpp"], "brute": "subsetsum.brute.cpp", "gen": "subsetsum.gen.cpp", "edge": "subsetsum.edge.txt", "tests": 1000},
+    {"name": "displace", "targets": ["displace.teach.cpp", "displace.contest.cpp"], "brute": "displace.brute.cpp", "gen": "displace.gen.cpp", "edge": "displace.edge.txt", "tests": 1000},
+    {"name": "choose", "targets": ["choose.teach.cpp", "choose.contest.cpp"], "brute": "choose.brute.cpp", "gen": "choose.gen.cpp", "edge": "choose.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "backtrack.cpp", "out": "backtrack.trace.md", "build": "release"},
+    {"src": "queens.cpp", "out": "queens.trace.md", "build": "release"},
+    {"src": "pruning.cpp", "out": "pruning.trace.md", "build": "release"},
+    {"src": "perms.cpp", "out": "perms.trace.md", "build": "release"},
+    {"src": "subsets.cpp", "out": "subsets.trace.md", "build": "release"}
+  ]
+}

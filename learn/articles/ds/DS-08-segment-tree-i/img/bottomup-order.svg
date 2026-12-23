@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410">
+<title>Non-power-of-two tree and query order</title>
+<desc>The logical order is ABCDEF. The stored root combines CDEF followed by AB to give CDEFAB. The inclusive full-range query takes left result AB and right result CDEF, producing ABCDEF.</desc>
+<text x="20" y="28" font-size="17" fill="var(--dg-text)" text-anchor="start" font-weight="700">Six leaves: the stored root can have a rotated order</text>
+<text x="20" y="60" font-size="14" fill="var(--dg-muted)" text-anchor="start">Array order</text>
+<rect x="170" y="40" width="70" height="42" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="205" y="67" font-size="20" fill="var(--dg-text)" text-anchor="middle" font-weight="700">A</text>
+<text x="205" y="97" font-size="12" fill="var(--dg-muted)" text-anchor="middle">t[6]</text>
+<rect x="250" y="40" width="70" height="42" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="285" y="67" font-size="20" fill="var(--dg-text)" text-anchor="middle" font-weight="700">B</text>
+<text x="285" y="97" font-size="12" fill="var(--dg-muted)" text-anchor="middle">t[7]</text>
+<rect x="330" y="40" width="70" height="42" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="365" y="67" font-size="20" fill="var(--dg-text)" text-anchor="middle" font-weight="700">C</text>
+<text x="365" y="97" font-size="12" fill="var(--dg-muted)" text-anchor="middle">t[8]</text>
+<rect x="410" y="40" width="70" height="42" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="445" y="67" font-size="20" fill="var(--dg-text)" text-anchor="middle" font-weight="700">D</text>
+<text x="445" y="97" font-size="12" fill="var(--dg-muted)" text-anchor="middle">t[9]</text>
+<rect x="490" y="40" width="70" height="42" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="525" y="67" font-size="20" fill="var(--dg-text)" text-anchor="middle" font-weight="700">E</text>
+<text x="525" y="97" font-size="12" fill="var(--dg-muted)" text-anchor="middle">t[10]</text>
+<rect x="570" y="40" width="70" height="42" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="605" y="67" font-size="20" fill="var(--dg-text)" text-anchor="middle" font-weight="700">F</text>
+<text x="605" y="97" font-size="12" fill="var(--dg-muted)" text-anchor="middle">t[11]</text>
+<rect x="170" y="116" width="310" height="47" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="490" y="116" width="150" height="47" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="325" y="145" font-size="18" fill="var(--dg-text)" text-anchor="middle" font-weight="700">t[2] = CDEF</text>
+<text x="565" y="145" font-size="18" fill="var(--dg-text)" text-anchor="middle" font-weight="700">t[3] = AB</text>
+<text x="20" y="140" font-size="14" fill="var(--dg-muted)" text-anchor="start">Stored children</text>
+<line x1="325" y1="163" x2="405" y2="188" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="565" y1="163" x2="405" y2="188" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="235" y="188" width="340" height="45" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="405" y="216" font-size="20" fill="var(--dg-text)" text-anchor="middle" font-weight="700">t[1] = CDEFAB</text>
+<text x="20" y="215" font-size="14" fill="var(--dg-muted)" text-anchor="start">Stored root</text>
+<text x="20" y="267" font-size="14" fill="var(--dg-text)" text-anchor="start" font-weight="700">Full-range query: take complete sibling pairs, then preserve left-to-right order.</text>
+<rect x="90" y="282" width="270" height="44" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="400" y="282" width="270" height="44" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="225" y="310" font-size="18" fill="var(--dg-text)" text-anchor="middle" font-weight="700">left: AB</text>
+<text x="535" y="310" font-size="18" fill="var(--dg-text)" text-anchor="middle" font-weight="700">right: CDEF</text>
+<line x1="225" y1="326" x2="380" y2="345" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="535" y1="326" x2="380" y2="345" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="210" y="345" width="340" height="48" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="380" y="375" font-size="19" fill="var(--dg-text)" text-anchor="middle" font-weight="700">get(0, 5) = ABCDEF</text>
+</svg>

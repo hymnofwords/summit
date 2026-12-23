@@ -1,0 +1,196 @@
+{
+  "id": "CMB-04",
+  "title": "Combinatorics III",
+  "aliases": [
+    "count numbers divisible by none of",
+    "at least one of these conditions",
+    "inclusion exclusion over bitmasks",
+    "count with forbidden properties",
+    "up to 18 conditions",
+    "surjections",
+    "alternating sum over subsets",
+    "count up to rotation",
+    "necklaces",
+    "Burnside lemma",
+    "orbit counting",
+    "distinct under symmetry",
+    "average number of fixed points",
+    "Polya counting",
+    "completions of a bracket prefix",
+    "number of correct bracket sequences",
+    "reflection principle",
+    "ballot problem",
+    "Catalan with a start height",
+    "paths that never go below zero",
+    "balance",
+    "colour a grid up to rotation",
+    "square tiles rotated",
+    "four rotations of a board",
+    "orbits of cells",
+    "cube face colouring",
+    "count patterns under 90 degree turns",
+    "sum of binomials",
+    "hockey stick identity",
+    "Vandermonde convolution",
+    "sum of C(i,k) over i",
+    "simplify a double sum",
+    "prefix sums in Pascal triangle",
+    "combinatorial identity",
+    "permutations with limited displacement",
+    "p_i within d of i",
+    "window bitmask DP",
+    "forbidden positions",
+    "count seatings",
+    "assignment with constraints",
+    "profile DP on positions"
+  ],
+  "summaryLine": "inclusion–exclusion over subsets of conditions, Burnside's lemma (intro), bracket sequences with a fixed prefix, necklaces and grids up to rotation, identities (hockey stick, Vandermonde), counting restricted p…, from at least to exactly, min-max",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "combinatorics"
+  ],
+  "ladderBlocks": [
+    86
+  ],
+  "modules": [
+    "F11"
+  ],
+  "sectionOrder": [
+    "CMB-04.01",
+    "CMB-04.02",
+    "CMB-04.03",
+    "CMB-04.04",
+    "CMB-04.05",
+    "CMB-04.06",
+    "CMB-04.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Inclusion-exclusion\", \"Burnside's lemma\" (222–225)",
+      "pages": [
+        222,
+        225
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "11.2.3–11.2.4 (179–181)",
+      "pages": [
+        179,
+        181
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "5.2–5.3 Basic practice, Tricks of the trade (185–208)",
+      "pages": [
+        185,
+        208
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "Necklaces (382–395)",
+      "pages": [
+        382,
+        395
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "272–273",
+      "pages": [
+        272,
+        273
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CM",
+      "section": "166–208",
+      "pages": [
+        166,
+        208
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1327/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1228/E",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:839/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:785/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1342/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1332/E",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Inclusion-exclusion",
+      "url": "https://cp-algorithms.com/combinatorics/inclusion-exclusion.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Burnside and Polya",
+      "url": "https://cp-algorithms.com/combinatorics/burnside.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Bracket sequences",
+      "url": "https://cp-algorithms.com/combinatorics/bracket_sequences.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Binomial coefficients",
+      "url": "https://cp-algorithms.com/combinatorics/binomial-coefficients.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Catalan numbers",
+      "url": "https://cp-algorithms.com/combinatorics/catalan-numbers.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "CMB-02",
+    "CMB-03",
+    "DP-04",
+    "DP-06",
+    "PRB-01"
+  ]
+}

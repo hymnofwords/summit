@@ -1,0 +1,215 @@
+{
+  "seed": 20270116,
+  "suites": [
+    {
+      "name": "primecount",
+      "targets": [
+        "primecount.teach.cpp",
+        "primecount.contest.cpp"
+      ],
+      "brute": "primecount.brute.cpp",
+      "gen": "primecount.gen.cpp",
+      "edge": "primecount.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "factor",
+      "targets": [
+        "factor.teach.cpp",
+        "factor.contest.cpp"
+      ],
+      "brute": "factor.brute.cpp",
+      "gen": "factor.gen.cpp",
+      "edge": "factor.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "omega3",
+      "targets": [
+        "omega3.teach.cpp",
+        "omega3.contest.cpp"
+      ],
+      "brute": "omega3.brute.cpp",
+      "gen": "omega3.gen.cpp",
+      "edge": "omega3.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "bigfact",
+      "targets": [
+        "bigfact.teach.cpp",
+        "bigfact.contest.cpp"
+      ],
+      "brute": "bigfact.brute.cpp",
+      "gen": "bigfact.gen.cpp",
+      "edge": "bigfact.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "highly",
+      "targets": [
+        "highly.teach.cpp",
+        "highly.contest.cpp"
+      ],
+      "brute": "highly.brute.cpp",
+      "gen": "highly.gen.cpp",
+      "edge": "highly.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "abundant",
+      "targets": [
+        "abundant.teach.cpp",
+        "abundant.contest.cpp"
+      ],
+      "brute": "abundant.brute.cpp",
+      "gen": "abundant.gen.cpp",
+      "edge": "abundant.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "samemod",
+      "targets": [
+        "samemod.teach.cpp",
+        "samemod.contest.cpp"
+      ],
+      "brute": "samemod.brute.cpp",
+      "gen": "samemod.gen.cpp",
+      "edge": "samemod.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "gcdsub",
+      "targets": [
+        "gcdsub.teach.cpp",
+        "gcdsub.contest.cpp"
+      ],
+      "brute": "gcdsub.brute.cpp",
+      "gen": "gcdsub.gen.cpp",
+      "edge": "gcdsub.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "kth",
+      "targets": [
+        "kth.teach.cpp",
+        "kth.contest.cpp"
+      ],
+      "brute": "kth.brute.cpp",
+      "gen": "kth.gen.cpp",
+      "edge": "kth.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "divcount",
+      "targets": [
+        "divcount.teach.cpp",
+        "divcount.contest.cpp"
+      ],
+      "brute": "divcount.brute.cpp",
+      "gen": "divcount.gen.cpp",
+      "edge": "divcount.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "sqpairs",
+      "targets": [
+        "sqpairs.teach.cpp",
+        "sqpairs.contest.cpp"
+      ],
+      "brute": "sqpairs.brute.cpp",
+      "gen": "sqpairs.gen.cpp",
+      "edge": "sqpairs.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "lockers",
+      "targets": [
+        "lockers.teach.cpp",
+        "lockers.contest.cpp"
+      ],
+      "brute": "lockers.brute.cpp",
+      "gen": "lockers.gen.cpp",
+      "edge": "lockers.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "sieve.trace.cpp",
+      "out": "sieve.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "spf.trace.cpp",
+      "out": "spf.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "trial.trace.cpp",
+      "out": "trial.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "divisors.trace.cpp",
+      "out": "divisors.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "records.trace.cpp",
+      "out": "records.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "gcd.trace.cpp",
+      "out": "gcd.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "groups.trace.cpp",
+      "out": "groups.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "harmonic.trace.cpp",
+      "out": "harmonic.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "squarefree.trace.cpp",
+      "out": "squarefree.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "lockers.trace.cpp",
+      "out": "lockers.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "sieve.run.cpp",
+      "build": "release",
+      "out": "sieve.run.md"
+    },
+    {
+      "src": "harmonic.run.cpp",
+      "build": "release",
+      "out": "harmonic.run.md"
+    },
+    {
+      "src": "trial.run.cpp",
+      "build": "release",
+      "out": "trial.run.md"
+    },
+    {
+      "src": "highly.run.cpp",
+      "build": "release",
+      "out": "highly.run.md"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "seed": 20270112,
+  "suites": [
+    {
+      "name": "speed",
+      "targets": [
+        "speed.teach.cpp",
+        "speed.contest.cpp"
+      ],
+      "brute": "speed.brute.cpp",
+      "gen": "speed.gen.cpp",
+      "edge": "speed.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "tents",
+      "targets": [
+        "tents.teach.cpp",
+        "tents.contest.cpp"
+      ],
+      "brute": "tents.brute.cpp",
+      "gen": "tents.gen.cpp",
+      "edge": "tents.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "groups",
+      "targets": [
+        "groups.teach.cpp",
+        "groups.contest.cpp"
+      ],
+      "brute": "groups.brute.cpp",
+      "gen": "groups.gen.cpp",
+      "edge": "groups.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ribbons",
+      "targets": [
+        "ribbons.teach.cpp",
+        "ribbons.contest.cpp"
+      ],
+      "brute": "ribbons.brute.cpp",
+      "gen": "ribbons.gen.cpp",
+      "edge": "ribbons.edge.txt",
+      "tests": 1000,
+      "compare": "float:1e-6"
+    },
+    {
+      "name": "squares",
+      "targets": [
+        "squares.teach.cpp",
+        "squares.contest.cpp"
+      ],
+      "brute": "squares.brute.cpp",
+      "gen": "squares.gen.cpp",
+      "edge": "squares.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "kpair",
+      "targets": [
+        "kpair.main.cpp"
+      ],
+      "brute": "kpair.brute.cpp",
+      "gen": "kpair.gen.cpp",
+      "edge": "kpair.edge.txt",
+      "tests": 1000,
+      "compare": "tokens"
+    },
+    {
+      "name": "mean",
+      "targets": [
+        "mean.main.cpp"
+      ],
+      "brute": "mean.brute.cpp",
+      "gen": "mean.gen.cpp",
+      "edge": "mean.edge.txt",
+      "tests": 1000,
+      "compare": "float:1e-6"
+    }
+  ],
+  "traces": [
+    {
+      "src": "cake.trace.cpp",
+      "out": "cake.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "speed.trace.cpp",
+      "out": "speed.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "tents.trace.cpp",
+      "out": "tents.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "groups.trace.cpp",
+      "out": "groups.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "ribbons.trace.cpp",
+      "out": "ribbons.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "prefix2d.trace.cpp",
+      "out": "prefix2d.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "ormax.trace.cpp",
+      "out": "ormax.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "bottleneck.trace.cpp",
+      "out": "bottleneck.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "ancestor.trace.cpp",
+      "out": "ancestor.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "tank.trace.cpp",
+      "out": "tank.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "flips.run.cpp",
+      "build": "release",
+      "out": "flips.run.md"
+    },
+    {
+      "src": "checks.run.cpp",
+      "build": "release",
+      "out": "checks.run.md"
+    },
+    {
+      "src": "loops.run.cpp",
+      "build": "release",
+      "out": "loops.run.md"
+    }
+  ]
+}

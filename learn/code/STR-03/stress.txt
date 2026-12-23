@@ -1,0 +1,32 @@
+result: PASS
+tests: 11000
+edgeCases: 48
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: 01.cpp=sha256:a764ae5245aeac99bf4f04e5f71586957962ea9fca2767358a44a8670958d412 01.edge=sha256:502b48ced9b765f1a66df59ce48c05a0a0e7681f687e73346e6ca774b910dbb3 01b.cpp=sha256:086458959c0134e8c6c334b5cd7e426751a8591b133e4edd370a5ac3d274d220 01c.cpp=sha256:2dab3e19a3c8f687d15614b6dcd3c2be50f449ef70517a5bf6f002c2b810df4a 01c.edge=sha256:aeb0bbdd6d6b0145124a8ff6216a4b644647fcdaed0ca65e174107d315293273 01cb.cpp=sha256:a384ab98eed295cdec54adea07b6dfb9d571af793aca11c062913d05be3ca066 01cg.cpp=sha256:8d1c946729330379fa3accda2a572ef63b40082190b6ef1971c9065d9d15b37e 01g.cpp=sha256:f2ceba2148dbaa5ab3a836c32c9078bb5c413448c4010bc74498fd6f8af40e69 02.cpp=sha256:dbdc45b573d6158cdb365e39fec0a3993bbc46c890eaa695016b9a124898fb36 02.edge=sha256:1a5f1864689eab59ca0c1e5b944283a867ee8448509f061a8c91d57616c22521 02b.cpp=sha256:fcc49d75add96a64cbe66f8a5dc10c229e9cf147bb4df35ee6ea515aa0a175d8 02g.cpp=sha256:83626c2ed062bea877070b2fa0bdfe07033a54b9cbc55b35fef5786c6e665586 02m.cpp=sha256:b77d7f09ab245d7d4b9718ef86daeb6de69efd8dc1ba5ed823057016e249438f 02m.edge=sha256:85864e040b3bade62d15d2b207fa84bca2c24b4ed7c3705b184e038717dff4a7 02mb.cpp=sha256:7c1c057b024100f2744d310addaf4ad22662e3889a858a178eeb92b429251a12 02mg.cpp=sha256:9a2d91b29bdf39a233025228500b8bee0f2c5a544800ad14f7a1ab77c1cb0a08 03.cpp=sha256:91ad96b6c652c40ed039d90e2a41c582d6873ed7b762d1467a1bf7a2047e4307 03.edge=sha256:bf133a6ec06ce51b017efbcae538b794099c5214ddf2381b5d33b7f5c158a0e9 03b.cpp=sha256:e4d0e204334d1b3177fb498ad6d655555068c382258a47a29565c96d62ea1b7b 03g.cpp=sha256:80eae2a7fead779cdc7f6fbc0d768ddf3ca870b6816c6d718a2ed926935b5e6e 03m.cpp=sha256:8d27a3562e66038053dca95bf2edcf97200c6390b36d4799654bd66576087e4c 03mb.cpp=sha256:844109ffb5d4d1b52712fac68060b5e0b596a2ed6ccdad5082fb59493bc532d7 04.cpp=sha256:a2015bec0cfc7899b14abc0a0a1794f8f0565ca6fd484a242b910f67ef01a72a 04.edge=sha256:e261a92f274aec34777076eaa3d491a405f6903390158036052b5afcee9a38c5 04b.cpp=sha256:c851f7fda1bb751738135e4cd847ae90107829955070d81888210ee4ad6aaff5 04e.cpp=sha256:b96bef9b97603dc78f9315e8cf6fc6d1f76cf6d452d949d9be1b0abd079c4153 04e.edge=sha256:383ccc2844a4d8d68cb915f3749bbf7bd286c8c009fb8e6146d9a9f646ebdb27 04eb.cpp=sha256:7334cb5b87a58f060018396de9314316d205a92821a020ea4151561278998c95 04eg.cpp=sha256:f46e1aa2ae826bb85bab81ddb0f8ea647d7badf5d04fa1999923d0bd188e5ed3 04g.cpp=sha256:e73f3f546bb1ceecc74d2b49783a76107fb5a05c1ac5c8621ac53909537e725b 05.cpp=sha256:d762aeff4c8d2325cedef98d00ae2db68f213a1374f99fc12d41d2739998a0a0 05.edge=sha256:9b7a19b49724c3d074e537f447d19ecd0ead9bb9de304e9363b453a611096ce7 05b.cpp=sha256:e9f9df959678a0dac7c32bcfe8aba21eeb0883d55df7d28cbec649d37188a7f9 05g.cpp=sha256:47842331da687167f44ab1eddbf0d21a9f66c0bc361b3bbb72e43cbc65077fac 06.cpp=sha256:a5f4e491dba6d18809958ac9604d14e1250ee52e3e9b6441aaefe04eac71a2a9 06.edge=sha256:fc5f092a293bc091d82ca8a1b49822b809228d6b935fb06ac21d298717549f6c 06b.cpp=sha256:57b1d9cc8bb8f0a4a20887ace753a6dd64c79a7f01216d3b9c3dd009e443a0b3 06g.cpp=sha256:e770255a58b1b3e4b41ce6d61150734d687001e51b2fb3b1e21d1ffaa07aa02b 06r.cpp=sha256:5ae31691f6a082fb9457c24c5cc5d9a51ede61f387d3ea9a04976592bee9bb03 06r.edge=sha256:3ef29081e9d0744b9d4224d9eabde4229e142d35bb8adcbb5a019d8a8ba79c2f 06rb.cpp=sha256:dff93eb964280119f79bafe84bc03d621019e0d4b486e7c1e1a018f4b7ee6f91 06rg.cpp=sha256:80eae2a7fead779cdc7f6fbc0d768ddf3ca870b6816c6d718a2ed926935b5e6e teach01.cpp=sha256:b79e6cfa6f11a9d3be80511e54235f9bcaf7ac6645d17ac4c89dd5e28ceeddd8 teach02.cpp=sha256:f98224b8807578b3bd9d3e587ec504744e0a53d6a55b3ccf450fb5bd0c622dd2 teach03.cpp=sha256:c7df0d13a08f4c588ddbc549a4589188912b38b6ebf58ee290bcfc7d4eb3742d teach04.cpp=sha256:a515e3cdc6055631c074ea29dd103632bd8cb5549498ef230a2ace88da504583 teach05.cpp=sha256:8f518c7af8dfc1e6353d909f9d5b9eb89e2991cf3542def0b926de6cf908aa7e teach06.cpp=sha256:ee499abaf64eec02b71e2d5aa4e47efa403f2bee134c27a6733053ea2da4715c tr01.cpp=sha256:7f669bc7e4d48862e61b2f11280b235cc682ae879b7f44f81c3f2240fe26d4eb tr02.cpp=sha256:afb537d67fe492c42c634945c772de56b3c77cec92ee87455b4807d8e5e5a290 tr03.cpp=sha256:5ba4eb4187b091d042fc142d44ec10a09e941bf5f346fed154d45cce0c8f592f tr04.cpp=sha256:bdd35dd69432e4db3a80e23f475b1c6f3b70f54c1257a007e6bb8829f626e68c tr05.cpp=sha256:862f1d85ffee528d22f40d04147bce49c2c6940023d2b035f8c8514e0a195252 tr06.cpp=sha256:f298870c981eae9d01627d1cd80c98bedad76acd12e5ec2c5f19697eeec1e305
+testedAt: 2026-12-22T12:17:23Z
+# suite trie autocomplete: 1000 random + 4 edge, targets 01.cpp vs 01b.cpp
+# suite trie splits: 1000 random + 4 edge, targets 01c.cpp vs 01cb.cpp
+# suite xor pairs: 1000 random + 4 edge, targets 02.cpp vs 02b.cpp
+# suite xor blocks: 1000 random + 4 edge, targets 02m.cpp vs 02mb.cpp
+# suite append to palindrome: 1000 random + 5 edge, targets 03.cpp vs 03b.cpp
+# suite manacher queries: 1000 random + 5 edge, targets 03m.cpp vs 03mb.cpp
+# suite one change: 1000 random + 4 edge, targets 04.cpp vs 04b.cpp
+# suite editable: 1000 random + 2 edge, targets 04e.cpp vs 04eb.cpp
+# suite blocks: 1000 random + 5 edge, targets 05.cpp vs 05b.cpp
+# suite bracelets: 1000 random + 6 edge, targets 06.cpp vs 06b.cpp
+# suite min rotation: 1000 random + 5 edge, targets 06r.cpp vs 06rb.cpp
+# compile+run teach01.cpp: release and checking builds clean
+# compile+run teach02.cpp: release and checking builds clean
+# compile+run teach03.cpp: release and checking builds clean
+# compile+run teach04.cpp: release and checking builds clean
+# compile+run teach05.cpp: release and checking builds clean
+# compile+run teach06.cpp: release and checking builds clean
+# trace 01.trace.md regenerated from tr01.cpp
+# trace 02.trace.md regenerated from tr02.cpp
+# trace 03.trace.md regenerated from tr03.cpp
+# trace 04.trace.md regenerated from tr04.cpp
+# trace 05.trace.md regenerated from tr05.cpp
+# trace 06.trace.md regenerated from tr06.cpp

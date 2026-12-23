@@ -1,0 +1,80 @@
+{
+  "id": "DP-05",
+  "title": "Digit DP",
+  "aliases": [],
+  "summaryLine": "state (position, tight flag, started flag, extra data), counting in [a, b] as f(b) − f(a − 1), leading zeros, digit sums modulo D, no two equal neighbouring digits",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [
+    "dp"
+  ],
+  "ladderBlocks": [
+    79
+  ],
+  "modules": [
+    "E03"
+  ],
+  "sectionOrder": [
+    "DP-05.01",
+    "DP-05.02",
+    "DP-05.03",
+    "DP-05.04",
+    "DP-05.05"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "\"Digit DP\" (171–173)",
+      "pages": [
+        171,
+        173
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "6.3.3 hill numbers (PDF 67)",
+      "pages": [
+        67,
+        67
+      ],
+      "role": "also",
+      "note": "Extra digit DP state example"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc154_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc336_e",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc208_e",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:tdpc_number",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc235_f",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc317_f",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

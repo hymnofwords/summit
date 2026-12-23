@@ -1,0 +1,12 @@
+{
+  "seed": 20261222,
+  "suites": [
+    { "name": "blossom", "targets": ["main.cpp"], "brute": "brute.cpp", "gen": "gen.cpp", "edge": "edge.txt", "tests": 3000 },
+    { "name": "rank", "targets": ["tutte.cpp"], "brute": "brute_size.cpp", "gen": "gen_big.cpp", "tests": 500 }
+  ],
+  "traces": [
+    { "src": "trace.cpp", "input": "01.in", "out": "01.trace.md" },
+    { "src": "trace.cpp", "input": "02.in", "out": "02.trace.md" }
+  ],
+  "runs": [ { "src": "trap.cpp", "build": "release", "out": "trap.run.md" } ]
+}

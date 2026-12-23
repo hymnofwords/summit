@@ -1,0 +1,68 @@
+{
+  "id": "TR-06",
+  "title": "Small-to-large and DSU on tree",
+  "aliases": [],
+  "summaryLine": "every element moves O(log n) times, the \"sack\" technique, tree knapsack in O(n²) total, counting paths by merging child data, merging maps of depths, long-path decomposition",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "trees",
+    "dsu"
+  ],
+  "ladderBlocks": [
+    102
+  ],
+  "modules": [
+    "E06"
+  ],
+  "sectionOrder": [
+    "TR-06.01",
+    "TR-06.02",
+    "TR-06.03",
+    "TR-06.04",
+    "TR-06.05",
+    "TR-06.06"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "10.2.4 Merging data structures (161–163)",
+      "pages": [
+        161,
+        163
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc239_e",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc329_f",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc359_g",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1709/E",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc163_f",
+      "order": 5
+    }
+  ],
+  "external": [],
+  "related": []
+}

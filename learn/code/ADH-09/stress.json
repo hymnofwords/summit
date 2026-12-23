@@ -1,0 +1,124 @@
+{
+ "seed": 20261223,
+ "suites": [
+  {
+   "name": "phones",
+   "targets": [
+    "phones.teach.cpp",
+    "phones.contest.cpp"
+   ],
+   "brute": "phones.brute.cpp",
+   "gen": "phones.gen.cpp",
+   "edge": "phones.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "drops",
+   "targets": [
+    "drops.teach.cpp",
+    "drops.contest.cpp"
+   ],
+   "brute": "drops.brute.cpp",
+   "gen": "drops.gen.cpp",
+   "edge": "drops.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "runnerup",
+   "targets": [
+    "runnerup.teach.cpp",
+    "runnerup.contest.cpp"
+   ],
+   "brute": "runnerup.brute.cpp",
+   "gen": "runnerup.gen.cpp",
+   "edge": "runnerup.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "hill",
+   "targets": [
+    "ternary.teach.cpp",
+    "slope.teach.cpp",
+    "fib.contest.cpp"
+   ],
+   "brute": "hill.brute.cpp",
+   "gen": "hill.gen.cpp",
+   "edge": "hill.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "faulty",
+   "targets": [
+    "faulty.teach.cpp",
+    "faulty.contest.cpp"
+   ],
+   "brute": "faulty.brute.cpp",
+   "gen": "faulty.gen.cpp",
+   "edge": "faulty.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "keyholder",
+   "targets": [
+    "keyholder.teach.cpp",
+    "keyholder.contest.cpp"
+   ],
+   "brute": "keyholder.brute.cpp",
+   "gen": "keyholder.gen.cpp",
+   "edge": "keyholder.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "oddcoin",
+   "targets": [
+    "oddcoin.teach.cpp"
+   ],
+   "brute": "oddcoin.brute.cpp",
+   "gen": "oddcoin.gen.cpp",
+   "edge": "oddcoin.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "budget.trace.cpp",
+   "out": "budget.trace.md"
+  },
+  {
+   "src": "runnerup.trace.cpp",
+   "out": "runnerup.trace.md"
+  },
+  {
+   "src": "fib.trace.cpp",
+   "out": "fib.trace.md"
+  },
+  {
+   "src": "faulty.trace.cpp",
+   "out": "faulty.trace.md"
+  },
+  {
+   "src": "adversary.trace.cpp",
+   "out": "adversary.trace.md"
+  },
+  {
+   "src": "keyholder.trace.cpp",
+   "out": "keyholder.trace.md"
+  },
+  {
+   "src": "optimal.trace.cpp",
+   "out": "optimal.trace.md"
+  },
+  {
+   "src": "queries.trace.cpp",
+   "out": "queries.trace.md"
+  },
+  {
+   "src": "mistakes.trace.cpp",
+   "out": "mistakes.trace.md"
+  },
+  {
+   "src": "oddcoin.trace.cpp",
+   "out": "oddcoin.trace.md"
+  }
+ ]
+}

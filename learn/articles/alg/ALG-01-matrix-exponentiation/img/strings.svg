@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Which letter may follow which">
+<title>Which letter may follow which</title>
+<desc>After a the next letter may be a or b; after b only a.</desc>
+<rect x="170" y="80" width="60" height="60" rx="30" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="117.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="410" y="80" width="60" height="60" rx="30" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="117.2" font-size="20" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<line x1="232" y1="95" x2="408" y2="95" stroke="var(--dg-edge-hi)" stroke-width="2.2"/>
+<polyline points="402,89 408,95 402,101" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="408" y1="128" x2="232" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2.2"/>
+<polyline points="238,122 232,128 238,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="175" y1="85" x2="185" y2="35" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="179,41 185,35 191,41" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="185" y1="35" x2="215" y2="80" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="209,74 215,80 221,74" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="22" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a after a</text>
+<text x="470" y="180" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">no b after b</text>
+</svg>

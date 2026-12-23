@@ -1,0 +1,11 @@
+result: PASS
+tests: 2000
+edgeCases: 9
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:504c6c7c2072ca6418b66527d5bbd638dc586e5ce5ebaacebc5190eb3dc6a9f8 edge.txt=sha256:6504707429b836e5e3534d41f47668e725826a4955c855227deefce48d446473 gen.cpp=sha256:b8f79f7d7d4d22ec44e10bad4383d2a91dedf5214b2c0a1e499693145b4621f3 longpath.brute.cpp=sha256:d975ca44685e0609147fe1e97082b2f87eb85f7029837dd0d597e767700bc472 longpath.edge.txt=sha256:50e8e726fe57ae3d649aebd33e455b3c12ca4ac65c0c10b964449c8bef5dd6a3 longpath.gen.cpp=sha256:b25f0f764e7886ab4daf5078f7c6c5bb67eb657681f2088a5281c34c9c9376fb longpath.main.cpp=sha256:60a41322ce477926e25d41aa848d29c11f55af2e5dd968fe0f9cf446fcdc7f7b main.cpp=sha256:a2c758256c98913228df9a4da99b7369881e6ef56e498279ccd2a1cec33548f8
+testedAt: 2026-12-23T03:59:13Z
+# suite sack and merge: 1000 random + 5 edge, targets main.cpp vs brute.cpp
+# suite longpath: 1000 random + 4 edge, targets longpath.main.cpp vs longpath.brute.cpp

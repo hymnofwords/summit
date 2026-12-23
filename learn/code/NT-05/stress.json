@@ -1,0 +1,126 @@
+{
+ "seed": 20270707,
+ "suites": [
+  {
+   "name": "crt",
+   "targets": [
+    "crt.teach.cpp",
+    "crt.contest.cpp"
+   ],
+   "brute": "crt.brute.cpp",
+   "gen": "crt.gen.cpp",
+   "edge": "crt.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "lucas",
+   "targets": [
+    "lucas.teach.cpp",
+    "lucas.contest.cpp"
+   ],
+   "brute": "lucas.brute.cpp",
+   "gen": "lucas.gen.cpp",
+   "edge": "lucas.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "sieve",
+   "targets": [
+    "sieve.teach.cpp",
+    "sieve.contest.cpp"
+   ],
+   "brute": "sieve.brute.cpp",
+   "gen": "sieve.gen.cpp",
+   "edge": "sieve.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "coprime",
+   "targets": [
+    "coprime.teach.cpp",
+    "coprime.contest.cpp"
+   ],
+   "brute": "coprime.brute.cpp",
+   "gen": "coprime.gen.cpp",
+   "edge": "coprime.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "divisors",
+   "targets": [
+    "divisors.teach.cpp",
+    "divisors.contest.cpp"
+   ],
+   "brute": "divisors.brute.cpp",
+   "gen": "divisors.gen.cpp",
+   "edge": "divisors.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "josephus",
+   "targets": [
+    "josephus.teach.cpp",
+    "josephus.contest.cpp"
+   ],
+   "brute": "josephus.brute.cpp",
+   "gen": "josephus.gen.cpp",
+   "edge": "josephus.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cycles",
+   "targets": [
+    "cycles.teach.cpp",
+    "cycles.contest.cpp"
+   ],
+   "brute": "cycles.brute.cpp",
+   "gen": "cycles.gen.cpp",
+   "edge": "cycles.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "crt.trace.cpp",
+   "out": "crt.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "lucas.trace.cpp",
+   "out": "lucas.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sieve.trace.cpp",
+   "out": "sieve.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "coprime.trace.cpp",
+   "out": "coprime.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "divisors.trace.cpp",
+   "out": "divisors.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "josephus.trace.cpp",
+   "out": "josephus.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cycles.trace.cpp",
+   "out": "cycles.trace.md",
+   "build": "release"
+  }
+ ]
+}

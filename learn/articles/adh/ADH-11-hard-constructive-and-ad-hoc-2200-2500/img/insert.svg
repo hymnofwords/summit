@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Finding a slot without a sorted order">
+<title>Finding a slot without a sorted order</title>
+<desc>The line 1, 4, 2, 3 and the newcomer 5: two questions bracket a slot between 2 and 3.</desc>
+<rect x="100" y="50" width="60" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="220" y="50" width="60" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<line x1="160" y1="70" x2="218" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="212,64 218,70 212,76" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="340" y="50" width="60" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="370" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<line x1="280" y1="70" x2="338" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="332,64 338,70 332,76" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="460" y="50" width="60" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<line x1="400" y1="70" x2="458" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="452,64 458,70 452,76" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="30" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">line: each beats the next</text>
+<rect x="400" y="150" width="60" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="430" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<line x1="430" y1="150" x2="430" y2="92" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="190" y="140" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2 beats 5: yes</text>
+<text x="190" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3 beats 5: no, so 5 beats 3</text>
+<text x="320" y="220" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">new line: 1, 4, 2, 5, 3</text>
+</svg>

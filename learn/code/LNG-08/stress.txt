@@ -1,0 +1,54 @@
+result: PASS
+tests: 10000
+edgeCases: 55
+seed: 20261219
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: bakery-bug.cpp=sha256:6300f6baf078fad646e5f4865a5f421a3ed15bcd1204e5dd6a2fda5753336330 bakery.brute.cpp=sha256:33375e3a62e79e63cf0cfcdd4162b6cde3796c010f3734d3eb8fcbb512a3d13f bakery.contest.cpp=sha256:7f5ecc899ef4eaa21d103049433ab32fc1452f7451af0a1b6dc15ef752c89e42 bakery.edge.txt=sha256:dc75d1c075d43b8f10186c458451fd1b9562a28e2688166c948fe3159d762b1c bakery.gen.cpp=sha256:24be630fee18dba5d5849b739d5d4fbf3c9d527c0a0ff621357ede317f15fd99 bakery.in=sha256:27b38c6dfa63d9daaffd912a58beaa9cfad517709cd832cecf3a6263a124034c bakery.teach.cpp=sha256:d6dc390f3e44c37cb24a49cf30ae3d0113849f9625dbae5c6fe6566435343876 closest-bug.cpp=sha256:cf16b6fd2aa6e50f5577e803d40f3a10a9313302ea9c421a62dcd1e11a790a8e closest.brute.cpp=sha256:9a8d9f421eb17d96ab16bd886d7319718443bf7a7713252452e86545e036f290 closest.contest.cpp=sha256:f936aff43d0d2dfad868da24741fc57245bebb4394de0aad8bd38d502ae71ffe closest.edge.txt=sha256:045b2238928cdb7790f55d791b658cbfba033511fe18e9767b14698a7dd460aa closest.gen.cpp=sha256:352df8613463ff9794a611be45e18b6966e2361194a3483be3f3f3eac564cdee closest.in=sha256:d1e6d925e2e1e7fe063f23b76cdeba1d45ad70a9d16d2a6f943bf84a04b3bbcd closest.teach.cpp=sha256:60e10062c889c7d54f6575f8f3eb07671300caa4874fbab41ecea281da3f4f08 closest.trace.cpp=sha256:582ee7f3d914098b737a65d39f357af432158af7e659c2d0dcebfd1d7d22593e countsum.brute.cpp=sha256:25063e2d1da79203edb337dd3d72e32e931faa95cbac879fcffc30f0c75fc72a countsum.contest.cpp=sha256:ca944b538701a0f4b19f896513c0e65cafca5a19974cb7426fff251e770fb817 countsum.edge.txt=sha256:6de4838ec4550d2504ab8960c2a4329b784523ba917da144543f380a6148301f countsum.gen.cpp=sha256:37a339b37d8096c3dc8f777a3297f4838072368ac7a0b83d2b18ed141d892033 countsum.teach.cpp=sha256:c1b2266fa8218ea163a3feb6eabcf3cf0d0444ca7a327643c56c98460d9a800f divcount.brute.cpp=sha256:21bdeedfedc74ff06a49129bc5471e4e84effbe00a3df2fa3192e572d3ebac25 divcount.contest.cpp=sha256:08c8977e41cfa8bfe7b0cc2a490a31dd8e58d8ba87206b95ff2f5c59133f626f divcount.edge.txt=sha256:eff0db160597886206f4f938e7e4da1c7b8535daad2d6140edbaf8c51c237b45 divcount.gen.cpp=sha256:7cacc5ee22a7017db3c190f3b21dcaa8c66e1faa2968c3ceb6e2ea82bb91b4d8 divcount.teach.cpp=sha256:513f2d93ec0c92355c159dd8b3ad4fd0d981e0fb3e2c682a00d2fa4a6c43a5f0 dominance.brute.cpp=sha256:794e43e3edbe541ce0b04f6a0d2994c1aa0adae17c138e01e3b855b1d47fdded dominance.contest.cpp=sha256:28ce8db2bb6aaa3a34db2a387d7c624bb8b209108d77da08b2f0fc6519aec6fb dominance.edge.txt=sha256:c0b430a78856ffa8eb8fb321afbb3af9409a2fc815023294040397e2a81ba46e dominance.gen.cpp=sha256:2cfe79346acbbf6015f7e6e51b723294f8088a723bb668756c8040f8e49503b1 dominance.in=sha256:526d13fa0ba360989e16f2a945a521057e9d68ad0ff2dedbb9f13449e6ca8d3f dominance.teach.cpp=sha256:28c9307f6750d62aa7726583cf749a735daec470a84e20d4d52e329c35beaf1b frame.brute.cpp=sha256:cb497f19c1cf2a53452581441536a9a96ae03e77e795fa37ce364b95e1d07b97 frame.contest.cpp=sha256:dee8a958b77ef3f3b604437105039715b77a7d304782769b3f9e9b1ac2be77fd frame.edge.txt=sha256:c8a109188af7d3790cd6dd65c071c81e492b4898fb7bb0fa1fd666f51db6c45c frame.gen.cpp=sha256:97db39b716ad473a8251d6cc4aca38ba4796d219282d4fedf8f3ef05590e9b22 frame.in=sha256:77c185504ee5b5306f538b5a41fa91b6fd2e085789ec5ebe3ff09faec3af7671 frame.teach.cpp=sha256:deccc0cdb90eed093a51055953c09150c1b95f7a5c25dd1fa579f0a96bb2cb89 innerbreak.cpp=sha256:a525fa5d08d6ed1ad6ae7e3af6d57e8f8ebada3a4b3934e471ea13f5ad240d42 oob-guard.cpp=sha256:c8208c5c696a55e102e234caccdaba8cd530c31dee109b7482863fa762882429 pair-overflow.cpp=sha256:d1a5440b689b70a66d6839a06ac8c378c785d46a277a23afb50f8583e58bb208 pairs.trace.cpp=sha256:e7175a37fa5b1c456daba6ca2b9c47419730a7157e3ace1b38192da73dd9adab rainfall-bug.cpp=sha256:05eb91005c4181fe13d0355f3611b395eebde945ef119922e9abfdf6cacef742 rainfall.brute.cpp=sha256:e8aabd1a0e48d893d3376c555fb0b14a7621a4c6ce3c0c525144477a99cdcaf2 rainfall.contest.cpp=sha256:43910c6be4efef70ecdddd876b742cfab11329faf78f30698de22ff900b5eab0 rainfall.edge.txt=sha256:922fe8f57f94d1497e85768c21adaff21d4f4a36f1ebef64266d489f6829f4ed rainfall.gen.cpp=sha256:3474bc25507a829cb82eb62c8ee86210fe69313339676fd94fa801db56e258ba rainfall.in=sha256:705d92544d8a2b6586d863a1b112691aac2f2d0ff95284f80e1ae7d1abaf7c47 rainfall.teach.cpp=sha256:62a19d827906283822741dd4ba9aeaa7be5bd3f95c15831daf8a0b3ed70ddc98 rainfall.trace.cpp=sha256:1bce50c9600d243f5f5cac4295697b8d933589085a34d2410603991b37db3e34 reuse-bug.cpp=sha256:271bf49699fa59e55f997daff1254d05d018eafb96a1aa33a53b26260ee9b469 rover.brute.cpp=sha256:a2ee1f7134002e76a020500a3754d47036afe5418a1cf16bd30d71279745d83f rover.contest.cpp=sha256:0232cccf82105841512e3951fa7bd0439f3e5cff973f1ffff8dad4640d6bcbf9 rover.edge.txt=sha256:99b87c774b5cc93b10a96a3d72cbeaa9fc0c7c3ba2eecb3c4b6f710619c037a8 rover.gen.cpp=sha256:f39116ecd84627ed9eaeb51973c268cf1c4e9d462507dda7704ccaeca9ee43d1 rover.in=sha256:a2f73e15db2c2b76a1263deab85227642bb1137d24d0b2d7108d85b6a67e6689 rover.teach.cpp=sha256:c2bb7808ec7392f5eb93969743992684ac94e44fdf8399e7b36998838423621a rover.trace.cpp=sha256:1edac332508285c6884300c16a004a64c15917073b4d5290cdc4e38fb4cc093b size-underflow.cpp=sha256:ec03c92030ae110bc735b1378c92635147b25901491762344bb8a2e4a9222945 skip-bug.cpp=sha256:bb881e8d0476be5236bf6dd1bd23fa51c76fa68d263141731986a483a7188167 starbox.cpp=sha256:0dfa3b02dde55becc924679916d81794d0078d568e09bd531242cb944bd40a27 station.brute.cpp=sha256:6d7e8f6f9e6e6fd8ef327a8b8f8d445e922231bf74431b7ec7ea8175d6fd0765 station.contest.cpp=sha256:da70d13953a326db22504426f7f3384066139d1e612cf723d8c237edc892de7a station.edge.txt=sha256:eb8e82d39cb12eb40a0fef740d3917f19ad555de303162c50cb73bad2fcd3628 station.gen.cpp=sha256:492011e386697397452f349b9ea077cd94c191d773edbb09def09da3bc9a6800 station.in=sha256:29a85b7e0eb463c7e10316fe20a715101cc2ebd0fa1c79bd1133cc8f644b0cc7 station.teach.cpp=sha256:e8e57aa2a32be69684f9fc7aa45608f3e42ea8e4e5e57fa6a8bfd237bc63b6a3 steps.trace.cpp=sha256:aae08b0a3b27dfffb2168ae2499e176e5f137ee2b93b5a4abc71acac6d22a079 tanks-bug.cpp=sha256:4817476c44afd4861a5623c4beeca01e9dd76b8d578e0fb2d71bab0396206e6a tanks.brute.cpp=sha256:f081fc40a15cb69c08b551ff77191e731fa991b9b6c9669598c9f1f89352154f tanks.contest.cpp=sha256:216a59cc196a5a7df14d75f73be0c4776b27c4783cab0f3e12b3a28910af0387 tanks.edge.txt=sha256:7283985d083abb7e1616dc0897eef3616693298d3a542eda39d41489b9fad1dd tanks.gen.cpp=sha256:e2693a9706a92b228a1b4238020df691c511c4e63fa805e09f788c9536f6f75d tanks.in=sha256:4824e28e9fda72c79239325c59129489ac1223f9a6e47634e3c6b35b108ff2bf tanks.teach.cpp=sha256:565c28c3e1683bd7902ea16ffee53f37db505ddd9951d036cd7c18f02b975ccb tanks.trace.cpp=sha256:6951f741495f8d813f7e0d29ef9d4b659c97decf201901e6beb5352912eac4b0
+testedAt: 2026-12-21T00:10:59Z
+# suite closest: 1000 random + 6 edge, targets closest.teach.cpp, closest.contest.cpp vs closest.brute.cpp
+# suite dominance: 1000 random + 6 edge, targets dominance.teach.cpp, dominance.contest.cpp vs dominance.brute.cpp
+# suite divcount: 1000 random + 7 edge, targets divcount.teach.cpp, divcount.contest.cpp vs divcount.brute.cpp
+# suite countsum: 1000 random + 5 edge, targets countsum.teach.cpp, countsum.contest.cpp vs countsum.brute.cpp
+# suite bakery: 1000 random + 4 edge, targets bakery.teach.cpp, bakery.contest.cpp vs bakery.brute.cpp
+# suite rover: 1000 random + 5 edge, targets rover.teach.cpp, rover.contest.cpp vs rover.brute.cpp
+# suite tanks: 1000 random + 6 edge, targets tanks.teach.cpp, tanks.contest.cpp vs tanks.brute.cpp
+# suite station: 1000 random + 5 edge, targets station.teach.cpp, station.contest.cpp vs station.brute.cpp
+# suite rainfall: 1000 random + 6 edge, targets rainfall.teach.cpp, rainfall.contest.cpp vs rainfall.brute.cpp
+# suite frame: 1000 random + 5 edge, targets frame.teach.cpp, frame.contest.cpp vs frame.brute.cpp
+# compile+run innerbreak.cpp: release and checking builds clean
+# compile+run starbox.cpp: release and checking builds clean
+# compile+run skip-bug.cpp: release and checking builds clean
+# compile+run size-underflow.cpp: release and checking builds clean
+# compile+run oob-guard.cpp: release and checking builds clean
+# build-only closest-bug.cpp: compiles (buggy on purpose, not run)
+# build-only bakery-bug.cpp: compiles (buggy on purpose, not run)
+# build-only tanks-bug.cpp: compiles (buggy on purpose, not run)
+# build-only rainfall-bug.cpp: compiles (buggy on purpose, not run)
+# build-only pair-overflow.cpp: compiles (buggy on purpose, not run)
+# trace closest.trace.md regenerated from closest.trace.cpp
+# trace pairs.trace.md regenerated from pairs.trace.cpp
+# trace steps.trace.md regenerated from steps.trace.cpp
+# trace rover.trace.md regenerated from rover.trace.cpp
+# trace tanks.trace.md regenerated from tanks.trace.cpp
+# trace rainfall.trace.md regenerated from rainfall.trace.cpp
+# diagnostics reuse-bug.diag.md regenerated from reuse-bug.cpp (compile ok as expected)
+# run closest-bug.run.md regenerated from closest-bug.cpp (exit 0)
+# run closest.run.md regenerated from closest.teach.cpp (exit 0)
+# run dominance.run.md regenerated from dominance.teach.cpp (exit 0)
+# run innerbreak.run.md regenerated from innerbreak.cpp (exit 0)
+# run starbox.run.md regenerated from starbox.cpp (exit 0)
+# run pair-overflow.run.md regenerated from pair-overflow.cpp (exit 0)
+# run bakery-bug.run.md regenerated from bakery-bug.cpp (exit 0)
+# run bakery.run.md regenerated from bakery.teach.cpp (exit 0)
+# run rover.run.md regenerated from rover.teach.cpp (exit 0)
+# run tanks-bug.run.md regenerated from tanks-bug.cpp (exit 0)
+# run tanks.run.md regenerated from tanks.teach.cpp (exit 0)
+# run station.run.md regenerated from station.teach.cpp (exit 0)
+# run skip-bug.run.md regenerated from skip-bug.cpp (exit 0)
+# run rainfall-bug.run.md regenerated from rainfall-bug.cpp (exit 0)
+# run rainfall.run.md regenerated from rainfall.teach.cpp (exit 0)
+# run frame.run.md regenerated from frame.teach.cpp (exit 0)
+# run size-underflow.run.md regenerated from size-underflow.cpp (exit 0)
+# run oob-guard.run.md regenerated from oob-guard.cpp (exit 0)

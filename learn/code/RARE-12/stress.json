@@ -1,0 +1,58 @@
+{
+ "seed": 20272212,
+ "suites": [
+  {
+   "name": "multipoint",
+   "targets": [
+    "multipoint.teach.cpp",
+    "multipoint.contest.cpp"
+   ],
+   "brute": "multipoint.brute.cpp",
+   "gen": "multipoint.gen.cpp",
+   "edge": "multipoint.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "remainder",
+   "targets": [
+    "remainder.teach.cpp",
+    "remainder.contest.cpp"
+   ],
+   "brute": "remainder.brute.cpp",
+   "gen": "remainder.gen.cpp",
+   "edge": "remainder.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "interpolate",
+   "targets": [
+    "interpolate.teach.cpp",
+    "interpolate.contest.cpp"
+   ],
+   "brute": "interpolate.brute.cpp",
+   "gen": "interpolate.gen.cpp",
+   "edge": "interpolate.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "multipoint.trace.cpp",
+   "out": "multipoint.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "remainder.trace.cpp",
+   "out": "remainder.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "interpolate.trace.cpp",
+   "out": "interpolate.trace.md",
+   "build": "release"
+  }
+ ]
+}

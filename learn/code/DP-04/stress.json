@@ -1,0 +1,151 @@
+{
+ "seed": 20271101,
+ "suites": [
+  {
+   "name": "assign",
+   "targets": [
+    "assign.teach.cpp",
+    "assign.contest.cpp"
+   ],
+   "brute": "assign.brute.cpp",
+   "gen": "assign.gen.cpp",
+   "edge": "assign.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tsp",
+   "targets": [
+    "tsp.teach.cpp",
+    "tsp.contest.cpp"
+   ],
+   "brute": "tsp.brute.cpp",
+   "gen": "tsp.gen.cpp",
+   "edge": "tsp.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "rides",
+   "targets": [
+    "rides.teach.cpp",
+    "rides.contest.cpp"
+   ],
+   "brute": "rides.brute.cpp",
+   "gen": "rides.gen.cpp",
+   "edge": "rides.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "pairing",
+   "targets": [
+    "pairing.teach.cpp",
+    "pairing.contest.cpp"
+   ],
+   "brute": "pairing.brute.cpp",
+   "gen": "pairing.gen.cpp",
+   "edge": "pairing.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ham",
+   "targets": [
+    "ham.teach.cpp",
+    "ham.contest.cpp"
+   ],
+   "brute": "ham.brute.cpp",
+   "gen": "ham.gen.cpp",
+   "edge": "ham.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "groups",
+   "targets": [
+    "groups.teach.cpp",
+    "groups.contest.cpp"
+   ],
+   "brute": "groups.brute.cpp",
+   "gen": "groups.gen.cpp",
+   "edge": "groups.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "sos",
+   "targets": [
+    "sos.teach.cpp",
+    "sos.contest.cpp"
+   ],
+   "brute": "sos.brute.cpp",
+   "gen": "sos.gen.cpp",
+   "edge": "sos.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cover",
+   "targets": [
+    "cover.teach.cpp",
+    "cover.contest.cpp"
+   ],
+   "brute": "cover.brute.cpp",
+   "gen": "cover.gen.cpp",
+   "edge": "cover.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "tiles",
+   "targets": [
+    "tiles.teach.cpp",
+    "tiles.contest.cpp"
+   ],
+   "brute": "tiles.brute.cpp",
+   "gen": "tiles.gen.cpp",
+   "edge": "tiles.edge.txt",
+   "tests": 1000
+  }
+ ],
+ "traces": [
+  {
+   "src": "assign.trace.cpp",
+   "out": "assign.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tsp.trace.cpp",
+   "out": "tsp.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "rides.trace.cpp",
+   "out": "rides.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pairing.trace.cpp",
+   "out": "pairing.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ham.trace.cpp",
+   "out": "ham.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "groups.trace.cpp",
+   "out": "groups.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "sos.trace.cpp",
+   "out": "sos.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cover.trace.cpp",
+   "out": "cover.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tiles.trace.cpp",
+   "out": "tiles.trace.md",
+   "build": "release"
+  }
+ ]
+}

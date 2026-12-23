@@ -1,0 +1,22 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {"name": "sevens", "targets": ["sevens.main.cpp", "sevens.contest.cpp"], "brute": "sevens.brute.cpp", "gen": "sevens.gen.cpp", "edge": "sevens.edge.txt", "tests": 1000},
+    {"name": "range", "targets": ["range.main.cpp"], "brute": "range.brute.cpp", "gen": "range.gen.cpp", "edge": "range.edge.txt", "tests": 1000},
+    {"name": "written", "targets": ["written.main.cpp"], "brute": "written.brute.cpp", "gen": "written.gen.cpp", "edge": "written.edge.txt", "tests": 1000},
+    {"name": "zeros", "targets": ["zeros.main.cpp"], "brute": "zeros.brute.cpp", "gen": "zeros.gen.cpp", "edge": "zeros.edge.txt", "tests": 1000},
+    {"name": "lopsided", "targets": ["lopsided.main.cpp"], "brute": "lopsided.brute.cpp", "gen": "lopsided.gen.cpp", "edge": "lopsided.edge.txt", "tests": 1000},
+    {"name": "distinct", "targets": ["distinct.main.cpp"], "brute": "distinct.brute.cpp", "gen": "distinct.gen.cpp", "edge": "distinct.edge.txt", "tests": 1000},
+    {"name": "residue", "targets": ["residue.main.cpp", "residue.contest.cpp"], "brute": "residue.brute.cpp", "gen": "residue.gen.cpp", "edge": "residue.edge.txt", "tests": 1000},
+    {"name": "kth", "targets": ["kth.main.cpp"], "brute": "kth.brute.cpp", "gen": "kth.gen.cpp", "edge": "kth.edge.txt", "tests": 1000}
+  ],
+  "traces": [
+    {"src": "t01.trace.cpp", "out": "01.trace.md"},
+    {"src": "t02.trace.cpp", "out": "02.trace.md"},
+    {"src": "t02b.trace.cpp", "out": "02b.trace.md"},
+    {"src": "t03.trace.cpp", "out": "03.trace.md"},
+    {"src": "t04.trace.cpp", "out": "04.trace.md"},
+    {"src": "t05.trace.cpp", "out": "05.trace.md"},
+    {"src": "slips.trace.cpp", "out": "slips.trace.md"}
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "DS-08",
+  "title": "Segment tree I",
+  "aliases": [
+    "segment tree",
+    "range query",
+    "range sum query",
+    "range minimum query",
+    "RMQ",
+    "RSQ",
+    "point update",
+    "tree of ranges",
+    "walk down a segment tree",
+    "k-th one",
+    "first element at least x",
+    "count inversions",
+    "maximum subarray sum with updates",
+    "bottom-up segment tree",
+    "iterative segment tree",
+    "monoid segment tree",
+    "range aggregation",
+    "order statistic by frequency",
+    "coordinate compression",
+    "count nested intervals"
+  ],
+  "summaryLine": "Answer range queries and point changes in O(log n) when neighbouring summaries merge in constant time, using a binary tree of ranges.",
+  "status": "review",
+  "version": 2,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "SRC-03",
+    "LNG-10"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    65
+  ],
+  "modules": [
+    "D04"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "9.3 Segment tree",
+      "pages": [
+        99,
+        102
+      ],
+      "role": "required",
+      "note": "Structure, the bottom-up array of 2n, sum and minimum queries, descending to the minimum"
+    },
+    {
+      "book": "CPH",
+      "section": "9.4 Additional techniques: index compression and range updates",
+      "pages": [
+        103,
+        104
+      ],
+      "role": "also",
+      "note": "Order-preserving ranks and range-add/point-query reductions through differences"
+    },
+    {
+      "book": "GCP",
+      "section": "9.2.2 Segment trees",
+      "pages": [
+        144,
+        147
+      ],
+      "role": "also",
+      "note": "The same tree with figures for queries and updates"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.4.4 Segment tree",
+      "pages": [
+        144,
+        153
+      ],
+      "role": "also",
+      "note": "Recursive RMQ tree, the three cases of a query, comparison with the Fenwick tree"
+    },
+    {
+      "book": "PAPS",
+      "section": "11.2.3 Segment trees",
+      "pages": [
+        210,
+        213
+      ],
+      "role": "also",
+      "note": "The merge-sort decomposition and why a query visits O(log N) intervals"
+    },
+    {
+      "book": "GCP",
+      "section": "9.2.3 Additional techniques",
+      "pages": [
+        147,
+        149
+      ],
+      "role": "also",
+      "note": "Index compression and maintaining differences for range additions"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.3 Sparse Table Data Structure",
+      "pages": [
+        221,
+        223
+      ],
+      "role": "also",
+      "note": "Static RMQ contrast, index versus value queries, and sparse table applications"
+    },
+    {
+      "book": "KT",
+      "section": "5.3 Counting Inversions",
+      "pages": [
+        247,
+        250
+      ],
+      "role": "also",
+      "note": "Counting rank disagreements and divide-and-conquer alternative"
+    },
+    {
+      "book": "CLRS",
+      "section": "Problem 2-4 Inversions",
+      "pages": [
+        81,
+        81
+      ],
+      "role": "also",
+      "note": "Inversion definition, adjacent swaps, and merge-sort exercise"
+    },
+    {
+      "book": "CLRS",
+      "section": "17.1 Dynamic order statistics",
+      "pages": [
+        633,
+        642
+      ],
+      "role": "also",
+      "note": "Alternative augmented balanced tree for selection, ranks and dynamic insertion"
+    },
+    {
+      "book": "EPI",
+      "section": "Dynamic programming boot camp: maximum subarray",
+      "pages": [
+        70,
+        71
+      ],
+      "role": "also",
+      "note": "Three-way crossing decomposition and empty-run convention"
+    },
+    {
+      "book": "PAPS",
+      "section": "Exercise 10.8 Inversions",
+      "pages": [
+        191,
+        191
+      ],
+      "role": "also",
+      "note": "Merge-sort inversion count"
+    },
+    {
+      "book": "ERK",
+      "section": "Recursion exercises 13–14",
+      "pages": [
+        69,
+        69
+      ],
+      "role": "also",
+      "note": "Inversion counting and line-segment intersection interpretation"
+    },
+    {
+      "book": "ARN",
+      "section": "10.1.1 Inversion tables and counts",
+      "pages": [
+        244,
+        248
+      ],
+      "role": "also",
+      "note": "Right and left per-position inversion counts for permutations"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "CP4-1",
+      "ref": "Exercises 2.4.4.1 to 2.4.4.5",
+      "page": 151
+    },
+    {
+      "book": "PAPS",
+      "ref": "Exercise 10.8",
+      "page": 191
+    },
+    {
+      "book": "ERK",
+      "ref": "Recursion exercises 13–14",
+      "page": 69
+    }
+  ],
+  "practice": [
+    {
+      "id": "Codeforces:91/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:339/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1157/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:652/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:380/C",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "Codeforces EDU: Segment Tree, part 1 (ITMO Academy)",
+      "url": "https://codeforces.com/edu/course/2/lesson/4"
+    },
+    {
+      "title": "USACO Guide: Point Update Range Sum",
+      "url": "https://usaco.guide/silver/prefix-sums"
+    },
+    {
+      "title": "cp-algorithms: Segment Tree",
+      "url": "https://cp-algorithms.com/data_structures/segment_tree.html"
+    }
+  ],
+  "related": [],
+  "sectionOrder": null
+}

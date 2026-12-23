@@ -1,0 +1,15 @@
+result: PASS
+tests: 3000
+edgeCases: 15
+seed: 20272171
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: pick.brute.cpp=sha256:ad0881afa297133bf290afaa7f4fb86b58fb8a9a55c5b3187c6898a16709da20 pick.contest.cpp=sha256:e4260faae2a92bc452bde4b781d64be42f711f074c979cf93ae2149afbdefca4 pick.edge.txt=sha256:3751dbe0fd78fe1641b8fde2bce3748c5c9363212ce1da820dcd3f161738244d pick.gen.cpp=sha256:9bb48a9866872bfa78a8a2a67dab60038469da99f3faa1d0fab519979e29bbd2 pick.teach.cpp=sha256:7118a1aa76f0fe37d7845a52edd1581d1e44d0afd8838d29fe2048598339ecaa pick.trace.cpp=sha256:6b5a7c9d568b6ddc5638cc51b5219294e90476a3e79588bb83e3b88726544874 signs.brute.cpp=sha256:701930d2e03ce9c4316ed655d761405cded2c16b7641e3256e977763c00503a6 signs.contest.cpp=sha256:f83b51c73d0208a36cfeceafad01ac379af73902eb9530c5143406fb18610ef4 signs.edge.txt=sha256:3f0cba2a3d6a46823007c9c08e08706f0fdbc8d6959ab62a41dd5a431cc2d6ff signs.gen.cpp=sha256:fccb7cc93195efb2cce20c904cffdea31b7edbc058e176efbad1c7712b6a069f signs.teach.cpp=sha256:54743d5068cece43de63f1a42fc7d0409c9024ef2e577bb3d980632cb5b239e8 signs.trace.cpp=sha256:917d4b250a269dc74b5f8c738063264e09370dacf264208cc7b90b0419e4f961 xorsum.brute.cpp=sha256:9af0fe451851ae72d97cbb06f18c9442dde1d92561573a79094eef2bb0e07b16 xorsum.contest.cpp=sha256:135c618a97d73261b4d83e8fdc1e78d40b09e548c93f956c0f4c6106ceaf1e5a xorsum.edge.txt=sha256:07f72a2b341a2bc7aef77d2e665d15d64f1050b3037fddeca53e3ec4efd3d942 xorsum.gen.cpp=sha256:0b008093e3bc5b6cca3d7cf23db57acd752cfd1acab2f89c9566d2b5636b98a0 xorsum.teach.cpp=sha256:9b4162c6d8456d75bb82e588de7c06568bca8311caece5a3cc3454724a72dd61 xorsum.trace.cpp=sha256:8bb17704d8bcf16f50c06c6dc524511dcd974245623a80f57f3bcb01125b4ddd
+testedAt: 2026-12-22T17:16:28Z
+# suite xorsum: 1000 random + 5 edge, targets xorsum.teach.cpp, xorsum.contest.cpp vs xorsum.brute.cpp
+# suite pick: 1000 random + 5 edge, targets pick.teach.cpp, pick.contest.cpp vs pick.brute.cpp
+# suite signs: 1000 random + 5 edge, targets signs.teach.cpp, signs.contest.cpp vs signs.brute.cpp
+# trace xorsum.trace.md regenerated from xorsum.trace.cpp
+# trace pick.trace.md regenerated from pick.trace.cpp
+# trace signs.trace.md regenerated from signs.trace.cpp

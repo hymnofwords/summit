@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="A set keeps its numbers in order">
+<title>A set keeps its numbers in order</title>
+<desc>For x = 10 in the set 2 5 9 14 20, lower_bound points at 14 and the element before it is 9.</desc>
+<rect x="50" y="80" width="80" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="107.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<rect x="150" y="80" width="80" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="107.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">5</text>
+<rect x="250" y="80" width="80" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="107.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">9</text>
+<rect x="350" y="80" width="80" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="390" y="107.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">14</text>
+<rect x="450" y="80" width="80" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="490" y="107.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">20</text>
+<text x="90" y="66" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">begin()</text>
+<text x="490" y="66" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">rbegin()</text>
+<text x="265" y="152" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1 away</text>
+<text x="415" y="152" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4 away</text>
+<text x="340" y="190" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-accent)">x = 10</text>
+<line x1="340" y1="172" x2="340" y2="132" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="334,138 340,132 346,138" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="218" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">lower_bound(10) → 14 (first ≥ x)   prev of it → 9 (last &lt; x)</text>
+<text x="350" y="240" font-size="12" font-weight="500" text-anchor="middle" fill="var(--dg-muted)">9 is closer to 10, so choose locker 9.</text>
+</svg>

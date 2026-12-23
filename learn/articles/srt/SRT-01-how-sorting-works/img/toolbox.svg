@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Which sort for which job">
+<title>Which sort for which job</title>
+<desc>A decision chart. If the values are small whole numbers, use counting. If only the middle or the k-th value is needed, use nth_element. If equal items must keep their order, use stable_sort. Otherwise use sort.</desc>
+<text x="320" y="28" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">ask the questions in this order</text>
+<rect x="30" y="55" width="270" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="83.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">values are small whole numbers?</text>
+<line x1="305" y1="78" x2="345" y2="78" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="339,72 345,78 339,84" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="55" width="130" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="83.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">counting sort</text>
+<text x="490" y="83" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">n + largest value steps</text>
+<line x1="165" y1="103" x2="165" y2="115" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="159,109 165,115 171,109" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="117" width="270" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="145.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">only the middle or k-th value?</text>
+<line x1="305" y1="140" x2="345" y2="140" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="339,134 345,140 339,146" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="117" width="130" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="145.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">nth_element</text>
+<text x="490" y="145" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">about n steps on average</text>
+<line x1="165" y1="165" x2="165" y2="177" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="159,171 165,177 171,171" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="179" width="270" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="207.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">equal items must keep their order?</text>
+<line x1="305" y1="202" x2="345" y2="202" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="339,196 345,202 339,208" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="179" width="130" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="207.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">stable_sort</text>
+<text x="490" y="207" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">n log n, extra memory</text>
+<line x1="165" y1="227" x2="165" y2="239" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="159,233 165,239 171,233" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="241" width="270" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="269.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">anything else</text>
+<line x1="305" y1="264" x2="345" y2="264" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="339,258 345,264 339,270" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="350" y="241" width="130" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="269.4" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">sort</text>
+<text x="490" y="269" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">n log n, no extra memory</text>
+<text x="165" y="308" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a &quot;no&quot; moves down to the next question</text>
+</svg>

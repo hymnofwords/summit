@@ -1,0 +1,160 @@
+{
+  "seed": 20270110,
+  "suites": [
+    {
+      "name": "ranking",
+      "targets": [
+        "ranking.teach.cpp",
+        "ranking.contest.cpp"
+      ],
+      "brute": "ranking.brute.cpp",
+      "gen": "ranking.gen.cpp",
+      "edge": "ranking.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "groups",
+      "targets": [
+        "groups.teach.cpp",
+        "groups.contest.cpp"
+      ],
+      "brute": "groups.brute.cpp",
+      "gen": "groups.gen.cpp",
+      "edge": "groups.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "chores",
+      "targets": [
+        "chores.teach.cpp",
+        "chores.contest.cpp"
+      ],
+      "brute": "chores.brute.cpp",
+      "gen": "chores.gen.cpp",
+      "edge": "chores.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "paint",
+      "targets": [
+        "paint.teach.cpp",
+        "paint.contest.cpp"
+      ],
+      "brute": "paint.brute.cpp",
+      "gen": "paint.gen.cpp",
+      "edge": "paint.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "stabbing",
+      "targets": [
+        "stabbing.teach.cpp",
+        "stabbing.contest.cpp"
+      ],
+      "brute": "stabbing.brute.cpp",
+      "gen": "stabbing.gen.cpp",
+      "edge": "stabbing.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "pins",
+      "targets": [
+        "pins.teach.cpp",
+        "pins.contest.cpp"
+      ],
+      "brute": "pins.brute.cpp",
+      "gen": "pins.gen.cpp",
+      "edge": "pins.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "smith",
+      "targets": [
+        "smith.teach.cpp",
+        "smith.contest.cpp"
+      ],
+      "brute": "smith.brute.cpp",
+      "gen": "smith.gen.cpp",
+      "edge": "smith.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "traces": [
+    {
+      "src": "cmp-tiebreak.trace.cpp",
+      "out": "cmp-tiebreak.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "stable.trace.cpp",
+      "out": "stable.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "two-pass.trace.cpp",
+      "out": "two-pass.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "derived-key.trace.cpp",
+      "out": "derived-key.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "compress.trace.cpp",
+      "out": "compress.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "sweep.trace.cpp",
+      "out": "sweep.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "stabbing.trace.cpp",
+      "out": "stabbing.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "sched.trace.cpp",
+      "out": "sched.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "pins.trace.cpp",
+      "out": "pins.trace.md",
+      "build": "release"
+    },
+    {
+      "src": "tasks.trace.cpp",
+      "out": "tasks.trace.md",
+      "build": "release"
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "runs": [
+    {
+      "src": "cmp-bad.cpp",
+      "build": "checking",
+      "out": "cmp-bad.run.md"
+    },
+    {
+      "src": "ratio-precision.cpp",
+      "build": "release",
+      "out": "ratio-precision.run.md"
+    },
+    {
+      "src": "sched-strategies.cpp",
+      "build": "release",
+      "out": "sched-strategies.run.md"
+    },
+    {
+      "src": "tie-order.cpp",
+      "build": "release",
+      "out": "tie-order.run.md"
+    }
+  ]
+}

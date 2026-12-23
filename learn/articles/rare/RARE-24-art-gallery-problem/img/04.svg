@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Three sightlines: through a wall, outside, and along a corner">
+<title>Three sightlines: through a wall, outside, and along a corner</title>
+<desc>A U-shaped room. One sightline crosses walls, one leaves the room without crossing a wall, one only touches a corner.</desc>
+<polygon points="60,260 384,260 384,44 276,44 276,188 168,188 168,44 60,44" fill="var(--dg-node)" fill-opacity="1" stroke="var(--dg-node-line)" stroke-width="2" stroke-linejoin="round"/>
+<line x1="96" y1="116" x2="348" y2="116" stroke="var(--dg-bad)" stroke-width="2"/>
+<circle cx="96" cy="116" r="6" fill="var(--dg-bad)"/>
+<circle cx="348" cy="116" r="6" fill="var(--dg-bad)"/>
+<line x1="168" y1="44" x2="276" y2="44" stroke="var(--dg-accent)" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="168" cy="44" r="6" fill="var(--dg-accent)"/>
+<circle cx="276" cy="44" r="6" fill="var(--dg-accent)"/>
+<line x1="96" y1="116" x2="240" y2="260" stroke="var(--dg-ok)" stroke-width="2"/>
+<circle cx="240" cy="260" r="6" fill="var(--dg-ok)"/>
+<text x="400" y="90" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">red: crosses two walls</text>
+<text x="400" y="120" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">dashed: ends on corners,</text>
+<text x="400" y="140" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">middle is outside</text>
+<text x="400" y="170" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">green: grazes corner (3,2)</text>
+</svg>

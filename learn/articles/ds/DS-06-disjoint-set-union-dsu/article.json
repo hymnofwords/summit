@@ -1,0 +1,219 @@
+{
+  "id": "DS-06",
+  "title": "Disjoint set union (DSU)",
+  "aliases": [
+    "disjoint set union",
+    "DSU",
+    "union-find",
+    "union find",
+    "disjoint sets",
+    "path compression",
+    "path halving",
+    "union by size",
+    "union by rank",
+    "weighted union",
+    "representative",
+    "parent array",
+    "next free pointer",
+    "data at the root",
+    "aggregate per component",
+    "offline reverse",
+    "reverse time deletions",
+    "parity DSU",
+    "bipartite online",
+    "odd cycle",
+    "knights and liars",
+    "weighted DSU",
+    "potentials",
+    "difference to the root",
+    "cube stacking",
+    "inverse Ackermann",
+    "alpha of n",
+    "log star",
+    "rollback DSU",
+    "undo union find",
+    "amortised nearly constant"
+  ],
+  "summaryLine": "find with path compression, union by size or rank, extra data per set (size, min, max, sum), adding edges in reverse to handle deletions, parity DSU (is it still bipartite?), weighted DSU with potentials, the i…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-21",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [
+    "data structures",
+    "dsu"
+  ],
+  "ladderBlocks": [
+    55
+  ],
+  "modules": [
+    "D02"
+  ],
+  "sectionOrder": [
+    "DS-06.01",
+    "DS-06.02",
+    "DS-06.03",
+    "DS-06.04",
+    "DS-06.05",
+    "DS-06.06",
+    "DS-06.07"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "\"Union-find structure\" (155–157)",
+      "pages": [
+        155,
+        157
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "ch.19 (683–714)",
+      "pages": [
+        683,
+        714
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "7.6.2 (124–126)",
+      "pages": [
+        124,
+        126
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "2.4.2 (129–133)",
+      "pages": [
+        129,
+        133
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(203–206)",
+      "pages": [
+        203,
+        206
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "177–182",
+      "pages": [
+        177,
+        182
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ARN",
+      "section": "160",
+      "pages": [
+        160,
+        160
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:25/D",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:277/A",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1131/F",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:292/D",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1253/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1209/D",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:566/D",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1167/C",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:445/B",
+      "order": 9
+    },
+    {
+      "id": "Codeforces:771/A",
+      "order": 10
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Disjoint-set data structure",
+      "url": "https://en.wikipedia.org/wiki/Disjoint-set_data_structure",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Ackermann function",
+      "url": "https://en.wikipedia.org/wiki/Ackermann_function",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Iterated logarithm",
+      "url": "https://en.wikipedia.org/wiki/Iterated_logarithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Bipartite graph",
+      "url": "https://en.wikipedia.org/wiki/Bipartite_graph",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Amortized analysis",
+      "url": "https://en.wikipedia.org/wiki/Amortized_analysis",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia — Kruskal's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Kruskal%27s_algorithm",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "GR-02",
+    "GR-03",
+    "GR-05",
+    "GR-04",
+    "DS-14",
+    "DS-18"
+  ]
+}

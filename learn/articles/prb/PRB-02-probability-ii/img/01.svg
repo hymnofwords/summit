@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" role="img" aria-label="Where a block starts">
+<title>Where a block starts</title>
+<desc>Seven lanterns: lit, lit, dark, lit, dark, dark, lit. A block starts at positions 0, 3 and 6, where the left neighbour is a wall or dark.</desc>
+<text x="320" y="22" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">one lamp per position: &quot;does a block start here?&quot;</text>
+<rect x="60" y="50" width="58" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="89" y="77.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lit</text>
+<text x="89" y="120" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<text x="89" y="142" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 0</text>
+<rect x="138" y="50" width="58" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="167" y="77.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lit</text>
+<text x="167" y="120" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="167" y="142" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 1</text>
+<rect x="216" y="50" width="58" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="77.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">dark</text>
+<text x="245" y="120" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="245" y="142" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 2</text>
+<rect x="294" y="50" width="58" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="323" y="77.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lit</text>
+<text x="323" y="120" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<text x="323" y="142" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 3</text>
+<rect x="372" y="50" width="58" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="401" y="77.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">dark</text>
+<text x="401" y="120" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="401" y="142" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 4</text>
+<rect x="450" y="50" width="58" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="479" y="77.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">dark</text>
+<text x="479" y="120" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="479" y="142" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 5</text>
+<rect x="528" y="50" width="58" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="557" y="77.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">lit</text>
+<text x="557" y="120" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<text x="557" y="142" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 6</text>
+<text x="320" y="176" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Lamps add to 3, the number of blocks.</text>
+</svg>

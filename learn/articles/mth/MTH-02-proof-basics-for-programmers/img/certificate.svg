@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="The inspector&#x27;s certificate">
+<title>The inspector&#x27;s certificate</title>
+<desc>A certificate with four lines: what is claimed, what stays true on every round, why the loop ends, and what the end gives. A stamp at the bottom says verified.</desc>
+<rect x="60" y="14" width="520" height="252" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="86" y="48" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">claimed</text>
+<text x="86" y="70" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">what the algorithm must return</text>
+<line x1="80" y1="82" x2="560" y2="82" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="86" y="104" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">stays true</text>
+<text x="86" y="126" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">the invariant: true before the loop and after every round</text>
+<line x1="80" y1="138" x2="560" y2="138" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="86" y="160" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">must end</text>
+<text x="86" y="182" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">a whole number that shrinks, with a floor</text>
+<line x1="80" y1="194" x2="560" y2="194" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="86" y="216" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-accent)">so at the end</text>
+<text x="86" y="238" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">invariant plus &quot;loop is over&quot; gives the claim</text>
+<circle cx="528" cy="238" r="22" fill="var(--dg-ok)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="528" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">OK</text>
+<text x="320" y="288" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">four short lines are enough for a one-paragraph proof</text>
+</svg>

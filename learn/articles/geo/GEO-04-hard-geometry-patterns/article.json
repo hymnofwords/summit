@@ -1,0 +1,170 @@
+{
+  "id": "GEO-04",
+  "title": "Hard geometry patterns",
+  "aliases": [
+    "rotating calipers",
+    "diameter of a point set",
+    "antipodal pairs",
+    "minimum area rectangle",
+    "width of a polygon",
+    "farthest pair",
+    "half-plane intersection with a deque",
+    "sort half-planes by angle",
+    "sweep line",
+    "union of rectangles",
+    "linear constraints in two variables",
+    "kernel of a polygon",
+    "offline point location",
+    "vertical ray shooting",
+    "segment below a point",
+    "disk covering the most points",
+    "angular sweep on circles",
+    "trapezoidal decomposition",
+    "binary search on the answer in geometry",
+    "largest inscribed circle",
+    "extreme point of a convex polygon",
+    "Minkowski sum",
+    "distance between convex polygons",
+    "shrink the polygon",
+    "in-circle predicate",
+    "exact integer geometry",
+    "Delaunay triangulation",
+    "Voronoi diagram",
+    "Lawson flips",
+    "128-bit determinant",
+    "3D convex hull",
+    "incremental hull",
+    "k-d tree",
+    "nearest neighbour",
+    "great circle distance",
+    "spherical geometry"
+  ],
+  "summaryLine": "hull applications, calipers, half-plane intersection, sweep line, point location at scale, circles, geometry with binary search, Minkowski sums, precision-safe integer geometry; Voronoi/Delaunay, 3D hull and k-…, area of a union of circles",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "ALG-04"
+  ],
+  "cfTags": [
+    "geometry"
+  ],
+  "ladderBlocks": [
+    147
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "GEO-04.01",
+    "GEO-04.02",
+    "GEO-04.03",
+    "GEO-04.04",
+    "GEO-04.05",
+    "GEO-04.06",
+    "GEO-04.07"
+  ],
+  "sources": [
+    {
+      "book": "LEC",
+      "section": "(whole book, including spherical geometry 103–116)",
+      "pages": [
+        103,
+        116
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "ADM",
+      "section": "ch.20 (629–684)",
+      "pages": [
+        629,
+        684
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "LEC",
+      "section": "7–119",
+      "pages": [
+        7,
+        119
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "282",
+      "pages": [
+        282,
+        282
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1017/E",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1059/D",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:681/E",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:98/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:590/B",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1046/I",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1044/C",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:630/P",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Half-plane intersection",
+      "url": "https://cp-algorithms.com/geometry/halfplane-intersection.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Delaunay triangulation",
+      "url": "https://cp-algorithms.com/geometry/delaunay.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Convex hull construction",
+      "url": "https://cp-algorithms.com/geometry/convex-hull.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Minkowski sum",
+      "url": "https://cp-algorithms.com/geometry/minkowski.html",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "GEO-03",
+    "GEO-02",
+    "GEO-01"
+  ]
+}

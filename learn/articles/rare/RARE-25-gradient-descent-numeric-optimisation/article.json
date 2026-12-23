@@ -1,0 +1,70 @@
+{
+  "id": "RARE-25",
+  "title": "Gradient descent (numeric optimisation)",
+  "aliases": [
+    "gradient descent",
+    "numeric optimisation",
+    "geometric median",
+    "Fermat point",
+    "nested ternary search",
+    "local search"
+  ],
+  "summaryLine": "Finding the best point: convex shapes, walking downhill, nested ternary search, and where each fails.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "ALG-04",
+    "SRC-08"
+  ],
+  "cfTags": [
+    "ternary search"
+  ],
+  "ladderBlocks": [
+    152
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "RARE-25.01"
+  ],
+  "sources": [
+    {
+      "book": "CP4-2",
+      "section": "325",
+      "pages": [
+        325,
+        325
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "1317",
+      "pages": [
+        1317,
+        1317
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc151_f",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:minimum_enclosing_circle",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc157_f",
+      "order": 3
+    }
+  ],
+  "external": [],
+  "related": []
+}

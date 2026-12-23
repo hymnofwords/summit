@@ -1,0 +1,132 @@
+{
+  "seed": 20261219,
+  "suites": [
+    {
+      "name": "board",
+      "targets": [
+        "board.teach.cpp",
+        "board.contest.cpp"
+      ],
+      "brute": "board.brute.cpp",
+      "gen": "board.gen.cpp",
+      "edge": "board.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "cells",
+      "targets": [
+        "cells.teach.cpp",
+        "cells.contest.cpp"
+      ],
+      "brute": "cells.brute.cpp",
+      "gen": "cells.gen.cpp",
+      "edge": "cells.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "dates",
+      "targets": [
+        "dates.teach.cpp",
+        "dates.contest.cpp"
+      ],
+      "brute": "dates.brute.cpp",
+      "gen": "dates.gen.cpp",
+      "edge": "dates.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "fractions",
+      "targets": [
+        "fractions.teach.cpp",
+        "fractions.contest.cpp"
+      ],
+      "brute": "fractions.brute.cpp",
+      "gen": "fractions.gen.cpp",
+      "edge": "fractions.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "visitors",
+      "targets": [
+        "visitors.teach.cpp",
+        "visitors.contest.cpp"
+      ],
+      "brute": "visitors.brute.cpp",
+      "gen": "visitors.gen.cpp",
+      "edge": "visitors.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "versions",
+      "targets": [
+        "versions.teach.cpp",
+        "versions.contest.cpp"
+      ],
+      "brute": "versions.brute.cpp",
+      "gen": "versions.gen.cpp",
+      "edge": "versions.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "best",
+      "targets": [
+        "best.teach.cpp",
+        "best.contest.cpp"
+      ],
+      "brute": "best.brute.cpp",
+      "gen": "best.gen.cpp",
+      "edge": "best.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": [
+    "snippets.cpp"
+  ],
+  "buildOnly": [],
+  "diagnostics": [
+    {
+      "src": "no-less.cpp",
+      "flags": [
+        "-O2"
+      ],
+      "expect": "fail",
+      "out": "no-less.diag.md"
+    }
+  ],
+  "runs": [
+    {
+      "src": "init.cpp",
+      "out": "init.run.md"
+    },
+    {
+      "src": "as-double.cpp",
+      "out": "as-double.run.md"
+    },
+    {
+      "src": "three-way.cpp",
+      "out": "three-way.run.md"
+    }
+  ],
+  "traces": [
+    {
+      "src": "heaviest.trace.cpp",
+      "out": "heaviest.trace.md"
+    },
+    {
+      "src": "positions.trace.cpp",
+      "out": "positions.trace.md"
+    },
+    {
+      "src": "compare.trace.cpp",
+      "out": "compare.trace.md"
+    },
+    {
+      "src": "events.trace.cpp",
+      "out": "events.trace.md"
+    },
+    {
+      "src": "best.trace.cpp",
+      "out": "best.trace.md"
+    }
+  ]
+}

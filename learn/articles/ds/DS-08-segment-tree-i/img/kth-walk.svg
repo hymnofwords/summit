@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 406">
+  <title>Finding the 4th free seat by walking down the sum tree</title>
+  <desc>Seats 0 to 7 hold 1 0 1 1 0 1 0 1, where 1 means free. Each box holds the number of free seats in its range: the root 5, halves 3 and 2, pairs 1, 2, 1, 1. The walk for the 4th free seat goes from the root right to node 3 with k = 1, left to node 6, right to leaf 13, which is seat 5.</desc>
+  <text x="20" y="26" font-size="17" font-weight="700">Finding the 4th free seat by walking down the sum tree</text>
+  <line x1="380" y1="102" x2="190" y2="134" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="380" y1="102" x2="570" y2="134" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+  <line x1="190" y1="180" x2="95" y2="212" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="190" y1="180" x2="285" y2="212" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="570" y1="180" x2="475" y2="212" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+  <line x1="570" y1="180" x2="665" y2="212" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="95" y1="258" x2="47.5" y2="290" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="95" y1="258" x2="142.5" y2="290" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="285" y1="258" x2="237.5" y2="290" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="285" y1="258" x2="332.5" y2="290" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="475" y1="258" x2="427.5" y2="290" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="475" y1="258" x2="522.5" y2="290" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+  <line x1="665" y1="258" x2="617.5" y2="290" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <line x1="665" y1="258" x2="712.5" y2="290" stroke="var(--dg-edge)" stroke-width="1.2"/>
+  <rect x="343" y="56" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="380" y="76" text-anchor="middle" font-size="18" font-weight="700">5</text>
+  <text x="380" y="93" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[0, 7]</text>
+  <text x="346" y="52" font-size="13" fill="var(--dg-muted)">1</text>
+  <rect x="153" y="134" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="190" y="154" text-anchor="middle" font-size="18" font-weight="700">3</text>
+  <text x="190" y="171" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[0, 3]</text>
+  <text x="156" y="130" font-size="13" fill="var(--dg-muted)">2</text>
+  <rect x="533" y="134" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="570" y="154" text-anchor="middle" font-size="18" font-weight="700">2</text>
+  <text x="570" y="171" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[4, 7]</text>
+  <text x="536" y="130" font-size="13" fill="var(--dg-muted)">3</text>
+  <rect x="58" y="212" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="95" y="232" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="95" y="249" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[0, 1]</text>
+  <text x="61" y="208" font-size="13" fill="var(--dg-muted)">4</text>
+  <rect x="248" y="212" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="285" y="232" text-anchor="middle" font-size="18" font-weight="700">2</text>
+  <text x="285" y="249" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[2, 3]</text>
+  <text x="251" y="208" font-size="13" fill="var(--dg-muted)">5</text>
+  <rect x="438" y="212" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="475" y="232" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="475" y="249" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[4, 5]</text>
+  <text x="441" y="208" font-size="13" fill="var(--dg-muted)">6</text>
+  <rect x="628" y="212" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="665" y="232" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="665" y="249" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[6, 7]</text>
+  <text x="631" y="208" font-size="13" fill="var(--dg-muted)">7</text>
+  <rect x="10.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="47.5" y="310" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="47.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[0, 0]</text>
+  <text x="13.5" y="286" font-size="13" fill="var(--dg-muted)">8</text>
+  <rect x="105.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="142.5" y="310" text-anchor="middle" font-size="18" font-weight="700">0</text>
+  <text x="142.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[1, 1]</text>
+  <text x="108.5" y="286" font-size="13" fill="var(--dg-muted)">9</text>
+  <rect x="200.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="237.5" y="310" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="237.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[2, 2]</text>
+  <text x="203.5" y="286" font-size="13" fill="var(--dg-muted)">10</text>
+  <rect x="295.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="332.5" y="310" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="332.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[3, 3]</text>
+  <text x="298.5" y="286" font-size="13" fill="var(--dg-muted)">11</text>
+  <rect x="390.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="427.5" y="310" text-anchor="middle" font-size="18" font-weight="700">0</text>
+  <text x="427.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[4, 4]</text>
+  <text x="393.5" y="286" font-size="13" fill="var(--dg-muted)">12</text>
+  <rect x="485.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="522.5" y="310" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="522.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[5, 5]</text>
+  <text x="488.5" y="286" font-size="13" fill="var(--dg-muted)">13</text>
+  <rect x="580.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="617.5" y="310" text-anchor="middle" font-size="18" font-weight="700">0</text>
+  <text x="617.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[6, 6]</text>
+  <text x="583.5" y="286" font-size="13" fill="var(--dg-muted)">14</text>
+  <rect x="675.5" y="290" width="74" height="46" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+  <text x="712.5" y="310" text-anchor="middle" font-size="18" font-weight="700">1</text>
+  <text x="712.5" y="327" text-anchor="middle" font-size="14" fill="var(--dg-muted)">[7, 7]</text>
+  <text x="678.5" y="286" font-size="13" fill="var(--dg-muted)">15</text>
+  <text x="47.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 0</text>
+  <text x="142.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 1</text>
+  <text x="237.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 2</text>
+  <text x="332.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 3</text>
+  <text x="427.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 4</text>
+  <text x="522.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 5</text>
+  <text x="617.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 6</text>
+  <text x="712.5" y="356" text-anchor="middle" font-size="14" fill="var(--dg-muted)">index 7</text>
+  <text x="20" y="392" font-size="15" fill="var(--dg-accent)">Bold path: root, node 3, node 6, leaf 13 (seat 5). One box per level, no backtracking.</text>
+<!-- DS-08 readable labels -->
+</svg>

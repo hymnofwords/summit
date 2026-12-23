@@ -1,0 +1,127 @@
+{
+  "id": "DP-08",
+  "title": "Convex hull trick and Li Chao tree",
+  "aliases": [
+    "min over j of m_j x + b_j",
+    "quadratic DP transition",
+    "convex hull trick",
+    "split into squares",
+    "dp too slow n squared",
+    "lines and queries",
+    "monotone convex hull trick",
+    "deque hull",
+    "slopes sorted queries sorted",
+    "lower envelope",
+    "amortised O(1) hull",
+    "Li Chao tree",
+    "lines in any order",
+    "online lower envelope",
+    "segment tree of lines",
+    "minimum of lines at integer x",
+    "spot convex hull trick",
+    "split array into blocks cost square of sum",
+    "batching problem",
+    "prefix sums as query points",
+    "optimise n^2 partition DP",
+    "convex hull trick on a tree",
+    "lines on root path",
+    "rollback Li Chao",
+    "undo log",
+    "DFS with undo",
+    "ancestors only"
+  ],
+  "summaryLine": "recognising transitions of the form min over j of (m_j·x + b_j), monotone CHT with a deque, Li Chao tree for any order, spotting CHT in a formula, CHT with rollback on trees (L7)",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "dp"
+  ],
+  "ladderBlocks": [
+    100
+  ],
+  "modules": [
+    "F08"
+  ],
+  "sectionOrder": [
+    "DP-08.01",
+    "DP-08.02",
+    "DP-08.03",
+    "DP-08.04",
+    "DP-08.05"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.4.1 Convex hull trick (290–291)",
+      "pages": [
+        290,
+        291
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.23 Dynamic programming optimization (294–301)",
+      "pages": [
+        294,
+        301
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:319/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:311/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:932/F",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:631/E",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:678/F",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1303/G",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1175/G",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Convex hull trick and Li Chao tree",
+      "url": "https://cp-algorithms.com/geometry/convex_hull_trick.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Convex hull trick",
+      "url": "https://usaco.guide/plat/convex-hull-trick",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DS-09",
+    "DP-03",
+    "DP-09"
+  ]
+}

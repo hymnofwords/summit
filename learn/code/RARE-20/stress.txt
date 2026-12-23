@@ -1,0 +1,18 @@
+result: PASS
+tests: 11500
+edgeCases: 35
+seed: 20261223
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: build.brute.cpp=sha256:24d590b966ed57453f3ec1b407f5eeb464f7c25e3ab07ef0e1d41414e508f5c9 build.test.cpp=sha256:8cfc3f89046359802b52304ddc202a48d9c1cbf7f150a9ab49b57ba66937adb1 count.brute.cpp=sha256:319451eeb98dde5fe2d4f5f32816eef67d85e47dfd538e84508b8d2e9b3abf2d count.cpp=sha256:81b0cdc344d9d8f4f4fbfc8770ed8fb266e335d177dacb10a8b9fb84aed904d3 e1.brute.cpp=sha256:45603eadfa876a0e22eaf0773dbe5223b8c2e0154ba255e36cc8fdf2fb5ca8ec e1.cpp=sha256:d1f72831f80e7bc7e551964ca7be424d51c26d33781e967a01baa7fd5e81a9e1 gen.cpp=sha256:76d18191c3c8dcd54db89389502c2320a30a9f6247307d8057b0fb31d0e576b5 mis.brute.cpp=sha256:522a8e70bc554283f63d0c3de9f2a4aa5ec7246aa5512246dd8da6a11bb7c493 mis.edge.txt=sha256:62ba43e484e03702190fe7970a21f90a26d847e83527478575119eefb5232cf4 mis.fast.cpp=sha256:02276686f81d4833d5effa14f7063a7cb23c3ab8e632bfa1a66df66b67c392ec mis.slow.cpp=sha256:fefd871405bb2bf02b135939c20aa29682db2c27d7a6e76e680b3a19f0679f1e order.trace.cpp=sha256:a337ea2cd6fec83dd4e77407a6c26d049bd40265b4f9a064e9c93fa9d95a9bba plain.edge.txt=sha256:860b8147e9a42ce97a81912ef76e8b68e44b7a990f745720cedfe8257127b668 table.trace.cpp=sha256:6bcb9d44319daae85b2d14d147121b6d3d8533fd371a523e9a122ad40decc5aa task02.brute.cpp=sha256:c5c77e537ade7828fb8b46500533641bf4fc08e75154f1a87e975de66bc335b0 task02.cpp=sha256:afcf50d03ab76ce531d7108a95a053aabccc3e97c68dc954882af76f25d3e12a task02.edge.txt=sha256:ccf6fd68ce4390a9219a1c50ca3bfa19c442794ab023927cb132efdbca479ce9 task02.gen.cpp=sha256:c9fa8ad3a5ddea157e1fc5845612f0ce5e103adbd1292f58246f402ea172d0ab task03.brute.cpp=sha256:3cfea7563e0ac215cdf833a12c0058b859cf5ecf91604ce8fca1e2aa0f730790 task03.cpp=sha256:909d533c0965624d34dbbc26ebe53e3e1c3b507583d80188c16ac8d0fb7f0c7b task03.gen.cpp=sha256:e1e2ce54a26e322ca69294d159699266b8f1ee9fa54934ae536050002afa1b33 valid.brute.cpp=sha256:cea679f8a595b26c954ee015a94297deea7dd459db86e4745ceb1874c4ae530b valid.cpp=sha256:d828ddfd236fd06793e673bb810dfc76bbea4f0a214657af47ff238ec00d193a valid.edge.txt=sha256:e19cf44e0146219a51ee80bacaaaff310a6afd03152b0a2b5998528bd895f573 valid.gen.cpp=sha256:9b999e9914e3aa908c458950c22b737b7e7efc8df14ff19e46afa83d17379acd
+testedAt: 2026-12-22T18:59:51Z
+# suite heaviest set: 2000 random + 6 edge, targets mis.slow.cpp, mis.fast.cpp vs mis.brute.cpp
+# suite thin network: 1500 random + 6 edge, targets e1.cpp vs e1.brute.cpp
+# suite builders: 1500 random + 6 edge, targets build.test.cpp vs build.brute.cpp
+# suite checker: 2500 random + 4 edge, targets valid.cpp vs valid.brute.cpp
+# suite counting sets: 1000 random + 6 edge, targets count.cpp vs count.brute.cpp
+# suite three colours: 1500 random + 3 edge, targets task02.cpp vs task02.brute.cpp
+# suite thin counting: 1500 random + 4 edge, targets task03.cpp vs task03.brute.cpp
+# trace order.trace.md regenerated from order.trace.cpp
+# trace table.trace.md regenerated from table.trace.cpp

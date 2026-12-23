@@ -1,0 +1,103 @@
+{
+  "id": "DS-10",
+  "title": "Segment tree tricks",
+  "aliases": [],
+  "summaryLine": "Cards with several fields, walks to the first good position, offline range queries, merge sort trees, value trees, 2D counting, structures in nodes and 2D trees.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "DS-08"
+  ],
+  "cfTags": [
+    "data structures"
+  ],
+  "ladderBlocks": [
+    74
+  ],
+  "modules": [
+    "E13"
+  ],
+  "sectionOrder": [
+    "DS-10.01",
+    "DS-10.02",
+    "DS-10.03",
+    "DS-10.04",
+    "DS-10.05",
+    "DS-10.06",
+    "DS-10.07",
+    "DS-10.08"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "9.2.3 Additional techniques (147–149) and 15.2.3–15.2.4 (283–284)",
+      "pages": [
+        147,
+        149
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "GCP",
+      "section": "GCP continuation",
+      "pages": [
+        283,
+        284
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "102–104, 273–274",
+      "pages": [
+        102,
+        104
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "CPH continuation",
+      "pages": [
+        273,
+        274
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc343_f",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:522/D",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:static_range_count_distinct",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc339_g",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc285_f",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1149/C",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

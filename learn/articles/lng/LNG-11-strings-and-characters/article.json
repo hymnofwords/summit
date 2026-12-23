@@ -1,0 +1,167 @@
+{
+  "id": "LNG-11",
+  "title": "Strings and characters",
+  "aliases": [
+    "std::string",
+    "string",
+    "char",
+    "getline",
+    "cin >> ws",
+    "CRLF",
+    "ASCII",
+    "c - 'a'",
+    "c - '0'",
+    "Caesar shift",
+    "isdigit",
+    "isalpha",
+    "tolower",
+    "toupper",
+    "append",
+    "+=",
+    "substr",
+    "find",
+    "string::npos",
+    "lexicographical comparison",
+    "numeric string compare",
+    "reverse",
+    "palindrome",
+    "stoi",
+    "stoll",
+    "to_string",
+    "stringstream",
+    "string_view"
+  ],
+  "summaryLine": "std::string basics and unsigned size traps; reading words and full lines safely with getline and CRLF stripping; ASCII character arithmetic; cctype classification with unsigned char; O(n) appending with +=; substr(pos, len) and overlapping find; lexicographical vs numeric comparison; reversing and palindromes; stoi, stoll, to_string and stringstream; and zero-copy std::string_view (L3).",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-10"
+  ],
+  "cfTags": [
+    "strings",
+    "implementation"
+  ],
+  "ladderBlocks": [
+    10
+  ],
+  "modules": [
+    "A02"
+  ],
+  "sectionOrder": [
+    "LNG-11.01",
+    "LNG-11.02",
+    "LNG-11.03",
+    "LNG-11.04",
+    "LNG-11.05",
+    "LNG-11.06",
+    "LNG-11.07",
+    "LNG-11.08",
+    "LNG-11.09",
+    "LNG-11.10"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "3.8 Strings & 3.8.1 Conversions",
+      "pages": [
+        76,
+        77
+      ],
+      "role": "required",
+      "note": "std::string indexing and push_back, why \"4\" + 2 is forbidden in C++, stringstream conversions, and five Kattis exercises"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.5 Basic String Processing Skills",
+      "pages": [
+        61,
+        62
+      ],
+      "role": "also",
+      "note": "Reading lines until sentinel or EOF, finding all occurrences, classifying digits/vowels/consonants in O(n), tokenising and sorting words"
+    },
+    {
+      "book": "MC",
+      "section": "8.4.5 Unformatted text input",
+      "pages": [
+        135,
+        136
+      ],
+      "role": "also",
+      "note": "Why C's gets() was removed for buffer overflow safety and reading lines safely with length awareness"
+    },
+    {
+      "book": "TOUR",
+      "section": "10.1–10.3 Strings and String Views",
+      "chapter": "OEBPS/xhtml/ch10.xhtml",
+      "role": "also",
+      "note": "+= vs s + c, substr(pos, len), short-string optimisation (SSO), lexicographical compare, string_view zero-copy slices and dangling-view trap"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "PAPS",
+      "ref": "3.8 Kattis Exercises (detaileddifferences, autori, skener)",
+      "page": 76
+    },
+    {
+      "book": "PAPS",
+      "ref": "3.8.1 Kattis Exercises (filip, cups)",
+      "page": 77
+    }
+  ],
+  "practice": [
+    {
+      "id": "Kattis:detaileddifferences",
+      "order": 1
+    },
+    {
+      "id": "Kattis:autori",
+      "order": 2
+    },
+    {
+      "id": "Kattis:skener",
+      "order": 3
+    },
+    {
+      "id": "Kattis:filip",
+      "order": 4
+    },
+    {
+      "id": "Kattis:cups",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1220/A",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1301/A",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1795/A",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1997/A",
+      "order": 9
+    }
+  ],
+  "external": [
+    {
+      "title": "learncpp.com: Introduction to std::string",
+      "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-stdstring/"
+    }
+  ],
+  "related": [
+    "LNG-10",
+    "LNG-09",
+    "LNG-03",
+    "STR-01",
+    "STR-02"
+  ]
+}

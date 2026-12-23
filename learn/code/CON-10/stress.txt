@@ -1,0 +1,14 @@
+result: PASS
+tests: 4000
+edgeCases: 21
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: task01.brute.cpp=sha256:5bf1b516f9fabf3760d2b8bcca8754205e16625f9b3fe7ed9b2a82c58df859aa task01.cpp=sha256:9f29343e48ef14a57b6693738a0391b1ca1296074432efd5f2da355d926f3976 task01.edge.txt=sha256:e90ec01e2a1b1a0a15b46438b89a60d0b2fd36772928a54cdee3d245ac95326e task01.gen.cpp=sha256:5e8eb6c45536b80fdf4d2e0276060a8bb265e82c8e702da38275d1d4b7ef544a task02.brute.cpp=sha256:4ebfa58b4d2b85b3dd1fa49cf59a865f7ea73388f864882040d103a737decd10 task02.cpp=sha256:d1f6339d34ce2244358a7dd7237f78d543605bbb4646c4439dd57e8c215d0c86 task02.edge.txt=sha256:4eaa576c1c79ecb09cb88638b3b645e5cce2794173698cc4c7de0d9b292d4f53 task02.gen.cpp=sha256:87409e84968f883a12bd11d5f8352a956b04b0b053df7f5a486e68aa67f1255d task03.brute.cpp=sha256:0bc54d7fb710ea747dd7be3de6cbed5cc89612d15d46b6515fd5fc765c7283cb task03.cpp=sha256:28c7ca3943f8102af75140e56a053c1c892b21a9fd3963b0470078bf8b4fefa9 task03.edge.txt=sha256:765ebec05db11ed34dafb12747afce24711a381ea22e95d7339d82caa19416d0 task03.gen.cpp=sha256:1b73882d658568c78c608f903fdc62d1b8df804fdc6c35a40286bc5be03bbc0b unbordered.brute.cpp=sha256:75957bf3e3fa79a6de319d9641f2e427ffbe90225b2805c4b1f73ba30fc1180e unbordered.contest.cpp=sha256:ec77410becf1875e16962ede8a1dbb9f88f1528cc5e36b4038b48410e1a25b06 unbordered.edge.txt=sha256:d47c5a8e5d0845bacf7191077926f179d2c9290dd9ae58d384fb96cb7cc66864 unbordered.gen.cpp=sha256:e988843ffcac243ef6b468b52cff2ebf63e17ad7916a1017cf5f63e58873feff unbordered.teach.cpp=sha256:5522e2040b7d09b9c505007a899b62750885b9a62f3b870dfa1b8c864d07a9a2 unbordered.trace.cpp=sha256:66b752cbfd90865c073c55a424831e01c6c3287eada8d677f3560b6a19c2cdec
+testedAt: 2026-12-22T16:16:26Z
+# suite unbordered: 1000 random + 7 edge, targets unbordered.teach.cpp, unbordered.contest.cpp vs unbordered.brute.cpp
+# suite task01: 1000 random + 4 edge, targets task01.cpp vs task01.brute.cpp
+# suite task02: 1000 random + 4 edge, targets task02.cpp vs task02.brute.cpp
+# suite task03: 1000 random + 6 edge, targets task03.cpp vs task03.brute.cpp
+# trace unbordered.trace.md regenerated from unbordered.trace.cpp

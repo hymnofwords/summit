@@ -1,0 +1,211 @@
+{
+ "seed": 20271919,
+ "suites": [
+  {
+   "name": "mitm",
+   "targets": [
+    "mitm.teach.cpp",
+    "mitm.contest.cpp"
+   ],
+   "brute": "mitm.brute.cpp",
+   "gen": "mitm.gen.cpp",
+   "edge": "mitm.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "cht",
+   "targets": [
+    "cht.teach.cpp",
+    "cht.contest.cpp"
+   ],
+   "brute": "cht.brute.cpp",
+   "gen": "cht.gen.cpp",
+   "edge": "cht.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dnc",
+   "targets": [
+    "dnc.teach.cpp",
+    "dnc.contest.cpp"
+   ],
+   "brute": "dnc.brute.cpp",
+   "gen": "dnc.gen.cpp",
+   "edge": "dnc.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "aliens",
+   "targets": [
+    "aliens.teach.cpp",
+    "aliens.contest.cpp"
+   ],
+   "brute": "aliens.brute.cpp",
+   "gen": "aliens.gen.cpp",
+   "edge": "aliens.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "slope",
+   "targets": [
+    "slope.teach.cpp",
+    "slope.contest.cpp"
+   ],
+   "brute": "slope.brute.cpp",
+   "gen": "slope.gen.cpp",
+   "edge": "slope.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "treemerge",
+   "targets": [
+    "treemerge.teach.cpp",
+    "treemerge.contest.cpp"
+   ],
+   "brute": "treemerge.brute.cpp",
+   "gen": "treemerge.gen.cpp",
+   "edge": "treemerge.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "paths",
+   "targets": [
+    "paths.teach.cpp",
+    "paths.contest.cpp"
+   ],
+   "brute": "paths.brute.cpp",
+   "gen": "paths.gen.cpp",
+   "edge": "paths.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "insert",
+   "targets": [
+    "insert.teach.cpp",
+    "insert.contest.cpp"
+   ],
+   "brute": "insert.brute.cpp",
+   "gen": "insert.gen.cpp",
+   "edge": "insert.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "digit",
+   "targets": [
+    "digit.teach.cpp",
+    "digit.contest.cpp"
+   ],
+   "brute": "digit.brute.cpp",
+   "gen": "digit.gen.cpp",
+   "edge": "digit.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "smawk",
+   "targets": [
+    "smawk.teach.cpp",
+    "smawk.contest.cpp"
+   ],
+   "brute": "smawk.brute.cpp",
+   "gen": "smawk.gen.cpp",
+   "edge": "smawk.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "tiling",
+   "targets": [
+    "tiling.teach.cpp",
+    "tiling.contest.cpp"
+   ],
+   "brute": "tiling.brute.cpp",
+   "gen": "tiling.gen.cpp",
+   "edge": "tiling.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "plug",
+   "targets": [
+    "plug.teach.cpp",
+    "plug.contest.cpp"
+   ],
+   "brute": "plug.brute.cpp",
+   "gen": "plug.gen.cpp",
+   "edge": "plug.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "mitm.trace.cpp",
+   "out": "mitm.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "cht.trace.cpp",
+   "out": "cht.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dnc.trace.cpp",
+   "out": "dnc.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "aliens.trace.cpp",
+   "out": "aliens.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "slope.trace.cpp",
+   "out": "slope.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "treemerge.trace.cpp",
+   "out": "treemerge.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "paths.trace.cpp",
+   "out": "paths.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "insert.trace.cpp",
+   "out": "insert.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "digit.trace.cpp",
+   "out": "digit.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "smawk.trace.cpp",
+   "out": "smawk.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "tiling.trace.cpp",
+   "out": "tiling.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "plug.trace.cpp",
+   "out": "plug.trace.md",
+   "build": "release"
+  }
+ ]
+}

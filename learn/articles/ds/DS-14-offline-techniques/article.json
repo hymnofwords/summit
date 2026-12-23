@@ -1,0 +1,147 @@
+{
+  "id": "DS-14",
+  "title": "Offline techniques",
+  "aliases": [
+    "offline queries",
+    "sort queries by value",
+    "sweep and Fenwick",
+    "count at most x in a range",
+    "answer in another order",
+    "rollback union find",
+    "undo a union",
+    "reuse one DSU for many queries",
+    "log of parent changes",
+    "no path compression",
+    "offline dynamic connectivity",
+    "edges added and removed",
+    "segment tree over time",
+    "edge lifetime interval",
+    "connectivity with deletions",
+    "parallel binary search",
+    "many binary searches at once",
+    "first time condition becomes true",
+    "monotone over time",
+    "batch by midpoint",
+    "process deletions backwards",
+    "remove edges and count components",
+    "reverse time",
+    "deletions become insertions",
+    "breaking apart",
+    "divide and conquer on time",
+    "answer for each item removed",
+    "all but one",
+    "recursion with rollback",
+    "offline leave-one-out",
+    "offline subtree queries",
+    "small to large merging",
+    "distinct values in subtree",
+    "merge sets",
+    "DSU on tree"
+  ],
+  "summaryLine": "sorting queries and events together, DSU with rollback, offline dynamic connectivity with a segment tree over time, parallel binary search, processing time backwards for deletions, divide and conquer on time (i…, a queue that can undo",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "data structures",
+    "binary search",
+    "dsu",
+    "divide and conquer"
+  ],
+  "ladderBlocks": [
+    106
+  ],
+  "modules": [
+    "G02",
+    "D05"
+  ],
+  "sectionOrder": [
+    "DS-14.01",
+    "DS-14.02",
+    "DS-14.03",
+    "DS-14.04",
+    "DS-14.05",
+    "DS-14.06",
+    "DS-14.07",
+    "DS-14.08"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "15.6.3–15.6.4 Parallel binary search, Dynamic connectivity (301–304)",
+      "pages": [
+        301,
+        304
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CPH",
+      "section": "\"Offline algorithms\" (180–181)",
+      "pages": [
+        180,
+        181
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:722/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:813/F",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1140/F",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1303/F",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:620/E",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:600/E",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1009/F",
+      "order": 7
+    }
+  ],
+  "external": [
+    {
+      "title": "cp-algorithms - Deleting from a data structure in O(T(n) log n)",
+      "url": "https://cp-algorithms.com/data_structures/deleting_in_log_n.html",
+      "kind": "guide"
+    },
+    {
+      "title": "cp-algorithms - Disjoint set union",
+      "url": "https://cp-algorithms.com/data_structures/disjoint_set_union.html",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Small-to-large merging",
+      "url": "https://usaco.guide/plat/merging",
+      "kind": "guide"
+    }
+  ],
+  "related": [
+    "DS-09",
+    "DS-13",
+    "DS-11"
+  ]
+}

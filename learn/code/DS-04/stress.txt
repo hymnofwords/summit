@@ -1,0 +1,23 @@
+result: PASS
+tests: 5000
+edgeCases: 29
+seed: 20270109
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: bst-height.cpp=sha256:85adf654ef92e147ad9a3e1c6118685948fedfd839a703ea8b99ef4083e512b6 bst-shapes.trace.cpp=sha256:4da86cb1ae84c86538a2118059478d49ad116e19c8ba1f27d03ae88c5432345f editor.brute.cpp=sha256:5d2ab3bd8fcc74ae68ed195ed2ef412582dd79f9e6f5edc048cf48ba7285eda0 editor.contest.cpp=sha256:e9ae50ac1ac78a8c03dd35ecd5e0d4191106d5ccf54dc090a2e10b9c30543896 editor.edge.txt=sha256:2717ebc7a0fd8b88de5422fbe8a7f64358a6041f2e0304d5c5542fcfa9c864e4 editor.gen.cpp=sha256:36de0b4daca3ebd9941324692e0a2fe9daba3748ef1a8b0c6b7ac69683b7a249 editor.teach.cpp=sha256:1b81ff0aa54322af5fe2bac51db6d70b9d93fbc3194ac0780b91a144f19999de heap-build.trace.cpp=sha256:52eb7692c24d97b86dc054be1126e735eed31c590aac252a9392f6a443620e27 heap-cost.cpp=sha256:90f82ae86b53fda0c5fbb33f9d926f80bfa4b6ed20e740e52227e2b1437ae898 heapsort.trace.cpp=sha256:d132ae8684b7b90985e28567a35594a212aeed4254bb7de2a71aee3acde28df9 kthstream.brute.cpp=sha256:96db4ef9129de075877e43eb415199901f39830badeb1c781a872d49d800a99a kthstream.contest.cpp=sha256:11d2e61cb7c92a80714208b0334830051a19038e543ea840e5d4cd538dd98994 kthstream.edge.txt=sha256:fe500e2dd442501e0fe46d22a44cd067740efc0141533a3ffca1269e516bdf54 kthstream.gen.cpp=sha256:defb75582222fb24038a4c3857dd01f97f4981f6636341f753b9bc9f181d7e1d kthstream.teach.cpp=sha256:55dcb13c94ca4261cab3d2732ddef0fa0f0c87404f86220e45c308d9e35c6c4a linked-list.trace.cpp=sha256:957cead90ab2c7cee102884c6a32e46c97f43a9ef10fcd5850725bd188079671 list-invalid.cpp=sha256:80ff6d4451b1f5778cbbe55ba79db075a01a8a63e5c61ee905fc40c8683d084a rankselect.brute.cpp=sha256:66bda06239890092e29a151a3749dfc83416596b7e4766a5cdedf402bc965a81 rankselect.contest.cpp=sha256:75b2966699e9bf4a996e36c5e6a859fb75026d23095e70206a478cdfacd9bd7e rankselect.edge.txt=sha256:10100b94802a1b0c19187bc78e590d7fe9eba68419f2e53db2444c2fdc8ce4fe rankselect.gen.cpp=sha256:1a7c8bb1713018d664492b4bc56380ba411fc52e020ca88d430243fb42f4efbc rankselect.teach.cpp=sha256:ef3f73f5369514c4b80e5b8fd232d08543558cffded4fa937af12a0df41ec3ac rotation.trace.cpp=sha256:65e64f40b831312dc65fd4ffa80a276aa058a9d290db9c61157eb6baa4108418 smallestm.brute.cpp=sha256:19b8e2eb290d232e9772699bea77b8afac624762b21bec2334d33b34dc216cc1 smallestm.contest.cpp=sha256:01ae43a8baa833e0ca285963b9dc7617394b0bc834be144bb43babe5386e617d smallestm.edge.txt=sha256:37dba3dd5c1303878a0c76e3587bd2bd8035ea376e909bf39be2badce1dd2a00 smallestm.gen.cpp=sha256:064c5a0195f4be3586549c582ea57965ad6ec577a72ed7974e26fd744ca63a97 smallestm.teach.cpp=sha256:d1f446cca3eccb8aa6ffb5a65bc6413912785d34f6425ebf26872c002f3a57a0 snippets.cpp=sha256:6dc3ee227ed47f358640ed0999d25a71de214db54e23393a0fcfdfa4a5328be5 treeheight.brute.cpp=sha256:96df4b959a1d473434c4f79717fe94feff75260bd74e97645b1b4733cf29a3e4 treeheight.contest.cpp=sha256:958eda4d83792b08e3c282abd59bd02773c068f979e428373df36ce5bb057f65 treeheight.edge.txt=sha256:8c3c24fbe849df066acb7fa236bb0eea59b8190fad5c7021bb8daefc1d95a01f treeheight.gen.cpp=sha256:7166a5fa78ecc83feb8d69e465419adebcc09b5de41db82fbaf51d9c9cf01e52 treeheight.teach.cpp=sha256:5c7dbfe43b0563b1bd6a08abcb563cef170880acc8f180263274ea3abb9f5750
+testedAt: 2026-12-20T21:36:27Z
+# suite kthstream: 1000 random + 6 edge, targets kthstream.teach.cpp, kthstream.contest.cpp vs kthstream.brute.cpp
+# suite smallestm: 1000 random + 6 edge, targets smallestm.teach.cpp, smallestm.contest.cpp vs smallestm.brute.cpp
+# suite treeheight: 1000 random + 6 edge, targets treeheight.teach.cpp, treeheight.contest.cpp vs treeheight.brute.cpp
+# suite rankselect: 1000 random + 5 edge, targets rankselect.teach.cpp, rankselect.contest.cpp vs rankselect.brute.cpp
+# suite editor: 1000 random + 6 edge, targets editor.teach.cpp, editor.contest.cpp vs editor.brute.cpp
+# compile+run snippets.cpp: release and checking builds clean
+# trace heap-build.trace.md regenerated from heap-build.trace.cpp
+# trace heapsort.trace.md regenerated from heapsort.trace.cpp
+# trace bst-shapes.trace.md regenerated from bst-shapes.trace.cpp
+# trace rotation.trace.md regenerated from rotation.trace.cpp
+# trace linked-list.trace.md regenerated from linked-list.trace.cpp
+# run heap-cost.run.md regenerated from heap-cost.cpp (exit 0)
+# run bst-height.run.md regenerated from bst-height.cpp (exit 0)
+# run list-invalid.run.md regenerated from list-invalid.cpp (exit 3221226505 (0xC0000409))

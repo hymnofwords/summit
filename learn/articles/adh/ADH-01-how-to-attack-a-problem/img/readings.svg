@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" role="img" aria-label="Two readings of the same sentence">
+<title>Two readings of the same sentence</title>
+<desc>Five trees with heights 4, 4, 7, 4 and 9. Reading A counts neighbours that differ and gives three. Reading B counts different heights and subtracts one, which gives two. The sample says three.</desc>
+<rect x="110" y="108" width="40" height="52" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="130" y="100" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="220" y="108" width="40" height="52" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="240" y="100" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="330" y="69" width="40" height="91" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="350" y="61" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="440" y="108" width="40" height="52" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="460" y="100" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="550" y="43" width="40" height="117" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<text x="570" y="35" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="185" y="140" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">same</text>
+<text x="295" y="140" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">change</text>
+<text x="405" y="140" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">change</text>
+<text x="515" y="140" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">change</text>
+<line x1="90" y1="161" x2="620" y2="161" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="350" y="196" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">reading A, neighbours that differ: 3</text>
+<text x="350" y="222" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">reading B, different heights minus one: 2</text>
+<text x="350" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the sample output is 3, so only reading A can be meant</text>
+</svg>

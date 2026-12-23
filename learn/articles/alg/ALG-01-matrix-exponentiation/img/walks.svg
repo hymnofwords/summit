@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="A small directed graph">
+<title>A small directed graph</title>
+<desc>Node 1 has edges to 2 and 3, node 2 to 3, and node 3 back to 1.</desc>
+<line x1="175.5" y1="118" x2="294.5" y2="62" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="288.5,56 294.5,62 288.5,68" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="199.5" y1="120" x2="430.5" y2="148" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="424.5,142 430.5,148 424.5,154" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="344" y1="68" x2="456" y2="152" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="450,146 456,152 450,158" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="430.5" y1="180" x2="199.5" y2="152" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="205.5,146 199.5,152 205.5,158" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="128" y="108" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="298" y="28" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="458" y="148" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="320" y="245" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">walks may repeat nodes and edges</text>
+</svg>

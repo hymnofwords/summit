@@ -1,0 +1,133 @@
+{
+ "seed": 20270909,
+ "suites": [
+  {
+   "name": "rotate",
+   "targets": [
+    "rotate.teach.cpp",
+    "rotate.contest.cpp"
+   ],
+   "brute": "rotate.brute.cpp",
+   "gen": "rotate.gen.cpp",
+   "edge": "rotate.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "orient",
+   "targets": [
+    "orient.teach.cpp",
+    "orient.contest.cpp"
+   ],
+   "brute": "orient.brute.cpp",
+   "gen": "orient.gen.cpp",
+   "edge": "orient.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "line",
+   "targets": [
+    "line.teach.cpp",
+    "line.contest.cpp"
+   ],
+   "brute": "line.brute.cpp",
+   "gen": "line.gen.cpp",
+   "edge": "line.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "segments",
+   "targets": [
+    "segments.teach.cpp",
+    "segments.contest.cpp"
+   ],
+   "brute": "segments.brute.cpp",
+   "gen": "segments.gen.cpp",
+   "edge": "segments.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "distance",
+   "targets": [
+    "distance.teach.cpp",
+    "distance.contest.cpp"
+   ],
+   "brute": "distance.brute.cpp",
+   "gen": "distance.gen.cpp",
+   "edge": "distance.edge.txt",
+   "tests": 1000,
+   "compare": "float:1e-6"
+  },
+  {
+   "name": "polygon",
+   "targets": [
+    "polygon.teach.cpp",
+    "polygon.contest.cpp"
+   ],
+   "brute": "polygon.brute.cpp",
+   "gen": "polygon.gen.cpp",
+   "edge": "polygon.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pick",
+   "targets": [
+    "pick.teach.cpp",
+    "pick.contest.cpp"
+   ],
+   "brute": "pick.brute.cpp",
+   "gen": "pick.gen.cpp",
+   "edge": "pick.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "manhattan",
+   "targets": [
+    "manhattan.teach.cpp",
+    "manhattan.contest.cpp"
+   ],
+   "brute": "manhattan.brute.cpp",
+   "gen": "manhattan.gen.cpp",
+   "edge": "manhattan.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "vectors.trace.cpp",
+   "out": "vectors.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "orient.trace.cpp",
+   "out": "orient.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "line.trace.cpp",
+   "out": "line.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "segments.trace.cpp",
+   "out": "segments.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "polygon.trace.cpp",
+   "out": "polygon.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pick.trace.cpp",
+   "out": "pick.trace.md",
+   "build": "release"
+  }
+ ]
+}

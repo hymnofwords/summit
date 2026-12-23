@@ -1,0 +1,177 @@
+{
+ "seed": 20272020,
+ "suites": [
+  {
+   "name": "naive",
+   "targets": [
+    "naive.teach.cpp",
+    "naive.contest.cpp"
+   ],
+   "brute": "naive.brute.cpp",
+   "gen": "naive.gen.cpp",
+   "edge": "naive.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "dft",
+   "targets": [
+    "dft.teach.cpp",
+    "dft.contest.cpp"
+   ],
+   "brute": "dft.brute.cpp",
+   "gen": "dft.gen.cpp",
+   "edge": "dft.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "fft",
+   "targets": [
+    "fft.teach.cpp",
+    "fft.contest.cpp"
+   ],
+   "brute": "fft.brute.cpp",
+   "gen": "fft.gen.cpp",
+   "edge": "fft.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "precision",
+   "targets": [
+    "precision.teach.cpp",
+    "precision.contest.cpp"
+   ],
+   "brute": "precision.brute.cpp",
+   "gen": "precision.gen.cpp",
+   "edge": "precision.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "ntt",
+   "targets": [
+    "ntt.teach.cpp",
+    "ntt.contest.cpp"
+   ],
+   "brute": "ntt.brute.cpp",
+   "gen": "ntt.gen.cpp",
+   "edge": "ntt.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "pairs",
+   "targets": [
+    "pairs.teach.cpp",
+    "pairs.contest.cpp"
+   ],
+   "brute": "pairs.brute.cpp",
+   "gen": "pairs.gen.cpp",
+   "edge": "pairs.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "wildcard",
+   "targets": [
+    "wildcard.teach.cpp",
+    "wildcard.contest.cpp"
+   ],
+   "brute": "wildcard.brute.cpp",
+   "gen": "wildcard.gen.cpp",
+   "edge": "wildcard.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "acl",
+   "targets": [
+    "acl.teach.cpp",
+    "acl.contest.cpp"
+   ],
+   "brute": "acl.brute.cpp",
+   "gen": "acl.gen.cpp",
+   "edge": "acl.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "anymod",
+   "targets": [
+    "anymod.teach.cpp",
+    "anymod.contest.cpp"
+   ],
+   "brute": "anymod.brute.cpp",
+   "gen": "anymod.gen.cpp",
+   "edge": "anymod.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  },
+  {
+   "name": "realfft",
+   "targets": [
+    "realfft.teach.cpp",
+    "realfft.contest.cpp"
+   ],
+   "brute": "realfft.brute.cpp",
+   "gen": "realfft.gen.cpp",
+   "edge": "realfft.edge.txt",
+   "tests": 1000,
+   "compare": "tokens"
+  }
+ ],
+ "traces": [
+  {
+   "src": "naive.trace.cpp",
+   "out": "naive.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "dft.trace.cpp",
+   "out": "dft.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "fft.trace.cpp",
+   "out": "fft.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "precision.trace.cpp",
+   "out": "precision.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "ntt.trace.cpp",
+   "out": "ntt.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "pairs.trace.cpp",
+   "out": "pairs.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "wildcard.trace.cpp",
+   "out": "wildcard.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "acl.trace.cpp",
+   "out": "acl.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "anymod.trace.cpp",
+   "out": "anymod.trace.md",
+   "build": "release"
+  },
+  {
+   "src": "realfft.trace.cpp",
+   "out": "realfft.trace.md",
+   "build": "release"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Take 1, 2 or 3 stones: who wins?">
+<title>Take 1, 2 or 3 stones: who wins?</title>
+<desc>States 0 to 8 in a row. States 0, 4 and 8 are losing. From 5, 6 and 7 an arrow leads to 4. From 8 all three moves lead to winning states 7, 6, 5.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Take 1, 2 or 3 stones: who wins?</text>
+<path d="M362.0 118.6 Q354.0 112.0 349.0 116.1" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="352.4,107.8 349.0,116.1 357.8,114.4" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430.0 123.2 Q388.0 96.0 349.0 121.2" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="353.3,113.3 349.0,121.2 358.0,120.6" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M498.0 124.7 Q422.0 80.0 349.0 122.9" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="353.6,115.2 349.0,122.9 358.0,122.7" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M566.0 161.4 Q558.0 168.0 553.0 163.9" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="561.8,165.6 553.0,163.9 556.4,172.2" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M566.0 156.8 Q524.0 184.0 485.0 158.8" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="494.0,159.4 485.0,158.8 489.3,166.7" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M566.0 155.3 Q490.0 200.0 417.0 157.1" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="426.0,157.3 417.0,157.1 421.6,164.8" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="68" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">one move to a losing state is enough: 5, 6, 7 win</text>
+<text x="420" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">from 8 every move helps the other player</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">multiples of 4 lose: answer a move of k with 4 - k</text>
+<rect x="22" y="116" width="52" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="48" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="48" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">lose</text>
+<rect x="90" y="116" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="116" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="116" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="158" y="116" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="184" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="184" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="226" y="116" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="252" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="252" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="294" y="116" width="52" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="320" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">lose</text>
+<rect x="362" y="116" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="388" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="388" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="430" y="116" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="456" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="456" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="498" y="116" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="524" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="524" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">win</text>
+<rect x="566" y="116" width="52" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="592" y="138" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="592" y="157" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">lose</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-label="Kruskal reconstruction tree">
+<title>Kruskal reconstruction tree</title>
+<desc>A binary tree whose leaves are towns one to six and whose inner nodes seven to eleven carry the cost of the road that made each merge: node seven cost two over towns two and three, node eight cost three over town one and node seven, node nine cost four over towns four and five, node ten cost four over node nine and town six, node eleven cost five over nodes eight and ten.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">every merge becomes a node that remembers its road cost; costs never decrease on the way up</text>
+<line x1="205" y1="268" x2="160" y2="313" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="205" y1="268" x2="250" y2="313" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="138" y1="208" x2="70" y2="313" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="138" y1="208" x2="205" y2="232" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="445" y1="268" x2="400" y2="313" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="445" y1="268" x2="490" y2="313" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="532" y1="208" x2="445" y2="232" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="532" y1="208" x2="620" y2="313" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="335" y1="138" x2="138" y2="172" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="335" y1="138" x2="532" y2="172" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="53" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="143" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="233" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="383" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="473" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="490" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="603" y="313" width="34" height="34" rx="17" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="620" y="335.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="175" y="232" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="205" y="254.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 7</text>
+<text x="251" y="255" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">cost 2</text>
+<rect x="108" y="172" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="138" y="194.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 8</text>
+<text x="184" y="195" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">cost 3</text>
+<rect x="415" y="232" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="445" y="254.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 9</text>
+<text x="491" y="255" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">cost 4</text>
+<rect x="502" y="172" width="60" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="532" y="194.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">node 10</text>
+<text x="578" y="195" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">cost 4</text>
+<rect x="305" y="102" width="60" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="335" y="124.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">node 11</text>
+<text x="381" y="125" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">cost 5</text>
+<text x="360" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">query: from town 1 with limit 3, climb 1 -&gt; 8 and stop (node 11 costs 5)</text>
+<text x="360" y="366" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the answer for towns a and b is the cost at their lowest common ancestor: towns 1 and 6 -&gt; node 11 -&gt; 5</text>
+</svg>

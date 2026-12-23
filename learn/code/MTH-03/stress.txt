@@ -1,0 +1,18 @@
+result: PASS
+tests: 4000
+edgeCases: 30
+seed: 20261230
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: chain.brute.cpp=sha256:96bc54c79a848ebc6f568464559f3bf6ecbbb9a124c3149c88bc502cfb8bf963 chain.contest.cpp=sha256:d12e4f86d9947ee3100acb428cde055a33f49bf6cbbe14d9c35183816b8f5606 chain.edge.txt=sha256:8717233335a9479d66d701a4c4d611ba0474e9d39e39020ba4cf99d17325cafe chain.gen.cpp=sha256:d88bd611667522685f3b650fcf8964291d1d91cd69c46031c499d4c81ffa0315 chain.teach.cpp=sha256:094ead5f501de0d9e45bd5d72e031613de4d2fdda735cb1864896c7e7ba0b1fd finite.cpp=sha256:5072473919950bfbc9e82b54f38feabf7d00c55af0b5f5dfda4e30e021e6bdab geomod.brute.cpp=sha256:a53b1480d5361884d5a7c2a9ad6dc80192d579191e71bee0216e500e2adcc352 geomod.contest.cpp=sha256:e2f3edb34b74123aae45bd3624eed584becf3d75e6ab527e2f35574e7e09e07e geomod.edge.txt=sha256:4e7951766547728014f0eb04067ceb453283db8bf383728ae45eadbd8f4ef077 geomod.gen.cpp=sha256:9402a966bb532806306af578fdb23ec4cbe85d93ff3ec1833ef4bf0b83a7e392 geomod.teach.cpp=sha256:41333da59070cdc8faf7c90dbe7d5b78b3592c5aad55599b76755580cdf0d981 harmonic.cpp=sha256:33ce6888af8463dde818d209f993b081e309281cf71c1720b4d06d52758e3b57 reach.brute.cpp=sha256:0d4c2ad0038ccb10d50fb40be05f6159e72f0df26fb7aabd1f376074822317f7 reach.contest.cpp=sha256:2188c800312cbdde09abbf7c72752e06da32e9d87cea6076c41611e82b931f7b reach.edge.txt=sha256:534a178bdf9bd9afa2ed8df545034ef83e49e9e70fe867c1321521e8238683cc reach.gen.cpp=sha256:5e90be4f40d3a851eb0517bc1a8cf7fa2e4e00b50bb2af1feefb67de827c368c reach.teach.cpp=sha256:1deb7153274ce938440aeb4fe9470c05b2d06fd946474425d9f06651c0b86d12 series.cpp=sha256:6568f4edd047b8c34cdc29ddb1f2e290743a3f4587579f0667ecc620e05feb71 sqrange.brute.cpp=sha256:232c34869700c6997fa204834decec44434390da92cecb8d7ccee5fcdb02e270 sqrange.contest.cpp=sha256:d6b6773e70ff07ca95878ce401b92a45985d3f5a417a1ab65c29c8aa9007edf9 sqrange.edge.txt=sha256:933f6dc7959ac89f605ad03d68bdf5df2a2f760ff98e59230f5e391e7209b046 sqrange.gen.cpp=sha256:942a05189d2a18466aac610ddb3f0da7c6155afe74e72b77af94bd17b4dbbb3a sqrange.teach.cpp=sha256:27bd502c03575b7c6446b433923e77e5e4c1fcbdb6690d545f174d5fd57a6f52 squares.cpp=sha256:e60b4e8f740cbfc3b038baf52ed9c66ef509cea82e5aee9f148d88df3c870101 telescope.cpp=sha256:936ab42c35b3ff8fbb9917f15fa62f063e194109cf84aa528d845de4db8384df
+testedAt: 2026-12-20T22:28:44Z
+# suite reach: 1000 random + 9 edge, targets reach.teach.cpp, reach.contest.cpp vs reach.brute.cpp
+# suite geomod: 1000 random + 8 edge, targets geomod.teach.cpp, geomod.contest.cpp vs geomod.brute.cpp
+# suite sqrange: 1000 random + 7 edge, targets sqrange.teach.cpp, sqrange.contest.cpp vs sqrange.brute.cpp
+# suite chain: 1000 random + 6 edge, targets chain.teach.cpp, chain.contest.cpp vs chain.brute.cpp
+# trace series.trace.md regenerated from series.cpp
+# trace squares.trace.md regenerated from squares.cpp
+# trace telescope.trace.md regenerated from telescope.cpp
+# trace harmonic.trace.md regenerated from harmonic.cpp
+# trace finite.trace.md regenerated from finite.cpp

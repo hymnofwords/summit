@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" role="img" aria-label="Two ways to count one residue class">
+<title>Two ways to count one residue class</title>
+<desc>For a small step, AND every word of the set with a ready mask. For a large step, visit only the few numbers in the class.</desc>
+<text x="20" y="34" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">small k: every word, one AND each</text>
+<rect x="20" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="55" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 0</text>
+<line x1="55" y1="112" x2="55" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="49,94 55,88 61,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="55" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<rect x="98" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="133" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 1</text>
+<line x1="133" y1="112" x2="133" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="127,94 133,88 139,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="98" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="133" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<rect x="176" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="211" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 2</text>
+<line x1="211" y1="112" x2="211" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="205,94 211,88 217,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="176" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="211" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<rect x="254" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="289" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 3</text>
+<line x1="289" y1="112" x2="289" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="283,94 289,88 295,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="254" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="289" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<rect x="332" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="367" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 4</text>
+<line x1="367" y1="112" x2="367" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="361,94 367,88 373,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="332" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="367" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<rect x="410" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="445" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 5</text>
+<line x1="445" y1="112" x2="445" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="439,94 445,88 451,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="445" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<rect x="488" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="523" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 6</text>
+<line x1="523" y1="112" x2="523" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="517,94 523,88 529,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="488" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="523" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<rect x="566" y="48" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="601" y="70.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 7</text>
+<line x1="601" y1="112" x2="601" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="595,94 601,88 607,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="566" y="114" width="70" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="601" y="133.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mask</text>
+<text x="20" y="180" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-text)">large k: only the words that hold a wanted number</text>
+<rect x="20" y="194" width="70" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="55" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">word 0</text>
+<rect x="98" y="194" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="133" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 1</text>
+<rect x="176" y="194" width="70" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="211" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">word 2</text>
+<rect x="254" y="194" width="70" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="289" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">word 3</text>
+<rect x="332" y="194" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="367" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 4</text>
+<rect x="410" y="194" width="70" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="445" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">word 5</text>
+<rect x="488" y="194" width="70" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="523" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">word 6</text>
+<rect x="566" y="194" width="70" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="601" y="216.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">word 7</text>
+</svg>

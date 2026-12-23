@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="A running track whose lap is six strides">
+<title>A running track whose lap is six strides</title>
+<desc>Powers of three modulo seven are three, two, six, four, five and one. After six strides, one full lap, the runner is back at one. Stopping one stride before the lap ends, at the fifth power, gives the inverse of three, which is five: three times five is fifteen, one modulo seven.</desc>
+<text x="360" y="24" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the powers of 3 modulo 7: one lap is p - 1 = 6 strides</text>
+<rect x="40" y="60" width="90" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="86" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="85" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^1</text>
+<line x1="132" y1="88" x2="146" y2="88" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="140,82 146,88 140,94" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="148" y="60" width="90" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="193" y="86" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="193" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^2</text>
+<line x1="240" y1="88" x2="254" y2="88" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="248,82 254,88 248,94" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="256" y="60" width="90" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="301" y="86" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="301" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^3</text>
+<line x1="348" y1="88" x2="362" y2="88" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="356,82 362,88 356,94" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="364" y="60" width="90" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="409" y="86" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="409" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^4</text>
+<line x1="456" y1="88" x2="470" y2="88" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="464,82 470,88 464,94" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="472" y="60" width="90" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="517" y="86" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<text x="517" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^5</text>
+<line x1="564" y1="88" x2="578" y2="88" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="572,82 578,88 572,94" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="580" y="60" width="90" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="625" y="86" font-size="22" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<text x="625" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3^6</text>
+<text x="360" y="154" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3^6 = 1: after a whole lap you are home</text>
+<text x="360" y="188" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the undo of one stride is the lap minus one stride:  3^5 = 5</text>
+<text x="360" y="222" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3 x 5 = 15 = 1 (mod 7), so 5 is the inverse of 3</text>
+<text x="360" y="258" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">works for every a from 1 to p - 1: that is Fermat, a^(p-1) = 1</text>
+</svg>

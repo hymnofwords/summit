@@ -1,0 +1,11 @@
+result: PASS
+tests: 2000
+edgeCases: 9
+seed: 20261222
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: brute.cpp=sha256:1f069e8e63e605ef2387f1071bdebfca62403a672a209c479ca49895300a76ab edge.txt=sha256:b33eb1120e0c692b06a6e5c0b988626079b05891850d49a4c64fa912d4b56e9f famous.brute.cpp=sha256:ebc395cf6de84ba14c6c65d40c6591b9e0288a1618632b7c5097bb2ee3e00e37 famous.edge.txt=sha256:2aecf4015b2938f85c69d2954802ffa64d756c230060bb08e3d9a456f00d8397 famous.gen.cpp=sha256:ce58da1bb9634a09aa5e4daa08f61758a77fdb958668dc0982fe24246d712ab1 famous.main.cpp=sha256:ea062cc3d0abfd5d57636aca45e2e4bfa600448bf97fc56da02e617c9018b4eb gen.cpp=sha256:e8200b1606bb291d377c67937f35bbd568f1995fb036b1272e3c1ff175badf4d main.cpp=sha256:e76ab539f44d9a884a66336dbbcc2f9fc68cdad20ed56212e8fc03ae5e45323d
+testedAt: 2026-12-23T04:02:33Z
+# suite grundy and misere: 1000 random + 5 edge, targets main.cpp vs brute.cpp
+# suite famous: 1000 random + 4 edge, targets famous.main.cpp vs famous.brute.cpp

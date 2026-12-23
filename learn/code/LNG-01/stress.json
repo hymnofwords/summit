@@ -1,0 +1,58 @@
+{
+  "seed": 20261218,
+  "suites": [
+    {
+      "name": "minutes",
+      "targets": ["minutes.teach.cpp"],
+      "brute": "minutes.brute.cpp",
+      "gen": "minutes.gen.cpp",
+      "edge": "minutes.edge.txt",
+      "tests": 1000
+    },
+    {
+      "name": "ferry",
+      "targets": ["ferry.teach.cpp"],
+      "brute": "ferry.brute.cpp",
+      "gen": "ferry.gen.cpp",
+      "edge": "ferry.edge.txt",
+      "tests": 1000
+    }
+  ],
+  "compileOnly": ["hello.cpp", "minimal.cpp", "err-fixed.cpp", "minutes.debug.cpp"],
+  "buildOnly": ["opt.cpp", "slowdown.cpp", "ferry-bug.cpp"],
+  "diagnostics": [
+    { "src": "import-std.cpp", "flags": "release", "expect": "fail", "out": "import-std.diag.md" },
+    { "src": "err-three.cpp", "flags": "release", "expect": "fail", "out": "err-three.diag.md" },
+    { "src": "err-two.cpp", "flags": "release", "expect": "fail", "out": "err-two.diag.md" },
+    { "src": "err-one.cpp", "flags": "release", "expect": "fail", "out": "err-one.diag.md" },
+    { "src": "freezing.cpp", "flags": ["-O2"], "expect": "ok", "out": "freezing-quiet.diag.md" },
+    { "src": "freezing.cpp", "flags": ["-O2", "-Wall", "-Wextra", "-Wshadow"], "expect": "ok", "out": "freezing-wall.diag.md" },
+    { "src": "warnings.cpp", "flags": ["-O2"], "expect": "ok", "out": "warnings-none.diag.md" },
+    { "src": "warnings.cpp", "flags": ["-O2", "-Wall", "-Wextra", "-Wshadow"], "expect": "ok", "out": "warnings-all.diag.md" },
+    { "src": "warnings.cpp", "flags": "release", "expect": "fail", "out": "warnings-werror.diag.md" },
+    { "src": "link.cpp", "flags": "release", "expect": "fail", "out": "link.diag.md" },
+    { "src": "contains.cpp", "flags": ["-std=default", "-O2", "-Wall"], "expect": "fail", "out": "contains-old.diag.md" },
+    { "src": "bug-overflow.cpp", "flags": ["-O1", "-fsanitize=undefined"], "expect": "fail", "out": "ubsan-notrap.diag.md" },
+    { "src": "bug-overflow.cpp", "flags": ["-O1", "-fsanitize=address"], "expect": "fail", "out": "asan-mingw.diag.md" },
+    { "src": "repair.cpp", "flags": "release", "expect": "fail", "out": "repair.diag.md" },
+    { "src": "repair-warn.cpp", "flags": ["-O2", "-Wall", "-Wextra", "-Wshadow"], "expect": "ok", "out": "repair-warn.diag.md" }
+  ],
+  "runs": [
+    { "src": "hello.cpp", "build": "release", "out": "hello.run.md" },
+    { "src": "minimal.cpp", "build": "release", "out": "minimal.run.md" },
+    { "src": "return3.cpp", "build": "release", "out": "return3.run.md" },
+    { "src": "err-fixed.cpp", "build": "release", "input": "err-fixed.in", "out": "err-fixed.run.md" },
+    { "src": "freezing.cpp", "flags": ["-O2"], "input": "freezing.in", "out": "freezing.run.md" },
+    { "src": "contains.cpp", "build": "release", "out": "contains.run.md" },
+    { "src": "bug-index.cpp", "build": "release", "out": "bug-index.release.run.md" },
+    { "src": "bug-index.cpp", "build": "checking", "out": "bug-index.checking.run.md" },
+    { "src": "bug-empty.cpp", "build": "release", "input": "bug-empty.in", "out": "bug-empty.release.run.md" },
+    { "src": "bug-empty.cpp", "build": "checking", "input": "bug-empty.in", "out": "bug-empty.checking.run.md" },
+    { "src": "bug-overflow.cpp", "build": "release", "input": "bug-overflow.in", "out": "bug-overflow.release.run.md" },
+    { "src": "bug-overflow.cpp", "build": "checking", "input": "bug-overflow.in", "out": "bug-overflow.checking.run.md" },
+    { "src": "deep.cpp", "build": "release", "input": "deep.in", "out": "deep.default.run.md" },
+    { "src": "deep.cpp", "flags": ["-O2", "-Wall", "-Wextra", "-Wshadow", "-Wl,--stack,268435456"], "input": "deep.in", "out": "deep.bigstack.run.md" },
+    { "src": "repair-read.cpp", "build": "checking", "input": "repair.in", "out": "repair-read.checking.run.md" },
+    { "src": "repair-done.cpp", "build": "release", "input": "repair.in", "out": "repair-done.run.md" }
+  ]
+}

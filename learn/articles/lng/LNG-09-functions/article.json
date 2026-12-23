@@ -1,0 +1,150 @@
+{
+  "id": "LNG-09",
+  "title": "Functions",
+  "aliases": [
+    "functions",
+    "parameters",
+    "arguments",
+    "return value",
+    "void",
+    "prototype",
+    "forward declaration",
+    "pass by value",
+    "pass by reference",
+    "const reference",
+    "const&",
+    "scope",
+    "lifetime",
+    "shadowing",
+    "global variable",
+    "dangling reference",
+    "overloading",
+    "ambiguous call",
+    "default arguments",
+    "isPrime",
+    "is_prime",
+    "digitSum",
+    "gcd",
+    "std::gcd",
+    "Euclid algorithm"
+  ],
+  "summaryLine": "Parameters, return values and forward declarations; passing by value, reference and const&; scope, lifetime, stale globals and dangling references; overloading and resolution rules; rightmost default arguments; and writing assert-tested helpers (isPrime, digitSum, gcd).",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01",
+    "LNG-08"
+  ],
+  "cfTags": [
+    "implementation",
+    "math"
+  ],
+  "ladderBlocks": [
+    8
+  ],
+  "modules": [
+    "A02"
+  ],
+  "sectionOrder": [
+    "LNG-09.01",
+    "LNG-09.02",
+    "LNG-09.03",
+    "LNG-09.04",
+    "LNG-09.05",
+    "LNG-09.06"
+  ],
+  "sources": [
+    {
+      "book": "PAPS",
+      "section": "2.9 Functions",
+      "pages": [
+        52,
+        55
+      ],
+      "role": "required",
+      "note": "Function definitions, return values, implicit return 0 in main(), void, forward declarations, copy vs reference (&), rvalue reference error (change(4)), globals, and two Kattis exercises"
+    },
+    {
+      "book": "MC",
+      "section": "ch. 7 Functions",
+      "pages": [
+        107,
+        117
+      ],
+      "role": "also",
+      "note": "Modularity and contracts, prototypes, multiple returns, non-void fall-off UB, main() and EXIT_SUCCESS/exit(), local stack lifetime, explicit assert() preconditions, and Euclid's gcd preview"
+    },
+    {
+      "book": "TOUR",
+      "section": "1.3 Functions, 1.5 Scope and Lifetime, 3.4 Function Arguments and Return Values",
+      "chapter": "OEBPS/xhtml/ch03.xhtml",
+      "role": "also",
+      "note": "Shorter named functions, function overloading and ambiguity, local/class/namespace/global scope, pass by value vs reference vs const&, default arguments, and avoiding dangling references"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "PAPS",
+      "ref": "2.9 Exercises 2.21–2.23 (composition, prototypes, change(4))",
+      "page": 53
+    },
+    {
+      "book": "PAPS",
+      "ref": "2.9 Kattis Exercises (arithmeticfunctions, logicfunctions)",
+      "page": 55
+    }
+  ],
+  "practice": [
+    {
+      "id": "Kattis:arithmeticfunctions",
+      "order": 1
+    },
+    {
+      "id": "Kattis:logicfunctions",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1092/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1130/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1598/A",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1602/A",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1743/A",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1818/A",
+      "order": 8
+    },
+    {
+      "id": "Codeforces:1923/A",
+      "order": 9
+    }
+  ],
+  "external": [
+    {
+      "title": "learncpp.com: Introduction to functions",
+      "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-functions/"
+    }
+  ],
+  "related": [
+    "LNG-08",
+    "LNG-06",
+    "LNG-10",
+    "MTH-01",
+    "LNG-16"
+  ]
+}

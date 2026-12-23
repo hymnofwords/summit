@@ -1,0 +1,81 @@
+{
+  "id": "TR-07",
+  "title": "Heavy-light decomposition",
+  "aliases": [],
+  "summaryLine": "heavy and light edges, why any path crosses O(log n) light edges, positions for a segment tree, path queries and path updates, subtree queries with the same positions, HLD vs binary lifting vs Euler tour",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": true,
+  "prereqs": [
+    "DS-09"
+  ],
+  "cfTags": [
+    "trees"
+  ],
+  "ladderBlocks": [
+    103
+  ],
+  "modules": [
+    "F03"
+  ],
+  "sectionOrder": [
+    "TR-07.01",
+    "TR-07.02",
+    "TR-07.03",
+    "TR-07.04",
+    "TR-07.05",
+    "TR-07.06"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "10.3.2 Heavy-light decomposition (164–165)",
+      "pages": [
+        164,
+        165
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "9.5 (229–231)",
+      "pages": [
+        229,
+        231
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:vertex_add_path_sum",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:vertex_set_path_composite",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:jump_on_tree",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc133_f",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1254/D",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1413/F",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

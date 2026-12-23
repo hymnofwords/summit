@@ -1,0 +1,10 @@
+{
+  "seed": 20261222,
+  "suites": [
+    {"name": "unbordered", "targets": ["unbordered.teach.cpp", "unbordered.contest.cpp"], "brute": "unbordered.brute.cpp", "gen": "unbordered.gen.cpp", "edge": "unbordered.edge.txt", "tests": 1000},
+    {"name": "task01", "targets": ["task01.cpp"], "brute": "task01.brute.cpp", "gen": "task01.gen.cpp", "edge": "task01.edge.txt", "tests": 1000},
+    {"name": "task02", "targets": ["task02.cpp"], "brute": "task02.brute.cpp", "gen": "task02.gen.cpp", "edge": "task02.edge.txt", "tests": 1000},
+    {"name": "task03", "targets": ["task03.cpp"], "brute": "task03.brute.cpp", "gen": "task03.gen.cpp", "edge": "task03.edge.txt", "tests": 1000}
+  ],
+  "traces": [{"src": "unbordered.trace.cpp", "out": "unbordered.trace.md"}]
+}

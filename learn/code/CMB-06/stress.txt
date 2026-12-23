@@ -1,0 +1,17 @@
+result: PASS
+tests: 4000
+edgeCases: 20
+seed: 20271818
+compiler: g++.exe (Rev13, Built by MSYS2 project) 15.2.0
+flags: -std=c++20 -O1 -g -Wall -Wextra -Wshadow -Werror -D_GLIBCXX_DEBUG -D_GLIBCXX_DEBUG_PEDANTIC -fsanitize=undefined -fsanitize-undefined-trap-on-error
+release: -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror
+files: gray.brute.cpp=sha256:0a5fc9ec81901c53f79b3c9da350ac1d2b0db71f8680eb6a4928e91fbf6d266b gray.contest.cpp=sha256:c22470492b102b2497199c451e8bbc0ab1f7ecf39d9010d81a357e9efee9d5db gray.edge.txt=sha256:8e2cdcc331fa8b1c74cae30b0f686d1de257b7a21da1218d4f110ce7d9c15f90 gray.gen.cpp=sha256:5b3dd45b59c58578ce4cb2ca2fa87455c96552165480714a21226a50bec60f80 gray.teach.cpp=sha256:5a770c7e41fff7f3a255d6db0d57998ce9ff7ea415ee864af6e7736fe7c6219f gray.trace.cpp=sha256:d1f0e27314c9cb5e3a2e0c3df69637969ee840e668165e900899c2c6fbd8b23e necklace.brute.cpp=sha256:ec7e9991d9718b81f03c08cb71b9747a1cf2190f7f5c294a70a1a3975d159d4f necklace.contest.cpp=sha256:f11ab6afbe09247a0b2a095aec8f2d9117e4e248d8a1d9a5c57e53756ab1bb83 necklace.edge.txt=sha256:195fc2b3f12f91498e1f8398312d8c908d3912a885da2aaf476beb8a44397648 necklace.gen.cpp=sha256:a5eb2e65693c3c2951b0795bba9fb89445e58ebdb718bbd53ded5a8a8ffd8b9b necklace.teach.cpp=sha256:e2c591da66fff73e08bf9a0ca4a6f3d4677102bda38cc993818521b8b0aa0e22 necklace.trace.cpp=sha256:d5c0f530841c09be6adad2513db5dba0bdd6662c2552b814eaaa8a4395189f84 partitions.brute.cpp=sha256:51467b71ac99302be0d5129abed264b98f7220ba3ccdd6819f2a8da654c9891a partitions.contest.cpp=sha256:e9e164c7ec9c6fbd48dffbcb3834920a588b10cb184ed18f565993edc8e9ef26 partitions.edge.txt=sha256:34d5cafc28eaa8b25c8f48b2e07e1118215c031dac0dedf74e39ee01eb106dfb partitions.gen.cpp=sha256:2d7a72aeaf2be317b9a9502baa3327f22de5b59f5c096ab12ef8993c253c580e partitions.teach.cpp=sha256:7cdca9bac3dca09eecdbaa77787bcc1dfd67aaff8de00eef4023e6b38a6132d2 partitions.trace.cpp=sha256:6c9d9acd4285fc3bfa7ccf9ffaa9353e90a5d251cb684fd6f458ef3cb206cdcf sjt.brute.cpp=sha256:694239bc87e1acc3061471d0aa55444556379d13ff6cd83c32ad23d2a4e38969 sjt.contest.cpp=sha256:7b795829c2588a7a0d84ab5d1f02bf28e4296e4935f71f346ba224f4ec65e048 sjt.edge.txt=sha256:bff7cab3ba7a6ab5ec5a1cce007ff162dd893197fdfa9d50831ba4b5eca619cf sjt.gen.cpp=sha256:48037c785aacb18ff26f8ffca18d7ee5f228ff9fbae528f9fbcc3310c41c7f6e sjt.teach.cpp=sha256:0d2838b92018ce29fde6fde03feaa88532548ce272de5db2bf99592aab1de9d9 sjt.trace.cpp=sha256:d979040a331f7293c4d4c25d12c607311eae401524fd41fc5f7e3a42c133f1a2
+testedAt: 2026-12-22T15:38:24Z
+# suite sjt: 1000 random + 5 edge, targets sjt.teach.cpp, sjt.contest.cpp vs sjt.brute.cpp
+# suite gray: 1000 random + 5 edge, targets gray.teach.cpp, gray.contest.cpp vs gray.brute.cpp
+# suite partitions: 1000 random + 5 edge, targets partitions.teach.cpp, partitions.contest.cpp vs partitions.brute.cpp
+# suite necklace: 1000 random + 5 edge, targets necklace.teach.cpp, necklace.contest.cpp vs necklace.brute.cpp
+# trace sjt.trace.md regenerated from sjt.trace.cpp
+# trace gray.trace.md regenerated from gray.trace.cpp
+# trace partitions.trace.md regenerated from partitions.trace.cpp
+# trace necklace.trace.md regenerated from necklace.trace.cpp

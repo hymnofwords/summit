@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="One bit at a time">
+<title>One bit at a time</title>
+<desc>After each bit, totals include subsets that differ in the bits seen so far.</desc>
+<rect x="110" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">counts</text>
+<rect x="240" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="300" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">after bit 0</text>
+<rect x="370" y="80" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="430" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">after bit 1</text>
+<line x1="230" y1="100" x2="240" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="234,94 240,100 234,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="100" x2="370" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="364,94 370,100 364,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,5 @@
+```output
+Hello, World!
+```
+
+Exit code: 0

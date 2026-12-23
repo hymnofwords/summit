@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Guess then fill">
+<title>Guess then fill</title>
+<desc>Check a limit by filling blocks greedily.</desc>
+<rect x="36" y="80" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="101" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">guess limit</text>
+<rect x="182" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="247" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fill blocks</text>
+<line x1="166" y1="102" x2="182" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="176,96 182,102 176,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="328" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="393" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">count</text>
+<line x1="312" y1="102" x2="328" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="322,96 328,102 322,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="474" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="539" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">halve range</text>
+<line x1="458" y1="102" x2="474" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="468,96 474,102 468,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Dijkstra on states: town and fuel">
+<title>Dijkstra on states: town and fuel</title>
+<desc>Two towns, A and B, each drawn with four levels of fuel from zero to three litres. Vertical arrows in each column mean buying one litre, which costs the price of that town. A diagonal arrow from A with two litres to B with zero litres means driving a road of length two, which costs nothing and uses two litres.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a state is (town, litres in the tank). Buying moves up a column; driving moves sideways and down</text>
+<text x="190" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">town A (price 5)</text>
+<rect x="168" y="268" width="44" height="44" rx="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="190" y="295.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0</text>
+<rect x="168" y="206" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="233.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="168" y="144" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="171.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="168" y="82" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<line x1="190" y1="268" x2="190" y2="250" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="184,256 190,250 196,256" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="190" y1="206" x2="190" y2="188" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="184,194 190,188 196,194" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="190" y1="144" x2="190" y2="126" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="184,132 190,126 196,132" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">town B (price 1)</text>
+<rect x="508" y="268" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="295.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="508" y="206" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="233.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="508" y="144" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="171.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="508" y="82" width="44" height="44" rx="22" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<line x1="530" y1="268" x2="530" y2="250" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="524,256 530,250 536,256" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="530" y1="206" x2="530" y2="188" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="524,194 530,188 536,194" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="530" y1="144" x2="530" y2="126" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="524,132 530,126 536,132" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="200" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">buy 1 litre: costs 5</text>
+<text x="570" y="200" font-size="12" font-weight="600" text-anchor="start" fill="var(--dg-muted)">buy 1 litre: costs 1</text>
+<line x1="212" y1="166" x2="508" y2="276" stroke="var(--dg-ok)" stroke-width="3"/>
+<polyline points="502,270 508,276 502,282" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430" y="178" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">drive 2: cost 0, tank 2 -&gt; 0</text>
+<text x="360" y="340" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start: (A, 0). The cheapest way to refuel is found by the same heap, with 2 x 4 = 8 states instead of 2 towns</text>
+</svg>

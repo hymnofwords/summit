@@ -1,0 +1,282 @@
+{
+  "id": "DP-02",
+  "title": "Dynamic programming II: the classics",
+  "aliases": [
+    "knapsack",
+    "0/1 knapsack",
+    "backpack problem",
+    "knapsack on values",
+    "subset sum",
+    "subset sums",
+    "reachable sums",
+    "bitset knapsack",
+    "count subsets by remainder",
+    "edit distance",
+    "Levenshtein distance",
+    "LCS",
+    "longest common subsequence",
+    "LIS",
+    "longest increasing subsequence",
+    "patience sorting",
+    "tails array",
+    "weighted interval scheduling",
+    "interval scheduling with profit",
+    "state design",
+    "probability DP",
+    "random walk DP",
+    "game DP",
+    "winning and losing positions",
+    "prefix sums in DP",
+    "top-down vs bottom-up",
+    "memoisation",
+    "sequence alignment",
+    "Needleman-Wunsch",
+    "Hirschberg",
+    "linear space DP",
+    "debugging a DP"
+  ],
+  "summaryLine": "0/1 knapsack on one row and on values, subset sums with bitsets and remainders, keeping the last value in the state, LCS, edit distance and LIS in O(n log n), weighted interval scheduling, state design, probability and game tables, prefix-sum speed-ups, top-down against bottom-up, debugging a DP and alignment in linear space, different subsequences, number of longest climbs, supersequences",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-23",
+  "hard": false,
+  "prereqs": [
+    "DP-01"
+  ],
+  "cfTags": [
+    "dp"
+  ],
+  "ladderBlocks": [
+    59
+  ],
+  "modules": [
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "sectionOrder": [
+    "DP-02.01",
+    "DP-02.02",
+    "DP-02.03",
+    "DP-02.04",
+    "DP-02.05",
+    "DP-02.06",
+    "DP-02.07",
+    "DP-02.08"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "ch.7 \"Longest increasing subsequence\" through \"Edit distance\" (80–86)",
+      "pages": [
+        80,
+        86
+      ],
+      "role": "required",
+      "note": "Knapsack on one row (right to left), edit distance, and the O(n^2) longest increasing subsequence with the O(n log n) left as a question"
+    },
+    {
+      "book": "ERK",
+      "section": "ch.3 LIS, Edit Distance, Subset Sum, Optimal BSTs (127–137)",
+      "pages": [
+        127,
+        137
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "KT",
+      "section": "6.1–6.7 (278–315)",
+      "pages": [
+        278,
+        315
+      ],
+      "role": "also",
+      "note": "6.4 subset sums and knapsacks (why greedy fails, adding a variable) and 6.6-6.7 sequence alignment, including linear space by divide and conquer"
+    },
+    {
+      "book": "CP4-1",
+      "section": "3.5.2 (203–213)",
+      "pages": [
+        203,
+        213
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "6.3, 8.3 (65–68, 147–155)",
+      "pages": [
+        65,
+        68
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-2",
+      "section": "CP4-2 continuation",
+      "pages": [
+        147,
+        155
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "(167–180)",
+      "pages": [
+        167,
+        180
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CPH",
+      "section": "75–86",
+      "pages": [
+        75,
+        86
+      ],
+      "role": "also",
+      "note": "Knapsack on one row (right to left), edit distance, and the O(n^2) longest increasing subsequence with the O(n log n) left as a question"
+    },
+    {
+      "book": "GCP",
+      "section": "88–92",
+      "pages": [
+        88,
+        92
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "203–219",
+      "pages": [
+        203,
+        219
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CLRS",
+      "section": "521–528",
+      "pages": [
+        521,
+        528
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "ADM",
+      "section": "328–347",
+      "pages": [
+        328,
+        347
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:455/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:873/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1633/D",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:607/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:706/C",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:1389/C",
+      "order": 6
+    },
+    {
+      "id": "Codeforces:1398/C",
+      "order": 7
+    },
+    {
+      "id": "Codeforces:1288/C",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "USACO Guide - Knapsack DP",
+      "url": "https://usaco.guide/gold/knapsack",
+      "kind": "guide"
+    },
+    {
+      "title": "USACO Guide - Longest Increasing Subsequence",
+      "url": "https://usaco.guide/gold/lis",
+      "kind": "guide"
+    },
+    {
+      "title": "Wikipedia - Knapsack problem",
+      "url": "https://en.wikipedia.org/wiki/Knapsack_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Subset sum problem",
+      "url": "https://en.wikipedia.org/wiki/Subset_sum_problem",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Edit distance",
+      "url": "https://en.wikipedia.org/wiki/Edit_distance",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Longest common subsequence",
+      "url": "https://en.wikipedia.org/wiki/Longest_common_subsequence",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Longest increasing subsequence",
+      "url": "https://en.wikipedia.org/wiki/Longest_increasing_subsequence",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Hirschberg's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Hirschberg%27s_algorithm",
+      "kind": "reference"
+    },
+    {
+      "title": "Wikipedia - Needleman-Wunsch algorithm",
+      "url": "https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "DP-01",
+    "DP-03",
+    "DP-07",
+    "DP-10",
+    "SRC-03",
+    "GRD-02",
+    "GAM-01",
+    "CON-08"
+  ]
+}

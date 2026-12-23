@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Trees and two-sided graphs">
+<title>Trees and two-sided graphs</title>
+<desc>On a tree, choose vertices from the leaves upward; on a two-sided graph, a largest matching gives the smallest cover.</desc>
+<line x1="150" y1="50" x2="90" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="150" y1="50" x2="210" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="90" y1="120" x2="60" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="90" y1="120" x2="130" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="130" y="30" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="70" y="100" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="190" y="100" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="40" y="180" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="110" y="180" width="40" height="40" rx="20" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="420" y1="50" x2="560" y2="50" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="420" y1="50" x2="560" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="420" y1="130" x2="560" y2="50" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="420" y1="210" x2="560" y2="210" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="420" y1="210" x2="560" y2="130" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<rect x="400" y="30" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="400" y="110" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="400" y="190" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="540" y="30" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="540" y="110" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<rect x="540" y="190" width="40" height="40" rx="20" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="245" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">tree</text>
+<text x="490" y="245" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">matching in bold</text>
+</svg>

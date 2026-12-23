@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img" aria-label="A proof that three is the most">
+<title>A proof that three is the most</title>
+<desc>Cable 3 now belongs to contractor D. The three D cables can supply at most one choice. The other three cables form a triangle, which can supply at most two.</desc>
+<line x1="50" y1="60" x2="200" y2="60" stroke="var(--dg-edge-hi)" stroke-width="5"/>
+<rect x="105" y="48" width="40" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="125" y="64.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0B</text>
+<line x1="50" y1="200" x2="50" y2="60" stroke="var(--dg-edge-hi)" stroke-width="5"/>
+<rect x="30" y="118" width="40" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="50" y="134.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1A</text>
+<line x1="50" y1="200" x2="200" y2="60" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="105" y="118" width="40" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="125" y="134.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2C</text>
+<line x1="50" y1="200" x2="200" y2="200" stroke="var(--dg-edge-hi)" stroke-width="5"/>
+<rect x="105" y="188" width="40" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="125" y="204.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3D</text>
+<line x1="200" y1="60" x2="200" y2="200" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="180" y="118" width="40" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="134.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4D</text>
+<line x1="310" y1="200" x2="200" y2="200" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="235" y="188" width="40" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="255" y="204.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5D</text>
+<rect x="34" y="44" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="50" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="34" y="184" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="50" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="184" y="44" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="184" y="184" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="294" y="184" width="32" height="32" rx="16" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="310" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="420" y="50" width="310" height="68" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="575" y="82" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cables 3, 4, 5</text>
+<text x="575" y="101" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">all D: at most 1 by contractor</text>
+<rect x="420" y="142" width="310" height="68" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="575" y="174" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cables 0, 1, 2</text>
+<text x="575" y="193" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a triangle: at most 2 without a loop</text>
+<text x="575" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1 + 2 = 3, so no choice reaches 4</text>
+</svg>

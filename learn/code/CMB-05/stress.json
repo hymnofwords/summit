@@ -1,0 +1,169 @@
+{
+ "seed": 20261222,
+ "suites": [
+  {
+   "name": "polya",
+   "targets": [
+    "polya.main.cpp"
+   ],
+   "brute": "polya.brute.cpp",
+   "gen": "polya.gen.cpp",
+   "edge": "polya.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "cube",
+   "targets": [
+    "cube.main.cpp"
+   ],
+   "brute": "cube.brute.cpp",
+   "gen": "cube.gen.cpp",
+   "edge": "cube.edge.txt",
+   "tests": 200
+  },
+  {
+   "name": "board",
+   "targets": [
+    "board.main.cpp"
+   ],
+   "brute": "board.brute.cpp",
+   "gen": "board.gen.cpp",
+   "edge": "board.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "walls",
+   "targets": [
+    "walls.main.cpp"
+   ],
+   "brute": "walls.brute.cpp",
+   "gen": "walls.gen.cpp",
+   "edge": "walls.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "ballot",
+   "targets": [
+    "ballot.main.cpp"
+   ],
+   "brute": "ballot.brute.cpp",
+   "gen": "ballot.gen.cpp",
+   "edge": "ballot.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "prufer",
+   "targets": [
+    "prufer.main.cpp"
+   ],
+   "brute": "prufer.brute.cpp",
+   "gen": "prufer.gen.cpp",
+   "edge": "prufer.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "forest",
+   "targets": [
+    "forest.main.cpp"
+   ],
+   "brute": "forest.brute.cpp",
+   "gen": "forest.gen.cpp",
+   "edge": "forest.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "functions",
+   "targets": [
+    "functions.main.cpp"
+   ],
+   "brute": "functions.brute.cpp",
+   "gen": "functions.gen.cpp",
+   "edge": "functions.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "type",
+   "targets": [
+    "type.main.cpp"
+   ],
+   "brute": "type.brute.cpp",
+   "gen": "type.gen.cpp",
+   "edge": "type.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "stirling",
+   "targets": [
+    "stirling.main.cpp"
+   ],
+   "brute": "stirling.brute.cpp",
+   "gen": "stirling.gen.cpp",
+   "edge": "stirling.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "bell",
+   "targets": [
+    "bell.main.cpp"
+   ],
+   "brute": "bell.brute.cpp",
+   "gen": "bell.gen.cpp",
+   "edge": "bell.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "series",
+   "targets": [
+    "series.main.cpp"
+   ],
+   "brute": "series.brute.cpp",
+   "gen": "series.gen.cpp",
+   "edge": "series.edge.txt",
+   "tests": 1000
+  },
+  {
+   "name": "graphs",
+   "targets": [
+    "graphs.main.cpp"
+   ],
+   "brute": "graphs.brute.cpp",
+   "gen": "graphs.gen.cpp",
+   "edge": "graphs.edge.txt",
+   "tests": 200
+  }
+ ],
+ "traces": [
+  {
+   "src": "t01.trace.cpp",
+   "out": "01.trace.md"
+  },
+  {
+   "src": "t02.trace.cpp",
+   "out": "02.trace.md"
+  },
+  {
+   "src": "t03.trace.cpp",
+   "out": "03.trace.md"
+  },
+  {
+   "src": "t04.trace.cpp",
+   "out": "04.trace.md"
+  },
+  {
+   "src": "t05.trace.cpp",
+   "out": "05.trace.md"
+  },
+  {
+   "src": "t06.trace.cpp",
+   "out": "06.trace.md"
+  },
+  {
+   "src": "t07.trace.cpp",
+   "out": "07.trace.md"
+  },
+  {
+   "src": "t08.trace.cpp",
+   "out": "08.trace.md"
+  }
+ ]
+}
