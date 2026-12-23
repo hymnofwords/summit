@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Try the extreme sizes first">
+<title>Try the extreme sizes first</title>
+<desc>A row of seven fitting cases from smallest to largest: empty, one item, two items, a typical input, all equal, maximum size, extreme values.</desc>
+<circle cx="56" cy="170.4" r="10" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="48" y="182.4" width="16" height="17.6" rx="5" fill="var(--dg-bad)" stroke="none"/>
+<text x="56" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">empty</text>
+<circle cx="144" cy="155" r="10" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="136" y="167" width="16" height="33" rx="5" fill="var(--dg-bad)" stroke="none"/>
+<text x="144" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">one</text>
+<circle cx="232" cy="138.5" r="10" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="224" y="150.5" width="16" height="49.5" rx="5" fill="var(--dg-bad)" stroke="none"/>
+<text x="232" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">two</text>
+<circle cx="320" cy="111" r="10" fill="var(--dg-ok)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="312" y="123" width="16" height="77" rx="5" fill="var(--dg-ok)" stroke="none"/>
+<text x="320" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">typical</text>
+<circle cx="408" cy="127.5" r="10" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="400" y="139.5" width="16" height="60.5" rx="5" fill="var(--dg-bad)" stroke="none"/>
+<text x="408" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">all equal</text>
+<circle cx="496" cy="78" r="10" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="488" y="90" width="16" height="110" rx="5" fill="var(--dg-bad)" stroke="none"/>
+<text x="496" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">maximum</text>
+<circle cx="584" cy="94.5" r="10" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="576" y="106.5" width="16" height="93.5" rx="5" fill="var(--dg-bad)" stroke="none"/>
+<text x="584" y="224" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">extreme</text>
+<line x1="30" y1="200" x2="610" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="320" y="36" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a shop stocked for the middle sizes: that is what the sample tests</text>
+<text x="320" y="250" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">the red sizes are where code made for the middle fails</text>
+</svg>

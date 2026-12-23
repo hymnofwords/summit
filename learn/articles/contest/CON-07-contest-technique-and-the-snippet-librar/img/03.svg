@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="The same input goes to both programs">
+<title>The same input goes to both programs</title>
+<desc>A seed feeds the generator. Its input goes to the fast candidate and the slow oracle. A comparison either starts the next seed or saves the input.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">The same input goes to both programs</text>
+<line x1="98" y1="120" x2="127" y2="120" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="119.1,124.3 127.0,120.0 119.1,115.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="230" y1="104.5" x2="274" y2="90.9" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="267.7,97.3 274.0,90.9 265.2,89.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="230" y1="135.5" x2="274" y2="149.1" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="265.2,150.9 274.0,149.1 267.7,142.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="393" y1="91.2" x2="437" y2="105.8" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="428.1,107.4 437.0,105.8 430.9,99.2" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="393" y1="148.8" x2="437" y2="134.2" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="430.9,140.8 437.0,134.2 428.1,132.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="507.5" y1="142" x2="551.2" y2="177" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="542.4,175.4 551.2,177.0 547.8,168.7" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="539.869" y="153.168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">no</text>
+<path d="M480 98 V44 H60 V96" fill="none" stroke="var(--dg-ok)" stroke-width="1.8"/>
+<polyline points="55.7,89.1 60.0,97.0 64.3,89.1" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500" y="60" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">yes: next seed</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">write the input to a file once and let both programs read that file</text>
+<rect x="22" y="100" width="76" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">seed</text>
+<rect x="130" y="100" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">generator</text>
+<rect x="277" y="49" width="116" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="70" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">candidate</text>
+<text x="335" y="89" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">fast</text>
+<rect x="277" y="145" width="116" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="166" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">oracle</text>
+<text x="335" y="185" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slow, simple</text>
+<rect x="440" y="98" width="80" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">equal?</text>
+<rect x="530" y="180" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="580" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">save input</text>
+</svg>

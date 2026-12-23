@@ -1,0 +1,232 @@
+{
+  "id": "CON-03",
+  "title": "Debugging and testing",
+  "aliases": [
+    "debugging",
+    "testing",
+    "wrong answer",
+    "runtime error",
+    "verdict",
+    "compiler warning",
+    "-Wall",
+    "-Wextra",
+    "-Wshadow",
+    "-Wconversion",
+    "sanitizer",
+    "asan",
+    "ubsan",
+    "undefined behaviour",
+    "undefined behavior",
+    "_GLIBCXX_DEBUG",
+    "cerr",
+    "debug print",
+    "print debugging",
+    "dbg",
+    "assert",
+    "ndebug",
+    "edge case",
+    "corner case",
+    "stress test",
+    "brute force",
+    "generator",
+    "shrinking",
+    "gdb",
+    "breakpoint",
+    "backtrace",
+    "segmentation fault",
+    "test harness",
+    "unit test",
+    "regression test",
+    "check.mjs"
+  ],
+  "summaryLine": "Reading verdicts as first moves (overflow, crash, time, memory, exit codes), compiler warnings and what each flag finds, sanitizers and the checking build with what they miss, debugging with cerr (dbg macro, buffering, trails, stopwatch), assert (preconditions, invariants, postconditions, NDEBUG), hand-made edge cases (tables of tests against bugs, the sample twice), stress testing against a brute force with shrinking, gdb basics (-g -O0, bt, break, next, print), and test harnesses with unit checks.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-19",
+  "hard": false,
+  "prereqs": [
+    "CON-01"
+  ],
+  "cfTags": [
+    "implementation"
+  ],
+  "ladderBlocks": [
+    18
+  ],
+  "modules": [
+    "A04",
+    "A09"
+  ],
+  "sectionOrder": [
+    "CON-03.01",
+    "CON-03.02",
+    "CON-03.03",
+    "CON-03.04",
+    "CON-03.05",
+    "CON-03.06",
+    "CON-03.07",
+    "CON-03.08",
+    "CON-03.09"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "17.3.3 Debugging tools (336) and 16.6.2 Stress testing (323–324)",
+      "pages": [
+        323,
+        324
+      ],
+      "role": "required",
+      "note": "Stress testing against a brute force and the debugging tools it lists"
+    },
+    {
+      "book": "GCP",
+      "section": "17.3.3 Debugging tools",
+      "pages": [
+        336,
+        336
+      ],
+      "role": "required",
+      "note": "Debuggers, sanitizers and memory checkers named for contest use"
+    },
+    {
+      "book": "PEARLS",
+      "section": "Column 5: scaffolding, test harnesses, assertions, automated testing",
+      "pages": [
+        58,
+        71
+      ],
+      "role": "also",
+      "note": "Driver programs, assertions with their cost, loops over small sizes, a print that exposes an endless loop"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.3.5 Designing test cases: samples, tricky corners, large cases, running the sample twice",
+      "pages": [
+        48,
+        50
+      ],
+      "role": "also",
+      "note": "Test-case design list and WA, TLE and RTE situations"
+    },
+    {
+      "book": "MC",
+      "section": "ch.15 Program failure: wrongdoings, state degradation, dealing with failures",
+      "pages": [
+        256,
+        273
+      ],
+      "role": "also",
+      "note": "Why programs fail and what to do when they do"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc157_b",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc151_c",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc154_c",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc155_c",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc166_c",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc170_c",
+      "order": 6
+    },
+    {
+      "id": "AtCoder:abc173_c",
+      "order": 7
+    },
+    {
+      "id": "AtCoder:abc168_c",
+      "order": 8
+    }
+  ],
+  "external": [
+    {
+      "title": "cppreference — assert",
+      "url": "https://en.cppreference.com/w/cpp/error/assert",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::cerr",
+      "url": "https://en.cppreference.com/w/cpp/io/cerr",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::mersenne_twister_engine",
+      "url": "https://en.cppreference.com/w/cpp/numeric/random/mersenne_twister_engine",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — std::chrono::steady_clock",
+      "url": "https://en.cppreference.com/w/cpp/chrono/steady_clock",
+      "kind": "reference"
+    },
+    {
+      "title": "cppreference — Undefined behavior",
+      "url": "https://en.cppreference.com/w/cpp/language/ub",
+      "kind": "reference"
+    },
+    {
+      "title": "GCC manual — Warning options",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html",
+      "kind": "reference"
+    },
+    {
+      "title": "GCC manual — Instrumentation options (sanitizers)",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html",
+      "kind": "reference"
+    },
+    {
+      "title": "libstdc++ manual — Debug mode",
+      "url": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/debug_mode.html",
+      "kind": "reference"
+    },
+    {
+      "title": "GDB documentation",
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/",
+      "kind": "reference"
+    },
+    {
+      "title": "AddressSanitizer — wiki",
+      "url": "https://github.com/google/sanitizers/wiki/AddressSanitizer",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Undefined behavior",
+      "url": "https://en.wikipedia.org/wiki/Undefined_behavior",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Unit testing",
+      "url": "https://en.wikipedia.org/wiki/Unit_testing",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "CON-02",
+    "CON-08",
+    "LNG-01",
+    "LNG-06",
+    "LNG-10",
+    "LNG-13",
+    "LNG-17",
+    "LNG-20",
+    "CPX-01"
+  ]
+}

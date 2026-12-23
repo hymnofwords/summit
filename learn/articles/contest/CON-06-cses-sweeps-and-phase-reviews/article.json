@@ -1,0 +1,172 @@
+{
+  "id": "CON-06",
+  "title": "CSES sweeps and phase reviews",
+  "aliases": [
+    "CSES sweep",
+    "CSES problem set",
+    "sweep day",
+    "unsolved list",
+    "redo and stretch",
+    "parked problem",
+    "sweep log",
+    "outcome codes",
+    "trap codes",
+    "return day",
+    "phase review",
+    "checkpoint review",
+    "CSES sections map",
+    "lessons log for CSES"
+  ],
+  "summaryLine": "A time-budgeted CSES sweep, a map of all 18 local catalog sections, and a log that tracks attempted, independently solved, assisted and deferred problems for later review.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "ADH-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    33,
+    49,
+    71
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "CON-06.01",
+    "CON-06.02",
+    "CON-06.03"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "1.3 CSES Problem Set (printed 5–6; PDF 22–23)",
+      "pages": [
+        22,
+        23
+      ],
+      "role": "required",
+      "note": "What the CSES problem set is and how it is organised, as the base for working through it section by section"
+    },
+    {
+      "book": "GCP",
+      "section": "1.1.2 Tips for Practicing",
+      "pages": [
+        20
+      ],
+      "role": "also",
+      "note": "Choose difficult problems for skill growth and practise implementation."
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.3.2 Quickly Identify Problem Types",
+      "pages": [
+        38,
+        39
+      ],
+      "role": "also",
+      "note": "Familiarity, speed and overlapping problem categories."
+    },
+    {
+      "book": "PEARLS",
+      "section": "Column 12, Retrospect",
+      "pages": [
+        143
+      ],
+      "role": "also",
+      "note": "Review completed solutions and transfer the method."
+    },
+    {
+      "book": "POLYA",
+      "chapter": "OPS/xhtml/part1.html",
+      "section": "Part I ?13 Looking back",
+      "role": "also",
+      "note": "Revisit the argument and transfer the idea to another problem."
+    },
+    {
+      "book": "GCP",
+      "section": "1.3 CSES Problem Set, worked example conclusion",
+      "pages": [
+        24
+      ],
+      "role": "also",
+      "note": "Sample success, judge diagnostics, overflow and local reproduction."
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "AtCoder:abc191_e",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1041/C",
+      "order": 2
+    },
+    {
+      "id": "AtCoder:abc148_f",
+      "order": 3
+    },
+    {
+      "id": "AtCoder:abc174_f",
+      "order": 4
+    },
+    {
+      "id": "AtCoder:abc156_e",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc130_e",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "CSES Problem Set",
+      "url": "https://cses.fi/problemset/",
+      "kind": "reference"
+    },
+    {
+      "title": "CSES: Competitive Programmer's Handbook",
+      "url": "https://cses.fi/book/index.php",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Spaced repetition",
+      "url": "https://en.wikipedia.org/wiki/Spaced_repetition",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Deliberate practice",
+      "url": "https://en.wikipedia.org/wiki/Deliberate_practice",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Timeboxing",
+      "url": "https://en.wikipedia.org/wiki/Time_boxing",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Checklist",
+      "url": "https://en.wikipedia.org/wiki/Checklist",
+      "kind": "reading"
+    },
+    {
+      "title": "AtCoder Problems (find problems by difficulty)",
+      "url": "https://kenkoooo.com/atcoder/",
+      "kind": "reference"
+    },
+    {
+      "title": "USACO Guide",
+      "url": "https://usaco.guide/",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "CON-02",
+    "CON-03",
+    "CON-04",
+    "CON-05",
+    "ADH-01"
+  ]
+}

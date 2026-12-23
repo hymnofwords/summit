@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Two clerks count the same drawer">
+<title>Two clerks count the same drawer</title>
+<desc>A generator makes a small input. A fast solution and a slow trusted brute force both answer it. If the answers differ, the input is shrunk and shown.</desc>
+<rect x="20" y="110" width="100" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">generator</text>
+<text x="70" y="155" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">small input</text>
+<rect x="200" y="52" width="150" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="76" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fast solution</text>
+<text x="275" y="93" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the one you trust less</text>
+<rect x="200" y="172" width="150" height="52" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="196" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">brute force</text>
+<text x="275" y="213" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">slow, easy to trust</text>
+<line x1="120" y1="130" x2="200" y2="78" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="194,72 200,78 194,84" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="120" y1="146" x2="200" y2="198" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="194,192 200,198 194,204" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="420" y="110" width="90" height="56" rx="28" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="465" y="143.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">same?</text>
+<line x1="350" y1="78" x2="420" y2="126" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="414,120 420,126 414,132" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="350" y1="198" x2="420" y2="150" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="414,144 420,150 414,156" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="510" y1="138" x2="560" y2="138" stroke="var(--dg-ok)" stroke-width="1.8"/>
+<polyline points="554,132 560,138 554,144" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="594" y="134" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">next</text>
+<text x="594" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">test</text>
+<line x1="465" y1="166" x2="465" y2="252" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="459,246 465,252 471,246" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="254" width="170" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="465" y="277.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">shrink and print</text>
+<text x="300" y="20" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">repeat a thousand times with different seeds</text>
+<text x="498" y="214" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">differ</text>
+</svg>

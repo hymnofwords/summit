@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Breadcrumbs on the way">
+<title>Breadcrumbs on the way</title>
+<desc>A search drops a crumb with lo, mid, hi at each round. The marks at rounds 3, 4 and 5 are identical, so the loop does not move.</desc>
+<rect x="22" y="70" width="112" height="76" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="78" y="94" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 1</text>
+<text x="78" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">lo 0</text>
+<text x="78" y="132" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">mid 2  hi 4</text>
+<line x1="134" y1="108" x2="144" y2="108" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="138,102 144,108 138,114" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="144" y="70" width="112" height="76" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="94" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 2</text>
+<text x="200" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">lo 2</text>
+<text x="200" y="132" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">mid 3  hi 4</text>
+<line x1="256" y1="108" x2="266" y2="108" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="260,102 266,108 260,114" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="266" y="70" width="112" height="76" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="322" y="94" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 3</text>
+<text x="322" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">lo 3</text>
+<text x="322" y="132" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">mid 3  hi 4</text>
+<line x1="378" y1="108" x2="388" y2="108" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="382,102 388,108 382,114" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="388" y="70" width="112" height="76" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="444" y="94" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 4</text>
+<text x="444" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">lo 3</text>
+<text x="444" y="132" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">mid 3  hi 4</text>
+<line x1="500" y1="108" x2="510" y2="108" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="504,102 510,108 504,114" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="510" y="70" width="112" height="76" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="566" y="94" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">round 5</text>
+<text x="566" y="116" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">lo 3</text>
+<text x="566" y="132" font-size="11" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">mid 3  hi 4</text>
+<text x="320" y="40" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a crumb per round: one line of cerr</text>
+<line x1="266" y1="168" x2="622" y2="168" stroke="var(--dg-bad)" stroke-width="2"/>
+<text x="444" y="190" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">same crumbs again and again: no progress</text>
+<text x="320" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">two identical rows in a row mean the loop cannot end</text>
+<text x="320" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the fix is on the line that should have moved lo</text>
+</svg>

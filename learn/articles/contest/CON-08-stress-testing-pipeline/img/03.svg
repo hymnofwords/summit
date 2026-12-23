@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Make the failing input as small as possible">
+<title>Make the failing input as small as possible</title>
+<desc>The failing list -8 -3 -7 is cut to -3 -7, then to -7, then to -1. In each step the old program still prints 0 instead of the right answer.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Make the failing input as small as possible</text>
+<text x="95" y="146" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">right: -3</text>
+<text x="95" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">program: 0</text>
+<text x="245" y="146" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">right: -3</text>
+<text x="245" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">program: 0</text>
+<line x1="157" y1="100" x2="180" y2="100" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="172.1,104.3 180.0,100.0 172.1,95.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="395" y="146" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">right: -7</text>
+<text x="395" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">program: 0</text>
+<line x1="307" y1="100" x2="330" y2="100" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="322.1,104.3 330.0,100.0 322.1,95.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="545" y="146" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">right: -1</text>
+<text x="545" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">program: 0</text>
+<line x1="457" y1="100" x2="480" y2="100" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="472.1,104.3 480.0,100.0 472.1,95.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="66" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">drop first</text>
+<text x="320" y="66" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">drop first</text>
+<text x="470" y="66" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">smaller</text>
+<text x="320" y="210" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">one value, all negative: the program starts its best sum at 0</text>
+<text x="320" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">keep a smaller input only if it is legal and still shows the same mistake</text>
+<rect x="33" y="78" width="124" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="95" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-8  -3  -7</text>
+<rect x="183" y="78" width="124" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-3  -7</text>
+<rect x="333" y="78" width="124" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-7</text>
+<rect x="483" y="78" width="124" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="545" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-1</text>
+</svg>

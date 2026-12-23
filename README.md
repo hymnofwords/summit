@@ -31,7 +31,7 @@ npm start             # http://127.0.0.1:4780
 
 - `data/catalog.db`, the full problem catalogue. It contains problem statements that belong to the judges. Without it, the app falls back to the built-in curriculum problems.
 - The offline statement library. Set `SUMMIT_LIBRARY_DIR` to its folder.
-- The reference books, and the book list `learn/books.json` that `npm run build-learn` needs. Set `SUMMIT_BOOKS_DIR` to your own copies.
+- The reference books. Set `SUMMIT_BOOKS_DIR` to your own copies, named as in `learn/books.public.json`.
 
 ## Development
 

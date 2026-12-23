@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" role="img" aria-label="An inspector who checks every step">
+<title>An inspector who checks every step</title>
+<desc>A plain build runs read, add, index and shift without checks and continues past the mistake. The checking build stops at the mistake and says where.</desc>
+<text x="110" y="36" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">plain build</text>
+<text x="110" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">checking build</text>
+<rect x="190" y="52" width="90" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="235" y="77.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">read n</text>
+<line x1="280" y1="72" x2="300" y2="72" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="294,66 300,72 294,78" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="52" width="90" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="77.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">add</text>
+<line x1="390" y1="72" x2="410" y2="72" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="404,66 410,72 404,78" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="52" width="90" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="455" y="77.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">v[5]</text>
+<line x1="500" y1="72" x2="520" y2="72" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="514,66 520,72 514,78" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="52" width="90" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="565" y="77.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">print</text>
+<rect x="190" y="184" width="90" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="235" y="209.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">read n</text>
+<line x1="280" y1="204" x2="300" y2="204" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="294,198 300,204 294,210" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="184" width="90" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="209.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">add</text>
+<line x1="390" y1="204" x2="410" y2="204" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="404,198 410,204 404,210" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="184" width="90" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="455" y="209.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">v[5]</text>
+<line x1="500" y1="204" x2="520" y2="204" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="514,198 520,204 514,210" fill="none" stroke="var(--dg-edge)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="520" y="184" width="90" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="565" y="209.04" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">print</text>
+<text x="235" y="118" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no check</text>
+<text x="345" y="118" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no check</text>
+<text x="455" y="118" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">garbage read</text>
+<text x="565" y="118" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no check</text>
+<text x="320" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">the program keeps going and prints something</text>
+<circle cx="235" cy="242" r="11" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="235" y="247" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">ok</text>
+<circle cx="345" cy="242" r="11" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="345" y="247" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">ok</text>
+<circle cx="455" cy="242" r="11" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="455" y="247" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">!</text>
+<text x="565" y="247" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">never runs</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">stops at v[5]: &quot;index 5, container holds 5 elements&quot;</text>
+</svg>

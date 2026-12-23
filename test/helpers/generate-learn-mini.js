@@ -5,7 +5,7 @@
  */
 
 import { createHash } from 'node:crypto';
-import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -25,7 +25,8 @@ function sha(text) {
 
 export function generateLearnMiniFixture() {
   // Reuse real learn/books.json so all 25 real book codes & page counts work identically
-  const realBooks = readFileSync(path.join(ROOT, 'learn', 'books.json'), 'utf8');
+  const localBooks = path.join(ROOT, 'learn', 'books.json');
+  const realBooks = readFileSync(existsSync(localBooks) ? localBooks : path.join(ROOT, 'learn', 'books.public.json'), 'utf8');
   writeFile('books.json', realBooks);
 
   writeFile('redirects.json', JSON.stringify({

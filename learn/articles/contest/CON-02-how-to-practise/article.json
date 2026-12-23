@@ -1,0 +1,152 @@
+{
+  "id": "CON-02",
+  "title": "How to practise",
+  "aliases": [
+    "how to practise",
+    "how to practice",
+    "practice routine",
+    "time box",
+    "time boxing",
+    "upsolve",
+    "upsolving",
+    "virtual contest",
+    "virtual participation",
+    "lessons log",
+    "mistake log",
+    "rating log",
+    "weekly reflection",
+    "editorial",
+    "reading editorials",
+    "hints",
+    "hide tags",
+    "self-deception",
+    "problem count",
+    "streak",
+    "deliberate practice",
+    "spaced repetition",
+    "spaced review",
+    "revision schedule",
+    "plateau",
+    "burnout",
+    "light week",
+    "practice difficulty",
+    "rating + 300"
+  ],
+  "summaryLine": "How to practise so that it works: time boxes before any help, upsolving after every contest, a Lessons log and a Rating log, reading editorials one hint at a time, honest tests against self-deception, and deliberate practice with spaced reviews.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [
+    "CON-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    1
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "CON-02.01",
+    "CON-02.02",
+    "CON-02.03",
+    "CON-02.04",
+    "CON-02.05",
+    "CON-02.06"
+  ],
+  "sources": [
+    {
+      "book": "CP4-1",
+      "section": "1.3 Tips to be competitive",
+      "pages": [
+        36,
+        52
+      ],
+      "role": "required",
+      "note": "Seven tips: typing speed, problem types A1/A2/B/C, analysis, language, testing, practice sites and ratings, teamwork; footnote on spending extra time in training"
+    },
+    {
+      "book": "GCP",
+      "section": "1.1.2 Tips for practicing",
+      "pages": [
+        20,
+        20
+      ],
+      "role": "also",
+      "note": "Quality over number of problems; simple algorithms, hard to invent; implementation is a trainable skill"
+    },
+    {
+      "book": "ZTZ",
+      "section": "1 What this book is about and how to read it",
+      "pages": [
+        17,
+        27
+      ],
+      "role": "also",
+      "note": "Exercises vs problems; why beginners give up; strategy, tactics, tools, the crux move; read actively, try before reading solutions; classics like great recordings"
+    },
+    {
+      "book": "PAPS",
+      "section": "17 Competitive programming strategy",
+      "pages": [
+        325,
+        332
+      ],
+      "role": "also",
+      "note": "IOI and ICPC strategy (→ CON-07); getting better: weak areas, practising under time pressure, olympiad sources"
+    },
+    {
+      "book": "POLYA",
+      "section": "\"How to Solve It\" list",
+      "chapter": "OPS/xhtml/fm4.html",
+      "role": "also",
+      "note": "The four phases and their questions (used in full by ADH-01)"
+    },
+    {
+      "book": "POLYA",
+      "section": "Part I: In the classroom",
+      "chapter": "OPS/xhtml/part1.html",
+      "role": "also",
+      "note": "Help, not too much and not too little; questions the student could ask; skill by imitation and practice; looking back"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "CP4-1",
+      "ref": "Exercise 1.3.2.2*: restate problems in at most three sentences, keeping every key point",
+      "page": 39
+    }
+  ],
+  "practice": [
+    {
+      "id": "Codeforces:1730/A",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1767/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1719/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:2062/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1251/A",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "Codeforces blog 98621: Self-deception: maybe why you're still grey after practicing every day (named on Ladder day 4)",
+      "url": "https://codeforces.com/blog/entry/98621"
+    }
+  ],
+  "related": [
+    "CON-01",
+    "LNG-02",
+    "ADH-01"
+  ]
+}

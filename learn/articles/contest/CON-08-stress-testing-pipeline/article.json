@@ -1,0 +1,76 @@
+{
+  "id": "CON-08",
+  "title": "Stress testing pipeline",
+  "aliases": [],
+  "summaryLine": "generator, brute force and compare scripts kept in the template folder, finding the failing test on old Wrong Answers",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "GR-03"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    97
+  ],
+  "modules": [
+    "A09"
+  ],
+  "sectionOrder": [
+    "CON-08.01",
+    "CON-08.02",
+    "CON-08.03"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "16.6.2 Stress testing (323–324)",
+      "pages": [
+        323,
+        324
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "PEARLS",
+      "section": "col.5 (59–64)",
+      "pages": [
+        59,
+        64
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:946/C",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:1315/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1282/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:846/C",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1155/D",
+      "order": 5
+    },
+    {
+      "id": "AtCoder:abc179_f",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

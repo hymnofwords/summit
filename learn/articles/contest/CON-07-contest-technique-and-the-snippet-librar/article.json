@@ -1,0 +1,108 @@
+{
+  "id": "CON-07",
+  "title": "Contest technique and the snippet library",
+  "aliases": [],
+  "summaryLine": "a contest routine (read A–C first, check limits, choose an order, when to switch), the snippet checklist (DSU, BIT, segment tree, modpow, nCr, Dijkstra) written from memory and tested, stress testing (generator…",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-22",
+  "hard": false,
+  "prereqs": [
+    "LNG-18"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [
+    70,
+    97
+  ],
+  "modules": [
+    "C14",
+    "A09"
+  ],
+  "sectionOrder": [
+    "CON-07.01",
+    "CON-07.02",
+    "CON-07.03"
+  ],
+  "sources": [
+    {
+      "book": "GCP",
+      "section": "17.4 During the contest (339–341)",
+      "pages": [
+        339,
+        341
+      ],
+      "role": "required",
+      "note": "Required reading (§16)"
+    },
+    {
+      "book": "PAPS",
+      "section": "ch. Competitive Programming Strategy (325–331)",
+      "pages": [
+        325,
+        331
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "GCP",
+      "section": "16.6.2 (323–324)",
+      "pages": [
+        323,
+        324
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "CP4-1",
+      "section": "48–52",
+      "pages": [
+        48,
+        52
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    },
+    {
+      "book": "PEARLS",
+      "section": "58–71",
+      "pages": [
+        58,
+        71
+      ],
+      "role": "also",
+      "note": "Supporting reading (§7 / §16)"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Library Checker:unionfind",
+      "order": 1
+    },
+    {
+      "id": "Library Checker:point_add_range_sum",
+      "order": 2
+    },
+    {
+      "id": "Library Checker:shortest_path",
+      "order": 3
+    },
+    {
+      "id": "Library Checker:zalgorithm",
+      "order": 4
+    },
+    {
+      "id": "Library Checker:binomial_coefficient_prime_mod",
+      "order": 5
+    },
+    {
+      "id": "Library Checker:lca",
+      "order": 6
+    }
+  ],
+  "external": [],
+  "related": []
+}

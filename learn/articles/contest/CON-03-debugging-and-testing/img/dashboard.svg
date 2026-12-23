@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Four verdicts, four first moves">
+<title>Four verdicts, four first moves</title>
+<desc>Wrong answer, runtime error, time limit and memory limit are four warning lights. Each points at a different part of the program.</desc>
+<circle cx="80" cy="62" r="28" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="80" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">WA</text>
+<text x="80" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">wrong answer</text>
+<line x1="80" y1="120" x2="80" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="74,144 80,150 86,144" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="8" y="154" width="144" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">check first</text>
+<text x="80" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">logic, edge case,</text>
+<text x="80" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">overflow, output</text>
+<circle cx="240" cy="62" r="28" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="240" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">RE</text>
+<text x="240" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">crashed</text>
+<line x1="240" y1="120" x2="240" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="234,144 240,150 246,144" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="168" y="154" width="144" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">check first</text>
+<text x="240" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">index, divide by zero,</text>
+<text x="240" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">recursion depth</text>
+<circle cx="400" cy="62" r="28" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="400" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">TLE</text>
+<text x="400" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">too slow</text>
+<line x1="400" y1="120" x2="400" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="394,144 400,150 406,144" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="328" y="154" width="144" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">check first</text>
+<text x="400" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">wrong class or</text>
+<text x="400" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a heavy loop</text>
+<circle cx="560" cy="62" r="28" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="560" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">MLE</text>
+<text x="560" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">too much memory</text>
+<line x1="560" y1="120" x2="560" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
+<polyline points="554,144 560,150 566,144" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="488" y="154" width="144" height="74" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="560" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">check first</text>
+<text x="560" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">array size, copies,</text>
+<text x="560" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">container overhead</text>
+<text x="320" y="262" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the light says where to look, never what is broken</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">then reproduce it on a small input you can read</text>
+</svg>

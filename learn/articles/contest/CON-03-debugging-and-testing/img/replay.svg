@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Slow-motion replay of a program">
+<title>Slow-motion replay of a program</title>
+<desc>A timeline of program lines with a breakpoint, a pause marker and the buttons next, step into, continue and print.</desc>
+<rect x="40" y="100" width="560" height="8" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<line x1="40" y1="92" x2="40" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="96" y1="92" x2="96" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="152" y1="92" x2="152" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="208" y1="92" x2="208" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="264" y1="92" x2="264" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="320" y1="92" x2="320" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="376" y1="92" x2="376" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="432" y1="92" x2="432" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="488" y1="92" x2="488" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="544" y1="92" x2="544" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="600" y1="92" x2="600" y2="116" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="40" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">line 1</text>
+<text x="600" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">line 14</text>
+<circle cx="208" cy="104" r="12" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="208" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">break firstEven</text>
+<circle cx="376" cy="104" r="12" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="376" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">paused here</text>
+<line x1="208" y1="84" x2="208" y2="90" stroke="var(--dg-bad)" stroke-width="1.4"/>
+<polyline points="202,84 208,90 214,84" fill="none" stroke="var(--dg-bad)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="176" width="126" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="103" y="202" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">next</text>
+<text x="103" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">run one line</text>
+<rect x="182" y="176" width="126" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="245" y="202" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">step</text>
+<text x="245" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">go inside a call</text>
+<rect x="324" y="176" width="126" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="387" y="202" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">continue</text>
+<text x="387" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">run to the next stop</text>
+<rect x="466" y="176" width="126" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="529" y="202" font-size="15" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">print x</text>
+<text x="529" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">show a value</text>
+<text x="320" y="36" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">the program is paused: nothing moves until you say so</text>
+<text x="320" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a crash is a pause too: gdb shows where it stopped</text>
+</svg>

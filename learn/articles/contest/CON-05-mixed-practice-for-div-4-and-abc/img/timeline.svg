@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img" aria-label="A virtual round, planned on a timeline">
+<title>A virtual round, planned on a timeline</title>
+<desc>A bar of 135 minutes. Problem A has 10 minutes, B has 15, C has 25, D has 40, and the last 45 minutes are slack for checking, penalties and one more problem. Marks sit at minutes 10, 25, 50, 90 and 135.</desc>
+<text x="340" y="24" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Div. 4, 135 minutes, A to D planned in 90</text>
+<rect x="20" y="60" width="44.4074" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="42.2037" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<text x="42.2037" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<rect x="67.4074" y="60" width="68.1111" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="101.463" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<text x="101.463" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">15 min</text>
+<rect x="138.519" y="60" width="115.519" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="196.278" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<text x="196.278" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">25 min</text>
+<rect x="257.037" y="60" width="186.63" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="350.352" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
+<text x="350.352" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">40 min</text>
+<rect x="446.667" y="60" width="210.333" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="551.833" y="88" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">slack</text>
+<text x="551.833" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">45 min</text>
+<line x1="18.5" y1="124" x2="18.5" y2="136" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="18.5" y="154" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="65.9074" y1="124" x2="65.9074" y2="136" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="65.9074" y="154" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<line x1="137.019" y1="124" x2="137.019" y2="136" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="137.019" y="154" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">25</text>
+<line x1="255.537" y1="124" x2="255.537" y2="136" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="255.537" y="154" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">50</text>
+<line x1="445.167" y1="124" x2="445.167" y2="136" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="445.167" y="154" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">90</text>
+<line x1="658.5" y1="124" x2="658.5" y2="136" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="658.5" y="154" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">135</text>
+<text x="340" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the plan is a ceiling for each problem, not a target</text>
+<text x="340" y="226" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">at the ceiling: write what you have, move on, come back with the slack</text>
+<text x="340" y="270" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">penalty: each rejected try on a solved problem adds minutes, so test before submitting</text>
+</svg>

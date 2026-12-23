@@ -1,0 +1,167 @@
+{
+  "id": "CON-01",
+  "title": "How online judges work",
+  "aliases": [
+    "online judge",
+    "verdict",
+    "verdicts",
+    "accepted",
+    "wrong answer",
+    "time limit exceeded",
+    "memory limit exceeded",
+    "runtime error",
+    "compilation error",
+    "presentation error",
+    "test cases",
+    "hidden tests",
+    "sample tests",
+    "input format",
+    "output format",
+    "standard input",
+    "standard output",
+    "multiple test cases",
+    "time limit",
+    "memory limit",
+    "checker",
+    "pretests",
+    "system tests",
+    "hacks",
+    "hacking",
+    "ICPC rules",
+    "IOI rules",
+    "subtasks",
+    "penalty time",
+    "Codeforces rules",
+    "AtCoder rules",
+    "CSES",
+    "Kattis"
+  ],
+  "summaryLine": "How a judge tests your program: it runs it fresh on hidden tests, feeds each test as standard input, compares the printed output with a checker, and reports a verdict; how to read statements, input and output formats, time and memory limits, every verdict, and how contests score with penalties, subtasks, pretests and hacks.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-18",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [
+    "implementation"
+  ],
+  "ladderBlocks": [
+    1
+  ],
+  "modules": [
+    "A01"
+  ],
+  "sources": [
+    {
+      "book": "CPH",
+      "section": "1 Introduction: programming languages; contests and resources",
+      "pages": [
+        13,
+        26
+      ],
+      "role": "required",
+      "note": "What competitive programming is, languages, IOI, ICPC, online contests, books"
+    },
+    {
+      "book": "GCP",
+      "section": "1.1–1.4 Introduction",
+      "pages": [
+        18,
+        24
+      ],
+      "role": "also",
+      "note": "Contests, the CSES Problem Set and a real per-test submission report"
+    },
+    {
+      "book": "GCP",
+      "section": "17 Preparing for IOI",
+      "pages": [
+        326,
+        341
+      ],
+      "role": "also",
+      "note": "IOI format, history, subtasks, medals, task interface, feedback"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.1–1.2 Competitive programming; the competitions",
+      "pages": [
+        31,
+        36
+      ],
+      "role": "also",
+      "note": "Secret test data, the five programmers, IOI and ICPC formats and scoring"
+    },
+    {
+      "book": "CP4-1",
+      "section": "1.4.1–1.4.2, 1.4.4 Anatomy of a problem; input/output routines; first AC",
+      "pages": [
+        53,
+        57
+      ],
+      "role": "also",
+      "note": "Parts of a statement, multiple test case formats, case numbers and blank lines"
+    },
+    {
+      "book": "PAPS",
+      "section": "1.5 The Kattis Online Judge",
+      "pages": [
+        24,
+        25
+      ],
+      "role": "also",
+      "note": "Resource limits, rejected judgments, Accepted is not proof"
+    },
+    {
+      "book": "LFC2",
+      "section": "About programming competitions",
+      "pages": [
+        7,
+        11
+      ],
+      "role": "also",
+      "note": "ICPC rules and history"
+    }
+  ],
+  "exercises": [
+    {
+      "book": "PAPS",
+      "ref": "Exercise 1.5: register on Kattis and read its help pages",
+      "page": 25
+    }
+  ],
+  "practice": [
+    {
+      "id": "AtCoder:abc150_a",
+      "order": 1
+    },
+    {
+      "id": "AtCoder:abc163_a",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1742/A",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:1692/A",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:1915/A",
+      "order": 5
+    }
+  ],
+  "external": [
+    {
+      "title": "Codeforces: contest rules (FAQ)",
+      "url": "https://codeforces.com/blog/entry/4088"
+    },
+    {
+      "title": "CSES Problem Set",
+      "url": "https://cses.fi/problemset/"
+    }
+  ],
+  "related": [],
+  "sectionOrder": null
+}

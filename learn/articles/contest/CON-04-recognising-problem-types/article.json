@@ -1,0 +1,149 @@
+{
+  "id": "CON-04",
+  "title": "Recognising problem types",
+  "aliases": [
+    "problem types",
+    "recognise problem types",
+    "classify a problem",
+    "problem classification",
+    "A1 A2 B C",
+    "problem family",
+    "constraint signals",
+    "reading the limits",
+    "what do the limits tell me",
+    "10^8 operations",
+    "tags together",
+    "codeforces tags",
+    "tag lift",
+    "identify problem type quickly"
+  ],
+  "summaryLine": "Name the family of a problem from its statement: the three signals (output, data, limits), a table of families with the Learn articles behind them, the A1, A2, B, C self-rating, the budget arithmetic of the limits, and which Codeforces tags go together (counted over the catalogue).",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-20",
+  "hard": false,
+  "prereqs": [
+    "LNG-03"
+  ],
+  "cfTags": [
+    "*special"
+  ],
+  "ladderBlocks": [
+    33,
+    34
+  ],
+  "modules": [],
+  "sectionOrder": [
+    "CON-04.01",
+    "CON-04.02",
+    "CON-04.03"
+  ],
+  "sources": [
+    {
+      "book": "CP4-1",
+      "section": "1.3.2 Quickly identify problem types (38–39)",
+      "pages": [
+        38,
+        39
+      ],
+      "role": "required",
+      "note": "The eleven problem categories of recent ICPC regional sets with their expected frequency, and the A1, A2, B, C table that rates how well you know a problem type"
+    },
+    {
+      "book": "CPH",
+      "section": "Estimating efficiency (30)",
+      "pages": [
+        30,
+        31
+      ],
+      "role": "also",
+      "note": "The hundreds-of-millions-of-operations rule and the table of input sizes against required complexity, used for the constraint signals"
+    },
+    {
+      "book": "GCP",
+      "section": "3.1.3 Estimating efficiency (47)",
+      "pages": [
+        47,
+        47
+      ],
+      "role": "also",
+      "note": "The same estimate with the n log n example for n = 10^5"
+    }
+  ],
+  "exercises": [],
+  "practice": [
+    {
+      "id": "Codeforces:1104/B",
+      "order": 1
+    },
+    {
+      "id": "Codeforces:617/B",
+      "order": 2
+    },
+    {
+      "id": "Codeforces:1037/C",
+      "order": 3
+    },
+    {
+      "id": "Codeforces:520/B",
+      "order": 4
+    },
+    {
+      "id": "Codeforces:505/B",
+      "order": 5
+    },
+    {
+      "id": "Codeforces:702/B",
+      "order": 6
+    }
+  ],
+  "external": [
+    {
+      "title": "Wikipedia — Time complexity",
+      "url": "https://en.wikipedia.org/wiki/Time_complexity",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Big O notation",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Competitive programming",
+      "url": "https://en.wikipedia.org/wiki/Competitive_programming",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Brute-force search",
+      "url": "https://en.wikipedia.org/wiki/Brute-force_search",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Greedy algorithm",
+      "url": "https://en.wikipedia.org/wiki/Greedy_algorithm",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Dynamic programming",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_programming",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Lift (data mining)",
+      "url": "https://en.wikipedia.org/wiki/Lift_%28data_mining%29",
+      "kind": "reading"
+    },
+    {
+      "title": "Wikipedia — Pattern recognition",
+      "url": "https://en.wikipedia.org/wiki/Pattern_recognition",
+      "kind": "reading"
+    }
+  ],
+  "related": [
+    "CON-05",
+    "CON-01",
+    "CON-02",
+    "CPX-01",
+    "ADH-01"
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="One comparison">
+<title>One comparison</title>
+<desc>One input file goes to the slow oracle and the fast candidate. First the exit codes are checked, then the outputs. On a difference the input is kept.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">One comparison</text>
+<line x1="140" y1="108.3" x2="192" y2="93.9" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="185.5,100.2 192.0,93.9 183.2,91.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="140" y1="141.7" x2="192" y2="156.1" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="183.2,158.2 192.0,156.1 185.5,149.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="325" y1="95.3" x2="342" y2="100.6" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="333.2,102.4 342.0,100.6 335.7,94.2" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="325" y1="154.7" x2="342" y2="149.4" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="335.7,155.8 342.0,149.4 333.2,147.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="495" y1="100" x2="522" y2="91" stroke="var(--dg-ok)" stroke-width="1.8"/>
+<polyline points="515.9,97.6 522.0,91.0 513.1,89.4" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="495" y1="150" x2="512" y2="155.7" stroke="var(--dg-bad)" stroke-width="1.8"/>
+<polyline points="503.1,157.3 512.0,155.7 505.9,149.1" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="240" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12 against 9: this file is the next bug report</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a crash or a time-out counts as a difference too</text>
+<rect x="20" y="100" width="120" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="80" y="123" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">input file</text>
+<text x="80" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">made once</text>
+<rect x="195" y="51" width="130" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="73" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">slow oracle</text>
+<text x="260" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12</text>
+<rect x="195" y="151" width="130" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="173" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fast candidate</text>
+<text x="260" y="192" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">9</text>
+<rect x="345" y="100" width="150" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="123" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">compare</text>
+<text x="420" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">exit code, then text</text>
+<rect x="525" y="52" width="90" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="73" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">same</text>
+<text x="570" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">go on</text>
+<rect x="515" y="152" width="110" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="173" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">differs</text>
+<text x="570" y="192" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">keep the file</text>
+</svg>

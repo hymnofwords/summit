@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Warnings as road signs">
+<title>Warnings as road signs</title>
+<desc>A road with four yellow warning signs: assignment in a condition, signed against unsigned, unused variable, missing return. The program can drive on, but each sign names a hazard.</desc>
+<rect x="20" y="196" width="600" height="44" rx="4" fill="var(--dg-edge)" stroke="none"/>
+<line x1="30" y1="218" x2="610" y2="218" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="100,40 140,110 60,110" fill="var(--dg-accent)" stroke="var(--dg-edge)" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="96" font-size="26" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">=</text>
+<text x="100" y="134" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">if (x = 0)</text>
+<text x="100" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">wrong operator</text>
+<line x1="100" y1="164" x2="100" y2="196" stroke="var(--dg-edge)" stroke-width="2"/>
+<polygon points="248,40 288,110 208,110" fill="var(--dg-accent)" stroke="var(--dg-edge)" stroke-width="3" stroke-linejoin="round"/>
+<text x="248" y="96" font-size="26" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">&lt;</text>
+<text x="248" y="134" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">int &lt; size()</text>
+<text x="248" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">signed vs unsigned</text>
+<line x1="248" y1="164" x2="248" y2="196" stroke="var(--dg-edge)" stroke-width="2"/>
+<polygon points="396,40 436,110 356,110" fill="var(--dg-accent)" stroke="var(--dg-edge)" stroke-width="3" stroke-linejoin="round"/>
+<text x="396" y="96" font-size="26" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">~</text>
+<text x="396" y="134" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">unused int</text>
+<text x="396" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">never read</text>
+<line x1="396" y1="164" x2="396" y2="196" stroke="var(--dg-edge)" stroke-width="2"/>
+<polygon points="544,40 584,110 504,110" fill="var(--dg-accent)" stroke="var(--dg-edge)" stroke-width="3" stroke-linejoin="round"/>
+<text x="544" y="96" font-size="26" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">}</text>
+<text x="544" y="134" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">no return</text>
+<text x="544" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a path ends early</text>
+<line x1="544" y1="164" x2="544" y2="196" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="24" y="246" width="110" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="79" y="270.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">your program</text>
+<line x1="140" y1="266" x2="230" y2="266" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="224,260 230,266 224,272" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430" y="270" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">still drives on: a warning is not an error</text>
+</svg>

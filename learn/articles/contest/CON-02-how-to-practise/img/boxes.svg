@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="One problem, with and without a time box">
+<title>One problem, with and without a time box</title>
+<desc>With a time box: 30 minutes alone, one hint, 20 more minutes alone, then the editorial. Without one: the editorial after 5 minutes, or the same idea for three hours.</desc>
+<text x="20" y="26" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">With a time box</text>
+<rect x="20" y="40" width="270" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="155" y="68" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">think alone</text>
+<text x="155" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no help of any kind</text>
+<rect x="290" y="40" width="180" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="380" y="68" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">one hint</text>
+<text x="380" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">then alone again</text>
+<rect x="470" y="40" width="150" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="545" y="68" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">editorial</text>
+<text x="545" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">close it, write it</text>
+<text x="20" y="120" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">0</text>
+<text x="290" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">30 min</text>
+<text x="470" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">50 min</text>
+<text x="20" y="164" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-bad)">Help too early</text>
+<rect x="20" y="176" width="45" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="65" y="176" width="190" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="198.86" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">editorial after 5 min</text>
+<text x="270" y="199" font-size="13.5" font-weight="500" text-anchor="start" fill="var(--dg-muted)">the thinking never happened</text>
+<text x="20" y="246" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-bad)">No end</text>
+<rect x="20" y="258" width="540" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="279.86" font-size="13.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">three hours with the same idea</text>
+<line x1="566" y1="275" x2="618" y2="275" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="612,269 618,275 612,281" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

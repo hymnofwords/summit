@@ -304,7 +304,9 @@ export function buildLearn({
   };
 
   // 1. Load registries & external datasets
-  const booksJsonPath = path.join(learnDir, 'books.json');
+  // books.json is the private local registry; books.public.json is the tracked fallback
+  const localBooksJson = path.join(learnDir, 'books.json');
+  const booksJsonPath = existsSync(localBooksJson) ? localBooksJson : path.join(learnDir, 'books.public.json');
   let booksList = [];
   const booksByCode = new Map();
   if (existsSync(booksJsonPath)) {

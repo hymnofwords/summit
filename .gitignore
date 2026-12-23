@@ -7,7 +7,7 @@
 /.review-profile/
 /scripts/scaffold-learn-catalog.js
 
-# Book list, its generator and the book contents map stay local
+# Private book list (books.public.json is tracked instead), its generator and the book contents map stay local
 /learn/books.json
 /learn/coverage/books.csv
 /scripts/build-book-registry.js

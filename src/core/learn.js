@@ -11,7 +11,10 @@ import { DatabaseSync } from 'node:sqlite';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const DEFAULT_LEARN_DB = path.resolve(__dirname, '../../data/learn.db');
-export const DEFAULT_BOOKS_JSON = path.resolve(__dirname, '../../learn/books.json');
+const LOCAL_BOOKS_JSON = path.resolve(__dirname, '../../learn/books.json');
+export const DEFAULT_BOOKS_JSON = existsSync(LOCAL_BOOKS_JSON)
+  ? LOCAL_BOOKS_JSON
+  : path.resolve(__dirname, '../../learn/books.public.json');
 export const SUPPORTED_LEARN_SCHEMA_VERSION = 1;
 
 export const ARTICLE_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE)-\d{2}$/;
