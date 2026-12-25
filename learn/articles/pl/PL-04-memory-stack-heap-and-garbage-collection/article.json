@@ -1,0 +1,25 @@
+{
+  "id": "PL-04",
+  "title": "Memory: stack, heap and garbage collection",
+  "aliases": ["call stack", "activation records", "stack frame", "heap allocation", "free list", "buddy allocator", "fragmentation", "RAII", "reference counting", "mark-sweep", "copying GC", "Cheney algorithm", "tri-color marking", "generational GC", "write barrier", "card table", "garbage collection"],
+  "summaryLine": "Activation records on the stack, heap allocators and fragmentation, reference counting and cycles, mark-sweep/copying tracing GC, and generational/concurrent collectors.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["ARC-01", "PL-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["PL-04.01", "PL-04.02", "PL-04.03", "PL-04.04", "PL-04.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Tracing garbage collection", "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection", "kind": "reference" },
+    { "title": "Wikipedia: Cheney's algorithm", "url": "https://en.wikipedia.org/wiki/Cheney%27s_algorithm", "kind": "reference" },
+    { "title": "Wikipedia: Reference counting", "url": "https://en.wikipedia.org/wiki/Reference_counting", "kind": "reference" },
+    { "title": "The Garbage Collection Handbook", "url": "https://gchandbook.org/", "kind": "reference" }
+  ],
+  "related": ["PL-02", "PL-03", "OS-01", "CMP-06"]
+}

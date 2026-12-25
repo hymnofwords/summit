@@ -1,0 +1,24 @@
+{
+  "id": "TOC-07",
+  "title": "Logic for computer science",
+  "aliases": ["propositional logic", "first-order logic", "predicate logic", "SAT solver", "DPLL", "CDCL", "resolution", "CNF", "Hoare logic", "loop invariant", "weakest precondition", "formal verification"],
+  "summaryLine": "Propositional logic and normal forms, resolution and modern DPLL/CDCL SAT solvers, first-order logic with quantifiers and unification, and Hoare logic for program verification.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["MTH-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["TOC-07.01", "TOC-07.02", "TOC-07.03", "TOC-07.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Michael Huth & Mark Ryan: Logic in Computer Science", "url": "https://www.cs.bham.ac.uk/research/projects/lics/", "kind": "reference" },
+    { "title": "Stanford Encyclopedia of Philosophy: Classical Logic", "url": "https://plato.stanford.edu/entries/logic-classical/", "kind": "reference" },
+    { "title": "Wikipedia: Conflict-driven clause learning", "url": "https://en.wikipedia.org/wiki/Conflict-driven_clause_learning", "kind": "reference" }
+  ],
+  "related": ["TOC-05", "AI-03", "MTH-02"]
+}

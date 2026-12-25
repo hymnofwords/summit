@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Architecture comparison between virtual machines with separate guest OS kernels and containers sharing a single host kernel">
+<title>Virtual Machines vs. Containers</title>
+<desc>Left: Virtual machines run a separate full Guest OS kernel per VM on top of a Hypervisor (Type 1 bare-metal or Type 2 hosted on a host OS). Right: Containers package apps and libraries inside namespaces and cgroups while sharing one Host OS kernel directly on hardware.</desc>
+<text x="360" y="25" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Virtual Machines vs. Containers</text>
+
+<!-- Left: VMs -->
+<rect x="24" y="46" width="322" height="214" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="185" y="68" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Virtual Machines (Hypervisor)</text>
+
+<!-- VM A -->
+<rect x="42" y="82" width="134" height="82" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.1"/>
+<rect x="52" y="92" width="114" height="22" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="109" y="107" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">App A + Libs</text>
+<rect x="52" y="120" width="114" height="34" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="109" y="135" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Guest OS A</text>
+<text x="109" y="149" font-size="11" text-anchor="middle" fill="var(--dg-muted)">own kernel</text>
+
+<!-- VM B -->
+<rect x="194" y="82" width="134" height="82" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.1"/>
+<rect x="204" y="92" width="114" height="22" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="261" y="107" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">App B + Libs</text>
+<rect x="204" y="120" width="114" height="34" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="261" y="135" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Guest OS B</text>
+<text x="261" y="149" font-size="11" text-anchor="middle" fill="var(--dg-muted)">own kernel</text>
+
+<!-- Hypervisor -->
+<rect x="42" y="172" width="286" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<text x="185" y="193" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Hypervisor / VMM (Type 1 · Type 2 on Host OS)</text>
+
+<!-- Hardware -->
+<rect x="42" y="214" width="286" height="30" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="185" y="233" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Physical Hardware (CPU · RAM · I/O)</text>
+
+<!-- Right: Containers -->
+<rect x="374" y="46" width="322" height="214" rx="10" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="535" y="68" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Containers (Shared Kernel)</text>
+
+<!-- Isolation boundary -->
+<rect x="392" y="82" width="286" height="82" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text x="535" y="99" font-size="11" text-anchor="middle" fill="var(--dg-accent)">Linux namespaces · cgroups · seccomp</text>
+
+<rect x="402" y="108" width="84" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="444" y="128" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">App A</text>
+<text x="444" y="143" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Bins/Libs</text>
+
+<rect x="493" y="108" width="84" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="535" y="128" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">App B</text>
+<text x="535" y="143" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Bins/Libs</text>
+
+<rect x="584" y="108" width="84" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="626" y="128" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">App C</text>
+<text x="626" y="143" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Bins/Libs</text>
+
+<!-- Shared Host OS Kernel -->
+<rect x="392" y="172" width="286" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="535" y="193" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Single Shared Host OS Kernel</text>
+
+<!-- Hardware -->
+<rect x="392" y="214" width="286" height="30" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="535" y="233" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Physical Hardware (CPU · RAM · I/O)</text>
+
+<text x="360" y="278" font-size="11" text-anchor="middle" fill="var(--dg-muted)">VMs isolate hardware &amp; kernels (can mix OSes); containers start in ms with minimal overhead</text>
+</svg>

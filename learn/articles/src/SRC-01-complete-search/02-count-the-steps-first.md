@@ -173,7 +173,7 @@ The number of candidates `C`, the cost of one test `T`, and the budget `B`, abou
 <details class="answer">
 <summary>Show answer</summary>
 
-It doubles it. For orders, one more item multiplies the count by the new `n`.
+It doubles it, because each old subset now exists with and without the new item. For orders, the count is multiplied by the new `n`.
 
 </details>
 

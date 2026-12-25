@@ -142,6 +142,14 @@ With 4 letters, as in DNA, this needs four products. With 26 it needs 26, and th
 
 Then `t` is never 0 and the factor `t` can go. The penalty is `p·(p − t)² = p³ − 2p²t + pt²`. The first part does not depend on the shift, so two convolutions are enough.
 
+### Matching in two dimensions
+
+Now the text is a grid with `H` rows and `W` columns, and the pattern is a smaller grid. One list is still enough. Write the text row by row. Write the pattern row by row too, but **with the row length of the text**: the cell in row `i` and column `j` goes to the place `i·W + j`. All places between the pattern's rows are holes. Now a shift by `r·W + c` puts the pattern on row `r` and column `c`.
+
+**Example.** The text is `1 2 3 / 4 5 6`, the pattern is `1 0 / 0 1`. In one line: text `1 2 3 4 5 6`, pattern `1 0 0 0 1`. At shift 0 the sum of products is `1 + 5 = 6`, at shift 1 it is `2 + 6 = 8`. These are the two diagonals. ✓
+
+Read only the shifts at which the pattern fits, so `c + w ≤ W` for a pattern of width `w`. At other shifts it would wrap round into the next row. The cost is that of one line of length `H·W`. If you need the full product of two grids, use rows of length `W + w − 1`, so that nothing runs into the next row. For small patterns, bitsets are often faster ([[DS-16.04]]).
+
 ### An exact version with random values
 
 You can also work modulo `998244353` with the NTT. Give each letter a random nonzero value modulo the prime. The sum `Σ p·t·(p − t)` is enough here, without the square. It is always 0 for a fit. For a misfit it is 0 only by coincidence, with a chance of about `3/p`, because the sum is a nonzero polynomial of degree 3 in the random values. Over `10^5` positions the chance of any mistake is below 0.001. The answer has no rounding, but it is only very probably right.

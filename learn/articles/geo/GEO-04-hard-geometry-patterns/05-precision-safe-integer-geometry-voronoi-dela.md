@@ -252,10 +252,10 @@ Ask for the largest circle with its centre inside the hull and no site inside. P
 
 ### Variants and extensions
 
-- **Bowyer-Watson** insertion.
-- **Fortune sweep** for Voronoi.
-- **Euclidean spanning tree.**
-- **Nearest-site queries** by point location.
+- **Building Delaunay point by point.** Bowyer and Watson remove all triangles whose circle contains the new point and fill the hole from that point.
+- **Fortune's sweep.** A line moves over the plane. Behind it, a chain of parabolas marks the finished part of the Voronoi diagram. Cost `n log n`.
+- **Cheapest network.** Every edge of the Euclidean spanning tree is a Delaunay edge. So Kruskal needs only about `3n` edges ([[GR-05.11]]).
+- **Nearest place.** The cell of the Voronoi diagram that contains the query names the nearest place ([[GEO-04.03]]).
 
 ### What to practise next
 

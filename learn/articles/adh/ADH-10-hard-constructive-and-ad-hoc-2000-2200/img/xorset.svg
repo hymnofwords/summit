@@ -1,14 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="A bit nobody else uses">
-<title>A bit nobody else uses</title>
-<desc>High bits repair the XOR without creating duplicates.</desc>
-<rect x="50" y="70" width="170" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="135" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">small values</text>
-<rect x="234" y="70" width="170" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="319" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">high bit A</text>
-<line x1="220" y1="91" x2="234" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="228,85 234,91 228,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="418" y="70" width="170" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="503" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">repair value</text>
-<line x1="404" y1="91" x2="418" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="412,85 418,91 412,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Repair with a high bit, so nothing collides">
+<title>Repair with a high bit, so nothing collides</title>
+<desc>The numbers 1, 2, 0, A and the repair number in binary. The high bit stands in A and in the repair number and cancels. The low bits 001, 010, 101 give 110, which is 6.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Repair with a high bit, so nothing collides</text>
+<text x="150" y="88" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">1</text>
+<rect x="170" y="66" width="64" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="202" y="87.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="256" y="66" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="87.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="298" y="66" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="317" y="87.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="340" y="66" width="38" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="359" y="87.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="150" y="126" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">2</text>
+<rect x="170" y="104" width="64" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="202" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="256" y="104" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="298" y="104" width="38" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="317" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="340" y="104" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="359" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="150" y="164" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">0</text>
+<rect x="170" y="142" width="64" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="202" y="163.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="256" y="142" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="163.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="298" y="142" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="317" y="163.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="340" y="142" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="359" y="163.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="150" y="202" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">A</text>
+<rect x="170" y="180" width="64" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="202" y="201.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="256" y="180" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="201.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="298" y="180" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="317" y="201.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="340" y="180" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="359" y="201.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="150" y="240" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">A + 5</text>
+<rect x="170" y="218" width="64" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="202" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="256" y="218" width="38" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="275" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="298" y="218" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="317" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="340" y="218" width="38" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="359" y="239.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="150" y="288" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-ok)">XOR</text>
+<rect x="170" y="266" width="64" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="202" y="287.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="256" y="266" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="275" y="287.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="298" y="266" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="317" y="287.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1</text>
+<rect x="340" y="266" width="38" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="359" y="287.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0</text>
+<line x1="120" y1="259" x2="380" y2="259" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="202" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2^17</text>
+<text x="319" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">low bits</text>
+<text x="420" y="96" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">small numbers: XOR 3</text>
+<text x="420" y="126" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">wanted: 6</text>
+<text x="420" y="156" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">repair: 3 XOR 6 = 5</text>
+<text x="420" y="186" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">5 alone could already be</text>
+<text x="420" y="216" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">there; A + 5 cannot</text>
+<text x="320" y="326" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the high bit appears twice and cancels, so the total is 110 = 6</text>
 </svg>

@@ -171,7 +171,7 @@ The program was compared with a brute force that runs a recursive search on an a
 > If you mark a task only when it is popped, it can be pushed many times, and the running time can grow beyond `O(n + m)`.
 
 > [!watch] Forgetting to reverse
-> Walking along forward arrows gives the order backwards. A program that prints the finishing list unchanged prints an order where every arrow points the wrong way.
+> In the example, the search finishes the tasks in the order `3, 1, 4, 2`. Printed like this, the shoes (3) come before the socks (1): every arrow points backwards. A task finishes only after all that depend on it. Reverse the list, and check one arrow by hand: `2, 4, 1, 3`.
 
 > [!watch] Recursion on long chains
 > A chain of 10^5 or 10^6 tasks can overflow the call stack. Use the stack and the pointer array.
@@ -180,7 +180,7 @@ The program was compared with a brute force that runs a recursive search on an a
 > With the arrows `1 -> 3` and `2 -> 3`, a search from task 1 finishes 3 and 1. Task 2 is never seen, and the printed list has only two entries. No arrow leads to a source, so nobody can find it from elsewhere. Start a search from **each** task that is still unseen.
 
 > [!watch] Testing uniqueness by counting sources
-> One source does not make the order unique. Two tasks can still be free to swap further down. Compare neighbours instead.
+> The arrows are `1 → 2` and `1 → 3`. There is only one source, so "the order is unique". But `1, 2, 3` and `1, 3, 2` are both valid. Further down, two tasks can be free at the same time. An order is unique only if each pair of **neighbours** in it is joined by an arrow.
 
 > [!watch] Believing the order depends only on the graph
 > The finishing order depends on the order of the arrow lists and of the start tasks. If a statement fixes the rule, sort the lists to match it.

@@ -1,0 +1,39 @@
+{
+  "id": "KEY-02",
+  "title": "Authentication and key-exchange protocols",
+  "aliases": [
+    "authentication protocol",
+    "Needham-Schroeder",
+    "Kerberos ancestors",
+    "challenge response",
+    "nonce",
+    "replay",
+    "station to station"
+  ],
+  "summaryLine": "Find the flaw in a login or key exchange by asking what each message proves.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "CRY-05 (forward)",
+    "PUB-05 (forward)",
+    "HSH-03 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "KEY-02.01",
+    "KEY-02.02",
+    "KEY-02.03",
+    "KEY-02.04",
+    "KEY-02.05",
+    "KEY-02.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

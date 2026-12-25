@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Linear regression residuals compared to logistic sigmoid decision boundary">
+<title>Linear Regression vs Logistic Regression</title>
+<desc>Left chart shows linear regression line fitting points with vertical residual segments. Right chart shows logistic sigmoid curve transitioning between class 0 and class 1 with a decision boundary at probability 0.5.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Linear Regression (Residuals) vs Logistic Sigmoid Boundary</text>
+<!-- Left: Linear Regression -->
+<text x="190" y="54" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Linear: minimise Σ (yᵢ − ŷᵢ)²</text>
+<line x1="60" y1="220" x2="320" y2="220" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="60" y1="220" x2="60" y2="70" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="326" y="224" font-size="11" fill="var(--dg-muted)">x</text>
+<text x="48" y="76" font-size="11" text-anchor="end" fill="var(--dg-muted)">y</text>
+<!-- Best fit line from (72,202) to (308,88) -->
+<line x1="72" y1="202" x2="308" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2.2"/>
+<!-- Residuals (vertical dashed) -->
+<line x1="96" y1="190" x2="96" y2="168" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="138" y1="170" x2="138" y2="196" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="184" y1="148" x2="184" y2="122" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="230" y1="126" x2="230" y2="152" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="278" y1="102" x2="278" y2="82" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="3 2"/>
+<!-- Data points -->
+<circle cx="96" cy="168" r="5" fill="var(--dg-node-hi)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<circle cx="138" cy="196" r="5" fill="var(--dg-node-hi)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<circle cx="184" cy="122" r="5" fill="var(--dg-node-hi)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<circle cx="230" cy="152" r="5" fill="var(--dg-node-hi)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<circle cx="278" cy="82" r="5" fill="var(--dg-node-hi)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<text x="190" y="246" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Vertical dashed bars = residuals rᵢ</text>
+<!-- Right: Logistic Sigmoid -->
+<line x1="360" y1="46" x2="360" y2="254" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="536" y="54" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Logistic: σ(z) = 1 / (1 + e⁻ᶻ)</text>
+<line x1="406" y1="220" x2="668" y2="220" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="406" y1="220" x2="406" y2="70" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<!-- p=1 and p=0.5 guides -->
+<line x1="406" y1="88" x2="662" y2="88" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="406" y1="154" x2="662" y2="154" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="534" y1="74" x2="534" y2="220" stroke="var(--dg-accent)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="398" y="92" font-size="10" text-anchor="end" fill="var(--dg-muted)">1.0</text>
+<text x="398" y="158" font-size="10" text-anchor="end" fill="var(--dg-muted)">0.5</text>
+<text x="398" y="222" font-size="10" text-anchor="end" fill="var(--dg-muted)">0.0</text>
+<!-- Sigmoid curve -->
+<path d="M 412 216 C 470 216, 498 206, 534 154 C 570 102, 598 92, 660 90" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<!-- Class 0 & Class 1 points -->
+<circle cx="430" cy="218" r="4.5" fill="var(--dg-node)" stroke="var(--dg-muted)" stroke-width="1.4"/>
+<circle cx="462" cy="218" r="4.5" fill="var(--dg-node)" stroke="var(--dg-muted)" stroke-width="1.4"/>
+<circle cx="492" cy="218" r="4.5" fill="var(--dg-node)" stroke="var(--dg-muted)" stroke-width="1.4"/>
+<circle cx="578" cy="88" r="4.5" fill="var(--dg-accent)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<circle cx="612" cy="88" r="4.5" fill="var(--dg-accent)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<circle cx="644" cy="88" r="4.5" fill="var(--dg-accent)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="534" y="246" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Decision boundary at z = 0  (p = 0.5)</text>
+</svg>

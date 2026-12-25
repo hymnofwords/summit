@@ -279,9 +279,9 @@ The cost is `(sum - L)^2` for a target length `L`. Predict. Use the point `x = P
 ### Variants and extensions
 
 - **Divide and conquer optimisation** when lines are not available.
-- **Knuth optimisation** for interval DP.
+- **Intervals.** `min over k of dp[l][k] + dp[k][r]` has no line in it. Look for Knuth's condition instead ([[DP-09.03]]).
 - **Aliens trick** for a fixed number of blocks.
-- **Slope trick** for convex piecewise costs.
+- **Costs such as `|x − a|`.** If the value is a convex function of `x` with corners, store the corners ([[DP-10.02]]).
 
 ### What to practise next
 

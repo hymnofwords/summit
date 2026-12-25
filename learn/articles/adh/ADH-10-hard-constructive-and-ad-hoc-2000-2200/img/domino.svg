@@ -1,28 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="One loop through the board">
-<title>One loop through the board</title>
-<desc>Cutting a cycle at two squares of different colour leaves even paths.</desc>
-<rect x="190" y="40" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="210" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="234" y="40" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="254" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="278" y="40" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="298" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="322" y="40" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="342" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<rect x="366" y="40" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="386" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
-<rect x="410" y="40" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="430" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
-<rect x="190" y="84" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="210" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
-<rect x="234" y="84" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="254" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">11</text>
-<rect x="278" y="84" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="298" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
-<rect x="322" y="84" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="342" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
-<rect x="366" y="84" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="386" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
-<rect x="410" y="84" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="430" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="A loop through all cells">
+<title>A loop through all cells</title>
+<desc>A 2 by 4 board with a closed walk 0 1 2 3 7 6 5 4. The cells 0 and 3 are removed. The pieces 1 2 and 7 6 5 4 have even lengths and are cut into dominoes.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A loop through all cells</text>
+<rect x="70" y="66" width="72" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="106" y="108.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">0</text>
+<rect x="148" y="66" width="72" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="184" y="108.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="226" y="66" width="72" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="262" y="108.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="304" y="66" width="72" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="340" y="108.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3</text>
+<rect x="70" y="144" width="72" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="106" y="186.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="148" y="144" width="72" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="184" y="186.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="226" y="144" width="72" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="262" y="186.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="304" y="144" width="72" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="340" y="186.12" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<line x1="200" y1="102" x2="246" y2="102" stroke="var(--dg-ok)" stroke-width="6"/>
+<line x1="324" y1="180" x2="278" y2="180" stroke="var(--dg-ok)" stroke-width="6"/>
+<line x1="168" y1="180" x2="122" y2="180" stroke="var(--dg-ok)" stroke-width="6"/>
+<line x1="122" y1="102" x2="168" y2="102" stroke="var(--dg-muted)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="278" y1="102" x2="324" y2="102" stroke="var(--dg-muted)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="340" y1="118" x2="340" y2="164" stroke="var(--dg-muted)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="246" y1="180" x2="200" y2="180" stroke="var(--dg-muted)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="106" y1="164" x2="106" y2="118" stroke="var(--dg-muted)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="420" y="104" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">red: removed</text>
+<text x="420" y="136" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">one black, one white</text>
+<text x="420" y="168" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">pieces: 1 2 and 7 6 5 4</text>
+<text x="420" y="200" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">both even: 3 dominoes</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the colours alternate along the loop, so between a black and a white hole the length is even</text>
 </svg>

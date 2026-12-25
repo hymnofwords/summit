@@ -259,7 +259,7 @@ Digits: `1, 2` (`2`). Vowels: `A, e, I` (`3`). Consonants: `b` (`1`). Output: `2
 <details class="answer">
 <summary>Check the return type of `toupper`</summary>
 
-`toupper` returns `int` (`71`). Cast `(char)toupper((unsigned char)'g')` to print `'G'`.
+`toupper` returns an `int`, and `cout` prints its number, `71`. Write `(char)toupper((unsigned char)'g')` to print `G`.
 
 </details>
 

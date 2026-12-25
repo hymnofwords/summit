@@ -284,10 +284,10 @@ Each merge now costs the size of the larger of the two piles. Predict whether Kn
 
 ### Variants and extensions
 
-- **Layered partitions** with fences from two layers.
-- **Optimal search trees** with frequencies.
+- **A fixed number of parts.** Then the best split lies between those of `dp[k − 1][i]` and `dp[k][i + 1]`. All layers together cost about `n² + nk`.
+- **Search trees.** Knuth found the method for optimal binary search trees ([[DP-03.06]]).
 - **Garsia-Wachs** as a still faster method for merging neighbours.
-- **Circular rows** by doubling.
+- **Circles.** Double the row. The fences still work, because each arc is a normal interval.
 
 ### What to practise next
 

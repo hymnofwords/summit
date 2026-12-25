@@ -151,6 +151,10 @@ Use only two points, `1` and `−1`, for the tiny example. The products are 12 a
 
 The 5 is `3 + 2`: the coefficient of `x²` was added to the constant. At both points, `x² = 1`, so these stations cannot tell `x²` from the constant term. In general, a transform of size `n` adds the coefficient at position `k + n` onto position `k`. This is a **cyclic convolution**: the indices wrap round like hours on a clock.
 
+**Wrapping with a minus sign.** Sometimes you need the product modulo `xⁿ + 1`. Then `xⁿ = −1`, and what falls out at the top comes back with the opposite sign. Take a number `w` with `wⁿ = −1`. Multiply entry `i` of both lists by `wⁱ`, do a normal cyclic convolution of size `n`, and divide entry `i` of the result by `wⁱ`. In the tiny example `n = 2` and `w = i`. The lists `[3, 1]` and `[1, 2]` become `[3, i]` and `[1, 2i]`. The cyclic product is `[3 + 2i², 6i + i] = [1, 7i]`, and dividing gives `[1, 7]`. The 2 was indeed subtracted: `3 − 2 = 1`.
+
+Both kinds together give the full product. The half sum of `[5, 7]` and `[1, 7]` is the lower part `[3, 7]`, and the half difference is the upper part `[2, 0]`. So two transforms of size `n` can replace one of size `2n`.
+
 Wrapping is a bug when you want an ordinary product. It is the answer when the problem itself is circular, for example a necklace compared with all of its rotations.
 
 ### Where the picture breaks

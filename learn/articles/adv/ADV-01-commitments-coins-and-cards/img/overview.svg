@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Commit-then-reveal fair coin-flipping sequence diagram between Alice and Bob">
+<title>Commit-then-Reveal Coin Flipping</title>
+<desc>Sequence diagram between Alice and Bob. Step 1 Alice commits to bit a by sending hash C = H(a || r). Step 2 Bob sends bit b in the clear. Step 3 Alice reveals a and r. Step 4 Bob verifies C and both compute coin = a XOR b.</desc>
+<text x="360" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Commit–Reveal Fair Coin Flip (Blum, 1983)</text>
+
+<rect x="112" y="48" width="136" height="36" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="180" y="70" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Alice (picks a, r)</text>
+<rect x="472" y="48" width="136" height="36" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="540" y="70" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Bob (picks b)</text>
+
+<line x1="180" y1="84" x2="180" y2="230" stroke="var(--dg-node-line)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="540" y1="84" x2="540" y2="230" stroke="var(--dg-node-line)" stroke-width="2" stroke-dasharray="5 4"/>
+
+<line x1="180" y1="120" x2="536" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="527,114 536,120 527,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="242" y="96" width="236" height="20" rx="4" fill="var(--dg-node)"/>
+<text x="360" y="110" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">1. Commit: C = H(a || r)   (hiding)</text>
+
+<line x1="540" y1="162" x2="184" y2="162" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="193,156 184,162 193,168" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<rect x="255" y="138" width="210" height="20" rx="4" fill="var(--dg-node)"/>
+<text x="360" y="152" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2. Send random bit b ∈ {0, 1}</text>
+
+<line x1="180" y1="204" x2="536" y2="204" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="527,198 536,204 527,210" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="242" y="180" width="236" height="20" rx="4" fill="var(--dg-node)"/>
+<text x="360" y="194" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3. Open: reveal (a, r)   (binding)</text>
+
+<rect x="120" y="232" width="480" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="360" y="250" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4. Bob checks H(a || r) == C  →  Fair coin = a ⊕ b</text>
+<text x="360" y="265" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Caveat (Cleve 1986): Alice learns b first — mitigate aborting with a slashable deposit</text>
+</svg>

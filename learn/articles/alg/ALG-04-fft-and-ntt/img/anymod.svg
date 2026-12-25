@@ -1,22 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Three small answers, one big">
-<title>Three small answers, one big</title>
-<desc>Remainders rebuild the exact coefficient.</desc>
-<rect x="80" y="40" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="140" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mod p1</text>
-<line x1="200" y1="60" x2="330" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="324,114 330,120 324,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="80" y="100" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="140" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mod p2</text>
-<line x1="200" y1="120" x2="330" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="324,114 330,120 324,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="80" y="160" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="140" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mod p3</text>
-<line x1="200" y1="180" x2="330" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="324,114 330,120 324,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="330" y="100" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="390" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">exact</text>
-<line x1="450" y1="120" x2="500" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="494,114 500,120 494,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="500" y="100" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="545" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">mod m</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Three remainders fix one number">
+<title>Three remainders fix one number</title>
+<desc>Remainders 2 modulo 3, 3 modulo 5, 2 modulo 7. The candidates are 2, then 8, then 23. Among the numbers below 105 only 23 fits.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Three remainders fix one number</text>
+<text x="178" y="89" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">2 modulo 3</text>
+<rect x="190" y="66" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="212" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="240" y="66" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="262" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="290" y="66" width="44" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="312" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="340" y="66" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="362" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">11</text>
+<rect x="390" y="66" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="412" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">14</text>
+<rect x="440" y="66" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">17</text>
+<rect x="490" y="66" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="512" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">20</text>
+<rect x="540" y="66" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="562" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">23</text>
+<text x="178" y="151" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">and 3 modulo 5</text>
+<rect x="190" y="128" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="212" y="151.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="240" y="128" width="44" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="262" y="151.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">23</text>
+<rect x="290" y="128" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="312" y="151.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">38</text>
+<rect x="340" y="128" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="362" y="151.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">53</text>
+<rect x="390" y="128" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="412" y="151.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">68</text>
+<rect x="440" y="128" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="151.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">83</text>
+<rect x="490" y="128" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="512" y="151.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">98</text>
+<text x="178" y="213" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">and 2 modulo 7</text>
+<rect x="190" y="190" width="44" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="212" y="213.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">23</text>
+<line x1="312" y1="106" x2="222" y2="125" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="228.8,119.1 222.0,125.0 230.6,127.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="262" y1="168" x2="222" y2="187" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="227.3,179.7 222.0,187.0 231.0,187.5" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="262" y="214" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">the only one below 3 * 5 * 7 = 105</text>
+<text x="320" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">now the true number is known: 23 modulo any m, for instance 10, is 3</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">with three large primes the same idea covers every possible coefficient</text>
 </svg>

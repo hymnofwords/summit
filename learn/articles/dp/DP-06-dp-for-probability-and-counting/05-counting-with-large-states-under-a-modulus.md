@@ -261,7 +261,7 @@ Each die has a different number of faces `m_i`. Predict. The loop is the same wi
 - **Sum at most** `s` by one more prefix pass.
 - **Divisibility states** `t mod d` when the total is large.
 - **Matrix power** when `n` is enormous and `m` small.
-- **Generating functions** for closed forms.
+- **A formula instead of a table.** Sometimes the table is a product of simple series, and its coefficients can be read off ([[ALG-05.01]]).
 
 ### What to practise next
 

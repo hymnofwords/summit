@@ -1,0 +1,24 @@
+{
+  "id": "TOC-06",
+  "title": "Space, randomness and other complexity classes",
+  "aliases": ["PSPACE", "NPSPACE", "Savitch theorem", "TQBF", "logspace", "NL", "Immerman-Szelepcsenyi", "BPP", "RP", "co-RP", "ZPP", "interactive proofs", "IP = PSPACE", "PCP theorem", "BQP"],
+  "summaryLine": "Space complexity, Savitch's theorem, PSPACE-completeness via TQBF, logspace L and NL, randomised classes BPP/RP/ZPP, interactive proofs (IP = PSPACE), and the PCP theorem.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["TOC-05", "PRB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["TOC-06.01", "TOC-06.02", "TOC-06.03", "TOC-06.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Sanjeev Arora & Boaz Barak: Computational Complexity (modern textbook)", "url": "https://theory.cs.princeton.edu/complexity/", "kind": "reference" },
+    { "title": "Complexity Zoo", "url": "https://complexityzoo.net/Complexity_Zoo", "kind": "reference" },
+    { "title": "Wikipedia: Savitch's theorem", "url": "https://en.wikipedia.org/wiki/Savitch%27s_theorem", "kind": "reference" }
+  ],
+  "related": ["TOC-05", "PRB-01", "GAM-01"]
+}

@@ -259,10 +259,10 @@ Ask for the number of **triples** with gcd exactly `g`. Predict the change. Use 
 
 ### Variants and extensions
 
-- **Sum over divisors** convolution in both directions.
+- **There and back.** Sums over multiples take `n log n` steps, or `n log log n` if done prime by prime. Subtracting in the opposite order undoes them.
 - **Speeding with primes:** subtract per prime for `O(M log log M)`.
 - **Online insertion** with `mu` and a count per divisor.
-- **Lcm convolutions** by the same transforms.
+- **Pairs with a given lcm.** Sum over divisors, multiply place by place, and undo the sum.
 
 ### What to practise next
 

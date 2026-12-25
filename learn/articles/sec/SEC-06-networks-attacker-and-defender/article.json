@@ -1,0 +1,36 @@
+{
+  "id": "SEC-06",
+  "title": "Networks: attacker and defender",
+  "aliases": [
+    "OSI model",
+    "TCP handshake",
+    "ARP spoofing",
+    "packet sniffing",
+    "Wireshark",
+    "Nmap",
+    "port scanning"
+  ],
+  "summaryLine": "See what travels on a network, what can be forged and what a scan reveals.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SEC-01 (forward)",
+    "NET-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SEC-06.01",
+    "SEC-06.02",
+    "SEC-06.03",
+    "SEC-06.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

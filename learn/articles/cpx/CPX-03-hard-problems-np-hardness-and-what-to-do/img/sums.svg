@@ -1,16 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Reachable sums">
-<title>Reachable sums</title>
-<desc>The sums 0 to 4 reachable from the numbers 3, 1, 1: all of 0, 1, 2, 3, 4.</desc>
-<rect x="120" y="70" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="150" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="200" y="70" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="230" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="280" y="70" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="310" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="360" y="70" width="60" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="390" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="440" y="70" width="60" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="470" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<text x="320" y="40" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">one box per possible sum, not per subset</text>
-<text x="320" y="165" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">size grows with the value of the numbers</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Five lamps are enough">
+<title>Five lamps are enough</title>
+<desc>Totals 0 to 4. At first only 0 is lit. After coin 3 also 3. After coin 1 also 1 and 4. After the second coin 1 all five.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Five lamps are enough</text>
+<text x="138" y="96" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">no coin</text>
+<rect x="150" y="72" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="179" y="96.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="214" y="72" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="278" y="72" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="342" y="72" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="406" y="72" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="138" y="144" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">coin 3</text>
+<rect x="150" y="120" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="179" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="214" y="120" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="278" y="120" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="342" y="120" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="371" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="406" y="120" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="138" y="192" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">coin 1</text>
+<rect x="150" y="168" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="179" y="192.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="214" y="168" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="243" y="192.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="278" y="168" width="58" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="342" y="168" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="371" y="192.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="406" y="168" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="435" y="192.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="138" y="240" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">coin 1</text>
+<rect x="150" y="216" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="179" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="214" y="216" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="243" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="278" y="216" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="307" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="342" y="216" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="371" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="406" y="216" width="58" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="435" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<line x1="179" y1="111" x2="371" y2="119" stroke="var(--dg-ok)" stroke-width="2.2"/>
+<polyline points="362.9,123.0 371.0,119.0 363.3,114.4" fill="none" stroke="var(--dg-ok)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="179" y1="159" x2="243" y2="167" stroke="var(--dg-ok)" stroke-width="2.2"/>
+<polyline points="234.6,170.3 243.0,167.0 235.7,161.7" fill="none" stroke="var(--dg-ok)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="371" y1="159" x2="435" y2="167" stroke="var(--dg-ok)" stroke-width="2.2"/>
+<polyline points="426.6,170.3 435.0,167.0 427.7,161.7" fill="none" stroke="var(--dg-ok)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="243" y1="207" x2="307" y2="215" stroke="var(--dg-ok)" stroke-width="2.2"/>
+<polyline points="298.6,218.3 307.0,215.0 299.7,209.7" fill="none" stroke="var(--dg-ok)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="486" y="96" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">coins 3 1 1 2 2: 9 in all</text>
+<text x="486" y="130" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">smaller share: at most 4</text>
+<text x="486" y="164" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">32 subsets, 5 lamps</text>
+<text x="486" y="198" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">shares 4 and 5</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a coin of 10^9 would need 10^9 lamps: the size follows the value, not the digits</text>
 </svg>

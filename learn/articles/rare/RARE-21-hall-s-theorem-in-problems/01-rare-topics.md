@@ -234,7 +234,7 @@ Why is |N(S)|≥|S| necessary?
 <details class="answer">
 <summary>Restrict an existing matching.</summary>
 
-The matched neighbours give an injection from S into N(S).
+If every vertex of S is matched, the partners are all different and all lie in N(S). So N(S) has at least |S| vertices.
 
 </details>
 
@@ -252,7 +252,7 @@ In the induction, what happens to a tight subset S?
 <details class="answer">
 <summary>Its neighbourhood has equal size.</summary>
 
-Match it independently and remove both S and N(S); the remaining graph still satisfies Hall.
+Match S with N(S) alone, and remove both. The rest still satisfies Hall, so the induction goes on there. No edge from S leads outside N(S).
 
 </details>
 

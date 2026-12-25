@@ -1,0 +1,25 @@
+{
+  "id": "DIS-06",
+  "title": "Consensus: Raft and Paxos",
+  "aliases": ["consensus", "Raft", "Paxos", "Multi-Paxos", "state machine replication", "RSM", "FLP", "RequestVote", "AppendEntries", "Figure 8", "2PC", "two-phase commit", "3PC", "PBFT", "Byzantine consensus"],
+  "summaryLine": "Consensus specification and FLP intuition, Raft leader election and log safety (including Figure 8), single-decree and Multi-Paxos, Two-Phase Commit, and PBFT.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["DIS-03", "DIS-04", "DIS-05"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-06.01", "DIS-06.02", "DIS-06.03", "DIS-06.04", "DIS-06.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Ongaro & Ousterhout (2014): In Search of an Understandable Consensus Algorithm (Raft)", "url": "https://raft.github.io/raft.pdf", "kind": "reference" },
+    { "title": "Lamport (2001): Paxos Made Simple", "url": "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf", "kind": "reference" },
+    { "title": "Fischer, Lynch & Paterson (1985): Impossibility of Distributed Consensus (FLP)", "url": "https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf", "kind": "reference" },
+    { "title": "Castro & Liskov (1999): Practical Byzantine Fault Tolerance (PBFT)", "url": "https://pmg.csail.mit.edu/papers/osdi99.pdf", "kind": "reference" }
+  ],
+  "related": ["DIS-03", "DIS-04", "DIS-05", "DB-01"]
+}

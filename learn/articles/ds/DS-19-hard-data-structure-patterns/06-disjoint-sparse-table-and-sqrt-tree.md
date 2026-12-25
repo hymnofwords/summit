@@ -184,7 +184,7 @@ Use an operation that depends on the order, such as joining short strings. Then 
 > Asking `[1, 1]` without it takes the bit width of 0 and reads level −1. The program crashed.
 
 > [!watch] Stopping one level early
-> Writing `(2 << h) < n` builds too few levels. On three booths, asking the whole range crashed.
+> With three booths, the places 0 and 2 differ in bit 1, so level 1 is needed. The condition `(2 << h) < n` allows only `h = 0`, because `4 < 3` is false. Asking for the whole range reads a level that was never built, and the program crashes. Build levels while `(1 << h) < n`.
 
 > [!watch] Including the end blocks in between
 > Four "add 1" booths, ask `[1, 2]`. The answer is 2. Taking blocks `bl` to `br` also counts the whole end blocks and prints 6.

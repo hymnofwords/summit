@@ -263,10 +263,10 @@ Ask for the sum over submasks that have **the same number of bits minus one**. P
 
 ### Variants and extensions
 
-- **Möbius inversion** undoes the transform.
+- **The way back.** Subtract where you added. That turns sums over subsets back into the values ([[ALG-03.07]]).
 - **OR and AND convolution** multiply transforms entry by entry.
-- **XOR convolution** uses the Walsh-Hadamard transform.
-- **Subset convolution** adds a bit count dimension.
+- **XOR in place of subsets.** The Walsh–Hadamard transform stores `(a + b, a − b)` per bit and handles XOR ([[ALG-03.08]]).
+- **Two sets without overlap.** Keep the number of bits as a second index. Then `A ∪ B = S` with `A ∩ B = ∅` can be summed fast ([[RARE-11.01]]).
 
 ### What to practise next
 

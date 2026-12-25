@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="An address finds the machine and a port finds the program">
+<title>An address finds the machine and a port finds the program</title>
+<desc>A server with one IP address runs a web server on port 443, a mail server on port 25 and a remote login service on port 22.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">IP address: which building. Port: which door.</text>
+<rect x="20" y="110" width="190" height="80" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="110" width="190" height="80" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="115" y="137.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">packet</text>
+<text x="115" y="153.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">to 203.0.113.7</text>
+<text x="115" y="169.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">port 443</text>
+<line x1="214" y1="150" x2="326" y2="150" stroke="var(--cerulean)" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="319.2,154.2 326,150 319.2,145.8" fill="none" stroke="var(--cerulean)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="46" width="370" height="200" rx="14" fill="var(--dg-node)"/>
+<rect x="330" y="46" width="370" height="200" rx="14" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="515" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--champagne)">server 203.0.113.7</text>
+<rect x="352" y="84" width="90" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="352" y="84" width="90" height="40" rx="10" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="397" y="109.4" font-size="15" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="#0a0e16">:443</text>
+<rect x="458" y="84" width="220" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="458" y="84" width="220" height="40" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="568" y="108.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">web server</text>
+<rect x="352" y="136" width="90" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="352" y="136" width="90" height="40" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="397" y="161.4" font-size="15" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">:25</text>
+<rect x="458" y="136" width="220" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="458" y="136" width="220" height="40" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="568" y="160.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">mail server</text>
+<rect x="352" y="188" width="90" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="352" y="188" width="90" height="40" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="397" y="213.4" font-size="15" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">:22</text>
+<rect x="458" y="188" width="220" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="458" y="188" width="220" height="40" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="568" y="212.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">remote login</text>
+<line x1="326" y1="150" x2="350" y2="108" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="350.2,116.0 350,108 343.0,111.8" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

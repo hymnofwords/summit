@@ -275,10 +275,10 @@ The graph is a tree but the question becomes the **fewest** guards so that every
 
 ### Variants and extensions
 
-- **Dominating set** on trees with three states.
+- **Dominating set on a tree.** Three states per vertex: chosen, covered by a child, still waiting for its parent ([[TR-05.05]]).
 - **Matching in general graphs** by Edmonds' blossom method.
 - **Treewidth** DP, the general idea behind tree DP.
-- **Max flow** for weighted versions.
+- **Weights.** In a bipartite graph, the cheapest vertex cover with weights is a minimum cut ([[GR-13.05]]).
 
 ### What to practise next
 

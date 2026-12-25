@@ -1,0 +1,24 @@
+{
+  "id": "AI-02",
+  "title": "Search and planning",
+  "aliases": ["BFS", "DFS", "IDDFS", "uniform cost search", "A* search", "admissible heuristic", "consistent heuristic", "minimax", "alpha-beta pruning", "STRIPS planning", "state-space search"],
+  "summaryLine": "Uninformed search (BFS, DFS, IDDFS, UCS), informed A* search with admissible and consistent heuristics, adversarial minimax and alpha-beta pruning, and classical STRIPS planning.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["GR-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-02.01", "AI-02.02", "AI-02.03", "AI-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Stuart Russell & Peter Norvig: Artificial Intelligence: A Modern Approach", "url": "https://aima.cs.berkeley.edu/", "kind": "reference" },
+    { "title": "Amit Patel: Introduction to A* Pathfinding", "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html", "kind": "reference" },
+    { "title": "Wikipedia: Alpha-beta pruning", "url": "https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning", "kind": "reference" }
+  ],
+  "related": ["GR-02", "AI-01", "AI-03", "AI-10", "GAM-01"]
+}

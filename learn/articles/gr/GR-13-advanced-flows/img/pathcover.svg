@@ -1,18 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Each matched edge joins two paths">
-<title>Each matched edge joins two paths</title>
-<desc>Paths = vertices minus matched edges.</desc>
-<rect x="126" y="70" width="48" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="150" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="236" y="70" width="48" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="260" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="346" y="70" width="48" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="370" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<line x1="174" y1="90" x2="236" y2="90" stroke="var(--dg-ok)" stroke-width="3"/>
-<polyline points="230,84 236,90 230,96" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="284" y1="90" x2="346" y2="90" stroke="var(--dg-ok)" stroke-width="3"/>
-<polyline points="340,84 346,90 340,96" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="456" y="70" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="480" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="536" y="70" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="560" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Each link saves one bus">
+<title>Each link saves one bus</title>
+<desc>Trips 0 to 4, once as ends and once as starts. Possible links 0 2, 1 2, 2 3, 2 4. Chosen 0 2 and 2 3. The buses drive 0 2 3, then 1, then 4.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Each link saves one bus</text>
+<text x="90" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ends</text>
+<text x="260" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">starts</text>
+<line x1="105.8" y1="90.6" x2="241.5" y2="164" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="232.5,164.0 241.5,164.0 236.6,156.5" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="107.4" y1="132.7" x2="239.7" y2="168.5" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="231.0,170.6 239.7,168.5 233.2,162.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="107.4" y1="178.7" x2="239.7" y2="214.5" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="231.0,216.6 239.7,214.5 233.2,208.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="105.8" y1="182.6" x2="241.5" y2="256" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="232.5,256.0 241.5,256.0 236.6,248.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="101" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bus 1</text>
+<line x1="460" y1="96" x2="483" y2="96" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="475.1,100.3 483.0,96.0 475.1,91.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="526" y1="96" x2="549" y2="96" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="541.1,100.3 549.0,96.0 541.1,91.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380" y="159" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bus 2</text>
+<text x="380" y="217" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bus 3</text>
+<text x="480" y="270" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5 trips - 2 links = 3 buses</text>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a trip has one end and one start, so the links form a matching</text>
+<rect x="72" y="64" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="87.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="242" y="64" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="87.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="72" y="110" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="133.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="242" y="110" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="133.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="72" y="156" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="179.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="242" y="156" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="179.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="72" y="202" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="242" y="202" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="72" y="248" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="271.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="242" y="248" width="36" height="36" rx="18.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="260" y="271.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="420" y="76" width="40" height="40" rx="20.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="486" y="76" width="40" height="40" rx="20.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="506" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="552" y="76" width="40" height="40" rx="20.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="572" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="420" y="134" width="40" height="40" rx="20.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="159.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="420" y="192" width="40" height="40" rx="20.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="440" y="217.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
 </svg>

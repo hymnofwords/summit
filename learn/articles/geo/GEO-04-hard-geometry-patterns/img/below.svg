@@ -1,13 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="A ruler sweeping right">
-<title>A ruler sweeping right</title>
-<desc>The segments under the ruler stay in one fixed order from bottom to top.</desc>
-<line x1="80" y1="190" x2="560" y2="170" stroke="var(--dg-edge)" stroke-width="3"/>
-<line x1="160" y1="120" x2="480" y2="130" stroke="var(--dg-edge)" stroke-width="3"/>
-<line x1="230" y1="60" x2="520" y2="50" stroke="var(--dg-edge)" stroke-width="3"/>
-<line x1="330" y1="20" x2="330" y2="230" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
-<rect x="321" y="143" width="18" height="18" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<line x1="330" y1="143" x2="330" y2="126" stroke="var(--dg-ok)" stroke-width="2"/>
-<polyline points="324,132 330,126 336,132" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="340" y1="232" x2="430" y2="232" stroke="var(--dg-muted)" stroke-width="2"/>
-<polyline points="424,226 430,232 424,238" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="What is under the question at x = 5?">
+<title>What is under the question at x = 5?</title>
+<desc>Segment s0 from 0 0 to 10 0, segment s1 from 2 3 to 8 3, question at 5 2. The sweep line at 5 meets both, and s0 is the next one below.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">What is under the question at x = 5?</text>
+<line x1="60" y1="200" x2="400" y2="200" stroke="var(--dg-edge-hi)" stroke-width="4"/>
+<line x1="128" y1="92" x2="332" y2="92" stroke="var(--dg-edge)" stroke-width="4"/>
+<line x1="230" y1="54" x2="230" y2="214" stroke="var(--dg-accent)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<circle cx="230" cy="128" r="7" fill="var(--dg-ok)" stroke="none"/>
+<line x1="230" y1="137" x2="230" y2="196" stroke="var(--dg-ok)" stroke-width="2.6"/>
+<polyline points="225.7,188.1 230.0,196.0 234.3,188.1" fill="none" stroke="var(--dg-ok)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="244" y="133" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">question (5, 2)</text>
+<text x="46" y="205" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-accent)">s0</text>
+<text x="116" y="97" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">s1</text>
+<text x="60" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="60" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+s0</text>
+<text x="128" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="128" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">+s1</text>
+<text x="230" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="230" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">ask</text>
+<text x="332" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<text x="332" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-s1</text>
+<text x="400" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="400" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-s0</text>
+<text x="530" y="72" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">in the set</text>
+<rect x="480" y="82" width="100" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="102" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s1</text>
+<text x="530" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">height 3</text>
+<rect x="480" y="158" width="100" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="530" y="178" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s0</text>
+<text x="530" y="197" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">height 0</text>
+<text x="530" y="147" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">height 2: here</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the set is ordered from bottom to top; the entry just before the place is the answer</text>
 </svg>

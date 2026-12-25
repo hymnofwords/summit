@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Lamport logical clocks and happens-before message arrows across three processes">
+<title>Lamport logical clocks across three processes</title>
+<desc>Space-time diagram of processes P1, P2, and P3 showing local tick increments and message send/receive updates following L(r) = max(L(r), L(s)) + 1.</desc>
+<text x="360" y="22" font-size="13.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Lamport Logical Clocks:  L(r) = max(local, msg_ts) + 1</text>
+
+<text x="48" y="76" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">P1</text>
+<text x="48" y="138" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">P2</text>
+<text x="48" y="200" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">P3</text>
+
+<line x1="76" y1="72" x2="674" y2="72" stroke="var(--dg-node-line)" stroke-width="2"/>
+<line x1="76" y1="134" x2="674" y2="134" stroke="var(--dg-node-line)" stroke-width="2"/>
+<line x1="76" y1="196" x2="674" y2="196" stroke="var(--dg-node-line)" stroke-width="2"/>
+<polyline points="667,67 675,72 667,77" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="667,129 675,134 667,139" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="667,191 675,196 667,201" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<line x1="258" y1="72" x2="366" y2="132" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="357,133 366,132 362,124" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322" y="96" font-size="9" font-weight="700" fill="var(--dg-text)">ts=2</text>
+
+<line x1="478" y1="134" x2="554" y2="194" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="545,193 554,194 551,185" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="530" y="158" font-size="9" font-weight="700" fill="var(--dg-text)">ts=4</text>
+
+<line x1="210" y1="196" x2="306" y2="136" stroke="var(--dg-muted)" stroke-width="1.8" stroke-dasharray="5 3"/>
+<polyline points="297,136 306,136 302,144" fill="none" stroke="var(--dg-muted)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="160" font-size="9" fill="var(--dg-muted)">ts=1</text>
+
+<circle cx="148" cy="72" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="148" y="76" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1</text>
+<circle cx="258" cy="72" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="258" y="76" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">2</text>
+<circle cx="440" cy="72" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="440" y="76" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3</text>
+
+<circle cx="196" cy="134" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="196" y="138" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1</text>
+<circle cx="308" cy="134" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="308" y="138" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">2</text>
+<circle cx="372" cy="134" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="372" y="138" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3</text>
+<circle cx="478" cy="134" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="478" y="138" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4</text>
+
+<circle cx="210" cy="196" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="210" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1</text>
+<circle cx="562" cy="196" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="562" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="562" y="222" font-size="8.8" text-anchor="middle" fill="var(--dg-muted)">max(1,4)+1</text>
+<text x="372" y="160" font-size="8.8" text-anchor="middle" fill="var(--dg-muted)">max(2,2)+1</text>
+
+<text x="360" y="248" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">a → b implies L(a) &lt; L(b)   (converse is FALSE: use Vector Clocks to detect concurrency a ‖ b!)</text>
+</svg>

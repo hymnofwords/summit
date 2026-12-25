@@ -166,7 +166,7 @@ The program was compared with a brute force over all subsets. The random inputs 
 > For the weight table you start with the row of zeros. For the cheapest-score table you start with `0` at index 0 and "impossible" elsewhere. Starting the second with zeros claims that every score is free.
 
 > [!watch] Choosing the wrong index for the table
-> With capacity `10^9`, a table indexed by capacity does not fit in memory. Check which limit is small before you choose.
+> There are 100 items, the capacity is 10^9, and each value is at most 1000. A table over the capacity needs 10^9 cells. But the total value is at most 10^5. So store the smallest **weight** for each value instead. Look which of the two sums is small before you choose the index.
 
 > [!watch] Reading the final row as a list of gifts
 > `best[C]` is a number. It does not say which gifts. To print them, store the full table (or the decision at each cell) and walk back from the last cell.

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 264" role="img" aria-label="Requirements to design flow with iteration loop">
+<title>Requirements to Design Flow</title>
+<desc>Four steps moving from User Needs to Functional and Non-Functional Requirements, Specification, and Trade-offs with a feedback loop.</desc>
+<text x="360" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Requirements-to-Design Flow</text>
+<rect x="24" y="62" width="146" height="118" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="25" y="63" width="144" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="97.0" y="79.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1. User Needs</text>
+<text x="97.0" y="106.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Uncover real pain</text>
+<text x="97.0" y="123.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Avoid XY problem</text>
+<text x="97.0" y="140.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Identify users</text>
+<line x1="174" y1="121" x2="195" y2="121" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="189,117.1 195,121 189,124.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="199" y="62" width="146" height="118" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="200" y="63" width="144" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="272.0" y="79.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">2. FR &amp; NFR</text>
+<text x="272.0" y="106.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Core features</text>
+<text x="272.0" y="123.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Latency &amp; scale</text>
+<text x="272.0" y="140.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Security &amp; SLOs</text>
+<line x1="349" y1="121" x2="370" y2="121" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="364,117.1 370,121 364,124.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="374" y="62" width="146" height="118" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<rect x="375" y="63" width="144" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="447.0" y="79.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">3. Specification</text>
+<text x="447.0" y="106.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">APIs &amp; schemas</text>
+<text x="447.0" y="123.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Edge cases</text>
+<text x="447.0" y="140.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Acceptance criteria</text>
+<line x1="524" y1="121" x2="545" y2="121" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="539,117.1 545,121 539,124.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="549" y="62" width="146" height="118" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<rect x="550" y="63" width="144" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="622.0" y="79.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">4. Trade-offs</text>
+<text x="622.0" y="106.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Compare options</text>
+<text x="622.0" y="123.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Record ADRs</text>
+<text x="622.0" y="140.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Scope &amp; risks</text>
+<polyline points="622,182 622,218 97,218 97,184" fill="none" stroke="var(--dg-muted)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<polyline points="92.5,191 97,183 101.5,191" fill="none" stroke="var(--dg-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="276" y="207" width="168" height="22" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="360" y="222" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">validate &amp; iterate early</text>
+<text x="360" y="248" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Clarifying constraints on paper is orders of magnitude cheaper than rewriting shipped systems.</text>
+</svg>

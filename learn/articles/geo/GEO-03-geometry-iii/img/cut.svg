@@ -1,11 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="One line, two pieces">
-<title>One line, two pieces</title>
-<desc>Keep corners on one side and add the two crossing points.</desc>
-<line x1="200" y1="40" x2="440" y2="40" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="440" y1="40" x2="440" y2="210" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="440" y1="210" x2="200" y2="210" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="200" y1="210" x2="200" y2="40" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="320" y1="10" x2="320" y2="240" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<text x="260" y="125" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">left</text>
-<text x="380" y="125" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">right</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Walk round, keep, cross, skip">
+<title>Walk round, keep, cross, skip</title>
+<desc>A square from 0 to 2 cut by the line x equal to 1. The corners 0 0 and 0 2 are kept, the crossings 1 0 and 1 2 are added.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Walk round, keep, cross, skip</text>
+<polygon points="90.0,236.0 258.0,236.0 258.0,68.0 90.0,68.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90.0,236.0 174.0,236.0 174.0,68.0 90.0,68.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="174" y1="258" x2="174" y2="46" stroke="var(--dg-ok)" stroke-width="2.2"/>
+<polyline points="178.3,53.9 174.0,46.0 169.7,53.9" fill="none" stroke="var(--dg-ok)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="90" cy="236" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="60" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(0, 0)</text>
+<circle cx="90" cy="68" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="60" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(0, 2)</text>
+<circle cx="258" cy="236" r="6" fill="var(--dg-edge)" stroke="none"/>
+<text x="286" y="252" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(2, 0)</text>
+<circle cx="258" cy="68" r="6" fill="var(--dg-edge)" stroke="none"/>
+<text x="286" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(2, 2)</text>
+<circle cx="174" cy="236" r="6" fill="var(--dg-ok)" stroke="none"/>
+<text x="200" y="254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">(1, 0)</text>
+<circle cx="174" cy="68" r="6" fill="var(--dg-ok)" stroke="none"/>
+<text x="202" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">(1, 2)</text>
+<text x="132" y="157" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">left: 2</text>
+<text x="216" y="157" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">right: 2</text>
+<text x="370" y="92" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">(0, 0) is left: keep</text>
+<text x="370" y="122" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">to (2, 0): crossing (1, 0)</text>
+<text x="370" y="152" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">(2, 0), (2, 2) are right: skip</text>
+<text x="370" y="182" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">to (0, 2): crossing (1, 2)</text>
+<text x="370" y="212" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">(0, 2) is left: keep</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">both parts together have the whole area, 4: a good test</text>
 </svg>

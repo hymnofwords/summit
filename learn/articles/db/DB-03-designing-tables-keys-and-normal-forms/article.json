@@ -1,0 +1,25 @@
+{
+  "id": "DB-03",
+  "title": "Designing tables: keys and normal forms",
+  "aliases": ["normalisation", "normalization", "1NF", "2NF", "3NF", "BCNF", "4NF", "functional dependency", "Armstrong axioms", "candidate key", "superkey", "surrogate key", "natural key", "ER diagram", "ER model", "denormalisation", "lossless join", "dependency preservation", "multivalued dependency"],
+  "summaryLine": "ER modelling; superkeys, candidate keys and functional dependencies; 1NF, 2NF, 3NF and BCNF; lossless-join and dependency-preserving decompositions; 4NF and deliberate denormalisation.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-03.01", "DB-03.02", "DB-03.03", "DB-03.04", "DB-03.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Database normalization", "url": "https://en.wikipedia.org/wiki/Database_normalization", "kind": "reference" },
+    { "title": "Wikipedia: Boyce-Codd normal form", "url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form", "kind": "reference" },
+    { "title": "PostgreSQL Documentation: Constraints", "url": "https://www.postgresql.org/docs/current/ddl-constraints.html", "kind": "reference" },
+    { "title": "Wikipedia: Entity-relationship model", "url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model", "kind": "reference" }
+  ],
+  "related": ["DB-01", "DB-02", "DB-04"]
+}

@@ -160,7 +160,7 @@ If each person has a value and the total value of the guests counts, sizes are n
 > If you add edges until none fits, you may stop too early. For the edges L0–R1, L0–R0 and L1–R1, choosing L0–R1 first blocks both others. The size is 1 instead of 2, and the guest list seems too long: 3 instead of 2. Use augmenting paths.
 
 > [!watch] Starting the marking at matched vertices
-> Start only at **unmatched** left vertices. Starting everywhere marks everything on the left, and the cover becomes all right vertices with an edge.
+> One person on the left quarrels with two on the right. The smallest cover is this one person, size 1. If the marking starts at every left vertex, the left one is marked, both right ones too, and the cover becomes the two right ones, size 2. Start only at **unmatched** left vertices.
 
 > [!watch] Walking back along any edge
 > From a right vertex, only the matching edge may be used. With all edges, too many left vertices are reached, and the cover becomes too large.

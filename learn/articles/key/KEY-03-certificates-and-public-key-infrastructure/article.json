@@ -1,0 +1,35 @@
+{
+  "id": "KEY-03",
+  "title": "Certificates and public-key infrastructure",
+  "aliases": [
+    "certificate",
+    "X.509",
+    "PKI",
+    "certificate authority",
+    "revocation",
+    "PKCS"
+  ],
+  "summaryLine": "Read a certificate, check a chain and know what the padlock means.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "PUB-05 (forward)",
+    "KEY-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "KEY-03.01",
+    "KEY-03.02",
+    "KEY-03.03",
+    "KEY-03.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "OS-04",
+  "title": "Synchronisation: locks, semaphores, monitors",
+  "aliases": ["synchronisation", "synchronization", "race condition", "critical section", "mutual exclusion", "mutex", "spinlock", "Peterson's algorithm", "ticket lock", "futex", "semaphore", "producer-consumer", "readers-writers", "condition variable", "monitor", "Mesa vs Hoare", "priority inversion", "ABA problem", "lock-free"],
+  "summaryLine": "Race conditions and critical-section requirements; hardware-backed locks, spinlocks, ticket locks, and futexes; semaphores and producer-consumer/readers-writers patterns; monitors and condition variables; and priority inversion plus lock-free ABA pitfalls.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["OS-02", "ARC-08 (forward)"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-04.01", "OS-04.02", "OS-04.03", "OS-04.04", "OS-04.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OSTEP: Locks", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf", "kind": "reference" },
+    { "title": "OSTEP: Condition Variables", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf", "kind": "reference" },
+    { "title": "OSTEP: Semaphores", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Monitor (synchronization)", "url": "https://en.wikipedia.org/wiki/Monitor_(synchronization)", "kind": "reference" }
+  ],
+  "related": ["ARC-08", "OS-02", "OS-05", "DB-06"]
+}

@@ -191,7 +191,7 @@ The program was compared with a brute-force program that runs a depth-first sear
 > If a node must reach itself, set `a[v][v] = 1` before the closure. For degrees and triangles, leave it at `0`.
 
 > [!watch] Stale entries between test cases
-> A global matrix keeps the old graph. Zero the first `n + 1` rows and columns of every case.
+> The first test has the road 1–2, the second one has no roads. A global matrix still contains the 1 from before, and the second test reports a road. Your sample has one test, so all looks well. At the start of each test, set the first `n + 1` rows and columns to zero.
 
 > [!watch] Writing 0 for "no road" in a table of weights
 > The roads 1-2 (weight 5) and 2-3 (weight 4) give the distance 9 from 1 to 3. If the empty cell `d[1][3]` contains 0, the minimum keeps this 0, as if there were a free road. Fill the table with a large value first, and put 0 only on the diagonal.

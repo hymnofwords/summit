@@ -1,0 +1,67 @@
+{
+  "id": "SYM-11",
+  "title": "Museum of stream ciphers II: RC4 and beyond",
+  "aliases": [
+    "RC4",
+    "FMS attack",
+    "Bar-Mitzvah",
+    "NOMORE",
+    "WEP",
+    "SEAL",
+    "Sober",
+    "Rabbit",
+    "HC-128",
+    "Salsa20",
+    "ChaCha20",
+    "XChaCha20",
+    "FCSR",
+    "Blum-Blum-Shub"
+  ],
+  "summaryLine": "Why RC4 fell to statistical biases and WEP related keys, plus SEAL, Sober, Rabbit, HC-128, Salsa20, ChaCha20, XChaCha20 and provable generators.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [
+    "SYM-10 (forward)",
+    "CRY-07"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-11.01",
+    "SYM-11.02",
+    "SYM-11.03",
+    "SYM-11.04",
+    "SYM-11.05",
+    "SYM-11.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "RFC 7465 — Prohibiting RC4 Cipher Suites in TLS",
+      "url": "https://www.rfc-editor.org/rfc/rfc7465",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 8439 — ChaCha20 and Poly1305 for IETF Protocols",
+      "url": "https://www.rfc-editor.org/rfc/rfc8439",
+      "kind": "reference"
+    },
+    {
+      "title": "NOMORE Attack — RC4 Biases in TLS and WPA-TKIP",
+      "url": "https://www.rc4nomore.com/",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SYM-01",
+    "SYM-05",
+    "SYM-06",
+    "SYM-10",
+    "KEY-04"
+  ]
+}

@@ -253,7 +253,7 @@ Require routes that step in **exactly one** puddle. Predict how to compute it. F
 
 - **Catalan paths** are a blocked half-plane, handled by reflection instead.
 - **Counting paths through several required cells** multiplies binomials in order.
-- **Weighted cells** need a DP.
+- **Cells with values.** Counting paths has a formula. The best sum along a path has none, so it needs a table over the grid ([[DP-01.07]]).
 - **The same first-bad-event idea** counts strings avoiding patterns.
 
 ### What to practise next

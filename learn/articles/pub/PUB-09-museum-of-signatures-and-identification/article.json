@@ -1,0 +1,56 @@
+{
+  "id": "PUB-09",
+  "title": "Museum of signatures and identification",
+  "aliases": [
+    "Fiat-Shamir",
+    "Feige-Fiat-Shamir",
+    "Guillou-Quisquater",
+    "Schnorr identification",
+    "DSA",
+    "GOST R 34.10",
+    "Okamoto",
+    "ESIGN",
+    "Ong-Schnorr-Shamir",
+    "Matsumoto-Imai"
+  ],
+  "summaryLine": "How Fiat-Shamir, Feige-Fiat-Shamir, Guillou-Quisquater, Schnorr, DSA, GOST, Okamoto, ESIGN and early multivariate signatures fit together.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [
+    "PUB-05",
+    "PUB-07"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-09.01",
+    "PUB-09.02",
+    "PUB-09.03",
+    "PUB-09.04",
+    "PUB-09.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "FIPS 186-5 — Digital Signature Standard (DSS)",
+      "url": "https://csrc.nist.gov/pubs/fips/186-5/final",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 8032 — Edwards-Curve Digital Signature Algorithm (EdDSA)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8032",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "PUB-05",
+    "PUB-06",
+    "PUB-08",
+    "ADV-03"
+  ]
+}

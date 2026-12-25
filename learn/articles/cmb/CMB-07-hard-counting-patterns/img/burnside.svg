@@ -1,12 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Rotate and average">
-<title>Rotate and average</title>
-<desc>Count colourings fixed by each rotation, then average.</desc>
-<rect x="378" y="102" width="44" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="400" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R</text>
-<rect x="298.004" y="182" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="320.004" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
-<rect x="218" y="102.007" width="44" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="240" y="125.767" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R</text>
-<rect x="297.989" y="22" width="44" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="319.989" y="45.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Which beads must be equal?">
+<title>Which beads must be equal?</title>
+<desc>Four beads turned by 0, 1, 2 and 3 places. The turns have 4, 1, 2 and 1 cycles and leave 16, 2, 4 and 2 colourings unchanged.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Which beads must be equal?</text>
+<text x="90" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">turn by 0</text>
+<text x="90" y="222" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2^4 = 16</text>
+<line x1="254.6" y1="88.6" x2="273.3" y2="107.3" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="264.6,104.7 273.3,107.3 270.7,98.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="275.4" y1="130.6" x2="256.7" y2="149.3" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="259.3,140.6 256.7,149.3 265.4,146.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="233.4" y1="151.4" x2="214.7" y2="132.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="223.4,135.3 214.7,132.7 217.3,141.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="212.6" y1="109.4" x2="231.3" y2="90.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="228.7,99.4 231.3,90.7 222.6,93.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="244" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">turn by 1</text>
+<text x="244" y="222" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2^1 = 2</text>
+<path d="M395.9 92.8 Q392.0 120.0 395.5 144.2" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="390.1,137.0 395.5,144.2 398.6,135.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425.2 117.9 Q398.0 114.0 373.8 117.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="381.0,112.1 373.8,117.5 382.2,120.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400.1 147.2 Q404.0 120.0 400.5 95.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="405.9,103.0 400.5,95.8 397.4,104.2" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370.8 122.1 Q398.0 126.0 422.2 122.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="415.0,127.9 422.2,122.5 413.8,119.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="398" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">turn by 2</text>
+<text x="398" y="222" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2^2 = 4</text>
+<line x1="541.4" y1="88.6" x2="522.7" y2="107.3" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="525.3,98.6 522.7,107.3 531.4,104.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="583.4" y1="109.4" x2="564.7" y2="90.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="573.4,93.3 564.7,90.7 567.3,99.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="562.6" y1="151.4" x2="581.3" y2="132.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="578.7,141.4 581.3,132.7 572.6,135.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="520.6" y1="130.6" x2="539.3" y2="149.3" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="530.6,146.7 539.3,149.3 536.7,140.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">turn by 3</text>
+<text x="552" y="222" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2^1 = 2</text>
+<text x="320" y="260" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">(16 + 2 + 4 + 2) / 4 = 6 rings</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">beads with the same letter are moved onto each other, so they need one colour</text>
+<rect x="75" y="63" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="83.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="117" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="132" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<rect x="75" y="147" width="30" height="30" rx="15.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="167.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c</text>
+<rect x="33" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="48" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">d</text>
+<rect x="229" y="63" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="244" y="83.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="271" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="286" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="229" y="147" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="244" y="167.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="187" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="202" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="383" y="63" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="398" y="83.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="425" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="440" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<rect x="383" y="147" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="398" y="167.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="341" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="356" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<rect x="537" y="63" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="552" y="83.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="579" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="594" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="537" y="147" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="552" y="167.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="495" y="105" width="30" height="30" rx="15.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="510" y="125.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
 </svg>

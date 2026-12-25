@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Four verdicts, four first moves">
 <title>Four verdicts, four first moves</title>
 <desc>Wrong answer, runtime error, time limit and memory limit are four warning lights. Each points at a different part of the program.</desc>
-<circle cx="80" cy="62" r="28" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<circle cx="80" cy="62" r="28" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="2.4"/>
 <text x="80" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">WA</text>
 <text x="80" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">wrong answer</text>
 <line x1="80" y1="120" x2="80" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
@@ -10,7 +10,7 @@
 <text x="80" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">check first</text>
 <text x="80" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">logic, edge case,</text>
 <text x="80" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">overflow, output</text>
-<circle cx="240" cy="62" r="28" fill="var(--dg-bad)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<circle cx="240" cy="62" r="28" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="2.4"/>
 <text x="240" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">RE</text>
 <text x="240" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">crashed</text>
 <line x1="240" y1="120" x2="240" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
@@ -19,7 +19,7 @@
 <text x="240" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">check first</text>
 <text x="240" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">index, divide by zero,</text>
 <text x="240" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">recursion depth</text>
-<circle cx="400" cy="62" r="28" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<circle cx="400" cy="62" r="28" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="2.4"/>
 <text x="400" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">TLE</text>
 <text x="400" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">too slow</text>
 <line x1="400" y1="120" x2="400" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>
@@ -28,7 +28,7 @@
 <text x="400" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">check first</text>
 <text x="400" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">wrong class or</text>
 <text x="400" y="218" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a heavy loop</text>
-<circle cx="560" cy="62" r="28" fill="var(--dg-accent)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<circle cx="560" cy="62" r="28" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="2.4"/>
 <text x="560" y="68" font-size="17" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">MLE</text>
 <text x="560" y="112" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">too much memory</text>
 <line x1="560" y1="120" x2="560" y2="150" stroke="var(--dg-edge)" stroke-width="2"/>

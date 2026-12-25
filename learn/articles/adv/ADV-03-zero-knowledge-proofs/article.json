@@ -1,0 +1,58 @@
+{
+  "id": "ADV-03",
+  "title": "Zero-knowledge proofs",
+  "aliases": [
+    "ZKP",
+    "zero-knowledge proof",
+    "Ali Baba cave",
+    "graph isomorphism",
+    "Sigma protocol",
+    "Fiat-Shamir transform",
+    "NIZK",
+    "simulation paradigm",
+    "completeness",
+    "soundness",
+    "OR proof"
+  ],
+  "summaryLine": "Prove a statement is true without revealing why: completeness, soundness, simulation, Sigma protocols, graph isomorphism, Schnorr and Fiat-Shamir NIZKs.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "ADV-01",
+    "PUB-05",
+    "GR-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-03.01",
+    "ADV-03.02",
+    "ADV-03.03",
+    "ADV-03.04",
+    "ADV-03.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Goldwasser, Micali & Rackoff (1985) — The Knowledge Complexity of Interactive Proof Systems",
+      "url": "https://epubs.siam.org/doi/10.1137/0218012",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 8235 — Schnorr Non-interactive Zero-Knowledge Proof",
+      "url": "https://www.rfc-editor.org/rfc/rfc8235",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADV-01",
+    "ADV-04",
+    "PUB-05",
+    "PUB-09"
+  ]
+}

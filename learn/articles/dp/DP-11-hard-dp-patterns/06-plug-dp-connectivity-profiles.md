@@ -346,10 +346,10 @@ Count paths from the top left to the bottom left that visit every cell. Predict.
 
 ### Variants and extensions
 
-- **Matrix power for long grids.**
-- **Bracket encoding of plugs.**
-- **Single path variants.**
-- **Transfer matrix on graphs of small pathwidth.**
+- **Very long grids.** For a fixed small width, the change from one column to the next is a matrix. Take its power ([[DP-10.09]]).
+- **Brackets.** For one closed loop, each crossing point is `(`, `)` or empty. The brackets tell which ends belong together, so no closed loop forms too early.
+- **Paths instead of loops.** Allow at most two loose ends. A third symbol marks a plug that leads to a loose end.
+- **Other graphs.** The same idea works on every graph that can be cut into thin layers. The number of open vertices replaces the width ([[RARE-20.01]]).
 
 ### What to practise next
 

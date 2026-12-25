@@ -1,0 +1,24 @@
+{
+  "id": "AI-10",
+  "title": "Reinforcement learning",
+  "aliases": ["reinforcement learning", "RL", "Bellman equation", "Q-learning", "SARSA", "DQN", "temporal difference", "TD error", "REINFORCE", "policy gradient", "actor-critic", "PPO", "MCTS", "AlphaZero"],
+  "summaryLine": "Bellman equations and model-based DP, temporal-difference learning and Q-learning/DQN, policy gradients, actor-critic and PPO, and Monte Carlo Tree Search (MCTS) and model-based RL.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["AI-03", "AI-06"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-10.01", "AI-10.02", "AI-10.03", "AI-10.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Richard Sutton & Andrew Barto: Reinforcement Learning (free book)", "url": "http://incompleteideas.net/book/the-book-2nd.html", "kind": "reference" },
+    { "title": "OpenAI Spinning Up in Deep RL", "url": "https://spinningup.openai.com/", "kind": "reference" },
+    { "title": "Wikipedia: Monte Carlo tree search", "url": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search", "kind": "reference" }
+  ],
+  "related": ["AI-03", "AI-06", "AI-08", "AI-02"]
+}

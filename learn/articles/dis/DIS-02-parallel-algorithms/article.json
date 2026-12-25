@@ -1,0 +1,24 @@
+{
+  "id": "DIS-02",
+  "title": "Parallel algorithms",
+  "aliases": ["parallel algorithms", "prefix sum", "Blelloch scan", "parallel reduce", "parallel mergesort", "bitonic sort", "parallel BFS", "work stealing", "Chase-Lev", "false sharing", "MESI", "NUMA", "Roofline"],
+  "summaryLine": "Core parallel primitives (map, tree reduce, Blelloch scan), parallel sorting, level-synchronous BFS and graph algorithms, work-stealing schedulers, and cache/NUMA/Roofline effects.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["DIS-01", "DS-01", "GR-01 (forward)"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-02.01", "DIS-02.02", "DIS-02.03", "DIS-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Blelloch (1990): Prefix Sums and Their Applications", "url": "https://www.cs.cmu.edu/~guyb/papers/Ble93.pdf", "kind": "reference" },
+    { "title": "Blumofe & Leiserson (1999): Scheduling Multithreaded Computations by Work Stealing", "url": "https://supertech.csail.mit.edu/papers/steal.pdf", "kind": "reference" },
+    { "title": "Williams et al. (2009): Roofline: An Insightful Visual Performance Model", "url": "https://dl.acm.org/doi/10.1145/1498765.1498785", "kind": "reference" }
+  ],
+  "related": ["DIS-01", "DIS-08", "ARC-01", "GR-01", "SRT-01"]
+}

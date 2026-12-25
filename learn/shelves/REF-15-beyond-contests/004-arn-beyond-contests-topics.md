@@ -33,6 +33,8 @@ pages: [1, 1]
 
 **Faster butterflies.** Radix 4 joins four values at once, because multiplying by `i` costs nothing. Split radix mixes 2 and 4. For `n = 1024` the count of real operations drops from about 51,200 (`5n log n`) to 34,824.
 
+**Tables, large lists and odd lengths.** For a grid, transform all rows and then all columns. The same idea helps with one very long list: write it as a table, transform the columns, multiply the entry in row `r` and column `c` by `w^(r·c)`, and transform the rows. Each small transform then fits into the fast memory. For a prime length `p`, sort the places as powers of a primitive root. The transform becomes a cyclic convolution of length `p − 1`.
+
 ### Iterations that double the digits
 
 **Division without dividing.** For `1/7`: `x ← x(2 − 7x)`. From 0.1: 0.13, 0.1417, 0.142848, 0.14285714. The number of right digits doubles each time.
@@ -74,6 +76,8 @@ Write `x³ + x + 1` as `1011`. Adding is XOR. Multiplying is shifting and XOR: `
 **Turning a table in place.** A `2 × 4` table lies in memory as 0 … 7. Turned, the element at place `k` moves to `2k mod 7`; the first and last stay. The cycles are `(1 2 4)` and `(3 6 5)`. Move along each cycle with one spare place. The hard part is to know which cycles have been done, without marking them.
 
 **Combinations in a special order.** The **cool-lex** order goes from one choice to the next by moving one letter to the front: `1100, 0110, 1010, 0101, 0011, 1001`. The rule: find the first `010` or `011` and rotate everything up to its end by one place. If there is none, rotate the whole word. **Eades–McKay** order moves one element per step and never jumps over another chosen one. More on such orders in [[CMB-06.01]].
+
+**Words with a rule.** The book lists many kinds in small steps: Fibonacci words (no `11`), words with at most two equal signs in a row, numbers in a mixed base. The count comes from a short recurrence. With at most two equal signs in a row there are 2, 4, 6, 10, 16 words of length 1 to 5: each number is the sum of the two before it. In a **single-track** order every column of the list is the same pattern, only shifted. So one ring with several sensors can read the position of a wheel.
 
 **Hadamard matrices** consist of ±1 with rows at right angles. Doubling `H` to `[H H; H −H]` gives sizes 2, 4, 8. **Conference matrices** have 0 on the diagonal. For 6 build one from the squares modulo 5 (1 and 4): +1 where the difference is a square, −1 otherwise, plus a border of ones. Each two rows have product 0.
 

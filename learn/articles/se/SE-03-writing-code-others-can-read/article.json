@@ -1,0 +1,25 @@
+{
+  "id": "SE-03",
+  "title": "Writing code others can read",
+  "aliases": ["clean code", "readability", "naming", "cognitive load", "guard clause", "early return", "cohesion", "error handling", "fail fast", "invariants", "comments", "refactoring", "code smells", "magic numbers", "pure functions"],
+  "summaryLine": "Naming and reducing cognitive load; cohesive functions and shallow modules; error handling, invariants and edge cases; comments that explain why and safe refactoring.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["SE-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SE-03.01", "SE-03.02", "SE-03.03", "SE-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Google Engineering Practices: Code Review Standard", "url": "https://google.github.io/eng-practices/review/", "kind": "reference" },
+    { "title": "Wikipedia: Code smell", "url": "https://en.wikipedia.org/wiki/Code_smell", "kind": "reference" },
+    { "title": "Wikipedia: Code refactoring", "url": "https://en.wikipedia.org/wiki/Code_refactoring", "kind": "reference" },
+    { "title": "The Zen of Python (PEP 20)", "url": "https://peps.python.org/pep-0020/", "kind": "reference" }
+  ],
+  "related": ["SE-04", "SE-05", "SE-08"]
+}

@@ -276,9 +276,9 @@ Count numbers divisible by **exactly one** of the divisors. Predict the formula.
 ### Variants and extensions
 
 - **Möbius function** as the signs for primes, [[NT-05.04]].
-- **Sum over subsets** DP for bit properties.
-- **Pruned search** when the lcm grows fast.
-- **Rook polynomials** for forbidden positions.
+- **All bit sets at once.** If you need "how many numbers contain mask `S`" for every `S`, sum over subsets does it in `n·2ⁿ` ([[ALG-03.06]]).
+- **Cut early.** With conditions "divisible by `aᵢ`", stop a branch as soon as the lcm exceeds the limit. Most of the `2ⁿ` subsets then never appear.
+- **Forbidden squares in a permutation.** Count placements of `k` rooks on the forbidden squares and sum `(−1)ᵏ rₖ (n − k)!`.
 - To count objects with **exactly** `k` of the conditions, see [[CMB-04.07]].
 
 ### What to practise next

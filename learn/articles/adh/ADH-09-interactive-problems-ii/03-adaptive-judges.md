@@ -140,13 +140,13 @@ Where the picture breaks is in the limits of the real judge. A judge may follow 
 ### Mistakes and misconceptions
 
 > [!watch] Guessing the answer early
-> "It is probably 17" costs a question when the judge can say no. Ask questions that split the candidates, and guess only when one remains.
+> The numbers 1 to 20 are left, and you ask "is it 17?". A hostile judge says no, and 19 candidates remain. The question "is it at most 10?" would have left 10. The judge has not chosen the secret yet, so luck does not exist. Halve the set, and guess only when one candidate remains.
 
 > [!watch] Always asking the smallest candidate
 > Against an adaptive judge on 20 numbers, asking the lowest number left takes 20 questions. Halving takes 5.
 
 > [!watch] Stopping with two candidates of different answers
-> If two secrets remain and they give different answers, the judge picks the other one. Stop only when the answer is forced.
+> The secret is 4 or 5, and you must say whether it is even. You say "even", and the judge declares that it was 5. Both were still possible, and it picks the one that hurts you. Stop only when **all** remaining candidates give the same answer. The secret itself may stay open.
 
 > [!watch] Skipping the final check
 > With two people and no one knowing anyone, the elimination keeps person 1. Person 1 is not a keyholder, because person 2 does not know person 1. The second phase catches this.

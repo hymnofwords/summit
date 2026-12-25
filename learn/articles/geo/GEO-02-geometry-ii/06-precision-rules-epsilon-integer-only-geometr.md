@@ -268,10 +268,10 @@ Coordinates are real numbers with up to nine decimals and ranges up to 10^6. Pre
 
 ### Variants and extensions
 
-- **Exact rational comparison.**
-- **128-bit cross products.**
-- **Scaled decimal input.**
-- **Adaptive precision predicates.**
+- **Comparing fractions exactly.** Compare `a·d` with `c·b` instead of dividing. Mind the signs of the denominators.
+- **128 bits.** With coordinates up to `10⁹`, a cross product can reach about `8·10¹⁸`. The next multiplication needs `__int128`.
+- **Decimal input.** "12.34" becomes 1234. Read it as text, so that no rounding happens on the way.
+- **Exact only when needed.** Compute with `double` and a bound for the error. Only if the result is too close to 0, compute again exactly.
 
 ### What to practise next
 

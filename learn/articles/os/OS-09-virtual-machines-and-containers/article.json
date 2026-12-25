@@ -1,0 +1,25 @@
+{
+  "id": "OS-09",
+  "title": "Virtual machines and containers",
+  "aliases": ["virtual machine", "VM", "hypervisor", "Type 1 Type 2", "Popek Goldberg", "trap and emulate", "binary translation", "paravirtualisation", "VirtIO", "VT-x", "AMD-V", "VMCS", "VM exit", "EPT", "NPT", "IOMMU", "container", "Docker", "Linux namespaces", "cgroups", "OverlayFS", "microVM", "Firecracker", "gVisor"],
+  "summaryLine": "Hypervisor architectures, Popek-Goldberg criteria, and trap-and-emulate; hardware virtualisation (VT-x/AMD-V, EPT/NPT, IOMMU); Linux namespaces, cgroups v2, and OverlayFS containers; and choosing between VMs, containers, and microVMs.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["OS-02", "OS-06", "OS-08"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-09.01", "OS-09.02", "OS-09.03", "OS-09.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Hypervisor", "url": "https://en.wikipedia.org/wiki/Hypervisor", "kind": "reference" },
+    { "title": "Wikipedia: Linux namespaces", "url": "https://en.wikipedia.org/wiki/Linux_namespaces", "kind": "reference" },
+    { "title": "Linux Kernel Docs: Control Group v2", "url": "https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html", "kind": "reference" },
+    { "title": "Wikipedia: Popek and Goldberg virtualization requirements", "url": "https://en.wikipedia.org/wiki/Popek_and_Goldberg_virtualization_requirements", "kind": "reference" }
+  ],
+  "related": ["OS-02", "OS-06", "OS-08", "SE-07", "SEC-01"]
+}

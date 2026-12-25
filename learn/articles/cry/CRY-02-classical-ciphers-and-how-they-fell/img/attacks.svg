@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Three ways into an old cipher">
+<title>Three ways into an old cipher</title>
+<desc>Counting letters, finding the repeat length and guessing a word each lead from ciphertext to the key.</desc>
+<defs><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--champagne)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--champagne)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">every old cipher leaks something</text>
+<rect x="20" y="120" width="150" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="120" width="150" height="60" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="95" y="146.2" font-size="14" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">ciphertext</text>
+<text x="95" y="162.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">PHHW...</text>
+<rect x="280" y="46" width="170" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="280" y="46" width="170" height="60" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="365" y="72.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">count letters</text>
+<text x="365" y="88.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">substitution</text>
+<line x1="172" y1="150" x2="278" y2="76" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="274.8,83.3 278,76 270.0,76.5" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="452" y1="76" x2="558" y2="150" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="550.0,149.5 558,150 554.8,142.7" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="120" width="170" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="280" y="120" width="170" height="60" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="365" y="146.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">find the period</text>
+<text x="365" y="162.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Vigenère, XOR</text>
+<line x1="172" y1="150" x2="278" y2="150" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="271.2,154.2 278,150 271.2,145.8" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="452" y1="150" x2="558" y2="150" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="551.2,154.2 558,150 551.2,145.8" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="194" width="170" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="280" y="194" width="170" height="60" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="365" y="220.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">guess a word</text>
+<text x="365" y="236.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Enigma, headers</text>
+<line x1="172" y1="150" x2="278" y2="224" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="270.0,223.5 278,224 274.8,216.7" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="452" y1="224" x2="558" y2="150" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="554.8,157.3 558,150 550.0,150.5" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="560" y="120" width="140" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="560" y="120" width="140" height="60" rx="10" fill="url(#g-champ)" stroke="var(--champagne)" stroke-width="1.5"/>
+<text x="630" y="146.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">key</text>
+<text x="630" y="162.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">and plaintext</text>
+</svg>

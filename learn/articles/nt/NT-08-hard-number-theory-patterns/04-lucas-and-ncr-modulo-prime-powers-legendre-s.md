@@ -277,10 +277,10 @@ Many queries with one modulus. Predict. Build the prefix table once and reuse it
 
 ### Variants and extensions
 
-- **Lucas.**
-- **Multinomials.**
-- **Trailing zeros.**
-- **Composite modulus.**
+- **Lucas.** For a prime `p`, multiply the binomials of the digits in base `p` ([[NT-05.02]]).
+- **Multinomials.** Write them as a product of binomials: `C(n, k₁)·C(n − k₁, k₂)·…`.
+- **Trailing zeros.** In base 10 it is the smaller of the exponents of 2 and 5. Legendre's formula gives both.
+- **Composite modulus.** Split `m` into prime powers, compute modulo each, and join with the Chinese remainder theorem.
 
 ### What to practise next
 

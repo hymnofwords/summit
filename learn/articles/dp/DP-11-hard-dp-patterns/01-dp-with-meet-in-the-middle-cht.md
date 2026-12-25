@@ -289,7 +289,7 @@ About a million: each item is taken or not, so there are at most `2^20 = 1,048,5
 <details class="answer">
 <summary>Monotone</summary>
 
-For the deque version yes; a Li Chao tree does not.
+For the deque version yes, because it removes old lines only at the front. A Li Chao tree does not care about the order.
 
 </details>
 
@@ -344,9 +344,9 @@ Replace the square with the absolute difference. Predict. Then the minimum split
 
 ### Variants and extensions
 
-- **Li Chao tree** for arbitrary order.
+- **Lines in any order.** If neither slopes nor queries are sorted, use a Li Chao tree ([[DP-08.03]]).
 - **Slopes sorted only:** binary search on the hull.
-- **Count subsets** with two sorted lists.
+- **Counting instead of the best.** Sort the sums of both halves and move two pointers towards each other ([[SRC-09.02]]).
 - **Four lists** to save memory (Schroeppel and Shamir).
 
 ### What to practise next

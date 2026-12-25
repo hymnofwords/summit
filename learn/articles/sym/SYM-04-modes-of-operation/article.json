@@ -1,0 +1,38 @@
+{
+  "id": "SYM-04",
+  "title": "Modes of operation",
+  "aliases": [
+    "ECB",
+    "CBC",
+    "CTR",
+    "CFB",
+    "OFB",
+    "padding oracle",
+    "initialisation vector"
+  ],
+  "summaryLine": "Encrypt more than one block safely, and break systems by their mode alone.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SYM-02 (forward)",
+    "SYM-03 (forward)",
+    "SYM-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-04.01",
+    "SYM-04.02",
+    "SYM-04.03",
+    "SYM-04.04",
+    "SYM-04.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

@@ -255,9 +255,9 @@ You must find the longest substring that appears at least three times. Predict. 
 
 ### Variants and extensions
 
-- **Ukkonen** online construction.
-- **LCP intervals** as virtual nodes.
-- **Generalised tree** for several texts.
+- **Ukkonen.** Builds the tree letter by letter in linear time. All leaves grow by themselves, and suffix links lead to the next place.
+- **Nodes without a tree.** Each inner node is a range in the suffix array whose LCP values are at least some `ℓ`. A stack finds all of them ([[DS-12.01]]).
+- **Several texts.** Join them with different separators and mark which text each leaf comes from ([[STR-06.01]]).
 - **Automaton of the reversed string** as a tree builder.
 
 ### What to practise next

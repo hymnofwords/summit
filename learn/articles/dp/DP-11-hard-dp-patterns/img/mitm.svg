@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Two tunnels, one meeting point">
-<title>Two tunnels, one meeting point</title>
-<desc>Each half lists its own choices; two pointers join them.</desc>
-<rect x="30" y="40" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="85" y="66.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">half A</text>
-<rect x="154" y="40" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="209" y="66.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">front A</text>
-<line x1="140" y1="61" x2="154" y2="61" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="148,55 154,61 148,67" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="376" y="40" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="431" y="66.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">front B</text>
-<rect x="500" y="40" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="555" y="66.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">half B</text>
-<line x1="486" y1="61" x2="500" y2="61" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="494,55 500,61 494,67" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="250" y="140" width="140" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="320" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">best pair</text>
-<line x1="210" y1="82" x2="290" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="284,134 290,140 284,146" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="430" y1="82" x2="350" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="356,134 350,140 356,146" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Two short lists, one pass">
+<title>Two short lists, one pass</title>
+<desc>Half A states 0 0, 3 4, 5 6, 8 10 and half B states 0 0, 4 5, 6 9, 10 14 by weight and value. As the A weight grows, the B partner moves down. The best total is 14.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two short lists, one pass</text>
+<text x="150" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">half A: weight, value</text>
+<text x="420" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">half B: weight, value</text>
+<text x="570" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">total</text>
+<line x1="195" y1="88" x2="372" y2="88" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="364.1,92.3 372.0,88.0 364.1,83.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="93" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">0 + 14 = 14</text>
+<line x1="195" y1="140" x2="372" y2="140" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="364.1,144.3 372.0,140.0 364.1,135.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="145" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4 + 9 = 13</text>
+<line x1="195" y1="192" x2="372" y2="192" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="364.1,196.3 372.0,192.0 364.1,187.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="197" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6 + 5 = 11</text>
+<line x1="195" y1="244" x2="372" y2="244" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="364.1,248.3 372.0,244.0 364.1,239.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="249" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10 + 0 = 10</text>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">capacity 10: a heavier start leaves less room, so the partner only moves down</text>
+<rect x="105" y="69" width="90" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="93.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0, 0</text>
+<rect x="105" y="121" width="90" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3, 4</text>
+<rect x="105" y="173" width="90" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="197.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5, 6</text>
+<rect x="105" y="225" width="90" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="249.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8, 10</text>
+<rect x="375" y="69" width="90" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="420" y="93.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10, 14</text>
+<rect x="375" y="121" width="90" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="145.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6, 9</text>
+<rect x="375" y="173" width="90" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="197.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4, 5</text>
+<rect x="375" y="225" width="90" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="420" y="249.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0, 0</text>
 </svg>

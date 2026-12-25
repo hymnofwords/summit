@@ -1,13 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Non-increasing Lyndon words">
-<title>Non-increasing Lyndon words</title>
-<desc>Each block is smaller than its own rotations and no larger than the block before.</desc>
-<rect x="80" y="70" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="115" y="97.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
-<rect x="170" y="70" width="120" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="230" y="97.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">an</text>
-<rect x="310" y="70" width="120" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="370" y="97.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">an</text>
-<rect x="450" y="70" width="70" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="485" y="97.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
-<text x="320" y="160" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">b is at least an, an equals an, an is at least a</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="banana falls into blocks that never grow">
+<title>banana falls into blocks that never grow</title>
+<desc>The word is cut into b, an, an, a. Each block is at least as large as the next.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">banana falls into blocks that never grow</text>
+<rect x="120" y="84" width="50" height="46" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="145" y="113.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<text x="182" y="114" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">&gt;</text>
+<rect x="194" y="84" width="50" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="219" y="113.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="246" y="84" width="50" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="271" y="113.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n</text>
+<text x="308" y="114" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">=</text>
+<rect x="320" y="84" width="50" height="46" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="345" y="113.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="372" y="84" width="50" height="46" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="397" y="113.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">n</text>
+<text x="434" y="114" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">&gt;</text>
+<rect x="446" y="84" width="50" height="46" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="471" y="113.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<text x="320" y="172" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b, then a: smaller, so cut b off at once</text>
+<text x="320" y="196" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a n a n a: the piece &quot;an&quot; repeats</text>
+<text x="320" y="220" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the word ends in the third copy: write an, an, start again at the last a</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">inside a block every ending is larger than the block itself</text>
 </svg>

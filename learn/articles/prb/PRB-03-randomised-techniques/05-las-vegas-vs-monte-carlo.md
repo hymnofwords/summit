@@ -148,6 +148,18 @@ Draw random odd $k$-bit numbers until one passes a primality test. Primes of tha
 
 The general rule, [[book:SHP:305|SHP §9.3 (p. 287)]]: if each attempt succeeds with chance $p$ and costs $T$, you expect $1/p$ attempts and time $T/p$. The output is distributed like one attempt, given that it succeeded.
 
+### Example problem E4: a random number together with its factors
+
+You want a random number `x` from 1 to `m`, each equally likely, **and** its prime factors. For testing a program with numbers near `10¹⁸`, drawing first and factorising afterwards is slow. Generate and test does better:
+
+1. Start with `m`. Draw a number from 1 to the last one, again and again, until you get 1.
+2. Keep only the primes among the drawn numbers, with repeats. Multiply them: that is `x`. (No primes: `x = 1`.)
+3. If `x > m`, start again. Otherwise accept `x` with probability `x/m`, else start again.
+
+**Why it is fair.** In the falling list, the number `j` occurs `e` times with probability `(1/j)^e · (1 − 1/j)`, independent of all others. So step 2 gives `x = ∏ p^e` with probability `G/x`, where `G` is the product of `1 − 1/p` over all primes up to `m`. Step 3 multiplies this by `x/m`. What remains is `G/m`, the same for each `x`.
+
+**How long it takes.** A round draws about `ln m` numbers and tests each for primality. A round succeeds with probability `G ≈ 0.56/ln m`. For `m = 10¹⁸` that is about 74 rounds with 42 draws each: 3,100 prime tests, a small part of a second. The method is described in [[book:SHP:316|Shoup, PDF pages 316–320]].
+
 ### Which should you write?
 
 | Situation | Choose |

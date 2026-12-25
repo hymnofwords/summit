@@ -1,0 +1,25 @@
+{
+  "id": "DB-07",
+  "title": "How a query is run and optimised",
+  "aliases": ["query planner", "query optimizer", "query optimiser", "EXPLAIN", "EXPLAIN ANALYZE", "nested loop join", "hash join", "sort-merge join", "external merge sort", "Volcano iterator", "vectorized execution", "histogram", "selectivity", "cardinality estimation", "cost model", "predicate pushdown", "System R", "dynamic programming join ordering"],
+  "summaryLine": "Query lifecycle from parsing to execution; physical operators and iterator vs vectorized models; nested-loop, sort-merge and hash joins; statistics, histograms and cost models; reading EXPLAIN plans.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DB-02", "DB-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-07.01", "DB-07.02", "DB-07.03", "DB-07.04", "DB-07.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "PostgreSQL Documentation: Using EXPLAIN", "url": "https://www.postgresql.org/docs/current/using-explain.html", "kind": "reference" },
+    { "title": "PostgreSQL Documentation: Planner Statistics", "url": "https://www.postgresql.org/docs/current/planner-stats.html", "kind": "reference" },
+    { "title": "SQLite Documentation: Query Optimizer Overview", "url": "https://www.sqlite.org/optoverview.html", "kind": "reference" },
+    { "title": "Wikipedia: Query optimization", "url": "https://en.wikipedia.org/wiki/Query_optimization", "kind": "reference" }
+  ],
+  "related": ["DB-02", "DB-04", "DP-01", "SRT-01"]
+}

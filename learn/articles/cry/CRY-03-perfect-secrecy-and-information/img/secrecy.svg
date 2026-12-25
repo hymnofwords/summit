@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Enough keys or too few">
+<title>Enough keys or too few</title>
+<desc>With as many keys as messages every message stays possible; with fewer keys one is ruled out.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--cerulean)">one ciphertext, three possible messages</text>
+<rect x="30" y="46" width="310" height="34" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="46" width="310" height="34" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="185" y="68.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">three keys</text>
+<rect x="30" y="130" width="90" height="50" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="130" width="90" height="50" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="75" y="160.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">C</text>
+<rect x="230" y="96" width="110" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="230" y="96" width="110" height="40" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="285" y="121.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">YES</text>
+<line x1="122" y1="155" x2="228" y2="116" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="223.0,122.3 228,116 220.2,114.4" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="152" width="110" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="230" y="152" width="110" height="40" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="285" y="177.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">NO!</text>
+<line x1="122" y1="155" x2="228" y2="172" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="220.6,175.0 228,172 221.9,166.8" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="230" y="208" width="110" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="230" y="208" width="110" height="40" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="285" y="233.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">ASK</text>
+<line x1="122" y1="155" x2="228" y2="228" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="220.0,227.6 228,228 224.8,220.7" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="46" width="310" height="34" rx="10" fill="var(--dg-node)"/>
+<rect x="380" y="46" width="310" height="34" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="535" y="68.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">two keys</text>
+<rect x="380" y="130" width="90" height="50" rx="10" fill="var(--dg-node)"/>
+<rect x="380" y="130" width="90" height="50" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="425" y="160.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">C</text>
+<rect x="580" y="96" width="110" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="580" y="96" width="110" height="40" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="635" y="121.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">YES</text>
+<line x1="472" y1="155" x2="578" y2="116" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="573.0,122.3 578,116 570.2,114.4" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="580" y="152" width="110" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="580" y="152" width="110" height="40" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="635" y="177.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">NO!</text>
+<line x1="472" y1="155" x2="578" y2="172" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="570.6,175.0 578,172 571.9,166.8" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="580" y="208" width="110" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="580" y="208" width="110" height="40" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="635" y="224.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">ASK</text>
+<text x="635" y="240.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ruled out</text>
+</svg>

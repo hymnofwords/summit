@@ -1,0 +1,76 @@
+{
+  "id": "SYM-09",
+  "title": "Museum of block ciphers",
+  "aliases": [
+    "Blowfish",
+    "Twofish",
+    "Serpent",
+    "IDEA",
+    "Camellia",
+    "CAST-128",
+    "CAST-256",
+    "RC5",
+    "RC6",
+    "SAFER",
+    "MISTY1",
+    "KASUMI",
+    "GOST",
+    "Skipjack",
+    "PRESENT",
+    "Speck",
+    "Simon",
+    "TEA",
+    "XTEA",
+    "RC2",
+    "Lucifer"
+  ],
+  "summaryLine": "A gallery of historic, finalist, regional and lightweight block ciphers—how each worked, how it fell or survived, and what it taught.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [
+    "SYM-06",
+    "SYM-05"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-09.01",
+    "SYM-09.02",
+    "SYM-09.03",
+    "SYM-09.04",
+    "SYM-09.05",
+    "SYM-09.06",
+    "SYM-09.07"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Bruce Schneier — Blowfish and Twofish Specifications",
+      "url": "https://www.schneier.com/academic/blowfish/",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 3713 — A Description of the Camellia Encryption Algorithm",
+      "url": "https://www.rfc-editor.org/rfc/rfc3713",
+      "kind": "reference"
+    },
+    {
+      "title": "NSA Lightweight Block Ciphers: Simon and Speck",
+      "url": "https://nsacyber.github.io/simon-speck/",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SYM-02",
+    "SYM-03",
+    "SYM-06",
+    "SYM-07",
+    "SYM-08",
+    "CRY-08"
+  ]
+}

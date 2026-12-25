@@ -226,10 +226,10 @@ Each jar holds up to 4 cookies. Predict the change. The state gets a fourth coun
 
 ### Variants and extensions
 
-- **Coupon collector** with unequal chances needs inclusion–exclusion.
+- **Collecting with unequal chances.** The expected time until all have appeared is the sum over non-empty sets `S` of `(−1)^(|S|+1) / p(S)`, with `p(S)` the total chance of `S` ([[PRB-02.03]]).
 - **Expected score** adds the gain inside the sum.
-- **Variance** by a second table.
-- **Cyclic chains** by elimination from one end.
+- **Spread.** Keep a second table for `E[X²]`. The variance is `E[X²] − E[X]²` ([[PRB-02.06]]).
+- **Chains with loops.** If a state can lead back to an earlier one, write one equation per state and solve them ([[ALG-06.07]]).
 
 ### What to practise next
 

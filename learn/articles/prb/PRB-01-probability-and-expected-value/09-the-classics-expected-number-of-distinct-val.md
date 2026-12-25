@@ -280,9 +280,9 @@ Ask for the expected number of values drawn **exactly once**. Predict the indica
 ### Variants and extensions
 
 - **Expected k-th smallest** of real draws is `k/(n+1)`.
-- **Expected number of collisions** is `C(n,2)/m`.
+- **Collisions.** Each pair of draws is equal with chance `1/m`. So the expected number of equal pairs is `C(n, 2)/m` ([[PRB-03.04]]).
 - **Birthday principle:** a repeat is likely once `n` is about `1.2 sqrt(m)`.
-- **Non-uniform values:** sum the miss chances.
+- **Unequal chances.** Value `i` is missing after `n` draws with probability `(1 − pᵢ)ⁿ`. Add `1 − (1 − pᵢ)ⁿ` over all values.
 
 ### What to practise next
 

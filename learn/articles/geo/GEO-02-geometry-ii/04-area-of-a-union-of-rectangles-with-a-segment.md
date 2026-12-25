@@ -261,9 +261,9 @@ Rectangles are rotated by arbitrary angles. Predict. Slices no longer have const
 
 ### Variants and extensions
 
-- **Perimeter of the union.**
-- **Area covered at least k times.**
-- **Maximum overlap depth.**
+- **Perimeter.** At each event, the change of the covered length is a piece of border. Do it once in each direction.
+- **Covered at least `k` times.** Store in each node the length that is covered at least 1, 2, …, `k` times.
+- **Deepest place.** Range add and maximum, without any lengths ([[DS-09.02]]).
 - **Union of intervals** in one dimension by sorting.
 
 ### What to practise next

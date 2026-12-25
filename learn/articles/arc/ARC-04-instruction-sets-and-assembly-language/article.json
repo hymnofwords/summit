@@ -1,0 +1,25 @@
+{
+  "id": "ARC-04",
+  "title": "Instruction sets and assembly language",
+  "aliases": ["ISA", "instruction set architecture", "assembly language", "RISC", "CISC", "RISC-V", "x86-64", "ARM", "addressing modes", "stack frame", "calling convention", "ABI", "caller-saved", "callee-saved", "assembler", "linker", "loader", "machine code"],
+  "summaryLine": "The ISA contract between software and hardware; RISC vs CISC; registers, addressing modes, control flow, stack frames and calling conventions; and assembling/linking into machine code.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-04.01", "ARC-04.02", "ARC-04.03", "ARC-04.04", "ARC-04.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "RISC-V Unprivileged ISA Specification", "url": "https://riscv.org/technical/specifications/", "kind": "reference" },
+    { "title": "Wikipedia: Instruction set architecture", "url": "https://en.wikipedia.org/wiki/Instruction_set_architecture", "kind": "reference" },
+    { "title": "Wikipedia: Calling convention", "url": "https://en.wikipedia.org/wiki/Calling_convention", "kind": "reference" },
+    { "title": "OSDev Wiki: System V ABI", "url": "https://wiki.osdev.org/System_V_ABI", "kind": "reference" }
+  ],
+  "related": ["ARC-03", "ARC-05", "CMP-06", "OS-01", "SEC-08"]
+}

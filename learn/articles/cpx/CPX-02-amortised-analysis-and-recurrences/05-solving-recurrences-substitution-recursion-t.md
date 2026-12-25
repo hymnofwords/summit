@@ -253,10 +253,10 @@ Make the combine step `Θ(1)` but keep two halves and add `Θ(n)` work only at t
 
 ### Variants and extensions
 
-- **Akra–Bazzi** handles unequal parts in one formula.
+- **Akra–Bazzi.** It solves recurrences with unequal parts, such as `T(n) = T(n/3) + T(2n/3) + n`. Find `p` with `(1/3)ᵖ + (2/3)ᵖ = 1`. Here `p = 1`, and the result is `n log n`.
 - **Linear recurrences** such as Fibonacci have exponential solutions.
 - **Recurrences with** `sqrt(n)` become ordinary ones after substituting `m = log n`.
-- **Divide and conquer** in practice comes next.
+- **In practice.** The next section reads such recurrences off real programs ([[CPX-02.06]]).
 
 ### What to practise next
 

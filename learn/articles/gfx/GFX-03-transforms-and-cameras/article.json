@@ -1,0 +1,24 @@
+{
+  "id": "GFX-03",
+  "title": "Transforms and cameras",
+  "aliases": ["homogeneous coordinates", "4x4 matrix", "MVP matrix", "quaternions", "gimbal lock", "lookAt matrix", "view matrix", "perspective projection", "orthographic projection", "NDC", "frustum"],
+  "summaryLine": "Affine transforms and 4x4 homogeneous matrices, 3D rotations (Euler angles, gimbal lock, Rodrigues, quaternions), camera space and lookAt, and orthographic and perspective projection.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["GFX-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["GFX-03.01", "GFX-03.02", "GFX-03.03", "GFX-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "LearnOpenGL: Coordinate Systems", "url": "https://learnopengl.com/Getting-started/Coordinate-Systems", "kind": "reference" },
+    { "title": "3Blue1Brown / Ben Eater: Visualizing quaternions", "url": "https://eater.net/quaternions", "kind": "reference" },
+    { "title": "Song Ho Ahn: OpenGL Projection Matrix", "url": "https://www.songho.ca/opengl/gl_projectionmatrix.html", "kind": "reference" }
+  ],
+  "related": ["GFX-02", "GFX-04", "GFX-05", "GEO-01"]
+}

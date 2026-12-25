@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Ray tracing diagram with camera, pixel plane, primary ray, hit point, shadow ray, and reflection ray">
+<title>Whitted Ray Tracing Diagram</title>
+<desc>Camera eye shoots a primary ray through a pixel on the virtual image plane to hit point P on a sphere. At P, a normal vector, a dashed shadow ray toward the light source, and a reflected ray emanate outward.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Ray Tracing: Primary, Shadow &amp; Reflection Rays</text>
+<!-- Camera eye -->
+<circle cx="72" cy="154" r="16" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<circle cx="78" cy="154" r="4" fill="var(--dg-accent)"/>
+<text x="72" y="190" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Camera o</text>
+<!-- Virtual image plane -->
+<line x1="168" y1="84" x2="168" y2="220" stroke="var(--dg-node-line)" stroke-width="2.4"/>
+<rect x="162" y="138" width="12" height="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="168" y="240" font-size="11" text-anchor="middle" fill="var(--dg-muted)">image plane</text>
+<text x="168" y="74" font-size="10" text-anchor="middle" fill="var(--dg-muted)">pixel (x, y)</text>
+<!-- Sphere -->
+<circle cx="446" cy="162" r="71" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="2"/>
+<text x="456" y="176" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Sphere</text>
+<!-- Primary ray: (72,154) -> hit P (384,127) -->
+<line x1="88" y1="152" x2="379" y2="127" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<polyline points="372,122 381,127 373,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="276" y="156" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">primary ray r(t) = o + t·d</text>
+<!-- Surface normal N at P=(384,127) -->
+<line x1="384" y1="127" x2="328" y2="95" stroke="var(--dg-text)" stroke-width="1.8" stroke-dasharray="3 2"/>
+<polyline points="333,104 327,94 338,94" fill="none" stroke="var(--dg-text)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="315" y="92" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">N</text>
+<!-- Reflection ray bouncing up-left -->
+<line x1="384" y1="127" x2="292" y2="62" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="295,71 291,61 302,62" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="336" y="60" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">reflection ray</text>
+<!-- Shadow ray to light -->
+<line x1="384" y1="127" x2="594" y2="72" stroke="var(--dg-accent)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="585,68 595,72 588,80" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="502" y="84" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">shadow ray</text>
+<!-- Light source -->
+<circle cx="614" cy="68" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="614" y="72" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">L</text>
+<text x="614" y="100" font-size="11" text-anchor="middle" fill="var(--dg-muted)">light source</text>
+<!-- Hit point P -->
+<circle cx="384" cy="127" r="5" fill="var(--dg-accent)" stroke="var(--dg-text)" stroke-width="1.4"/>
+<text x="394" y="146" font-size="11" font-weight="600" fill="var(--dg-text)">P</text>
+<!-- Footer -->
+<text x="360" y="262" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Offset secondary ray origins by P + ε·N to prevent self-intersection (shadow acne)</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Phong and Blinn-Phong surface vectors N, L, V, R, and H on a tangent plane">
+<title>Phong and Blinn-Phong Surface Vectors</title>
+<desc>Unit hemisphere over a tangent plane at point P showing five unit vectors: surface normal N, light direction L, reflected direction R, view direction V, and half-vector H bisecting L and V.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Phong &amp; Blinn–Phong Vectors on a Surface Tangent Plane</text>
+<!-- Tangent plane baseline -->
+<line x1="110" y1="220" x2="610" y2="220" stroke="var(--dg-node-line)" stroke-width="2.4"/>
+<rect x="110" y="220" width="500" height="12" fill="var(--dg-node)"/>
+<text x="158" y="210" font-size="11" fill="var(--dg-muted)">tangent plane</text>
+<!-- Unit hemisphere guide arc radius 136 centered at (360,220) -->
+<path d="M 224 220 A 136 136 0 0 1 496 220" fill="none" stroke="var(--dg-node-line)" stroke-width="1.3" stroke-dasharray="4 4"/>
+<!-- Normal N (straight up) -->
+<line x1="360" y1="220" x2="360" y2="88" stroke="var(--dg-text)" stroke-width="2.4"/>
+<polyline points="354,96 360,86 366,96" fill="none" stroke="var(--dg-text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="70" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">N (normal)</text>
+<!-- Light L (-30 deg from N -> (292, 102)) -->
+<line x1="360" y1="220" x2="294" y2="106" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="292,115 293,104 303,109" fill="none" stroke="var(--dg-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="96" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">L (to light)</text>
+<!-- Half vector H (+18 deg from N -> (402, 91)) -->
+<line x1="360" y1="220" x2="401" y2="95" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 3"/>
+<polyline points="393,101 402,93 405,104" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="418" y="80" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">H (half)</text>
+<!-- Reflection R (+30 deg from N -> (428, 102)) -->
+<line x1="360" y1="220" x2="426" y2="106" stroke="var(--dg-node-line)" stroke-width="2"/>
+<polyline points="417,109 427,104 428,115" fill="none" stroke="var(--dg-node-line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="476" y="98" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R (reflect)</text>
+<!-- View V (+66 deg from N -> (484, 165)) -->
+<line x1="360" y1="220" x2="480" y2="167" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<polyline points="471,164 482,166 476,175" fill="none" stroke="var(--dg-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="536" y="164" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">V (to eye)</text>
+<!-- Shading point P -->
+<circle cx="360" cy="220" r="5" fill="var(--dg-accent)" stroke="var(--dg-text)" stroke-width="1.4"/>
+<text x="360" y="246" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">shading point P</text>
+<!-- Footer formulas -->
+<text x="360" y="270" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Diffuse: max(N·L, 0)  ·  Phong: max(R·V, 0)ˢ  ·  Blinn–Phong: max(N·H, 0)ˢ  where H = norm(L + V)</text>
+</svg>

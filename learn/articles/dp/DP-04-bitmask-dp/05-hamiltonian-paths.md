@@ -284,7 +284,7 @@ Ask for paths that visit at least all the towns in a required set, not necessari
 
 - **Longest simple path** in a small graph uses the same masks.
 - **Colour coding** finds paths of length `k` in large graphs by random colours.
-- **Inclusion–exclusion** counts Hamiltonian cycles with little memory.
+- **Little memory.** Count closed walks of length `n` that avoid a set `S`, and add them with sign `(−1)^|S|`. This counts Hamiltonian cycles with `2ⁿ` rounds and a small table.
 - **Tournament paths** exist always and need only insertion.
 
 ### What to practise next

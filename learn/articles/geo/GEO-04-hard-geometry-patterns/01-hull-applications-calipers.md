@@ -259,10 +259,10 @@ Ask for the farthest pair under Manhattan distance instead. Predict the method. 
 
 ### Variants and extensions
 
-- **Width of a polygon.**
-- **Smallest enclosing rectangle** by area or perimeter.
-- **Largest inscribed triangle** in a convex polygon.
-- **Distance between convex shapes.**
+- **Width.** The smallest distance between two parallel lines that hold the polygon. One of them lies on an edge ([[GEO-02.05]]).
+- **Smallest rectangle.** Area and perimeter can have different winners, but for both one side lies on a hull edge.
+- **Largest triangle.** Its corners are hull corners. With a fixed first corner, the third only moves forward while the second does.
+- **Two convex shapes.** The shortest distance runs between two corners or from a corner to an edge.
 
 ### What to practise next
 

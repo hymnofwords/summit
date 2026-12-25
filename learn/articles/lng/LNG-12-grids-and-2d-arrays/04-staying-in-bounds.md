@@ -224,7 +224,7 @@ Dimension `(H + 2) × (W + 2)`, filled with `'.'` so border steps never add to t
 <details class="answer">
 <summary>Show answer</summary>
 
-`4`, wrapping cleanly to the last index of a length-5 row or column.
+`4`: `-1 % 5` is `-1` in C++, and `-1 + 5 = 4`. This is the last index of a row of length 5.
 
 </details>
 5. **Q5:** What is the shortest number of 8-direction king moves from `(1, 1)` to `(4, 6)`?

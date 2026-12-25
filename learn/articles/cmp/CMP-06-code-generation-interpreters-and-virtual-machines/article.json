@@ -1,0 +1,25 @@
+{
+  "id": "CMP-06",
+  "title": "Code generation, interpreters and virtual machines",
+  "aliases": ["code generation", "instruction selection", "tree tiling", "maximal munch", "peephole optimization", "instruction scheduling", "register allocation", "graph coloring", "Chaitin-Briggs", "linear scan", "stack VM", "register VM", "direct threaded code", "computed goto", "JIT compilation", "OSR", "on-stack replacement", "deoptimization"],
+  "summaryLine": "Instruction selection and scheduling, Chaitin-Briggs graph coloring and linear scan register allocation, stack vs register VMs with threaded dispatch, and tiered JITs with OSR.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["CMP-05", "PL-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["CMP-06.01", "CMP-06.02", "CMP-06.03", "CMP-06.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Register allocation", "url": "https://en.wikipedia.org/wiki/Register_allocation", "kind": "reference" },
+    { "title": "Wikipedia: Threaded code", "url": "https://en.wikipedia.org/wiki/Threaded_code", "kind": "reference" },
+    { "title": "Linear Scan Register Allocation (Poletto & Sarkar, 1999)", "url": "https://web.cs.ucla.edu/~palsberg/course/cs132/linearscan.pdf", "kind": "reference" },
+    { "title": "Wikipedia: On-stack replacement", "url": "https://en.wikipedia.org/wiki/On-stack_replacement", "kind": "reference" }
+  ],
+  "related": ["CMP-05", "PL-04", "PL-06", "ARC-01"]
+}

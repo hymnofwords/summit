@@ -133,7 +133,7 @@ This version uses a different identity. Every reading was safe exactly when the 
 > With readings 0 and 5, assigning `anyZero = value == 0` twice ends at false. Preserve earlier evidence with OR.
 
 > [!watch] Start all-safe at false
-> A false value combined with anything through AND stays false. A single safe reading of 4 exposes the mistake.
+> There is a single reading, 4, and it is safe. The report should say "all safe", but it says no. The rule is `all = all && safe`, and `false && true` is false. No reading can ever change it back. Start with `true`: with no readings, nothing speaks against it.
 
 > [!watch] Use one branch for both extrema
 > On the first reading of 6, a successful minimum update might prevent the maximum update in an `else if`. Both records must become 6.

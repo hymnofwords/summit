@@ -1,22 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Count the useful rows">
-<title>Count the useful rows</title>
-<desc>A row made from others vanishes.</desc>
-<rect x="220" y="40" width="54" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="247" y="64.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="280" y="40" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="307" y="64.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="340" y="40" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="367" y="64.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="220" y="84" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="108.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="280" y="84" width="54" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="307" y="108.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="340" y="84" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="367" y="108.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="220" y="128" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="280" y="128" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="307" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="340" y="128" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="367" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="The same rows, two different ranks">
+<title>The same rows, two different ranks</title>
+<desc>Rows 1 2 and 2 1. After taking twice the first row, the second is 0 minus 3. That is 0 modulo 3 and 2 modulo 5, so the ranks are 1 and 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">The same rows, two different ranks</text>
+<rect x="50" y="100" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="67" y="122.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="88" y="100" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="122.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="50" y="138" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="67" y="160.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="88" y="138" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="105" y="160.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="86" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">row 2 - 2 * row 1</text>
+<line x1="138" y1="135" x2="182" y2="135" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="174.1,139.3 182.0,135.0 174.1,130.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="200" y="100" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="122.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="238" y="100" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="255" y="122.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="200" y="138" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="217" y="160.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="238" y="138" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="255" y="160.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-3</text>
+<text x="236" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">whole numbers</text>
+<line x1="286" y1="118" x2="360" y2="88" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="354.3,95.0 360.0,88.0 351.1,87.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="286" y1="150" x2="360" y2="190" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="351.0,190.0 360.0,190.0 355.1,182.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="62" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="397" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="418" y="62" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="435" y="84.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="380" y="100" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="397" y="122.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="418" y="100" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="435" y="122.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="380" y="158" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="397" y="180.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="418" y="158" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="435" y="180.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="380" y="196" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="397" y="218.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="418" y="196" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="435" y="218.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="476" y="86" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">modulo 3: -3 = 0</text>
+<text x="476" y="108" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-bad)">rank 1</text>
+<text x="476" y="182" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">modulo 5: -3 = 2</text>
+<text x="476" y="204" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">rank 2</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank: the number of rows that are not zero at the end</text>
 </svg>

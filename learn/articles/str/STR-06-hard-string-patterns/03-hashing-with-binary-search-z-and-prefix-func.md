@@ -283,10 +283,10 @@ Allow one letter of `s` to be changed before mirroring. Predict what helps. Hash
 
 ### Variants and extensions
 
-- **Segment tree of hashes.**
-- **Two-dimensional hashing.**
-- **Z-function on reversed strings.**
-- **Exact comparison by suffix array.**
+- **Letters that change.** Each node of a segment tree stores hash and length. Two nodes join by `h = h₁·B^(len₂) + h₂` ([[DS-08.02]]).
+- **A small picture in a large one.** Hash each row with base `B`, then the row hashes with another base `C`. The hash of an `a × b` window follows from four prefix values, as with 2D prefix sums ([[DS-05.01]]). So all `n·m` windows can be compared in constant time each.
+- **Suffixes instead of prefixes.** Turn both strings round and use the Z-function. It then tells how far they agree from the end.
+- **Without any risk.** A suffix array with LCP and a sparse table compares two substrings exactly in constant time ([[STR-06.01]]).
 
 ### What to practise next
 

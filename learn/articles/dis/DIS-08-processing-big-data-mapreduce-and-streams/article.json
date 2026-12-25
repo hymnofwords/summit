@@ -1,0 +1,25 @@
+{
+  "id": "DIS-08",
+  "title": "Processing big data: MapReduce and streams",
+  "aliases": ["MapReduce", "Hadoop", "Spark", "RDD", "shuffle", "combiner", "stragglers", "stream processing", "event time", "watermark", "windowing", "Kafka", "commit log", "Flink", "Chandy-Lamport barriers", "exactly-once", "Lambda", "Kappa"],
+  "summaryLine": "MapReduce (map, combiner, shuffle, reduce) and fault tolerance; Spark DAGs; event-time stream windowing and watermarks; Kafka commit logs; and Flink checkpointing.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DIS-02 (forward)", "DIS-04", "DIS-07"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-08.01", "DIS-08.02", "DIS-08.03", "DIS-08.04", "DIS-08.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Dean & Ghemawat (2004): MapReduce: Simplified Data Processing on Large Clusters", "url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/", "kind": "reference" },
+    { "title": "Zaharia et al. (2012): Resilient Distributed Datasets (Spark)", "url": "https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final138.pdf", "kind": "reference" },
+    { "title": "Carbone et al. (2015): Lightweight Asynchronous Snapshots for Distributed Dataflows (Flink)", "url": "https://arxiv.org/abs/1506.08603", "kind": "reference" },
+    { "title": "Akidau et al. (2015): The Dataflow Model (Google)", "url": "https://research.google/pubs/the-dataflow-model-a-practical-approach-to-balancing-correctness-latency-and-cost-in-massive-scale-unbounded-out-of-order-data-processing/", "kind": "reference" }
+  ],
+  "related": ["DIS-02", "DIS-04", "DIS-07", "DB-01"]
+}

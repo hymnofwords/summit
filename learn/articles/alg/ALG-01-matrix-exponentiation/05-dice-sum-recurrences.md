@@ -270,9 +270,9 @@ Count sequences totalling **at most** `n`. Predict the matrix. Add one more stat
 ### Variants and extensions
 
 - **Tilings** of a strip with several tile lengths.
-- **Probability of landing** on a square.
-- **Restricted patterns** with flags.
-- **Periodic dice** as a product of matrices.
+- **Landing on a square.** Divide by 6 in each step instead of counting. For a fair die, the chance to land on a far square tends to `1/3.5 = 2/7`.
+- **Rules between throws.** "Never the same number twice in a row" needs the last number in the state. The vector becomes six times longer.
+- **Dice that change in turn.** If throws use dice A, B, A, B and so on, multiply the two matrices once and take powers of the product.
 
 ### What to practise next
 

@@ -1,0 +1,25 @@
+{
+  "id": "PL-03",
+  "title": "Names, scope and closures",
+  "aliases": ["scope", "lexical scope", "dynamic scope", "closures", "free variables", "environment", "shadowing", "binding", "lifetime", "extent", "funarg problem", "call by value", "call by reference", "call by need", "lazy evaluation", "thunks"],
+  "summaryLine": "Binding and lifetime, lexical vs dynamic scoping, closure representations and loop traps, and parameter-passing strategies from call-by-value to call-by-need.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["PL-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["PL-03.01", "PL-03.02", "PL-03.03", "PL-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Scope (computer science)", "url": "https://en.wikipedia.org/wiki/Scope_(computer_science)", "kind": "reference" },
+    { "title": "Wikipedia: Closure (computer programming)", "url": "https://en.wikipedia.org/wiki/Closure_(computer_programming)", "kind": "reference" },
+    { "title": "Wikipedia: Evaluation strategy", "url": "https://en.wikipedia.org/wiki/Evaluation_strategy", "kind": "reference" },
+    { "title": "Wikipedia: Funarg problem", "url": "https://en.wikipedia.org/wiki/Funarg_problem", "kind": "reference" }
+  ],
+  "related": ["PL-02", "PL-04", "PL-05", "CMP-04"]
+}

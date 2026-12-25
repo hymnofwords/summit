@@ -190,13 +190,13 @@ The program was compared with a brute force that counts routes exactly with a me
 > A route count can exceed 64 bits at 63 stages. Reduce after each addition, and make sure the sum before the reduction fits in `long long`.
 
 > [!watch] Taking the finish of the last task as the project length
-> The longest chain can end anywhere. Take the largest `finish` over all tasks.
+> To the example, add a task 5 that takes one day and has no arrows. It may stand last in the order, and it finishes on day 1. The program prints 1, but the project needs 8 days. The position in the order says nothing about the time. Take the **largest** `finish` over all tasks.
 
 > [!watch] Wrong start for the latest times
 > A task with nothing after it can finish at the project length at the latest. Starting `lateFinish` at 0 makes everything critical or negative.
 
 > [!watch] Marking one path as critical
-> Equal chains can exist. Test the slack of every task, which finds all critical tasks.
+> Two chains of tasks both take 8 days. You walk back from the last task along one chain and mark it. Somebody shortens a task there, and the project still takes 8 days. The other chain was critical too. Compute the slack of every task: all tasks with slack 0 are critical, on every chain.
 
 > [!watch] Giving 0 to places that cannot be reached
 > You want the longest route from town 1. There are the roads `1 -> 3` (length 1) and `2 -> 3` (length 5). If all distances start at 0, town 2 passes on 5, and the answer for town 3 is 5 instead of 1. Mark unreachable towns with a very small value, and do not pass anything on from them.

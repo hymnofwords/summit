@@ -283,10 +283,10 @@ Ask for the maximum. Predict the change. Negate slopes and intercepts on insert 
 
 ### Variants and extensions
 
-- **Stack version** with binary search.
-- **Kinetic** structures for moving queries.
+- **Queries in any order.** Keep all lines of the hull and find the right one by binary search in `log n`.
+- **Lines that move.** If the point of the query shifts for everybody as time goes on, a kinetic segment tree stores when the winner changes next ([[DS-17.07]]).
 - **Geometric convex hull** as the same idea on points.
-- **Merging hulls** in segment trees.
+- **Hulls in a segment tree.** Each node stores the hull of its lines. A range query asks `log n` hulls.
 
 ### What to practise next
 

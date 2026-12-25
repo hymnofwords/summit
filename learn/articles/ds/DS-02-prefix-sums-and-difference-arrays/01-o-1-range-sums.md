@@ -156,7 +156,7 @@ If you have only a single query, do not build the table: one loop costs `O(n)`, 
 > **Using a prefix table for a maximum.** Symptom: wrong answers that look random. Cause: the operation has no inverse. Fix: use a sparse table or a segment tree ([[DS-07]]).
 
 > [!watch]
-> **Rebuilding the table inside the query loop.** Symptom: time limit exceeded. Cause: `O(n)` work per query. Fix: build once before reading queries.
+> **Rebuilding the table inside the query loop.** Symptom: the answers are right, but the time limit is exceeded. Cause: for each of 10^5 queries, the loop adds up all 10^5 values again: 10^10 steps. Fix: build the table once, after reading the numbers and before the first query. Each query is then one subtraction.
 
 > [!watch]
 > **Using a table when values change.** Symptom: stale answers after an update. Cause: the table is static. Fix: rebuild if updates are rare, or use a Fenwick tree ([[DS-08]]).

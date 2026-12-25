@@ -1,0 +1,25 @@
+{
+  "id": "DS-22",
+  "title": "Probabilistic structures: Bloom filters and friends",
+  "aliases": ["Bloom filter", "counting Bloom filter", "cuckoo filter", "Count-Min Sketch", "HyperLogLog", "HLL", "probabilistic data structures", "false positive rate", "cardinality estimation", "frequency estimation", "heavy hitters"],
+  "summaryLine": "Exact formulas, error bounds and trade-offs for Bloom filters, Counting Bloom and Cuckoo filters, Count-Min Sketch, and HyperLogLog.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["DS-20", "PRB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DS-22.01", "DS-22.02", "DS-22.03", "DS-22.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Bloom filter", "url": "https://en.wikipedia.org/wiki/Bloom_filter", "kind": "reference" },
+    { "title": "Cuckoo Filter: Practically Better Than Bloom (Fan et al., 2014)", "url": "https://www.cs.cmu.edu/~dga/papers/cuckoo-conext2014.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Count-min sketch", "url": "https://en.wikipedia.org/wiki/Count%E2%80%93min_sketch", "kind": "reference" },
+    { "title": "HyperLogLog: the analysis of a near-optimal cardinality estimation algorithm (Flajolet et al.)", "url": "https://algo.inria.fr/flajolet/Publications/FlFuGaMe07.pdf", "kind": "reference" }
+  ],
+  "related": ["DS-20", "DS-21", "PRB-01"]
+}

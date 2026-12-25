@@ -1,15 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Cover and complement">
-<title>Cover and complement</title>
-<desc>A minimum vertex cover leaves a maximum independent set.</desc>
-<rect x="156" y="40" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="180" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
-<rect x="156" y="100" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="180" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
-<rect x="156" y="160" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="180" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c</text>
-<rect x="436" y="40" width="48" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="460" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x</text>
-<line x1="204" y1="60" x2="436" y2="60" stroke="var(--dg-ok)" stroke-width="4"/>
-<line x1="204" y1="120" x2="436" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="204" y1="180" x2="436" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Two stay at home, four can come">
+<title>Two stay at home, four can come</title>
+<desc>Left L0, L1, L2, right R0, R1, R2. Quarrels L0 R0, L0 R1, L1 R1, L2 R1. The matching has L0 R0 and L1 R1. L0 and R1 stay at home.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two stay at home, four can come</text>
+<line x1="142" y1="76" x2="288" y2="76" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="142" y1="152" x2="288" y2="152" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<line x1="140.4" y1="84.2" x2="289.6" y2="143.8" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="140.4" y1="219.8" x2="289.6" y2="160.2" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="400" y="90" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">thick: 2 quarrels without</text>
+<text x="400" y="120" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">a common person</text>
+<text x="400" y="150" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">so at least 2 stay home</text>
+<text x="400" y="180" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">L0 and R1 are enough</text>
+<text x="400" y="210" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">6 - 2 = 4 guests</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">orange people come: no line joins two of them</text>
+<rect x="98" y="54" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="120" y="81.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">L0</text>
+<rect x="288" y="54" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="310" y="81.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R0</text>
+<rect x="98" y="130" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="157.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">L1</text>
+<rect x="288" y="130" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="310" y="157.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">R1</text>
+<rect x="98" y="206" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">L2</text>
+<rect x="288" y="206" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="310" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">R2</text>
 </svg>

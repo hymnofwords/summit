@@ -1,0 +1,25 @@
+{
+  "id": "OS-03",
+  "title": "CPU scheduling",
+  "aliases": ["CPU scheduling", "FIFO", "FCFS", "SJF", "SRTF", "Round Robin", "convoy effect", "turnaround time", "response time", "waiting time", "priority scheduling", "aging", "starvation", "MLFQ", "multi-level feedback queue", "CFS", "EEVDF", "vruntime", "proportional share", "lottery scheduling", "work stealing", "RMS", "EDF", "real-time scheduling"],
+  "summaryLine": "Scheduling metrics (turnaround, response, waiting, throughput); classic FIFO/SJF/SRTF/RR/priority algorithms with worked traces; MLFQ and Linux CFS/EEVDF; and multicore affinity plus RMS/EDF real-time tests.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["OS-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-03.01", "OS-03.02", "OS-03.03", "OS-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OSTEP: Scheduling: Introduction", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf", "kind": "reference" },
+    { "title": "OSTEP: Multi-Level Feedback Queue", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf", "kind": "reference" },
+    { "title": "OSTEP: Proportional Share", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Completely Fair Scheduler", "url": "https://en.wikipedia.org/wiki/Completely_Fair_Scheduler", "kind": "reference" }
+  ],
+  "related": ["OS-02", "OS-04", "ARC-08"]
+}

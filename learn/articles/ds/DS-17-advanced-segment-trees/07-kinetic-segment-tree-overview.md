@@ -197,7 +197,7 @@ The proof of the running time becomes longer, since a partial heating can also m
 > Lines `10` and `t`. Ask at 20. The old `now` leaves the alarm unrung: 10 instead of 20.
 
 > [!watch] Alarm for the wrong line
-> Testing `q.a < p.a` sets alarms for losers that never catch up, and none for those that do.
+> At time 0, `1t + 20` leads, and `4t + 2` is behind. The steeper line overtakes at time 7. If you test `q.a < p.a`, no alarm is set for it, and at time 10 the tree still says 30 instead of 42. Only a **steeper** loser can catch up: test `q.a > p.a`.
 
 A harmless change: on a tie, preferring the shallower line. The values at `now` agree, and the alarm fires at the next step to fix it. It costs one extra rebuild.
 
@@ -235,7 +235,7 @@ Neither is steeper, so no change is scheduled, and `melt` stays infinite for thi
 <details class="answer">
 <summary>Value, not intercept</summary>
 
-It must return the value at the present time, `top.a * now + top.b`.
+`top.b` is the value at time 0. The present value is `top.a * now + top.b`.
 
 </details>
 
@@ -244,7 +244,7 @@ It must return the value at the present time, `top.a * now + top.b`.
 <details class="answer">
 <summary>Negate</summary>
 
-Negate `a` and `b` on the way in and the answer on the way out.
+Negate `a` and `b` on the way in, and the answer on the way out. The smallest value is the negative of the largest negated one.
 
 </details>
 

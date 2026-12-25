@@ -224,10 +224,10 @@ Require that the route never visits a city twice and keep k equal to 2. The coun
 
 ### Variants and extensions
 
-- Strictly second shortest path.
-- K shortest walks with path output.
+- **Strictly longer.** Keep two different distances per vertex. A second path of equal length does not count.
+- **Printing the walks.** Store with each entry in the queue where it came from: the vertex and the number of its earlier visit.
 - K largest or smallest sums, the same queue on an implicit graph.
-- Yen's algorithm for simple paths.
+- **Paths without repeats.** Yen's method fixes the first part of a found path and forbids the next edge. It needs about `k·n` runs of Dijkstra.
 
 ### What to practise next
 

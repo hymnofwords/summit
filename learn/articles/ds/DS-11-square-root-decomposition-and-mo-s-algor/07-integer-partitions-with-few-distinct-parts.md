@@ -252,10 +252,10 @@ The question is the minimum number of parts needed to reach each total. Predict.
 
 ### Variants and extensions
 
-- **Counting** selections modulo a prime.
-- **Minimum number** of parts per total.
-- **Dynamic bitset** by template recursion on size.
-- **Merging small parts** repeatedly in pairs.
+- **Counting.** Count ways modulo a prime instead of yes or no. A size that occurs `c` times is handled with a sliding sum per remainder.
+- **Fewest parts.** Store the smallest number of parts per total. A sliding-window minimum handles the copies ([[DS-12.05]]).
+- **A bitset of the right size.** `bitset<N>` needs a constant `N`. A function template can call itself with doubled `N` until it is large enough.
+- **Pairing.** If a size occurs three times or more, replace two copies by one of double size. At most two copies of each size remain.
 
 ### What to practise next
 

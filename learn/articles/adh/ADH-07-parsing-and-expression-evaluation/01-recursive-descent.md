@@ -153,7 +153,7 @@ Which function handles multiplication?
 <details class="answer">
 <summary>Higher binding power</summary>
 
-The function for terms. It asks for factors and multiplies them in a loop.
+The function for terms. It multiplies factors in a loop, so a product is finished before the sum above it continues.
 
 </details>
 

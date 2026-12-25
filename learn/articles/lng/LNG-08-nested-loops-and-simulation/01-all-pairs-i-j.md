@@ -36,7 +36,7 @@ Putting one loop inside another is called a **nested loop**. The outer loop pick
 
 ![Four 4 by 4 grids for i from 0 to 3 and j from 0 to 3. The first marks all 16 cells. The second marks 12 off-diagonal cells. The third marks 10 upper-triangle cells including the diagonal. The fourth marks 6 strictly upper-triangle cells where j > i.](img/pairs.svg)
 
-Look at the four grids in `img/pairs.svg`. Every pair `(i, j)` is a single square in an $n \times n$ grid. Choosing the start of `j` decides which squares get visited.
+Look at the four grids above. Every pair `(i, j)` is a single square in an $n \times n$ grid. Choosing the start of `j` decides which squares get visited.
 
 ### The four shapes of a pair loop
 

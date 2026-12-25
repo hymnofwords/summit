@@ -1,0 +1,24 @@
+{
+  "id": "AI-04",
+  "title": "Regression and classification",
+  "aliases": ["linear regression", "OLS", "normal equations", "ridge regression", "lasso regression", "L1 L2 regularisation", "logistic regression", "cross-entropy", "SVM", "support vector machine", "kernel trick", "RBF kernel"],
+  "summaryLine": "Ordinary least squares and normal equations, ridge (L2) and lasso (L1) regularisation, logistic regression with cross-entropy loss, and support vector machines with kernels.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["AI-01", "PRB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-04.01", "AI-04.02", "AI-04.03", "AI-04.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Hastie, Tibshirani & Friedman: Elements of Statistical Learning (free PDF)", "url": "https://hastie.su.domains/ElemStatLearn/", "kind": "reference" },
+    { "title": "scikit-learn user guide: Linear Models", "url": "https://scikit-learn.org/stable/modules/linear_model.html", "kind": "reference" },
+    { "title": "scikit-learn user guide: Support Vector Machines", "url": "https://scikit-learn.org/stable/modules/svm.html", "kind": "reference" }
+  ],
+  "related": ["AI-01", "AI-05", "AI-06", "PRB-01"]
+}

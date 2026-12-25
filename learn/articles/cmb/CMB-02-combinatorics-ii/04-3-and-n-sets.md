@@ -250,10 +250,10 @@ Ask for numbers divisible by exactly one of the four rules. Predict the formula.
 
 ### Variants and extensions
 
-- **Möbius function** packages the signs for divisors.
+- **Divisors.** If the conditions are "divisible by `p`", the sign of each term is the Möbius function `μ(d)` ([[NT-05.04]]).
 - **Sum over subsets DP** handles many queries over the same conditions.
-- **Derangements** and rook placements are next.
-- **Counting by size** gives "exactly `t`" formulas.
+- **Forbidden places.** Derangements come next ([[CMB-02.05]]). For general forbidden squares, count ways to place `k` rooks on them.
+- **Exactly `t` conditions.** The sums over all `k`-subsets also give this number, with binomials as extra factors ([[CMB-04.07]]).
 
 ### What to practise next
 

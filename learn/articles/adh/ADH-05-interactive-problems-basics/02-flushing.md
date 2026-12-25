@@ -189,7 +189,7 @@ The program was compared with a plain one that computes the answer from `n` and 
 > `cin.tie(nullptr)` removes the automatic flush. A program that worked becomes a program that hangs. Leave the preamble out, or flush by hand after each question.
 
 > [!watch] Mixing `printf` and `cout`
-> With `sync_with_stdio(false)` the two use different buffers and the lines may arrive out of order. Choose one and flush it.
+> You print the question with `printf` and the number with `cout`. After `sync_with_stdio(false)`, each one has its own buffer. `cout << flush` sends the number, but the question is still waiting, and the judge reads nonsense. Use only one of the two, and flush **this** one after every question.
 
 > [!watch] Forgetting to flush the final answer
 > The judge may be waiting for the answer line before it ends the run. The buffer is flushed when the program exits normally, but a program that reads again or loops after the answer can stall first. Flush the answer like any other line.

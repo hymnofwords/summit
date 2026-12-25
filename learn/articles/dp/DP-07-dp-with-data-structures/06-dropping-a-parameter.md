@@ -169,7 +169,7 @@ a_i ≤ 10^9 and b_i ≤ 10 for 100 jobs. Which time do you index?
 <details class="answer">
 <summary>Index the smaller range</summary>
 
-B, whose total is at most 1,000. Store the smallest A time.
+B, because its total is at most `100 · 10 = 1000`. Indexing by A would need up to 10^11 cells. Store the smallest A time.
 
 </details>
 
@@ -209,7 +209,7 @@ Three printers. How does the table change?
 <details class="answer">
 <summary>Two times become the index</summary>
 
-Index by (A time, B time) and store the smallest C time.
+Index by (A time, B time) and store the smallest C time. Only one of the three times can be the stored value.
 
 </details>
 

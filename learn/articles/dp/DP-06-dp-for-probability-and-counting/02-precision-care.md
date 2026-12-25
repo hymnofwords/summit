@@ -263,9 +263,9 @@ The question is the expected number of heads. Predict the simplest way. By linea
 
 ### Variants and extensions
 
-- **Knapsack-like** success counts with weights.
+- **Success with weights.** `p[w]` is the chance to have total weight `w`. Each item moves part of this chance to `w + wᵢ`, as in a knapsack ([[DP-02.05]]).
 - **Probability of winning** a series with unequal games.
-- **Rolling arrays** for long processes.
+- **Long processes.** Keep only the last row of the table. Rounding errors grow slowly, because probabilities are only added and multiplied by numbers up to 1.
 - **Modular probabilities** when the answer must be exact.
 
 ### What to practise next

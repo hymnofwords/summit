@@ -1,18 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Satisfy the largest first">
-<title>Satisfy the largest first</title>
-<desc>Connect the biggest demand to the next biggest.</desc>
-<rect x="70" y="100" width="90" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="115" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="230" y="30" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="275" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="230" y="100" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="275" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="230" y="170" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="275" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<line x1="115" y1="100" x2="275" y2="70" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="269,64 275,70 269,76" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="160" y1="120" x2="230" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="224,114 230,120 224,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="115" y1="140" x2="275" y2="170" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="269,164 275,170 269,176" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Serve the greediest guest first">
+<title>Serve the greediest guest first</title>
+<desc>List 3 3 1 1: after serving the first the rest is 2 0 0, and 2 finds nobody. List 3 2 2 2 1: the rest is 1 1 1 1, then 1 1 0, then 0 0.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Serve the greediest guest first</text>
+<rect x="50" y="60" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="70" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="96" y="60" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="116" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="142" y="60" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="162" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="188" y="60" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="208" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="240" y="84" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">serve 3</text>
+<rect x="50" y="112" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="70" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="96" y="112" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="116" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="142" y="112" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="162" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="194" y="136" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">serve 2</text>
+<text x="50" y="182" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">2 finds nobody: impossible</text>
+<rect x="350" y="60" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="370" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="396" y="60" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="416" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="442" y="60" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="488" y="60" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="508" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="534" y="60" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="554" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="586" y="84" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">serve 3</text>
+<rect x="350" y="112" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="370" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="396" y="112" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="416" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="442" y="112" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="488" y="112" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="508" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="540" y="136" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">serve 1</text>
+<rect x="350" y="164" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="370" y="187.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="396" y="164" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="416" y="187.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="442" y="164" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="462" y="187.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="494" y="188" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">serve 1</text>
+<text x="350" y="234" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">0 0 is left: possible</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">serving k lowers the next k numbers by one; then sort again</text>
 </svg>

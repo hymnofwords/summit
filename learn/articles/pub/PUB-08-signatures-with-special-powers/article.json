@@ -1,0 +1,67 @@
+{
+  "id": "PUB-08",
+  "title": "Signatures with special powers",
+  "aliases": [
+    "blind signatures",
+    "ring signatures",
+    "LSAG",
+    "Monero",
+    "group signatures",
+    "threshold signatures",
+    "FROST",
+    "GG20",
+    "MuSig2",
+    "multisignature",
+    "undeniable signature",
+    "designated verifier",
+    "VRF",
+    "BLS aggregate signature",
+    "subliminal channel"
+  ],
+  "summaryLine": "Blind, ring, group, threshold (FROST/GG20), MuSig2, BLS aggregate, VRF, undeniable and designated-verifier signatures.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "PUB-05",
+    "PUB-07"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-08.01",
+    "PUB-08.02",
+    "PUB-08.03",
+    "PUB-08.04",
+    "PUB-08.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "RFC 9474 — RSA Blind Signatures",
+      "url": "https://www.rfc-editor.org/rfc/rfc9474",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 9591 — Two-Round Threshold Schnorr Signatures (FROST)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9591",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 9381 — Verifiable Random Functions (VRFs)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9381",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "PUB-05",
+    "PUB-09",
+    "ADV-02",
+    "ADV-07",
+    "ADV-08"
+  ]
+}

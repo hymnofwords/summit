@@ -1,0 +1,56 @@
+{
+  "id": "ADV-02",
+  "title": "Sharing secrets",
+  "aliases": [
+    "Shamir secret sharing",
+    "Lagrange interpolation",
+    "Blakley",
+    "Feldman VSS",
+    "Pedersen VSS",
+    "verifiable secret sharing",
+    "proactive secret sharing",
+    "DKG",
+    "FROST"
+  ],
+  "summaryLine": "Split a secret into k-of-n shares with Shamir's polynomials, catch liars with Feldman/Pedersen VSS, refresh shares proactively, and sign without reassembling keys.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "ADV-01",
+    "ALG-05 (forward)",
+    "NT-05 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-02.01",
+    "ADV-02.02",
+    "ADV-02.03",
+    "ADV-02.04",
+    "ADV-02.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Shamir (1979) — How to Share a Secret",
+      "url": "https://dl.acm.org/doi/10.1145/359168.359176",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 9591 — FROST Threshold Schnorr Signatures",
+      "url": "https://www.rfc-editor.org/rfc/rfc9591",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADV-01",
+    "ADV-05",
+    "PUB-08",
+    "KEY-01"
+  ]
+}

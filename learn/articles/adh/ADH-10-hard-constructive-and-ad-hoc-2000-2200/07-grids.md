@@ -161,7 +161,7 @@ For `n = 3, m = 6, a = 2, b = 1`: the rows are `110000`, `001100` and `000011`.
 <details class="answer">
 <summary>Answer</summary>
 
-8 at (3, 3) and 9 at (0, 1). They are not neighbours.
+8 at (3, 3) and 9 at (0, 1). They are three rows and two columns apart, so the seam is no problem.
 
 </details>
 

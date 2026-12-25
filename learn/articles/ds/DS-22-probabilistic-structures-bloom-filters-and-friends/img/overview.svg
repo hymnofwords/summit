@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Bloom filter with m=12 bits and k=3 hash functions showing inserts and a false-positive lookup">
+<title>Bloom Filter Bit Array and False Positive Lookup</title>
+<desc>Inserting cat sets bits 1, 4, and 8; inserting dog sets bits 2, 4, and 10. Querying fox hashes to bits 1, 4, and 10, which are all 1, yielding a false positive.</desc>
+<text x="360" y="26" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Bloom Filter (m = 12 bits, k = 3 hash functions)</text>
+
+<rect x="66" y="42" width="240" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="186" y="64" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">add(&quot;cat&quot;) → h = {1, 4, 8}</text>
+
+<rect x="414" y="42" width="240" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="534" y="64" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">add(&quot;dog&quot;) → h = {2, 4, 10}</text>
+
+<line x1="146" y1="78" x2="135" y2="118" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<line x1="196" y1="78" x2="285" y2="118" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<line x1="256" y1="78" x2="485" y2="118" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+
+<line x1="454" y1="78" x2="185" y2="118" stroke="var(--dg-accent)" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="514" y1="78" x2="285" y2="118" stroke="var(--dg-accent)" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="574" y1="78" x2="585" y2="118" stroke="var(--dg-accent)" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+<text x="85" y="116" font-size="10" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="60" y="122" width="50" height="38" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="146" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+
+<text x="135" y="116" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<rect x="110" y="122" width="50" height="38" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="135" y="146" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1</text>
+
+<text x="185" y="116" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<rect x="160" y="122" width="50" height="38" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="185" y="146" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1</text>
+
+<text x="235" y="116" font-size="10" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<rect x="210" y="122" width="50" height="38" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="235" y="146" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+
+<text x="285" y="116" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">4</text>
+<rect x="260" y="122" width="50" height="38" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="285" y="146" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1</text>
+
+<text x="335" y="116" font-size="10" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<rect x="310" y="122" width="50" height="38" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="335" y="146" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+
+<text x="385" y="116" font-size="10" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<rect x="360" y="122" width="50" height="38" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="385" y="146" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+
+<text x="435" y="116" font-size="10" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<rect x="410" y="122" width="50" height="38" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="435" y="146" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+
+<text x="485" y="116" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">8</text>
+<rect x="460" y="122" width="50" height="38" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="485" y="146" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1</text>
+
+<text x="535" y="116" font-size="10" text-anchor="middle" fill="var(--dg-muted)">9</text>
+<rect x="510" y="122" width="50" height="38" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="535" y="146" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+
+<text x="585" y="116" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">10</text>
+<rect x="560" y="122" width="50" height="38" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="585" y="146" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1</text>
+
+<text x="635" y="116" font-size="10" text-anchor="middle" fill="var(--dg-muted)">11</text>
+<rect x="610" y="122" width="50" height="38" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="635" y="146" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+
+<line x1="256" y1="202" x2="137" y2="162" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="144,160 137,162 141,169" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<line x1="336" y1="202" x2="287" y2="162" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="294,162 287,162 288,169" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<line x1="464" y1="202" x2="583" y2="162" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="576,160 583,162 579,169" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="132" y="202" width="456" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="226" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">mightContain(&quot;fox&quot;) → checks {1, 4, 10} = all 1s → FALSE POSITIVE</text>
+
+<text x="360" y="262" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Any 0 bit guarantees definitely NOT present (zero false negatives) · No deletion</text>
+</svg>

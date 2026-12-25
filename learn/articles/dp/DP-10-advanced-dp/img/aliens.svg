@@ -1,16 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Charge per block">
-<title>Charge per block</title>
-<desc>Raising the charge makes the best solution use fewer blocks.</desc>
-<rect x="100" y="60" width="140" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="170" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">charge 0</text>
-<rect x="250" y="60" width="140" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="320" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">charge 10</text>
-<rect x="400" y="60" width="140" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="470" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">charge 20</text>
-<rect x="100" y="130" width="140" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="170" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3 blocks</text>
-<rect x="250" y="130" width="140" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="320" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 blocks</text>
-<rect x="400" y="130" width="140" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="470" y="155.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1 block</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="A line with slope -10 finds the corner k = 2">
+<title>A line with slope -10 finds the corner k = 2</title>
+<desc>The points 1, 36 and 2, 18 and 3, 14 form a convex chain. The line with slope minus 10 through 2, 18 meets the axis at 38 and lies below the other points.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A line with slope -10 finds the corner k = 2</text>
+<line x1="90" y1="280" x2="464" y2="280" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="90" y1="280" x2="90" y2="50.4" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<line x1="90" y1="67.2" x2="453" y2="252" stroke="var(--dg-accent)" stroke-width="2.6"/>
+<polyline points="200.0,78.4 310.0,179.2 420.0,201.6" fill="none" stroke="var(--dg-muted)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200" cy="78.4" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="214" y="68.4" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">f = 36</text>
+<text x="200" y="298" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1 block</text>
+<circle cx="310" cy="179.2" r="6" fill="var(--dg-accent)" stroke="none"/>
+<text x="324" y="169.2" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">f = 18</text>
+<text x="310" y="298" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 blocks</text>
+<circle cx="420" cy="201.6" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="434" y="191.6" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">f = 14</text>
+<text x="420" y="298" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3 blocks</text>
+<circle cx="90" cy="67.2" r="5" fill="var(--dg-ok)" stroke="none"/>
+<text x="78" y="72.2" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-ok)">38</text>
+<text x="484" y="84" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">fee 10 per block:</text>
+<text x="484" y="110" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">36 + 10 = 46</text>
+<text x="484" y="136" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">18 + 20 = 38, smallest</text>
+<text x="484" y="162" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">14 + 30 = 44</text>
+<text x="484" y="188" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">take the fees off again:</text>
+<text x="484" y="214" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">38 - 20 = 18</text>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a larger fee tilts the line and moves the touching point to fewer blocks</text>
 </svg>

@@ -1,0 +1,41 @@
+{
+  "id": "KEY-06",
+  "title": "Passwords, passkeys and pairing",
+  "aliases": [
+    "password hashing",
+    "salt",
+    "Argon2",
+    "TOTP",
+    "passkey",
+    "FIDO2",
+    "PAKE",
+    "OPAQUE",
+    "pairing"
+  ],
+  "summaryLine": "Design a login that survives a stolen database, a fake page and a lost phone.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "HSH-04 (forward)",
+    "PUB-05 (forward)",
+    "SEC-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "KEY-06.01",
+    "KEY-06.02",
+    "KEY-06.03",
+    "KEY-06.04",
+    "KEY-06.05",
+    "KEY-06.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

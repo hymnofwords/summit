@@ -1,14 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" role="img" aria-label="Five runs, one slow">
-<title>Five runs, one slow</title>
-<desc>Five timings with one outlier; the smallest and the median describe the program better than the mean.</desc>
-<rect x="100" y="75.7" width="50" height="94.3" rx="4" fill="var(--dg-edge)" stroke="none"/>
-<text x="125" y="195" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">41</text>
-<rect x="190" y="78" width="50" height="92" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
-<text x="215" y="195" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">40</text>
-<rect x="280" y="38.9" width="50" height="131.1" rx="4" fill="var(--dg-edge)" stroke="none"/>
-<text x="305" y="195" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">57</text>
-<rect x="370" y="78" width="50" height="92" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
-<text x="395" y="195" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">40</text>
-<rect x="460" y="71.1" width="50" height="98.9" rx="4" fill="var(--dg-edge)" stroke="none"/>
-<text x="485" y="195" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">43</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="One slow run spoils the mean">
+<title>One slow run spoils the mean</title>
+<desc>Five timings 40, 40, 41, 43 and 57 on an axis. The median is 41, the smallest 40 and the mean 44.2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">One slow run spoils the mean</text>
+<line x1="60" y1="150" x2="593" y2="150" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<circle cx="112" cy="136" r="7" fill="var(--dg-accent)" stroke="none"/>
+<circle cx="112" cy="118" r="7" fill="var(--dg-accent)" stroke="none"/>
+<circle cx="138" cy="136" r="7" fill="var(--dg-accent)" stroke="none"/>
+<circle cx="190" cy="136" r="7" fill="var(--dg-accent)" stroke="none"/>
+<circle cx="554" cy="136" r="7" fill="var(--dg-bad)" stroke="none"/>
+<line x1="112" y1="146" x2="112" y2="154" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="112" y="172" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">40</text>
+<line x1="242" y1="146" x2="242" y2="154" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="242" y="172" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">45</text>
+<line x1="372" y1="146" x2="372" y2="154" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="372" y="172" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">50</text>
+<line x1="502" y1="146" x2="502" y2="154" stroke="var(--dg-edge)" stroke-width="1.4"/>
+<text x="502" y="172" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">55</text>
+<line x1="138" y1="74" x2="138" y2="126" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="142" y="66" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">median 41</text>
+<line x1="221.2" y1="96" x2="221.2" y2="146" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="227.2" y="92" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">mean 44.2: no run was like this</text>
+<text x="554" y="112" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">something else ran</text>
+<text x="320" y="212" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">the smallest and the median hardly move, whatever the slow run does</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">milliseconds; run at least five times</text>
 </svg>

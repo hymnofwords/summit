@@ -244,10 +244,10 @@ Make the stickers come in two colours, 4 red and 3 blue, shared independently. P
 
 ### Variants and extensions
 
-- **Upper limits** are removed with inclusion–exclusion.
+- **Upper limits.** If a box may hold at most `c` items, count without the limit and subtract the cases where a box breaks it: give that box `c + 1` items first ([[CMB-02.04]]).
 - **Ordered partitions of** `n` into any number of positive parts number `2^(n-1)`.
 - **Multisets** of size `n` from `k` kinds are exactly these words.
-- **Counting monotone arrays** reduces to multisets.
+- **Non-decreasing arrays.** An array `a₁ ≤ a₂ ≤ … ≤ aₖ` with values `1…n` is fixed by how often each value occurs. So there are `C(n + k − 1, k)`.
 
 ### What to practise next
 

@@ -1,0 +1,40 @@
+{
+  "id": "SYM-05",
+  "title": "Authenticated encryption",
+  "aliases": [
+    "AEAD",
+    "AES-GCM",
+    "ChaCha20-Poly1305",
+    "associated data",
+    "nonce",
+    "SIV",
+    "XTS",
+    "key wrapping"
+  ],
+  "summaryLine": "One call that gives secrecy and integrity, and the ways it still fails.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SYM-04 (forward)",
+    "HSH-03 (forward)",
+    "CRY-06 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-05.01",
+    "SYM-05.02",
+    "SYM-05.03",
+    "SYM-05.04",
+    "SYM-05.05",
+    "SYM-05.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

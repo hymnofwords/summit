@@ -27,7 +27,7 @@ cues: ["offline point location", "vertical ray shooting", "segment below a point
 > | a falling slip | a query point |
 > | the shelf it lands on | the last segment below the point |
 
-![A vertical line crossing three segments](img/below.svg)
+![A vertical line crosses two segments; the question point lies between them](img/below.svg)
 
 ### The idea in plain words
 
@@ -250,9 +250,9 @@ Each point has a weight and the disk should collect the most weight. Predict the
 
 ### Variants and extensions
 
-- **Persistent point location.**
-- **Faces of a planar map.**
-- **Union area of circles.**
+- **Answers at once.** Keep all versions of the sweep's ordered set in a persistent tree. A query picks the version for its `x` ([[DS-13.01]]).
+- **Faces.** Sort the edges around each vertex by angle and always turn the same way. Each walk goes round one face ([[RARE-05.01]]).
+- **Area of many circles.** Add up the visible arcs of each circle ([[GEO-04.07]]).
 - **Rectangle placement** by sweeping and a max tree.
 
 ### What to practise next

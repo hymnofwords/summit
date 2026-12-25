@@ -1,0 +1,25 @@
+{
+  "id": "DB-01",
+  "title": "The relational model and SQL",
+  "aliases": ["database", "SQL", "relational database", "SELECT", "join", "primary key", "foreign key", "GROUP BY", "NULL"],
+  "summaryLine": "Tables and keys; SELECT, filtering and grouping; inner and left joins; changing data safely, constraints, NULL and transactions.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-01.01", "DB-01.02", "DB-01.03", "DB-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "SQLite documentation: SQL as understood by SQLite", "url": "https://www.sqlite.org/lang.html", "kind": "reference" },
+    { "title": "PostgreSQL tutorial", "url": "https://www.postgresql.org/docs/current/tutorial.html", "kind": "reference" },
+    { "title": "SQLBolt: interactive SQL lessons", "url": "https://sqlbolt.com/", "kind": "reference" },
+    { "title": "Wikipedia: Relational model", "url": "https://en.wikipedia.org/wiki/Relational_model", "kind": "reference" }
+  ],
+  "related": ["ARC-01", "OS-01"]
+}

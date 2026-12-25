@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Comparison of Mutex/Spinlock, Counting Semaphore, and Monitor with Condition Variable queue">
+<title>Synchronisation Primitives: Mutex, Semaphore, and Monitor</title>
+<desc>Three synchronisation mechanisms side by side: a Mutex or Spinlock allowing one owner at a time, a Counting Semaphore tracking N available resource permits, and a Monitor bundling a lock, shared state, and condition-variable wait queue.</desc>
+<text x="360" y="25" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Synchronisation Primitives Compared</text>
+
+<!-- Panel 1: Mutex / Spinlock -->
+<rect x="24" y="48" width="210" height="214" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="129" y="70" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Mutex / Spinlock</text>
+<text x="129" y="86" font-size="11" text-anchor="middle" fill="var(--dg-muted)">binary · strict ownership</text>
+
+<rect x="52" y="102" width="154" height="44" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="129" y="121" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">locked ∈ {0, 1}</text>
+<text x="129" y="137" font-size="11" text-anchor="middle" fill="var(--dg-muted)">owner = T1 unlocks</text>
+
+<rect x="44" y="162" width="80" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="84" y="178" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Mutex</text>
+<text x="84" y="191" font-size="11" text-anchor="middle" fill="var(--dg-muted)">sleeps</text>
+
+<rect x="134" y="162" width="80" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="174" y="178" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Spinlock</text>
+<text x="174" y="191" font-size="11" text-anchor="middle" fill="var(--dg-muted)">busy-waits</text>
+
+<text x="129" y="222" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">lock() → CS → unlock()</text>
+<text x="129" y="246" font-size="11" text-anchor="middle" fill="var(--dg-muted)">1 thread in critical section</text>
+
+<!-- Panel 2: Counting Semaphore -->
+<rect x="255" y="48" width="210" height="214" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="70" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Counting Semaphore</text>
+<text x="360" y="86" font-size="11" text-anchor="middle" fill="var(--dg-muted)">N permits · no owner</text>
+
+<rect x="283" y="102" width="154" height="44" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<text x="360" y="121" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">count = 3</text>
+<text x="360" y="137" font-size="11" text-anchor="middle" fill="var(--dg-muted)">any thread can post()</text>
+
+<rect x="275" y="162" width="80" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="315" y="178" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">wait()</text>
+<text x="315" y="191" font-size="11" text-anchor="middle" fill="var(--dg-muted)">count--</text>
+
+<rect x="365" y="162" width="80" height="36" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="405" y="178" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">post()</text>
+<text x="405" y="191" font-size="11" text-anchor="middle" fill="var(--dg-muted)">count++</text>
+
+<rect x="283" y="208" width="154" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="360" y="224" font-size="11" text-anchor="middle" fill="var(--dg-muted)">sleep queue if count == 0</text>
+<text x="360" y="248" font-size="11" text-anchor="middle" fill="var(--dg-muted)">pools · producer/consumer</text>
+
+<!-- Panel 3: Monitor + Condition Variable -->
+<rect x="486" y="48" width="210" height="214" rx="10" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="591" y="70" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Monitor + CondVar</text>
+<text x="591" y="86" font-size="11" text-anchor="middle" fill="var(--dg-muted)">lock + state + wait queue</text>
+
+<rect x="506" y="102" width="170" height="128" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="591" y="119" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">implicit entry lock</text>
+
+<rect x="520" y="128" width="142" height="30" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="591" y="147" font-size="11" text-anchor="middle" fill="var(--dg-text)">shared data &amp; invariants</text>
+
+<rect x="520" y="168" width="142" height="50" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="591" y="187" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-accent)">cond.wait(lock)</text>
+<text x="591" y="203" font-size="11" text-anchor="middle" fill="var(--dg-muted)">atomic release &amp; sleep</text>
+
+<text x="591" y="248" font-size="11" text-anchor="middle" fill="var(--dg-muted)">signal() wakes waiter to re-check</text>
+</svg>

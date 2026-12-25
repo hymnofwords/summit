@@ -159,7 +159,7 @@ The program was compared with a brute-force program that adds up the xors of all
 ### Mistakes and misconceptions
 
 > [!watch] Forgetting the empty prefix
-> If the map starts empty, every subarray that begins at the first element is missed. Insert `P[0] = 0` before the loop.
+> The array is `5`, and you count subarrays with the XOR 5. The answer is 1, but the program says 0. At the end of the array it looks for an earlier prefix with the value `5 ^ 5 = 0`, and the map is empty. Put `count[0] = 1` into the map before the loop.
 
 > [!watch] Inserting before looking up
 > At each step, look up first and insert after. If you insert the current prefix first and then look up `prefix xor K`, then for `K = 0` the current prefix matches itself, and a block of length zero is counted.

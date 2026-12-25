@@ -249,8 +249,8 @@ Ask for mandatory **edges** instead. Predict the structure. That is the set of b
 ### Variants and extensions
 
 - **Round-square tree** is another name for the same structure.
-- **Dynamic programming** over cacti.
-- **Heavy-light decomposition** for path minima with updates.
+- **DP over a cactus.** Go through the block-cut tree from the leaves up. At a cycle, solve a small DP around the circle.
+- **Smallest value between two vertices.** Store the minimum of a block at its square node, without its parent. Then an update touches one square, and a path query uses heavy chains ([[TR-07.04]]).
 - **SPQR trees** describe the inside of blocks; rarely needed.
 
 ### What to practise next

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 264" role="img" aria-label="SQL query processing pipeline from SQL text to executor">
+<title>Query Processing Pipeline</title>
+<desc>SQL flows through Parser, Rewriter, Cost Optimiser, Physical Plan, and Executor, informed by the system catalog and statistics.</desc>
+<text x="360" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Query Processing Pipeline: From SQL Text to Result Rows</text>
+<rect x="24" y="66" width="96" height="82" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="25" y="67" width="94" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="72.0" y="83.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">SQL</text>
+<text x="72.0" y="110.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Raw query</text>
+<text x="72.0" y="127.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">string</text>
+<line x1="123" y1="107" x2="136" y2="107" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="130,103.1 136,107 130,110.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="139" y="66" width="96" height="82" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="140" y="67" width="94" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="187.0" y="83.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Parser</text>
+<text x="187.0" y="110.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Lexer &amp;</text>
+<text x="187.0" y="127.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">syntax AST</text>
+<line x1="238" y1="107" x2="251" y2="107" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="245,103.1 251,107 245,110.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="254" y="66" width="96" height="82" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="255" y="67" width="94" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="302.0" y="83.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Rewriter</text>
+<text x="302.0" y="110.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Bind names</text>
+<text x="302.0" y="127.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">&amp; views</text>
+<line x1="353" y1="107" x2="366" y2="107" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="360,103.1 366,107 360,110.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="369" y="66" width="96" height="82" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<rect x="370" y="67" width="94" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="417.0" y="83.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Cost Opt.</text>
+<text x="417.0" y="110.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Stats &amp; join</text>
+<text x="417.0" y="127.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">ordering</text>
+<line x1="468" y1="107" x2="481" y2="107" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="475,103.1 481,107 475,110.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="484" y="66" width="96" height="82" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<rect x="485" y="67" width="94" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="532.0" y="83.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Plan</text>
+<text x="532.0" y="110.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Physical</text>
+<text x="532.0" y="127.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">op tree</text>
+<line x1="583" y1="107" x2="596" y2="107" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="590,103.1 596,107 590,110.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="599" y="66" width="96" height="82" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="600" y="67" width="94" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="647.0" y="83.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Executor</text>
+<text x="647.0" y="110.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Volcano /</text>
+<text x="647.0" y="127.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">batch run</text>
+<rect x="248" y="184" width="234" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="365" y="203" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">System Catalog &amp; Statistics</text>
+<text x="365" y="218" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" fill="var(--dg-muted)">schemas · indexes · row counts · histograms</text>
+<line x1="316" y1="184" x2="302" y2="150" stroke="var(--dg-muted)" stroke-width="1.5" stroke-dasharray="4 3" stroke-linecap="round"/>
+<polyline points="306.1,152.9 302,150 301.1,154.9" fill="none" stroke="var(--dg-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="412" y1="184" x2="417" y2="150" stroke="var(--dg-accent)" stroke-width="1.7" stroke-linecap="round"/>
+<polyline points="419.0,154.6 417,150 413.7,153.8" fill="none" stroke="var(--dg-accent)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="248" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Logical rewrites preserve meaning; the cost optimiser chooses indexes, join algorithms, and order.</text>
+</svg>

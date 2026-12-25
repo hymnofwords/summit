@@ -148,7 +148,7 @@ The saving is the hour you do not spend on a wrong approach.
 ### Common mistakes
 
 > [!watch] Guessing the technique from one word
-> "Maximum" does not mean greedy and "count" does not mean DP. Use the three questions, not one word.
+> "Find the **fewest** coins" sounds greedy, and you start with the largest coin. For the coins 1, 3, 4 and the amount 6, greedy pays `4 + 1 + 1`, three coins, but `3 + 3` needs only two. One word says what is asked, not how to find it. Ask all three questions: output, shape of the data, limits.
 
 > [!watch] Ignoring the limits
 > A family that fits the statement but not the limits is the wrong family, or the right family with a better method. Check the limits last, but always check them.
@@ -157,10 +157,10 @@ The saving is the hour you do not spend on a wrong approach.
 > "Choose items with the largest total value" looks greedy, and you begin to code. With weights 3, 2, 2, values 5, 3, 3 and room for 4, taking the most valuable item first gives 5, but the two small ones give 6. Write down two candidates, here greedy and DP, and let a small example choose.
 
 > [!watch] Never updating the A1/A2/B/C table
-> A table you do not touch for a month does not show progress. Classify a problem when you log it.
+> The table is from March, and it says that you are weak in graphs. Since then you have solved 20 graph problems, and you still train graphs, while DP is waiting. An old table sends you to the wrong work. Classify each problem on the day when you log it: one letter, ten seconds.
 
 > [!watch] Classifying after reading the editorial
-> Then everything looks like a B. Classify before you open any help, from the statement alone.
+> You solve nothing for 40 minutes, read the editorial, and write "B, I nearly had it". After reading, every idea looks near. The honest entry would have been C, and the training plan is now wrong. Decide on the letter **before** you open any help, from the statement and your own notes.
 
 > [!watch] Confusing the problem's type with its difficulty
 > A problem can be an easy member of a hard family or a hard member of an easy one. The family tells you what to read, not how long it will take.
@@ -175,7 +175,7 @@ The saving is the hour you do not spend on a wrong approach.
 <details class="answer">
 <summary>Show answer</summary>
 
-What is asked (the form of the output), the shape of the data, and the limits.
+What is asked, the shape of the data, and the limits. Each one alone fits many techniques, but together only a few remain.
 
 </details>
 

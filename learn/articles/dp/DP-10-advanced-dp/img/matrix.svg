@@ -1,18 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Square and jump">
-<title>Square and jump</title>
-<desc>Each squaring doubles the walk length the matrix describes.</desc>
-<rect x="70" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="130" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1 step</text>
-<rect x="200" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="260" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 steps</text>
-<rect x="330" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="390" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4 steps</text>
-<rect x="460" y="80" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="520" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8 steps</text>
-<line x1="190" y1="100" x2="200" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="194,94 200,100 194,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="320" y1="100" x2="330" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="324,94 330,100 324,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="450" y1="100" x2="460" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="454,94 460,100 454,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Closed walks in a triangle">
+<title>Closed walks in a triangle</title>
+<desc>A triangle with corner A as home. After k steps the number of walks that are at home is 1, 0, 2, 2, 6 and away 0, 2, 2, 6, 10.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Closed walks in a triangle</text>
+<line x1="110.6" y1="100.5" x2="69.4" y2="173.5" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="79" y1="190" x2="161" y2="190" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="170.6" y1="173.5" x2="129.4" y2="100.5" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="150" y="72" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">home</text>
+<text x="290" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">steps</text>
+<text x="357" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="411" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="465" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="519" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="573" y="83" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<line x1="250" y1="96" x2="600" y2="96" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="290" y="119" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">at home</text>
+<text x="357" y="119" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="411" y="119" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="465" y="119" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="519" y="119" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="548" y="98" width="50" height="32" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="573" y="119" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<line x1="250" y1="132" x2="600" y2="132" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="290" y="155" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">away</text>
+<text x="357" y="155" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="411" y="155" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="465" y="155" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="494" y="134" width="50" height="32" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="519" y="155" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="573" y="155" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<line x1="250" y1="168" x2="600" y2="168" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="290" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">all</text>
+<text x="357" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="411" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="465" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="519" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="573" y="191" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">16</text>
+<text x="425" y="232" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">each walk that is away has one step home</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the matrix power counts the same for every pair of corners at once</text>
+<rect x="101" y="65" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="120" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="41" y="171" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="161" y="171" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
 </svg>

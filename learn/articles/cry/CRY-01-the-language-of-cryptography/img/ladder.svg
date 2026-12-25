@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Attacker powers as a ladder">
+<title>Attacker powers as a ladder</title>
+<desc>Five rungs from ciphertext only, the weakest, up to adaptive chosen ciphertext, the strongest.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">each rung up gives the attacker more</text>
+<rect x="60" y="290" width="440" height="42" rx="10" fill="var(--dg-node)"/>
+<rect x="60" y="290" width="440" height="42" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="280" y="316.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">ciphertext only</text>
+<rect x="100" y="234" width="440" height="42" rx="10" fill="var(--dg-node)"/>
+<rect x="100" y="234" width="440" height="42" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="320" y="260.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">known plaintext</text>
+<rect x="140" y="178" width="440" height="42" rx="10" fill="var(--dg-node)"/>
+<rect x="140" y="178" width="440" height="42" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="204.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">chosen plaintext</text>
+<rect x="180" y="122" width="440" height="42" rx="10" fill="var(--dg-node)"/>
+<rect x="180" y="122" width="440" height="42" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="400" y="148.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">chosen ciphertext</text>
+<rect x="220" y="66" width="440" height="42" rx="10" fill="var(--dg-node)"/>
+<rect x="220" y="66" width="440" height="42" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="440" y="92.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">adaptive: choose again after each answer</text>
+<line x1="30" y1="330" x2="30" y2="66" stroke="var(--champagne)" stroke-width="2.5" stroke-linecap="round"/>
+<polyline points="34.2,72.8 30,66 25.8,72.8" fill="none" stroke="var(--champagne)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="350" font-size="12" font-weight="600" text-anchor="middle" fill="var(--champagne)">stronger</text>
+</svg>

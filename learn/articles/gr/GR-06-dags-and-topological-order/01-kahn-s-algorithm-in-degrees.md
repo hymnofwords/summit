@@ -75,6 +75,10 @@ The same loop in rounds:
 
 {{code: GR-06/snippets.cpp region=waves}}
 
+Here are the rounds for a graph with seven tasks. Every arrow leads into a later round, and a task waits only for its slowest requirement. Task 7 needs 5 and 6, so it comes one round after 6.
+
+![Seven tasks in five rounds; each task stands one round after its latest requirement.](img/waves.svg)
+
 How wide do rounds get in practice? The table below draws random acyclic graphs of 2000 tasks and reports the number of rounds and the size of the widest round as the number of requirements grows:
 
 {{code: GR-06/waves.run.md}}
@@ -172,10 +176,10 @@ The program was compared with a brute force that finds the round of every task b
 > If the input repeats an arrow, `waiting[b]` must grow once per copy. A program that deduplicates only on the counting side, but not on the lowering side, ends with a counter that never reaches 0.
 
 > [!watch] Seeding the queue with task 1 only
-> Every task with counter 0 starts the process. A graph often has several. Loop over all tasks.
+> Socks (1) and trousers (2) both have the counter 0. If only task 1 is queued, it lowers the counter of the shoes to 1, and the queue is empty. One of four tasks is taken, and the program reports a cycle that does not exist. Loop over all tasks, and queue **every** one with the counter 0.
 
 > [!watch] Expecting one fixed answer
-> Two correct programs can print different orders. Compare by checking every arrow, or follow the tie rule the statement gives.
+> For the four tasks of the example, `1, 2, 3, 4` and `2, 4, 1, 3` are both valid. You compare your output with the sample, see a difference, and look for an error that is not there. Check instead whether each arrow points forwards. If the statement demands a tie rule, such as "smallest first", use a priority queue.
 
 > [!watch] Reversing the arrow
 > An arrow `a -> b` puts the counter on `b`. If you build the counters on `a` instead, you get the reverse order, which is correct for the reversed arrows only.
@@ -184,7 +188,7 @@ The program was compared with a brute force that finds the round of every task b
 > Push only when the counter becomes exactly 0. A test like `<= 0` or a second push at the start can duplicate a task.
 
 > [!watch] Reusing destroyed counters
-> The loop empties the counters. If you run it again (for instance to test several changes), copy the array first.
+> The first run orders the four tasks correctly. The second run, on the same counters, starts with 0 everywhere. All four tasks are queued at once, and no arrow is respected any more. A cycle would not be found either. Kahn's loop uses the counters up. Copy the array before each run, or count the arrows again.
 
 > [!watch] Using a plain queue when the smallest list is asked for
 > Three tasks and the arrow `1 -> 2`. The queue begins with 1 and 3, then 2 is added behind them: `1 3 2`. The smallest order is `1 2 3`. When the statement asks for the smallest list, always take the smallest free task, with a priority queue.

@@ -1,0 +1,42 @@
+{
+  "id": "KEY-04",
+  "title": "TLS and secure channels",
+  "aliases": [
+    "TLS 1.3",
+    "SSL",
+    "handshake",
+    "HTTPS",
+    "forward secrecy",
+    "Noise",
+    "SSH",
+    "WireGuard",
+    "QUIC"
+  ],
+  "summaryLine": "Follow every message of a secure web connection and build a small one.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "KEY-03 (forward)",
+    "PUB-04 (forward)",
+    "SYM-05 (forward)",
+    "NET-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "KEY-04.01",
+    "KEY-04.02",
+    "KEY-04.03",
+    "KEY-04.04",
+    "KEY-04.05",
+    "KEY-04.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

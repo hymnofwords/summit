@@ -271,10 +271,10 @@ The prefix is fixed **and** the last character must be `)`. Predict. Fix the suf
 
 ### Variants and extensions
 
-- **Bounded height** by DP or repeated reflection.
-- **k-th sequence** as above.
-- **Multiple bracket types** with colouring factors.
-- **Cycle lemma** as another proof of Catalan.
+- **Limited depth.** If the depth may never exceed `h`, use a table over position and depth. For large `n`, reflect at both borders again and again.
+- **The `k`-th sequence.** Go from left to right. Count how many sequences start with `(` at this place, and compare with `k` ([[CMB-03.01]]).
+- **Several kinds of brackets.** Each of the `n` pairs picks one of `c` kinds. The pairing does not change, so multiply by `cⁿ`.
+- **The cycle lemma.** Among the `2n + 1` rotations of a word with `n + 1` ups and `n` downs, exactly one stays positive. This proves Catalan's formula by dividing.
 
 ### What to practise next
 

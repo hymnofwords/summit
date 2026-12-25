@@ -1,18 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Source side is chosen">
-<title>Source side is chosen</title>
-<desc>Cut edges pay for skipped gains and taken costs.</desc>
-<rect x="40" y="100" width="90" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="85" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">source</text>
-<rect x="200" y="40" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="255" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">gain 10</text>
-<rect x="360" y="150" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="415" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cost 3</text>
-<rect x="520" y="100" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="565" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sink</text>
-<line x1="85" y1="100" x2="255" y2="80" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="249,74 255,80 249,86" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="255" y1="80" x2="415" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="409,144 415,150 409,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="415" y1="150" x2="565" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="559,134 565,140 559,146" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Give up the profit, or pay the cost">
+<title>Give up the profit, or pay the cost</title>
+<desc>Source s to project 0 with 10, project 0 to project 1 endless, project 1 to sink t with 3. The cut goes through the arc with 3.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Give up the profit, or pay the cost</text>
+<line x1="92" y1="110" x2="177" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="169.1,114.3 177.0,110.0 169.1,105.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134.5" y="103.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<line x1="280" y1="110" x2="357" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="349.1,114.3 357.0,110.0 349.1,105.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="318.5" y="103.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">needs</text>
+<line x1="460" y1="110" x2="545" y2="110" stroke="var(--dg-bad)" stroke-width="3" stroke-dasharray="5 4"/>
+<polyline points="537.1,114.3 545.0,110.0 537.1,105.7" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="484" y="100" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">3</text>
+<line x1="500" y1="70" x2="500" y2="150" stroke="var(--dg-bad)" stroke-width="2.4" stroke-dasharray="5 4"/>
+<text x="500" y="60" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">cheapest cut</text>
+<text x="320" y="190" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">all profits 10 - cut 3 = 7</text>
+<text x="320" y="218" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">if project 1 cost 12, the cut would move to the 10: do nothing</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the arc &quot;needs&quot; is endless, so no cut can go through it</text>
+<rect x="48" y="88" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="115.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="180" y="85" width="100" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="108" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">project 0</text>
+<text x="230" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">earns 10</text>
+<rect x="360" y="85" width="100" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="410" y="108" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">project 1</text>
+<text x="410" y="127" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">costs 3</text>
+<rect x="548" y="88" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="115.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t</text>
 </svg>

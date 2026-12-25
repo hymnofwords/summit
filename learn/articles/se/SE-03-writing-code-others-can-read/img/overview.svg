@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" role="img" aria-label="Contrast between tangled high-coupling web and clean cohesive modules">
+<title>Coupling and Cohesion</title>
+<desc>Side-by-side comparison showing a tangled high-coupling graph versus three cohesive modules communicating through minimal interfaces.</desc>
+<text x="360" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Coupling &amp; Cohesion Contrast</text>
+<rect x="24" y="48" width="318" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="183" y="70" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">High Coupling · Low Cohesion</text>
+<line x1="78" y1="112" x2="182" y2="98" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="78" y1="112" x2="288" y2="118" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="78" y1="112" x2="94" y2="198" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="78" y1="112" x2="190" y2="186" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="182" y1="98" x2="288" y2="118" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="182" y1="98" x2="94" y2="198" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="182" y1="98" x2="190" y2="186" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="182" y1="98" x2="274" y2="200" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="288" y1="118" x2="190" y2="186" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="288" y1="118" x2="274" y2="200" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="94" y1="198" x2="190" y2="186" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="94" y1="198" x2="274" y2="200" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<line x1="190" y1="186" x2="274" y2="200" stroke="var(--dg-muted)" stroke-width="1.2" stroke-opacity="0.7"/>
+<circle cx="78" cy="112" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="78" y="116" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">f1</text>
+<circle cx="182" cy="98" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="182" y="102" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">f2</text>
+<circle cx="288" cy="118" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="288" y="122" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">f3</text>
+<circle cx="94" cy="198" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="94" y="202" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">f4</text>
+<circle cx="190" cy="186" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="190" y="190" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">f5</text>
+<circle cx="274" cy="200" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="274" y="204" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">f6</text>
+<line x1="360" y1="52" x2="360" y2="236" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="378" y="48" width="318" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="537" y="70" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Low Coupling · High Cohesion</text>
+<rect x="396" y="92" width="86" height="126" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="439.0" y="112" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Auth</text>
+<rect x="412" y="136" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="422" y1="145" x2="456" y2="145" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="412" y="164" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="422" y1="173" x2="456" y2="173" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="412" y="192" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="422" y1="201" x2="456" y2="201" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="494" y="92" width="86" height="126" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="537.0" y="112" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Orders</text>
+<rect x="510" y="136" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="520" y1="145" x2="554" y2="145" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="510" y="164" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="520" y1="173" x2="554" y2="173" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="510" y="192" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="520" y1="201" x2="554" y2="201" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="592" y="92" width="86" height="126" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="635.0" y="112" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Billing</text>
+<rect x="608" y="136" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="618" y1="145" x2="652" y2="145" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="608" y="164" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="618" y1="173" x2="652" y2="173" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<rect x="608" y="192" width="54" height="18" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<line x1="618" y1="201" x2="652" y2="201" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<line x1="483" y1="155" x2="493" y2="155" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="489,152.4 493,155 489,157.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="581" y1="155" x2="591" y2="155" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="587,152.4 591,155 587,157.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="183" y="258" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Small edits ripple unpredictably across modules.</text>
+<text x="537" y="258" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Related logic lives together behind thin interfaces.</text>
+</svg>

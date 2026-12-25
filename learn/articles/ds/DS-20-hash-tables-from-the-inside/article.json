@@ -1,0 +1,25 @@
+{
+  "id": "DS-20",
+  "title": "Hash tables from the inside",
+  "aliases": ["hash table internals", "hash function", "universal hashing", "SipHash", "HashDoS", "separate chaining", "open addressing", "linear probing", "quadratic probing", "double hashing", "tombstones", "Robin Hood hashing", "SwissTable", "cuckoo hashing", "incremental resizing", "FKS perfect hashing"],
+  "summaryLine": "Hash functions and universal hashing, separate chaining vs open addressing with exact probe bounds, Robin Hood/SwissTable/cuckoo hashing, and resizing and FKS perfect hashing.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DS-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DS-20.01", "DS-20.02", "DS-20.03", "DS-20.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Hash table", "url": "https://en.wikipedia.org/wiki/Hash_table", "kind": "reference" },
+    { "title": "Wikipedia: Robin Hood hashing", "url": "https://en.wikipedia.org/wiki/Open_addressing", "kind": "reference" },
+    { "title": "Wikipedia: Cuckoo hashing", "url": "https://en.wikipedia.org/wiki/Cuckoo_hashing", "kind": "reference" },
+    { "title": "Abseil Swiss Tables Design Notes", "url": "https://abseil.io/about/design/swisstables", "kind": "reference" }
+  ],
+  "related": ["DS-01", "HSH-01", "DS-22"]
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Transformer decoder block pipeline from tokens to logits with residual connections">
+<title>Transformer Decoder Block</title>
+<desc>Horizontal pipeline showing Tokens plus Positional Encoding flowing into Causal Q,K,V Multi-Head Attention, Add and Norm, Feed-Forward Network, Add and Norm, and Output Logits, with two residual skip paths arching overhead.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Transformer Decoder Block (Pre-Norm / Residual Highway)</text>
+<!-- Residual skip 1 over Attention -->
+<path d="M 140 144 L 140 78 L 368 78 L 368 108" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-dasharray="5 3"/>
+<polyline points="362,101 368,109 374,101" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="254" y="70" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">residual skip (+x)</text>
+<!-- Residual skip 2 over FFN -->
+<path d="M 432 144 L 432 78 L 622 78 L 622 108" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-dasharray="5 3"/>
+<polyline points="616,101 622,109 628,101" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="528" y="70" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">residual skip (+x)</text>
+<!-- Boxes -->
+<rect x="28" y="112" width="96" height="64" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="76" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Tokens</text>
+<text x="76" y="158" font-size="10" text-anchor="middle" fill="var(--dg-muted)">+ Pos Embed</text>
+
+<rect x="160" y="112" width="128" height="64" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="224" y="138" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Q, K, V Attention</text>
+<text x="224" y="156" font-size="10" text-anchor="middle" fill="var(--dg-text)">causal mask + heads</text>
+
+<rect x="322" y="112" width="92" height="64" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="368" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Add &amp; Norm</text>
+<text x="368" y="158" font-size="10" text-anchor="middle" fill="var(--dg-muted)">LayerNorm</text>
+
+<rect x="448" y="112" width="96" height="64" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="496" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">FFN (MLP)</text>
+<text x="496" y="158" font-size="10" text-anchor="middle" fill="var(--dg-muted)">per token</text>
+
+<rect x="578" y="112" width="114" height="64" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="635" y="138" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Add &amp; Norm</text>
+<text x="635" y="156" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">→ Logits</text>
+<!-- Main flow arrows -->
+<line x1="124" y1="144" x2="156" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="150,138 156,144 150,150" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="288" y1="144" x2="318" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="312,138 318,144 312,150" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="414" y1="144" x2="444" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="438,138 444,144 438,150" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="544" y1="144" x2="574" y2="144" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="568,138 574,144 568,150" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Formula & footer -->
+<rect x="128" y="196" width="222" height="28" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="239" y="214" font-size="11" text-anchor="middle" fill="var(--dg-text)">Attn = softmax(Q Kᵀ / √dₖ + M) V</text>
+<line x1="224" y1="176" x2="224" y2="196" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="360" y="250" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Block repeats N× · Final linear head projects hidden states to vocabulary logits</text>
+</svg>

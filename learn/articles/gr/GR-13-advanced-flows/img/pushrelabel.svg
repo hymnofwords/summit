@@ -1,14 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Water runs downhill">
-<title>Water runs downhill</title>
-<desc>Excess moves only to a vertex exactly one level lower.</desc>
-<rect x="75" y="40" width="110" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="130" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s h=n</text>
-<rect x="265" y="110" width="110" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="320" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">u h=1</text>
-<rect x="455" y="170" width="110" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="510" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t h=0</text>
-<line x1="185" y1="75" x2="265" y2="120" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<polyline points="259,114 265,120 259,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="375" y1="145" x2="455" y2="180" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<polyline points="449,174 455,180 449,186" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 356" role="img" aria-label="Lift the vertex until the water can go down">
+<title>Lift the vertex until the water can go down</title>
+<desc>Heights on the vertical axis. The source is at 3, the sink at 0. Vertex 1 holds 5 at height 0, sends 3 to the sink from height 1, is lifted to 4 and sends 2 back to the source.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Lift the vertex until the water can go down</text>
+<line x1="60" y1="280" x2="600" y2="280" stroke="var(--dg-edge)" stroke-width="0.8" stroke-dasharray="5 4"/>
+<text x="44" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="60" y1="230" x2="600" y2="230" stroke="var(--dg-edge)" stroke-width="0.8" stroke-dasharray="5 4"/>
+<text x="44" y="235" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<line x1="60" y1="180" x2="600" y2="180" stroke="var(--dg-edge)" stroke-width="0.8" stroke-dasharray="5 4"/>
+<text x="44" y="185" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<line x1="60" y1="130" x2="600" y2="130" stroke="var(--dg-edge)" stroke-width="0.8" stroke-dasharray="5 4"/>
+<text x="44" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<line x1="60" y1="80" x2="600" y2="80" stroke="var(--dg-edge)" stroke-width="0.8" stroke-dasharray="5 4"/>
+<text x="44" y="85" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="146" y="322" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">gets 5</text>
+<text x="336" y="322" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">lifted to 1</text>
+<text x="526" y="322" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">lifted to 4</text>
+<line x1="86.8" y1="145.6" x2="137.1" y2="259.9" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="130.0,254.4 137.1,259.9 137.9,250.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122.062" y="202.882" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5</text>
+<line x1="351.1" y1="241.5" x2="386.1" y2="267.9" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="377.2,266.6 386.1,267.9 382.4,259.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="375.244" y="250.53" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<line x1="510.9" y1="91.5" x2="475.9" y2="117.9" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="479.6,109.7 475.9,117.9 484.8,116.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500.041" y="118.066" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">2</text>
+<text x="320" y="342" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">in the orange circle: water waiting at vertex 1; 3 of 5 units arrive</text>
+<rect x="63" y="113" width="34" height="34" rx="17.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="127" y="261" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="146" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="195" y="263" width="34" height="34" rx="17.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="212" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t</text>
+<rect x="253" y="113" width="34" height="34" rx="17.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="317" y="211" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="336" y="235.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="385" y="263" width="34" height="34" rx="17.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="402" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t</text>
+<rect x="443" y="113" width="34" height="34" rx="17.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="507" y="61" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="526" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="575" y="263" width="34" height="34" rx="17.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="592" y="285.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t</text>
 </svg>

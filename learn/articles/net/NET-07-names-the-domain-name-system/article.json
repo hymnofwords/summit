@@ -1,0 +1,25 @@
+{
+  "id": "NET-07",
+  "title": "Names: the Domain Name System",
+  "aliases": ["DNS", "RFC 1034", "RFC 1035", "DNSSEC", "CNAME", "MX", "SOA", "TTL", "negative caching", "glue record", "EDNS0", "DoH", "DoT", "Kaminsky attack", "dig"],
+  "summaryLine": "The hierarchical DNS tree, iterative vs recursive resolution, record types and caching, wire format and DoH/DoT transports, and DNSSEC security against poisoning.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["NET-01", "NET-05"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-07.01", "NET-07.02", "NET-07.03", "NET-07.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "RFC 1034: Domain Names - Concepts and Facilities", "url": "https://www.rfc-editor.org/rfc/rfc1034", "kind": "reference" },
+    { "title": "RFC 1035: Domain Names - Implementation and Specification", "url": "https://www.rfc-editor.org/rfc/rfc1035", "kind": "reference" },
+    { "title": "RFC 8484: DNS Queries over HTTPS (DoH)", "url": "https://www.rfc-editor.org/rfc/rfc8484", "kind": "reference" },
+    { "title": "RFC 4033: DNS Security Introduction and Requirements (DNSSEC)", "url": "https://www.rfc-editor.org/rfc/rfc4033", "kind": "reference" }
+  ],
+  "related": ["NET-01", "NET-04", "NET-05", "NET-08", "SEC-01"]
+}

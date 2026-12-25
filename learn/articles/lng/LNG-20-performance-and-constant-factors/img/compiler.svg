@@ -1,15 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" role="img" aria-label="From source to instructions">
-<title>From source to instructions</title>
-<desc>The compiler turns source into instructions and may replace a loop by a single instruction.</desc>
-<rect x="30" y="70" width="160" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="110" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">your C++</text>
-<line x1="190" y1="95" x2="240" y2="95" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="234,89 240,95 234,101" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="240" y="70" width="140" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="310" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">compiler</text>
-<line x1="380" y1="95" x2="430" y2="95" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="424,89 430,95 424,101" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="430" y="70" width="160" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="510" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">instructions</text>
-<text x="310" y="160" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">same answers, often very different work</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Three rounds, or one instruction">
+<title>Three rounds, or one instruction</title>
+<desc>44 is 101100. x AND x minus 1 removes the lowest one: 101000, 100000, 000000. The machine instruction popcount gives 3 at once.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Three rounds, or one instruction</text>
+<text x="56" y="80" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-muted)">44</text>
+<rect x="72" y="58" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="89" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="110" y="58" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="127" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="148" y="58" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="186" y="58" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="203" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="224" y="58" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="241" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="262" y="58" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="279" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="314" y="80" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">remove the lowest 1</text>
+<text x="56" y="128" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-muted)">40</text>
+<rect x="72" y="106" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="89" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="110" y="106" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="127" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="148" y="106" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="165" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="186" y="106" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="203" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="224" y="106" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="241" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="262" y="106" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="279" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="314" y="128" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">remove the lowest 1</text>
+<text x="56" y="176" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-muted)">32</text>
+<rect x="72" y="154" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="89" y="176.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="110" y="154" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="127" y="176.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="148" y="154" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="176.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="186" y="154" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="203" y="176.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="224" y="154" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="241" y="176.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="262" y="154" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="279" y="176.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="314" y="176" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">remove the lowest 1</text>
+<text x="56" y="224" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-muted)">0</text>
+<rect x="72" y="202" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="89" y="224.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="110" y="202" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="127" y="224.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="148" y="202" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="224.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="186" y="202" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="203" y="224.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="224" y="202" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="241" y="224.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<rect x="262" y="202" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="279" y="224.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="180" y="262" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3 rounds of a loop</text>
+<line x1="540" y1="116" x2="540" y2="167" stroke="var(--dg-ok)" stroke-width="3"/>
+<polyline points="535.7,159.1 540.0,167.0 544.3,159.1" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="552" y="148" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">popcnt</text>
+<text x="540" y="262" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1 instruction</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the compiler may see the pattern in the loop and choose the right side by itself</text>
+<rect x="485" y="76" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">101100</text>
+<rect x="510" y="170" width="60" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="540" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
 </svg>

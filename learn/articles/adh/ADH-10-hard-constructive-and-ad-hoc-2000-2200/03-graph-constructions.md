@@ -162,7 +162,7 @@ This is a good working method. Build, get stuck, look at the state, and turn it 
 > A single vertex has degree 0 and is a tree. The test "`d_i ≥ 1`" rejects it. The statement says whether this case can occur; the function here expects `n ≥ 2`.
 
 > [!watch] Accepting any connected answer
-> Four vertices in a cycle are connected, but a cycle is not a tree. Count the edges as well.
+> The task asks for a tree with four vertices, and your construction gives a square. Your checker says "connected, fine". But the square has 4 edges and a cycle, while a tree with 4 vertices has exactly 3 edges. Check two things: connected, **and** `n − 1` edges.
 
 > [!watch] Using the first `d` vertices in Havel–Hakimi without sorting
 > For 2, 2, 1, 1, suppose the first vertex takes the two vertices with degree 1. Then the other 2 has no partner left, and the program says "impossible". But a path has these degrees. The proof needs the partners with the largest remainders. Sort again after each step, or use a heap.

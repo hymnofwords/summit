@@ -255,10 +255,10 @@ The modulus is a 14-digit prime. Predict. The same method with 128-bit multiplic
 
 ### Variants and extensions
 
-- **Many targets** with one large table.
-- **Order of an element** through `phi`.
-- **k-th roots** modulo a prime.
-- **Pohlig–Hellman** for smooth orders.
+- **Many targets.** Make the table larger, about `√(q·p)` entries for `q` questions. Then each question needs fewer giant steps.
+- **Order of an element.** Start with `φ(m)` and divide out prime factors as long as the power stays 1 ([[NT-07.03]]).
+- **Roots.** With a primitive root, `xᵏ = a` becomes a linear equation in the exponents ([[NT-08.02]]).
+- **Orders with small primes.** Pohlig–Hellman solves the question for each prime power and joins the results with the Chinese remainder theorem.
 
 ### What to practise next
 

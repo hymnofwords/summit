@@ -1,0 +1,25 @@
+{
+  "id": "NET-02",
+  "title": "Links: Ethernet, Wi-Fi and switching",
+  "aliases": ["Ethernet", "Wi-Fi", "802.11", "802.3", "MAC address", "switch", "VLAN", "802.1Q", "CRC", "CSMA/CD", "CSMA/CA", "STP", "spanning tree", "frame", "link layer"],
+  "summaryLine": "How frames cross a single copper, fibre or radio hop: MAC addressing, Ethernet switching and STP, CRC error detection, CSMA/CD, and Wi-Fi 802.11.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["NET-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-02.01", "NET-02.02", "NET-02.03", "NET-02.04", "NET-02.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "IEEE 802.3 Ethernet Working Group", "url": "https://www.ieee802.org/3/", "kind": "reference" },
+    { "title": "IEEE 802.11 Wireless LAN Working Group", "url": "https://www.ieee802.org/11/", "kind": "reference" },
+    { "title": "RFC 826: An Ethernet Address Resolution Protocol", "url": "https://www.rfc-editor.org/rfc/rfc826", "kind": "reference" },
+    { "title": "RFC 3385: Internet Protocol Small Computer System Interface (iSCSI) CRC-32C", "url": "https://www.rfc-editor.org/rfc/rfc3385", "kind": "reference" }
+  ],
+  "related": ["NET-01", "NET-03", "NET-09", "ARC-01"]
+}

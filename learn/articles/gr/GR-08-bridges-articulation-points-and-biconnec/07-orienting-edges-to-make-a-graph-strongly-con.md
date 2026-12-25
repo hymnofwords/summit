@@ -151,7 +151,7 @@ Sometimes the free edges shall be directed so that **no** cycle appears. That is
 ### Mistakes and misconceptions
 
 > [!watch] Directing by entry number only
-> Pointing every edge from smaller to larger number gives an acyclic result, the opposite of strong.
+> In the triangle 1, 2, 3, every edge points from the smaller to the larger number: 1→2, 2→3 and 1→3. From 3, no way leads out. You have built a graph without any cycle, the opposite of strong. Only the tree edges point downwards. The back edge must point **up**, here 3→1.
 
 > [!watch] Pointing a back edge downwards
 > Orient the triangle as `1→2`, `2→3`, `1→3`. Everything leads away from 1 and nothing back. The rule: tree edges point down, back edges point **up**. Then each part of the tree has a way home.
@@ -247,10 +247,10 @@ The mayor wants every corner reachable from the town square only. Predict the co
 
 ### Variants and extensions
 
-- **Orient with bridges** kept two-way.
-- **Euler orientations** for balance.
-- **Mixed graphs** with fixed arrows.
-- **Minimise the diameter** is hard in general.
+- **With bridges.** Keep them two-way. Everything else becomes one-way, and everybody can still travel everywhere.
+- **Balance.** Walk along Euler circuits. Then in and out differ by at most 1 at every vertex ([[GR-09.01]]).
+- **Some directions are fixed.** If the graph can be finished at all, a rule similar to Robbins' theorem holds: no undirected bridge, and everybody reachable.
+- **Short ways.** Choosing the directions so that the longest distance is smallest is NP-hard in general.
 
 ### What to practise next
 

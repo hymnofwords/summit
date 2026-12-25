@@ -1,0 +1,25 @@
+{
+  "id": "PL-06",
+  "title": "Objects and polymorphism",
+  "aliases": ["object-oriented programming", "encapsulation", "inheritance", "composition over inheritance", "fragile base class", "traits", "mixins", "vtable", "dynamic dispatch", "multiple dispatch", "Liskov substitution principle", "subtyping", "covariance", "contravariance", "invariance", "prototypes", "hidden classes", "inline caching"],
+  "summaryLine": "Encapsulation vs inheritance and composition, vtable layouts and dynamic dispatch, Liskov subtyping and variance rules, and prototypes, hidden classes and reflection.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["PL-01", "PL-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["PL-06.01", "PL-06.02", "PL-06.03", "PL-06.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Virtual method table", "url": "https://en.wikipedia.org/wiki/Virtual_method_table", "kind": "reference" },
+    { "title": "Wikipedia: Covariance and contravariance (computer science)", "url": "https://en.wikipedia.org/wiki/Covariance_and_contravariance_(computer_science)", "kind": "reference" },
+    { "title": "Wikipedia: Liskov substitution principle", "url": "https://en.wikipedia.org/wiki/Liskov_substitution_principle", "kind": "reference" },
+    { "title": "Wikipedia: Prototype-based programming", "url": "https://en.wikipedia.org/wiki/Prototype-based_programming", "kind": "reference" }
+  ],
+  "related": ["PL-01", "PL-02", "CMP-06"]
+}

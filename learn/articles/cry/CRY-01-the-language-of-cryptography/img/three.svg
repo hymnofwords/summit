@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="The three public-key tools">
+<title>The three public-key tools</title>
+<desc>Key exchange makes one shared secret; public-key encryption lets anyone send to one reader; a signature lets anyone check the writer.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">two keys, three different jobs</text>
+<rect x="20" y="46" width="210" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="46" width="210" height="40" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="125" y="71.4" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">key exchange</text>
+<rect x="20" y="108" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="108" width="210" height="48" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="125" y="136.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A and B swap public values</text>
+<rect x="20" y="176" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="176" width="210" height="48" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="125" y="204.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">each adds own private key</text>
+<rect x="20" y="244" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="244" width="210" height="48" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="125" y="272.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">same shared secret</text>
+<line x1="125" y1="158" x2="125" y2="174" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="120.8,167.2 125,174 129.2,167.2" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="125" y1="226" x2="125" y2="242" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="120.8,235.2 125,242 129.2,235.2" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="255" y="46" width="210" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="255" y="46" width="210" height="40" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="71.4" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">encryption</text>
+<rect x="255" y="108" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="255" y="108" width="210" height="48" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="136.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">anyone uses public key</text>
+<rect x="255" y="176" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="255" y="176" width="210" height="48" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="204.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ciphertext travels</text>
+<rect x="255" y="244" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="255" y="244" width="210" height="48" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="272.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">only private key opens</text>
+<line x1="360" y1="158" x2="360" y2="174" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="355.8,167.2 360,174 364.2,167.2" fill="none" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="226" x2="360" y2="242" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="355.8,235.2 360,242 364.2,235.2" fill="none" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="46" width="210" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="490" y="46" width="210" height="40" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="595" y="71.4" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">signature</text>
+<rect x="490" y="108" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="490" y="108" width="210" height="48" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="595" y="136.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">writer uses private key</text>
+<rect x="490" y="176" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="490" y="176" width="210" height="48" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="595" y="204.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">message plus signature</text>
+<rect x="490" y="244" width="210" height="48" rx="10" fill="var(--dg-node)"/>
+<rect x="490" y="244" width="210" height="48" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="595" y="272.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">anyone checks with public</text>
+<line x1="595" y1="158" x2="595" y2="174" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="590.8,167.2 595,174 599.2,167.2" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="595" y1="226" x2="595" y2="242" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="590.8,235.2 595,242 599.2,235.2" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

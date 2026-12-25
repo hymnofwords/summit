@@ -37,7 +37,7 @@ The box goes from −10 to 10. The wishes: `y ≥ 0`, `x + y ≤ 2`, `x ≥ 0`.
 
 {{trace: GEO-03/halfplane.trace.md}}
 
-After the second cut, the corners are (−10, 0), (2, 0) and (−10, 12). That is a triangle with the area `12·12/2 = 72`. The last cut leaves (0, 0), (2, 0), (0, 2) with the area 2.
+After the second cut, the corners are (−10, 0), (2, 0), (−8, 10) and (−10, 10). The line leaves the box at the top, at (−8, 10). This shape has two parallel sides of length 12 and 2 and the height 10, so its area is `(12 + 2)/2 · 10 = 70`. The last cut leaves (0, 0), (2, 0), (0, 2) with the area 2.
 
 > [!pause] Predict first
 > What remains if the wish `x + y ≥ 3` is added?
@@ -74,7 +74,7 @@ It is positive on the left, 0 on the line and negative on the right ([[GEO-01.02
 
 **In one breath.** Cut after cut, the polygon is exactly what the conditions so far allow.
 
-**Check on the tiny example.** The areas are 400, 200, 72, 2. ✓
+**Check on the tiny example.** The areas are 400, 200, 70, 2. ✓
 
 ### What it costs
 

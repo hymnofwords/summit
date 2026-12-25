@@ -255,7 +255,7 @@ Ask for the expected number of heads instead. Predict the residue rule: `n x a x
 
 - **Expected-value DP modulo p:** self-loops need an inverse of `1 - q`.
 - **Gaussian elimination modulo p** solves cyclic chains exactly.
-- **Batch inverses** by prefix products.
+- **Many inverses at once.** Multiply everything, invert only the product, and walk back. That needs one inverse and about `3n` products ([[NT-03.05]]).
 - **Two moduli** reduce the chance of an accidental zero.
 
 ### What to practise next

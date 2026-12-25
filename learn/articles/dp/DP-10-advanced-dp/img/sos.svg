@@ -1,14 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="One bit at a time">
-<title>One bit at a time</title>
-<desc>After each bit, totals include subsets that differ in the bits seen so far.</desc>
-<rect x="110" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="170" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">counts</text>
-<rect x="240" y="80" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="300" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">after bit 0</text>
-<rect x="370" y="80" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="430" y="105.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">after bit 1</text>
-<line x1="230" y1="100" x2="240" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="234,94 240,100 234,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="360" y1="100" x2="370" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="364,94 370,100 364,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="One bit per round">
+<title>One bit per round</title>
+<desc>Four masks 00, 01, 10, 11 with values 0, 1, 1, 1. For bit 0 the value flows from 00 to 01 and from 10 to 11. For bit 1 from 00 to 10 and from 01 to 11. The result is 0, 1, 1, 3.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">One bit per round</text>
+<text x="168" y="96" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">values</text>
+<rect x="180" y="72" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="96.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="270" y="72" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="305" y="96.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="360" y="72" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="96.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="450" y="72" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="96.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="168" y="168" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">after bit 0</text>
+<rect x="180" y="144" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="270" y="144" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="305" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="360" y="144" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="450" y="144" width="70" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="485" y="168.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="168" y="240" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">after bit 1</text>
+<rect x="180" y="216" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="270" y="216" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="305" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="360" y="216" width="70" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="395" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="450" y="216" width="70" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="485" y="240.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="215" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">00</text>
+<text x="305" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">01</text>
+<text x="395" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="485" y="62" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">11</text>
+<line x1="215" y1="110" x2="215" y2="141" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="210.7,133.1 215.0,141.0 219.3,133.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="305" y1="110" x2="305" y2="141" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="300.7,133.1 305.0,141.0 309.3,133.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="395" y1="110" x2="395" y2="141" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="390.7,133.1 395.0,141.0 399.3,133.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="485" y1="110" x2="485" y2="141" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="480.7,133.1 485.0,141.0 489.3,133.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="238.8" y1="110" x2="277.5" y2="141" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="268.6,139.4 277.5,141.0 274.0,132.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="418.8" y1="110" x2="457.5" y2="141" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="448.6,139.4 457.5,141.0 454.0,132.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="215" y1="182" x2="215" y2="213" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="210.7,205.1 215.0,213.0 219.3,205.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="305" y1="182" x2="305" y2="213" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="300.7,205.1 305.0,213.0 309.3,205.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="395" y1="182" x2="395" y2="213" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="390.7,205.1 395.0,213.0 399.3,205.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="485" y1="182" x2="485" y2="213" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="480.7,205.1 485.0,213.0 489.3,205.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="250" y1="177" x2="357" y2="219.8" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="348.1,220.9 357.0,219.8 351.3,212.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="340" y1="177" x2="447" y2="219.8" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="438.1,220.9 447.0,219.8 441.3,212.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">11 ends with 1 + 1 + 1 = 3: every mask inside it was added exactly once</text>
 </svg>

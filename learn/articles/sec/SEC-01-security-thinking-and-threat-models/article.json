@@ -1,0 +1,25 @@
+{
+  "id": "SEC-01",
+  "title": "Security thinking and threat models",
+  "aliases": ["security", "cyber security", "CIA triad", "threat model", "STRIDE", "password hashing", "salt", "phishing", "least privilege"],
+  "summaryLine": "Confidentiality, integrity and availability; threat modelling; how passwords are stored and checked; common attacks and the habits that stop them.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SEC-01.01", "SEC-01.02", "SEC-01.03", "SEC-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OWASP Top Ten", "url": "https://owasp.org/www-project-top-ten/", "kind": "reference" },
+    { "title": "OWASP Cheat Sheet: Password Storage", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html", "kind": "reference" },
+    { "title": "OWASP Cheat Sheet: Threat Modeling", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html", "kind": "reference" },
+    { "title": "NIST SP 800-63B: Digital Identity Guidelines", "url": "https://pages.nist.gov/800-63-3/sp800-63b.html", "kind": "reference" }
+  ],
+  "related": ["NET-01", "DB-01"]
+}

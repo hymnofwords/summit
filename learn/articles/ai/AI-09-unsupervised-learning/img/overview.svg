@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="k-means clustering centroids shifting inside Voronoi regions">
+<title>k-means Centroid Shift and Voronoi Regions</title>
+<desc>A 2D plot partitioned into three Voronoi cells. Each cluster shows data points, an old centroid position, an arrow showing the shift toward the cluster mean, and the updated centroid.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">k-means (Lloyd's Algorithm): Centroid Shifts &amp; Voronoi Regions</text>
+<!-- Plot box -->
+<rect x="70" y="48" width="580" height="184" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<!-- Voronoi region boundaries meeting at (360, 146) -->
+<line x1="360" y1="146" x2="255" y2="48" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="360" y1="146" x2="650" y2="108" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="360" y1="146" x2="310" y2="232" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-dasharray="6 4"/>
+<!-- Cluster 1 (left) points -->
+<circle cx="136" cy="112" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="164" cy="96" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="182" cy="128" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="150" cy="148" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="196" cy="158" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="128" cy="170" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="170" cy="186" r="4.5" fill="var(--dg-muted)"/>
+<!-- Cluster 1 centroid shift -->
+<circle cx="242" cy="176" r="7" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="234" y1="172" x2="174" y2="146" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="182,144 174,146 178,154" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="166" cy="142" r="8" fill="var(--dg-accent)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<text x="166" y="78" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Cluster 1</text>
+<!-- Cluster 2 (top right) points -->
+<circle cx="430" cy="74" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="468" cy="68" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="496" cy="84" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="452" cy="98" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="524" cy="74" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="480" cy="112" r="4.5" fill="var(--dg-muted)"/>
+<!-- Cluster 2 centroid shift -->
+<circle cx="386" cy="108" r="7" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="394" y1="106" x2="466" y2="88" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="459,84 466,88 461,95" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="474" cy="86" r="8" fill="var(--dg-accent)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<text x="580" y="74" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Cluster 2</text>
+<!-- Cluster 3 (bottom right) points -->
+<circle cx="446" cy="176" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="482" cy="166" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="516" cy="184" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="466" cy="204" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="542" cy="202" r="4.5" fill="var(--dg-muted)"/>
+<circle cx="500" cy="216" r="4.5" fill="var(--dg-muted)"/>
+<!-- Cluster 3 centroid shift -->
+<circle cx="404" cy="196" r="7" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="412" y1="196" x2="484" y2="192" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="477,186 484,192 477,198" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="492" cy="192" r="8" fill="var(--dg-accent)" stroke="var(--dg-text)" stroke-width="1.5"/>
+<text x="602" y="196" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Cluster 3</text>
+<!-- Legend -->
+<text x="360" y="254" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Hollow circle: old μₖ  →  Solid circle: updated cluster mean  ·  Dashed lines: Voronoi boundaries</text>
+</svg>

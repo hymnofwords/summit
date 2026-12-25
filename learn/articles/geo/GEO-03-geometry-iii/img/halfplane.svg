@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Cut again and again">
-<title>Cut again and again</title>
-<desc>Each half-plane keeps one side of a line.</desc>
-<line x1="170" y1="40" x2="470" y2="40" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="470" y1="40" x2="470" y2="220" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="470" y1="220" x2="170" y2="220" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="170" y1="220" x2="170" y2="40" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="130" y1="170" x2="510" y2="170" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
-<line x1="200" y1="240" x2="420" y2="20" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
-<line x1="270" y1="170" x2="400" y2="40" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="400" y1="40" x2="470" y2="40" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="470" y1="40" x2="470" y2="170" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="470" y1="170" x2="270" y2="170" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Each wish cuts something off">
+<title>Each wish cuts something off</title>
+<desc>A box from minus 10 to 10. The wish y at least 0 removes the lower half, x plus y at most 2 the upper right part, x at least 0 the left part. The triangle 0 0, 2 0, 0 2 remains.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Each wish cuts something off</text>
+<polygon points="60.0,320.0 320.0,320.0 320.0,60.0 60.0,60.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="60.0,190.0 216.0,190.0 86.0,60.0 60.0,60.0" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="190.0,190.0 216.0,190.0 190.0,164.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="60" y1="190" x2="320" y2="190" stroke="var(--dg-edge)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="190" y1="320" x2="190" y2="60" stroke="var(--dg-edge)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="86" y1="60" x2="320" y2="294" stroke="var(--dg-edge)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="370" y="110" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">box: 20 * 20 = 400</text>
+<text x="370" y="138" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">y at least 0: 200</text>
+<text x="370" y="166" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">x + y at most 2: 70</text>
+<text x="370" y="194" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">(green, four corners)</text>
+<text x="370" y="222" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">x at least 0: 2</text>
+<text x="370" y="250" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">(orange triangle)</text>
+<text x="70.4" y="207" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-10</text>
+<text x="310.9" y="207" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<text x="320" y="346" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each cut is one walk round the shape: keep corners, add crossings</text>
 </svg>

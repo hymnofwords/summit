@@ -220,7 +220,7 @@ Append to the back with `out += ch;` (amortised `O(1)`), then call `reverse(out.
 <details class="answer">
 <summary>Remember ASCII code `65`</summary>
 
-`"hiA"`! `65` converts to `char` (`'A'`). Use `s += to_string(65);` for `"hi65"`.
+`"hiA"`, because `65` is turned into the letter with the code 65. For `"hi65"` write `s += to_string(65);`.
 
 </details>
 

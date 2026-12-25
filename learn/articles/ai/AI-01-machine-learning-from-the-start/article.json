@@ -1,0 +1,25 @@
+{
+  "id": "AI-01",
+  "title": "Machine learning from the start: nearest neighbours",
+  "aliases": ["machine learning", "k nearest neighbours", "KNN", "classification", "regression", "overfitting", "precision and recall", "recommendation", "cosine similarity"],
+  "summaryLine": "Features, labels and models; k nearest neighbours by hand and in code; testing honestly; predicting numbers, recommending and where nearness stops working.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-01.01", "AI-01.02", "AI-01.03", "AI-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Google Machine Learning Crash Course", "url": "https://developers.google.com/machine-learning/crash-course", "kind": "reference" },
+    { "title": "scikit-learn user guide: Nearest Neighbors", "url": "https://scikit-learn.org/stable/modules/neighbors.html", "kind": "reference" },
+    { "title": "An Introduction to Statistical Learning (free book)", "url": "https://www.statlearning.com/", "kind": "reference" },
+    { "title": "Wikipedia: k-nearest neighbors algorithm", "url": "https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm", "kind": "reference" }
+  ],
+  "related": ["ARC-01"]
+}

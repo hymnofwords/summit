@@ -207,7 +207,7 @@ The program was compared with a plain one that computes all-pairs distances with
 > A node with no source in its component keeps `-1`. A maximum taken over all nodes then looks fine, but the answer is wrong. Skip `-1` values, or print a special answer for them.
 
 > [!watch] Counting walls as dark cells
-> In a grid, walls have `-1` as well. The count of dark cells must include only open cells.
+> The room in the example has 4 walls and 14 open cells, and at the end all open cells are lit. But the walls keep the distance −1, just like cells that were never reached. A loop that counts every −1 reports 4 dark cells instead of 0. Count a cell only if it is open **and** has −1.
 
 > [!watch] Using the super source without shifting the distances
 > A search from the extra node gives every distance one too large. Compare with `d + 1`, or subtract 1 from each value, and do not count node 0 itself.

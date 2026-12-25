@@ -1,0 +1,64 @@
+{
+  "id": "ADV-07",
+  "title": "Anonymity, elections and digital cash",
+  "aliases": [
+    "Chaumian e-cash",
+    "double-spend detection",
+    "mixnet",
+    "onion routing",
+    "Tor",
+    "dining cryptographers",
+    "DC-net",
+    "Helios",
+    "homomorphic tallying",
+    "coercion resistance",
+    "Privacy Pass"
+  ],
+  "summaryLine": "Protect who spoke, who voted and who paid: DC-nets, mixnets, onion routing, end-to-end verifiable elections (Helios), Chaumian e-cash and Privacy Pass tokens.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "PUB-08 (forward)",
+    "ADV-01",
+    "ADV-03"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-07.01",
+    "ADV-07.02",
+    "ADV-07.03",
+    "ADV-07.04",
+    "ADV-07.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Helios Voting — Open-Audit Online Election System",
+      "url": "https://vote.heliosvoting.org/",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 9576 — The Privacy Pass Architecture",
+      "url": "https://www.rfc-editor.org/rfc/rfc9576",
+      "kind": "reference"
+    },
+    {
+      "title": "Chaum (1981) — Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms",
+      "url": "https://dl.acm.org/doi/10.1145/358549.358563",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "PUB-08",
+    "ADV-01",
+    "ADV-03",
+    "ADV-06",
+    "SEC-18"
+  ]
+}

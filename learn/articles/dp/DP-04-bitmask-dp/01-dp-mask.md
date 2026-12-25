@@ -224,7 +224,7 @@ The number that this DP computes is called the **permanent** of the table. It lo
 <details class="answer">
 <summary>Look at mask 011</summary>
 
-True, and that is the reason the method is fast.
+True. The mask records only who is assigned, not in which order. Many orders share one state, and that is why the method is fast.
 
 </details>
 
@@ -270,8 +270,8 @@ Ask for the **number** of optimal assignments as well. Predict the change. Keep 
 
 ### Variants and extensions
 
-- **Counting matchings** replaces `min` with a sum.
-- **Maximum instead of minimum** flips the sentinel.
+- **Counting.** Add the ways instead of taking the smallest. The start value becomes 1 for the empty mask and 0 elsewhere.
+- **Maximum.** Then "not reachable" must be a very small number, not a very large one.
 - **Extra state** such as the last item gives [[DP-04.02]].
 - **Recovering the choice** stores the job that produced each value and walks back from the full mask.
 

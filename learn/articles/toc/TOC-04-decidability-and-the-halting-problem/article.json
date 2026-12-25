@@ -1,0 +1,24 @@
+{
+  "id": "TOC-04",
+  "title": "Decidability and the halting problem",
+  "aliases": ["halting problem", "undecidability", "diagonalisation", "Cantor diagonalisation", "Rice's theorem", "mapping reducibility", "Post correspondence problem", "unrecognisable languages", "Turing degrees"],
+  "summaryLine": "Cantor diagonalisation, the undecidability of A_TM and the halting problem, mapping reducibility, undecidable problems including PCP, and Rice's theorem on semantic properties.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["TOC-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["TOC-04.01", "TOC-04.02", "TOC-04.03", "TOC-04.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Michael Sipser: Introduction to the Theory of Computation", "url": "https://math.mit.edu/~sipser/book.html", "kind": "reference" },
+    { "title": "Wikipedia: Halting problem", "url": "https://en.wikipedia.org/wiki/Halting_problem", "kind": "reference" },
+    { "title": "Wikipedia: Rice's theorem", "url": "https://en.wikipedia.org/wiki/Rice%27s_theorem", "kind": "reference" }
+  ],
+  "related": ["TOC-03", "TOC-05", "TOC-07", "MTH-02"]
+}

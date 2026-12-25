@@ -264,10 +264,10 @@ The array receives point updates between queries. Predict. Add a time pointer: e
 
 ### Variants and extensions
 
-- **Mo with updates.**
-- **Mo on trees** through the Euler tour.
-- **Hilbert order,** [[DS-11.08]].
-- **Rollback Mo** when removal is hard.
+- **Changes between the queries.** Time becomes a third pointer ([[DS-16.01]]).
+- **Paths in trees.** An Euler tour turns a path into a range in which vertices seen twice cancel ([[DS-16.02]]).
+- **A better route.** Sorting the queries along a Hilbert curve often saves a constant factor ([[DS-11.08]]).
+- **If removing is hard.** Let the window only grow and roll back the short left part ([[DS-16.06]]).
 
 ### What to practise next
 

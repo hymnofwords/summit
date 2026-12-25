@@ -1,0 +1,25 @@
+{
+  "id": "PL-02",
+  "title": "Types and type systems",
+  "aliases": ["type system", "static typing", "dynamic typing", "strong vs weak", "algebraic data types", "sum types", "product types", "generics", "parametric polymorphism", "Hindley-Milner", "Algorithm W", "type inference", "unification", "dependent types", "Curry-Howard", "linear types", "affine types"],
+  "summaryLine": "Type safety (progress and preservation), static vs dynamic and nominal vs structural typing, ADTs, polymorphism, Hindley-Milner inference, and gradual/dependent/affine types.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["PL-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["PL-02.01", "PL-02.02", "PL-02.03", "PL-02.04", "PL-02.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Type system", "url": "https://en.wikipedia.org/wiki/Type_system", "kind": "reference" },
+    { "title": "Wikipedia: Hindley-Milner type system", "url": "https://en.wikipedia.org/wiki/Hindley%E2%80%93Milner_type_system", "kind": "reference" },
+    { "title": "Wikipedia: Algebraic data type", "url": "https://en.wikipedia.org/wiki/Algebraic_data_type", "kind": "reference" },
+    { "title": "Wikipedia: Curry-Howard correspondence", "url": "https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence", "kind": "reference" }
+  ],
+  "related": ["PL-01", "PL-05", "PL-06", "CMP-04"]
+}

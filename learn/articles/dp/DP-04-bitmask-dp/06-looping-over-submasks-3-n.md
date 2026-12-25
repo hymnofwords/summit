@@ -305,8 +305,8 @@ Require every group to have at most three students. Predict the effect on the lo
 
 - **Sum over subsets** computes all submask sums faster, next section.
 - **Subset convolution** combines two tables over disjoint subsets in `O(2^n n^2)`.
-- **Set partition counting** gives Bell numbers.
-- **Steiner tree** uses the same submask split.
+- **Counting groupings.** Let the group with the lowest free element be the submask. Each partition is then counted once, and the totals are the Bell numbers ([[CMB-05.07]]).
+- **Steiner trees.** At a vertex, the set of joined points splits into two submasks ([[RARE-10.01]]).
 
 ### What to practise next
 

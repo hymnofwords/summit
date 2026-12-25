@@ -233,7 +233,7 @@ No. The value can exceed the range of `long long`. Read `string n; cin >> n;` an
 <details class="answer">
 <summary>Trace both `ss >> v` and `ss >> extra`</summary>
 
-It returns `false`. `ss >> v` reads `42`, then `ss >> extra` succeeds in reading `'x'`, exposing trailing junk!
+It returns `false`. `ss >> v` reads `42`, and then `ss >> extra` still finds the `x`. So the text was not a pure number.
 
 </details>
 

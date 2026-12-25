@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="Cryptography policy and standards timeline from 1976 to 2024">
+<title>Cryptography Policy and Standards Timeline</title>
+<desc>Horizontal timeline showing four milestones: 1976 Diffie-Hellman and DES era, 1990s Crypto Wars and Clipper chip, 2001 AES open competition, and 2024 NIST post-quantum standards.</desc>
+<text x="360" y="34" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Cryptography Policy &amp; Standards Timeline (1976–2024)</text>
+<text x="360" y="54" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Shift from closed agency designs to open public competitions</text>
+
+<line x1="60" y1="138" x2="660" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<polyline points="651,132 660,138 651,144" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+<circle cx="110" cy="138" r="7" fill="var(--dg-accent)" stroke="var(--dg-node)" stroke-width="2"/>
+<line x1="110" y1="131" x2="110" y2="114" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="30" y="68" width="160" height="46" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="110" y="87" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1976–1977</text>
+<text x="110" y="104" font-size="11" text-anchor="middle" fill="var(--dg-text)">DH, RSA &amp; DES (FIPS 46)</text>
+
+<circle cx="275" cy="138" r="7" fill="var(--dg-edge-hi)" stroke="var(--dg-node)" stroke-width="2"/>
+<line x1="275" y1="145" x2="275" y2="162" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="190" y="162" width="170" height="58" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="275" y="181" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">1990s Crypto Wars</text>
+<text x="275" y="197" font-size="11" text-anchor="middle" fill="var(--dg-text)">ITAR exports &amp; Clipper</text>
+<text x="275" y="212" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">40-bit caps, key escrow</text>
+
+<circle cx="445" cy="138" r="7" fill="var(--dg-accent)" stroke="var(--dg-node)" stroke-width="2"/>
+<line x1="445" y1="131" x2="445" y2="114" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="360" y="68" width="170" height="46" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="445" y="87" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2001 (Open Era)</text>
+<text x="445" y="104" font-size="11" text-anchor="middle" fill="var(--dg-text)">AES (FIPS 197) public pick</text>
+
+<circle cx="605" cy="138" r="7" fill="var(--dg-edge-hi)" stroke="var(--dg-node)" stroke-width="2"/>
+<line x1="605" y1="145" x2="605" y2="162" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="520" y="162" width="170" height="58" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="605" y="181" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">2024 PQC Standards</text>
+<text x="605" y="197" font-size="11" text-anchor="middle" fill="var(--dg-text)">FIPS 203 / 204 / 205</text>
+<text x="605" y="212" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">ML-KEM, ML-DSA, SLH-DSA</text>
+
+<text x="360" y="242" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Note: 2013 Dual_EC_DRBG fallout cemented open competitions &amp; verifiable constants</text>
+</svg>

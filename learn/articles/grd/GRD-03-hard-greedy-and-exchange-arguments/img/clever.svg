@@ -1,14 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Compare both joins">
-<title>Compare both joins</title>
-<desc>Put x first when x then y beats y then x.</desc>
-<rect x="79" y="80" width="150" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="154" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3 then 30</text>
-<rect x="245" y="80" width="150" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="320" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">beats</text>
-<line x1="229" y1="102" x2="245" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="239,96 245,102 239,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="411" y="80" width="150" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="486" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30 then 3</text>
-<line x1="395" y1="102" x2="411" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="405,96 411,102 405,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Read both ways, keep the larger">
+<title>Read both ways, keep the larger</title>
+<desc>The cards 3 and 30 read 330 or 303, so 3 comes first. The cards 34 and 3 read 343 or 334, so 34 comes first. The banner is 34 3 30.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Read both ways, keep the larger</text>
+<rect x="60" y="56" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="85" y="81.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="116" y="56" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="141" y="81.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<text x="188" y="82" font-size="17" font-weight="600" text-anchor="start" fill="var(--dg-ok)">330</text>
+<text x="232" y="82" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">better</text>
+<rect x="60" y="112" width="50" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="137.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<rect x="116" y="112" width="50" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="141" y="137.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="188" y="138" font-size="17" font-weight="600" text-anchor="start" fill="var(--dg-muted)">303</text>
+<text x="232" y="138" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)"></text>
+<rect x="360" y="56" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="385" y="81.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">34</text>
+<rect x="416" y="56" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="441" y="81.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="488" y="82" font-size="17" font-weight="600" text-anchor="start" fill="var(--dg-ok)">343</text>
+<text x="532" y="82" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">better</text>
+<rect x="360" y="112" width="50" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="385" y="137.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="416" y="112" width="50" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="441" y="137.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">34</text>
+<text x="488" y="138" font-size="17" font-weight="600" text-anchor="start" fill="var(--dg-muted)">334</text>
+<text x="532" y="138" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)"></text>
+<text x="320" y="186" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">so 34 before 3 before 30</text>
+<rect x="239" y="200" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="264" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">34</text>
+<rect x="295" y="200" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="351" y="200" width="50" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="376" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">30</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a sort needs only the answers for pairs, as long as they never run in a circle</text>
 </svg>

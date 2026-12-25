@@ -250,10 +250,10 @@ Ask for the area covered at least twice. Predict the change. Each tree node keep
 
 ### Variants and extensions
 
-- **Kernel of a polygon.**
-- **Perimeter of a union** of rectangles.
-- **Two-variable linear programming.**
-- **Incremental clipping** for few lines.
+- **Kernel of a polygon.** The places from which one sees the whole inside. It is the intersection of the half-planes of all edges.
+- **Border of a union of rectangles.** Sweep twice and add how the covered length changes ([[GEO-02.04]]).
+- **Best point under linear rules.** With two variables, the rules are half-planes and the best point is a corner of their intersection ([[RARE-18.01]]).
+- **Few lines.** Start with a big square and cut it with each half-plane. That is `n²` and easy to write ([[GEO-03.07]]).
 
 ### What to practise next
 

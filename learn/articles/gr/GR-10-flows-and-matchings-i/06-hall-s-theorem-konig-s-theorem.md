@@ -251,9 +251,9 @@ Give vertices weights and ask for the cheapest cover. The matching theorem no lo
 
 ### Variants and extensions
 
-- Weighted cover by minimum cut.
-- Largest independent set.
-- Edge cover.
+- **With weights.** The cheapest vertex cover is a minimum cut: the weights are the capacities at the source and at the sink ([[GR-13.05]]).
+- **Largest independent set.** It is the rest after removing a smallest vertex cover, so it has `n −` (matching) vertices.
+- **Edge cover.** If no vertex is isolated, `n −` (matching) edges touch all vertices: the matching plus one edge for each free vertex.
 
 ### What to practise next
 

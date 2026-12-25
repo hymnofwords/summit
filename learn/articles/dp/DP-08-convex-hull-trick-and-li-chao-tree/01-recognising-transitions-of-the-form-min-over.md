@@ -294,10 +294,10 @@ Make the jump cost `(h_i - h_j)^2 + c_j` with a fee depending on the start. Pred
 
 ### Variants and extensions
 
-- **Two-dimensional splits** with one hull per layer.
-- **Maximum** by negation.
-- **Slopes by prefix sums** in batching problems.
-- **Parametric search** on the number of blocks.
+- **Exactly `k` groups.** Build one hull per layer: layer `j` reads only values of layer `j − 1`.
+- **Maximum.** Change the sign of all slopes and intercepts, or build the upper hull.
+- **Costs from prefix sums.** `(P[i] − P[j])²` contains the product `P[i]·P[j]`. So `P[j]` gives the slope and `P[i]` is the place where you ask ([[DP-08.04]]).
+- **Many groups.** If the best cost is convex in `k`, charge a fee per group and search for the right fee ([[DP-10.01]]).
 
 ### What to practise next
 

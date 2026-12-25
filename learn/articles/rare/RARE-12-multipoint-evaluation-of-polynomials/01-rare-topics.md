@@ -258,7 +258,7 @@ Is the modulus NTT-friendly? If it is `10^9+7`, you need a three-prime or split-
 ### Mistakes and misconceptions
 
 > [!watch] Reducing the original polynomial at every node
-> The child must reduce its parent remainder. Dividing the full polynomial again is correct but quadratic in total when `n` is large.
+> With 10^5 points there are thousands of nodes near the leaves. If each of them divides the full `P` with its 10^5 coefficients, the answers are right, but the work is quadratic again. The remainder of the parent already holds all that the child needs, and it is short. Divide **that** remainder.
 
 > [!watch] A leaf of x + a
 > The factor is `x − x_i`; its constant term is `p − x_i`, taken modulo `p` so that `x_i = 0` gives 0.
@@ -270,7 +270,7 @@ Is the modulus NTT-friendly? If it is `10^9+7`, you need a three-prime or split-
 > `(x² + 3x + 2) / (x + 1)` is `x + 2`. The series gives the coefficients from the highest down, so without the last reversal you use `2x + 1`. Quotients that read the same in both directions, such as `x + 1`, hide this. Reverse exactly the first `n − m + 1` coefficients.
 
 > [!watch] Inverting a series with zero constant term
-> It has no inverse; in division this means the divisor was passed with a leading zero.
+> You store the divisor `x − 5` as `−5, 1, 0`, with one zero too many. Division works on the reversed list, and this one now begins with 0. A series that begins with 0 has no inverse, and the quotient is nonsense. Remove zeros at the highest places before you divide.
 
 > [!watch] Using floating-point FFT for large values
 > Coefficients below 998244353 have products near `10^18`, and thousands of them are added. A `double` is exact only up to about `9·10^15`. The rounded result is off by some units, and modulo `p` it is then a completely different number. Use the number theoretic transform, or split the coefficients into two halves.
@@ -372,7 +372,7 @@ Suppose you need `P'(x_i)` as well as `P(x_i)` at every point. Do you need a sec
 
 ### Variants and extensions
 
-- **Chirp-z transform** for geometric sequences of points.
+- **Points `1, w, w², …`.** For powers of one number, `ij = C(i + j, 2) − C(i, 2) − C(j, 2)` turns everything into one convolution.
 - **Transposed evaluation**, using middle products instead of divisions.
 - **Sample shifting**: from values at `0 … n` to values at `c … c + n` with one convolution.
 - **Fast factorial and fast linear recurrences** modulo a prime.

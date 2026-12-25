@@ -186,7 +186,7 @@ The program was compared with a plain one that runs Bellman–Ford, relaxing eve
 > With free and paid edges, a node can be reached first at a worse cost. A visited flag stops the improvement and gives a wrong answer. Keep `dist` and test for strict improvement.
 
 > [!watch] Using `<=` in the improvement test
-> A free cycle, or two free edges between the same two nodes, would then queue nodes for ever. The test must be strict.
+> In the example, the arrows of (2,1) and (3,1) point at each other: down and up, both free. The first gives the second the cost 0, and the second gives back 0. With `<=`, that counts as an improvement, and both are queued for ever. Only a **smaller** cost may enter the deque: use `<`.
 
 > [!watch] Forgetting the cost goes with the move, not the cell
 > In the signpost grid the cost of the step from cell `A` to cell `B` is decided by the arrow on `A`. Reading the arrow on `B` gives different answers.

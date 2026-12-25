@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Unix inode layout with metadata, direct data block pointers, and single, double, and triple indirect block trees">
+<title>Unix Inode Layout and Indirect Block Pointers</title>
+<desc>A Unix inode stores file metadata (mode, uid, size, timestamps, link count) alongside 12 direct block pointers and single, double, and triple indirect pointers that scale to multi-terabyte files while keeping small file reads fast.</desc>
+<text x="360" y="25" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Unix Inode Layout: Direct &amp; Indirect Blocks</text>
+
+<!-- Left: Inode structure -->
+<rect x="28" y="50" width="186" height="224" rx="9" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="121" y="72" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Inode #42</text>
+
+<rect x="40" y="82" width="162" height="44" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="121" y="100" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Metadata</text>
+<text x="121" y="116" font-size="11" text-anchor="middle" fill="var(--dg-muted)">mode · uid · size · links</text>
+
+<rect x="40" y="136" width="162" height="26" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.1"/>
+<text x="121" y="153" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">Direct [0..11]</text>
+
+<rect x="40" y="170" width="162" height="26" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="121" y="187" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">Single Indirect</text>
+
+<rect x="40" y="204" width="162" height="26" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="121" y="221" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">Double Indirect</text>
+
+<rect x="40" y="238" width="162" height="26" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="121" y="255" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">Triple Indirect</text>
+
+<!-- Direct row (y=136..162) -->
+<line x1="202" y1="149" x2="262" y2="149" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="255,145 262,149 255,153" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="264" y="136" width="90" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="309" y="153" font-size="11" text-anchor="middle" fill="var(--dg-text)">Data Blk 0</text>
+<rect x="364" y="136" width="90" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="409" y="153" font-size="11" text-anchor="middle" fill="var(--dg-text)">Data Blk 1</text>
+<rect x="464" y="136" width="90" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="509" y="153" font-size="11" text-anchor="middle" fill="var(--dg-text)">… Blk 11</text>
+<text x="626" y="153" font-size="11" text-anchor="middle" fill="var(--dg-accent)">up to 48 KB</text>
+
+<!-- Single Indirect row (y=170..196) -->
+<line x1="202" y1="183" x2="262" y2="183" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="255,179 262,183 255,187" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="264" y="170" width="90" height="26" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="309" y="187" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Ptr Block</text>
+<line x1="354" y1="183" x2="394" y2="183" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<polyline points="387,179 394,183 387,187" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="396" y="170" width="158" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="475" y="187" font-size="11" text-anchor="middle" fill="var(--dg-text)">1024 Data Blocks</text>
+<text x="626" y="187" font-size="11" text-anchor="middle" fill="var(--dg-muted)">~4 MB (4 KB blks)</text>
+
+<!-- Double Indirect row (y=204..230) -->
+<line x1="202" y1="217" x2="262" y2="217" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="255,213 262,217 255,221" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="264" y="204" width="76" height="26" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="302" y="221" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">L1 Ptr</text>
+<line x1="340" y1="217" x2="364" y2="217" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<rect x="366" y="204" width="76" height="26" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="404" y="221" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">L2 Ptr</text>
+<line x1="442" y1="217" x2="466" y2="217" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<rect x="468" y="204" width="86" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="511" y="221" font-size="11" text-anchor="middle" fill="var(--dg-text)">Data Blks</text>
+<text x="626" y="221" font-size="11" text-anchor="middle" fill="var(--dg-muted)">~4 GB</text>
+
+<!-- Triple Indirect row (y=238..264) -->
+<line x1="202" y1="251" x2="262" y2="251" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="255,247 262,251 255,255" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="264" y="238" width="290" height="26" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="409" y="255" font-size="11" text-anchor="middle" fill="var(--dg-muted)">L1 Ptr → L2 Ptr → L3 Ptr → Data Blks</text>
+<text x="626" y="255" font-size="11" text-anchor="middle" fill="var(--dg-muted)">~4 TB+</text>
+
+<!-- Header note on right -->
+<text x="460" y="96" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Why trees instead of flat arrays?</text>
+<text x="460" y="114" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Small files stay fast (1 hop via Direct); large files still grow to TB+</text>
+
+<text x="360" y="288" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Directory entries map filename → inode #; filenames do not live inside the inode</text>
+</svg>

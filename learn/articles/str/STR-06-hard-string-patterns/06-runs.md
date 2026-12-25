@@ -278,10 +278,10 @@ Count only repetitions with exponent at least three. Predict. Filter runs with `
 
 ### Variants and extensions
 
-- **Main–Lorentz.**
-- **Harmonic sampling for squares.**
-- **Longest common extension both ways.**
-- **Runs in compressed strings.**
+- **Main–Lorentz.** Cut the string in the middle and find all repetitions that cross the cut with two Z-functions. Total `n log n`.
+- **Squares of length `2ℓ`.** Mark every `ℓ`-th place. Each square covers two marks, so compare neighbouring marks to the left and to the right. All `ℓ` together cost `n log n`.
+- **Agreement both ways.** Build the LCP tool for the string and for its reverse. Then you know how far two places agree to the right and to the left.
+- **Huge strings in short form.** For blocks such as `a^1000 b^5`, a run is found from block lengths, without writing out the string.
 
 ### What to practise next
 

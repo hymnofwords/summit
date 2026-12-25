@@ -1,0 +1,39 @@
+{
+  "id": "KEY-07",
+  "title": "Hardware and side channels",
+  "aliases": [
+    "smart card",
+    "HSM",
+    "TPM",
+    "secure enclave",
+    "side channel",
+    "timing attack",
+    "fault attack",
+    "constant time"
+  ],
+  "summaryLine": "Decide where a key should live, and write code that does not leak it.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SYM-05 (forward)",
+    "PUB-05 (forward)",
+    "ARC-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "KEY-07.01",
+    "KEY-07.02",
+    "KEY-07.03",
+    "KEY-07.04",
+    "KEY-07.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

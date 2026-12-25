@@ -267,10 +267,10 @@ Count pairs `x, y ≥ 0` with `3x + 5y ≤ 10^12`. Predict. For each `y` there a
 
 ### Variants and extensions
 
-- **Sum of remainders.**
-- **Count residues in a window.**
-- **Triangle lattice counting.**
-- **Weighted sums** by the universal method.
+- **Sum of remainders.** `(ai + b) mod m = ai + b − m·⌊(ai + b)/m⌋`. So one floor sum is enough.
+- **Remainders in a window.** The number of `i` with `(ai + b) mod m < c` is a difference of two floor sums: with `b + m` and with `b + m − c`.
+- **Points in a triangle.** `⌊(ai + b)/m⌋` counts points above place `i` and up to the line. The sum counts the whole triangle.
+- **With factors.** Sums such as `Σ i·⌊(ai + b)/m⌋` use the same Euclid steps with more values per step ([[NT-08.05]]).
 
 ### What to practise next
 

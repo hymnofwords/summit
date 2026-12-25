@@ -1,18 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Shrink, solve, unwind">
-<title>Shrink, solve, unwind</title>
-<desc>The ring becomes one vertex and entry prices become differences.</desc>
-<rect x="25" y="90" width="135" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="92.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cheapest in</text>
-<rect x="180" y="90" width="135" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="247.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">shrink ring</text>
-<line x1="160" y1="113" x2="180" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="174,107 180,113 174,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="335" y="90" width="135" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="402.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">solve smaller</text>
-<line x1="315" y1="113" x2="335" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="329,107 335,113 329,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="490" y="90" width="135" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="557.5" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">unwind</text>
-<line x1="470" y1="113" x2="490" y2="113" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="484,107 490,113 484,119" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Cheapest first, shrink the ring, unwind">
+<title>Cheapest first, shrink the ring, unwind</title>
+<desc>Stage one: the cheapest edges into 1 and 2 form a ring with cost 2. Stage two: the ring is one vertex, entering costs 9. Stage three: 0 to 1 replaces 2 to 1, the total is 11.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Cheapest first, shrink the ring, unwind</text>
+<text x="110" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1. cheapest in: 1 + 1 = 2</text>
+<text x="530" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3. unwind: 10 + 1 = 11</text>
+<line x1="101.4" y1="106.9" x2="64" y2="180.4" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="63.7,171.4 64.0,180.4 71.4,175.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95.2788" y="153.254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<line x1="118.6" y1="106.9" x2="156" y2="180.4" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="148.6,175.3 156.0,180.4 156.3,171.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="149.918" y="143.273" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<path d="M71.5 192.5 Q110.0 176.0 145.8 191.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="136.8,192.2 145.8,191.3 140.2,184.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="109.311" y="177.562" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<path d="M148.5 207.5 Q110.0 224.0 74.2 208.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="83.2,207.8 74.2,208.7 79.8,215.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110.689" y="231.638" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<path d="M330.4 105.9 Q356.0 145.0 336.4 175.0" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="337.1,166.0 336.4,175.0 344.3,170.8" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M309.6 105.9 Q284.0 145.0 303.6 175.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="295.7,170.8 303.6,175.0 302.9,166.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="278" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="364" y="144" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="320" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2. enter: 10 - 1 = 9</text>
+<line x1="521.4" y1="106.9" x2="484" y2="180.4" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="483.7,171.4 484.0,180.4 491.4,175.3" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="515.279" y="153.254" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">10</text>
+<line x1="493" y1="200" x2="564" y2="200" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="556.1,204.3 564.0,200.0 556.1,195.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="528.5" y="193.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<path d="M570.5 211.0 Q530.0 240.0 491.9 212.8" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="500.8,213.9 491.9,212.8 495.8,220.9" fill="none" stroke="var(--dg-bad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="196" y1="150" x2="248" y2="150" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="240.1,154.3 248.0,150.0 240.1,145.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="398" y1="150" x2="450" y2="150" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="442.1,154.3 450.0,150.0 442.1,145.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the edge that enters the ring throws one ring edge out: red</text>
+<rect x="91" y="71" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="35" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="54" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="147" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="166" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="511" y="71" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="455" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="474" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="567" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="586" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="301" y="71" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="278" y="178" width="84" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ring</text>
 </svg>

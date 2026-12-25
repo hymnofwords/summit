@@ -261,10 +261,10 @@ Require that no two people swap hats either, with no fixed points. Predict `n = 
 
 ### Variants and extensions
 
-- **Partial derangements** restrict only some positions.
-- **Cycle counting** with Stirling numbers.
-- **Rook polynomials** for general forbidden boards.
-- **Random checks** by shuffling and counting.
+- **Only some items are restricted.** If `m` of `n` items must leave their place, sum `(−1)ʲ C(m, j) (n − j)!` over `j`.
+- **Counting by cycles.** A derangement is a permutation without a cycle of length 1. Stirling numbers count permutations by their number of cycles ([[CMB-05.06]]).
+- **Any forbidden squares.** Let `rₖ` be the ways to put `k` non-attacking rooks on forbidden squares. The answer is the sum of `(−1)ᵏ rₖ (n − k)!`.
+- **A test by chance.** Shuffle many times and count. The share of derangements should be near `1/e ≈ 0.368`.
 
 ### What to practise next
 

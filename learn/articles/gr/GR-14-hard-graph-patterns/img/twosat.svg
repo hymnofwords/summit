@@ -1,16 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="A clause is two arrows">
-<title>A clause is two arrows</title>
-<desc>Either literal false forces the other.</desc>
-<rect x="80" y="60" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="140" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not a</text>
-<rect x="420" y="60" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="480" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
-<rect x="80" y="150" width="120" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="140" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not b</text>
-<rect x="420" y="150" width="120" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="480" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
-<line x1="200" y1="80" x2="420" y2="80" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="414,74 420,80 414,86" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="200" y1="170" x2="420" y2="170" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="414,164 420,170 414,176" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Every clause gives two arrows">
+<title>Every clause gives two arrows</title>
+<desc>Literals x, not x, y, not y. The clause x or not y gives the arrows from not x to not y and from y to x.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Every clause gives two arrows</text>
+<line x1="148" y1="84" x2="239" y2="84" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="231.1,88.3 239.0,84.0 231.1,79.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="148" y1="190" x2="239" y2="190" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="231.1,194.3 239.0,190.0 231.1,185.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="370" y="92" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">clause: x or not y</text>
+<text x="370" y="120" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">x is false: then y must be false</text>
+<text x="370" y="148" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">y is true: then x must be true</text>
+<text x="370" y="176" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">one arrow is the other one read</text>
+<text x="370" y="204" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">backwards with &quot;not&quot; added</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no solution exactly when some x and &quot;not x&quot; lie on one common loop</text>
+<rect x="72" y="63" width="76" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="110" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not x</text>
+<rect x="242" y="63" width="76" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="280" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">not y</text>
+<rect x="72" y="169" width="76" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="110" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">y</text>
+<rect x="242" y="169" width="76" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="280" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x</text>
 </svg>

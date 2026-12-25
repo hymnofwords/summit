@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="In many dimensions the nearest point is hardly nearer than the farthest">
+<title>In many dimensions the nearest point is hardly nearer than the farthest</title>
+<desc>Bars for 2, 10, 100 and 1000 dimensions showing the distance to the nearest of a thousand random points divided by the distance to the farthest: 0.02, 0.29, 0.71 and 0.89.</desc>
+<defs><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">nearest distance divided by farthest distance, 1000 random points</text>
+<rect x="90" y="256.64" width="90" height="4" rx="6" fill="var(--dg-node)"/>
+<rect x="90" y="256.64" width="90" height="4" rx="6" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="135" y="246.64" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--rank-violet)">0.02</text>
+<text x="135" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 features</text>
+<rect x="240" y="199.1" width="90" height="60.9" rx="6" fill="var(--dg-node)"/>
+<rect x="240" y="199.1" width="90" height="60.9" rx="6" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="285" y="189.1" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--rank-violet)">0.29</text>
+<text x="285" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10 features</text>
+<rect x="390" y="110.27" width="90" height="149.73" rx="6" fill="var(--dg-node)"/>
+<rect x="390" y="110.27" width="90" height="149.73" rx="6" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="435" y="100.27" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--rank-violet)">0.71</text>
+<text x="435" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">100 features</text>
+<rect x="540" y="74.15" width="90" height="185.85" rx="6" fill="var(--dg-node)"/>
+<rect x="540" y="74.15" width="90" height="185.85" rx="6" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="585" y="64.15" font-size="14" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--rank-violet)">0.89</text>
+<text x="585" y="284" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1000 features</text>
+<line x1="60" y1="260" x2="660" y2="260" stroke="var(--dg-muted)" stroke-width="1.8" stroke-linecap="round"/>
+<text x="360" y="308" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a value near 1 means &quot;nearest&quot; has almost stopped meaning anything</text>
+</svg>

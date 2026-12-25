@@ -1,0 +1,25 @@
+{
+  "id": "DS-21",
+  "title": "Balanced trees and B-trees in detail",
+  "aliases": ["balanced binary search tree", "AVL tree", "tree rotation", "red-black tree", "2-3-4 tree", "LLRB", "treap", "splay tree", "amortized analysis", "B-tree", "B+tree", "LSM-tree", "RUM conjecture", "database index"],
+  "summaryLine": "AVL rotations and height proof, red-black trees and 2-3-4 isometry, treaps and splay trees, disk-optimised B-trees and B+trees, and LSM-trees vs choosing an index.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["DS-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DS-21.01", "DS-21.02", "DS-21.03", "DS-21.04", "DS-21.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: AVL tree", "url": "https://en.wikipedia.org/wiki/AVL_tree", "kind": "reference" },
+    { "title": "Wikipedia: Red-black tree", "url": "https://en.wikipedia.org/wiki/Red%E2%80%93black_tree", "kind": "reference" },
+    { "title": "Wikipedia: Splay tree", "url": "https://en.wikipedia.org/wiki/Splay_tree", "kind": "reference" },
+    { "title": "Wikipedia: B+ tree", "url": "https://en.wikipedia.org/wiki/B%2B_tree", "kind": "reference" }
+  ],
+  "related": ["DS-04", "DS-15", "DB-01", "DS-20"]
+}

@@ -1,20 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Fall back, do not restart">
-<title>Fall back, do not restart</title>
-<desc>A trie with a failure link from a longer state to its longest useful ending.</desc>
-<rect x="60" y="100" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="105" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">start</text>
-<rect x="220" y="50" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="265" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
-<rect x="400" y="50" width="90" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="445" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ab</text>
-<rect x="220" y="160" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="265" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
-<line x1="150" y1="120" x2="220" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="214,114 220,120 214,126" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="310" y1="70" x2="400" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="394,64 400,70 394,76" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="445" y1="90" x2="445" y2="180" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
-<line x1="445" y1="180" x2="312" y2="180" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
-<polyline points="318,174 312,180 318,186" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="500" y="150" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">failure link</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Words without aa">
+<title>Words without aa</title>
+<desc>Two states: nothing useful, and just typed a. b leads to nothing useful, a from there to just typed a, and a second a is forbidden. The totals are 1, 2, 3, 5, 8.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Words without aa</text>
+<path d="M101 110 C80 74 140 74 119 107" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="118.3,98.0 119.0,107.0 126.2,101.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">b</text>
+<path d="M148.0 119.9 Q185.0 110.0 219.0 119.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="210.3,121.2 219.0,119.1 212.5,112.9" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="184.25" y="108.333" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a</text>
+<path d="M222.0 140.1 Q185.0 150.0 151.0 140.9" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="159.7,138.8 151.0,140.9 157.5,147.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185.75" y="160.867" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">b</text>
+<line x1="298" y1="130" x2="346" y2="130" stroke="var(--dg-bad)" stroke-width="2.4" stroke-dasharray="5 4"/>
+<polyline points="338.1,134.3 346.0,130.0 338.1,125.7" fill="none" stroke="var(--dg-bad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="322" y="114" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">a</text>
+<text x="368" y="136" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">X</text>
+<text x="430" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">letters</text>
+<text x="485" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">free</text>
+<text x="537" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">just a</text>
+<text x="589" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">all</text>
+<line x1="400" y1="88" x2="614" y2="88" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="430" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="485" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="537" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="589" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<line x1="400" y1="118" x2="614" y2="118" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="430" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="485" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="537" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="589" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<line x1="400" y1="148" x2="614" y2="148" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="430" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="485" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="537" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="589" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<line x1="400" y1="178" x2="614" y2="178" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="430" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="485" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="537" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="589" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<line x1="400" y1="208" x2="614" y2="208" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="430" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="485" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="537" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="589" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="185" y="212" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new free = free + just a</text>
+<text x="185" y="234" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new just a = free</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the state is all that matters about the past</text>
+<rect x="72" y="108" width="76" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free</text>
+<rect x="222" y="108" width="76" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="260" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">just a</text>
 </svg>

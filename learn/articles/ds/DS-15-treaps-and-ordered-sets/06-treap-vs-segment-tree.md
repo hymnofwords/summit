@@ -230,7 +230,7 @@ The reversed line is `4 1 3`, so the result is `5 1 3`.
 <details class="answer">
 <summary>Plan the positions</summary>
 
-You can often compute final places in advance and use a fixed segment tree.
+You can often compute the final places in advance and use a fixed segment tree. It needs no pointers and is usually faster.
 
 </details>
 
@@ -248,7 +248,7 @@ Links jump around memory, paths are deeper, and each step does more work: push, 
 <details class="answer">
 <summary>Where is the root now?</summary>
 
-The sequence is left in pieces and `root` is stale. `with_range` exists to prevent this.
+The sequence stays in pieces, and `root` still points to an old one, so later queries miss items. `with_range` glues them for you.
 
 </details>
 

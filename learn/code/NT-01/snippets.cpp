@@ -53,6 +53,36 @@ ll gcdOfArray(const vector<ll>& a) {
 }
 // [endregion]
 
+// [region negative-base]
+// Digits of any n (also negative) in base b <= -2, most significant first. Digits lie in 0 .. |b| - 1.
+vector<int> digitsNegativeBase(ll n, int b) {
+    vector<int> d;
+    do {
+        ll r = n % b;
+        n /= b;
+        if (r < 0) { r -= b; ++n; }        // move the remainder up into 0 .. |b| - 1
+        d.push_back((int)r);
+    } while (n != 0);
+    reverse(d.begin(), d.end());
+    return d;
+}
+// [endregion]
+
+// [region balanced-ternary]
+// Digits -1, 0, 1 of any n with place values 1, 3, 9, 27, ..., most significant first.
+vector<int> balancedTernary(ll n) {
+    vector<int> d;
+    do {
+        int r = (int)(((n % 3) + 3) % 3);
+        if (r == 2) r = -1;                // 2 = 3 - 1: one more in the next place, minus one here
+        d.push_back(r);
+        n = (n - r) / 3;
+    } while (n != 0);
+    reverse(d.begin(), d.end());
+    return d;
+}
+// [endregion]
+
 // [region lcm-with-cap]
 // Nonnegative entries and limit. A zero anywhere makes the final lcm zero.
 ll lcmOfArray(const vector<ll>& a, ll limit) {
@@ -90,5 +120,18 @@ int main() {
     assert(lcmOfArray({4, 6, 0}, 5) == 0 && lcmOfArray({0, 0}, 1) == 0);
     assert(lcmOfArray({4, 6, 10}, 1000) == 60 && lcmOfArray({4, 6, 10}, 50) == -1);
     assert(hasDivisorUpTo(91, 7) && !hasDivisorUpTo(91, 6) && !hasDivisorUpTo(97, 100) && hasDivisorUpTo(100, 2) && !hasDivisorUpTo(101, 1000));
+    assert(digitsNegativeBase(6, -2) == (vector<int>{1, 1, 0, 1, 0}) && digitsNegativeBase(-3, -2) == (vector<int>{1, 1, 0, 1}));
+    assert(digitsNegativeBase(0, -2) == vector<int>{0} && digitsNegativeBase(7, -2) == (vector<int>{1, 1, 0, 1, 1}));
+    assert(balancedTernary(5) == (vector<int>{1, -1, -1}) && balancedTernary(-5) == (vector<int>{-1, 1, 1}) && balancedTernary(0) == vector<int>{0});
+    for (ll n = -3000; n <= 3000; ++n) {
+        for (int b : {-2, -3, -10}) {
+            ll back = 0;
+            for (int x : digitsNegativeBase(n, b)) { assert(0 <= x && x < -b); back = back * b + x; }
+            assert(back == n);
+        }
+        ll back = 0;
+        for (int x : balancedTernary(n)) { assert(-1 <= x && x <= 1); back = back * 3 + x; }
+        assert(back == n);
+    }
     cout << "snippets ok\n";
 }

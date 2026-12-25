@@ -1,6 +1,7 @@
 {
  "seed": 20261222,
  "suites": [
+    {"name": "top", "targets": ["top.contest.cpp"], "brute": "top.brute.cpp", "gen": "top.gen.cpp", "edge": "top.edge.txt", "tests": 1000, "compare": "tokens"},
   {
    "name": "set",
    "targets": [

@@ -149,7 +149,7 @@ Also, a kitchen has a clear shelf size. The size of the stack differs from one s
 > **Trusting a run on small data.** Symptom: all tests pass locally and the judge gives Runtime error on a large one. Cause: the depth on your test data was small. Fix: run the largest and the deepest possible input yourself, for example a path graph with `n = 10^6`.
 
 > [!watch]
-> **A missing base case.** Symptom: immediate crash, even on the smallest input. Cause: the recursion never ends. Fix: add the base case, and read compiler warnings: "infinite recursion detected".
+> **A missing base case.** Symptom: the program crashes at once, even for `n = 1`. Cause: `sum(n)` calls `sum(n - 1)` and never stops: 1, 0, −1, −2 and so on, until the stack is full. Fix: begin with `if (n == 0) return 0;`. With `-Wall`, the compiler may warn: "infinite recursion detected".
 
 > [!watch]
 > **Big local arrays in a recursive function.** Symptom: a crash at a small depth, such as `100`. Cause: each frame contains the array. Fix: make it global, or pass a reference to a vector.
@@ -200,7 +200,7 @@ When the tree is deep, for example a path. The depth is the height of the tree, 
 <details class="answer">
 <summary>Show answer</summary>
 
-The Windows exit code for a stack overflow. The Linux equivalent is the message "Segmentation fault".
+The Windows exit code for a stack overflow. Linux ends the program with "Segmentation fault", because it touched memory outside its stack.
 
 </details>
 

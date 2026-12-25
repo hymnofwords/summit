@@ -194,7 +194,7 @@ The loop runs about log₂ t times. For t = 10¹² that is about 40 rounds. Join
 <details class="answer">
 <summary>Three states</summary>
 
-`to` is 1, 2, 2 and `hits` is 0, 1, 1.
+`to` is 1, 2, 2: in state 2 the border `a` grows to `aa` again. `hits` is 0, 1, 1, because state 2 means a match.
 
 </details>
 

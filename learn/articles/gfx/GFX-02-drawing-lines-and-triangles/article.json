@@ -1,0 +1,24 @@
+{
+  "id": "GFX-02",
+  "title": "Drawing lines and triangles",
+  "aliases": ["rasterisation", "Bresenham", "edge function", "barycentric coordinates", "z-buffer", "depth buffer", "clipping", "Sutherland-Hodgman", "perspective-correct interpolation", "MSAA"],
+  "summaryLine": "Bresenham's integer line and circle rasterisation, edge functions and barycentric triangle filling, z-buffering and frustum clipping, and perspective-correct interpolation with MSAA.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["GFX-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["GFX-02.01", "GFX-02.02", "GFX-02.03", "GFX-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Scratchapixel: Rasterization — a Practical Implementation", "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/overview-rasterization-algorithm.html", "kind": "reference" },
+    { "title": "Fabian Giesen: The barycentric conspiracy", "url": "https://fgiesen.wordpress.com/2013/02/06/the-barycentric-conspirac/", "kind": "reference" },
+    { "title": "Wikipedia: Bresenham's line algorithm", "url": "https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm", "kind": "reference" }
+  ],
+  "related": ["GFX-01", "GFX-03", "GEO-01"]
+}

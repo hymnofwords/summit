@@ -251,7 +251,7 @@ Make every item's value equal to its weight. Predict the pruning. The optimist p
 
 - **Best first search** with a priority queue of nodes.
 - **Dominance rules** that discard states worse in every way.
-- **Randomised restarts** to find good incumbents.
+- **A good first answer.** Run a quick greedy or local search several times from random starts. The better the first bound, the more branches are cut ([[RARE-13.01]]).
 - **Time limits** that return the incumbent as an approximate answer.
 
 ### What to practise next

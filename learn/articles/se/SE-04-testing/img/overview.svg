@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 298" role="img" aria-label="Testing pyramid with unit base, integration middle, and E2E tip">
+<title>The Testing Pyramid</title>
+<desc>Layered testing strategy showing Unit tests at the fast low-cost base, Integration in the middle, and End-to-End tests at the high-fidelity tip.</desc>
+<text x="360" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">The Testing Pyramid: Speed, Isolation &amp; Confidence</text>
+<polygon points="360,52 302,118 418,118" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="360" y="96" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">E2E</text>
+<text x="360" y="110" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">~10%</text>
+<polygon points="298,123 422,123 476,186 244,186" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="360" y="152" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Integration Tests</text>
+<text x="360" y="170" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">~20% · DB, API, services together</text>
+<polygon points="240,191 480,191 536,254 184,254" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="360" y="220" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Unit Tests</text>
+<text x="360" y="238" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">~70% · isolated functions &amp; logic</text>
+<line x1="146" y1="250" x2="146" y2="56" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="149.2,61.1 146,56 142.8,61.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="66" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="end" fill="var(--dg-text)">Slower</text>
+<text x="134" y="81" font-family="system-ui, sans-serif" font-size="10" text-anchor="end" fill="var(--dg-muted)">Higher cost</text>
+<text x="134" y="234" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="end" fill="var(--dg-text)">Faster</text>
+<text x="134" y="249" font-family="system-ui, sans-serif" font-size="10" text-anchor="end" fill="var(--dg-muted)">Lower cost</text>
+<line x1="574" y1="250" x2="574" y2="56" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="577.2,61.1 574,56 570.8,61.1" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="586" y="66" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="start" fill="var(--dg-accent)">High Fidelity</text>
+<text x="586" y="81" font-family="system-ui, sans-serif" font-size="10" text-anchor="start" fill="var(--dg-muted)">Full user flow</text>
+<text x="586" y="234" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="start" fill="var(--dg-text)">High Isolation</text>
+<text x="586" y="249" font-family="system-ui, sans-serif" font-size="10" text-anchor="start" fill="var(--dg-muted)">Pinpoint bugs</text>
+<text x="360" y="280" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Keep feedback fast with a broad unit base, verify real boundaries in integration, and cover critical journeys with E2E.</text>
+</svg>

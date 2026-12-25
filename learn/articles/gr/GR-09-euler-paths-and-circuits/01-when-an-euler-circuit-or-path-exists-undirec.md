@@ -194,7 +194,7 @@ What does the underlying weak graph check?
 <details class="answer">
 <summary>Ignore edge directions.</summary>
 
-Whether all vertices with edges hang together when you ignore the directions.
+Whether all vertices with edges hang together when you ignore the directions. If not, no single walk can use all edges.
 
 </details>
 

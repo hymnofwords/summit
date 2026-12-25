@@ -1,0 +1,39 @@
+{
+  "id": "SEC-09",
+  "title": "Network and system defence",
+  "aliases": [
+    "defence in depth",
+    "firewall",
+    "VPN",
+    "IDS",
+    "IPS",
+    "SIEM",
+    "hardening",
+    "patching",
+    "DDoS"
+  ],
+  "summaryLine": "Layer defences so that one failure is noticed and contained.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SEC-06 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SEC-09.01",
+    "SEC-09.02",
+    "SEC-09.03",
+    "SEC-09.04",
+    "SEC-09.05",
+    "SEC-09.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

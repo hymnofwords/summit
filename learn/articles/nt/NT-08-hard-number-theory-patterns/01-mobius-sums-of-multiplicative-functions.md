@@ -252,10 +252,10 @@ Count pairs whose gcd is exactly `k`. Predict. Replace `n` by `n/k` in the copri
 
 ### Variants and extensions
 
-- **Sum of lcm.**
-- **Gcd of triples.**
-- **Count exact gcd over an array.**
-- **Sublinear prefix sums.**
+- **Sum of lcm.** `Σ lcm(i, j) = Σ_d d · Σ (i'·j')` over coprime `i', j' ≤ n/d`. The coprime sum comes from `μ`.
+- **Triples.** For `gcd(a, b, c)` use `⌊n/d⌋³` in place of the square.
+- **Exact gcd over an array.** Count the multiples of `d` in the array first, then subtract from large `d` to small ([[NT-05.05]]).
+- **Beyond the sieve.** Prefix sums of `φ` and `μ` need only about `N^(2/3)` steps ([[NT-07.05]]).
 
 ### What to practise next
 

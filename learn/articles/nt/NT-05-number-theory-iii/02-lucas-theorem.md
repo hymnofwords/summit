@@ -265,10 +265,10 @@ You want the exact power of `p` that divides `C(n, k)`. Predict a method. By Kum
 
 ### Variants and extensions
 
-- **Multinomials** follow the same digit rule.
-- **Prime powers** through Granville's method.
+- **Several groups.** Split each number into digits in base `p`. The multinomial is the product over the digits, and 0 if the digits of the parts do not add up without a carry.
+- **Prime powers.** Granville's method counts the factor `p` separately and multiplies the rest in blocks ([[NT-08.04]]).
 - **Digit DP** over base `p` digits to count entries.
-- **Combine with CRT** for squarefree moduli.
+- **Products of different primes.** Compute the binomial modulo each prime and join the results ([[NT-05.01]]).
 
 ### What to practise next
 

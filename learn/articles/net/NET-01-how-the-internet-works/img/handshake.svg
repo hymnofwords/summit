@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-label="Opening a secure web page, message by message">
+<title>Opening a secure web page, message by message</title>
+<desc>A timeline between a browser and a server: the TCP handshake, the TLS handshake that sets up encryption, then the HTTP request and the response.</desc>
+<defs><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--champagne)">time runs downwards</text>
+<rect x="60" y="40" width="140" height="38" rx="10" fill="var(--dg-node)"/>
+<rect x="60" y="40" width="140" height="38" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="130" y="64.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Browser</text>
+<rect x="520" y="40" width="140" height="38" rx="10" fill="var(--dg-node)"/>
+<rect x="520" y="40" width="140" height="38" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="590" y="64.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Server</text>
+<line x1="130" y1="80" x2="130" y2="432" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<line x1="590" y1="80" x2="590" y2="432" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="100" x2="590" y2="126" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="583.0,129.8 590,126 583.4,121.4" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="106" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--cerulean)">SYN: can we talk?</text>
+<line x1="590" y1="134" x2="130" y2="160" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="136.6,155.4 130,160 137.0,163.8" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="140" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--cerulean)">SYN-ACK: yes, can you hear me?</text>
+<line x1="130" y1="168" x2="590" y2="194" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="583.0,197.8 590,194 583.4,189.4" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="174" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--cerulean)">ACK: yes</text>
+<line x1="130" y1="218" x2="590" y2="244" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="583.0,247.8 590,244 583.4,239.4" fill="none" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="224" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--rank-violet)">TLS hello: my half of the key</text>
+<line x1="590" y1="262" x2="130" y2="288" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="136.6,283.4 130,288 137.0,291.8" fill="none" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="268" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--rank-violet)">certificate and the other half</text>
+<line x1="130" y1="322" x2="590" y2="348" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="583.0,351.8 590,348 583.4,343.4" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="328" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--amber-bright)">GET /page (encrypted)</text>
+<line x1="590" y1="372" x2="130" y2="398" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="136.6,393.4 130,398 137.0,401.8" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="378" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--ok-text)">200 OK and the page (encrypted)</text>
+<text x="660" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--cerulean)">TCP</text>
+<text x="660" y="254" font-size="12" font-weight="600" text-anchor="middle" fill="var(--rank-violet)">TLS</text>
+<text x="660" y="364" font-size="12" font-weight="600" text-anchor="middle" fill="var(--amber-bright)">HTTP</text>
+</svg>

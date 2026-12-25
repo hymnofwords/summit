@@ -205,7 +205,7 @@ The order is 2, 4, 4, 7, so position 2 holds 4.
 <details class="answer">
 <summary>It counts smaller keys</summary>
 
-False. It counts the keys below `x`, present or not.
+False. It counts the keys below `x`, and this number exists even if `x` itself is not in the set.
 
 </details>
 
@@ -223,7 +223,7 @@ Use `find_by_order(size() - k)` for `k` counted from 1. Or build the tree with `
 <details class="answer">
 <summary>Compress</summary>
 
-A Fenwick tree over the compressed values. It needs one number per value and no pointers.
+A Fenwick tree over the compressed values. All values are known, so their places can be fixed, and one number per value is enough.
 
 </details>
 
@@ -232,7 +232,7 @@ A Fenwick tree over the compressed values. It needs one number per value and no 
 <details class="answer">
 <summary>What type is returned?</summary>
 
-It returns an iterator, not a pointer. Compare with `s.end()`.
+`find_by_order` returns an iterator, not a pointer, so this does not compile. If `k` is too large, the result is `s.end()`: compare with that.
 
 </details>
 

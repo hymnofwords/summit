@@ -1,22 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Product of the diagonal">
-<title>Product of the diagonal</title>
-<desc>A triangular matrix has its determinant on the diagonal.</desc>
-<rect x="220" y="40" width="54" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="247" y="64.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="280" y="40" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="307" y="64.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">*</text>
-<rect x="340" y="40" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="367" y="64.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">*</text>
-<rect x="220" y="84" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="108.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="280" y="84" width="54" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="307" y="108.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="340" y="84" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="367" y="108.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">*</text>
-<rect x="220" y="128" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="280" y="128" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="307" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="340" y="128" width="54" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="367" y="152.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Shearing keeps the area">
+<title>Shearing keeps the area</title>
+<desc>The rows 2 1 and 4 5 span a parallelogram with area 6. After clearing the first column they are 2 1 and 0 3, after the second 2 0 and 0 3: a rectangle of 2 by 3.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Shearing keeps the area</text>
+<polygon points="50.0,240.0 102.0,214.0 206.0,84.0 154.0,110.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="42" y1="240" x2="221.6" y2="240" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="50" y1="248" x2="50" y2="68.4" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<circle cx="102" cy="214" r="4" fill="var(--dg-ok)" stroke="none"/>
+<circle cx="154" cy="110" r="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="120" y="268" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(2, 1) and (4, 5)</text>
+<text x="128" y="167" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<polygon points="290.0,240.0 342.0,214.0 342.0,136.0 290.0,162.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="282" y1="240" x2="368" y2="240" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="290" y1="248" x2="290" y2="120.4" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<circle cx="342" cy="214" r="4" fill="var(--dg-ok)" stroke="none"/>
+<circle cx="290" cy="162" r="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="324" y="268" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">row 2 - 2 * row 1</text>
+<text x="316" y="193" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<polygon points="470.0,240.0 522.0,240.0 522.0,162.0 470.0,162.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="462" y1="240" x2="548" y2="240" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="470" y1="248" x2="470" y2="120.4" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<circle cx="522" cy="240" r="4" fill="var(--dg-ok)" stroke="none"/>
+<circle cx="470" cy="162" r="4" fill="var(--dg-ok)" stroke="none"/>
+<text x="504" y="268" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">row 1 - row 2 / 3</text>
+<text x="496" y="206" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="320" y="292" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2 * 5 - 1 * 4 = 6 = 2 * 3</text>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">adding a multiple of one row slides a side along itself; a swap of rows changes the sign</text>
 </svg>

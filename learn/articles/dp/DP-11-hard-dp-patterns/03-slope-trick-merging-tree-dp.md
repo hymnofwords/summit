@@ -336,10 +336,10 @@ Let each unit of raising cost more than lowering. Predict. Corners get different
 
 ### Variants and extensions
 
-- **Two-heap slope trick.**
-- **Mergeable heaps on trees.**
-- **Small-to-large sets.**
-- **Tree knapsack by Euler order.**
+- **Two heaps.** The corners left and right of the minimum lie in a max-heap and a min-heap ([[DP-10.02]]).
+- **Trees.** Each child hands its heap to the parent. A heap that can be merged needs `log n` per join ([[DS-19.05]]).
+- **Sets instead of heaps.** Pour the smaller into the larger. Each element moves at most `log n` times ([[TR-06.01]]).
+- **Knapsack in a tree.** Number the vertices by DFS. "Skip the whole subtree" is then a jump in the row, and the cost is `n·W`.
 
 ### What to practise next
 

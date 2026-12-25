@@ -171,7 +171,7 @@ The program was compared with a brute force that tests every prefix for a cycle 
 ### Mistakes and misconceptions
 
 > [!watch] Looking only at the start
-> A graph can have sources and still contain a cycle further on. Always compare the number of taken tasks with `n`.
+> The rules are `1 → 2`, `2 → 3` and `3 → 2`. Task 1 is free, so the plan seems possible. But after task 1, the tasks 2 and 3 wait for each other. A source at the beginning proves nothing. Compare at the end: 1 of 3 tasks was taken, so there is a cycle.
 
 > [!watch] Treating every blocked task as part of the cycle
 > Tasks that wait for a cycle are blocked but not on it. If a problem asks for the cycle, extract it.
@@ -180,13 +180,13 @@ The program was compared with a brute force that tests every prefix for a cycle 
 > The requirement `2 2` says that task 2 waits for itself, so no order exists. If you skip pairs with equal numbers when reading, the program prints an order. Kahn's algorithm needs no special case: the counter of task 2 starts at 1 and never falls. Only do not throw the arrow away.
 
 > [!watch] Two colours in a directed search
-> A "seen" flag reports a cycle at the second visit to a finished task, for example in a diamond. Use three colours.
+> The rules `1 → 2`, `1 → 3`, `2 → 4`, `3 → 4` form a diamond without a cycle. The search reaches 4 through 2, and later again through 3. With only "seen" and "not seen", the second visit looks like a cycle. Only a **grey** task, still on the present path, closes one. Use three colours.
 
 > [!watch] Off-by-one in the prefix search
 > The answer is the smallest `k` with a cycle in the first `k` requirements, counted from 1. Binary search on `k` between 1 and `m`.
 
 > [!watch] Changing the counters for good
-> In E1, lower a counter for one attempt and restore it before the next, or work on a copy.
+> There are two separate cycles, 1 with 2 and 3 with 4. One cancelled requirement cannot repair both, so the answer is `NO`. But if you lower the counter of 1 and later that of 3 without restoring the first, both cycles are open, and you print `YES`. Work on a copy in each attempt.
 
 > [!watch] Trusting the finishing list without a test
 > The reversed finishing order always contains all tasks, even if there is a cycle. For `1 -> 2` and `2 -> 1` it is `1 2`, and the second arrow is broken. The length of the list tells you nothing here. Test every arrow afterwards, or look for a grey task during the search.

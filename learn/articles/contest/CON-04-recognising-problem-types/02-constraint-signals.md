@@ -136,13 +136,13 @@ The cost of skipping this is a wrong submission, which in an ICPC-style contest 
 ### Common mistakes
 
 > [!watch] Reading only the first limit
-> There are often two or three: *n*, *q*, the values and the number of tests. A method that fits *n* may not fit *q*.
+> You see `n ≤ 2000` and plan `n²` steps, 4 million. Two lines later stands `t ≤ 1000` tests, and together that is 4 billion. The method was right for one test only. Copy **all** limits to your paper before you choose: `n`, `q`, the values and the number of tests.
 
 > [!watch] Using int for a sum
 > Values up to 10^9 are fine in an `int`, but 200,000 of them added together are not. Use `long long` for sums.
 
 > [!watch] Forgetting the sum-of-n line
-> It changes the budget from per test to per file. Without it, write down the number of tests as well.
+> There are 10^4 tests with `n` up to 10^5. That looks like 10^9 numbers, and you search for something impossible. The last line says: "the sum of `n` is at most 2·10^5". So `n log n` is easily enough. The other way round, if this line is missing, multiply by the number of tests.
 
 > [!watch] Trusting a limit that is not on the clean list
 > A limit of 12, 30 or 100 is a signal to look closer, not to guess. Read the statement again for the small number that drives the method.

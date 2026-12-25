@@ -1,22 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Tight or free">
-<title>Tight or free</title>
-<desc>Once a digit drops below the bound, the rest is free.</desc>
-<rect x="40" y="70" width="100" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="90" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">tight</text>
-<rect x="154" y="70" width="100" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="204" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">tight</text>
-<line x1="140" y1="91" x2="154" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="148,85 154,91 148,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="268" y="70" width="100" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="318" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free</text>
-<line x1="254" y1="91" x2="268" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="262,85 268,91 262,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="382" y="70" width="100" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="432" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free</text>
-<line x1="368" y1="91" x2="382" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="376,85 382,91 376,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="496" y="70" width="100" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="546" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free</text>
-<line x1="482" y1="91" x2="496" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="490,85 496,91 490,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Choose one digit after the other">
+<title>Choose one digit after the other</title>
+<desc>Numbers up to 25 with a digit sum divisible by 4 and no equal digits. Tens 0 allows units 0, 4, 8. Tens 1 allows 3, 7. Tens 2 allows only 22, which repeats a digit.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Choose one digit after the other</text>
+<line x1="271.2" y1="91" x2="198" y2="119.5" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="203.8,112.6 198.0,119.5 206.9,120.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="130" y1="170" x2="130" y2="198" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="125.7,190.1 130.0,198.0 134.3,190.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="320" y1="91" x2="320" y2="119" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="315.7,111.1 320.0,119.0 324.3,111.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="320" y1="170" x2="320" y2="198" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="315.7,190.1 320.0,198.0 324.3,190.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="368.8" y1="91" x2="442" y2="119.5" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="433.1,120.7 442.0,119.5 436.2,112.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="510" y1="170" x2="510" y2="198" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="505.7,190.1 510.0,198.0 514.3,190.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="268" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">five numbers: 0, 4, 8, 13, 17</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">digit sum divisible by 4, no digit twice; only the branch 2 still feels the bound</text>
+<rect x="270" y="53" width="100" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="77.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">up to 25</text>
+<rect x="65" y="122" width="130" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="130" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">tens 0</text>
+<text x="130" y="163" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">free</text>
+<rect x="65" y="201" width="130" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="130" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0  4  8</text>
+<rect x="255" y="122" width="130" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">tens 1</text>
+<text x="320" y="163" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">free</text>
+<rect x="255" y="201" width="130" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3  7</text>
+<rect x="445" y="122" width="130" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="510" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">tens 2</text>
+<text x="510" y="163" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">units at most 5</text>
+<rect x="445" y="201" width="130" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="510" y="225.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">22 repeats</text>
 </svg>

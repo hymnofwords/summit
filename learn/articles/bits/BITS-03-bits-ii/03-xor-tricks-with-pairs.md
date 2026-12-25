@@ -168,7 +168,7 @@ What if target XOR is zero?
 <details class="answer">
 <summary>Equal values</summary>
 
-Then count pairs of equal values at different positions.
+Then count pairs of equal values at different positions, because `a XOR b = 0` means exactly `a = b`.
 
 </details>
 

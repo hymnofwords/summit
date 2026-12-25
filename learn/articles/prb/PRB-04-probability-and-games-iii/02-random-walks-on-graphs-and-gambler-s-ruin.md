@@ -277,10 +277,10 @@ Each round also has a chance of a draw, which leaves the tickets unchanged. Pred
 
 ### Variants and extensions
 
-- **Expected duration.**
-- **One barrier.**
-- **Walk on a cycle.**
-- **Unequal odds per state.**
+- **How long does it last?** With fair steps between 0 and `N`, the expected time from `k` is `k·(N − k)`.
+- **Only one barrier.** A fair walk reaches 0 with certainty in the end, but the expected time is infinite.
+- **On a circle.** Cut it at the target. The walk becomes a line with two barriers.
+- **Different odds per place.** The differences `h(k + 1) − h(k)` form a product of quotients `qₖ/pₖ`. Prefix sums give all answers.
 
 ### What to practise next
 

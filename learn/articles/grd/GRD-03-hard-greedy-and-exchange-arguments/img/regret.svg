@@ -1,14 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="A sale that can move">
-<title>A sale that can move</title>
-<desc>The sold price goes back as a token.</desc>
-<rect x="109" y="80" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="174" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">buy 1</text>
-<rect x="255" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="320" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sell 2</text>
-<line x1="239" y1="102" x2="255" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="249,96 255,102 249,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="401" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="466" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">move to 10</text>
-<line x1="385" y1="102" x2="401" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="395,96 401,102 395,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Two small profits make one large one">
+<title>Two small profits make one large one</title>
+<desc>A price axis with 1, 2 and 10. Selling at 2 earns 1. Using the slip and selling at 10 earns 8 more. Together 9, the same as buying at 1 and selling at 10.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two small profits make one large one</text>
+<line x1="70" y1="120" x2="590" y2="120" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<circle cx="120" cy="120" r="6" fill="var(--dg-accent)" stroke="none"/>
+<text x="120" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="120" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">buy</text>
+<circle cx="170" cy="120" r="6" fill="var(--dg-accent)" stroke="none"/>
+<text x="170" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="192" y="162" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">sell, get a slip</text>
+<circle cx="570" cy="120" r="6" fill="var(--dg-accent)" stroke="none"/>
+<text x="570" y="144" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<text x="570" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">better price</text>
+<path d="M120 104 v-6 H167 v6" fill="none" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="143.5" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">+1</text>
+<path d="M173 104 v-6 H570 v6" fill="none" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="371.5" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">slip used: +8</text>
+<path d="M120 178 v6 H570 v-6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="345" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">as if sold at 10 at once: 10 - 1 = 9</text>
+<text x="320" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the slip is the number 2 in the heap: whoever takes it out pays 2 and may sell later</text>
 </svg>

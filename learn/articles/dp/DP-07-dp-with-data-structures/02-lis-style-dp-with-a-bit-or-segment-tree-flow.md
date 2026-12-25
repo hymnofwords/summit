@@ -199,7 +199,7 @@ A student sorts the lanterns by height and then runs the DP. Why is it wrong?
 <details class="answer">
 <summary>What did sorting destroy?</summary>
 
-The street order. Sorting lets a chain use lanterns out of order.
+A chain must follow the order in the street. After sorting, it could pick a lantern on the left after one on the right.
 
 </details>
 

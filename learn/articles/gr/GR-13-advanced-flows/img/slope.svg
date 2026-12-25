@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="A convex curve">
-<title>A convex curve</title>
-<desc>Cost against flow bends upward.</desc>
-<line x1="100" y1="200" x2="540" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="534,194 540,200 534,206" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="100" y1="200" x2="100" y2="30" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="94,36 100,30 106,36" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="100" y1="200" x2="260" y2="170" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="260" y1="170" x2="380" y2="120" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="380" y1="120" x2="480" y2="40" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<text x="320" y="225" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">flow</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Cheap crates first, then dear ones">
+<title>Cheap crates first, then dear ones</title>
+<desc>Total cost above the number of crates with corners 0 0, 2 4 and 3 9. The first piece rises by 2 per crate, the second by 5.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Cheap crates first, then dear ones</text>
+<line x1="100" y1="270" x2="474" y2="270" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="100" y1="270" x2="100" y2="53.8" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="100.0,270.0 320.0,178.0 430.0,63.0" fill="none" stroke="var(--dg-accent)" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100" cy="270" r="6" fill="var(--dg-accent)" stroke="none"/>
+<circle cx="320" cy="178" r="6" fill="var(--dg-accent)" stroke="none"/>
+<circle cx="430" cy="63" r="6" fill="var(--dg-accent)" stroke="none"/>
+<circle cx="210" cy="224" r="5" fill="var(--dg-ok)" stroke="none"/>
+<text x="200" y="212" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-ok)">one crate: 2</text>
+<text x="310" y="166" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-accent)">corner (2, 4)</text>
+<text x="418" y="63" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-accent)">corner (3, 9)</text>
+<text x="265" y="228.6" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">2 per crate</text>
+<text x="392" y="141.2" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">5 per crate</text>
+<text x="100" y="288" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="210" y="288" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<text x="320" y="288" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="430" y="288" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">across: crates; up: total cost. The slope never falls, so corners are enough</text>
 </svg>

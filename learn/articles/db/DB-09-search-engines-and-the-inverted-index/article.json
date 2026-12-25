@@ -1,0 +1,25 @@
+{
+  "id": "DB-09",
+  "title": "Search engines and the inverted index",
+  "aliases": ["inverted index", "full-text search", "postings list", "tokenization", "tokenisation", "stemming", "lemmatization", "stopwords", "TF-IDF", "BM25", "skip list", "gap encoding", "varbyte", "phrase query", "positional index", "fuzzy search", "FST", "Elasticsearch", "Lucene", "WAND"],
+  "summaryLine": "Text analysis and normalisation; inverted indexes and postings lists; boolean intersection, skip pointers and gap compression; TF-IDF and BM25 ranking; phrase, fuzzy and distributed search.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DB-04", "STR-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-09.01", "DB-09.02", "DB-09.03", "DB-09.04", "DB-09.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Introduction to Information Retrieval (Manning, Raghavan, Schütze)", "url": "https://nlp.stanford.edu/IR-book/", "kind": "reference" },
+    { "title": "Wikipedia: Inverted index", "url": "https://en.wikipedia.org/wiki/Inverted_index", "kind": "reference" },
+    { "title": "Wikipedia: Okapi BM25", "url": "https://en.wikipedia.org/wiki/Okapi_BM25", "kind": "reference" },
+    { "title": "Apache Lucene Documentation", "url": "https://lucene.apache.org/core/documentation.html", "kind": "reference" }
+  ],
+  "related": ["DB-04", "DB-08", "STR-01", "DS-01"]
+}

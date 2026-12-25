@@ -1,18 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Gain first, then spend">
-<title>Gain first, then spend</title>
-<desc>Gaining tasks by low need, then costly ones keeping reserve.</desc>
-<rect x="80" y="70" width="115" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="137.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">easy gain</text>
-<rect x="209" y="70" width="115" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="266.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">hard gain</text>
-<line x1="195" y1="91" x2="209" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="203,85 209,91 203,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="338" y="70" width="115" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="395.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">loss, high floor</text>
-<line x1="324" y1="91" x2="338" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="332,85 338,91 332,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="467" y="70" width="115" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="524.5" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">loss, low floor</text>
-<line x1="453" y1="91" x2="467" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="461,85 467,91 461,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Take the gain first">
+<title>Take the gain first</title>
+<desc>Loss first: start 8, then 3, then 5. Gain first: start 3, then 5, then 0. The loss needs 5 and costs 5, the gain needs 3 and gives 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Take the gain first</text>
+<text x="175" y="60" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">loss first: start with 8</text>
+<line x1="64" y1="226" x2="288" y2="226" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<rect x="70" y="82" width="62" height="144" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="101" y="159.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="101" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+<rect x="144" y="172" width="62" height="54" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="175" y="204.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="175" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after loss</text>
+<rect x="218" y="136" width="62" height="90" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="249" y="186.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="249" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after gain</text>
+<text x="475" y="60" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">gain first: start with 3</text>
+<line x1="364" y1="226" x2="588" y2="226" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<rect x="370" y="172" width="62" height="54" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="401" y="204.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="401" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+<rect x="444" y="136" width="62" height="90" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="475" y="186.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="475" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after gain</text>
+<text x="549" y="218" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="549" y="244" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after loss</text>
+<text x="320" y="278" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">loss: needs 5, changes by -5.   gain: needs 3, changes by +2</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">gains by rising need, then losses by falling need + change</text>
 </svg>

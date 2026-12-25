@@ -1,0 +1,60 @@
+{
+  "id": "ADV-05",
+  "title": "Computing together without sharing",
+  "aliases": [
+    "MPC",
+    "SMPC",
+    "garbled circuits",
+    "Yao",
+    "free-XOR",
+    "half-gates",
+    "GMW",
+    "BGW",
+    "Beaver triples",
+    "SPDZ",
+    "PSI",
+    "Private Set Intersection",
+    "Millionaires problem"
+  ],
+  "summaryLine": "Compute functions on private inputs nobody reveals using Yao's garbled circuits (free-XOR, half-gates), GMW, BGW, Beaver triples, SPDZ and Private Set Intersection.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "ADV-02",
+    "PUB-04"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-05.01",
+    "ADV-05.02",
+    "ADV-05.03",
+    "ADV-05.04",
+    "ADV-05.05",
+    "ADV-05.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Yao (1986) — How to Generate and Exchange Secrets",
+      "url": "https://ieeexplore.ieee.org/document/4568207",
+      "kind": "reference"
+    },
+    {
+      "title": "Zahur, Rosulek & Evans (2015) — Two Halves Make a Whole (Half-Gates)",
+      "url": "https://eprint.iacr.org/2014/756",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADV-01",
+    "ADV-02",
+    "ADV-06",
+    "ADV-07"
+  ]
+}

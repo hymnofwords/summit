@@ -1,0 +1,58 @@
+{
+  "id": "SYM-10",
+  "title": "Museum of stream ciphers I: shift registers",
+  "aliases": [
+    "LFSR",
+    "primitive polynomial",
+    "Berlekamp-Massey",
+    "Geffe generator",
+    "shrinking generator",
+    "self-shrinking generator",
+    "A5/1",
+    "A5/2",
+    "E0",
+    "Trivium",
+    "Grain",
+    "correlation attack"
+  ],
+  "summaryLine": "How LFSRs, combiners, irregular clocking, GSM A5/1, Bluetooth E0, Trivium and Grain work—and how correlation and Berlekamp-Massey attacks break weak designs.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "SYM-01",
+    "PRB-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-10.01",
+    "SYM-10.02",
+    "SYM-10.03",
+    "SYM-10.04",
+    "SYM-10.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "eSTREAM Portfolio — Trivium and Grain Hardware Stream Ciphers",
+      "url": "https://www.ecrypt.eu.org/stream/",
+      "kind": "reference"
+    },
+    {
+      "title": "Siegenthaler (1985) — Decrypting a Class of Stream Ciphers Using Ciphertext Only",
+      "url": "https://ieeexplore.ieee.org/document/1057043",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SYM-01",
+    "SYM-06",
+    "SYM-11",
+    "CRY-03"
+  ]
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-label="zk-SNARK pipeline from program to fast verifier">
+<title>zk-SNARK Pipeline</title>
+<desc>Five-stage horizontal pipeline: Program with secret witness feeds Arithmetic Circuit, then R1CS and QAP polynomial equations, then Prover producing succinct proof pi, then Fast Verifier checking in milliseconds.</desc>
+<text x="360" y="32" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">The zk-SNARK Pipeline: Computation → Tiny Proof</text>
+<text x="360" y="52" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">Proves f(pub, secret w) = y ran faithfully without revealing witness w</text>
+
+<rect x="28" y="88" width="110" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="83" y="114" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Program</text>
+<text x="83" y="132" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">public inputs</text>
+<text x="83" y="146" font-size="10.5" text-anchor="middle" fill="var(--dg-accent)">+ witness w</text>
+
+<line x1="138" y1="124" x2="162" y2="124" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="155,119 162,124 155,129" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="164" y="88" width="114" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="221" y="114" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Circuit</text>
+<text x="221" y="132" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">+ and × gates</text>
+<text x="221" y="146" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">over F_p</text>
+
+<line x1="278" y1="124" x2="302" y2="124" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="295,119 302,124 295,129" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="304" y="88" width="120" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="364" y="114" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">R1CS / QAP</text>
+<text x="364" y="132" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">L·R − O = H·Z</text>
+<text x="364" y="146" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">polynomials</text>
+
+<line x1="424" y1="124" x2="448" y2="124" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="441,119 448,124 441,129" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+
+<rect x="450" y="88" width="106" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="503" y="114" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Proof π</text>
+<text x="503" y="132" font-size="10.5" text-anchor="middle" fill="var(--dg-text)">~128–800 B</text>
+<text x="503" y="146" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">non-interactive</text>
+
+<line x1="556" y1="124" x2="580" y2="124" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="573,119 580,124 573,129" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+
+<rect x="582" y="88" width="110" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="637" y="114" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Verifier</text>
+<text x="637" y="132" font-size="10.5" text-anchor="middle" fill="var(--dg-accent)">~1–3 ms</text>
+<text x="637" y="146" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">accept / reject</text>
+
+<rect x="44" y="182" width="632" height="38" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="360" y="205" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Schwartz–Zippel lemma: checking L(r)·R(r) − O(r) = H(r)·Z(r) at one random r catches fraud w.p. ≥ 1 − d/p</text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "id": "HSH-02",
+  "title": "Inside hash functions",
+  "aliases": [
+    "SHA-256",
+    "SHA-3",
+    "Keccak",
+    "MD5",
+    "SHA-1",
+    "sponge",
+    "Merkle-Damgard",
+    "SHAKE"
+  ],
+  "summaryLine": "Build SHA-256 and SHA-3 and see how MD5 and SHA-1 fell.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "HSH-01 (forward)",
+    "BITS-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "HSH-02.01",
+    "HSH-02.02",
+    "HSH-02.03",
+    "HSH-02.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

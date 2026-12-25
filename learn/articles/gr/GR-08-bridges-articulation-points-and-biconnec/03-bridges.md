@@ -156,7 +156,7 @@ A bridge with `s` vertices on its lower side separates `s · (n - s)` pairs. In 
 > For `1-2` and `3-4` there are two bridges, but a walk from 1 finds one. The loop over all start vertices is easy to forget, because most samples are connected. Test with two separate edges.
 
 > [!watch] Printing endpoints in the wrong order
-> Many statements want the input order or a sorted pair. Store ids and print from the input.
+> The input says `7 6`, and your walk goes from 6 to 7, so you print `6 7`. Some judges compare the text, and the right bridge is rejected. The direction of the walk has nothing to do with the input. Store the edge number, and print the ends as given, or sorted if the statement says so.
 
 > [!watch] Taking "no bridge" for "hard to disconnect"
 > A ring of six vertices has no bridge. Cut two of its edges and it falls apart. Bridges answer the question for **one** failure. For two failures you need 3-edge-connectivity, or random labels on the edges.
@@ -256,10 +256,10 @@ Ask for edges whose removal increases the distance between vertex 1 and vertex `
 
 ### Variants and extensions
 
-- **Bridge tree** from 2-edge-connected components.
-- **Pairs separated** by subtree sizes.
-- **Incremental bridges** with disjoint sets.
-- **Orientation** of bridgeless graphs.
+- **Bridge tree.** Shrink everything that holds together without bridges. The bridges form a tree ([[GR-08.05]]).
+- **How many pairs does a bridge separate?** `s·(n − s)`, with `s` the size of the subtree below the bridge.
+- **Edges that only arrive.** Keep the components in a DSU. A new edge inside one tree joins all components on the path between its ends.
+- **One-way streets.** A connected graph without bridges can be directed so that everybody reaches everybody ([[GR-08.07]]).
 
 ### What to practise next
 

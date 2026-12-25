@@ -276,10 +276,10 @@ Count partitions into distinct parts instead. Predict. It becomes a 0/1 knapsack
 
 ### Variants and extensions
 
-- **Exactly k parts.**
-- **Distinct or odd parts.**
-- **Pentagonal theorem.**
-- **Gray-code order for set partitions.**
+- **Exactly `k` parts.** Take 1 from each part: `p(n, k) = p(n − 1, k − 1) + p(n − k, k)`. Either a part 1 vanishes or all parts shrink.
+- **Different parts or odd parts.** There are equally many partitions of both kinds. For 5: `5, 4+1, 3+2` and `5, 3+1+1, 1+1+1+1+1`.
+- **Pentagonal numbers.** Euler's recurrence finds `p(n)` with about `√n` terms per value ([[CMB-07.06]]).
+- **Small changes for set partitions.** Restricted growth strings can be listed so that each step moves only one element to another block.
 
 ### What to practise next
 

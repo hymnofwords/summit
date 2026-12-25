@@ -1,0 +1,25 @@
+{
+  "id": "DIS-05",
+  "title": "Replication and consistency",
+  "aliases": ["replication", "consistency", "leader follower", "WAL", "read your writes", "monotonic reads", "multi-leader", "CRDT", "G-Counter", "OR-Set", "leaderless", "quorum", "Merkle tree", "linearizability", "serializability", "CAP", "PACELC"],
+  "summaryLine": "Single-leader, multi-leader and leaderless replication; session guarantees; CRDTs; Dynamo quorums and Merkle trees; and linearizability, serializability, CAP and PACELC.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["DIS-03", "DIS-04", "DB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-05.01", "DIS-05.02", "DIS-05.03", "DIS-05.04", "DIS-05.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "DeCandia et al. (2007): Dynamo: Amazon's Highly Available Key-Value Store", "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf", "kind": "reference" },
+    { "title": "Shapiro et al. (2011): Conflict-Free Replicated Data Types", "url": "https://hal.inria.fr/inria-00555588/document", "kind": "reference" },
+    { "title": "Jepsen: Consistency Models", "url": "https://jepsen.io/consistency", "kind": "reference" },
+    { "title": "Abadi (2012): Consistency Tradeoffs in Modern Distributed Database System Design (PACELC)", "url": "https://www.cs.umd.edu/~abadi/papers/abadi-pacelc.pdf", "kind": "reference" }
+  ],
+  "related": ["DIS-03", "DIS-04", "DIS-06", "DIS-07", "DB-01"]
+}

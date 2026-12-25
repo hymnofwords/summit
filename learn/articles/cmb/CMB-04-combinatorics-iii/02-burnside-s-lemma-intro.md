@@ -274,10 +274,10 @@ Exactly two beads are red, the rest blue, `n = 6`. Predict the count. Only rotat
 
 ### Variants and extensions
 
-- **Pólya's theorem** tracks colour counts with polynomials.
-- **Cube face colourings** with 24 rotations.
-- **Graphs up to isomorphism** for tiny sizes.
-- **Grids** under rotation, next but one section.
+- **Pólya's theorem.** Replace each cycle of length `ℓ` by `xˡ + yˡ + …`. The result tells how many patterns use each number of each colour ([[CMB-05.01]]).
+- **Cubes.** A cube has 24 rotations. Counting the face cycles of each gives `(k⁶ + 3k⁴ + 12k³ + 8k²)/24` colourings with `k` colours.
+- **Graphs without names.** The group is all `n!` renamings, acting on pairs of vertices. For small `n`, group the renamings by cycle type.
+- **Grids.** A square grid has four rotations. See [[CMB-04.04]].
 
 ### What to practise next
 

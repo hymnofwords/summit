@@ -260,8 +260,8 @@ Some drops must be visited before others. Predict where the rule goes. Extend to
 ### Variants and extensions
 
 - **Broken profile** DP for tilings on narrow grids.
-- **Steiner trees** over terminal subsets.
-- **Sum over subsets** transforms.
+- **Joining `k` points in a graph.** For `k ≤ 12` or so, a DP over subsets of the points works ([[RARE-10.01]]).
+- **Sums over all subsets.** With `n ≤ 20`, a table of `2ⁿ` entries can be summed in `n·2ⁿ` steps ([[ALG-03.05]]).
 - **Inclusion and exclusion** to count paths with less memory.
 
 ### What to practise next

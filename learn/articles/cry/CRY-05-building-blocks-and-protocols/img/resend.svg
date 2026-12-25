@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="The resend attack">
+<title>The resend attack</title>
+<desc>Mallory records the message from Alice, sends it to Bob as their own and reads the secret from the receipt.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">an automatic receipt gives the secret away</text>
+<rect x="30" y="120" width="130" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="120" width="130" height="54" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="95" y="152.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Alice</text>
+<rect x="300" y="46" width="140" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="300" y="46" width="140" height="54" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="370" y="69.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Mallory</text>
+<text x="370" y="85.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">records</text>
+<rect x="560" y="120" width="130" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="560" y="120" width="130" height="54" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="625" y="143.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Bob</text>
+<text x="625" y="159.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">auto-replies</text>
+<line x1="162" y1="147" x2="558" y2="147" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="551.2,151.2 558,147 551.2,142.8" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="140" font-size="12" font-weight="600" text-anchor="middle" fill="var(--ok-text)">1. secret message</text>
+<line x1="440" y1="80" x2="600" y2="118" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="592.4,120.5 600,118 594.3,112.4" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="92" font-size="12" font-weight="600" text-anchor="middle" fill="var(--danger-text)">2. resend</text>
+<line x1="575" y1="176" x2="420" y2="232" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="425.0,225.7 420,232 427.8,233.6" fill="none" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="497.5" y="197" font-size="12" font-weight="600" text-anchor="middle" fill="var(--rank-violet)">3. receipt</text>
+<rect x="280" y="210" width="140" height="50" rx="10" fill="var(--dg-node)"/>
+<rect x="280" y="210" width="140" height="50" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="350" y="231.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Mallory</text>
+<text x="350" y="247.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">reads it</text>
+</svg>

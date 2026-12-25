@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Single-tape Turing machine with tape cells, read-write head, and transition table">
+<title>Turing Machine Model</title>
+<desc>An infinite tape of cells containing 0, 1, 1, 0, x, and blanks. A read-write head highlights cell 3 and connects to a finite control box next to a sample transition table.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Turing Machine: Infinite Tape, Read/Write Head, and Finite Control</text>
+<!-- Tape cells: 10 cells x 50px from x=90 to x=590 -->
+<rect x="90" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="140" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="190" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="240" y="50" width="50" height="44" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="290" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="340" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="390" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="440" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="490" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<rect x="540" y="50" width="50" height="44" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<!-- Symbols -->
+<text x="115" y="77" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x</text>
+<text x="165" y="77" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="215" y="77" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="265" y="77" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0</text>
+<text x="315" y="77" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="365" y="77" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="415" y="77" font-size="15" text-anchor="middle" fill="var(--dg-muted)">⊔</text>
+<text x="465" y="77" font-size="15" text-anchor="middle" fill="var(--dg-muted)">⊔</text>
+<text x="515" y="77" font-size="15" text-anchor="middle" fill="var(--dg-muted)">⊔</text>
+<text x="565" y="77" font-size="15" text-anchor="middle" fill="var(--dg-muted)">⊔</text>
+<text x="615" y="77" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">...</text>
+<text x="58" y="76" font-size="11" text-anchor="middle" fill="var(--dg-muted)">tape</text>
+<!-- Read/Write Head arrow -->
+<line x1="265" y1="142" x2="265" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2.2"/>
+<polyline points="258,108 265,100 272,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="336" y="124" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">read/write head (L / R)</text>
+<!-- Finite Control box -->
+<rect x="90" y="144" width="215" height="98" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="197" y="169" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Finite Control</text>
+<text x="197" y="193" font-size="12" text-anchor="middle" fill="var(--dg-text)">current state: q1</text>
+<text x="197" y="213" font-size="11" text-anchor="middle" fill="var(--dg-muted)">reads '0' → writes 'x', moves R</text>
+<text x="197" y="230" font-size="11" text-anchor="middle" fill="var(--dg-muted)">next state: q2</text>
+<!-- Connecting arrow control -> table -->
+<line x1="305" y1="193" x2="346" y2="193" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<polyline points="339,187 346,193 339,199" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Transition table -->
+<rect x="350" y="144" width="316" height="98" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="350" y1="170" x2="666" y2="170" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="485" y1="144" x2="485" y2="242" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="417" y="161" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">δ(state, read)</text>
+<text x="575" y="161" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(next, write, dir)</text>
+<text x="417" y="189" font-size="12" text-anchor="middle" fill="var(--dg-text)">(q0, 0)</text>
+<text x="575" y="189" font-size="12" text-anchor="middle" fill="var(--dg-text)">(q1, x, R)</text>
+<rect x="351" y="196" width="314" height="22" fill="var(--dg-node-hi)"/>
+<line x1="485" y1="196" x2="485" y2="218" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="417" y="211" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">(q1, 0)</text>
+<text x="575" y="211" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">(q2, x, R)</text>
+<text x="417" y="233" font-size="12" text-anchor="middle" fill="var(--dg-text)">(q1, ⊔)</text>
+<text x="575" y="233" font-size="12" text-anchor="middle" fill="var(--dg-text)">(q_acc, ⊔, L)</text>
+<text x="360" y="256" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Configuration: u q v  (left tape u, head at first symbol of v, state q)</text>
+</svg>

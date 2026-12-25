@@ -246,8 +246,8 @@ Allow only **two** literals per clause. Predict whether the problem stays hard. 
 
 ### Variants and extensions
 
-- **2-SAT** and Horn formulas are polynomial.
-- **Counting** satisfying assignments is harder still.
+- **Easy relatives.** With two literals per rule the question is easy ([[GR-11.01]]). It is also easy if each rule has at most one literal without "not" (Horn formulas).
+- **Counting is harder.** Finding one solution of a 2-SAT formula is easy, but no fast method is known for counting all of them.
 - **Approximation** gives answers with a guaranteed quality for some hard problems.
 - **Randomised search** works well on many practical instances.
 

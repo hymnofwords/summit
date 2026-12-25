@@ -1,0 +1,25 @@
+{
+  "id": "CMP-02",
+  "title": "Lexing: from characters to tokens",
+  "aliases": ["lexer", "scanner", "tokenizer", "lexeme", "tokens", "regular languages", "NFA", "DFA", "Thompson construction", "subset construction", "Hopcroft minimization", "maximal munch", "longest match", "lexer hack", "indentation lexing"],
+  "summaryLine": "Tokens and regular languages, Thompson NFA construction, subset construction and Hopcroft DFA minimisation, maximal munch, and tricky real-world lexers.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["CMP-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["CMP-02.01", "CMP-02.02", "CMP-02.03", "CMP-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Lexical analysis", "url": "https://en.wikipedia.org/wiki/Lexical_analysis", "kind": "reference" },
+    { "title": "Wikipedia: Thompson's construction", "url": "https://en.wikipedia.org/wiki/Thompson%27s_construction", "kind": "reference" },
+    { "title": "Wikipedia: Powerset construction", "url": "https://en.wikipedia.org/wiki/Powerset_construction", "kind": "reference" },
+    { "title": "Regular Expression Matching Can Be Simple And Fast (Russ Cox)", "url": "https://swtch.com/~rsc/regexp/regexp1.html", "kind": "reference" }
+  ],
+  "related": ["CMP-01", "CMP-03"]
+}

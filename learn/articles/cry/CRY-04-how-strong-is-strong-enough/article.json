@@ -1,0 +1,20 @@
+{
+  "id": "CRY-04",
+  "title": "How strong is strong enough?",
+  "aliases": ["key length", "brute force", "birthday attack", "security level", "complexity classes"],
+  "summaryLine": "Turn \"128-bit security\" into work, and choose a key length for a stated secret and lifetime.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": ["CRY-01", "CPX-01 (forward)", "PRB-03 (forward)"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["CRY-04.01", "CRY-04.02", "CRY-04.03", "CRY-04.04", "CRY-04.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": ["CRY-01"]
+}

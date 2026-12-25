@@ -181,7 +181,7 @@ To build a permutation with a wanted property, first choose the cycle lengths, t
 > `swap(p[i], p[p[i]])` works, because both references are fixed before the exchange. Written by hand as `t = p[i]; p[i] = p[p[i]]; p[p[i]] = t;` it fails, since `p[i]` has already changed in the third step.
 
 > [!watch] Overflow in the least common multiple
-> The product of cycle lengths leaves 64 bits quickly. If the remainder of the least common multiple is wanted, combine the prime powers.
+> A permutation of 381 numbers can have loops of the lengths 2, 3, 5, 7 and so on up to 53. Their least common multiple no longer fits in 64 bits. If only the remainder is wanted, you must not reduce before taking a gcd. Take the highest power of each prime, and multiply these modulo `p`.
 
 ### Check yourself
 

@@ -1,0 +1,62 @@
+{
+  "id": "SYM-08",
+  "title": "Encrypting more than once",
+  "aliases": [
+    "double encryption",
+    "meet-in-the-middle",
+    "3DES",
+    "Triple DES",
+    "EDE",
+    "Sweet32",
+    "key whitening",
+    "DES-X",
+    "Even-Mansour",
+    "cascade encryption"
+  ],
+  "summaryLine": "Why double encryption only adds one bit of security, how 3DES, DES-X whitening, Even-Mansour and cipher cascades really behave.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [
+    "SYM-04",
+    "SYM-02"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-08.01",
+    "SYM-08.02",
+    "SYM-08.03",
+    "SYM-08.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "NIST Withdrawal Notice for Triple DES (SP 800-67 Rev. 2)",
+      "url": "https://csrc.nist.gov/news/2023/nist-to-withdraw-sp-800-67-rev-2",
+      "kind": "reference"
+    },
+    {
+      "title": "Sweet32: Birthday Attacks on 64-bit Block Ciphers (Bhargavan & Leurent, 2016)",
+      "url": "https://sweet32.info/",
+      "kind": "reference"
+    },
+    {
+      "title": "Even & Mansour (1997) — A Construction of a Cipher from a Single Pseudorandom Permutation",
+      "url": "https://link.springer.com/article/10.1007/s001459900025",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SYM-02",
+    "SYM-03",
+    "SYM-06",
+    "SYM-07",
+    "SYM-09",
+    "PUB-06"
+  ]
+}

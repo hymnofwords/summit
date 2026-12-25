@@ -228,9 +228,9 @@ Suppose edge weights change over time but never become negative after reweightin
 
 ### Variants and extensions
 
-- All pairs on sparse graphs.
-- Potentials inside min cost flow.
-- Consistent heuristics as potentials.
+- **All pairs.** Johnson needs one Bellman–Ford and `n` runs of Dijkstra. On sparse graphs that beats Floyd–Warshall.
+- **Inside min-cost flow.** The same prices keep all reduced costs at 0 or more, so that Dijkstra works in every round ([[GR-13.01]]).
+- **Search with a guess.** A consistent guess `h` is also a set of prices: `A*` is Dijkstra on `w + h(v) − h(u)` ([[RARE-17.01]]).
 - Negative cycle detection with the same first pass.
 
 ### What to practise next

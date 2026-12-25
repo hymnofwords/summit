@@ -1,0 +1,38 @@
+{
+  "id": "SEC-10",
+  "title": "Wireless security",
+  "aliases": [
+    "Wi-Fi security",
+    "WEP",
+    "WPA",
+    "WPA2",
+    "WPA3",
+    "deauthentication",
+    "evil twin",
+    "Aircrack-ng"
+  ],
+  "summaryLine": "Understand what a radio network gives away, why old protections failed and how to set up your own.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SEC-06 (forward)",
+    "SYM-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SEC-10.01",
+    "SEC-10.02",
+    "SEC-10.03",
+    "SEC-10.04",
+    "SEC-10.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

@@ -264,10 +264,10 @@ Compute the block once, before sorting, and give it a name. Clamp it to at least
 
 ### Variants and extensions
 
-- **Mo with updates** and `n^{2/3}`.
+- **With changes.** There are three pointers. Blocks of size `n^(2/3)` balance them, and the total is about `n^(5/3)` ([[DS-16.01]]).
 - **Value blocks** for cheap updates and slower reads.
-- **Cube-root splits** for three costs.
-- **Self-tuning** by timing a few sizes.
+- **Three costs.** If three terms compete, set two of them equal first and then check the third. Cube roots appear instead of square roots.
+- **Measure.** Time the program with half and with double the block size on a large random input, and keep the best.
 
 ### What to practise next
 

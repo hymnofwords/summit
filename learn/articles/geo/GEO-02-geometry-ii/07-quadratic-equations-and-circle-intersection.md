@@ -100,6 +100,10 @@ Rules to remember:
 
 ### Two circles
 
+Take two circles of radius 5 with the centres (0, 0) and (8, 0). First walk from one centre to the foot, the point where the line through the crossings cuts the line of centres. Then step sideways by the half chord. The right triangle with the sides 4, 3 and 5 gives both steps.
+
+![Two circles of radius 5 with centres 8 apart: the foot is half way, and the crossings are 3 above and 3 below it.](img/circle.svg)
+
 {{code: GEO-02/circle.teach.cpp region=solve}}
 
 The first returned point lies to the left of the direction from the first centre to the second. Tangent circles are detected exactly, so they give one point, not two almost equal ones. This code was tested on all the cases of apart, nested, tangent inside, tangent outside, crossing and identical, against a second method that uses angles.
@@ -263,10 +267,10 @@ The coefficients are real numbers, not integers. Predict. The discriminant canno
 
 ### Variants and extensions
 
-- **Line and circle.**
-- **Stable Heron** for thin triangles.
-- **Welford** update for variance.
-- **Kahan summation** for long sums.
+- **Line and circle.** Put the line into the circle's equation. The sign of the discriminant tells whether they meet in 0, 1 or 2 points ([[GEO-03.04]]).
+- **Thin triangles.** Sort `a ≥ b ≥ c` and use `¼√((a+(b+c))(c−(a−b))(c+(a−b))(a+(b−c)))`. The brackets matter.
+- **Variance in one pass.** Welford updates the mean first and then adds `(x − old mean)(x − new mean)`. No large squares are subtracted.
+- **Long sums.** Kahan keeps the lost low digits in a second variable and adds them in the next step.
 
 ### What to practise next
 

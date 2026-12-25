@@ -1,0 +1,25 @@
+{
+  "id": "CMP-05",
+  "title": "Intermediate code and optimisation",
+  "aliases": ["intermediate representation", "three-address code", "TAC", "basic block", "control-flow graph", "CFG", "SSA", "static single assignment", "phi function", "dominance frontier", "LLVM IR", "dataflow analysis", "live variables", "reaching definitions", "available expressions", "LICM", "DCE", "CSE", "strength reduction", "inlining", "SROA", "phase ordering", "undefined behavior"],
+  "summaryLine": "Three-address code, CFGs, dominance and SSA/LLVM IR; lattice dataflow analysis; classic local and loop optimisations including LICM and DCE; and inlining, escape analysis and UB.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["CMP-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["CMP-05.01", "CMP-05.02", "CMP-05.03", "CMP-05.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Static single-assignment form", "url": "https://en.wikipedia.org/wiki/Static_single-assignment_form", "kind": "reference" },
+    { "title": "LLVM Language Reference Manual", "url": "https://llvm.org/docs/LangRef.html", "kind": "reference" },
+    { "title": "Wikipedia: Data-flow analysis", "url": "https://en.wikipedia.org/wiki/Data-flow_analysis", "kind": "reference" },
+    { "title": "Wikipedia: Loop-invariant code motion", "url": "https://en.wikipedia.org/wiki/Loop-invariant_code_motion", "kind": "reference" }
+  ],
+  "related": ["CMP-04", "CMP-06"]
+}

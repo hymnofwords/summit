@@ -233,7 +233,7 @@ Ask for only whether at least k units can travel. Stop the loop once the total r
 ### Variants and extensions
 
 - Ford–Fulkerson with depth first search for small answers.
-- Capacity scaling for large capacities.
+- **Large steps first.** Use only edges with at least `Δ` left, start with a large power of two and halve it. That needs about `m log C` rounds.
 - Dinic groups all shortest paths of one length into one phase.
 
 ### What to practise next

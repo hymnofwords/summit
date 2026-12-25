@@ -150,7 +150,7 @@ The last two lines are easy to forget. For `g_j = 1` for all `j`, `f_i` is a pre
 ### Mistakes and misconceptions
 
 > [!watch] Solving the right half before passing on
-> Then the leaves of the right half are read before their contributions have arrived. Everything after `mid` is wrong.
+> In the example, `f_2 = f_1 + f_0`. If you solve [2, 4) directly after [0, 2), `f_2` is read as 0, because nothing has been passed on yet. Everything after the middle is then wrong. The order is always: left half, pass on to the right, right half.
 
 > [!watch] One product for everything
 > `f` is unknown at the start. A product with zeros in place of the unknown values gives only the contribution of `f_0`.

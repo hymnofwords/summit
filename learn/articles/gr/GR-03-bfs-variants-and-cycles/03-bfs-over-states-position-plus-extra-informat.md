@@ -186,13 +186,13 @@ The program was compared with a plain one that relaxes the distance of every `(c
 > If `dist` is indexed by the cell alone, a cell reached first with many breaks used blocks a later, cheaper visit with fewer used. The answer may be too large or `-1`. Index by the whole state.
 
 > [!watch] Forgetting to count the states
-> Ten million states may be fine; a billion are not. Estimate `positions × extra` before writing code.
+> The grid has 1000 × 1000 cells, and up to 1000 walls may be broken. "BFS is linear", you say. But the states are (cell, breaks): 10^9 of them, and an `int` for each needs 4 GB. With at most 10 breaks it would be 11 million, and fine. Multiply `positions × extra` before you write code.
 
 > [!watch] Putting too much into the state
 > Storing the whole path, or a counter that does not affect the future, multiplies the states for nothing. Keep only what changes the set of moves or the goal.
 
 > [!watch] Testing the goal on a single state
-> In the wall problem there is one goal state per layer. Test the cell, not `(cell, k)`.
+> The grid has two open cells and no wall, and `k = 1`. The walk needs one step and breaks nothing, so it arrives in the layer "0 broken". If you look only at (goal, 1 broken), this state is never reached, and you print −1. Stop when the **cell** is the goal, in any layer.
 
 > [!watch] Encoding with the wrong base
 > The index `cell * (k + 1) + used` needs `k + 1` slots because `used` can be `0` to `k` inclusive. Using `k` as the base collides two states.

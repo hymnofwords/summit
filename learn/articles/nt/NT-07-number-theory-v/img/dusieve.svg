@@ -1,13 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Same quotient, one step">
-<title>Same quotient, one step</title>
-<desc>All divisors giving the same quotient are handled together.</desc>
-<rect x="80" y="90" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="100" y="115.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q=6</text>
-<rect x="130" y="90" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="150" y="115.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q=3</text>
-<rect x="180" y="90" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="200" y="115.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q=2</text>
-<rect x="230" y="90" width="130" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="295" y="115.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q=1</text>
-<text x="320" y="190" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">about 2 root n distinct quotients</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="21 cut into sums you already know">
+<title>21 cut into sums you already know</title>
+<desc>The number 21 as a bar with parts 12, 4, 2, 1, 1, 1 for the quotients 6, 3, 2, 1, 1, 1.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">21 cut into sums you already know</text>
+<rect x="63" y="104" width="286" height="44" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="206" y="131.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<text x="206" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">d = 1</text>
+<text x="206" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sum up to 6</text>
+<rect x="351" y="104" width="94" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="398" y="131.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="398" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">d = 2</text>
+<text x="398" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sum up to 3</text>
+<rect x="447" y="104" width="46" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="131.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="470" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">d = 3</text>
+<text x="470" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">to 2</text>
+<rect x="495" y="104" width="22" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="506" y="131.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="506" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="506" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="519" y="104" width="22" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="131.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="530" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<text x="530" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="543" y="104" width="22" height="44" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="554" y="131.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="554" y="92" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<text x="554" y="170" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<path d="M62 184 v6 H566 v-6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="314" y="206" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1 + 2 + 3 + 4 + 5 + 6 = 21</text>
+<text x="320" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">wanted: 21 - 4 - 2 - 1 - 1 - 1 = 12</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the quotients 6 / d repeat, so only a few different sums are needed</text>
 </svg>

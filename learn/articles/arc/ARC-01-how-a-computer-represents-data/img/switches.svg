@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="One byte as eight switches">
+<title>One byte as eight switches</title>
+<desc>Eight switches with place values 128, 64, 32, 16, 8, 4, 2 and 1. The switches for 64, 8 and 1 are on, so the byte holds 73.</desc>
+<defs><radialGradient id="o-amber" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.28"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0"/></radialGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--champagne)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--champagne)" stop-opacity="0.06"/></linearGradient></defs>
+<ellipse cx="360" cy="130" rx="330" ry="110" fill="url(#o-amber)"/>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">eight switches, each worth twice the one to its right</text>
+<text x="78" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">128</text>
+<rect x="52" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="52" y="74" width="52" height="88" rx="26" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<circle cx="78" cy="136" r="18" fill="var(--dg-node)"/>
+<circle cx="78" cy="136" r="18" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.6"/>
+<text x="78" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0</text>
+<text x="158" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--amber-bright)">64</text>
+<rect x="132" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="132" y="74" width="52" height="88" rx="26" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<circle cx="158" cy="100" r="18" fill="var(--amber-bright)"/>
+<text x="158" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--amber-bright)">1</text>
+<text x="238" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">32</text>
+<rect x="212" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="212" y="74" width="52" height="88" rx="26" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<circle cx="238" cy="136" r="18" fill="var(--dg-node)"/>
+<circle cx="238" cy="136" r="18" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.6"/>
+<text x="238" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0</text>
+<text x="318" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">16</text>
+<rect x="292" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="292" y="74" width="52" height="88" rx="26" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<circle cx="318" cy="136" r="18" fill="var(--dg-node)"/>
+<circle cx="318" cy="136" r="18" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.6"/>
+<text x="318" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0</text>
+<text x="398" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--amber-bright)">8</text>
+<rect x="372" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="372" y="74" width="52" height="88" rx="26" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<circle cx="398" cy="100" r="18" fill="var(--amber-bright)"/>
+<text x="398" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--amber-bright)">1</text>
+<text x="478" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">4</text>
+<rect x="452" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="452" y="74" width="52" height="88" rx="26" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<circle cx="478" cy="136" r="18" fill="var(--dg-node)"/>
+<circle cx="478" cy="136" r="18" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.6"/>
+<text x="478" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0</text>
+<text x="558" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">2</text>
+<rect x="532" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="532" y="74" width="52" height="88" rx="26" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<circle cx="558" cy="136" r="18" fill="var(--dg-node)"/>
+<circle cx="558" cy="136" r="18" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.6"/>
+<text x="558" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0</text>
+<text x="638" y="62" font-size="13" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--amber-bright)">1</text>
+<rect x="612" y="74" width="52" height="88" rx="26" fill="var(--dg-node)"/>
+<rect x="612" y="74" width="52" height="88" rx="26" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<circle cx="638" cy="100" r="18" fill="var(--amber-bright)"/>
+<text x="638" y="188" font-size="22" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--amber-bright)">1</text>
+<line x1="360" y1="198" x2="360" y2="224" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="355.8,217.2 360,224 364.2,217.2" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="200" y="232" width="320" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="200" y="232" width="320" height="46" rx="10" fill="url(#g-champ)" stroke="var(--champagne)" stroke-width="1.5"/>
+<text x="360" y="261.48" font-size="18" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">64 + 8 + 1 = 73</text>
+</svg>

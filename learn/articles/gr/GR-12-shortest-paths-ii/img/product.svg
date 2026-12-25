@@ -1,36 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Layers of the same map">
-<title>Layers of the same map</title>
-<desc>Two copies of a road map, one above the other, joined by free rides</desc>
-<text x="70" y="234" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket unused</text>
-<line x1="220" y1="230" x2="340" y2="230" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="334,224 340,230 334,236" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="290" y="224" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
-<line x1="400" y1="230" x2="520" y2="230" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="514,224 520,230 514,236" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="470" y="224" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
-<rect x="166" y="212" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="190" y="235.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
-<rect x="346" y="212" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="370" y="235.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
-<rect x="526" y="212" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="550" y="235.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
-<text x="70" y="94" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket used</text>
-<line x1="220" y1="90" x2="340" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="334,84 340,90 334,96" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="290" y="84" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
-<line x1="400" y1="90" x2="520" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="514,84 520,90 514,96" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="470" y="84" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
-<rect x="166" y="72" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="190" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
-<rect x="346" y="72" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="370" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
-<rect x="526" y="72" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="550" y="95.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
-<line x1="210" y1="210" x2="350" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="344,104 350,110 344,116" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="294" y="160" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">free</text>
-<line x1="390" y1="210" x2="530" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="524,104 530,110 524,116" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="474" y="160" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">free</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Pay for the 4, ride the 7 for free">
+<title>Pay for the 4, ride the 7 for free</title>
+<desc>Towns A, B, C once with the ticket unused and once with the ticket used. Roads cost 4 and 7. Free arcs lead from the lower layer to the upper one. The best way pays 4 and then rides free.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Pay for the 4, ride the 7 for free</text>
+<text x="72" y="215" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket unused</text>
+<line x1="230" y1="210" x2="327" y2="210" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="319.1,214.3 327.0,210.0 319.1,205.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="278.5" y="203.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<line x1="410" y1="210" x2="507" y2="210" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="499.1,214.3 507.0,210.0 499.1,205.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="458.5" y="203.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="72" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ticket used</text>
+<line x1="230" y1="90" x2="327" y2="90" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="319.1,94.3 327.0,90.0 319.1,85.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="278.5" y="83.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<line x1="410" y1="90" x2="507" y2="90" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="499.1,94.3 507.0,90.0 499.1,85.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="458.5" y="83.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<line x1="226" y1="186" x2="329.5" y2="117" stroke="var(--dg-ok)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="325.3,125.0 329.5,117.0 320.5,117.8" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="268.399" y="146.947" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">free</text>
+<line x1="406" y1="186" x2="509.5" y2="117" stroke="var(--dg-ok)" stroke-width="3"/>
+<polyline points="505.3,125.0 509.5,117.0 500.5,117.8" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="448.399" y="146.947" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">free</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">once in the upper layer there is no free arc left: one ticket, one free ride</text>
+<rect x="150" y="186" width="80" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="190" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<text x="190" y="227" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cost 0</text>
+<rect x="330" y="186" width="80" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="370" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<text x="370" y="227" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cost 4</text>
+<rect x="510" y="186" width="80" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<text x="550" y="227" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cost 11</text>
+<rect x="150" y="66" width="80" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<text x="190" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cost -</text>
+<rect x="330" y="66" width="80" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<text x="370" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cost 0</text>
+<rect x="510" y="66" width="80" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<text x="550" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">cost 4</text>
 </svg>

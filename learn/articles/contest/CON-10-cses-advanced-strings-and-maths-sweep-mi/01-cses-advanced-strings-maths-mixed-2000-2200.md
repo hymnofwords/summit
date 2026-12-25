@@ -242,10 +242,10 @@ The paper strips picture shows one word at a time. It cannot show the count over
 > Writing `k^b` for the border counts words with several borders twice. At length 4 it gives 4 instead of 6.
 
 > [!watch] Starting with a method name
-> "This feels like a segment tree" is a guess from the story. Write the limits and the shapes first.
+> "This feels like a segment tree", because the story has ranges. You write 80 lines, and then you see that nothing is ever changed: prefix sums would have been enough. The name came from the story, not from the task. First write down the limits, the operations and what is asked. Then choose.
 
 > [!watch] Reading tags on a mixed day
-> The tag is the answer to half the question. Open it only after the box.
+> The tag says "flows", and the problem is suddenly easy to start. But a mixed day trains just this first step, choosing the method, and now it is gone. In a contest there are no tags. Fill in your box first: limits, idea, reason. Open the tag only after that, to compare.
 
 > [!watch] Forgetting that returns skip contest days
 > A problem from day 1109 returns on day 1112, and that is a contest day. There is no time, nobody moves the entry, and the problem is never repeated. Look at the calendar when you write the return date. If it is a contest day, write the next free day, here 1113.

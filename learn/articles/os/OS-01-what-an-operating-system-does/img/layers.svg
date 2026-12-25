@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="The layers of a computer system">
+<title>The layers of a computer system</title>
+<desc>Four layers. Applications at the top, then libraries and the shell, then the operating system kernel, then the hardware. System calls cross from the upper layers into the kernel.</desc>
+<defs><radialGradient id="o-blue" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.28"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0"/></radialGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient></defs>
+<ellipse cx="360" cy="220" rx="340" ry="130" fill="url(#o-blue)"/>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--cerulean)">each layer talks only to the one below it</text>
+<rect x="60" y="44" width="140" height="50" rx="10" fill="var(--dg-node)"/>
+<rect x="60" y="44" width="140" height="50" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="130" y="65.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Browser</text>
+<text x="130" y="81.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">application</text>
+<rect x="212" y="44" width="140" height="50" rx="10" fill="var(--dg-node)"/>
+<rect x="212" y="44" width="140" height="50" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="282" y="65.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Editor</text>
+<text x="282" y="81.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">application</text>
+<rect x="364" y="44" width="140" height="50" rx="10" fill="var(--dg-node)"/>
+<rect x="364" y="44" width="140" height="50" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="434" y="65.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Game</text>
+<text x="434" y="81.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">application</text>
+<rect x="516" y="44" width="140" height="50" rx="10" fill="var(--dg-node)"/>
+<rect x="516" y="44" width="140" height="50" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="586" y="65.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Music</text>
+<text x="586" y="81.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">application</text>
+<rect x="60" y="108" width="600" height="42" rx="10" fill="var(--dg-node)"/>
+<rect x="60" y="108" width="600" height="42" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="134.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Libraries and the shell</text>
+<line x1="60" y1="166" x2="660" y2="166" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="360" y="180" font-size="12" font-weight="600" text-anchor="middle" fill="var(--danger-text)">system call boundary: the only door into the kernel</text>
+<rect x="60" y="190" width="600" height="82" rx="10" fill="var(--dg-node)"/>
+<rect x="60" y="190" width="600" height="82" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="360" y="227.6" font-size="17" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Operating system kernel</text>
+<text x="360" y="244.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">processes · memory · files · devices · network · security</text>
+<rect x="60" y="292" width="112" height="44" rx="10" fill="var(--dg-node)"/>
+<rect x="60" y="292" width="112" height="44" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="116" y="318.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Processor</text>
+<rect x="182" y="292" width="112" height="44" rx="10" fill="var(--dg-node)"/>
+<rect x="182" y="292" width="112" height="44" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="238" y="318.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Memory</text>
+<rect x="304" y="292" width="112" height="44" rx="10" fill="var(--dg-node)"/>
+<rect x="304" y="292" width="112" height="44" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="360" y="318.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Disk</text>
+<rect x="426" y="292" width="112" height="44" rx="10" fill="var(--dg-node)"/>
+<rect x="426" y="292" width="112" height="44" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="482" y="318.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Network card</text>
+<rect x="548" y="292" width="112" height="44" rx="10" fill="var(--dg-node)"/>
+<rect x="548" y="292" width="112" height="44" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="604" y="318.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Screen</text>
+<line x1="130" y1="96" x2="130" y2="106" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="125.8,99.2 130,106 134.2,99.2" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="152" x2="360" y2="164" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="355.8,157.2 360,164 364.2,157.2" fill="none" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

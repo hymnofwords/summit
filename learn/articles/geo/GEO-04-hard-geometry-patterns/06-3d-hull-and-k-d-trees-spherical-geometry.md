@@ -254,10 +254,10 @@ Ask for the distance from a point inside the hull to the nearest wall. Predict. 
 
 ### Variants and extensions
 
-- **Gift wrapping** in three dimensions.
-- **Randomised incremental hull** with conflict lists.
-- **Ball trees** and grids.
-- **Spherical polygon area.**
+- **Gift wrapping.** From an edge of the hull, turn a plane until it meets the next point. That costs `n` per face.
+- **Random order.** Keep for each point a face it can see. In random order the expected cost is `n log n` even in three dimensions.
+- **Other ways to group points.** Balls or grid cells can replace the boxes of the k-d tree. A grid is best if the points are spread evenly.
+- **Area on a sphere.** A polygon with `n` corners and angles `αᵢ` has the area `r²·(Σαᵢ − (n − 2)π)`.
 
 ### What to practise next
 

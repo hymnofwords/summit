@@ -1,0 +1,25 @@
+{
+  "id": "NET-06",
+  "title": "Congestion control",
+  "aliases": ["congestion control", "AIMD", "TCP Reno", "slow start", "congestion avoidance", "fast recovery", "CUBIC", "BBR", "bufferbloat", "AQM", "CoDel", "FQ-CoDel", "ECN", "DCTCP", "BDP", "cwnd"],
+  "summaryLine": "Why router queues collapse without back-off, AIMD and TCP Reno, high-BDP CUBIC and BBR congestion control, active queue management (CoDel/ECN), and data-centre incast.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["NET-05"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-06.01", "NET-06.02", "NET-06.03", "NET-06.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "RFC 5681: TCP Congestion Control", "url": "https://www.rfc-editor.org/rfc/rfc5681", "kind": "reference" },
+    { "title": "RFC 9438: CUBIC for Fast and Long-Distance Networks", "url": "https://www.rfc-editor.org/rfc/rfc9438", "kind": "reference" },
+    { "title": "RFC 8289: Controlled Delay Active Queue Management (CoDel)", "url": "https://www.rfc-editor.org/rfc/rfc8289", "kind": "reference" },
+    { "title": "RFC 3168: Explicit Congestion Notification (ECN)", "url": "https://www.rfc-editor.org/rfc/rfc3168", "kind": "reference" }
+  ],
+  "related": ["NET-01", "NET-05", "NET-09", "DIS-03"]
+}

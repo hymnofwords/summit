@@ -248,10 +248,10 @@ Flags can change colour between queries. Predict the difficulty. A colour can mo
 
 ### Variants and extensions
 
-- **Heavy-light vertices** in graphs.
-- **Small-step tables** for arithmetic progressions.
-- **Few distinct sizes** in knapsack, [[DS-11.07]].
-- **Bitsets** as the heavy-side accelerator.
+- **Heavy and light vertices.** A vertex with more than `√m` edges is heavy, and there are fewer than `2√m` of them ([[DS-16.05]]).
+- **Every `d`-th element.** For small steps `d`, prepare the sums. For large steps, jump: at most `n/d` elements are met.
+- **Few different sizes in a knapsack.** If all sizes add up to `S`, there are only about `√(2S)` different ones ([[DS-11.07]]).
+- **Bitsets for the heavy side.** Give each heavy vertex a bitset of its neighbours. Common neighbours then cost `n/64` steps.
 
 ### What to practise next
 

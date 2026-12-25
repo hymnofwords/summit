@@ -272,7 +272,7 @@ Require that exactly two people be hired. Predict the change. Add a count to the
 ### Variants and extensions
 
 - **Exact cover** forbids overlaps: only add `h` when `mask AND h = 0`.
-- **Multi-cover** uses counts per element.
+- **Each element several times.** Replace the bit "covered" by a counter `0…c`. The state becomes a number in base `c + 1`.
 - **Dominating set** in a small graph is set cover of the vertices.
 - **Fix the lowest uncovered element** to prune: only try sets containing it.
 

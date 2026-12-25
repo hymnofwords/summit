@@ -207,7 +207,7 @@ A redo begins with an empty file. Submitting old code again tests only the judge
 <details class="answer">
 <summary>Recognition</summary>
 
-Write that down in the log, leave it out, and take the next one in the list.
+Note it in the log, leave it out, and take the next one. You would test your memory, not your skill in choosing a method.
 
 </details>
 

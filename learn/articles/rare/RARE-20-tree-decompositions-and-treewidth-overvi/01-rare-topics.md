@@ -267,7 +267,7 @@ True for length three or more: removing a vertex joins its two neighbours and le
 <details class="answer">
 <summary>Shared vertices</summary>
 
-Chosen shared vertices are counted once by the child and again by the parent.
+A shared vertex is in the row of the child and in the row of the parent, so its weight is counted twice. Subtract it once.
 
 </details>
 
@@ -276,7 +276,7 @@ Chosen shared vertices are counted once by the child and again by the parent.
 <details class="answer">
 <summary>Operations</summary>
 
-Maximum becomes addition and addition becomes multiplication; the shape of the loop is unchanged.
+The maximum becomes a sum, because all choices count. The sum over children becomes a product, because their choices are independent. The loops stay.
 
 </details>
 

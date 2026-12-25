@@ -239,9 +239,9 @@ Ask for which edges appear in every maximum matching. Compute one matching, then
 
 ### Variants and extensions
 
-- Kuhn with a greedy start.
+- **Kuhn with a quick start.** Match greedily first. At least half of the best matching is then done, and few searches remain.
 - Dinic on the unit network reaches the same bound.
-- Blossom for general graphs.
+- **Graphs that are not bipartite.** Odd cycles must be shrunk ([[RARE-01.01]]).
 
 ### What to practise next
 

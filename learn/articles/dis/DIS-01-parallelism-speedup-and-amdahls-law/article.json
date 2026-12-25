@@ -1,0 +1,24 @@
+{
+  "id": "DIS-01",
+  "title": "Parallelism, speed-up and Amdahl’s law",
+  "aliases": ["parallelism", "concurrency", "speedup", "Amdahl's law", "Gustafson's law", "strong scaling", "weak scaling", "work span", "Brent's theorem", "Karp-Flatt", "Flynn taxonomy"],
+  "summaryLine": "Concurrency versus parallelism, speedup and efficiency metrics, Amdahl's law (strong scaling), Gustafson's law (weak scaling), and the work-span DAG model with Brent's theorem.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["CPX-01", "ARC-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-01.01", "DIS-01.02", "DIS-01.03", "DIS-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Amdahl (1967): Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities", "url": "https://dl.acm.org/doi/10.1145/1465482.1465560", "kind": "reference" },
+    { "title": "Gustafson (1988): Reevaluating Amdahl's Law", "url": "https://dl.acm.org/doi/10.1145/42411.42415", "kind": "reference" },
+    { "title": "MIT 6.172 / CLRS Ch. 27: Multithreaded Algorithms", "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/", "kind": "reference" }
+  ],
+  "related": ["DIS-02", "DIS-03", "ARC-01", "OS-01", "CPX-01"]
+}

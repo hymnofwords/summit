@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Three-move Sigma zero-knowledge protocol sequence diagram">
+<title>3-Move Sigma Protocol</title>
+<desc>Sequence diagram between Prover Peggy and Verifier Victor showing Commit t, Challenge c, Response s, and Verification check, plus a footer noting Fiat-Shamir turns it non-interactive.</desc>
+<text x="360" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Canonical 3-Move Sigma (Σ) Protocol (Schnorr Example)</text>
+
+<rect x="102" y="48" width="156" height="38" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="180" y="65" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Prover (Peggy)</text>
+<text x="180" y="80" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">knows secret x (y = g^x)</text>
+
+<rect x="462" y="48" width="156" height="38" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="540" y="65" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Verifier (Victor)</text>
+<text x="540" y="80" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">knows only public y</text>
+
+<line x1="180" y1="86" x2="180" y2="212" stroke="var(--dg-node-line)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="540" y1="86" x2="540" y2="212" stroke="var(--dg-node-line)" stroke-width="2" stroke-dasharray="5 4"/>
+
+<line x1="180" y1="118" x2="536" y2="118" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="527,112 536,118 527,124" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="242" y="94" width="236" height="20" rx="4" fill="var(--dg-node)"/>
+<text x="360" y="108" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">1. Commit: pick r, send t = g^r</text>
+
+<line x1="540" y1="158" x2="184" y2="158" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="193,152 184,158 193,164" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<rect x="246" y="134" width="228" height="20" rx="4" fill="var(--dg-node)"/>
+<text x="360" y="148" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2. Challenge: random c ∈ Z_q</text>
+
+<line x1="180" y1="198" x2="536" y2="198" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="527,192 536,198 527,204" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="242" y="174" width="236" height="20" rx="4" fill="var(--dg-node)"/>
+<text x="360" y="188" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3. Response: s = r + c·x mod q</text>
+
+<rect x="112" y="214" width="496" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="360" y="232" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Verify: g^s ?= t · y^c   (Complete · Special Sound · HVZK)</text>
+<text x="360" y="247" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Fiat–Shamir heuristic replaces Victor with c = H(g, y, t, m) for non-interactive proofs</text>
+</svg>

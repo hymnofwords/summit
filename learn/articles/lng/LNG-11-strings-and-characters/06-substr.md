@@ -242,7 +242,7 @@ Always declare `size_t pos = s.find(pat);`. Never store it in `int` before check
 <details class="answer">
 <summary>Remember: first arg is start index, second arg is length (clamped at end)</summary>
 
-(a) `"gori"`. (b) `"rithm"`. (c) `"hm"` (clamped to end). (d) `""` (`pos == s.size()` is legal!).
+(a) `"gori"`. (b) `"rithm"`. (c) `"hm"`, because the length is cut at the end. (d) `""`, because `pos == s.size()` is still allowed.
 
 </details>
 
@@ -269,7 +269,7 @@ With `pos + 1`: `0 1 2` (overlapping). With `pos + pat.size()`: `0 2` (non-overl
 <details class="answer">
 <summary>Shift `L` down by `1`, compute length `R - L + 1`</summary>
 
-`s.substr(L - 1, R - L + 1)` → `s.substr(2, 4)` → `"gori"`.
+`s.substr(L - 1, R - L + 1)`, that is `s.substr(2, 4)`, gives `"gori"`. The start moves by one, because C++ counts from 0.
 
 </details>
 

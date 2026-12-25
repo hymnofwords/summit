@@ -1,0 +1,25 @@
+{
+  "id": "OS-07",
+  "title": "Virtual memory and page replacement",
+  "aliases": ["virtual memory", "demand paging", "page fault", "swap space", "mmap", "page replacement", "Belady's MIN", "OPT", "FIFO", "LRU", "Clock algorithm", "second chance", "Belady's anomaly", "stack algorithm", "working set", "thrashing", "PFF", "OOM killer"],
+  "summaryLine": "Demand paging, exact page-fault handling, swap, and mmap; OPT, FIFO, LRU, Clock, and LFU replacement with full traces; Belady's anomaly and stack algorithms; and working sets, thrashing, and Linux OOM.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["OS-06"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-07.01", "OS-07.02", "OS-07.03", "OS-07.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OSTEP: Beyond Physical Memory: Mechanisms", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf", "kind": "reference" },
+    { "title": "OSTEP: Beyond Physical Memory: Policies", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Page replacement algorithm", "url": "https://en.wikipedia.org/wiki/Page_replacement_algorithm", "kind": "reference" },
+    { "title": "Wikipedia: Belady's anomaly", "url": "https://en.wikipedia.org/wiki/B%C3%A9l%C3%A1dy%27s_anomaly", "kind": "reference" }
+  ],
+  "related": ["OS-06", "ARC-06", "OS-08"]
+}

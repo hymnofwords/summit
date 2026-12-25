@@ -253,8 +253,8 @@ Each item may be taken **0, 1 or 2** times. Predict the list sizes. Each half no
 
 - **Four lists:** split into quarters and use heaps to save memory.
 - **XOR targets** with a hash map in place of sorting.
-- **Balanced halves** by ordering items first.
-- **Bidirectional search** in puzzle state spaces.
+- **Halves of equal cost.** Order the items so that both halves produce lists of similar length. The larger list decides the time.
+- **From both ends.** In a puzzle, search from the start and from the goal, and meet in the middle ([[SRC-07.05]]).
 
 ### What to practise next
 

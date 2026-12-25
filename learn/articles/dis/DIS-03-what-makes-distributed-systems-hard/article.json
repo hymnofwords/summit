@@ -1,0 +1,24 @@
+{
+  "id": "DIS-03",
+  "title": "What makes distributed systems hard",
+  "aliases": ["distributed systems", "partial failure", "fallacies of distributed computing", "Byzantine", "network model", "asynchronous", "partially synchronous", "GST", "two generals", "idempotency", "phi accrual", "fencing token", "split-brain", "gray failure"],
+  "summaryLine": "Deutsch's eight fallacies, partial failure and fault models, synchronous/async/partially-synchronous networks, Two Generals and delivery semantics, failure detectors, and fencing tokens.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["NET-01", "NET-05"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-03.01", "DIS-03.02", "DIS-03.03", "DIS-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Kleppmann: Designing Data-Intensive Applications (Ch. 8: The Trouble with Distributed Systems)", "url": "https://dataintensive.net/", "kind": "reference" },
+    { "title": "Hayashibara et al. (2004): The Phi Accrual Failure Detector", "url": "https://ieeexplore.ieee.org/document/1353004", "kind": "reference" },
+    { "title": "AWS Builders' Library: Making retries safe with idempotent APIs", "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-apis/", "kind": "reference" }
+  ],
+  "related": ["DIS-04", "DIS-05", "DIS-06", "NET-05", "NET-09"]
+}

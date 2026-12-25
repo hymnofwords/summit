@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="One processor shared by three programs">
+<title>One processor shared by three programs</title>
+<desc>A timeline cut into short slices. The editor, the music player and the download take turns, with the kernel running briefly between slices after each timer interrupt.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ok-text)">one processor, many programs: turns so short they look simultaneous</text>
+<rect x="30" y="90" width="94" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="90" width="94" height="56" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="77" y="122.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Editor</text>
+<rect x="126" y="90" width="14" height="56" rx="3" fill="var(--dg-node)"/>
+<rect x="126" y="90" width="14" height="56" rx="3" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<line x1="133" y1="66" x2="133" y2="88" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="128.8,81.2 133,88 137.2,81.2" fill="none" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="142" y="90" width="94" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="142" y="90" width="94" height="56" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="189" y="122.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Music</text>
+<rect x="238" y="90" width="14" height="56" rx="3" fill="var(--dg-node)"/>
+<rect x="238" y="90" width="14" height="56" rx="3" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<line x1="245" y1="66" x2="245" y2="88" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="240.8,81.2 245,88 249.2,81.2" fill="none" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="254" y="90" width="94" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="254" y="90" width="94" height="56" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="301" y="122.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Download</text>
+<rect x="350" y="90" width="14" height="56" rx="3" fill="var(--dg-node)"/>
+<rect x="350" y="90" width="14" height="56" rx="3" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<line x1="357" y1="66" x2="357" y2="88" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="352.8,81.2 357,88 361.2,81.2" fill="none" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="366" y="90" width="94" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="366" y="90" width="94" height="56" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="413" y="122.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Editor</text>
+<rect x="462" y="90" width="14" height="56" rx="3" fill="var(--dg-node)"/>
+<rect x="462" y="90" width="14" height="56" rx="3" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<line x1="469" y1="66" x2="469" y2="88" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="464.8,81.2 469,88 473.2,81.2" fill="none" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="478" y="90" width="94" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="478" y="90" width="94" height="56" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="525" y="122.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Music</text>
+<rect x="574" y="90" width="14" height="56" rx="3" fill="var(--dg-node)"/>
+<rect x="574" y="90" width="14" height="56" rx="3" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<line x1="581" y1="66" x2="581" y2="88" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="576.8,81.2 581,88 585.2,81.2" fill="none" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="590" y="90" width="94" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="590" y="90" width="94" height="56" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="637" y="122.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Download</text>
+<rect x="686" y="90" width="14" height="56" rx="3" fill="var(--dg-node)"/>
+<rect x="686" y="90" width="14" height="56" rx="3" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<line x1="693" y1="66" x2="693" y2="88" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="688.8,81.2 693,88 697.2,81.2" fill="none" stroke="var(--amber-bright)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="137" y="58" font-size="12" font-weight="600" text-anchor="middle" fill="var(--amber-bright)">timer interrupt</text>
+<line x1="30" y1="182" x2="690" y2="182" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="683.2,186.2 690,182 683.2,177.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="204" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">time: each slice is a few thousandths of a second</text>
+<rect x="214" y="218" width="14" height="14" rx="3" fill="var(--dg-node)"/>
+<rect x="214" y="218" width="14" height="14" rx="3" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="236" y="230" font-size="12" font-weight="600" text-anchor="start" fill="var(--amber-bright)">kernel picks who runs next</text>
+</svg>

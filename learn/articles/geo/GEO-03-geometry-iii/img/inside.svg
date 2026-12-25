@@ -1,15 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" role="img" aria-label="Fan from one corner">
-<title>Fan from one corner</title>
-<desc>Binary search finds the wedge that holds the point.</desc>
-<line x1="150" y1="210" x2="320" y2="240" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="320" y1="240" x2="480" y2="180" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="480" y1="180" x2="470" y2="70" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="470" y1="70" x2="310" y2="30" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="310" y1="30" x2="170" y2="80" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="170" y1="80" x2="150" y2="210" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="150" y1="210" x2="480" y2="180" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
-<line x1="150" y1="210" x2="470" y2="70" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
-<line x1="150" y1="210" x2="310" y2="30" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="5 4"/>
-<rect x="380" y="110" width="40" height="26" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="400" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Find the wedge, then test one edge">
+<title>Find the wedge, then test one edge</title>
+<desc>A square with corner 0 at the origin. The rib to corner 2 cuts it into two wedges. The point 3 2 lies right of the rib and left of the edge from corner 1 to corner 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Find the wedge, then test one edge</text>
+<polygon points="90.0,250.0 282.0,250.0 282.0,58.0 90.0,58.0" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="90.0,250.0 282.0,250.0 282.0,58.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="250" r="5" fill="var(--dg-text)" stroke="none"/>
+<text x="74" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<circle cx="282" cy="250" r="5" fill="var(--dg-text)" stroke="none"/>
+<text x="296" y="256" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<circle cx="282" cy="58" r="5" fill="var(--dg-text)" stroke="none"/>
+<text x="296" y="64" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<circle cx="90" cy="58" r="5" fill="var(--dg-text)" stroke="none"/>
+<text x="74" y="64" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<circle cx="234" cy="154" r="7" fill="var(--dg-ok)" stroke="none"/>
+<text x="222" y="159" font-size="15" font-weight="600" text-anchor="end" fill="var(--dg-ok)">q</text>
+<text x="350" y="90" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">rib 0 to 2: 4 * 2 - 4 * 3 = -4</text>
+<text x="350" y="120" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">negative: q is on the right,</text>
+<text x="350" y="150" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">so the wedge is 0, 1, 2</text>
+<text x="350" y="180" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">edge 1 to 2: 0 * 2 - 4 * (-1) = 4</text>
+<text x="350" y="210" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">positive: q is on the left, inside</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">with n corners: about log2(n) ribs, then exactly one edge</text>
 </svg>

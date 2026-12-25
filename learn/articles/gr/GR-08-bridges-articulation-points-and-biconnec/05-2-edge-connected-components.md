@@ -209,7 +209,7 @@ Each connected component is a single 2-edge-connected component.
 <details class="answer">
 <summary>(5 + 1) / 2</summary>
 
-`3`. There are five leaves, one cable serves two of them, and `(5 + 1) / 2 = 3`.
+`3`. Each of the five leaves needs a new cable, and one cable serves two of them: `(5 + 1) / 2 = 3`.
 
 </details>
 
@@ -244,10 +244,10 @@ Each cable has a cost to duplicate, and every bridge must get a second copy. Pre
 
 ### Variants and extensions
 
-- **Bridge tree plus LCA** for path queries.
-- **Leaf pairing** for augmentation.
-- **Orientation** inside components.
-- **Strongly connected components** for directed graphs.
+- **Bridges on a path.** Their number is a distance in the bridge tree, found with an LCA ([[TR-03.04]]).
+- **Making the graph safe.** A bridge tree with `L ≥ 2` leaves needs `⌈L/2⌉` new edges.
+- **Directions.** Inside a component, all edges can be directed so that everybody reaches everybody ([[GR-08.07]]).
+- **Directed graphs.** The matching idea there is the strongly connected component ([[GR-07.02]]).
 
 ### What to practise next
 

@@ -261,7 +261,7 @@ A plain lazy tree with chmin tags handles range maximum: the new maximum is `min
 <details class="answer">
 <summary>Ordinary lazy</summary>
 
-[[DS-09.02]] does this in worst-case `O(log n)`. Do not use beats.
+A plain lazy tree, [[DS-09.02]], because "add `x`" changes a sum by `x` times the length. It costs `O(log n)`, and beats bring nothing here.
 
 </details>
 

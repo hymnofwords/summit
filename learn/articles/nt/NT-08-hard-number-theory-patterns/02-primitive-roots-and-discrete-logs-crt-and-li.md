@@ -270,10 +270,10 @@ Find all `x` below `10^18`. Predict. Find the smallest, then add multiples of th
 
 ### Variants and extensions
 
-- **k-th roots.**
-- **Pohlig-Hellman.**
-- **Many queries.**
-- **Remainder theorem with large moduli.**
+- **`k`-th roots.** Write `x = gʸ`. Then `k·y ≡ log a` modulo `p − 1`, a linear equation ([[NT-04.02]]).
+- **Pohlig–Hellman.** If `p − 1` has only small prime factors, find the logarithm modulo each prime power and join the parts. The cost follows the largest prime.
+- **Many queries.** Build the baby-step table once, and larger. Each query then needs fewer giant steps.
+- **Large moduli.** Joining two remainders multiplies numbers of size `m₁·m₂`. Use `__int128` ([[NT-05.01]]).
 
 ### What to practise next
 

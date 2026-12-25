@@ -263,10 +263,10 @@ A class of letters such as `[abc]` must be supported. Predict. Give each pattern
 
 ### Variants and extensions
 
-- **Shift-and** search with bit operations.
-- **Subset construction** to a table.
-- **Matrix power** over automaton states.
-- **Product machines** for several conditions.
+- **Shift-and.** Each state is one bit, and one shift and one AND move all of them. Good for patterns up to 64 letters ([[BITS-03.04]]).
+- **From many states to one.** Take sets of states as new states. There can be up to `2ⁿ`, but often there are few.
+- **Long strings.** Count accepted strings of length `10¹⁸` with powers of the transition matrix ([[ALG-01.03]]).
+- **Several rules at once.** The state is a pair (state of A, state of B). It accepts if both accept.
 
 ### What to practise next
 

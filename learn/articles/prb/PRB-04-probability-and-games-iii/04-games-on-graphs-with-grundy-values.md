@@ -271,10 +271,10 @@ A turn may move a stone along one arrow or remove it from a sink. Predict. Sinks
 
 ### Variants and extensions
 
-- **Splitting games.**
-- **Retrograde analysis.**
-- **Periodic values.**
-- **Misere Nim.**
+- **Games that split.** If a move divides a pile, the new position is a sum. Its value is the XOR of the parts ([[GAM-02.03]]).
+- **Graphs with cycles.** Start at the finished positions and work backwards. What is never reached is a draw ([[GAM-01.01]]).
+- **Values that repeat.** For large piles, compute the first few thousand values and look for a period ([[GAM-02.05]]).
+- **The last one loses.** In misère Nim play as usual, until your move would leave only piles of size 1. Then leave an odd number of them ([[GAM-02.06]]).
 
 ### What to practise next
 

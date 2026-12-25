@@ -1,0 +1,25 @@
+{
+  "id": "ARC-01",
+  "title": "How a computer represents data",
+  "aliases": ["data representation", "binary", "hexadecimal", "two's complement", "floating point", "IEEE 754", "character encoding", "UTF-8", "Unicode", "pixels", "sample rate"],
+  "summaryLine": "Bits, bytes and number bases; negative numbers; floating point and why 0.1 + 0.2 is not 0.3; text, pictures and sound as numbers.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-01.01", "ARC-01.02", "ARC-01.03", "ARC-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Two's complement", "url": "https://en.wikipedia.org/wiki/Two%27s_complement", "kind": "reference" },
+    { "title": "Wikipedia: IEEE 754", "url": "https://en.wikipedia.org/wiki/IEEE_754", "kind": "reference" },
+    { "title": "What every computer scientist should know about floating-point arithmetic", "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html", "kind": "reference" },
+    { "title": "Wikipedia: UTF-8", "url": "https://en.wikipedia.org/wiki/UTF-8", "kind": "reference" }
+  ],
+  "related": ["BITS-01"]
+}

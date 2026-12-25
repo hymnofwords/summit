@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="MapReduce pipeline from Input Splits through Map, Shuffle and Sort, Reduce, and Output">
+<title>MapReduce dataflow and shuffle pipeline</title>
+<desc>End-to-end MapReduce execution pipeline showing input splits on HDFS feeding parallel Map tasks, local combining, network Shuffle and Sort grouping keys, parallel Reduce tasks, and durable replicated HDFS output.</desc>
+<text x="360" y="22" font-size="13.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">MapReduce Pipeline: Input Splits → Map → Shuffle/Sort → Reduce → Output</text>
+
+<text x="78" y="54" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Input Splits</text>
+<text x="206" y="54" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Map + Combine</text>
+<text x="360" y="54" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Shuffle &amp; Sort</text>
+<text x="514" y="54" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Reduce</text>
+<text x="642" y="54" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">HDFS Output</text>
+
+<rect x="30" y="68" width="96" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="78" y="92" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Split 0 (128MB)</text>
+<rect x="30" y="122" width="96" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="78" y="146" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Split 1 (128MB)</text>
+<rect x="30" y="176" width="96" height="40" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="78" y="200" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Split 2 (128MB)</text>
+
+<rect x="156" y="68" width="100" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="206" y="86" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Map 0</text>
+<text x="206" y="100" font-size="8.6" text-anchor="middle" fill="var(--dg-muted)">(a,1), (b,2)</text>
+<rect x="156" y="122" width="100" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="206" y="140" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Map 1</text>
+<text x="206" y="154" font-size="8.6" text-anchor="middle" fill="var(--dg-muted)">(a,3), (c,1)</text>
+<rect x="156" y="176" width="100" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="206" y="194" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Map 2</text>
+<text x="206" y="208" font-size="8.6" text-anchor="middle" fill="var(--dg-muted)">(b,1), (c,2)</text>
+
+<rect x="296" y="68" width="128" height="148" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.7" stroke-dasharray="5 3"/>
+<text x="360" y="88" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">hash(k) % R</text>
+<rect x="310" y="102" width="100" height="30" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="121" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">a: [1, 3]</text>
+<rect x="310" y="140" width="100" height="30" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="159" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">b: [2, 1]</text>
+<rect x="310" y="178" width="100" height="30" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="197" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">c: [1, 2]</text>
+
+<rect x="464" y="86" width="100" height="44" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="514" y="106" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Reduce 0</text>
+<text x="514" y="120" font-size="8.6" text-anchor="middle" fill="var(--dg-muted)">a → 4</text>
+<rect x="464" y="154" width="100" height="44" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="514" y="174" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Reduce 1</text>
+<text x="514" y="188" font-size="8.6" text-anchor="middle" fill="var(--dg-muted)">b → 3, c → 3</text>
+
+<rect x="594" y="86" width="96" height="44" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="642" y="112" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-text)">part-00000</text>
+<rect x="594" y="154" width="96" height="44" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="642" y="180" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-text)">part-00001</text>
+
+<line x1="126" y1="88" x2="154" y2="88" stroke="var(--dg-accent)" stroke-width="1.7"/>
+<polyline points="148,83 155,88 148,93" fill="none" stroke="var(--dg-accent)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="126" y1="142" x2="154" y2="142" stroke="var(--dg-accent)" stroke-width="1.7"/>
+<polyline points="148,137 155,142 148,147" fill="none" stroke="var(--dg-accent)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="126" y1="196" x2="154" y2="196" stroke="var(--dg-accent)" stroke-width="1.7"/>
+<polyline points="148,191 155,196 148,201" fill="none" stroke="var(--dg-accent)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+<line x1="256" y1="88" x2="294" y2="112" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="256" y1="142" x2="294" y2="142" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="256" y1="196" x2="294" y2="176" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<line x1="424" y1="116" x2="462" y2="108" stroke="var(--dg-edge-hi)" stroke-width="1.7"/>
+<polyline points="455,104 463,108 456,113" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="424" y1="168" x2="462" y2="174" stroke="var(--dg-edge-hi)" stroke-width="1.7"/>
+<polyline points="456,168 463,174 455,178" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+<line x1="564" y1="108" x2="592" y2="108" stroke="var(--dg-accent)" stroke-width="1.7"/>
+<polyline points="586,103 593,108 586,113" fill="none" stroke="var(--dg-accent)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="564" y1="176" x2="592" y2="176" stroke="var(--dg-accent)" stroke-width="1.7"/>
+<polyline points="586,171 593,176 586,181" fill="none" stroke="var(--dg-accent)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="360" y="246" font-size="9.8" text-anchor="middle" fill="var(--dg-muted)">Data locality places Maps on split hosts; all-to-all network Shuffle is the dominant bottleneck.</text>
+</svg>

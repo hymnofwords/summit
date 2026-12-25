@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="The path of a typical attack and where to stop it">
+<title>The path of a typical attack and where to stop it</title>
+<desc>A chain: a convincing message, a stolen password, a login, then access to data. Each step has a defence that breaks the chain.</desc>
+<defs><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">an attack is a chain; break any link</text>
+<rect x="20" y="80" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="80" width="120" height="56" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="80" y="112.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">fake email</text>
+<rect x="20" y="190" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="190" width="120" height="56" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="80" y="222.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">train and filter</text>
+<line x1="80" y1="188" x2="80" y2="140" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="84.2,146.8 80,140 75.8,146.8" fill="none" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="142" y1="108" x2="158" y2="108" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="151.2,112.2 158,108 151.2,103.8" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="80" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="160" y="80" width="120" height="56" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="220" y="112.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">password typed</text>
+<rect x="160" y="190" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="160" y="190" width="120" height="56" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="220" y="222.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">password manager</text>
+<line x1="220" y1="188" x2="220" y2="140" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="224.2,146.8 220,140 215.8,146.8" fill="none" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="282" y1="108" x2="298" y2="108" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="291.2,112.2 298,108 291.2,103.8" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="80" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="300" y="80" width="120" height="56" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="360" y="112.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">login</text>
+<rect x="300" y="190" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="300" y="190" width="120" height="56" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="360" y="222.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">second factor</text>
+<line x1="360" y1="188" x2="360" y2="140" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="364.2,146.8 360,140 355.8,146.8" fill="none" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="422" y1="108" x2="438" y2="108" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="431.2,112.2 438,108 431.2,103.8" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="440" y="80" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="440" y="80" width="120" height="56" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="500" y="112.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">wide access</text>
+<rect x="440" y="190" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="440" y="190" width="120" height="56" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="500" y="222.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">least privilege</text>
+<line x1="500" y1="188" x2="500" y2="140" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="504.2,146.8 500,140 495.8,146.8" fill="none" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="562" y1="108" x2="578" y2="108" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="571.2,112.2 578,108 571.2,103.8" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="580" y="80" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="580" y="80" width="120" height="56" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="640" y="112.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">data taken</text>
+<rect x="580" y="190" width="120" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="580" y="190" width="120" height="56" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="640" y="222.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">alerts, logs</text>
+<line x1="640" y1="188" x2="640" y2="140" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="644.2,146.8 640,140 635.8,146.8" fill="none" stroke="var(--ok-text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="280" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the attacker needs every step; the defender needs to stop one of them</text>
+</svg>

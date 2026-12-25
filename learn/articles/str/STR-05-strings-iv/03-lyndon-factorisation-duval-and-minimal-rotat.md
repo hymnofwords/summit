@@ -263,10 +263,10 @@ The string is given in pieces too large to hold twice. Predict. Index modulo n i
 
 ### Variants and extensions
 
-- **Smallest suffix of each prefix.**
-- **de Bruijn sequences.**
-- **Necklace counting** with Burnside.
-- **Runs and repetitions** in strings.
+- **Smallest suffix of each prefix.** Duval's scan gives them on the way: copy the answer from the period, or restart.
+- **De Bruijn sequences.** Write down all Lyndon words whose length divides `n`, in order ([[CMB-06.04]]).
+- **Counting necklaces.** The number follows from Burnside's lemma ([[CMB-04.04]]).
+- **Runs.** Lyndon words also find every maximal repetition in a string ([[STR-06.06]]).
 
 ### What to practise next
 

@@ -1,19 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" role="img" aria-label="Paths of beads and ghosts in a distance time picture">
-<title>Paths of beads and ghosts in a distance time picture</title>
-<desc>Two beads exchange their ghosts where they meet but never cross</desc>
-<line x1="80" y1="180" x2="580" y2="180" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="80" y1="180" x2="80" y2="20" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="580" y1="180" x2="580" y2="20" stroke="var(--dg-edge)" stroke-width="2"/>
-<text x="80" y="205" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 0</text>
-<text x="580" y="205" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">position 10</text>
-<text x="40" y="30" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">time</text>
-<line x1="180" y1="180" x2="255" y2="153" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="255" y1="153" x2="80" y2="90" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="330" y1="180" x2="255" y2="153" stroke="var(--dg-ok)" stroke-width="3"/>
-<line x1="255" y1="153" x2="580" y2="36" stroke="var(--dg-ok)" stroke-width="3"/>
-<line x1="530" y1="180" x2="80" y2="18" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="180" y="172" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bead 1</text>
-<text x="330" y="172" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bead 2</text>
-<text x="530" y="172" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bead 3</text>
-<text x="390" y="54" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">ghost lines cross, beads turn</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" role="img" aria-label="Beads turn, ghosts walk on">
+<title>Beads turn, ghosts walk on</title>
+<desc>Beads start at 2, 5 and 9; the first walks right, the others left. Beads 1 and 2 meet at 3.5 and turn, beads 2 and 3 meet at 5.5 and turn. The straight dashed ghost of the first bead reaches 10 at time 8.</desc>
+<text x="330" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Beads turn, ghosts walk on</text>
+<line x1="90" y1="270" x2="550" y2="270" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="90" y1="270" x2="90" y2="56.1" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<line x1="550" y1="270" x2="550" y2="56.1" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<polyline points="182.0,270.0 251.0,235.5 90.0,155.0" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="320.0,270.0 251.0,235.5 343.0,189.5 90.0,63.0" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="504.0,270.0 343.0,189.5 550.0,86.0" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="185" y1="275" x2="553" y2="91" stroke="var(--dg-text)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="182" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">bead 1</text>
+<text x="320" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">bead 2</text>
+<text x="504" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">bead 3</text>
+<text x="90" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">end 0</text>
+<text x="556" y="290" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">end 10</text>
+<text x="78" y="63" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">time</text>
+<text x="560" y="91" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">8</text>
+<text x="78" y="160" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-accent)">5</text>
+<text x="78" y="83" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-ok)">9</text>
+<text x="330" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">white dashes: the ghost of bead 1. Three straight walks: 8, 5 and 9, so the wire is empty after 9</text>
 </svg>

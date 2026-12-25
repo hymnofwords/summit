@@ -241,7 +241,7 @@ False. On sorted data the `if` was even a little faster.
 <details class="answer">
 <summary>Answer</summary>
 
-For `x = m`, the second one is false. It must be `>=`.
+For `x = m`, the second one is false, so the program goes on and reads one place behind the row. It must be `>=`.
 
 </details>
 

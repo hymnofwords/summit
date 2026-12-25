@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-label="Making minus five">
+<title>Making minus five</title>
+<desc>Start with 0000 0101, which is five. Flip every bit to get 1111 1010. Add one to get 1111 1011, which reads as minus five.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">to negate: flip every bit, then add one</text>
+<rect x="30" y="80" width="170" height="70" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="80" width="170" height="70" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="115" y="112.2" font-size="19" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0000 0101</text>
+<text x="115" y="129.2" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<line x1="206" y1="115" x2="268" y2="115" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="261.2,119.2 268,115 261.2,110.8" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="237" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--champagne)">flip</text>
+<rect x="275" y="80" width="170" height="70" rx="10" fill="var(--dg-node)"/>
+<rect x="275" y="80" width="170" height="70" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="112.2" font-size="19" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1111 1010</text>
+<text x="360" y="129.2" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">all bits flipped</text>
+<line x1="451" y1="115" x2="513" y2="115" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="506.2,119.2 513,115 506.2,110.8" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="482" y="108" font-size="12" font-weight="600" text-anchor="middle" fill="var(--champagne)">+1</text>
+<rect x="520" y="80" width="170" height="70" rx="10" fill="var(--dg-node)"/>
+<rect x="520" y="80" width="170" height="70" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="605" y="112.2" font-size="19" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1111 1011</text>
+<text x="605" y="129.2" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">-5</text>
+<rect x="190" y="190" width="340" height="38" rx="10" fill="var(--dg-node)"/>
+<rect x="190" y="190" width="340" height="38" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="360" y="213.68" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">0000 0101 + 1111 1011 = 1 0000 0000</text>
+<text x="360" y="236" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the carry out of the top falls off, so the sum is zero: exactly what 5 + (-5) should be</text>
+</svg>

@@ -204,7 +204,7 @@ It must be `m - n + c`: the edges outside the spanning forest. A tree with 4 ver
 <details class="answer">
 <summary>Trivial</summary>
 
-It is always possible with the empty set. Any union of cycles is a solution too.
+It is always possible, because the empty set gives every vertex the degree 0. Any union of cycles is a solution too.
 
 </details>
 
@@ -222,7 +222,7 @@ It is always possible with the empty set. Any union of cycles is a solution too.
 <details class="answer">
 <summary>Tree fixes the rest</summary>
 
-Any parity they disturb can be repaired by forced tree edges.
+You may choose them as you like. If they change the parity at some vertices, the tree edges, chosen from the leaves upwards, repair it.
 
 </details>
 
@@ -250,10 +250,10 @@ Every vertex must have **odd** degree. Predict when it is possible. Set `want` t
 
 ### Variants and extensions
 
-- **Linear basis** over cycle XORs.
-- **Smallest join** by shortest paths and matching.
-- **Chinese postman** as an application.
-- **Euler circuits** of an even set.
+- **XOR along cycles.** Any even set is a XOR of basic cycles. So "largest XOR of a walk" uses a linear basis ([[ALG-03.01]]).
+- **Cheapest set with given odd vertices.** Pair them up by shortest paths. The cheapest pairing gives the answer.
+- **The postman.** He repeats exactly such a set of edges ([[GR-09.06]]).
+- **One walk.** If the even set is connected, one closed walk uses each edge once ([[GR-09.02]]).
 
 ### What to practise next
 

@@ -194,7 +194,7 @@ The program was compared with a slow one that recurses on the text without any m
 > If one addition is not reduced, the next multiplication or sum can overflow `long long` for large `n`. Reduce every time, or the answers are wrong from some `n` on.
 
 > [!watch] A negative remainder
-> After a subtraction the value may be negative, and `%` keeps the sign in C++. Add the modulus before the remainder.
+> Modulo 7, the difference `3 − 5` should be 5. In C++, `(3 - 5) % 7` gives −2, because `%` keeps the sign. The table goes on with a negative number, and in the end a negative "number of ways" is printed. Write `(a - b + 7) % 7`, with your own modulus.
 
 > [!watch] Mixing up "ends with" and "contains"
 > The state records how the prefix ends, which is what the next step depends on. It does not need to record what the prefix contains.

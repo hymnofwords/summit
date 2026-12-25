@@ -1,0 +1,38 @@
+{
+  "id": "KEY-05",
+  "title": "Secure e-mail and messaging",
+  "aliases": [
+    "end-to-end encryption",
+    "PGP",
+    "Signal",
+    "X3DH",
+    "double ratchet",
+    "MLS",
+    "safety number"
+  ],
+  "summaryLine": "See what end-to-end encryption hides, from whom, and how a chat heals after a leak.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "KEY-04 (forward)",
+    "PUB-04 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "KEY-05.01",
+    "KEY-05.02",
+    "KEY-05.03",
+    "KEY-05.04",
+    "KEY-05.05",
+    "KEY-05.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

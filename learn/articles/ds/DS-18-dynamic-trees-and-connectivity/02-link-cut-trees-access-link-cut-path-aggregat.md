@@ -178,7 +178,7 @@ The second practice task is this problem.
 ### Mistakes and misconceptions
 
 > [!watch] Splaying without pushing flags first
-> On a small run a route that exists is reported as "apart". The flags swap children while you are still reading them.
+> After `make_root(6)`, the list [1 2 4 6] is reversed only by a flag at the top. If you rotate below it before the flag is passed on, left and right are exchanged at the wrong nodes. A route that exists is then reported as "apart". Push the flags from the top down to `x`, and rotate only after that.
 
 > [!watch] Passing the flags on from the bottom
 > A flag at the top says "everything below is reversed". If you treat the lower node first, you read its children in the old order, and then the flag from above arrives too late. A connected pair is reported as "apart". Collect the way up to the root of the splay tree, and push from the top down.
@@ -190,7 +190,7 @@ The second practice task is this problem.
 > The ancestors in the splay tree keep old sums. On a six-vertex run the path sum came out -15 instead of -29.
 
 > [!watch] Cutting without the neighbour test
-> `cut(3, 4)` on two vertices with no edge between them must do nothing. The loose test reported success and cut something else.
+> In the example tree, 3 and 4 are joined only by the route 3, 1, 2, 4. `cut(3, 4)` must do nothing. A loose test cuts whatever hangs on the left of 4, here the edge 4-2, and reports success. Check that the list holds only the two vertices next to each other.
 
 > [!watch] Querying without `make_root`
 > `access(u)` then `access(v)` gives the route from the old root, not from u to v. A sum of -5 came out as -2.
@@ -241,7 +241,7 @@ The answers are right, but the long walk is never paid for. The bound is lost.
 <details class="answer">
 <summary>One more field</summary>
 
-Store a splay-subtree count and update it in `pull`. Read it from the top after `path`.
+Store in each node the size of its splay subtree, and update it in `pull`. After `path`, the splay tree is the path, so the top holds the number.
 
 </details>
 

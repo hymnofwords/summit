@@ -1,0 +1,25 @@
+{
+  "id": "DB-08",
+  "title": "Beyond tables: key-value, document and graph stores",
+  "aliases": ["NoSQL", "key-value store", "document database", "wide-column store", "column-family", "graph database", "LSM-tree", "SSTable", "memtable", "compaction", "Bloom filter", "tombstone", "index-free adjacency", "Cypher", "property graph", "polyglot persistence", "CAP theorem", "eventual consistency", "Dynamo", "Cassandra", "MongoDB", "RocksDB", "Neo4j"],
+  "summaryLine": "Polyglot persistence and NoSQL trade-offs; key-value stores and LSM-trees/SSTables; document and wide-column stores; graph databases and index-free adjacency; consistency and data-model selection.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DB-01", "DB-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-08.01", "DB-08.02", "DB-08.03", "DB-08.04", "DB-08.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "RocksDB Architecture Guide", "url": "https://github.com/facebook/rocksdb/wiki/RocksDB-Overview", "kind": "reference" },
+    { "title": "Wikipedia: Log-structured merge-tree", "url": "https://en.wikipedia.org/wiki/Log-structured_merge-tree", "kind": "reference" },
+    { "title": "Wikipedia: NoSQL", "url": "https://en.wikipedia.org/wiki/NoSQL", "kind": "reference" },
+    { "title": "Wikipedia: Graph database", "url": "https://en.wikipedia.org/wiki/Graph_database", "kind": "reference" }
+  ],
+  "related": ["DB-01", "DB-03", "DB-04", "DB-09", "GR-01"]
+}

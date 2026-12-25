@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Multilayer perceptron forward pass and backpropagation gradient flow">
+<title>MLP Forward Pass and Backpropagation</title>
+<desc>A three-layer neural network showing inputs x1, x2, x3, hidden layer h1 to h4, output y-hat, and loss L. Forward arrows run left to right along the top while backward gradient flow ∂L/∂w runs right to left along the bottom.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Multilayer Perceptron: Forward Pass &amp; Backprop Gradient Flow</text>
+<!-- Forward banner arrow -->
+<line x1="110" y1="50" x2="590" y2="50" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="582,44 590,50 582,56" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="44" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">Forward pass: a = ϕ(W x + b)</text>
+<!-- Connections Input -> Hidden -->
+<line x1="128" y1="96" x2="294" y2="78" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="96" x2="294" y2="124" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="96" x2="294" y2="170" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="96" x2="294" y2="216" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="147" x2="294" y2="78" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="147" x2="294" y2="124" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="147" x2="294" y2="170" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="147" x2="294" y2="216" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="198" x2="294" y2="78" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="198" x2="294" y2="124" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="198" x2="294" y2="170" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<line x1="128" y1="198" x2="294" y2="216" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<!-- Connections Hidden -> Output -->
+<line x1="330" y1="78" x2="482" y2="147" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="330" y1="124" x2="482" y2="147" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="330" y1="170" x2="482" y2="147" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="330" y1="216" x2="482" y2="147" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<!-- Output -> Loss -->
+<line x1="520" y1="147" x2="574" y2="147" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="567,141 574,147 567,153" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Input layer -->
+<circle cx="110" cy="96" r="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="110" y="101" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x₁</text>
+<circle cx="110" cy="147" r="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="110" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x₂</text>
+<circle cx="110" cy="198" r="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="110" y="203" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x₃</text>
+<!-- Hidden layer -->
+<circle cx="312" cy="78" r="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="312" y="83" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">h₁</text>
+<circle cx="312" cy="124" r="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="312" y="129" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">h₂</text>
+<circle cx="312" cy="170" r="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="312" y="175" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">h₃</text>
+<circle cx="312" cy="216" r="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="312" y="221" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">h₄</text>
+<!-- Output & Loss -->
+<circle cx="500" cy="147" r="20" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="500" y="152" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ŷ</text>
+<rect x="578" y="125" width="90" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="623" y="152" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">L(ŷ, y)</text>
+<!-- Backprop banner arrow -->
+<line x1="620" y1="252" x2="112" y2="252" stroke="var(--dg-accent)" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="120,246 112,252 120,258" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="366" y="268" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Backward pass (chain rule): gradients ∂L/∂w  →  update w ← w − η ∂L/∂w</text>
+</svg>

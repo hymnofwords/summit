@@ -1,13 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Slide in by rank">
-<title>Slide in by rank</title>
-<desc>A new last element takes a rank; earlier ranks at or above it shift up.</desc>
-<rect x="160" y="60" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="210" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rank 0</text>
-<rect x="270" y="60" width="100" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="320" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rank 1</text>
-<rect x="380" y="60" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="430" y="85.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rank 2</text>
-<line x1="320" y1="160" x2="320" y2="108" stroke="var(--dg-ok)" stroke-width="2"/>
-<polyline points="314,114 320,108 326,114" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="320" y="185" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">new element</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Pattern &lt; &gt;: only the rank of the last number counts">
+<title>Pattern &lt; &gt;: only the rank of the last number counts</title>
+<desc>Rows for lengths 1, 2 and 3. Length 2 has one order with rank 1. From it the ranks 0 and 1 of length 3 receive one order each: 2 3 1 and 1 3 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Pattern &lt; &gt;: only the rank of the last number counts</text>
+<text x="158" y="85" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">length 1</text>
+<rect x="170" y="60" width="70" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="205" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="158" y="159" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">length 2</text>
+<rect x="170" y="134" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="205" y="159.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="256" y="134" width="70" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="291" y="159.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="158" y="233" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">length 3</text>
+<rect x="170" y="208" width="70" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="205" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="256" y="208" width="70" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="291" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="342" y="208" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="377" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<line x1="228.2" y1="100" x2="264.3" y2="131" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="255.5,129.1 264.3,131.0 261.1,122.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="267.8" y1="174" x2="231.7" y2="205" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="234.9,196.6 231.7,205.0 240.5,203.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="291" y1="174" x2="291" y2="205" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="286.7,197.1 291.0,205.0 295.3,197.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="85" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">order 1</text>
+<text x="440" y="159" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">&lt;  the last is larger: 1 2</text>
+<text x="440" y="226" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">&gt;  rank 0: 2 3 1</text>
+<text x="440" y="246" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">    rank 1: 1 3 2</text>
+<text x="205" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank 0</text>
+<text x="291" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank 1</text>
+<text x="377" y="266" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank 2</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rank: how many placed numbers are smaller than the last one</text>
 </svg>

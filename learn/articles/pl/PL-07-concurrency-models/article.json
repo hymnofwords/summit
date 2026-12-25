@@ -1,0 +1,25 @@
+{
+  "id": "PL-07",
+  "title": "Concurrency models",
+  "aliases": ["concurrency", "parallelism", "data race", "race condition", "happens-before", "memory ordering", "deadlock", "CSP", "channels", "goroutines", "actor model", "Erlang supervision", "software transactional memory", "STM", "async await", "event loop", "futures", "promises"],
+  "summaryLine": "Shared memory, happens-before and locks; CSP and message-passing channels; the actor model and supervision trees; and STM plus async/await state machines.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["PL-03", "PL-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["PL-07.01", "PL-07.02", "PL-07.03", "PL-07.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Communicating sequential processes", "url": "https://en.wikipedia.org/wiki/Communicating_sequential_processes", "kind": "reference" },
+    { "title": "Wikipedia: Actor model", "url": "https://en.wikipedia.org/wiki/Actor_model", "kind": "reference" },
+    { "title": "Wikipedia: Software transactional memory", "url": "https://en.wikipedia.org/wiki/Software_transactional_memory", "kind": "reference" },
+    { "title": "Wikipedia: Async/await", "url": "https://en.wikipedia.org/wiki/Async/await", "kind": "reference" }
+  ],
+  "related": ["PL-02", "PL-05", "OS-01"]
+}

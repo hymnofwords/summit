@@ -1,32 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Small steps meet big steps">
-<title>Small steps meet big steps</title>
-<desc>Two tables of size root m replace a walk of length m.</desc>
-<rect x="40" y="50" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="95" y="76.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
-<rect x="164" y="50" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="219" y="76.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ba</text>
-<line x1="150" y1="71" x2="164" y2="71" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="158,65 164,71 158,77" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="288" y="50" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="343" y="76.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">baa</text>
-<line x1="274" y1="71" x2="288" y2="71" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="282,65 288,71 282,77" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="412" y="50" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="467" y="76.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">baaa</text>
-<line x1="398" y1="71" x2="412" y2="71" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="406,65 412,71 406,77" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="40" y="140" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="95" y="166.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="164" y="140" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="219" y="166.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a4</text>
-<line x1="150" y1="161" x2="164" y2="161" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="158,155 164,161 158,167" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="288" y="140" width="110" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="343" y="166.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a8</text>
-<line x1="274" y1="161" x2="288" y2="161" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="282,155 288,161 282,167" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="412" y="140" width="110" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="467" y="166.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a12</text>
-<line x1="398" y1="161" x2="412" y2="161" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="406,155 412,161 406,167" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Two short lists that meet">
+<title>Two short lists that meet</title>
+<desc>Small steps from the target 3: values 3, 1, 2, 4 modulo 5. Big steps of 2 to the 3: value 3. They meet at q equal to 0 and p equal to 1.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two short lists that meet</text>
+<text x="218" y="100" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">3 * 2^q</text>
+<rect x="230" y="74" width="70" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="265" y="100.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="265" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">q = 0</text>
+<rect x="306" y="74" width="70" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="341" y="100.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="341" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">q = 1</text>
+<rect x="382" y="74" width="70" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="417" y="100.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="417" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">q = 2</text>
+<rect x="458" y="74" width="70" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="493" y="100.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="493" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">q = 3</text>
+<text x="218" y="216" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">2^(3p)</text>
+<rect x="230" y="190" width="70" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="265" y="216.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="265" y="248" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">p = 1</text>
+<line x1="265" y1="142" x2="265" y2="190" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="290" y="168" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">same value: 2^3 = 3 * 2^0</text>
+<text x="330" y="216" font-size="15" font-weight="600" text-anchor="start" fill="var(--dg-ok)">x = 3p - q = 3 - 0 = 3</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">modulo 5; both lists have about sqrt(m) entries</text>
 </svg>

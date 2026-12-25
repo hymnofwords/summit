@@ -268,9 +268,9 @@ Change BANANA to have the two Ns first in the row. Predict the count: fix them i
 ### Variants and extensions
 
 - **Lexicographic rank** of a multiset permutation uses these counts, as CMB-03 shows.
-- **Circular arrangements** need Burnside's lemma.
-- **Restricted words** use gap methods or DP.
-- **Sums over all count vectors** give `m^n`.
+- **Circles.** If turned arrangements count as one, dividing by `n` fails for patterns that repeat. Burnside's lemma repairs this ([[CMB-04.02]]).
+- **No two equal neighbours.** Place the other letters first and put the special ones into the gaps. If several letters are restricted, use DP or inclusion–exclusion.
+- **All count vectors together.** The multinomials for all `(k₁, …, kₘ)` with sum `n` add up to `mⁿ`: each of the `n` places picks one of `m` letters.
 
 ### What to practise next
 

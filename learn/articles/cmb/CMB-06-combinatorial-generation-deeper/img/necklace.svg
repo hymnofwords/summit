@@ -1,22 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Beads on a ring">
-<title>Beads on a ring</title>
-<desc>Rotations of one string of beads count as one necklace.</desc>
-<rect x="170.056" y="32" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="190.056" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="240" y="102.052" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="260" y="125.812" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="169.951" y="172" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="189.951" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="100" y="101.954" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="120" y="125.714" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<text x="190" y="125" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0011</text>
-<rect x="430.056" y="32" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="450.056" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="500" y="102.052" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="520" y="125.812" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="429.951" y="172" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="449.951" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="360" y="101.954" width="40" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="380" y="125.714" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<text x="450" y="125" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0101</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Six rings with four beads">
+<title>Six rings with four beads</title>
+<desc>Six small rings with the words 0000, 0001, 0011, 0101, 0111, 1111. Below each its number of rotations 1, 4, 4, 2, 4, 1, together 16.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Six rings with four beads</text>
+<circle cx="62" cy="118" r="30" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="62" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0000</text>
+<text x="62" y="208" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1 word</text>
+<circle cx="165" cy="118" r="30" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="165" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0001</text>
+<text x="165" y="208" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4 words</text>
+<circle cx="268" cy="118" r="30" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="268" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0011</text>
+<text x="268" y="208" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4 words</text>
+<circle cx="371" cy="118" r="30" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="371" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0101</text>
+<text x="371" y="208" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 words</text>
+<circle cx="474" cy="118" r="30" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="474" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0111</text>
+<text x="474" y="208" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4 words</text>
+<circle cx="577" cy="118" r="30" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="577" y="186" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1111</text>
+<text x="577" y="208" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1 word</text>
+<text x="320" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">1 + 4 + 4 + 2 + 4 + 1 = 16 = all words</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">under each ring: the smallest word you can read from it</text>
+<rect x="49" y="75" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="62" y="92.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="79" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="92" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="49" y="135" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="62" y="152.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="19" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="32" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="152" y="75" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="92.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="182" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="195" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="152" y="135" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="165" y="152.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="122" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="135" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="255" y="75" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="268" y="92.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="285" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="298" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="255" y="135" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="268" y="152.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="225" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="238" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="358" y="75" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="371" y="92.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="388" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="401" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="358" y="135" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="371" y="152.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="328" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="341" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="461" y="75" width="26" height="26" rx="13.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="474" y="92.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="491" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="504" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="461" y="135" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="474" y="152.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="431" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="444" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="564" y="75" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="577" y="92.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="594" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="607" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="564" y="135" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="577" y="152.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="534" y="105" width="26" height="26" rx="13.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="547" y="122.68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
 </svg>

@@ -1,0 +1,57 @@
+{
+  "id": "ADV-06",
+  "title": "Computing on encrypted data",
+  "aliases": [
+    "homomorphic encryption",
+    "FHE",
+    "PHE",
+    "SWHE",
+    "BGV",
+    "BFV",
+    "CKKS",
+    "TFHE",
+    "bootstrapping",
+    "Gentry",
+    "noise budget",
+    "Paillier"
+  ],
+  "summaryLine": "Compute directly on ciphertexts without decrypting them—from partial (RSA, ElGamal, Paillier) to leveled (BGV/BFV/CKKS) and fully homomorphic (TFHE bootstrapping).",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "PUB-06",
+    "PUB-07"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-06.01",
+    "ADV-06.02",
+    "ADV-06.03",
+    "ADV-06.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Gentry (2009) — Fully Homomorphic Encryption Using Ideal Lattices",
+      "url": "https://crypto.stanford.edu/craig/craig-thesis.pdf",
+      "kind": "reference"
+    },
+    {
+      "title": "HomomorphicEncryption.org — Open Standard & Schemes",
+      "url": "https://homomorphicencryption.org/",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "PUB-06",
+    "PUB-07",
+    "ADV-05",
+    "ADV-07"
+  ]
+}

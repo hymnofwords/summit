@@ -228,7 +228,7 @@ No. 19 lies between the nearest intervals, [15, 18] and [20, 22].
 <details class="answer">
 <summary>Touching no longer counts</summary>
 
-The overlap test becomes `lo1 < hi2` and `lo2 < hi1`, and the prune tests change to match.
+The overlap test becomes `lo1 < hi2` and `lo2 < hi1`, because intervals that only touch no longer share a point. The prune tests change to match.
 
 </details>
 
@@ -237,7 +237,7 @@ The overlap test becomes `lo1 < hi2` and `lo2 < hi1`, and the prune tests change
 <details class="answer">
 <summary>Nothing changes</summary>
 
-Sort the starts and ends and use binary search. No tree is needed.
+Sort the starts and the ends, and use binary search. Without later changes, a tree is not needed.
 
 </details>
 

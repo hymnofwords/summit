@@ -168,7 +168,7 @@ The program was compared with a brute force that tries every filling. The random
 > For `v = 1` and `d = 1` the window `v - d .. v + d` starts at 0. Clamp to `max(1, v - d)`, or the program reads `ways[0]` or beyond.
 
 > [!watch] Forgetting the modulus
-> The number of fillings grows like `m^(free positions)`. Without the reduction the program overflows after a few dozen free positions.
+> Neighbours differ by at most 1, so each free reading can multiply the number of fillings by up to 3. After 40 free positions this is about `3^40 ≈ 1.2·10^19`, more than a `long long` holds. The small sample never shows it. Reduce after **every** addition, not only at the end.
 
 ### Check yourself
 

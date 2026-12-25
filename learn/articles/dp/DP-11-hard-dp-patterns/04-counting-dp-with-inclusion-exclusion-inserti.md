@@ -311,7 +311,7 @@ True, in a well-sorted form. Each bad path is counted at the first blocked cell 
 <details class="answer">
 <summary>Strict</summary>
 
-Rank equal to the old last is not a rise.
+When the new item takes rank `r`, the old rank `r` moves up to `r + 1`. The step would be a fall. For a rise, use `pre[r]`.
 
 </details>
 
@@ -357,10 +357,10 @@ Require at least `k` blocked cells on the path. Predict. Count by the number vis
 
 ### Variants and extensions
 
-- **Reflection principle.**
-- **Inversion counting.**
-- **Component insertion DP.**
-- **Subset inclusion–exclusion** for coverage.
+- **Reflection.** Paths that must not touch a line are counted as "all minus reflected" ([[CMB-05.03]]).
+- **Inversions.** Insert the numbers `1…n` one after the other. The `i`-th insertion adds `0…i − 1` inversions, so a prefix sum gives each row in linear time ([[DP-10.05]]).
+- **Components.** Insert elements in order of size and keep the number of separate pieces ([[DP-10.04]]).
+- **Every place covered.** Count arrangements that leave a chosen set of places uncovered, with alternating signs ([[CMB-05.02]]).
 
 ### What to practise next
 

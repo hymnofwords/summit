@@ -1,0 +1,25 @@
+{
+  "id": "NET-05",
+  "title": "Transport: UDP and TCP",
+  "aliases": ["TCP", "UDP", "QUIC", "transport layer", "port", "three-way handshake", "TIME_WAIT", "sliding window", "SACK", "Go-Back-N", "Selective Repeat", "RTO", "head-of-line blocking"],
+  "summaryLine": "Process-to-process multiplexing with ports, UDP, reliable delivery protocols (GBN/SR), the TCP header and state machine, flow control, RTT estimation, and QUIC.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["NET-01", "NET-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-05.01", "NET-05.02", "NET-05.03", "NET-05.04", "NET-05.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "RFC 9293: Transmission Control Protocol (TCP)", "url": "https://www.rfc-editor.org/rfc/rfc9293", "kind": "reference" },
+    { "title": "RFC 768: User Datagram Protocol (UDP)", "url": "https://www.rfc-editor.org/rfc/rfc768", "kind": "reference" },
+    { "title": "RFC 9000: QUIC: A UDP-Based Multiplexed and Secure Transport", "url": "https://www.rfc-editor.org/rfc/rfc9000", "kind": "reference" },
+    { "title": "RFC 6298: Computing TCP's Retransmission Timer", "url": "https://www.rfc-editor.org/rfc/rfc6298", "kind": "reference" }
+  ],
+  "related": ["NET-01", "NET-03", "NET-06", "NET-08", "NET-09"]
+}

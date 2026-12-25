@@ -1,0 +1,25 @@
+{
+  "id": "ARC-06",
+  "title": "The memory hierarchy and caches",
+  "aliases": ["memory hierarchy", "cache", "L1 L2 L3", "SRAM", "DRAM", "temporal locality", "spatial locality", "cache line", "direct-mapped", "set-associative", "fully associative", "write-back", "write-through", "3 Cs", "AMAT", "prefetching", "VIPT", "cache blocking", "tiling", "AoS vs SoA"],
+  "summaryLine": "Why CPUs layer SRAM caches above DRAM; locality and AMAT; cache geometry (tag/index/offset); replacement, write policies, and the 3 Cs; multi-level caches, prefetching, TLBs; and writing cache-friendly code.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["ARC-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-06.01", "ARC-06.02", "ARC-06.03", "ARC-06.04", "ARC-06.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: CPU cache", "url": "https://en.wikipedia.org/wiki/CPU_cache", "kind": "reference" },
+    { "title": "What Every Programmer Should Know About Memory (Ulrich Drepper)", "url": "https://people.freebsd.org/~lstewart/articles/cpumemory.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Locality of reference", "url": "https://en.wikipedia.org/wiki/Locality_of_reference", "kind": "reference" },
+    { "title": "Wikipedia: Cache replacement policies", "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies", "kind": "reference" }
+  ],
+  "related": ["ARC-05", "ARC-08", "OS-06", "OS-07", "DS-01"]
+}

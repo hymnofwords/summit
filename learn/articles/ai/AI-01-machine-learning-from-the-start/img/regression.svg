@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Predicting a rent from similar flats">
+<title>Predicting a rent from similar flats</title>
+<desc>Flats plotted by floor area and monthly rent. A new flat of 50 square metres takes the average rent of the three flats nearest in area.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--ok-text)">to predict a number, average the neighbours</text>
+<line x1="80" y1="270" x2="640" y2="270" stroke="var(--dg-muted)" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="80" y1="270" x2="80" y2="50" stroke="var(--dg-muted)" stroke-width="1.8" stroke-linecap="round"/>
+<text x="154" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">30</text>
+<text x="302" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">50</text>
+<text x="450" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">70</text>
+<text x="598" y="290" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">90</text>
+<text x="66" y="236" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<line x1="80" y1="232" x2="640" y2="232" stroke="var(--dg-muted)" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="66" y="188.5" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">15</text>
+<line x1="80" y1="184.5" x2="640" y2="184.5" stroke="var(--dg-muted)" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="66" y="141" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">20</text>
+<line x1="80" y1="137" x2="640" y2="137" stroke="var(--dg-muted)" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="66" y="93.5" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">25</text>
+<line x1="80" y1="89.5" x2="640" y2="89.5" stroke="var(--dg-muted)" stroke-width="0.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="360" y="314" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">floor area in square metres</text>
+<text x="80" y="42" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-muted)">rent, thousand rupees</text>
+<circle cx="154" cy="241.5" r="9" fill="var(--cerulean)"/>
+<circle cx="213.2" cy="222.5" r="9" fill="var(--cerulean)"/>
+<circle cx="265" cy="203.5" r="9" fill="var(--amber-bright)"/>
+<circle cx="316.8" cy="194" r="9" fill="var(--amber-bright)"/>
+<circle cx="376" cy="156" r="9" fill="var(--amber-bright)"/>
+<circle cx="487" cy="127.5" r="9" fill="var(--cerulean)"/>
+<circle cx="598" cy="70.5" r="9" fill="var(--cerulean)"/>
+<line x1="302" y1="270" x2="302" y2="184.5" stroke="var(--champagne)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="302" cy="184.5" r="12" fill="var(--champagne)"/>
+<text x="302" y="189.18" font-size="13" font-weight="700" text-anchor="middle" fill="#0a0e16">?</text>
+<rect x="165.88" y="146.5" width="132.24" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="165.88" y="146.5" width="132.24" height="24" rx="12" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.2"/>
+<text x="232" y="162.82" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ok-text)">(13+14+18)/3 = 15</text>
+</svg>

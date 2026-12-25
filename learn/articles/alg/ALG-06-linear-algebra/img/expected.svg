@@ -1,14 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-label="One equation per place">
-<title>One equation per place</title>
-<desc>Each place waits one step plus its neighbours.</desc>
-<rect x="140" y="70" width="90" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="185" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">E0</text>
-<rect x="280" y="70" width="90" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="325" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">E1</text>
-<rect x="420" y="70" width="90" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="465" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">E2 = 0</text>
-<line x1="230" y1="91" x2="280" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="274,85 280,91 274,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="370" y1="91" x2="420" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="414,85 420,91 414,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="From the road map to the equations">
+<title>From the road map to the equations</title>
+<desc>Path 0, 1, 2 with the hotel at 2. The equations E0 minus E1 is 1 and minus one half E0 plus E1 is 1. After elimination E1 is 3 and E0 is 4.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">From the road map to the equations</text>
+<path d="M125.0 66.4 Q150.0 60.0 172.0 65.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="163.3,67.9 172.0,65.7 165.4,59.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="149.25" y="56.6214" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<path d="M175.0 89.6 Q150.0 96.0 128.0 90.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="136.7,88.1 128.0,90.3 134.6,96.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150.75" y="110.579" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1/2</text>
+<line x1="265" y1="78" x2="312" y2="78" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="304.1,82.3 312.0,78.0 304.1,73.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="288.5" y="71.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1/2</text>
+<rect x="60" y="142" width="48" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="84" y="164.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="112" y="142" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="136" y="164.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-1</text>
+<rect x="174" y="142" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="198" y="164.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="60" y="180" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="84" y="202.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-1/2</text>
+<rect x="112" y="180" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="136" y="202.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="174" y="180" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="198" y="202.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<line x1="167" y1="142" x2="167" y2="214" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="141" y="236" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one row per vertex</text>
+<line x1="236" y1="178" x2="282" y2="178" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="274.1,182.3 282.0,178.0 274.1,173.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="290" y="142" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="314" y="164.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="342" y="142" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="366" y="164.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-1</text>
+<rect x="404" y="142" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="428" y="164.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="290" y="180" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="314" y="202.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="342" y="180" width="48" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="366" y="202.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1/2</text>
+<rect x="404" y="180" width="48" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="428" y="202.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3/2</text>
+<line x1="397" y1="142" x2="397" y2="214" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="371" y="236" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">row 2 + row 1 / 2</text>
+<text x="480" y="166" font-size="16" font-weight="600" text-anchor="start" fill="var(--dg-ok)">E1 = 3</text>
+<text x="480" y="196" font-size="16" font-weight="600" text-anchor="start" fill="var(--dg-ok)">E0 = 1 + 3 = 4</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each row: own value minus the average of the neighbours = 1 step</text>
+<rect x="35" y="55" width="90" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="76" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="80" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">E0 = ?</text>
+<rect x="175" y="55" width="90" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="76" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="220" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">E1 = ?</text>
+<rect x="315" y="55" width="90" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="76" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="360" y="95" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">hotel: 0</text>
 </svg>

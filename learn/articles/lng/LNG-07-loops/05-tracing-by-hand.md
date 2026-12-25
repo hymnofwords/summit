@@ -140,13 +140,13 @@ For a larger input, isolate the first place where a promise fails. Temporarily p
 ### Six traps in a trace
 
 > [!watch] Check the record too early
-> A single passing day should give `1 1`. Comparing before extending the run leaves the saved length at zero.
+> There is one day, and it passes. The answer should be `1 1`, but the program prints `0 0`. It compared the run with the record **before** it made the run longer, so it saw 0. In the last day of a stretch, one day is always missing. First extend the run, then compare.
 
 > [!watch] Forget to reset
-> For success, failure, success, the number of successful days is two. The longest consecutive stretch has length one. A missed day separates the two.
+> The days are success, failure, success. The longest stretch is 1, but the program reports 2. It counted the successful days, because nothing set the run back at the failure. "Consecutive" means that a missed day starts a new stretch. On each failure write `run = 0;`.
 
 > [!watch] Erase the record on a miss
-> A success followed by a failure must still report length one. Clear the current run only.
+> A success is followed by a failure. The best length is 1, but the program prints 0. At the failure it cleared `run` and `best` together. The slate is wiped, but the record board must stay. Reset only the current run, and change `best` only when a longer run appears.
 
 > [!watch] Save only when a run ends
 > Two passing days at the end may have no later failure to trigger a save. Updating at each improvement handles the final run automatically.
@@ -155,7 +155,7 @@ For a larger input, isolate the first place where a promise fails. Temporarily p
 > A score exactly equal to the target passes. A length equal to the record loses the tie. Annotate each comparison with the question it answers.
 
 > [!watch] Confuse day and length
-> A streak of one on day six starts on six. Subtracting the length without adding one reports day five. Check a one-day winner first.
+> The only success is on day 6. The run has length 1, so it starts on day `6 − 1 + 1 = 6`. Without the `+ 1`, the program reports day 5, a day that failed. The day itself belongs to the run. Test the formula `start = day - run + 1` with a run of one day.
 
 > [!watch] Write down what the line should do
 > You expect the length to grow, so you write 3, although the code has just reset it. The table then agrees with your hopes and hides the error. Cover your notes, read one line of code, and write only what **it** does.

@@ -271,7 +271,7 @@ Ask for the fewest rides and, among those, the smallest heaviest ride. Predict w
 
 - **Binary search on capacity** with this DP inside finds the smallest capacity for `k` rides.
 - **Bin packing** with `n = 20` is exactly this problem.
-- **Submask enumeration** handles rides with a price.
+- **Each ride has its own price.** Then you must choose the whole group at once. Go through all submasks of the people left ([[DP-04.06]]).
 - **Meet in the middle** helps when `n` is near 30 and only two rides matter.
 
 ### What to practise next

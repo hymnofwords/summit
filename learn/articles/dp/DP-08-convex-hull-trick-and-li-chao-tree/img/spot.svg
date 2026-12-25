@@ -1,19 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Recognising the shape">
-<title>Recognising the shape</title>
-<desc>Expand the formula and sort the terms into three piles: only j, only i, and products of one of each.</desc>
-<rect x="40" y="50" width="170" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="125" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">only j</text>
-<line x1="125" y1="100" x2="125" y2="135" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
-<polyline points="119,129 125,135 131,129" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="125" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">intercept b</text>
-<rect x="240" y="50" width="170" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="325" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">j times i</text>
-<line x1="325" y1="100" x2="325" y2="135" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
-<polyline points="319,129 325,135 331,129" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="325" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">slope m, point x</text>
-<rect x="440" y="50" width="170" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="525" y="80.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">only i</text>
-<line x1="525" y1="100" x2="525" y2="135" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
-<polyline points="519,129 525,135 531,129" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="525" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">added after</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Where did the last van start?">
+<title>Where did the last van start?</title>
+<desc>Prefix sums 0, 2, 4, 7 with best costs 0, 9, 18. For the end the last van can start at 0, 2 or 4 and gives 54, 39 or 32.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Where did the last van start?</text>
+<line x1="70" y1="206" x2="574" y2="206" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="70" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">P = 0</text>
+<text x="214" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">P = 2</text>
+<text x="358" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">P = 4</text>
+<text x="574" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">P = 7</text>
+<path d="M87.4 196.1 Q322.0 62.0 554.0 194.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="545.0,194.4 554.0,194.6 549.3,186.9" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="321.349" y="122.267" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0 + 49 + 5 = 54</text>
+<path d="M232.1 197.5 Q394.0 122.0 553.2 196.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="544.2,196.8 553.2,196.3 547.8,189.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="367.62" y="154.114" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">9 + 25 + 5 = 39</text>
+<path d="M377.4 201.3 Q466.0 180.0 551.6 200.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="543.0,203.0 551.6,200.6 545.0,194.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451.317" y="184.408" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">18 + 9 + 5 = 32</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">in the circles: the best cost up to there; squared load plus fee 5 for the last van</text>
+<rect x="50" y="186" width="40" height="40" rx="20.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="211.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="194" y="186" width="40" height="40" rx="20.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="214" y="211.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="338" y="186" width="40" height="40" rx="20.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="358" y="211.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">18</text>
+<rect x="554" y="186" width="40" height="40" rx="20.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="574" y="211.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">32</text>
 </svg>

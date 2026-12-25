@@ -181,7 +181,7 @@ The program was compared with a plain one that computes the transitive closure o
 > If a node stays grey after it finishes, a later search from another branch meets it and reports a cycle that is not there. Set black right before leaving the function.
 
 > [!watch] Starting only from node 1
-> A cycle may be in a part that node 1 cannot reach. Loop over all nodes.
+> Nodes 1 and 2 are joined by one road, and 3, 4, 5 form a triangle. A search from node 1 sees two nodes and reports "no cycle". The triangle was never visited. The sample is often connected and does not show this. Loop over all nodes, and start a search at each unvisited one.
 
 > [!watch] Recursion depth on a long path
 > A chain of `2 * 10^5` nodes may overflow the call stack. Use an explicit stack with a pointer per node (as in [[GR-02.01]]), or ask for a bigger stack.

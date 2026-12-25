@@ -1,0 +1,24 @@
+{
+  "id": "GFX-01",
+  "title": "Pixels, colour and images",
+  "aliases": ["pixels", "raster image", "colour space", "sRGB", "gamma correction", "linear light", "alpha compositing", "premultiplied alpha", "Porter-Duff", "aliasing", "Nyquist", "chroma subsampling"],
+  "summaryLine": "Raster images, bit depth and colour spaces (RGB, HSL, CIE XYZ, YCbCr), gamma and sRGB linearity, alpha compositing with premultiplied alpha, and sampling, aliasing, and chroma subsampling.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["GFX-01.01", "GFX-01.02", "GFX-01.03", "GFX-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "LearnOpenGL: Gamma Correction", "url": "https://learnopengl.com/Advanced-Lighting/Gamma-Correction", "kind": "reference" },
+    { "title": "Bartosz Ciechanowski: Alpha Compositing", "url": "https://ciechanow.ski/alpha-compositing/", "kind": "reference" },
+    { "title": "Wikipedia: SRGB", "url": "https://en.wikipedia.org/wiki/SRGB", "kind": "reference" }
+  ],
+  "related": ["ARC-01", "GFX-02", "GFX-04", "AI-07"]
+}

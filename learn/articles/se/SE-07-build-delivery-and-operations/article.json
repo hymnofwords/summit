@@ -1,0 +1,25 @@
+{
+  "id": "SE-07",
+  "title": "Build, delivery and operations",
+  "aliases": ["CI/CD", "continuous integration", "continuous delivery", "reproducible build", "lockfile", "Docker", "container", "blue-green deployment", "canary release", "feature flag", "rollback", "expand and contract", "observability", "structured logging", "metrics", "distributed tracing", "OpenTelemetry", "SLI", "SLO", "error budget", "postmortem", "blameless postmortem", "DORA metrics"],
+  "summaryLine": "Reproducible builds and dependency management; CI/CD pipelines; safe releases with feature flags, canary and blue-green rollouts; observability (logs, metrics, traces); SLOs, incidents and blameless postmortems.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["SE-01", "SE-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SE-07.01", "SE-07.02", "SE-07.03", "SE-07.04", "SE-07.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Google SRE Book", "url": "https://sre.google/sre-book/table-of-contents/", "kind": "reference" },
+    { "title": "OpenTelemetry Documentation", "url": "https://opentelemetry.io/docs/", "kind": "reference" },
+    { "title": "The Twelve-Factor App", "url": "https://12factor.net/", "kind": "reference" },
+    { "title": "Wikipedia: CI/CD", "url": "https://en.wikipedia.org/wiki/CI/CD", "kind": "reference" }
+  ],
+  "related": ["SE-01", "SE-04", "SE-06", "SE-08", "OS-01"]
+}

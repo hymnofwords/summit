@@ -1,18 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Two floors of one map">
-<title>Two floors of one map</title>
-<desc>Using the ticket moves you to the second floor.</desc>
-<rect x="60" y="50" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="115" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A unused</text>
-<rect x="280" y="50" width="110" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="335" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B unused</text>
-<rect x="280" y="150" width="110" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="335" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B used</text>
-<rect x="490" y="150" width="110" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="545" y="175.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C used</text>
-<line x1="170" y1="70" x2="280" y2="70" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="274,64 280,70 274,76" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="115" y1="90" x2="335" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="329,144 335,150 329,156" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="390" y1="170" x2="490" y2="170" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="484,164 490,170 484,176" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Every town exists twice">
+<title>Every town exists twice</title>
+<desc>Upper row: towns 0, 1, 2 with the voucher unused, best prices 0, 5, 12. Lower row: voucher used, best prices 0 and 5. Free rides lead down.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Every town exists twice</text>
+<text x="80" y="89" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">voucher unused</text>
+<text x="80" y="209" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">voucher used</text>
+<line x1="245" y1="84" x2="322" y2="84" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="314.1,88.3 322.0,84.0 314.1,79.7" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="283.5" y="77.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5</text>
+<line x1="415" y1="84" x2="492" y2="84" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="484.1,88.3 492.0,84.0 484.1,79.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="453.5" y="77.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<line x1="415" y1="204" x2="492" y2="204" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="484.1,208.3 492.0,204.0 484.1,199.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="453.5" y="197.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<line x1="234" y1="108" x2="331.8" y2="177" stroke="var(--dg-ok)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="322.8,176.0 331.8,177.0 327.8,168.9" fill="none" stroke="var(--dg-ok)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="292.73" y="138.113" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">free</text>
+<line x1="404" y1="108" x2="501.8" y2="177" stroke="var(--dg-ok)" stroke-width="3"/>
+<polyline points="492.8,176.0 501.8,177.0 497.8,168.9" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="462.73" y="138.113" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">free</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">an ordinary shortest path in this doubled graph finds 5 + 0 = 5</text>
+<rect x="155" y="60" width="90" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">town 0</text>
+<text x="200" y="101" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">price 0</text>
+<rect x="325" y="60" width="90" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="370" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">town 1</text>
+<text x="370" y="101" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">price 5</text>
+<rect x="495" y="60" width="90" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="540" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">town 2</text>
+<text x="540" y="101" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">price 12</text>
+<rect x="325" y="180" width="90" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="202" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">town 1</text>
+<text x="370" y="221" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">price 0</text>
+<rect x="495" y="180" width="90" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="540" y="202" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">town 2</text>
+<text x="540" y="221" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">price 5</text>
 </svg>

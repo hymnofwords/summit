@@ -238,9 +238,9 @@ Require that the last permutation also differs from the first by one swap for th
 ### Variants and extensions
 
 - **Heap's algorithm** for one arbitrary swap per step.
-- **Loopless versions** with constant worst-case work.
-- **Revolving door** for fixed-size subsets.
-- **Multiset orders** by adjacent interchange, more delicate.
+- **Loopless versions.** They find the next change in a constant number of steps every time, not only on average, by storing where the next change will be.
+- **Subsets of fixed size.** The revolving-door order goes from one `k`-subset to the next by one element out and one in.
+- **Equal elements.** With repeated letters one can still move by swaps of neighbours in some cases, but not always: for `aabb` no such list of all six words exists.
 
 ### What to practise next
 

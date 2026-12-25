@@ -182,7 +182,7 @@ Both are fine. The sort keeps the whole list for later use, the map answers fast
 > A road `4 4` is not an edge between two different towns. Decide, per the statement, whether to skip it, and do so before grouping.
 
 > [!watch] `unordered_map` with a poor hash
-> On some judges adversarial keys make a hash map slow. A sort of packed 64-bit keys has no such risk.
+> Your map passes all tests, and in the hacking phase it needs minutes. The standard hash of an integer is often the number itself, and an opponent can choose 10^5 keys that all fall into one bucket. Each look-up then walks through all of them. Pack an edge into 64 bits and **sort**: no input can harm that.
 
 > [!watch] Losing the input number of a road
 > After sorting by weight, the first entry is no longer the first road of the input. If the answer asks for the **numbers** of the chosen roads, you print the places in the sorted list. The total weight is right, and the judge still says no. Store the index in each entry before sorting.

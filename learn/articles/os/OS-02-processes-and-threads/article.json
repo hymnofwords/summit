@@ -1,0 +1,25 @@
+{
+  "id": "OS-02",
+  "title": "Processes and threads",
+  "aliases": ["process", "thread", "PCB", "TCB", "address space", "context switch", "fork", "exec", "wait", "copy on write", "COW", "zombie process", "orphan process", "IPC", "pipe", "shared memory", "kernel thread", "user thread", "green thread", "coroutine", "thread pool"],
+  "summaryLine": "Process lifecycle, PCB, and context switching; fork/exec/wait, copy-on-write, signals, and IPC; threads vs processes and 1:1/M:1/M:N threading; and choosing multiprocess vs multithread vs event loops.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["OS-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-02.01", "OS-02.02", "OS-02.03", "OS-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OSTEP: The Abstraction: The Process", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf", "kind": "reference" },
+    { "title": "OSTEP: Concurrency: An Introduction", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Process (computing)", "url": "https://en.wikipedia.org/wiki/Process_(computing)", "kind": "reference" },
+    { "title": "Wikipedia: Thread (computing)", "url": "https://en.wikipedia.org/wiki/Thread_(computing)", "kind": "reference" }
+  ],
+  "related": ["OS-01", "OS-03", "OS-04", "OS-06", "PL-07"]
+}

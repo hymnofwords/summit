@@ -1,0 +1,25 @@
+{
+  "id": "OS-08",
+  "title": "File systems and storage",
+  "aliases": ["file system", "inode", "VFS", "file descriptor", "hard link", "symlink", "superblock", "ext4", "FAT", "extents", "crash consistency", "journaling", "WAL", "fsck", "fsync", "copy on write filesystem", "Btrfs", "ZFS", "LFS", "log-structured filesystem", "RAID", "page cache", "POSIX permissions"],
+  "summaryLine": "Files, descriptors, links, and VFS; on-disk layouts, inodes, max file size math, and extents; crash consistency, journaling, and CoW trees; log-structured and flash-friendly filesystems; and page cache, permissions, and RAID.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-07", "OS-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-08.01", "OS-08.02", "OS-08.03", "OS-08.04", "OS-08.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OSTEP: Files and Directories", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf", "kind": "reference" },
+    { "title": "OSTEP: File System Implementation", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf", "kind": "reference" },
+    { "title": "OSTEP: Crash Consistency: FSCK and Journaling", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Standard RAID levels", "url": "https://en.wikipedia.org/wiki/Standard_RAID_levels", "kind": "reference" }
+  ],
+  "related": ["ARC-07", "OS-01", "DB-04", "DB-06"]
+}

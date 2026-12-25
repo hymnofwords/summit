@@ -255,10 +255,10 @@ You must count palindromes of even length only. Predict. Sum the counts over nod
 
 ### Variants and extensions
 
-- **Series links** for palindrome partitions.
-- **Shared tree for several strings.**
-- **Rollback** inside a trie walk.
-- **Double-ended eertree** that grows at both ends.
+- **Cutting into palindromes.** Palindromes that end at one place form `log n` groups with equal steps. Series links jump from group to group ([[STR-06.02]]).
+- **Several strings.** Restart at the empty palindrome for each string and count per string in the same tree.
+- **On a trie.** The amortised cost breaks when you go back up. Store direct links per letter, so that each step costs a constant.
+- **Growth at both ends.** Keep the longest palindrome at the front and at the back. A new letter changes the one at its own end. The other changes only if the whole string becomes a palindrome.
 
 ### What to practise next
 

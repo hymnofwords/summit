@@ -272,8 +272,8 @@ Every tenth letter must be a vowel. Predict. Build one matrix for an ordinary st
 
 ### Variants and extensions
 
-- **Automaton DP** with string tries.
-- **Broken-profile tilings** with `2^w` states.
+- **Several forbidden words.** The states are the nodes of an Aho–Corasick automaton ([[STR-04.07]]). Its transition table is the matrix.
+- **Tilings of long, thin grids.** The state is the profile of one column, `2ʷ` states for width `w`. With `w ≤ 6` or so, matrix powers handle a length of `10¹⁸` ([[DP-10.09]]).
 - **Sum over all lengths** with the block matrix.
 - **Matrices in segment trees** when letters are fixed per position and change.
 

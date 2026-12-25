@@ -218,13 +218,13 @@ The three puzzles assume their specific allowed operations. With four Hanoi pegs
 > Bringing the largest pancake down takes at most two flips each time. That gives an upper limit, not the best number. For `1 2 4 3` greedy needs 4 flips, and 3 are enough. For the true minimum, search with BFS over all stacks.
 
 > [!watch] Stopping a two-sided BFS in the middle of arbitrary layers.
-> Maintain complete BFS layers to justify the distance bound.
+> You take turns after every single state. The forward search is halfway through layer 3, the backward search halfway through layer 4, and they meet: `3 + 4 = 7`. But a meeting with `3 + 3 = 6` still waits in the queue. The first meeting is not always the shortest. Always finish a whole layer before you change sides.
 
 > [!watch] Using the average for the eggs
 > "On average the egg breaks in the middle" is no guarantee. The question is how many drops are **always** enough, so for each floor you take the worse of the two outcomes, and then the best floor. With the mean you promise too few drops.
 
 > [!watch] Updating egg capacities in increasing egg order.
-> For an in-place drop DP, use descending k to keep the previous layer.
+> With 2 eggs and 3 drops you can handle 6 floors. If the single array is updated for `k = 1` first and then for `k = 2`, the result is 9. The line `f[k] += f[k-1] + 1` then reads a value that already belongs to the new drop. Go from large `k` to small.
 
 > [!watch] Overflow in the counts
 > `1ULL << 64` is not defined, so `2^64 − 1` cannot be computed like this for 64 disks. Treat this case on its own. For the eggs, the binomials grow just as fast: stop adding as soon as the sum reaches the number of floors.
@@ -263,7 +263,7 @@ Why does greedy pancake sorting not prove an optimum?
 <details class="answer">
 <summary>Compare sequences.</summary>
 
-It constructs a legal upper-bound sequence; a shorter sequence may exist.
+It shows that so many flips are enough. A shorter sequence may exist, so this is only an upper bound.
 
 </details>
 
@@ -272,7 +272,7 @@ What is the egg-dropping base case for one egg and n floors?
 <details class="answer">
 <summary>Can you skip floors safely?</summary>
 
-n worst-case drops, testing upward one floor at a time.
+It is `n`. With one egg you may not skip a floor: if it breaks, no egg is left to test the floors below.
 
 </details>
 

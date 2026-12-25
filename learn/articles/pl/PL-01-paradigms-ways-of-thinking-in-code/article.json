@@ -1,0 +1,25 @@
+{
+  "id": "PL-01",
+  "title": "Paradigms: ways of thinking in code",
+  "aliases": ["programming paradigms", "imperative", "procedural", "declarative", "logic programming", "Prolog", "functional", "object-oriented", "expression problem", "multiparadigm"],
+  "summaryLine": "How imperative, procedural, declarative, logic, functional and object-oriented languages shape the way you model state, control flow and change.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["PL-01.01", "PL-01.02", "PL-01.03", "PL-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Programming paradigm", "url": "https://en.wikipedia.org/wiki/Programming_paradigm", "kind": "reference" },
+    { "title": "Go To Statement Considered Harmful (Dijkstra, 1968)", "url": "https://homepages.cwi.nl/~storm/teaching/reader/Dijkstra68.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Expression problem", "url": "https://en.wikipedia.org/wiki/Expression_problem", "kind": "reference" },
+    { "title": "Wikipedia: Relational algebra", "url": "https://en.wikipedia.org/wiki/Relational_algebra", "kind": "reference" }
+  ],
+  "related": ["PL-02", "PL-05", "PL-06", "DB-01"]
+}

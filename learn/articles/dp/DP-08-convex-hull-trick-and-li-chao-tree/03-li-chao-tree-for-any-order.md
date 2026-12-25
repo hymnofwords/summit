@@ -272,10 +272,10 @@ Queries ask for the maximum. Predict the smallest change. Insert `(-m, -b)` and 
 
 ### Variants and extensions
 
-- **Persistent** Li Chao trees.
-- **Merging** trees in DP on trees.
-- **Segment insertion** for partial lines.
-- **Two-dimensional** versions on a grid of queries.
+- **Old versions.** Insertion changes one node per level, so copying the path keeps every version ([[DS-13.01]]).
+- **Trees.** Each vertex owns a Li Chao tree. Merge the smaller one into the larger one, or merge node by node ([[DS-17.05]]).
+- **Line segments.** A line that holds only for `x` from `l` to `r` goes into the `log n` nodes that cover this range. Cost `log² n` ([[DS-17.04]]).
+- **Two directions.** For functions over a grid, put one tree inside another. This is rare, and needs `log²` per step.
 
 ### What to practise next
 

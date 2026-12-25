@@ -268,10 +268,10 @@ The password must contain **at least two** forbidden fragments. Predict the chan
 
 ### Variants and extensions
 
-- **DP with masks.**
-- **Matrix exponentiation.**
-- **Series links** for palindromic splits.
-- **Online two-sided eertree.**
+- **Which words occurred?** Add a mask of found words to the state. That works for up to about 10 words.
+- **Very long strings.** Take powers of the transition matrix, `s³ log n` for `s` states ([[ALG-01.03]]).
+- **Series links.** They group the palindromes at one end into `log n` steps, so cutting a string into palindromes takes `n log n`.
+- **Letters at both ends.** Keep the longest palindrome at the front and at the back, and extend the one on the side of the new letter.
 
 ### What to practise next
 

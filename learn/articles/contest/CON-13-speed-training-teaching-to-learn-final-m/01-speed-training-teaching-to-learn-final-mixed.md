@@ -210,10 +210,10 @@ Repeat failed problems after two weeks and after two months. If the rating stand
 > The solution seems easy, and you feel you have learned it. A week later you cannot find the idea again, because you trained reading and not finding. Try honestly first, and write down what you tried. Then open only the first hint, close it, and go on yourself.
 
 > [!watch] Copying a library part that you could not write yourself
-> As soon as a small change is needed, you are lost.
+> Your copied segment tree adds a value to a range. The problem wants "set the range to a value", and you do not know which line to change. The minutes go by, and the clock wins. Write each part once from memory, and change it once, before it goes into the library.
 
 > [!watch] Training speed on problems that are far too hard
-> There the idea is missing, and no clock helps. Speed is trained where you could solve it anyway.
+> You are rated 1500 and take a problem of 2200 with a clock of 30 minutes. After 30 minutes there is nothing, and the clock has taught you nothing: the idea was missing, not the speed. Train speed on problems that you would solve anyway, a little below your rating.
 
 > [!watch] Explaining by reading the code aloud
 > "Then I add one to `i`" tells the listener only what they can see. Say why: "everything left of `i` is finished, so I never look at it again". If you cannot give the reason, you have found the place that you do not understand yet yourself.

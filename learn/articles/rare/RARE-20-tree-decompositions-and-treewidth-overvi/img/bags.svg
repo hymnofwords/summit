@@ -1,30 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="A ring and its bags">
-<title>A ring and its bags</title>
-<desc>Four stations in a ring, grouped into overlapping bags in a tree.</desc>
-<rect x="110" y="40" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="130" y="63.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
-<rect x="190" y="110" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="210" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
-<rect x="110" y="180" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="130" y="203.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
-<rect x="30" y="110" width="40" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="50" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
-<line x1="150" y1="66" x2="190" y2="112" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="190" y1="140" x2="150" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="110" y1="190" x2="70" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="70" y1="112" x2="110" y2="66" stroke="var(--dg-edge)" stroke-width="2"/>
-<rect x="300" y="108" width="66" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="333" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A B D</text>
-<rect x="382" y="108" width="66" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="415" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B C D</text>
-<line x1="366" y1="128" x2="382" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="376,122 382,128 376,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="464" y="108" width="66" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="497" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C D</text>
-<line x1="448" y1="128" x2="464" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="458,122 464,128 458,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="546" y="108" width="66" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="579" y="133.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
-<line x1="530" y1="128" x2="546" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="540,122 546,128 540,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="A ring as a chain of bags">
+<title>A ring as a chain of bags</title>
+<desc>Bags A B D, then B C D, then C D, then D. Every line of the ring lies inside a bag, and each station fills one connected stretch.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A ring as a chain of bags</text>
+<line x1="150" y1="96" x2="200" y2="96" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="300" y1="96" x2="350" y2="96" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="450" y1="96" x2="500" y2="96" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="36" y="157" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A</text>
+<rect x="56" y="147" width="88" height="12" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="36" y="179" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">B</text>
+<rect x="56" y="169" width="238" height="12" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="36" y="201" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">C</text>
+<rect x="206" y="191" width="238" height="12" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
+<text x="36" y="223" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">D</text>
+<rect x="56" y="213" width="538" height="12" rx="4" fill="var(--dg-accent)" stroke="none"/>
+<text x="530" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best: A and C, 4 + 6 = 10</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bars: where a station occurs. Never a gap, so the DP can forget it after its last bag</text>
+<rect x="50" y="72" width="100" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A B D</text>
+<rect x="200" y="72" width="100" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B C D</text>
+<rect x="350" y="72" width="100" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C D</text>
+<rect x="500" y="72" width="100" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="101.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
 </svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Encrypt, send, decrypt">
+<title>Encrypt, send, decrypt</title>
+<desc>Plaintext is encrypted with a key into ciphertext, passes an eavesdropper and is decrypted with a key back to plaintext.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--cerulean)">the key works at both ends; the wire in the middle is watched</text>
+<rect x="20" y="100" width="120" height="64" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="100" width="120" height="64" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="80" y="128.2" font-size="14" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">plaintext</text>
+<text x="80" y="144.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">MEET</text>
+<rect x="180" y="100" width="110" height="64" rx="10" fill="var(--dg-node)"/>
+<rect x="180" y="100" width="110" height="64" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="235" y="128.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">encrypt</text>
+<text x="235" y="144.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">E with K</text>
+<rect x="320" y="100" width="100" height="64" rx="10" fill="var(--dg-node)"/>
+<rect x="320" y="100" width="100" height="64" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="370" y="128.2" font-size="14" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">ciphertext</text>
+<text x="370" y="144.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">PHHW</text>
+<rect x="450" y="100" width="110" height="64" rx="10" fill="var(--dg-node)"/>
+<rect x="450" y="100" width="110" height="64" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="505" y="128.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">decrypt</text>
+<text x="505" y="144.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">D with K</text>
+<rect x="590" y="100" width="110" height="64" rx="10" fill="var(--dg-node)"/>
+<rect x="590" y="100" width="110" height="64" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="645" y="128.2" font-size="14" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">plaintext</text>
+<text x="645" y="144.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">MEET</text>
+<line x1="142" y1="132" x2="178" y2="132" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="171.2,136.2 178,132 171.2,127.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="292" y1="132" x2="318" y2="132" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="311.2,136.2 318,132 311.2,127.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="422" y1="132" x2="448" y2="132" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="441.2,136.2 448,132 441.2,127.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="562" y1="132" x2="588" y2="132" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="581.2,136.2 588,132 581.2,127.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="300" y="214" width="140" height="52" rx="10" fill="var(--dg-node)"/>
+<rect x="300" y="214" width="140" height="52" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="370" y="245.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Eve listens</text>
+<line x1="370" y1="212" x2="370" y2="168" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="374.2,174.8 370,168 365.8,174.8" fill="none" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="209.2" y="54" width="51.6" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="209.2" y="54" width="51.6" height="24" rx="12" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.2"/>
+<text x="235" y="70.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">key K</text>
+<rect x="479.2" y="54" width="51.6" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="479.2" y="54" width="51.6" height="24" rx="12" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.2"/>
+<text x="505" y="70.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">key K</text>
+<line x1="235" y1="80" x2="235" y2="98" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="230.8,91.2 235,98 239.2,91.2" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="505" y1="80" x2="505" y2="98" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="500.8,91.2 505,98 509.2,91.2" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -231,10 +231,10 @@ Points arrive one at a time and you must report the hull area after each. Predic
 
 ### Variants and extensions
 
-- **Graham scan** by angle.
+- **Graham's scan.** Sort by angle around the lowest point and keep only left turns ([[GEO-03.06]]).
 - **Gift wrapping** in `O(nh)`, simple when the hull is tiny.
-- **Dynamic hull** with ordered sets.
-- **Hull trick** for maximising linear functions.
+- **Points that arrive one by one.** Keep the upper and lower hull in two ordered sets. A new point removes the neighbours it covers.
+- **Largest value of a linear function.** The best point for a direction always lies on the hull, and it can be found by binary search ([[DP-08.02]]).
 - **Minkowski sum** of two convex polygons by merging edges.
 
 ### What to practise next

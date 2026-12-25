@@ -180,7 +180,7 @@ The program was compared with a slow one that builds the sets in increasing orde
 ### Mistakes and misconceptions
 
 > [!watch] Swapping the loops without noticing
-> Changing which loop is outside changes the problem from counting sequences to counting sets. Always check against a tiny case with two sizes.
+> With coins 1 and 2 there are three sequences for the total 3: `1+1+1`, `1+2` and `2+1`. If the loop over the **coins** is outside, the result is 2, because `1+2` and `2+1` count as one set. Both programs look right. Decide which one is asked for, and test with this case.
 
 > [!watch] Running the sums upwards for a use-once problem
 > If each size may be used at most once, an upward loop lets the same size be used again within the same pass and gives a larger count. Run `s` downwards.
@@ -189,7 +189,7 @@ The program was compared with a slow one that builds the sets in increasing orde
 > In the subtraction `total[s - p] - ends[s - p][p]`, for `s = p` the second term is 0 because the empty sequence has no last part. If you initialise `ends[0][p]` to 1 by mistake, the sequence of a single part is lost.
 
 > [!watch] Negative remainders
-> The subtraction can make the value negative. In C++ the result of `%` then keeps the minus sign. Add the modulus first.
+> A running sum modulo 5 is 1, and you subtract an old value 4. The right remainder is 2, but `(1 - 4) % 5` is −3 in C++. Each later sum takes the wrong sign with it. Add the modulus before the remainder: `(1 - 4 + 5) % 5`.
 
 > [!watch] Dividing an ordered count to get an unordered count
 > Dividing by the number of orderings works only when all the parts are different. When the same part can appear twice, the number of orderings varies from set to set, and there is no single divisor.

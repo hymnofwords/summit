@@ -1,15 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="Each number written once">
-<title>Each number written once</title>
-<desc>A linear sieve reaches every composite through its smallest prime.</desc>
-<rect x="80" y="90" width="120" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="140" y="117.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">i = 6</text>
-<rect x="320" y="40" width="200" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="420" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6 x 2 = 12</text>
-<rect x="320" y="140" width="200" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="420" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6 x 3 = 18: stop</text>
-<line x1="200" y1="105" x2="318" y2="62" stroke="var(--dg-ok)" stroke-width="2"/>
-<polyline points="312,56 318,62 312,68" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="200" y1="120" x2="318" y2="162" stroke="var(--dg-bad)" stroke-width="2"/>
-<polyline points="312,156 318,162 312,168" fill="none" stroke="var(--dg-bad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="320" y="215" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">stop at the smallest prime of i</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Each composite is written once, by its smallest prime">
+<title>Each composite is written once, by its smallest prime</title>
+<desc>The numbers 1 to 10 with phi values. Arrows: 2 to 4, 3 to 6, 4 to 8, 5 to 10 by the prime 2 and 3 to 9 by the prime 3.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Each composite is written once, by its smallest prime</text>
+<path d="M113.0 144.0 Q167.8 123.5 223.0 143.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="214.1,144.4 223.0,143.0 217.0,136.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174.0 144.0 Q259.3 105.5 345.0 143.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="336.0,143.8 345.0,143.0 339.5,135.9" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M235.0 144.0 Q350.8 85.5 467.0 143.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="458.0,143.4 467.0,143.0 461.8,135.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M296.0 144.0 Q442.2 63.5 589.0 143.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="580.0,143.0 589.0,143.0 584.1,135.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168.0 196.0 Q350.9 236.5 534.0 197.0" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="527.2,202.9 534.0,197.0 525.4,194.4" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">above: times 2</text>
+<text x="412" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">below: 3 times 3</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">orange boxes are primes: nobody writes them. From 4 only 2 * 4 is written, not 3 * 4</text>
+<rect x="20" y="146" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="46" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="46" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 1</text>
+<rect x="81" y="146" width="52" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="107" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="107" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 1</text>
+<rect x="142" y="146" width="52" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="168" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="168" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 2</text>
+<rect x="203" y="146" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="229" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="229" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 2</text>
+<rect x="264" y="146" width="52" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="290" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="290" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 4</text>
+<rect x="325" y="146" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="351" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="351" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 2</text>
+<rect x="386" y="146" width="52" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="412" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="412" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 6</text>
+<rect x="447" y="146" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="473" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="473" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 4</text>
+<rect x="508" y="146" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="534" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="534" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 6</text>
+<rect x="569" y="146" width="52" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="595" y="168" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<text x="595" y="187" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">phi 4</text>
 </svg>

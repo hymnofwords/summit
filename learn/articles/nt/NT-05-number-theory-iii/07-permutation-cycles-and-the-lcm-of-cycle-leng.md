@@ -263,10 +263,10 @@ The shuffle changes: after each round the dealer also rotates the whole deck by 
 
 ### Variants and extensions
 
-- **k-th power** by cycle arithmetic.
-- **Square roots** by cycle pairing.
-- **Minimum swaps** from the cycle count.
-- **Counting permutations** by cycle type, in combinatorics.
+- **The `k`-th power.** In a cycle of length `ℓ`, move forward by `k mod ℓ`. That costs `n` for any `k`.
+- **Square roots.** A cycle of odd length has its own root. Cycles of even length must be joined in pairs of equal length.
+- **Swaps.** Sorting a permutation needs `n −` (number of cycles) swaps.
+- **How many permutations have given cycle lengths?** `n!` divided by the product of `ℓᶜ·c!`, if length `ℓ` occurs `c` times ([[CMB-05.05]]).
 
 ### What to practise next
 

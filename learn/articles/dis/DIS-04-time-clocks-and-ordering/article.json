@@ -1,0 +1,25 @@
+{
+  "id": "DIS-04",
+  "title": "Time, clocks and ordering",
+  "aliases": ["physical clocks", "NTP", "clock drift", "monotonic clock", "leap second", "TrueTime", "happens-before", "Lamport clock", "vector clock", "version vector", "Chandy-Lamport", "consistent cut", "snapshot"],
+  "summaryLine": "Why physical clocks drift and NTP bounds error, TrueTime intervals, Lamport's happens-before relation, vector clocks for exact causality, and Chandy-Lamport distributed snapshots.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["DIS-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-04.01", "DIS-04.02", "DIS-04.03", "DIS-04.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Lamport (1978): Time, Clocks, and the Ordering of Events in a Distributed System", "url": "https://lamport.azurewebsites.net/pubs/time-clocks.pdf", "kind": "reference" },
+    { "title": "Chandy & Lamport (1985): Distributed Snapshots", "url": "https://lamport.azurewebsites.net/pubs/chandy.pdf", "kind": "reference" },
+    { "title": "Corbett et al. (2012): Spanner: Google's Globally Distributed Database (TrueTime)", "url": "https://research.google/pubs/spanner-googles-globally-distributed-database/", "kind": "reference" },
+    { "title": "RFC 5905: Network Time Protocol Version 4", "url": "https://www.rfc-editor.org/rfc/rfc5905", "kind": "reference" }
+  ],
+  "related": ["DIS-03", "DIS-05", "DIS-06", "DIS-08"]
+}

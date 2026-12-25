@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-label="Grouping rows into piles">
+<title>Grouping rows into piles</title>
+<desc>Six book rows are sorted into four piles by author_id, and each pile produces one row with a count and a total price.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">GROUP BY: one pile per value, one result row per pile</text>
+<text x="105" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--cerulean)">author 1</text>
+<rect x="65" y="66" width="80" height="28" rx="10" fill="var(--dg-node)"/>
+<rect x="65" y="66" width="80" height="28" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="105" y="84.68" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">350</text>
+<rect x="65" y="100" width="80" height="28" rx="10" fill="var(--dg-node)"/>
+<rect x="65" y="100" width="80" height="28" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="105" y="118.68" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">420</text>
+<line x1="105" y1="140" x2="105" y2="174" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="100.8,167.2 105,174 109.2,167.2" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="178" width="130" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="40" y="178" width="130" height="40" rx="10" fill="var(--cerulean)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="105" y="202.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0a0e16">2 books, 770</text>
+<text x="275" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--ok-text)">author 2</text>
+<rect x="235" y="66" width="80" height="28" rx="10" fill="var(--dg-node)"/>
+<rect x="235" y="66" width="80" height="28" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="275" y="84.68" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">500</text>
+<rect x="235" y="100" width="80" height="28" rx="10" fill="var(--dg-node)"/>
+<rect x="235" y="100" width="80" height="28" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="275" y="118.68" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">300</text>
+<line x1="275" y1="140" x2="275" y2="174" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="270.8,167.2 275,174 279.2,167.2" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="210" y="178" width="130" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="210" y="178" width="130" height="40" rx="10" fill="var(--ok-text)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="275" y="202.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0a0e16">2 books, 800</text>
+<text x="445" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--amber-bright)">author 3</text>
+<rect x="405" y="66" width="80" height="28" rx="10" fill="var(--dg-node)"/>
+<rect x="405" y="66" width="80" height="28" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="445" y="84.68" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">450</text>
+<line x1="445" y1="140" x2="445" y2="174" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="440.8,167.2 445,174 449.2,167.2" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="178" width="130" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="380" y="178" width="130" height="40" rx="10" fill="var(--amber-bright)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="445" y="202.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0a0e16">1 book, 450</text>
+<text x="615" y="56" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">NULL</text>
+<rect x="575" y="66" width="80" height="28" rx="10" fill="var(--dg-node)"/>
+<rect x="575" y="66" width="80" height="28" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="615" y="84.68" font-size="13" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">200</text>
+<line x1="615" y1="140" x2="615" y2="174" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="610.8,167.2 615,174 619.2,167.2" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="550" y="178" width="130" height="40" rx="10" fill="var(--dg-node)"/>
+<rect x="550" y="178" width="130" height="40" rx="10" fill="var(--dg-muted)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="615" y="202.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0a0e16">1 book, 200</text>
+<text x="360" y="236" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the numbers in the boxes are prices</text>
+</svg>

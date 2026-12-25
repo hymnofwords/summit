@@ -1,0 +1,37 @@
+{
+  "id": "HSH-04",
+  "title": "Randomness and derived keys",
+  "aliases": [
+    "random number generator",
+    "CSPRNG",
+    "entropy source",
+    "HKDF",
+    "key derivation",
+    "seed"
+  ],
+  "summaryLine": "Get unpredictable numbers safely, and turn one secret into many.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "HSH-03 (forward)",
+    "SYM-01 (forward)",
+    "CRY-03 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "HSH-04.01",
+    "HSH-04.02",
+    "HSH-04.03",
+    "HSH-04.04",
+    "HSH-04.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

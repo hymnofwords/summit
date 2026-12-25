@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-label="3D coordinate space transformation pipeline from Local to Screen">
+<title>3D Coordinate Space Transformation Pipeline</title>
+<desc>Horizontal sequence of six coordinate spaces connected by matrix and divide transforms: Local via Model to World, via View to View space, via Projection to Clip space, via perspective divide to NDC, and via Viewport to Screen pixels.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3D Coordinate Space Pipeline: Local → Screen</text>
+<!-- 6 boxes width 86, gap 30, start x=27 -->
+<rect x="27" y="88" width="86" height="56" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="70" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Local</text>
+
+<rect x="143" y="88" width="86" height="56" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="186" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">World</text>
+
+<rect x="259" y="88" width="86" height="56" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="302" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">View</text>
+
+<rect x="375" y="88" width="86" height="56" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="418" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Clip</text>
+
+<rect x="491" y="88" width="86" height="56" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="534" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">NDC</text>
+
+<rect x="607" y="88" width="86" height="56" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="650" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Screen</text>
+
+<!-- Arrows + transform labels above -->
+<line x1="113" y1="116" x2="139" y2="116" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="133,110 139,116 133,122" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="76" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">Model M</text>
+
+<line x1="229" y1="116" x2="255" y2="116" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="249,110 255,116 249,122" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="244" y="76" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">View V</text>
+
+<line x1="345" y1="116" x2="371" y2="116" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="365,110 371,116 365,122" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="76" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">Proj P</text>
+
+<line x1="461" y1="116" x2="487" y2="116" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="481,110 487,116 481,122" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="476" y="76" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">÷ w</text>
+
+<line x1="577" y1="116" x2="603" y2="116" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="597,110 603,116 597,122" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="592" y="76" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">Viewport</text>
+
+<!-- Sub-labels -->
+<text x="70" y="166" font-size="11" text-anchor="middle" fill="var(--dg-muted)">object origin</text>
+<text x="186" y="166" font-size="11" text-anchor="middle" fill="var(--dg-muted)">scene space</text>
+<text x="302" y="166" font-size="11" text-anchor="middle" fill="var(--dg-muted)">camera at 0</text>
+<text x="418" y="166" font-size="11" text-anchor="middle" fill="var(--dg-muted)">4D (x,y,z,w)</text>
+<text x="534" y="166" font-size="11" text-anchor="middle" fill="var(--dg-muted)">[−1, 1]³ cube</text>
+<text x="650" y="166" font-size="11" text-anchor="middle" fill="var(--dg-muted)">px (x, y)</text>
+<!-- Footer -->
+<line x1="40" y1="186" x2="680" y2="186" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="360" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Column-vector multiply (right to left): p_clip = P · V · M · p_local</text>
+</svg>

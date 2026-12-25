@@ -1,15 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Subtracting two snapshots">
-<title>Subtracting two snapshots</title>
-<desc>The counts for a range are the counts of one prefix minus those of a shorter prefix.</desc>
-<rect x="40" y="40" width="260" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="170" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">prefix r: 3 1 2 1</text>
-<rect x="340" y="40" width="120" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="400" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">prefix l-1: 3</text>
-<text x="320" y="68" font-size="24" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
-<rect x="200" y="130" width="240" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="320" y="157.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">range: 1 2 1</text>
-<line x1="170" y1="84" x2="270" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="264,122 270,128 264,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="400" y1="84" x2="360" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="354,122 360,128 366,122" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="One count minus another count">
+<title>One count minus another count</title>
+<desc>Values 3 1 2 1, range 2 to 4. After four values the counts of 1, 2, 3 are 2, 1, 1. After one value 0, 0, 1. The difference is 2, 1, 0.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">One count minus another count</text>
+<text x="188" y="69" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">values</text>
+<rect x="200" y="46" width="50" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="256" y="46" width="50" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="281" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="312" y="46" width="50" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="337" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="368" y="46" width="50" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="393" y="69.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="188" y="140" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">first 4 values</text>
+<rect x="200" y="118" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="235" y="140.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="276" y="118" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="311" y="140.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="352" y="118" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="387" y="140.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="188" y="182" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">- first 1 value</text>
+<rect x="200" y="160" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="235" y="182.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="276" y="160" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="311" y="182.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="352" y="160" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="387" y="182.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="188" y="236" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">= places 2 to 4</text>
+<rect x="200" y="214" width="70" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="235" y="236.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="276" y="214" width="70" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="311" y="236.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="352" y="214" width="70" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="387" y="236.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="235" y="110" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ones</text>
+<text x="311" y="110" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">twos</text>
+<text x="387" y="110" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">threes</text>
+<line x1="200" y1="206" x2="422" y2="206" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="456" y="140" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">2nd smallest: 2 ones</text>
+<text x="456" y="158" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">are enough, so 1</text>
+<text x="456" y="206" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">3rd: 3 - 2 = 1 is left,</text>
+<text x="456" y="224" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">so 2</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one tree of counts for each prefix; the trees share almost all their nodes</text>
 </svg>

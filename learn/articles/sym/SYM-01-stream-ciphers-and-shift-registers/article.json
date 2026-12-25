@@ -1,0 +1,35 @@
+{
+  "id": "SYM-01",
+  "title": "Stream ciphers and shift registers",
+  "aliases": [
+    "stream cipher",
+    "keystream",
+    "LFSR",
+    "linear congruential generator",
+    "Berlekamp-Massey"
+  ],
+  "summaryLine": "Build a keystream generator, use it correctly and see why a linear one is worthless.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "CRY-03 (forward)",
+    "BITS-01 (forward)",
+    "ALG-03 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-01.01",
+    "SYM-01.02",
+    "SYM-01.03",
+    "SYM-01.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

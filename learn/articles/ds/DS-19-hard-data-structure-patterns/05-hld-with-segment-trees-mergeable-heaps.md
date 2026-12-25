@@ -235,7 +235,7 @@ Swap the test so the larger root wins. The add tag is unchanged.
 <details class="answer">
 <summary>Simpler</summary>
 
-Prefix sums to the root and the lowest common ancestor. No heavy-light needed.
+Prefix sums to the root and the lowest common ancestor. Nothing changes and sums can be subtracted, so heavy-light would be wasted work.
 
 </details>
 

@@ -1,0 +1,25 @@
+{
+  "id": "SE-05",
+  "title": "Design principles and patterns",
+  "aliases": ["design patterns", "GoF", "SOLID", "SRP", "OCP", "LSP", "ISP", "DIP", "coupling", "cohesion", "information hiding", "composition over inheritance", "Factory", "Builder", "Adapter", "Decorator", "Facade", "Proxy", "Strategy", "Observer", "Command", "State pattern", "anti-pattern", "YAGNI", "KISS"],
+  "summaryLine": "Coupling, cohesion and information hiding; SOLID principles in practice; creational and structural patterns; behavioural patterns and composition; anti-patterns and restraint.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["SE-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SE-05.01", "SE-05.02", "SE-05.03", "SE-05.04", "SE-05.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Refactoring Guru: Design Patterns", "url": "https://refactoring.guru/design-patterns", "kind": "reference" },
+    { "title": "Wikipedia: SOLID", "url": "https://en.wikipedia.org/wiki/SOLID", "kind": "reference" },
+    { "title": "Wikipedia: Software design pattern", "url": "https://en.wikipedia.org/wiki/Software_design_pattern", "kind": "reference" },
+    { "title": "Wikipedia: Coupling (computer programming)", "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)", "kind": "reference" }
+  ],
+  "related": ["SE-03", "SE-04", "SE-06"]
+}

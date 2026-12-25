@@ -221,7 +221,7 @@ Every case below was run against the correct program.
 <details class="answer">
 <summary>Every lower power</summary>
 
-`len`, `sum`, `sq` and the cube sum. The expansion of `(ax + b)³` uses all of them.
+`len`, `sum`, `sq` and the cube sum, because `(ax + b)³ = a³x³ + 3a²bx² + 3ab²x + b³` uses all of them.
 
 </details>
 
@@ -239,7 +239,7 @@ False. It must be associative. The tree keeps left-to-right order, so compositio
 <details class="answer">
 <summary>Read the signature</summary>
 
-The left part must be applied first. Swapping gives the composition in the wrong order.
+The left part must be applied first, because the operations do not commute: "double, then add 3" is not "add 3, then double".
 
 </details>
 

@@ -1,0 +1,24 @@
+{
+  "id": "AI-07",
+  "title": "Deep learning: images and sequences",
+  "aliases": ["CNN", "convolutional neural network", "ResNet", "residual connection", "skip connection", "RNN", "LSTM", "GRU", "BPTT", "seq2seq", "Bahdanau attention", "receptive field"],
+  "summaryLine": "Convolutional neural networks, modern vision architectures and ResNets, recurrent networks (RNNs, LSTMs, GRUs), and sequence-to-sequence models with attention.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["AI-06"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-07.01", "AI-07.02", "AI-07.03", "AI-07.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Stanford CS231n: Convolutional Neural Networks for Visual Recognition", "url": "https://cs231n.github.io/", "kind": "reference" },
+    { "title": "Christopher Olah: Understanding LSTM Networks", "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/", "kind": "reference" },
+    { "title": "Jay Alammar: Visualizing a Neural Machine Translation Model", "url": "https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/", "kind": "reference" }
+  ],
+  "related": ["AI-06", "AI-08", "GFX-01"]
+}

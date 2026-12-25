@@ -1,21 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Undo on the way back up">
-<title>Undo on the way back up</title>
-<desc>Changes made on the way down the tree are written in a log and undone in reverse on the way up.</desc>
-<rect x="40" y="30" width="150" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="115" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root: A</text>
-<rect x="40" y="100" width="150" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="115" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">child: B</text>
-<line x1="115" y1="70" x2="115" y2="98" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="109,92 115,98 121,92" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="40" y="170" width="150" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="115" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">grandchild: C</text>
-<line x1="115" y1="140" x2="115" y2="168" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="109,162 115,168 121,162" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="350" y="170" width="200" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="450" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">change for A</text>
-<rect x="350" y="110" width="200" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="450" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">change for B</text>
-<rect x="350" y="50" width="200" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="450" y="75.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">change for C</text>
-<text x="450" y="25" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">log: newest on top</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Going down adds a line, going up takes it back">
+<title>Going down adds a line, going up takes it back</title>
+<desc>A path root, child, grandchild with lines A, B, C. The log has 1, 2 and 3 entries on the way down, then 2 and 1 on the way up.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Going down adds a line, going up takes it back</text>
+<line x1="90" y1="104" x2="90" y2="130" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<line x1="90" y1="178" x2="90" y2="204" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<rect x="214" y="176" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="242" y="198.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="214" y="136" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="214" y="96" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="242" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">enter</text>
+<text x="242" y="249" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">root</text>
+<rect x="298" y="176" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="326" y="198.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="298" y="136" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="326" y="158.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="298" y="96" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="326" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">enter</text>
+<text x="326" y="249" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">child</text>
+<rect x="382" y="176" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="198.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="382" y="136" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="158.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="382" y="96" width="56" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="410" y="118.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
+<text x="410" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">enter</text>
+<text x="410" y="249" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">grandchild</text>
+<rect x="466" y="176" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="494" y="198.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="466" y="136" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="494" y="158.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="466" y="96" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="494" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">leave</text>
+<text x="494" y="249" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">it</text>
+<rect x="550" y="176" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="578" y="198.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="550" y="136" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="550" y="96" width="56" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="578" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">leave</text>
+<text x="578" y="249" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">child</text>
+<text x="410" y="76" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">the log</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each vertex remembers the height of the log and undoes down to it</text>
+<rect x="35" y="56" width="110" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="78" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">root</text>
+<text x="90" y="97" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">adds A</text>
+<rect x="35" y="130" width="110" height="48" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="90" y="152" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">child</text>
+<text x="90" y="171" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">adds B</text>
+<rect x="35" y="204" width="110" height="48" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="226" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">grandchild</text>
+<text x="90" y="245" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">adds C</text>
 </svg>

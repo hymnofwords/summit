@@ -268,10 +268,10 @@ Count coprime **triples** up to `n`. Predict. The same argument gives the sum of
 
 ### Variants and extensions
 
-- **Gcd exactly** `k` by scaling.
-- **Rectangle ranges** by inclusion–exclusion.
-- **Arrays** with multiple counts.
-- **Lcm sums** by one more swap.
+- **Gcd exactly `k`.** Divide both limits by `k` and count coprime pairs.
+- **Any rectangle.** Four counts from 1 with signs +, −, −, +, as with prefix sums ([[DS-05.01]]).
+- **Pairs from an array.** Let `c(d)` be the number of multiples of `d` in the array. Then use `c(d)²` or `C(c(d), 2)` in place of `⌊n/d⌋²`.
+- **Sum of lcm.** Swap the sums once more, so that a sum over `d·μ(d)` stays inside ([[NT-08.01]]).
 
 ### What to practise next
 

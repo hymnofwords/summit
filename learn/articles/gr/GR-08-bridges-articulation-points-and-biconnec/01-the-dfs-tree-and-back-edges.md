@@ -161,7 +161,7 @@ Can the vertices be split into two teams so that every edge joins different team
 > Each nested call takes perhaps 100 bytes, so the path needs about 20 MB of stack. Many systems give 1 to 8 MB, and the program dies without output. A random test does not show it; a path does. Keep your own stack in a vector, or raise the limit where the judge allows it.
 
 > [!watch] Assuming the tree is the same for any order
-> Code that depends on which edges are tree edges must use one consistent walk.
+> In a triangle, the walk from 1 may go to 2 first or to 3 first. In the first case 1–3 is the back edge, in the second 1–2. If one function walks in another order than the next, their tree edges do not fit together. Do one walk, and store parent and entry number for all later steps.
 
 > [!watch] Expecting edges between two branches
 > You may look for a third kind of edge that joins two finished branches. In the graph `1-2, 1-3, 2-3`, the walk goes from 2 straight on to 3, so 3 lies **below** 2, not beside it. In an undirected graph each edge joins a vertex with its ancestor. Directed graphs do have cross edges.
@@ -234,7 +234,7 @@ The graph is directed. Predict which claim fails first. An edge can point from a
 
 - **Cycle detection and printing** from the parent array.
 - **Bipartiteness** by checking the parity of each back edge's cycle.
-- **Iterative walks** for deep graphs.
+- **Deep graphs.** Keep a stack of pairs (vertex, next edge), so that long paths do not break the call stack ([[TR-02.05]]).
 - **Directed classification** into four kinds, in the strongly connected components topic.
 
 ### What to practise next

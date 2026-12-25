@@ -280,10 +280,10 @@ Given `h` and `f`, find `g` with `f * g = h`. Predict. Run the inverse loop with
 
 ### Variants and extensions
 
-- **Solve** `f * g = h`**.**
-- **Modular values** with any invertible `f(1)`.
-- **Prime-by-prime transform** against 1 or `mu`.
-- **Du sieve** for prefix sums.
+- **Solve `f * g = h` for `g`.** Go from small to large `n`: `g(n) = (h(n) − Σ f(d)·g(n/d)) / f(1)`, with the sum over `d > 1`.
+- **Modulo a prime.** This needs only that `f(1)` has an inverse.
+- **Joining with 1 or `μ`.** Do it prime by prime, like a prefix sum in many dimensions. That takes `n log log n` steps.
+- **Prefix sums.** If `f * g` and `g` are easy to sum, the sum of `f` follows by recursion ([[NT-07.05]]).
 
 ### What to practise next
 

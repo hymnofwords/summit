@@ -242,10 +242,10 @@ The queries ask for the most frequent value in a range, with no updates. Predict
 
 ### Variants and extensions
 
-- **Lazy blocks** for range updates.
-- **Sorted blocks** for counting by value.
-- **Two levels of blocks** for `O(n^{1/3})` steps.
-- **Blocks over values** as well as positions.
+- **Lazy blocks** for range updates. Add to a whole block by changing one number, and touch single elements only at the two ends.
+- **Sorted blocks** for counting by value. Keep a sorted copy of each block. "How many in the range are below `x`?" is then one binary search per block.
+- **Two levels of blocks** for `O(n^{1/3})` steps. Group the blocks into bigger blocks. A query then walks over few elements, few blocks and few big blocks.
+- **Blocks over values** as well as positions. Changing a count costs one step, and a prefix sum costs `√n`. That suits Mo's algorithm, which has many changes and few questions.
 
 ### What to practise next
 

@@ -251,9 +251,9 @@ The drone may also wait on a rooftop for a hop. Predict the change. Add a self-l
 
 ### Variants and extensions
 
-- **Markov chains** as probability matrices, see [[PRB-02]].
-- **Min-plus version** for cheapest walks, next.
-- **Automata** for string counting.
+- **Markov chains.** Put probabilities in the matrix, with row sums 1. Then `Mᵏ` gives the chance of being at each place after `k` steps ([[PRB-02.04]]).
+- **Cheapest walks.** Use minimum and plus in place of plus and times. That is the next section ([[ALG-01.04]]).
+- **Automata.** Count strings of length `k` without a forbidden word: the states of the word matcher are the vertices of the graph ([[STR-06.02]]).
 - **Counting with a sink** for "at most `k`".
 
 ### What to practise next

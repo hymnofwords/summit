@@ -269,10 +269,10 @@ The function is `f(n) = n / (largest square dividing n)`. Predict. It is multipl
 
 ### Variants and extensions
 
-- **Segmented sieve** for a high window.
-- **Dirichlet convolution** of two sieved functions.
-- **Sums up to** `10^11` by advanced sieves.
-- **Smallest prime factor array** for fast factorisation.
+- **A window far up.** Sieve only the primes up to `√R` and divide them out of the numbers in the window ([[NT-07.01]]).
+- **Joining two functions.** `h(n) = Σ f(d)·g(n/d)` can be computed for all `n ≤ N` in `N log N` steps ([[NT-06.04]]).
+- **Sums far beyond the sieve.** Some prefix sums up to `10¹¹` need only about `N^(2/3)` steps ([[NT-07.05]]).
+- **Smallest prime factors.** The same sieve stores them, and then every number can be factorised in a few steps ([[NT-02.02]]).
 
 ### What to practise next
 

@@ -139,6 +139,16 @@ If `B × C = 0`, the points are on a line and there is no circle. You will find 
 
 **In a triangle** with the sides `a, b, c`, half the perimeter `s` and the area `F`: Heron's formula `F = √(s(s − a)(s − b)(s − c))`, the circumradius `R = abc/(4F)`, the inradius `r = F/s`. For the sides 3, 4, 5: `s = 6`, `F = √(6·3·2·1) = 6`, `R = 60/24 = 2.5`, `r = 1`. The centre of the inscribed circle is `(a·A + b·B + c·C)/(a + b + c)`, where `a` is the side opposite to `A`. It lies on the angle bisectors, and each of them divides the opposite side in the ratio of the neighbouring sides.
 
+### Two points and a radius
+
+Now `A`, `B` and the radius `r` are given, and the centre is wanted. It has the distance `r` from both points. So it is a common point of the two circles with radius `r` around `A` and around `B`, and the function above finds it.
+
+There is also a direct way. The centre lies on the perpendicular bisector. Let `d` be the distance from `A` to `B`. Start at the middle of `A` and `B` and go `√(r² − d²/4)` to either side. If `d > 2r`, there is no such circle. If `d = 2r`, there is one. If `A = B`, there are endlessly many.
+
+**Example.** `A = (0, 0)`, `B = (6, 0)`, `r = 5`: the middle is (3, 0), and `√(25 − 9) = 4`. The centres are (3, 4) and (3, −4).
+
+**What it is good for.** "Place a disk of radius `r` over as many points as possible." Some best disk has two points on its edge, or it covers only one place. So trying the two centres for each pair is enough: `n²` centres with `n` tests each, for `n` up to about 300. For more points use the angle sweep in [[GEO-04.03]].
+
 ### The common area of two circles
 
 If they cross at two points, the area consists of two circular segments. With the angle `2α` that the chord takes at the first centre: the segment has the area `r²·(α − sin α·cos α)`, where `cos α = (d² + r² − s²)/(2dr)`. The same for the second circle. For the two circles of the tiny example: `cos α = 36/60 = 0.6`, `α = 0.9273`, a segment of `25·(0.9273 − 0.48) = 11.18`, twice that is 22.36.

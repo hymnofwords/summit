@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Three software architecture styles compared">
+<title>Software Architecture Styles</title>
+<desc>Comparison of Layered Monolith, Hexagonal Ports and Adapters, and Event-Driven architecture.</desc>
+<text x="360" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Three Software Architecture Styles</text>
+<rect x="24" y="52" width="212" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="130" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Layered Monolith</text>
+<rect x="48" y="88" width="164" height="25" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="130" y="104" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Presentation / UI</text>
+<line x1="130" y1="113" x2="130" y2="123" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="128.1,120.0 130,123 131.9,120.0" fill="none" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="48" y="124" width="164" height="25" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="130" y="140" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Application Services</text>
+<line x1="130" y1="149" x2="130" y2="159" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="128.1,156.0 130,159 131.9,156.0" fill="none" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="48" y="160" width="164" height="25" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="130" y="176" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Domain Logic</text>
+<line x1="130" y1="185" x2="130" y2="195" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="128.1,192.0 130,195 131.9,192.0" fill="none" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="48" y="196" width="164" height="25" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="130" y="212" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Database / Storage</text>
+<text x="130" y="260" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" fill="var(--dg-muted)">Simple start, single deploy</text>
+<rect x="254" y="52" width="212" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Hexagonal (Ports)</text>
+<polygon points="324,136 360,118 396,136 396,180 360,198 324,180" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="360" y="156" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Domain</text>
+<text x="360" y="170" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Core</text>
+<rect x="268" y="102" width="52" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="294.0" y="118" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">HTTP</text>
+<line x1="320" y1="114.0" x2="326" y2="134" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="323.0,131.4 326,134 327.1,130.1" fill="none" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="102" width="52" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="426.0" y="118" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">CLI</text>
+<line x1="400" y1="114.0" x2="394" y2="134" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="392.9,130.1 394,134 397.0,131.4" fill="none" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="268" y="194" width="52" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="294.0" y="210" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">SQL</text>
+<line x1="320" y1="206.0" x2="326" y2="182" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="327.3,185.8 326,182 323.1,184.8" fill="none" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="194" width="52" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="426.0" y="210" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Queue</text>
+<line x1="400" y1="206.0" x2="394" y2="182" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="396.9,184.8 394,182 392.7,185.8" fill="none" stroke="var(--dg-muted)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="260" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" fill="var(--dg-muted)">Core isolated from I/O</text>
+<rect x="484" y="52" width="212" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="590" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Event-Driven</text>
+<rect x="508" y="102" width="70" height="26" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="543" y="119" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Orders</text>
+<line x1="543" y1="129" x2="543" y2="152" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="540.9,148.6 543,152 545.1,148.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="602" y="102" width="70" height="26" rx="5" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="637" y="119" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Users</text>
+<line x1="637" y1="129" x2="637" y2="152" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="634.9,148.6 637,152 639.1,148.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="508" y="154" width="164" height="26" rx="12" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="590" y="171" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Event Bus / Log</text>
+<rect x="498" y="204" width="56" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="526" y="220" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Email</text>
+<line x1="526" y1="181" x2="526" y2="202" stroke="var(--dg-accent)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="523.9,198.6 526,202 528.1,198.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="562" y="204" width="56" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="590" y="220" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Bill</text>
+<line x1="590" y1="181" x2="590" y2="202" stroke="var(--dg-accent)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="587.9,198.6 590,202 592.1,198.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="626" y="204" width="56" height="24" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="654" y="220" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">BI</text>
+<line x1="654" y1="181" x2="654" y2="202" stroke="var(--dg-accent)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="651.9,198.6 654,202 656.1,198.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590" y="260" font-family="system-ui, sans-serif" font-size="10" text-anchor="middle" fill="var(--dg-muted)">Loose temporal coupling</text>
+</svg>

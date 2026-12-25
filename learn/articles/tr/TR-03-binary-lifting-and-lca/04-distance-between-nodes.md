@@ -249,9 +249,9 @@ Edge weights change during the queries. Predict what breaks. Distances from the 
 
 ### Variants and extensions
 
-- **Path XOR** without any LCA.
+- **XOR.** Let `X(v)` be the XOR from the root. Then the path `a–b` has `X(a) ⊕ X(b)`, because the common part cancels.
 - **Updates** with a Fenwick tree on the tour.
-- **Center and diameter** queries.
+- **Centre and diameter.** The diameter of a joined tree has its ends among the four old ends. Distances decide which ([[TR-09.06]]).
 - **Sum of distances** over many pairs by counting edge use.
 
 ### What to practise next

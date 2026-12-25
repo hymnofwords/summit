@@ -1,0 +1,25 @@
+{
+  "id": "ARC-05",
+  "title": "Pipelining and branch prediction",
+  "aliases": ["pipelining", "five-stage pipeline", "IF ID EX MEM WB", "hazards", "structural hazard", "data hazard", "RAW WAR WAW", "forwarding", "bypassing", "load-use hazard", "control hazard", "branch prediction", "2-bit saturating counter", "BTB", "superscalar", "out-of-order execution", "Tomasulo", "reorder buffer", "ROB", "register renaming", "speculative execution", "Spectre"],
+  "summaryLine": "How CPUs overlap instructions in stages for high throughput; resolve structural, data, and control hazards; predict branches; execute out of order with ROB and renaming; and hit ILP and speculation limits.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["ARC-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-05.01", "ARC-05.02", "ARC-05.03", "ARC-05.04", "ARC-05.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Instruction pipelining", "url": "https://en.wikipedia.org/wiki/Instruction_pipelining", "kind": "reference" },
+    { "title": "Wikipedia: Branch predictor", "url": "https://en.wikipedia.org/wiki/Branch_predictor", "kind": "reference" },
+    { "title": "Wikipedia: Tomasulo's algorithm", "url": "https://en.wikipedia.org/wiki/Tomasulo%27s_algorithm", "kind": "reference" },
+    { "title": "Wikipedia: Spectre (security vulnerability)", "url": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)", "kind": "reference" }
+  ],
+  "related": ["ARC-03", "ARC-04", "ARC-06", "ARC-08", "SEC-08"]
+}

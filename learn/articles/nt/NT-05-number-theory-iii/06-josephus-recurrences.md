@@ -269,8 +269,8 @@ Every second child leaves, but the survivor should be child 1. Predict the valid
 
 ### Variants and extensions
 
-- **Variable step** by the same recurrence.
-- **Order of removal** with a Fenwick tree.
+- **A different step each round.** The recurrence `J(n) = (J(n − 1) + k) mod n` also holds if `k` changes. Use the step of the round in which `n` people are left.
+- **The order in which people leave.** Keep the living people in a Fenwick tree and ask for the `k`-th one ([[DS-07.04]]).
 - **Generalised form** in Concrete Mathematics for other rules.
 - **Games on circles** with the same renaming idea.
 

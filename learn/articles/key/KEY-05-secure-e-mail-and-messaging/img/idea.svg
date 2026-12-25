@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" role="img" aria-label="end to end">
+<title>end to end</title>
+<desc>Only the two ends hold keys and the server passes sealed messages along.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">end to end</text>
+<rect x="20" y="62" width="206" height="62" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="62" width="206" height="62" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="123" y="89.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Ann</text>
+<text x="123" y="105.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">has key</text>
+<rect x="256" y="62" width="206" height="62" rx="10" fill="var(--dg-node)"/>
+<rect x="256" y="62" width="206" height="62" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="359" y="89.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">server</text>
+<text x="359" y="105.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sees metadata</text>
+<line x1="228" y1="93" x2="254" y2="93" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="247.2,97.2 254,93 247.2,88.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="492" y="62" width="206" height="62" rx="10" fill="var(--dg-node)"/>
+<rect x="492" y="62" width="206" height="62" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="595" y="89.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Bob</text>
+<text x="595" y="105.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">has key</text>
+<line x1="464" y1="93" x2="490" y2="93" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="483.2,97.2 490,93 483.2,88.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

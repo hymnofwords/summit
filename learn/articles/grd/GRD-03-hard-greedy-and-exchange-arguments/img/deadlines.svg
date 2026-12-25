@@ -1,18 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Drop the cheapest">
-<title>Drop the cheapest</title>
-<desc>Overfull schedules lose their least valuable job.</desc>
-<rect x="36" y="80" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="101" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">by deadline</text>
-<rect x="182" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">take job</text>
-<line x1="166" y1="102" x2="182" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="176,96 182,102 176,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="328" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="393" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">too many?</text>
-<line x1="312" y1="102" x2="328" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="322,96 328,102 322,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="474" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="539" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">drop min</text>
-<line x1="458" y1="102" x2="474" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="468,96 474,102 468,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Accept, and cancel the cheapest when it gets full">
+<title>Accept, and cancel the cheapest when it gets full</title>
+<desc>Three orders with deadline and price: 1 and 5, 1 and 9, 2 and 4. After the second order two orders wait for one day and the 5 is cancelled. In the end 9 and 4 remain.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Accept, and cancel the cheapest when it gets full</text>
+<text x="90" y="69" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">order</text>
+<text x="195" y="69" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">days so far</text>
+<text x="280" y="69" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">accepted</text>
+<text x="395" y="69" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)"></text>
+<line x1="30" y1="82" x2="470" y2="82" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="90" y="105" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">day 1, pays 5</text>
+<text x="195" y="105" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="280" y="105" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="395" y="105" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fits</text>
+<line x1="30" y1="118" x2="470" y2="118" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="90" y="141" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">day 1, pays 9</text>
+<text x="195" y="141" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="280" y="141" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5  9</text>
+<rect x="322" y="120" width="146" height="32" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="395" y="141" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">too many: cancel 5</text>
+<line x1="30" y1="154" x2="470" y2="154" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="90" y="177" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">day 2, pays 4</text>
+<text x="195" y="177" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="280" y="177" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9  4</text>
+<text x="395" y="177" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">fits</text>
+<text x="550" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">calendar</text>
+<rect x="502" y="80" width="96" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="101" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="550" y="120" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">day 1</text>
+<rect x="502" y="136" width="96" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="550" y="157" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="550" y="176" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">day 2</text>
+<text x="320" y="236" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">total 9 + 4 = 13</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one new order makes the pile at most one too large, so one removal is enough</text>
 </svg>

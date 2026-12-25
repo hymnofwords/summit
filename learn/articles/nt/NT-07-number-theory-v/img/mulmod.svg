@@ -1,8 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Twice the width">
-<title>Twice the width</title>
-<desc>The product of two 64-bit numbers needs 128 bits before reducing.</desc>
-<rect x="120" y="60" width="180" height="30" rx="4" fill="var(--dg-ok)" stroke="none"/>
-<rect x="340" y="60" width="180" height="30" rx="4" fill="var(--dg-ok)" stroke="none"/>
-<rect x="120" y="130" width="400" height="30" rx="4" fill="var(--dg-edge-hi)" stroke="none"/>
-<text x="320" y="185" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">128-bit product</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="5 times 6 without a large number">
+<title>5 times 6 without a large number</title>
+<desc>The binary digits of 6 from the right are 0, 1, 1. The doubled values modulo 7 are 5, 3, 6. The marked ones are added: 0, 3, 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5 times 6 without a large number</text>
+<text x="230" y="62" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="230" y="148" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5 * 1</text>
+<line x1="230" y1="154" x2="230" y2="174" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="225.7,166.1 230.0,174.0 234.3,166.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="62" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<text x="360" y="148" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5 * 2 = 10</text>
+<line x1="360" y1="154" x2="360" y2="174" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="355.7,166.1 360.0,174.0 364.3,166.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="262" y1="108" x2="325" y2="108" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="317.1,112.3 325.0,108.0 317.1,103.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="262" y1="196" x2="325" y2="196" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="317.1,200.3 325.0,196.0 317.1,191.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="62" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<text x="490" y="148" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3 * 2 = 6</text>
+<line x1="490" y1="154" x2="490" y2="174" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="485.7,166.1 490.0,174.0 494.3,166.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="392" y1="108" x2="455" y2="108" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="447.1,112.3 455.0,108.0 447.1,103.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="392" y1="196" x2="455" y2="196" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="447.1,200.3 455.0,196.0 447.1,191.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="174" y="62" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">digit of 6</text>
+<text x="174" y="113" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">doubled, modulo 7</text>
+<text x="174" y="201" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">sum, modulo 7</text>
+<text x="566" y="201" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3 + 6 = 9 = 2</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no step ever sees a number of 14 = 2 * 7 or more</text>
+<rect x="198" y="87" width="64" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="198" y="177" width="64" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="201.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="328" y="87" width="64" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="360" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="328" y="177" width="64" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="360" y="201.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="458" y="87" width="64" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="113.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="458" y="177" width="64" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="490" y="201.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
 </svg>

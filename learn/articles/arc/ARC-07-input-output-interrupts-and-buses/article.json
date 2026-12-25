@@ -1,0 +1,25 @@
+{
+  "id": "ARC-07",
+  "title": "Input, output, interrupts and buses",
+  "aliases": ["input output", "I/O", "MMIO", "memory-mapped IO", "port-mapped IO", "polling", "interrupts", "IRQ", "ISR", "APIC", "DMA", "direct memory access", "ring buffer", "buses", "PCIe", "NVMe", "SATA", "USB", "device driver", "HDD vs SSD", "FTL", "wear leveling"],
+  "summaryLine": "How CPUs communicate with devices via MMIO/PIO; polling vs interrupts vs DMA; buses and PCIe interconnects; and device drivers plus HDD/SSD storage hardware.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-07.01", "ARC-07.02", "ARC-07.03", "ARC-07.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Memory-mapped I/O and port-mapped I/O", "url": "https://en.wikipedia.org/wiki/Memory-mapped_I/O_and_port-mapped_I/O", "kind": "reference" },
+    { "title": "Wikipedia: Direct memory access", "url": "https://en.wikipedia.org/wiki/Direct_memory_access", "kind": "reference" },
+    { "title": "Wikipedia: PCI Express", "url": "https://en.wikipedia.org/wiki/PCI_Express", "kind": "reference" },
+    { "title": "OSDev Wiki: Interrupts", "url": "https://wiki.osdev.org/Interrupts", "kind": "reference" }
+  ],
+  "related": ["ARC-03", "ARC-06", "OS-01", "OS-08"]
+}

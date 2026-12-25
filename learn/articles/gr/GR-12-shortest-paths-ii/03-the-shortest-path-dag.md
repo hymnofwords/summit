@@ -224,10 +224,10 @@ Ask for the number of second shortest paths instead. The DAG no longer holds the
 
 ### Variants and extensions
 
-- Count shortest paths modulo a prime.
+- **Counting.** Add the ways along the DAG, modulo a prime ([[GR-04.02]]).
 - Longest or shortest number of edges among them.
-- Maximum reward collected on a shortest path.
-- Paths through each edge using two passes.
+- **Most reward on a shortest path.** A longest-path DP on the DAG, in order of distance ([[GR-06.03]]).
+- **Paths through an edge.** Multiply the ways from `s` to its start by the ways from its end to `t`.
 
 ### What to practise next
 

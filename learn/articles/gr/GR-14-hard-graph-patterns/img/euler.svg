@@ -1,16 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Walk then splice">
-<title>Walk then splice</title>
-<desc>Dead ends are written last and loops spliced in.</desc>
-<rect x="100" y="100" width="90" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="145" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="280" y="40" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="325" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="460" y="100" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="505" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<line x1="145" y1="100" x2="325" y2="80" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="319,74 325,80 319,86" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="325" y1="80" x2="505" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="499,94 505,100 499,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="460" y1="120" x2="190" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="196,114 190,120 196,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Balanced is not enough">
+<title>Balanced is not enough</title>
+<desc>Left: streets 0 to 1, 1 to 0, 0 to 2, 2 to 0, walked in the order 1, 2, 3, 4. Right: streets between 1 and 2 that cannot be reached from 0.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Balanced is not enough</text>
+<path d="M143.4 101.8 Q124.8 152.2 86.6 185.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="89.7,177.1 86.6,185.5 95.4,183.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="137.507" y="160.5" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1st</text>
+<path d="M76.6 182.2 Q95.2 131.8 133.4 98.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="130.3,106.9 133.4,98.5 124.6,100.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82.4929" y="132.7" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2nd</text>
+<path d="M164.3 96.5 Q204.8 131.8 222.4 179.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="215.6,173.4 222.4,179.4 223.7,170.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="216.682" y="131.504" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3rd</text>
+<path d="M215.7 187.5 Q175.2 152.2 157.6 104.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="164.4,110.6 157.6,104.6 156.3,113.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="163.318" y="161.696" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4th</text>
+<path d="M418.2 194.5 Q480.0 176.0 538.9 193.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="530.1,195.5 538.9,193.7 532.6,187.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M541.8 205.5 Q480.0 224.0 421.1 206.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="429.9,204.5 421.1,206.3 427.4,212.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="250" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">tour 0 1 0 2 0</text>
+<text x="480" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">0 never reaches these streets</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">each crossing: as many streets in as out, and all streets reachable from the start</text>
+<rect x="131" y="65" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="51" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="211" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="461" y="65" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="89.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="381" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="541" y="181" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="560" y="205.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
 </svg>

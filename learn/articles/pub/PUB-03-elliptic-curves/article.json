@@ -1,0 +1,34 @@
+{
+  "id": "PUB-03",
+  "title": "Elliptic curves",
+  "aliases": [
+    "elliptic curve",
+    "ECDH",
+    "X25519",
+    "P-256",
+    "secp256k1",
+    "invalid curve attack"
+  ],
+  "summaryLine": "Add points, multiply a point by a secret, and choose a curve for a reason.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "PUB-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-03.01",
+    "PUB-03.02",
+    "PUB-03.03",
+    "PUB-03.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

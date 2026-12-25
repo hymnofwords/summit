@@ -155,7 +155,7 @@ For `1 3 2 5 4` and `3 1 2 4` the result is 3: the sequence `1 2 4`. The variabl
 > The batch for the previous `c` already contains all older tags ending in `c`. Subtract only the last one.
 
 > [!watch] Forgetting the empty tag
-> The recurrence needs it, since a single letter is the empty tag plus one letter. Remove it only at the very end.
+> For the ribbon `a`, there is one tag. The rule "double, then subtract the known ones" starts with 1, the empty tag, and gives 2. If you start with 0, doubling gives 0 for every ribbon, because a single letter is the empty tag plus this letter. Start with 1, and subtract 1 only at the very end.
 
 > [!watch] A negative number after the subtraction
 > Modulo a prime, `all + fresh - endsWith[c]` may drop below 0. Add the modulus first.

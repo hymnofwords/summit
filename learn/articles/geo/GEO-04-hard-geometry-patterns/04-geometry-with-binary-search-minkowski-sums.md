@@ -248,10 +248,10 @@ Ask for two equal circles that do not overlap, as large as possible. Predict. Sh
 
 ### Variants and extensions
 
-- **Minimum enclosing circle** by bisection or Welzl.
-- **Collision time** of convex shapes.
-- **Ternary search** on convex distance.
-- **Fractional programming** by bisection.
+- **Smallest circle around points.** Ask "do all circles of radius `r` meet?" and halve the range of `r`, or use Welzl's method ([[GEO-03.05]]).
+- **When do two shapes touch?** For a given time the test is "is 0 inside the Minkowski difference?". Moving a shape only moves the difference ([[GEO-03.03]]).
+- **Convex distance.** The distance from a moving point to a convex set is convex in time, so ternary search works ([[SRC-08.02]]).
+- **Best quotient.** "Is `A/B ≥ x` possible?" becomes "is `A − x·B ≥ 0` possible?" ([[SRC-05.07]]).
 
 ### What to practise next
 

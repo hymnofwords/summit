@@ -269,10 +269,10 @@ Forbid two adjacent ones around the ring. Predict. Count with a transfer matrix 
 
 ### Variants and extensions
 
-- **Bracelets.**
-- **Euler-circuit de Bruijn.**
-- **Duval factorisation.**
-- **Burnside counting.**
+- **Bracelets.** If a necklace may also be turned over, keep only those that are not larger than their mirror image.
+- **De Bruijn sequences by Euler circuits.** The same sequences come from walking every edge of a graph of words once ([[GR-09.03]]).
+- **Factorisation.** Duval's algorithm cuts any string into Lyndon words that do not increase ([[STR-05.03]]).
+- **Counting only.** If you need the number and not the list, use Burnside's lemma ([[CMB-04.04]]).
 
 ### What to practise next
 

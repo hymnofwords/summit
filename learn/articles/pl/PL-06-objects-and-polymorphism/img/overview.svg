@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Dynamic dispatch via object header vtable pointer to Dog and Cat method slots">
+<title>Dynamic Dispatch via Vtable</title>
+<desc>Each Dog and Cat object stores a vtable pointer in its header pointing to its class vtable. Slot 0 dispatches to Dog::speak or Cat::speak, while slot 1 shares Animal::move.</desc>
+<text x="360" y="26" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Dynamic Dispatch: Object Header → Vtable → Method Slots</text>
+
+<text x="114" y="54" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">HEAP INSTANCES</text>
+<text x="348" y="54" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">CLASS VTABLES</text>
+<text x="588" y="54" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">METHOD CODE (TEXT)</text>
+
+<rect x="32" y="68" width="164" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="114" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">dog : Animal</text>
+<line x1="32" y1="96" x2="196" y2="96" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="44" y="114" font-size="11" font-weight="600" fill="var(--dg-accent)">vptr → Dog</text>
+<text x="44" y="131" font-size="11" fill="var(--dg-muted)">name: &quot;Rex&quot;</text>
+
+<rect x="32" y="160" width="164" height="72" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="114" y="180" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">cat : Animal</text>
+<line x1="32" y1="188" x2="196" y2="188" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="44" y="206" font-size="11" font-weight="600" fill="var(--dg-accent)">vptr → Cat</text>
+<text x="44" y="223" font-size="11" fill="var(--dg-muted)">name: &quot;Milo&quot;</text>
+
+<rect x="256" y="68" width="184" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="348" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Dog vtable</text>
+<line x1="256" y1="96" x2="440" y2="96" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="268" y="114" font-size="11" font-weight="600" fill="var(--dg-accent)">[0] speak</text>
+<text x="268" y="131" font-size="11" fill="var(--dg-muted)">[1] move (inherited)</text>
+
+<rect x="256" y="160" width="184" height="72" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="348" y="180" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Cat vtable</text>
+<line x1="256" y1="188" x2="440" y2="188" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="268" y="206" font-size="11" font-weight="600" fill="var(--dg-accent)">[0] speak</text>
+<text x="268" y="223" font-size="11" fill="var(--dg-muted)">[1] move (inherited)</text>
+
+<rect x="502" y="64" width="182" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="593" y="90" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Dog::speak()</text>
+
+<rect x="502" y="122" width="182" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="593" y="148" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Cat::speak()</text>
+
+<rect x="502" y="184" width="182" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="593" y="210" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Animal::move()</text>
+
+<line x1="196" y1="108" x2="253" y2="108" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="247,103 253,108 247,113" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="196" y1="200" x2="253" y2="200" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="247,195 253,200 247,205" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<path d="M 440 108 L 468 108 L 468 86 L 499 86" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="493,81 499,86 493,91" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<path d="M 440 200 L 460 200 L 460 144 L 499 144" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="493,139 499,144 493,149" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<path d="M 440 128 L 480 128 L 480 206 L 499 206" fill="none" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="440" y1="220" x2="499" y2="214" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polyline points="493,210 499,214 494,219" fill="none" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="360" y="254" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">Call site: animal.speak() compiles to  call *(animal-&gt;vptr[0])  (O(1), one pointer hop)</text>
+</svg>

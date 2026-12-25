@@ -293,7 +293,7 @@ It should pass `best`. With `optLo` the answer is still right, but too many cuts
 <details class="answer">
 <summary>Concavity</summary>
 
-The sequence must be concave and the fee is a bonus subtracted.
+The best values must be concave in the number of blocks: each further block brings less. The fee is then subtracted for every block.
 
 </details>
 
@@ -330,10 +330,10 @@ Change "exactly k" to "at most k". Predict. With non-negative values more blocks
 
 ### Variants and extensions
 
-- **Hull trick inside Aliens.**
-- **Knuth optimisation** for intervals.
-- **SMAWK** per layer, linear.
-- **Window cost** maintained by two pointers.
+- **Hull inside the fee search.** With a fee per group the layers vanish. What remains is a simple recurrence for the hull trick ([[DP-08.02]]).
+- **Intervals.** Knuth's condition bounds the split from both sides ([[DP-09.03]]).
+- **Without the logarithm.** SMAWK computes one layer in linear time ([[RARE-06.01]]).
+- **A cost without formula.** Move two borders as in Mo's algorithm. In this recursion they travel only `n log n` steps in all.
 
 ### What to practise next
 

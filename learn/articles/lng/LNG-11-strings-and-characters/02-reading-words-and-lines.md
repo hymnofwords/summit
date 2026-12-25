@@ -211,7 +211,7 @@ Use `cin.ignore(numeric_limits<streamsize>::max(), '\n');` **once** after `cin >
 <details class="answer">
 <summary>Count the invisible `'\r'` character</summary>
 
-`s == "OK"` is `false`, and `s.size()` is `3`. Pop the trailing `'\r'` right after `getline`!
+It is `false`, and the size is `3`, because the invisible `'\r'` belongs to the string. Remove it directly after `getline`.
 
 </details>
 
@@ -238,7 +238,7 @@ Three tokens: `"one"`, `"two"`, and `"three"`. Multiple spaces and tabs collapse
 <details class="answer">
 <summary>Check C++20's member function (or `rfind` for older standards)</summary>
 
-`line.starts_with(".......")` (C++20) — or `line.rfind(".......", 0) == 0` in C++11–17!
+`line.starts_with(".......")`. Before C++20, use `line.rfind(".......", 0) == 0`, which looks only at position 0.
 
 </details>
 

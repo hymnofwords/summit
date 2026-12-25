@@ -1,6 +1,7 @@
 {
  "seed": 20261222,
  "suites": [
+    {"name": "veb", "targets": ["veb.contest.cpp"], "brute": "veb.brute.cpp", "gen": "veb.gen.cpp", "edge": "veb.edge.txt", "tests": 1000, "compare": "tokens"},
   {
    "name": "set",
    "targets": [

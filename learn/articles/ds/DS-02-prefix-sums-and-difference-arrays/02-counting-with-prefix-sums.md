@@ -139,7 +139,7 @@ The counts fit in `int` when `n < 2 · 10⁹`, so `int` tables are fine. Sums of
 > **Using the wrong end of the changes table.** Symptom: a range of two different values reported as all equal, or the reverse. Cause: counting the change at `l` (between `l − 1` and `l`) as inside the range. Fix: the changes inside `[l, r)` are at positions `l + 1 … r − 1`.
 
 > [!watch]
-> **A table per letter built inside the query loop.** Symptom: time limit exceeded. Cause: rebuilding for every query. Fix: build once, before reading queries.
+> **A table per letter built inside the query loop.** Symptom: small tests pass, the large one is too slow. Cause: 26 tables of length 10^5 are filled again for every query, that is 2.6 million steps each time. Fix: build all 26 tables once, before reading the queries. Then one query costs two look-ups per letter.
 
 > [!watch]
 > **Binary search on prefix sums with negative values.** Symptom: wrong first position, or an infinite loop. Cause: `P` is not sorted. Fix: use it only for non-negative values, or scan.

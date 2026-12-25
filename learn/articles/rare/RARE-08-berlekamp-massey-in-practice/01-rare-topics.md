@@ -341,7 +341,7 @@ Suppose there are many queries on the same sequence. Find the rule once. Each qu
 
 - Fast multiplication with a transform for very long rules.
 - The Bostan–Mori method, which reaches term k by halving the generating fraction.
-- Wiedemann's method for sparse linear algebra.
+- **Large sparse systems.** Wiedemann applies the matrix to a vector again and again, and finds the shortest recurrence of one coordinate. Only products with the matrix are needed.
 - Minimal polynomials of linear feedback shift registers, the setting where the algorithm was first used in coding theory.
 
 ### Contest workflow

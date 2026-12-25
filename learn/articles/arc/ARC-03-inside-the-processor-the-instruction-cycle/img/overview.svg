@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Five-step CPU instruction cycle showing PC, IR, Control Unit, Register File, ALU, and Memory">
+<title>The Five-Step Instruction Cycle</title>
+<desc>Each instruction moves through Fetch, Decode, Execute, Memory, and Write-Back. PC feeds Fetch into IR, Decode reads the Register File, Execute uses the ALU, Memory handles loads and stores, and Write-Back updates the destination register while PC advances.</desc>
+<text x="360" y="26" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">The Five-Step Instruction Cycle</text>
+<text x="360" y="44" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Stored-program datapath from Fetch to Write-Back</text>
+
+<!-- Stage 1: Fetch -->
+<rect x="24" y="68" width="120" height="140" rx="10" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="84" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1. Fetch (IF)</text>
+<rect x="36" y="100" width="96" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="84" y="119" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">PC</text>
+<line x1="84" y1="130" x2="84" y2="140" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<rect x="36" y="140" width="96" height="28" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="84" y="158" font-size="11" text-anchor="middle" fill="var(--dg-text)">Inst. Memory</text>
+<line x1="84" y1="168" x2="84" y2="176" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<rect x="36" y="176" width="96" height="22" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1"/>
+<text x="84" y="191" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">IR</text>
+
+<!-- Arrow 1 -> 2 -->
+<line x1="144" y1="138" x2="160" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="154,133 160,138 154,143" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Stage 2: Decode -->
+<rect x="162" y="68" width="120" height="140" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="222" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">2. Decode (ID)</text>
+<rect x="174" y="102" width="96" height="36" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="222" y="118" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Control Unit</text>
+<text x="222" y="131" font-size="11" text-anchor="middle" fill="var(--dg-muted)">opcode → signals</text>
+<rect x="174" y="148" width="96" height="48" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="222" y="166" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">RegFile</text>
+<text x="222" y="182" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">read rs1, rs2</text>
+
+<!-- Arrow 2 -> 3 -->
+<line x1="282" y1="138" x2="298" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="292,133 298,138 292,143" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Stage 3: Execute -->
+<rect x="300" y="68" width="120" height="140" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">3. Execute (EX)</text>
+<rect x="312" y="106" width="96" height="58" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="360" y="129" font-size="13" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">ALU</text>
+<text x="360" y="143" font-size="11" text-anchor="middle" fill="var(--dg-muted)">add · sub · logic</text>
+<text x="360" y="159" font-size="11" text-anchor="middle" fill="var(--dg-muted)">addr · compare</text>
+<text x="360" y="186" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">flags: Z, N, C, V</text>
+
+<!-- Arrow 3 -> 4 -->
+<line x1="420" y1="138" x2="436" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="430,133 436,138 430,143" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Stage 4: Memory -->
+<rect x="438" y="68" width="120" height="140" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="498" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">4. Memory (MEM)</text>
+<rect x="450" y="106" width="96" height="58" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="498" y="129" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Data Memory</text>
+<text x="498" y="143" font-size="11" text-anchor="middle" fill="var(--dg-muted)">load (read)</text>
+<text x="498" y="159" font-size="11" text-anchor="middle" fill="var(--dg-muted)">store (write)</text>
+<text x="498" y="186" font-size="11" text-anchor="middle" fill="var(--dg-muted)">MAR / MDR bus</text>
+
+<!-- Arrow 4 -> 5 -->
+<line x1="558" y1="138" x2="574" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="568,133 574,138 568,143" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Stage 5: Write-Back -->
+<rect x="576" y="68" width="120" height="140" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="636" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">5. Write-Back</text>
+<rect x="588" y="106" width="96" height="58" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="636" y="129" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">WB Mux</text>
+<text x="636" y="143" font-size="11" text-anchor="middle" fill="var(--dg-muted)">ALU result or</text>
+<text x="636" y="159" font-size="11" text-anchor="middle" fill="var(--dg-muted)">loaded data</text>
+<text x="636" y="186" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-accent)">write rd</text>
+
+<!-- Feedback: Write-Back -> RegFile -->
+<polyline points="636,208 636,232 222,232 222,210" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="218,217 222,210 226,217" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="364" y="222" width="144" height="19" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="436" y="235" font-size="11" text-anchor="middle" fill="var(--dg-text)">write result into rd</text>
+
+<!-- Feedback: Next PC loop -->
+<polyline points="360,208 360,262 84,262 84,210" fill="none" stroke="var(--dg-accent)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="80,217 84,210 88,217" fill="none" stroke="var(--dg-accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="128" y="252" width="194" height="19" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="225" y="265" font-size="11" text-anchor="middle" fill="var(--dg-accent)">next PC: PC+4 or branch target</text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "id": "TOC-02",
+  "title": "Context-free grammars",
+  "aliases": ["CFG", "context-free language", "CFL", "pushdown automaton", "PDA", "Chomsky normal form", "CNF", "CYK algorithm", "parse tree", "ambiguity", "context-free pumping lemma"],
+  "summaryLine": "Context-free grammars, derivations, ambiguity, pushdown automata, Chomsky normal form, the O(n^3) CYK parser, and the CFL pumping lemma and closure properties.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["TOC-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["TOC-02.01", "TOC-02.02", "TOC-02.03", "TOC-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Michael Sipser: Introduction to the Theory of Computation", "url": "https://math.mit.edu/~sipser/book.html", "kind": "reference" },
+    { "title": "Wikipedia: Context-free grammar", "url": "https://en.wikipedia.org/wiki/Context-free_grammar", "kind": "reference" },
+    { "title": "Wikipedia: CYK algorithm", "url": "https://en.wikipedia.org/wiki/CYK_algorithm", "kind": "reference" }
+  ],
+  "related": ["TOC-01", "TOC-03", "DP-01"]
+}

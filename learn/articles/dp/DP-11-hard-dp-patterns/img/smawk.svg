@@ -1,34 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Winners step rightwards">
-<title>Winners step rightwards</title>
-<desc>In a totally monotone matrix the row minima never move left.</desc>
-<rect x="190" y="30" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<rect x="234" y="30" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="278" y="30" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="322" y="30" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="366" y="30" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="410" y="30" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="190" y="74" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="234" y="74" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<rect x="278" y="74" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="322" y="74" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="366" y="74" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="410" y="74" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="190" y="118" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="234" y="118" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<rect x="278" y="118" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="322" y="118" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="366" y="118" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="410" y="118" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="190" y="162" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="234" y="162" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="278" y="162" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="322" y="162" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<rect x="366" y="162" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="410" y="162" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="190" y="206" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="234" y="206" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="278" y="206" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="322" y="206" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="366" y="206" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="410" y="206" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="The nearest column never moves left">
+<title>The nearest column never moves left</title>
+<desc>Rows for x equal to 1, 4, 8 and columns for y equal to 0, 3, 5, 9 with squared distances. The minima are 1, 1 and 1 in the columns 0, 3 and 9.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">The nearest column never moves left</text>
+<text x="110" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)"></text>
+<text x="187" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">y = 0</text>
+<text x="261" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">y = 3</text>
+<text x="335" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">y = 5</text>
+<text x="409" y="78" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">y = 9</text>
+<line x1="70" y1="94" x2="446" y2="94" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="110" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 1</text>
+<rect x="152" y="96" width="70" height="38" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="187" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="261" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="335" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">16</text>
+<text x="409" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">64</text>
+<line x1="70" y1="136" x2="446" y2="136" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="110" y="162" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 4</text>
+<text x="187" y="162" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">16</text>
+<rect x="226" y="138" width="70" height="38" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="261" y="162" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="335" y="162" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="409" y="162" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">25</text>
+<line x1="70" y1="178" x2="446" y2="178" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="110" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">x = 8</text>
+<text x="187" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">64</text>
+<text x="261" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">25</text>
+<text x="335" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="374" y="180" width="70" height="38" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="409" y="204" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="470" y="118" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">column 0</text>
+<text x="470" y="160" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">column 1, the left tie</text>
+<text x="470" y="202" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">column 3</text>
+<text x="258" y="246" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">y = 5 is never needed: SMAWK throws such columns out first</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">entry: (x - y)^2</text>
 </svg>

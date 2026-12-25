@@ -1,0 +1,37 @@
+{
+  "id": "PUB-02",
+  "title": "RSA",
+  "aliases": [
+    "RSA",
+    "OAEP",
+    "Bleichenbacher",
+    "common modulus",
+    "small exponent",
+    "PKCS#1"
+  ],
+  "summaryLine": "Build RSA, break it several ways, and know the safe way to use it.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "CRY-06 (forward)",
+    "CRY-07 (forward)",
+    "CRY-05 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-02.01",
+    "PUB-02.02",
+    "PUB-02.03",
+    "PUB-02.04",
+    "PUB-02.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

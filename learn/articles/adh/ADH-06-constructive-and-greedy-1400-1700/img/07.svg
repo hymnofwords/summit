@@ -1,25 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 210" role="img" aria-label="Cards drawn as roads between numbers">
-<title>Cards drawn as roads between numbers</title>
-<desc>Numbers one two three form a ring, four and five hang from it</desc>
-<line x1="170" y1="40" x2="100" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<text x="145" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card A</text>
-<line x1="100" y1="150" x2="250" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<text x="175" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card B</text>
-<line x1="250" y1="150" x2="170" y2="40" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<text x="220" y="87" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card C</text>
-<line x1="250" y1="150" x2="400" y2="150" stroke="var(--dg-edge)" stroke-width="2.5"/>
-<text x="335" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card D</text>
-<line x1="400" y1="150" x2="540" y2="150" stroke="var(--dg-edge)" stroke-width="2.5"/>
-<text x="480" y="142" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card E</text>
-<rect x="152" y="22" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="170" y="45.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="82" y="132" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="100" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="232" y="132" width="36" height="36" rx="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="250" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="382" y="132" width="36" height="36" rx="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="400" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<rect x="522" y="132" width="36" height="36" rx="18" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="540" y="155.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
-<text x="330" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">ring cards take one direction; hanging cards point outwards</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" role="img" aria-label="Cards as roads between numbers">
+<title>Cards as roads between numbers</title>
+<desc>Numbers 1, 2 and 3 form a ring of the cards A, B, C. Numbers 4 and 5 hang from 3 by the cards D and E.</desc>
+<text x="330" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Cards as roads between numbers</text>
+<line x1="158" y1="80.7" x2="102" y2="149.3" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="107.447" y="111.379" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card A</text>
+<line x1="109" y1="164" x2="231" y2="164" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="170" y="156.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card B</text>
+<line x1="182" y1="80.7" x2="238" y2="149.3" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="232.553" y="111.379" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card C</text>
+<line x1="269" y1="164" x2="381" y2="164" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="325" y="156.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card D</text>
+<line x1="419" y1="164" x2="531" y2="164" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<text x="475" y="156.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">card E</text>
+<text x="330" y="92" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">ring: two choices, one in each direction</text>
+<text x="330" y="114" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">hanging cards: one choice, outwards</text>
+<rect x="151" y="47" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="170" y="71.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="71" y="145" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="169.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="231" y="145" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="169.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="381" y="145" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="169.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="531" y="145" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="550" y="169.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
 </svg>

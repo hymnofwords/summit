@@ -172,10 +172,10 @@ What remains are 9 vertices and at most 16 edges, in place of 1,000 and 50,000. 
 > Offer 2-1 cost 2, then cost -2. The total printed was 0 where -2 is right.
 
 > [!watch] Counting a swap as a merge
-> A swap joins nothing new. The group count fell to 0 on two vertices.
+> Two buildings are joined by a cable of cost 5: one group. Then an offer of cost 3 arrives and replaces it. If the code lowers the group count at each link, it now says 0 groups. The swap cut one edge and added one. Lower the count only if the ends were in **different** trees.
 
 > [!watch] Storing values on vertices too
-> Vertices must carry the lowest possible value, or the path maximum may name a vertex, and there is nothing to cut.
+> All weights are negative, for example −5 for a paid offer, and the vertices have the value 0. The path maximum is then a **vertex**, and there is no edge to cut. With positive weights the mistake stays hidden. Give each vertex the lowest possible value, here `INT_MIN`.
 
 > [!watch] Forgetting the base total offline
 > Contracted edges vanish from the graph but not from the answer. One run printed 2 then 0 where 5 then 3 is right.

@@ -1,18 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Shrink the cycle">
-<title>Shrink the cycle</title>
-<desc>Reduce entering costs and repeat.</desc>
-<rect x="36" y="80" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="101" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cheapest in</text>
-<rect x="182" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">find cycle</text>
-<line x1="166" y1="102" x2="182" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="176,96 182,102 176,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="328" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="393" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">shrink</text>
-<line x1="312" y1="102" x2="328" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="322,96 328,102 322,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="474" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="539" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">repeat</text>
-<line x1="458" y1="102" x2="474" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="468,96 474,102 468,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="A ring becomes one field">
+<title>A ring becomes one field</title>
+<desc>Left: spring 0 with edges of cost 10 to fields 1 and 2, which feed each other for 1. Right: the ring is one field, and both edges from 0 cost 9.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A ring becomes one field</text>
+<line x1="139.8" y1="96" x2="91.8" y2="171.4" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="92.4,162.5 91.8,171.4 99.7,167.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="127.591" y="144.24" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<line x1="160.2" y1="96" x2="208.2" y2="171.4" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="200.3,167.1 208.2,171.4 207.6,162.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="195.98" y="132.429" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<path d="M97.3 182.1 Q150.0 158.0 200.0 180.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="191.0,181.5 200.0,180.9 194.6,173.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="149.318" y="163.338" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<path d="M202.7 197.9 Q150.0 222.0 100.0 199.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="109.0,198.5 100.0,199.1 105.4,206.4" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150.682" y="225.862" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<line x1="268" y1="196" x2="330" y2="196" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="322.1,200.3 330.0,196.0 322.1,191.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="299" y="184" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">shrink</text>
+<path d="M491.9 94.8 Q524.0 135.0 504.0 160.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="505.6,151.1 504.0,160.0 512.3,156.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M468.1 94.8 Q436.0 135.0 456.0 160.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="447.7,156.5 456.0,160.0 454.4,151.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="442" y="136" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-ok)">10 - 1 = 9</text>
+<text x="518" y="136" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">10 - 1 = 9</text>
+<text x="150" y="256" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">cheapest way into each field</text>
+<text x="480" y="246" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">2 + 9 = 11</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a new way in replaces the ring edge into that field, so its price is given back</text>
+<rect x="131" y="61" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="61" y="171" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="80" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="201" y="171" width="38" height="38" rx="19.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="220" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="461" y="61" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="480" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="405" y="163" width="150" height="54" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="480" y="188" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ring 1, 2</text>
+<text x="480" y="207" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">already paid: 2</text>
 </svg>

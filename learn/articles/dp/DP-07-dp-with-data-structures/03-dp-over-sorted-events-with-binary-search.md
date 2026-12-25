@@ -191,7 +191,7 @@ K = 1. What does the DP return?
 <details class="answer">
 <summary>Only one job may run</summary>
 
-The largest single pay. The layer is built from the all-zero layer.
+The largest single pay. With one job allowed, each job is added to the layer of zeros, so only its own pay counts.
 
 </details>
 
@@ -201,7 +201,7 @@ Count the plans with the maximum pay. What must each cell hold?
 <details class="answer">
 <summary>A pair again</summary>
 
-(best pay, number of ways). Skipping and taking are two different plans; add counts when they tie.
+The pair (best pay, number of ways). If skipping and taking give the same pay, they are different plans, so add their numbers.
 
 </details>
 

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Demand paging page-fault lifecycle and 3-frame LRU page replacement timeline">
+<title>Demand Paging and LRU Eviction Timeline</title>
+<desc>Top: five steps when accessing a virtual page with Present bit 0, from MMU trap to retrying the instruction. Bottom: a 3-frame LRU replacement trace on reference sequence 1, 2, 3, 1, 4 showing page 2 evicted as least recently used when page 4 arrives.</desc>
+<text x="360" y="25" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Demand Paging: Page-Fault Flow &amp; LRU Eviction</text>
+
+<!-- Top half: 5-step Page Fault Lifecycle -->
+<text x="32" y="50" font-size="11" font-weight="700" fill="var(--dg-accent)">A. Page-Fault Lifecycle (when PTE Present bit = 0)</text>
+
+<rect x="28" y="60" width="118" height="54" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="87" y="81" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1. Access P=0</text>
+<text x="87" y="99" font-size="11" text-anchor="middle" fill="var(--dg-muted)">MMU traps</text>
+
+<line x1="146" y1="87" x2="162" y2="87" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="156,83 162,87 156,91" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="164" y="60" width="118" height="54" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="223" y="81" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">2. OS Validates</text>
+<text x="223" y="99" font-size="11" text-anchor="middle" fill="var(--dg-muted)">check VMA tree</text>
+
+<line x1="282" y1="87" x2="298" y2="87" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="292,83 298,87 292,91" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="300" y="60" width="118" height="54" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="359" y="81" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3. Pick Victim</text>
+<text x="359" y="99" font-size="11" text-anchor="middle" fill="var(--dg-muted)">evict if RAM full</text>
+
+<line x1="418" y1="87" x2="434" y2="87" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="428,83 434,87 428,91" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="436" y="60" width="118" height="54" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="495" y="81" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4. Load Page</text>
+<text x="495" y="99" font-size="11" text-anchor="middle" fill="var(--dg-muted)">swap / file I/O</text>
+
+<line x1="554" y1="87" x2="570" y2="87" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="564,83 570,87 564,91" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="572" y="60" width="120" height="54" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="632" y="81" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">5. Map &amp; Retry</text>
+<text x="632" y="99" font-size="11" text-anchor="middle" fill="var(--dg-muted)">P=1 · restart PC</text>
+
+<!-- Bottom half: LRU Eviction Trace -->
+<line x1="28" y1="132" x2="692" y2="132" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="32" y="154" font-size="11" font-weight="700" fill="var(--dg-accent)">B. 3-Frame LRU Eviction Trace — Reference String: 1, 2, 3, 1, 4</text>
+
+<!-- Row labels -->
+<text x="96" y="198" font-size="11" text-anchor="end" fill="var(--dg-muted)">Frame 0</text>
+<text x="96" y="224" font-size="11" text-anchor="end" fill="var(--dg-muted)">Frame 1</text>
+<text x="96" y="250" font-size="11" text-anchor="end" fill="var(--dg-muted)">Frame 2</text>
+
+<!-- Col 1: Ref 1 -->
+<text x="164" y="176" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">ref: 1</text>
+<rect x="122" y="182" width="84" height="23" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="164" y="198" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="122" y="208" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="122" y="234" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="164" y="274" font-size="11" text-anchor="middle" fill="var(--dg-muted)">FAULT</text>
+
+<!-- Col 2: Ref 2 -->
+<text x="278" y="176" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">ref: 2</text>
+<rect x="236" y="182" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="278" y="198" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="236" y="208" width="84" height="23" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="278" y="224" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="236" y="234" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="278" y="274" font-size="11" text-anchor="middle" fill="var(--dg-muted)">FAULT</text>
+
+<!-- Col 3: Ref 3 -->
+<text x="392" y="176" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">ref: 3</text>
+<rect x="350" y="182" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="392" y="198" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="350" y="208" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="392" y="224" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="350" y="234" width="84" height="23" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="392" y="250" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="392" y="274" font-size="11" text-anchor="middle" fill="var(--dg-muted)">FAULT</text>
+
+<!-- Col 4: Ref 1 (HIT) -->
+<text x="506" y="176" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-accent)">ref: 1</text>
+<rect x="464" y="182" width="84" height="23" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<text x="506" y="198" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">1 (MRU)</text>
+<rect x="464" y="208" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="506" y="224" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">2 (LRU)</text>
+<rect x="464" y="234" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="506" y="250" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="506" y="274" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">HIT</text>
+
+<!-- Col 5: Ref 4 (evicts 2) -->
+<text x="620" y="176" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">ref: 4</text>
+<rect x="578" y="182" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="620" y="198" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="578" y="208" width="84" height="23" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="620" y="224" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-accent)">4 (was 2)</text>
+<rect x="578" y="234" width="84" height="23" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="620" y="250" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="620" y="274" font-size="11" text-anchor="middle" fill="var(--dg-muted)">EVICT 2</text>
+
+<!-- Time arrow -->
+<text x="360" y="292" font-size="11" text-anchor="middle" fill="var(--dg-muted)">LRU avoids Belady's anomaly — adding more frames never increases faults</text>
+</svg>

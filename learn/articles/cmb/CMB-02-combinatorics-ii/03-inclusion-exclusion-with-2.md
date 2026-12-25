@@ -239,7 +239,7 @@ Replace "divisible by 5" with "divisible by 6". Predict the size of the union up
 
 - **Any number of sets** is in the next section.
 - **Surjections** onto a set count by excluding missed targets.
-- **Derangements** exclude fixed points.
+- **No item in its own place.** Let set `i` be "item `i` stays". Counting outside all sets gives the derangements ([[CMB-02.05]]).
 - **Upper limits** in stars and bars are excluded the same way.
 
 ### What to practise next

@@ -161,7 +161,7 @@ One maximum flow with `n + 2` vertices and `n + k` arcs, where `k` is the number
 > Adding flow to a capacity of `LLONG_MAX` on a reverse arc overflows. `LLONG_MAX / 4` leaves room.
 
 > [!watch] Printing the maximum flow as the answer
-> For the example the flow is 13. That is the **loss**. Subtract it from the sum of the gains.
+> In the example, the flow is 13, but the best total is 2. The flow measures the **loss** against the dream result: 6 for giving up D, and 7 for the camera. The dream is `4 + 5 + 6 = 15`. Print the sum of all gains minus the flow, `15 − 13 = 2`.
 
 > [!watch] Including the costs in the starting sum
 > The dream result contains only positive values. Starting with `15 − 15 = 0` counts the costs twice and gives −13.

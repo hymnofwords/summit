@@ -166,7 +166,7 @@ For relations like "divides", where `a` divides `b` and `b` divides `c` gives `a
 > If `3n` moves are allowed and you search for the smallest number, you solve a harder problem than the one asked. Use the freedom.
 
 > [!watch] Proving the limit for the plan only
-> "My plan cannot do with fewer rooms" speaks about your plan. The limit must hold for **every** plan.
+> Your plan for 1 to 7 uses the rooms {1}, {2, 3} and {4, 5, 6, 7}. "I cannot join two of these rooms, so three are needed." That speaks about your plan, and another one could be smarter. The numbers 1, 2 and 4 divide each other in a chain, so **every** plan needs three rooms.
 
 ### Check yourself
 

@@ -188,7 +188,7 @@ Ask these questions for a new problem about segments or pairs:
 <details class="answer">
 <summary>Answer</summary>
 
-`n(n − 1)/2`, when it is sorted in falling order.
+`n(n − 1)/2`, when it is sorted in falling order. Then every pair is in the wrong order, and this is the number of pairs.
 
 </details>
 

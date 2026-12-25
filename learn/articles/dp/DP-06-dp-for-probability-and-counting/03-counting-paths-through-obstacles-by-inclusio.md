@@ -252,8 +252,8 @@ Cells are not closed but carry a toll, and you want the number of routes that av
 
 ### Variants and extensions
 
-- **Reflection principle** for routes under a diagonal.
-- **Lucas** when the modulus is small.
+- **Staying below a diagonal.** A line is an endless row of obstacles. Reflect the path at the line instead of listing them ([[CMB-05.03]]).
+- **A small modulus.** If `p` is smaller than the grid, factorials contain the factor `p`. Use Lucas' theorem for the binomials ([[NT-05.02]]).
 - **Matrix power** when the grid is narrow and long.
 - **Obstacle DP on a DAG** of checkpoints in other shapes.
 

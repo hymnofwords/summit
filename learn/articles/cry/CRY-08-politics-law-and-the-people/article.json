@@ -1,0 +1,71 @@
+{
+  "id": "CRY-08",
+  "title": "Politics, law and the people",
+  "aliases": [
+    "Crypto Wars",
+    "export controls",
+    "Clipper chip",
+    "key escrow",
+    "Dual_EC_DRBG",
+    "Wassenaar Arrangement",
+    "ITAR",
+    "EAR",
+    "cryptography patents",
+    "cypherpunks"
+  ],
+  "summaryLine": "How governments, standards bodies, patents and activists shaped who may use strong cryptography.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [
+    "CRY-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "CRY-08.01",
+    "CRY-08.02",
+    "CRY-08.03",
+    "CRY-08.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "NIST Cryptographic Standards and Guidelines",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "kind": "reference"
+    },
+    {
+      "title": "EFF — The Crypto Wars",
+      "url": "https://www.eff.org/issues/crypto-wars",
+      "kind": "reference"
+    },
+    {
+      "title": "RFC 1984 — IAB and IESG Statement on Cryptographic Technology and the Internet",
+      "url": "https://www.rfc-editor.org/rfc/rfc1984",
+      "kind": "reference"
+    },
+    {
+      "title": "Wassenaar Arrangement on Export Controls",
+      "url": "https://www.wassenaar.org/",
+      "kind": "reference"
+    },
+    {
+      "title": "IETF CFRG — Crypto Forum Research Group",
+      "url": "https://datatracker.ietf.org/group/cfrg/about/",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "CRY-01",
+    "SYM-02",
+    "SYM-09",
+    "PUB-01",
+    "PUB-02",
+    "SEC-03"
+  ]
+}

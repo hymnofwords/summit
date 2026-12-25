@@ -1,12 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-label="Same highest bit">
-<title>Same highest bit</title>
-<desc>Within a group no number can divide another.</desc>
-<rect x="60" y="80" width="120" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="120" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="195" y="80" width="120" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="255" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 3</text>
-<rect x="330" y="80" width="120" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="390" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4 5 6 7</text>
-<rect x="465" y="80" width="120" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="525" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8 .. 15</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="The chain needs four rooms, the plan uses four">
+<title>The chain needs four rooms, the plan uses four</title>
+<desc>Rooms with 1, then 2 and 3, then 4 to 7, then 8 to 15. The numbers 1, 2, 4, 8 divide each other and need different rooms.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">The chain needs four rooms, the plan uses four</text>
+<text x="66" y="82" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">room 1</text>
+<text x="66" y="132" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">room 2</text>
+<text x="66" y="182" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">room 3</text>
+<text x="66" y="232" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">room 4</text>
+<line x1="100" y1="96" x2="100" y2="107" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="95.7,99.1 100.0,107.0 104.3,99.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100" y1="146" x2="100" y2="157" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="95.7,149.1 100.0,157.0 104.3,149.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100" y1="196" x2="100" y2="207" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="95.7,199.1 100.0,207.0 104.3,199.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="82" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">1, 2, 4, 8: each divides the next,</text>
+<text x="330" y="102" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">so four rooms are needed</text>
+<text x="330" y="142" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">twice 4 is 8, outside the room:</text>
+<text x="330" y="162" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">nobody divides a room mate</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a limit from below and a plan from above meet: 4 is the answer for n = 8 to 15</text>
+<rect x="79" y="60" width="42" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="83.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="79" y="110" width="42" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="133.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="129" y="110" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="133.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="79" y="160" width="42" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="183.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="129" y="160" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="183.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="179" y="160" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="183.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="229" y="160" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="183.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="79" y="210" width="42" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="100" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="129" y="210" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="150" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="179" y="210" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
+<rect x="229" y="210" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">11</text>
+<rect x="279" y="210" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="300" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">12</text>
+<rect x="329" y="210" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="350" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">13</text>
+<rect x="379" y="210" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="400" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">14</text>
+<rect x="429" y="210" width="42" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="450" y="233.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">15</text>
 </svg>

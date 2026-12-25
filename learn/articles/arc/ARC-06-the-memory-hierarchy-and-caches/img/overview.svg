@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="Memory hierarchy pyramid from CPU registers through L1, L2, L3 caches and DRAM to NVMe SSD">
+<title>The Memory Hierarchy Pyramid</title>
+<desc>Six tiers ordered from fastest and smallest at the top (CPU registers, L1, L2, L3 SRAM caches) to largest and slowest at the bottom (DRAM main memory and NVMe SSD flash storage), with typical capacities and access latencies.</desc>
+<text x="360" y="25" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">The Memory Hierarchy Pyramid</text>
+<text x="360" y="43" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Typical per-core / system capacities and access latencies</text>
+
+<!-- Column headers -->
+<text x="112" y="64" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Capacity</text>
+<text x="608" y="64" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Latency &amp; Tech</text>
+
+<!-- Tier 1: Registers -->
+<rect x="292" y="74" width="136" height="32" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="360" y="94" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Registers</text>
+<text x="112" y="94" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">&lt; 1 KB</text>
+<text x="608" y="94" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">~0.3 ns · Flip-Flop</text>
+
+<!-- Tier 2: L1 -->
+<rect x="260" y="110" width="200" height="32" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="360" y="130" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">L1 Cache (I / D)</text>
+<text x="112" y="130" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">32–64 KB</text>
+<text x="608" y="130" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">~1 ns (4 cyc) · SRAM</text>
+
+<!-- Tier 3: L2 -->
+<rect x="230" y="146" width="260" height="32" rx="6" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="360" y="166" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">L2 Cache</text>
+<text x="112" y="166" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">256 KB–1 MB</text>
+<text x="608" y="166" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">~4 ns (12 cyc) · SRAM</text>
+
+<!-- Tier 4: L3 -->
+<rect x="200" y="182" width="320" height="32" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="202" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">L3 Cache (Shared LLC)</text>
+<text x="112" y="202" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">8–64 MB</text>
+<text x="608" y="202" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">~12–40 ns · SRAM</text>
+
+<!-- Tier 5: DRAM -->
+<rect x="170" y="218" width="380" height="32" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="238" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Main Memory (DRAM)</text>
+<text x="112" y="238" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">8–64 GB</text>
+<text x="608" y="238" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">~60–100 ns · DRAM</text>
+
+<!-- Tier 6: SSD -->
+<rect x="160" y="254" width="400" height="32" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="360" y="274" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">NVMe SSD Storage</text>
+<text x="104" y="274" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">0.5–4 TB</text>
+<text x="618" y="274" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">~50–150 µs</text>
+
+<!-- Side trend arrows -->
+<line x1="36" y1="246" x2="36" y2="82" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<polyline points="32,89 36,82 40,89" fill="none" stroke="var(--dg-accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="72" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Faster</text>
+<text x="36" y="298" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Larger</text>
+
+<line x1="684" y1="82" x2="684" y2="246" stroke="var(--dg-muted)" stroke-width="1.6"/>
+<polyline points="680,239 684,246 688,239" fill="none" stroke="var(--dg-muted)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="684" y="72" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Costly</text>
+<text x="684" y="298" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Slower</text>
+
+<!-- Bottom note -->
+<text x="360" y="302" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Temporal &amp; spatial locality keep ~95–99% of accesses in SRAM caches</text>
+</svg>

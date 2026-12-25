@@ -247,10 +247,10 @@ Ask that neighbours differ in exactly two bits and all words appear. Predict. Im
 
 ### Variants and extensions
 
-- **Base-k codes.**
-- **Grid filling** by combining two codes.
-- **Paths between given words** when parities differ.
-- **Ryser permanent** in Gray order.
+- **Digits 0 to k − 1.** Run through the last digit up, then down, then up. Neighbouring codes then differ in one digit by one.
+- **Grids.** Use one code for the rows and one for the columns. Neighbouring cells differ in one bit. This is how Karnaugh maps are labelled.
+- **Paths with given ends.** Each step flips one bit, so the parity changes each time. A path through all `2ⁿ` words exists only if the two ends differ in an odd number of bits.
+- **The permanent.** Ryser's formula sums over all column sets. In Gray order each step changes only one column, so it costs `n` instead of `n²`.
 
 ### What to practise next
 

@@ -202,7 +202,7 @@ One. The root is covered completely, and only it is copied.
 <details class="answer">
 <summary>Reads do not push</summary>
 
-False. The query adds up the tags on its way and changes nothing.
+False. The query adds up the tags on its way down. It changes nothing, so it needs no copies.
 
 </details>
 
@@ -238,7 +238,7 @@ Design one: store the maximum including the node's own tag, and add `above` when
 <details class="answer">
 <summary>Go offline</summary>
 
-Persistence does not fit. Use one lazy tree and a DFS over the version tree with undo.
+Persistence does not fit, because each update copies whole paths. Use one lazy tree and a DFS over the version tree with undo.
 
 </details>
 

@@ -245,10 +245,10 @@ Ask for the **farthest** pair instead. Predict. The strip idea collapses, becaus
 
 ### Variants and extensions
 
-- **Divide and conquer.**
-- **Randomised grid** in expected linear time.
-- **Three-point perimeter.**
-- **k-d tree** for nearest neighbour queries.
+- **Divide and conquer.** Solve left and right, then compare only points near the middle line ([[SRC-10.01]]).
+- **Grid with random order.** Cells with the side of the current best distance give linear expected time.
+- **Smallest triangle perimeter.** The same division works. In the strip near the middle only a constant number of points can be close enough.
+- **Nearest neighbours for many queries.** A k-d tree cuts off regions that are too far away ([[GEO-04.06]]).
 
 ### What to practise next
 

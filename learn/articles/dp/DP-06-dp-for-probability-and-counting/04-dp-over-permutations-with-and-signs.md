@@ -276,8 +276,8 @@ Require `p_i < p_{i+1}` to hold **at least** `k` times, instead of a fixed patte
 ### Variants and extensions
 
 - **Inclusion–exclusion** on `>` signs gives another `O(n^2)` method.
-- **Patterns with** `?` as above.
-- **Alternating permutations** as a special case.
+- **Free places.** A `?` allows both signs: add the results for `<` and `>`.
+- **Up and down in turn.** The pattern `<><>…` counts zigzag permutations: 1, 1, 2, 5, 16, 61 for `n = 1…6`.
 - **Sequences with bounded values** use the same prefix trick.
 
 ### What to practise next

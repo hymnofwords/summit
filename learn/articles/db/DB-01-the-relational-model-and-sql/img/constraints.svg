@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="A foreign key refuses a row that points at nothing">
+<title>A foreign key refuses a row that points at nothing</title>
+<desc>An attempt to add a loan for book 99 is rejected because no book has that id. Deleting a book that still has loans is also rejected.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">the database itself keeps the pointers honest</text>
+<rect x="30" y="70" width="250" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="70" width="250" height="56" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="155" y="93.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">add a loan for book 99</text>
+<text x="155" y="109.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">there is no book 99</text>
+<rect x="30" y="180" width="250" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="180" width="250" height="56" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="155" y="203.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">delete book 1</text>
+<text x="155" y="219.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">loans still point to it</text>
+<path d="M440 89v132c0 9 37.5 9 75 9s75 0 75 -9v-132" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<ellipse cx="515" cy="89" rx="75" ry="9" fill="var(--dg-node)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="515" y="164" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">database</text>
+<line x1="284" y1="98" x2="436" y2="130" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="428.5,132.7 436,130 430.2,124.5" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="284" y1="208" x2="436" y2="178" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="430.1,183.4 436,178 428.5,175.2" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="114" r="15" fill="var(--danger-text)"/>
+<text x="360" y="119.04" font-size="14" font-weight="700" text-anchor="middle" fill="#0a0e16">✕</text>
+<circle cx="360" cy="193" r="15" fill="var(--danger-text)"/>
+<text x="360" y="198.04" font-size="14" font-weight="700" text-anchor="middle" fill="#0a0e16">✕</text>
+<text x="360" y="286" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">both statements fail, and nothing changes</text>
+</svg>

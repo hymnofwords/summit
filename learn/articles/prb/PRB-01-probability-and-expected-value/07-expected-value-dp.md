@@ -253,7 +253,7 @@ Stop only when the total is exactly 6, and ignore any roll that would overshoot.
 ### Variants and extensions
 
 - **Probability DP** carries probabilities forward instead of expectations backward.
-- **Grids and boards:** state = position.
+- **Boards.** The state is the cell. Its expected value is 1 plus the average over the cells one can move to.
 - **Systems of equations** for cyclic processes, by Gaussian elimination.
 - **Expected value of squares** needs a second array for `E[T^2]`.
 

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="The memory of one running program">
+<title>The memory of one running program</title>
+<desc>From low addresses to high: the program code, fixed data, the heap which grows upwards, a gap, and the stack which grows downwards.</desc>
+<defs><radialGradient id="o-violet" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.28"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0"/></radialGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">one process, one private map of memory</text>
+<ellipse cx="330" cy="230" rx="190" ry="190" fill="url(#o-violet)"/>
+<rect x="200" y="48" width="260" height="74" rx="10" fill="var(--dg-node)"/>
+<rect x="200" y="48" width="260" height="74" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="330" y="81.8" font-size="16" font-weight="700" text-anchor="middle" fill="var(--dg-text)">stack</text>
+<text x="330" y="97.8" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">function calls and local variables</text>
+<rect x="200" y="132" width="260" height="80" rx="10" fill="var(--dg-node)"/>
+<rect x="200" y="132" width="260" height="80" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="330" y="176.32" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">free space</text>
+<rect x="200" y="222" width="260" height="66" rx="10" fill="var(--dg-node)"/>
+<rect x="200" y="222" width="260" height="66" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="330" y="251.8" font-size="16" font-weight="700" text-anchor="middle" fill="var(--dg-text)">heap</text>
+<text x="330" y="267.8" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">memory asked for while running</text>
+<rect x="200" y="296" width="260" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="200" y="296" width="260" height="46" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="330" y="315.8" font-size="16" font-weight="700" text-anchor="middle" fill="var(--dg-text)">data</text>
+<text x="330" y="331.8" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">global variables</text>
+<rect x="200" y="350" width="260" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="200" y="350" width="260" height="46" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="330" y="369.8" font-size="16" font-weight="700" text-anchor="middle" fill="var(--dg-text)">code</text>
+<text x="330" y="385.8" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the instructions</text>
+<line x1="490" y1="68" x2="490" y2="118" stroke="var(--danger-text)" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="485.8,111.2 490,118 494.2,111.2" fill="none" stroke="var(--danger-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="538" y="97" font-size="12" font-weight="600" text-anchor="middle" fill="var(--danger-text)">grows down</text>
+<line x1="490" y1="270" x2="490" y2="224" stroke="var(--ok-text)" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="494.2,230.8 490,224 485.8,230.8" fill="none" stroke="var(--ok-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="532" y="251" font-size="12" font-weight="600" text-anchor="middle" fill="var(--ok-text)">grows up</text>
+<text x="186" y="70" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">high addresses</text>
+<text x="186" y="390" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-muted)">low addresses</text>
+</svg>

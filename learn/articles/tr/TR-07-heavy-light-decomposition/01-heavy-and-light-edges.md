@@ -177,7 +177,7 @@ What is the heavy child of a leaf?
 <details class="answer">
 <summary>There are no candidates.</summary>
 
-None. The entry holds -1.
+None, because a leaf has no children. The entry holds -1.
 
 </details>
 

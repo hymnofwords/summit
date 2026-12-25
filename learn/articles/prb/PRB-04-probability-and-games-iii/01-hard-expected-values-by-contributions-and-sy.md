@@ -269,10 +269,10 @@ Expected number of faces seen exactly once. Predict. Each face contributes `k (1
 
 ### Variants and extensions
 
-- **Unequal chances.**
-- **Expected inversions.**
-- **Variance by pairs.**
-- **Contribution to a maximum.**
+- **Unequal chances.** Linearity does not care: add the chance of each event, even if all are different ([[PRB-02.01]]).
+- **Inversions.** In a random permutation each pair is in the wrong order with chance ½. So the expected number is `n(n − 1)/4`.
+- **Variance by pairs.** `E[X²]` is the sum over all pairs of events of the chance that both happen ([[PRB-02.06]]).
+- **Share in a maximum.** `E[max]` is the sum over `t ≥ 1` of `P(max ≥ t)` for whole numbers ([[PRB-02.03]]).
 
 ### What to practise next
 

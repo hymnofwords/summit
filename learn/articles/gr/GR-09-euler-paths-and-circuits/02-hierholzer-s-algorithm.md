@@ -197,7 +197,7 @@ What happens when the stack top is exhausted?
 <details class="answer">
 <summary>Its current occurrence is ready to finalise.</summary>
 
-It is popped and added to the answer, which is reversed at the end.
+It is popped and added to the answer. The answer is reversed at the end, because the last vertex of the walk is finished first.
 
 </details>
 

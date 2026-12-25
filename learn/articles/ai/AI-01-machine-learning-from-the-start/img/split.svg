@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-label="Keeping some examples back to test with">
+<title>Keeping some examples back to test with</title>
+<desc>All the labelled examples are split into a training part used to build the model, a validation part used to choose settings and a test part used once at the end.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">never test a model on the examples it learnt from</text>
+<rect x="40" y="80" width="378" height="80" rx="10" fill="var(--dg-node)"/>
+<rect x="40" y="80" width="378" height="80" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="229" y="116.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">training set</text>
+<text x="229" y="132.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the model learns here</text>
+<rect x="424" y="80" width="122" height="80" rx="10" fill="var(--dg-node)"/>
+<rect x="424" y="80" width="122" height="80" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="485" y="116.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">validation set</text>
+<text x="485" y="132.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">choose k here</text>
+<rect x="552" y="80" width="122" height="80" rx="10" fill="var(--dg-node)"/>
+<rect x="552" y="80" width="122" height="80" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="613" y="116.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">test set</text>
+<text x="613" y="132.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">used once</text>
+<text x="232" y="188" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--cerulean)">about 60%</text>
+<text x="488" y="188" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--amber-bright)">20%</text>
+<text x="616" y="188" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--danger-text)">20%</text>
+<text x="360" y="226" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the test score is honest only if nothing was tuned to it</text>
+</svg>

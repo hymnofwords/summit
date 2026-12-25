@@ -174,7 +174,7 @@ In both cases the block at the end is chosen freely, and everything before it is
 > With `lower_bound`, a talk ending at 5 and one starting at 5 are treated as overlapping when `g = 0`. The two talks `(0, 5, 7)` and `(5, 9, 3)` then give 7 instead of 10.
 
 > [!watch] Forgetting to sort
-> The prefix is a prefix only in sorted order. On an unsorted list the binary search returns nonsense.
+> The talks are given as 10–20 (profit 5), 1–5 (profit 3) and 6–9 (profit 4). All three fit, with a profit of 12. In this order, the talk 10–20 stands first and looks only at the empty list before it, and the program prints 9. Sort by the **end** time first.
 
 > [!watch] Overflow in the total
 > Four talks worth `10^9` each add up to `4 * 10^9`, which does not fit in a 32-bit `int`. Use `long long`.

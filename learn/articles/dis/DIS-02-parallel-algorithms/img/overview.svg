@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Blelloch parallel exclusive prefix-sum showing upsweep reduce tree and downsweep scan tree">
+<title>Blelloch parallel prefix-sum (upsweep and downsweep)</title>
+<desc>Two binary trees over input [3, 1, 7, 0]. Left shows the upsweep (reduce) phase summing pairs up to the root 11. Right shows the downsweep phase setting root to 0 and propagating exclusive prefix sums down to [0, 3, 4, 11].</desc>
+<text x="360" y="22" font-size="13.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Blelloch Exclusive Scan on [3, 1, 7, 0] → [0, 3, 4, 11]  (O(n) work, O(log n) span)</text>
+
+<rect x="28" y="38" width="322" height="218" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="189" y="58" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Phase 1: Upsweep (Reduce)</text>
+
+<line x1="84" y1="204" x2="136" y2="146" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="154" y1="204" x2="136" y2="146" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="224" y1="204" x2="242" y2="146" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="294" y1="204" x2="242" y2="146" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="136" y1="146" x2="189" y2="90" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="242" y1="146" x2="189" y2="90" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<circle cx="189" cy="90" r="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="189" y="94" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">11</text>
+
+<circle cx="136" cy="146" r="16" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="136" y="150" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4</text>
+<circle cx="242" cy="146" r="16" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="242" y="150" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">7</text>
+
+<rect x="64" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="84" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="134" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="154" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="204" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="224" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="274" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="294" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="189" y="244" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">Sum pairs bottom-up; save left sums in nodes</text>
+
+<line x1="352" y1="146" x2="368" y2="146" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="362,141 369,146 362,151" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="370" y="38" width="322" height="218" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="531" y="58" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Phase 2: Downsweep (Root ← 0)</text>
+
+<line x1="531" y1="90" x2="478" y2="146" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="531" y1="90" x2="584" y2="146" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="478" y1="146" x2="426" y2="204" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="478" y1="146" x2="496" y2="204" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="584" y1="146" x2="566" y2="204" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="584" y1="146" x2="636" y2="204" stroke="var(--dg-accent)" stroke-width="1.8"/>
+
+<circle cx="531" cy="90" r="18" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="531" y="94" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="572" y="84" font-size="8.6" fill="var(--dg-muted)">(set 0)</text>
+
+<circle cx="478" cy="146" r="16" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="478" y="150" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">0</text>
+<circle cx="584" cy="146" r="16" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="584" y="150" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="444" y="142" font-size="8.5" text-anchor="end" fill="var(--dg-muted)">←0</text>
+<text x="616" y="142" font-size="8.5" fill="var(--dg-muted)">0+4</text>
+
+<rect x="406" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="426" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="476" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="496" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="546" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="566" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="616" y="196" width="40" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="636" y="215" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">11</text>
+<text x="531" y="244" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">left ← val,  right ← val + old_left</text>
+
+<text x="360" y="274" font-size="10" text-anchor="middle" fill="var(--dg-muted)">Work-efficient: performs 2(n−1) additions total — same asymptotic work as a serial loop.</text>
+</svg>

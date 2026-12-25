@@ -1,16 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Skip whole blocks">
-<title>Skip whole blocks</title>
-<desc>Each suffix owns a run of new substrings in sorted order.</desc>
-<text x="80" y="45" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
-<rect x="150" y="32" width="60" height="20" rx="4" fill="var(--dg-muted)" stroke="none"/>
-<text x="80" y="77" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ana</text>
-<rect x="150" y="64" width="120" height="20" rx="4" fill="var(--dg-muted)" stroke="none"/>
-<text x="80" y="109" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">anana</text>
-<rect x="150" y="96" width="120" height="20" rx="4" fill="var(--dg-ok)" stroke="none"/>
-<text x="80" y="141" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">banana</text>
-<rect x="150" y="128" width="360" height="20" rx="4" fill="var(--dg-muted)" stroke="none"/>
-<text x="80" y="173" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">na</text>
-<rect x="150" y="160" width="120" height="20" rx="4" fill="var(--dg-muted)" stroke="none"/>
-<text x="80" y="205" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">nana</text>
-<rect x="150" y="192" width="120" height="20" rx="4" fill="var(--dg-muted)" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Skip whole chapters until the 5th entry">
+<title>Skip whole chapters until the 5th entry</title>
+<desc>Chapters of the sorted suffixes: a with one new substring, ana with two, anana with two: anan and anana. The fifth is anana.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Skip whole chapters until the 5th entry</text>
+<rect x="40" y="90" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="75" y="115.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<text x="75" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<path d="M40 140 v6 H110 v-6" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="75" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a</text>
+<rect x="126" y="90" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="161" y="115.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">an</text>
+<text x="161" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<rect x="202" y="90" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="237" y="115.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ana</text>
+<text x="237" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3</text>
+<path d="M126 140 v6 H272 v-6" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="199" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ana</text>
+<rect x="288" y="90" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="323" y="115.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">anan</text>
+<text x="323" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<rect x="364" y="90" width="70" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="399" y="115.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">anana</text>
+<text x="399" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5</text>
+<path d="M288 140 v6 H434 v-6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="361" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">anana</text>
+<rect x="450" y="90" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="485" y="115.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<text x="485" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<rect x="526" y="90" width="70" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="561" y="115.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">...</text>
+<text x="561" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)"></text>
+<path d="M450 140 v6 H596 v-6" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="523" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">banana</text>
+<text x="320" y="206" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5 - 1 - 2 = 2: the second new entry of anana</text>
+<text x="320" y="230" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3 shared letters + 2 = the first 5 letters</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a chapter that is skipped costs one subtraction, whatever its size</text>
 </svg>

@@ -1,0 +1,25 @@
+{
+  "id": "OS-05",
+  "title": "Deadlock",
+  "aliases": ["deadlock", "Coffman conditions", "AB-BA deadlock", "circular wait", "hold and wait", "resource allocation graph", "RAG", "wait-for graph", "lock ordering", "livelock", "starvation", "Banker's algorithm", "safe state", "ostrich algorithm", "deadlock detection"],
+  "summaryLine": "AB-BA lock inversion and the four Coffman conditions; resource-allocation graphs; prevention via lock ordering and try-lock backoff; Banker's algorithm avoidance with full trace; and detection, recovery, and debugging.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["OS-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-05.01", "OS-05.02", "OS-05.03", "OS-05.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OSTEP: Common Concurrency Problems", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf", "kind": "reference" },
+    { "title": "Wikipedia: Deadlock", "url": "https://en.wikipedia.org/wiki/Deadlock", "kind": "reference" },
+    { "title": "Wikipedia: Banker's algorithm", "url": "https://en.wikipedia.org/wiki/Banker%27s_algorithm", "kind": "reference" },
+    { "title": "Wikipedia: Resource allocation graph", "url": "https://en.wikipedia.org/wiki/Resource_Allocation_Graph", "kind": "reference" }
+  ],
+  "related": ["OS-04", "DB-06", "GR-01"]
+}

@@ -160,7 +160,7 @@ A value from the same part does no harm here: it is only too large, never too sm
 > On a path with the end as "middle", there are `n` levels: `n²` steps.
 
 > [!watch] Using the sizes from the level before
-> After removing a centroid, the sizes in the parts have changed. Measure again in each part.
+> A path of 7 villages was measured from village 1, so village 3 has the stored size 5. The path is split at village 4, and the left part now has only 3 villages. With the old numbers, the "centre" of this part may be one of its ends, and the depth grows. Measure the sizes again in each part.
 
 > [!watch] Not subtracting the pairs from one part
 > For the path 1–2–3–4 with the centroid 2, the villages 3 and 4 have the depths 1 and 2. They are counted with the length 3, and later once more with the right length 1. For large `k` the result is 7, but there are only 6 pairs. A result above `n(n − 1)/2` is an easy test.
@@ -172,7 +172,7 @@ A value from the same part does no harm here: it is only too large, never too sm
 > Each function must test `!removed[to]`. If one of them forgets it, it walks through the whole tree again: right results, but `n²` steps.
 
 > [!watch] Clearing an array of size `n` at each centroid
-> There are `n` centroids. Clear only up to the largest depth used.
+> For `n = 10^5`, every village becomes a centroid once. Clearing 10^5 places each time costs 10^10 steps, although most parts have only a few villages. The answers are right, only the time explodes. Remember the largest depth of this part, and clear only up to there.
 
 > [!watch] Recursion that is too deep
 > `measure` and `depths` go down as far as the tree. On a path with 2·10^5 vertices, the stack may overflow.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-label="Defence in depth">
+<title>Defence in depth</title>
+<desc>Concentric layers around the data: network firewall, login, permissions, encryption and backups. An attacker must get through several.</desc>
+<defs><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--champagne)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--champagne)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--cerulean)">no single wall: several, each catching what the last one missed</text>
+<circle cx="360" cy="208" r="160" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<rect x="305.92" y="36.5" width="108.16" height="23" rx="11.5" fill="var(--dg-node)"/>
+<rect x="305.92" y="36.5" width="108.16" height="23" rx="11.5" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<text x="360" y="52.14" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">network filter</text>
+<circle cx="360" cy="208" r="130" fill="none" stroke="var(--cerulean)" stroke-width="2"/>
+<rect x="334.9" y="66.5" width="50.2" height="23" rx="11.5" fill="var(--dg-node)"/>
+<rect x="334.9" y="66.5" width="50.2" height="23" rx="11.5" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.2"/>
+<text x="360" y="82.14" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--cerulean)">login</text>
+<circle cx="360" cy="208" r="100" fill="none" stroke="var(--rank-violet)" stroke-width="2"/>
+<rect x="315.58" y="96.5" width="88.84" height="23" rx="11.5" fill="var(--dg-node)"/>
+<rect x="315.58" y="96.5" width="88.84" height="23" rx="11.5" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.2"/>
+<text x="360" y="112.14" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">permissions</text>
+<circle cx="360" cy="208" r="70" fill="none" stroke="var(--ok-text)" stroke-width="2"/>
+<rect x="318.8" y="126.5" width="82.4" height="23" rx="11.5" fill="var(--dg-node)"/>
+<rect x="318.8" y="126.5" width="82.4" height="23" rx="11.5" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.2"/>
+<text x="360" y="142.14" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--ok-text)">encryption</text>
+<circle cx="360" cy="208" r="36" fill="var(--amber-bright)"/>
+<text x="360" y="213.04" font-size="14" font-weight="700" text-anchor="middle" fill="#0a0e16">data</text>
+<line x1="40" y1="208" x2="196" y2="208" stroke="var(--danger-text)" stroke-width="3" stroke-linecap="round"/>
+<polyline points="189.2,212.2 196,208 189.2,203.8" fill="none" stroke="var(--danger-text)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="118" y="198" font-size="12" font-weight="600" text-anchor="middle" fill="var(--danger-text)">attacker</text>
+<rect x="560" y="290" width="130" height="56" rx="10" fill="var(--dg-node)"/>
+<rect x="560" y="290" width="130" height="56" rx="10" fill="url(#g-champ)" stroke="var(--champagne)" stroke-width="1.5"/>
+<text x="625" y="313.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">backups</text>
+<text x="625" y="329.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">if all else fails</text>
+</svg>

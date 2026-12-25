@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Four programming paradigm axes comparing state and control flow">
+<title>Four Programming Paradigm Axes</title>
+<desc>A two-by-two grid comparing Imperative, Object-Oriented, Functional, and Logic or Declarative programming along state mutability and control flow.</desc>
+<text x="360" y="28" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Programming Paradigms: State &amp; Control Flow</text>
+<line x1="360" y1="46" x2="360" y2="246" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="28" y1="146" x2="692" y2="146" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+<rect x="30" y="50" width="314" height="84" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="48" y="74" font-size="13" font-weight="700" fill="var(--dg-accent)">Imperative / Procedural</text>
+<text x="48" y="96" font-size="11.5" fill="var(--dg-text)">State: mutable memory boxes (x = x + 1)</text>
+<text x="48" y="114" font-size="11.5" fill="var(--dg-muted)">Control: step-by-step loops &amp; calls · C, Rust</text>
+
+<rect x="376" y="50" width="314" height="84" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="394" y="74" font-size="13" font-weight="700" fill="var(--dg-accent)">Object-Oriented (OOP)</text>
+<text x="394" y="96" font-size="11.5" fill="var(--dg-text)">State: encapsulated inside object fields</text>
+<text x="394" y="114" font-size="11.5" fill="var(--dg-muted)">Control: message dispatch · Java, Smalltalk</text>
+
+<rect x="30" y="158" width="314" height="84" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="48" y="182" font-size="13" font-weight="700" fill="var(--dg-text)">Functional</text>
+<text x="48" y="204" font-size="11.5" fill="var(--dg-text)">State: immutable values, pure transforms</text>
+<text x="48" y="222" font-size="11.5" fill="var(--dg-muted)">Control: recursion &amp; composition · Haskell</text>
+
+<rect x="376" y="158" width="314" height="84" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="394" y="182" font-size="13" font-weight="700" fill="var(--dg-text)">Logic / Declarative</text>
+<text x="394" y="204" font-size="11.5" fill="var(--dg-text)">State: facts, constraints &amp; relations</text>
+<text x="394" y="222" font-size="11.5" fill="var(--dg-muted)">Control: unification &amp; search · Prolog, SQL</text>
+
+<text x="187" y="262" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Top row: explicit HOW (mutable state)</text>
+<text x="533" y="262" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Bottom row: declarative WHAT (values &amp; rules)</text>
+</svg>

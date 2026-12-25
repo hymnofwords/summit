@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Confidentiality, integrity and availability">
+<title>Confidentiality, integrity and availability</title>
+<desc>A triangle with the three goals of security at its corners: confidentiality, integrity and availability, with the asset in the middle.</desc>
+<defs><radialGradient id="o-amber" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.28"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0"/></radialGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient></defs>
+<ellipse cx="360" cy="190" rx="230" ry="140" fill="url(#o-amber)"/>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">three things that can go wrong with anything you protect</text>
+<line x1="360" y1="78" x2="160" y2="280" stroke="var(--champagne)" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="160" y1="280" x2="560" y2="280" stroke="var(--champagne)" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="560" y1="280" x2="360" y2="78" stroke="var(--champagne)" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="250" y="50" width="220" height="58" rx="10" fill="var(--dg-node)"/>
+<rect x="250" y="50" width="220" height="58" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="360" y="75.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Confidentiality</text>
+<text x="360" y="91.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">only the right people see it</text>
+<rect x="40" y="252" width="240" height="58" rx="10" fill="var(--dg-node)"/>
+<rect x="40" y="252" width="240" height="58" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="160" y="277.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Integrity</text>
+<text x="160" y="293.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">nobody changes it unnoticed</text>
+<rect x="440" y="252" width="240" height="58" rx="10" fill="var(--dg-node)"/>
+<rect x="440" y="252" width="240" height="58" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="560" y="277.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Availability</text>
+<text x="560" y="293.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">it is there when needed</text>
+<circle cx="360" cy="205" r="40" fill="var(--dg-node)"/>
+<circle cx="360" cy="205" r="40" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.6"/>
+<text x="360" y="210.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">asset</text>
+</svg>

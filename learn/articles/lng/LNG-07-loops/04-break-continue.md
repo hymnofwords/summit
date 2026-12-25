@@ -156,7 +156,7 @@ Another option is to read and discard the exact number left after the stopping p
 > One damaged parcel must leave the count at zero. Updating the count before the guard cannot be repaired by `continue`. The instruction never rolls back earlier changes.
 
 > [!watch] Record after leaving
-> A closing signal at the first position should produce stop position one. An assignment placed after `break` on the same path never runs.
+> The very first entry is a closing signal. The stop position should be 1, but the program prints 0. The line `stop = i;` stands behind `break;` in the same block, so it never runs. Save everything that you need first, and write `break;` as the last line.
 
 > [!watch] Exit the wrong construct
 > A `break` inside a `switch` inside a loop ends the switch. The next statement of the loop body may still run. In nested loops a direct `break` leaves only the innermost loop. Draw a box around the construct you intend to leave.

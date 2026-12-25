@@ -258,8 +258,8 @@ Each door leads to a random one of two rooms with equal chance. Predict whether 
 ### Variants and extensions
 
 - **Cycle detection** by Floyd or Brent with `O(1)` memory.
-- **Permutation powers** split into cycles.
-- **Trees hanging on cycles** for distance questions.
+- **Permutations.** There every vertex lies on a cycle, and `k` steps are `k mod ℓ` steps ([[NT-05.07]]).
+- **Distances.** Take the trees that hang on the cycle and the cycle itself separately ([[GR-07.06]]).
 - **Doubling on strings and arrays** in other topics.
 
 ### What to practise next

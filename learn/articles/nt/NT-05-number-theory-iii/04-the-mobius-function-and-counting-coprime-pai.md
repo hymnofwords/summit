@@ -268,10 +268,10 @@ Count pairs with `gcd` prime. Predict the sum. Add the gcd-exactly formula over 
 
 ### Variants and extensions
 
-- **Block grouping** for many queries.
-- **Weighted sums** such as `lcm` totals.
-- **Higher dimensions** with products of more floors.
-- **Dirichlet series** as the deeper theory.
+- **Many queries.** With prefix sums of `μ`, equal values of `⌊n/d⌋` form blocks. A query costs about `√n` ([[NT-04.07]]).
+- **Sums of lcm.** Use `lcm = a·b/gcd`, split by the gcd, and the same blocks appear ([[NT-08.01]]).
+- **Three or more numbers.** For coprime triples, sum `μ(d)·⌊n/d⌋³`. Each further number adds one factor.
+- **Behind it.** `μ` is the inverse of the constant function 1 under Dirichlet convolution ([[NT-06.04]]).
 
 ### What to practise next
 

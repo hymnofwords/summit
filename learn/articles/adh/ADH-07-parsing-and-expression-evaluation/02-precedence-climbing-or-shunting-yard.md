@@ -156,7 +156,7 @@ For a right-associative exponent operator, which threshold?
 <details class="answer">
 <summary>Permit equal binding</summary>
 
-`p`. An operator of the same rank still belongs to the right operand.
+`p` itself, because an operator of the same rank must still go into the right operand: `2^3^2` means `2^(3^2)`.
 
 </details>
 

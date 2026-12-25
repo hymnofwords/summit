@@ -1,0 +1,59 @@
+{
+  "id": "PUB-07",
+  "title": "Other public-key systems",
+  "aliases": [
+    "ElGamal",
+    "Rabin",
+    "Paillier",
+    "McEliece",
+    "Merkle-Hellman",
+    "knapsack",
+    "NTRU",
+    "Goldwasser-Micali",
+    "Blum-Goldwasser",
+    "Pohlig-Hellman"
+  ],
+  "summaryLine": "Public-key systems beyond RSA and ECDH—including ElGamal, Rabin, Paillier, McEliece, NTRU, Goldwasser-Micali and the broken Merkle-Hellman knapsack.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "PUB-02",
+    "PUB-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-07.01",
+    "PUB-07.02",
+    "PUB-07.03",
+    "PUB-07.04",
+    "PUB-07.05",
+    "PUB-07.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Paillier (1999) — Public-Key Cryptosystems Based on Composite Degree Residuosity Classes",
+      "url": "https://link.springer.com/chapter/10.1007/3-540-48910-X_16",
+      "kind": "reference"
+    },
+    {
+      "title": "NTRU Open Source Project / Lattice Encryption Overview",
+      "url": "https://ntru.org/",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "PUB-01",
+    "PUB-02",
+    "PUB-04",
+    "PUB-06",
+    "ADV-06",
+    "ADV-07"
+  ]
+}

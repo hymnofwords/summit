@@ -247,10 +247,10 @@ Instead of the LCA, ask for the distance between each pair. Predict the addition
 
 ### Variants and extensions
 
-- **Offline connectivity** by reverse deletion.
-- **Difference arrays on trees** using the LCAs.
-- **Small-to-large merging** of sets, see [[TR-06]].
-- **Iterative version** for deep trees.
+- **Edges that vanish.** Read the events backwards. Then edges only appear ([[DS-14.05]]).
+- **Adding on paths.** `+1` at `a` and `b`, `−1` at the LCA and at its parent. The sums over subtrees give the value of each vertex.
+- **Merging sets.** Pour the smaller set into the larger one ([[TR-06.01]]).
+- **Deep trees.** Replace the recursion by an own stack ([[TR-02.05]]).
 
 ### What to practise next
 

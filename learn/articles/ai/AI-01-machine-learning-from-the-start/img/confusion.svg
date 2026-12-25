@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="A confusion matrix for one thousand screenings">
+<title>A confusion matrix for one thousand screenings</title>
+<desc>Of 20 real cases the model finds 8 and misses 12. Of 980 healthy people it wrongly flags 5 and correctly clears 975.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">98.3% right, and still missing most of the real cases</text>
+<text x="410" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">model says yes</text>
+<text x="590" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">model says no</text>
+<text x="200" y="122" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">really yes (20)</text>
+<text x="200" y="212" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">really no (980)</text>
+<rect x="330" y="78" width="160" height="78" rx="10" fill="var(--dg-node)"/>
+<rect x="330" y="78" width="160" height="78" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="410" y="116.2" font-size="24" font-weight="700" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="410" y="132.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">found</text>
+<rect x="510" y="78" width="160" height="78" rx="10" fill="var(--dg-node)"/>
+<rect x="510" y="78" width="160" height="78" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="590" y="116.2" font-size="24" font-weight="700" text-anchor="middle" fill="var(--dg-text)">12</text>
+<text x="590" y="132.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">missed</text>
+<rect x="330" y="170" width="160" height="78" rx="10" fill="var(--dg-node)"/>
+<rect x="330" y="170" width="160" height="78" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="410" y="208.2" font-size="24" font-weight="700" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="410" y="224.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">false alarms</text>
+<rect x="510" y="170" width="160" height="78" rx="10" fill="var(--dg-node)"/>
+<rect x="510" y="170" width="160" height="78" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="590" y="208.2" font-size="24" font-weight="700" text-anchor="middle" fill="var(--dg-text)">975</text>
+<text x="590" y="224.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">correctly cleared</text>
+<rect x="147.08" y="280" width="165.84" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="147.08" y="280" width="165.84" height="24" rx="12" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.2"/>
+<text x="230" y="296.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">precision 8 / 13 = 62%</text>
+<rect x="427.16" y="280" width="145.68" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="427.16" y="280" width="145.68" height="24" rx="12" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.2"/>
+<text x="500" y="296.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--danger-text)">recall 8 / 20 = 40%</text>
+<text x="360" y="328" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">saying &quot;no&quot; to everyone would score 98%</text>
+</svg>

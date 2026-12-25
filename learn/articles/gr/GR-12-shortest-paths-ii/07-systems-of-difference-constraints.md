@@ -224,10 +224,10 @@ Ask for the largest possible value of x_t - x_s over all solutions. Run shortest
 
 ### Variants and extensions
 
-- Feasibility and one solution.
-- Extreme value of one difference.
-- Prefix sum selection with interval demands.
-- Earliest start schedules by longest paths.
+- **Any solution.** One run of Bellman–Ford from an extra vertex either gives values or finds a negative cycle.
+- **Largest difference.** The largest possible `xᵥ − xᵤ` is the shortest distance from `u` to `v`.
+- **Choosing days.** Let `S(i)` be the number of chosen days up to `i`. "At least 3 in this range" is `S(r) − S(l − 1) ≥ 3`.
+- **Earliest times.** For rules of the form "at least so much later", take longest paths from the start ([[GR-06.03]]).
 
 ### What to practise next
 

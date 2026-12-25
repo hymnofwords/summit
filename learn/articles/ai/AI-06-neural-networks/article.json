@@ -1,0 +1,24 @@
+{
+  "id": "AI-06",
+  "title": "Neural networks",
+  "aliases": ["perceptron", "MLP", "multilayer perceptron", "backpropagation", "autodiff", "activation function", "ReLU", "SGD", "momentum", "Adam", "BatchNorm", "LayerNorm", "dropout", "He initialisation"],
+  "summaryLine": "Perceptrons and MLPs with activation functions, backpropagation and reverse-mode autodiff, optimisers (SGD, momentum, Adam/AdamW), and initialisation, dropout, and BatchNorm/LayerNorm.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["AI-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-06.01", "AI-06.02", "AI-06.03", "AI-06.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Michael Nielsen: Neural Networks and Deep Learning (free online book)", "url": "http://neuralnetworksanddeeplearning.com/", "kind": "reference" },
+    { "title": "Ian Goodfellow, Yoshua Bengio & Aaron Courville: Deep Learning", "url": "https://www.deeplearningbook.org/", "kind": "reference" },
+    { "title": "Andrej Karpathy: micrograd (tiny autograd engine)", "url": "https://github.com/karpathy/micrograd", "kind": "reference" }
+  ],
+  "related": ["AI-04", "AI-07", "AI-08", "AI-10"]
+}

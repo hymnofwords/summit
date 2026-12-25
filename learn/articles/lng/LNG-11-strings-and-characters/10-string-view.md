@@ -268,7 +268,7 @@ Suppose your `splitView` returns `"12345"` and you want an `int` without copying
 <details class="answer">
 <summary>Compare `16` bytes against an `8`-byte pointer indirection</summary>
 
-Pass `string_view sv` **by value** (`16` bytes fits directly in two CPU registers, avoiding pointer indirection).
+`string_view sv`, by value. It is only a pointer and a length, 16 bytes, so copying is as cheap as passing a reference.
 
 </details>
 
@@ -286,7 +286,7 @@ Pass `string_view sv` **by value** (`16` bytes fits directly in two CPU register
 <details class="answer">
 <summary>Compare `remove_prefix` bounds safety against `substr`</summary>
 
-**Undefined behaviour**! `remove_prefix` does **not** clamp or throw. Guard with `sv.remove_prefix(min(k, sv.size()));`.
+Undefined behaviour: `remove_prefix` does not check the length. Write `sv.remove_prefix(min(k, sv.size()));`.
 
 </details>
 

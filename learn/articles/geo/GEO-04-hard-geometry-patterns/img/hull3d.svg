@@ -1,14 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Lit faces are replaced">
-<title>Lit faces are replaced</title>
-<desc>The new point sees some faces; a cone over their border takes their place.</desc>
-<line x1="190" y1="200" x2="380" y2="220" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="380" y1="220" x2="330" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="330" y1="110" x2="190" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="230" y1="80" x2="190" y2="200" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="230" y1="80" x2="380" y2="220" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="230" y1="80" x2="330" y2="110" stroke="var(--dg-edge)" stroke-width="2"/>
-<line x1="500" y1="70" x2="380" y2="220" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
-<line x1="500" y1="70" x2="330" y2="110" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
-<line x1="500" y1="70" x2="230" y2="80" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
-<rect x="491" y="61" width="18" height="18" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Remove what the new point sees, build a cone">
+<title>Remove what the new point sees, build a cone</title>
+<desc>A corner tetrahedron and the new point 2 2 2. It sees only the slanted face. That face is replaced by three faces that join its three sides to the new point.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Remove what the new point sees, build a cone</text>
+<polygon points="87.0,278.0 255.0,236.0 150.0,131.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150" y1="236" x2="87" y2="278" stroke="var(--dg-edge)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="234" y1="110" x2="87" y2="278" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="150" y1="236" x2="255" y2="236" stroke="var(--dg-edge)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="234" y1="110" x2="255" y2="236" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<line x1="150" y1="236" x2="150" y2="131" stroke="var(--dg-edge)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="234" y1="110" x2="150" y2="131" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<circle cx="150" cy="236" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="164" y="228" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">O</text>
+<circle cx="87" cy="278" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="87" y="300" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(1, 0, 0)</text>
+<circle cx="255" cy="236" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="293" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(0, 1, 0)</text>
+<circle cx="150" cy="131" r="6" fill="var(--dg-text)" stroke="none"/>
+<text x="114" y="131" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">(0, 0, 1)</text>
+<circle cx="234" cy="110" r="6" fill="var(--dg-ok)" stroke="none"/>
+<text x="284" y="102" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">new (2, 2, 2)</text>
+<text x="380" y="104" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">4 faces before</text>
+<text x="380" y="136" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">1 is seen: orange, goes away</text>
+<text x="380" y="168" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">3 new ones along its rim</text>
+<text x="380" y="200" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">4 - 1 + 3 = 6 faces</text>
+<text x="320" y="326" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the rim: sides that belong to exactly one of the seen faces</text>
 </svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" role="img" aria-label="From power button to desktop">
+<title>From power button to desktop</title>
+<desc>Five stages of starting a computer: firmware tests the hardware, a boot loader finds the kernel, the kernel sets up, the first process starts services, and finally you log in.</desc>
+<defs><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--champagne)">booting: each stage is small and loads a bigger one</text>
+<rect x="24" y="76" width="112" height="100" rx="10" fill="var(--dg-node)"/>
+<rect x="24" y="76" width="112" height="100" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="80" y="113.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Firmware</text>
+<text x="80" y="129.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">test the</text>
+<text x="80" y="145.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">hardware</text>
+<line x1="139" y1="126" x2="161" y2="126" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="154.2,130.2 161,126 154.2,121.8" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="67.64" y="192" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="67.64" y="192" width="24.72" height="24" rx="12" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<text x="80" y="208.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<rect x="164" y="76" width="112" height="100" rx="10" fill="var(--dg-node)"/>
+<rect x="164" y="76" width="112" height="100" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="220" y="113.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Boot loader</text>
+<text x="220" y="129.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">find and load</text>
+<text x="220" y="145.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the kernel</text>
+<line x1="279" y1="126" x2="301" y2="126" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="294.2,130.2 301,126 294.2,121.8" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="207.64" y="192" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="207.64" y="192" width="24.72" height="24" rx="12" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.2"/>
+<text x="220" y="208.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">2</text>
+<rect x="304" y="76" width="112" height="100" rx="10" fill="var(--dg-node)"/>
+<rect x="304" y="76" width="112" height="100" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="360" y="113.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Kernel</text>
+<text x="360" y="129.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">set up memory</text>
+<text x="360" y="145.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">and drivers</text>
+<line x1="419" y1="126" x2="441" y2="126" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="434.2,130.2 441,126 434.2,121.8" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="347.64" y="192" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="347.64" y="192" width="24.72" height="24" rx="12" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.2"/>
+<text x="360" y="208.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">3</text>
+<rect x="444" y="76" width="112" height="100" rx="10" fill="var(--dg-node)"/>
+<rect x="444" y="76" width="112" height="100" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="500" y="113.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">First process</text>
+<text x="500" y="129.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start the</text>
+<text x="500" y="145.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">services</text>
+<line x1="559" y1="126" x2="581" y2="126" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="574.2,130.2 581,126 574.2,121.8" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="487.64" y="192" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="487.64" y="192" width="24.72" height="24" rx="12" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.2"/>
+<text x="500" y="208.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">4</text>
+<rect x="584" y="76" width="112" height="100" rx="10" fill="var(--dg-node)"/>
+<rect x="584" y="76" width="112" height="100" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="640" y="113.9" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Login</text>
+<text x="640" y="129.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">your</text>
+<text x="640" y="145.9" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">programs</text>
+<rect x="627.64" y="192" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="627.64" y="192" width="24.72" height="24" rx="12" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.2"/>
+<text x="640" y="208.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ok-text)">5</text>
+</svg>

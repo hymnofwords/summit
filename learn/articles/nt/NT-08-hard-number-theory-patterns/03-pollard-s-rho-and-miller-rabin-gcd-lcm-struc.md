@@ -268,10 +268,10 @@ Require `gcd(x, y) = 1` as well. Predict. Each prime goes entirely to one side, 
 
 ### Variants and extensions
 
-- **Given gcd and lcm.**
-- **Triples.**
-- **Divisor enumeration.**
-- **Subarray gcds.**
+- **Given gcd and lcm.** `a = g·x`, `b = g·y` with coprime `x, y` and `x·y = lcm/g`. Each prime power goes wholly to one side: `2^k` ordered pairs for `k` primes.
+- **Triples.** For each prime, the smallest exponent must be that of the gcd and the largest that of the lcm. Count per prime and multiply.
+- **Listing divisors.** Factorise with Pollard's rho and multiply out the prime powers. A number below `10¹⁸` has at most 103,680 divisors.
+- **Gcds of subarrays.** For a fixed right end there are at most `log₂ A + 1` different gcds. Keep them as a short list.
 
 ### What to practise next
 

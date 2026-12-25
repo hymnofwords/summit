@@ -239,10 +239,10 @@ Report, for each vertical segment, the lowest horizontal segment it crosses. Pre
 
 ### Variants and extensions
 
-- **Shamos–Hoey** existence test.
-- **Bentley–Ottmann** reporting.
-- **Points in rectangles** by signed queries.
-- **Interval overlap** as a one-dimensional sweep.
+- **Only "is there a crossing?".** Shamos and Hoey compare neighbours in the sweep and stop at the first crossing. That takes `n log n`.
+- **All crossings.** Bentley and Ottmann also put each found crossing into the event queue, where the two segments swap places. Cost `(n + k) log n` for `k` crossings.
+- **Points in rectangles.** Write each rectangle as a difference of two half-strips. The sweep adds points, a Fenwick tree counts ([[DS-10.06]]).
+- **One dimension less.** "How many intervals overlap?" is the same sweep on a line, with +1 and −1 ([[DS-02.03]]).
 
 ### What to practise next
 

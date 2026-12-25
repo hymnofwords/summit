@@ -1,0 +1,64 @@
+{
+  "id": "ADV-04",
+  "title": "Proving that a program ran: zk-SNARKs",
+  "aliases": [
+    "zk-SNARK",
+    "zk-STARK",
+    "R1CS",
+    "QAP",
+    "KZG",
+    "Groth16",
+    "PLONK",
+    "Bulletproofs",
+    "FRI",
+    "trusted setup",
+    "toxic waste",
+    "arithmetic circuit"
+  ],
+  "summaryLine": "Turn any computation into arithmetic constraints and polynomials to produce tiny proofs (Groth16, PLONK, Bulletproofs, zk-STARKs) verifiable in milliseconds.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "ADV-03",
+    "PUB-03",
+    "ALG-05 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-04.01",
+    "ADV-04.02",
+    "ADV-04.03",
+    "ADV-04.04",
+    "ADV-04.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Groth (2016) — On the Size of Pairing-based Non-interactive Arguments",
+      "url": "https://eprint.iacr.org/2016/260",
+      "kind": "reference"
+    },
+    {
+      "title": "PLONK — Permutations over Lagrange-bases for Oecumenical Noninteractive Arguments",
+      "url": "https://eprint.iacr.org/2019/953",
+      "kind": "reference"
+    },
+    {
+      "title": "Ben-Sasson et al. — Scalable, Transparent, and Post-Quantum Secure Arguments (STARK)",
+      "url": "https://eprint.iacr.org/2018/046",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADV-03",
+    "PUB-03",
+    "PUB-06",
+    "ADV-08"
+  ]
+}

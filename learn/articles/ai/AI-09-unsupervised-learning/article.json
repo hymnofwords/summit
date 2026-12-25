@@ -1,0 +1,24 @@
+{
+  "id": "AI-09",
+  "title": "Unsupervised learning",
+  "aliases": ["k-means", "k-means++", "hierarchical clustering", "Gaussian mixture model", "GMM", "EM algorithm", "Expectation-Maximisation", "PCA", "SVD", "t-SNE", "UMAP", "autoencoder", "VAE"],
+  "summaryLine": "k-means and hierarchical clustering, Gaussian mixture models with the EM algorithm, PCA and SVD dimensionality reduction, and nonlinear embeddings (t-SNE, UMAP) and autoencoders/VAEs.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["AI-01", "PRB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-09.01", "AI-09.02", "AI-09.03", "AI-09.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "scikit-learn user guide: Clustering", "url": "https://scikit-learn.org/stable/modules/clustering.html", "kind": "reference" },
+    { "title": "Distill: How to Use t-SNE Effectively", "url": "https://distill.pub/2016/misread-tsne/", "kind": "reference" },
+    { "title": "Wikipedia: Expectation-maximization algorithm", "url": "https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm", "kind": "reference" }
+  ],
+  "related": ["AI-01", "AI-04", "AI-06", "PRB-01"]
+}

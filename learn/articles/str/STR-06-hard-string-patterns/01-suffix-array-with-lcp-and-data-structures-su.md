@@ -261,10 +261,10 @@ Count the substrings that occur at least `k` times. Predict the method with each
 
 ### Variants and extensions
 
-- **Generalised automaton** for several strings.
+- **Many strings.** A generalised suffix automaton holds all substrings of all strings ([[STR-05.01]]).
 - **Suffix tree,** obtained from the automaton of the reversed string.
 - **Persistent segment tree** over ranks for k-th substring questions.
-- **Linear construction** by induced sorting.
+- **Linear building.** Induced sorting (SA-IS) sorts a few special suffixes first. All others follow from them in two passes. The AtCoder Library uses it ([[STR-04.10]]).
 
 ### What to practise next
 

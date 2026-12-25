@@ -200,7 +200,7 @@ Ask two questions. Do I know all removals in advance? If not, no deaths can be a
 > A removal written 2-1 must find it. Sort the pair, or the edge lives forever.
 
 > [!watch] One node for each pair of vertices
-> Two copies of an edge die at different times. Give each addition its own node.
+> The bridge 1-2 is rented twice: one copy closes at time 4, the other at time 9. With one node for the pair, the second rental overwrites the first death time, or the first closing removes the only edge. At time 5 the islands count as apart, though one copy is still open. Give each rental its own node.
 
 > [!watch] Counting a loop as a merge
 > The edge 3–3 connects nothing. `link` refuses it, but if your code has already lowered the number of groups, the answer is one too small, and it goes up wrongly when the edge dies. Skip loops when reading, before anything is counted.
@@ -224,7 +224,7 @@ Ask two questions. Do I know all removals in advance? If not, no deaths can be a
 <details class="answer">
 <summary>Use the proof</summary>
 
-False. It is never needed after it is dropped or left out.
+False. The forest edges on its route all live at least as long, so the spare is dead before it could be needed.
 
 </details>
 
@@ -251,7 +251,7 @@ It stays a spare edge, and nothing changes. All edges of the present tree live l
 <details class="answer">
 <summary>Which end do you want?</summary>
 
-That finds the longest-living edge. Store minus the death time.
+That finds the longest-living edge. We want the one that dies first, so store **minus** the death time. Then the path maximum is the right one.
 
 </details>
 

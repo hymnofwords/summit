@@ -167,7 +167,7 @@ The program was compared with a brute-force program that tries every subset of t
 > If the rules depend on how many moves have been made, or on which keys are held, and the state does not include that, two different situations get one name and the search skips one of them.
 
 > [!watch] A state that remembers too much
-> Adding the move count to the state when the rules do not depend on it multiplies the number of states for nothing.
+> A robot walks on a grid of 1000 × 1000 cells, and you store (cell, number of moves), with up to 1000 moves. That can be 10^9 states instead of 10^6. The rules never ask for the number of moves, and the BFS knows the distance anyway. Keep in the state only what changes the **future** moves.
 
 > [!watch] Marking on removal instead of insertion
 > If `seen` is set only when a state leaves the worklist, the same state can enter several times, and the worklist can grow beyond the number of states.
@@ -176,7 +176,7 @@ The program was compared with a brute-force program that tries every subset of t
 > At `x = 2^30`, `2 * x` already exceeds a signed 32-bit integer. The comparison with `N` comes too late. Use `2LL * x <= N`.
 
 > [!watch] Grid bounds written four times
-> Four copy-pasted blocks for the four directions are where a wrong sign sits. Use the direction arrays and one bounds test.
+> You copy the block for "up" three times and forget one sign: "left" tests `c + 1 >= 0`. The search now reads column −1, but only when it reaches the left border. Such an error hides well. Keep two arrays, `dr` and `dc`, with four entries, and write the test for the border once.
 
 > [!watch] Building the whole graph "to be safe"
 > Creating the adjacency list of a graph with `10^7` nodes in memory first is wasteful and may not fit. Compute the neighbours on demand.

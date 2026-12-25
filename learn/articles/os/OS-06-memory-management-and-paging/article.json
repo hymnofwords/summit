@@ -1,0 +1,25 @@
+{
+  "id": "OS-06",
+  "title": "Memory management and paging",
+  "aliases": ["memory management", "paging", "virtual address", "physical address", "MMU", "base and bounds", "segmentation", "fragmentation", "buddy allocator", "page table", "VPN", "PFN", "PTE", "TLB", "ASID", "PCID", "huge pages", "multi-level page table", "inverted page table", "x86-64 paging"],
+  "summaryLine": "Address spaces, contiguous allocation, segmentation, and fragmentation; paging and PTE bit-splitting; TLBs, EAT, ASIDs, and huge pages; and multi-level/inverted page tables including x86-64 4-level paging.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["ARC-06", "OS-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-06.01", "OS-06.02", "OS-06.03", "OS-06.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "OSTEP: Paging: Introduction", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf", "kind": "reference" },
+    { "title": "OSTEP: Paging: Faster Translations (TLBs)", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf", "kind": "reference" },
+    { "title": "OSTEP: Paging: Smaller Tables", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf", "kind": "reference" },
+    { "title": "OSDev Wiki: Paging", "url": "https://wiki.osdev.org/Paging", "kind": "reference" }
+  ],
+  "related": ["ARC-06", "OS-02", "OS-07"]
+}

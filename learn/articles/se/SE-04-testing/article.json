@@ -1,0 +1,25 @@
+{
+  "id": "SE-04",
+  "title": "Testing",
+  "aliases": ["software testing", "unit test", "integration test", "end-to-end test", "E2E", "testing pyramid", "testing trophy", "mock", "stub", "fake", "spy", "test double", "Arrange Act Assert", "property-based testing", "QuickCheck", "Hypothesis", "fuzz testing", "mutation testing", "flaky test", "code coverage", "branch coverage", "contract testing"],
+  "summaryLine": "Testing pyramid and Arrange-Act-Assert anatomy; unit tests and test doubles; integration, contract and E2E tests; property-based, fuzz and mutation testing; testability, flaky tests and coverage.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["SE-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SE-04.01", "SE-04.02", "SE-04.03", "SE-04.04", "SE-04.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Google Testing Blog", "url": "https://testing.googleblog.com/", "kind": "reference" },
+    { "title": "Martin Fowler: The Practical Test Pyramid", "url": "https://martinfowler.com/articles/practical-test-pyramid.html", "kind": "reference" },
+    { "title": "Hypothesis: Property-based Testing for Python", "url": "https://hypothesis.readthedocs.io/", "kind": "reference" },
+    { "title": "Wikipedia: Software testing", "url": "https://en.wikipedia.org/wiki/Software_testing", "kind": "reference" }
+  ],
+  "related": ["SE-03", "SE-05", "SE-07"]
+}

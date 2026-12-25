@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="POSIX socket syscall lifecycle comparing TCP server and TCP client">
+<title>Server vs client POSIX TCP socket syscall sequence</title>
+<desc>Vertical sequence diagram comparing a TCP server calling socket, setsockopt, bind, listen, accept, recv/send, and close against a TCP client calling socket, connect, send/recv, and close.</desc>
+<text x="360" y="22" font-size="13.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">POSIX TCP Socket Lifecycle: Server vs Client Syscalls</text>
+
+<text x="166" y="46" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Server Process</text>
+<text x="554" y="46" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Client Process</text>
+
+<rect x="66" y="56" width="200" height="28" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="166" y="74" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">socket(AF_INET, SOCK_STREAM)</text>
+<line x1="166" y1="84" x2="166" y2="92" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="66" y="92" width="200" height="26" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="166" y="109" font-size="9.8" text-anchor="middle" fill="var(--dg-muted)">setsockopt(SO_REUSEADDR, 1)</text>
+<line x1="166" y1="118" x2="166" y2="126" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="66" y="126" width="200" height="28" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="166" y="144" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">bind(0.0.0.0, 9000)</text>
+<line x1="166" y1="154" x2="166" y2="162" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="66" y="162" width="200" height="28" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="166" y="180" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">listen(backlog=128)</text>
+<line x1="166" y1="190" x2="166" y2="200" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="66" y="200" width="200" height="32" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="166" y="214" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">accept()  →  new conn_fd</text>
+<text x="166" y="226" font-size="8.8" text-anchor="middle" fill="var(--dg-muted)">blocks until handshake done</text>
+<line x1="166" y1="232" x2="166" y2="242" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="66" y="242" width="200" height="28" rx="6" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="166" y="260" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">recv() / sendall() loop</text>
+<line x1="166" y1="270" x2="166" y2="278" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="66" y="278" width="200" height="26" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="166" y="295" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">close(conn_fd)  (EOF / FIN)</text>
+
+<rect x="454" y="162" width="200" height="28" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="554" y="180" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">socket(AF_INET, SOCK_STREAM)</text>
+<line x1="554" y1="190" x2="554" y2="200" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="454" y="200" width="200" height="32" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="554" y="214" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">connect(server_ip, 9000)</text>
+<text x="554" y="226" font-size="8.8" text-anchor="middle" fill="var(--dg-muted)">kernel picks ephemeral port</text>
+<line x1="554" y1="232" x2="554" y2="242" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="454" y="242" width="200" height="28" rx="6" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="554" y="260" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">sendall() / recv()</text>
+<line x1="554" y1="270" x2="554" y2="278" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+
+<rect x="454" y="278" width="200" height="26" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="554" y="295" font-size="10.2" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">close(fd)</text>
+
+<rect x="284" y="156" width="152" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="360" y="172" font-size="9" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Kernel queues:</text>
+<text x="360" y="185" font-size="8.8" text-anchor="middle" fill="var(--dg-muted)">SYN queue → Accept queue</text>
+
+<line x1="452" y1="216" x2="268" y2="216" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="275,211 267,216 275,221" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="445,211 453,216 445,221" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="210" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">TCP 3-way handshake</text>
+
+<line x1="268" y1="256" x2="452" y2="256" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="275,251 267,256 275,261" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="445,251 453,256 445,261" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="250" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Byte stream</text>
+
+<line x1="268" y1="291" x2="452" y2="291" stroke="var(--dg-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="360" y="286" font-size="9" text-anchor="middle" fill="var(--dg-muted)">FIN / ACK teardown</text>
+</svg>

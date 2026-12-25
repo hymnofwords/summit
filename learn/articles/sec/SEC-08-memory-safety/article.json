@@ -1,0 +1,36 @@
+{
+  "id": "SEC-08",
+  "title": "Memory safety",
+  "aliases": [
+    "buffer overflow",
+    "use after free",
+    "stack canary",
+    "ASLR",
+    "DEP",
+    "AddressSanitizer",
+    "Rust"
+  ],
+  "summaryLine": "See how one wrong index can change a program's behaviour, and what stops it.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SEC-01 (forward)",
+    "ARC-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SEC-08.01",
+    "SEC-08.02",
+    "SEC-08.03",
+    "SEC-08.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

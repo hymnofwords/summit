@@ -1,0 +1,62 @@
+{
+  "id": "SYM-06",
+  "title": "Designing a block cipher",
+  "aliases": [
+    "block cipher design",
+    "Feistel network",
+    "SPN",
+    "Lai-Massey",
+    "ARX",
+    "S-box design",
+    "wide-trail strategy",
+    "key schedule",
+    "Luby-Rackoff"
+  ],
+  "summaryLine": "How confusion, diffusion, S-boxes, key schedules and structural frameworks turn simple steps into strong block ciphers.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "SYM-03",
+    "SYM-04",
+    "HSH-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-06.01",
+    "SYM-06.02",
+    "SYM-06.03",
+    "SYM-06.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "The Design of Rijndael — Daemen & Rijmen (Wide-Trail Strategy)",
+      "url": "https://cs.ru.nl/~joan/papers/JDA_VRI_Rijndael_2002.pdf",
+      "kind": "reference"
+    },
+    {
+      "title": "Luby & Rackoff (1988) — How to Construct Pseudorandom Permutations",
+      "url": "https://epubs.siam.org/doi/10.1137/0217022",
+      "kind": "reference"
+    },
+    {
+      "title": "NIST Lightweight Cryptography Project (Ascon)",
+      "url": "https://csrc.nist.gov/projects/lightweight-cryptography",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SYM-02",
+    "SYM-03",
+    "SYM-07",
+    "SYM-08",
+    "SYM-09",
+    "CRY-03"
+  ]
+}

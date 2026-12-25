@@ -242,7 +242,7 @@ The weights sit on nodes instead of edges. Predict the change. Let `mx[v][0]` be
 
 - **Bottleneck spanning tree** queries on a general graph, using the MST first.
 - **Kruskal reconstruction tree** turns such queries into an LCA.
-- **Heavy-light decomposition** for updates.
+- **If edge weights change.** The jump tables would have to be rebuilt. Use heavy chains with a segment tree ([[TR-07.04]]).
 - **Offline union-find** sorted by weight answers "is the maximum below x".
 
 ### What to practise next

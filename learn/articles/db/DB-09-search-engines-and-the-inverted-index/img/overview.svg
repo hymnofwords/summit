@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 282" role="img" aria-label="Inverted index mapping sorted terms to posting lists">
+<title>Inverted Index Posting Lists</title>
+<desc>Terms such as query map to sorted posting lists containing document IDs, term frequencies, and token positions.</desc>
+<text x="360" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Inverted Index: Term Dictionary &amp; Posting Lists</text>
+<text x="98" y="54" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Term Dictionary</text>
+<text x="456" y="54" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Posting Lists (docId | term freq | positions)</text>
+<rect x="28" y="68" width="140" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="98" y="89" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">"database"</text>
+<line x1="170" y1="85" x2="204" y2="85" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round"/>
+<polyline points="199,81.8 204,85 199,88.2" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="208" y="68" width="128" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="218" y="83" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-text)">d2</text>
+<text x="250" y="83" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:1</text>
+<text x="218" y="96" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:4</text>
+<line x1="338" y1="85" x2="356" y2="85" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="352,82.4 356,85 352,87.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="68" width="128" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="370" y="83" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-text)">d7</text>
+<text x="402" y="83" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:3</text>
+<text x="370" y="96" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:2,9,14</text>
+<rect x="28" y="114" width="140" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="98" y="135" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">"index"</text>
+<line x1="170" y1="131" x2="204" y2="131" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round"/>
+<polyline points="199,127.8 204,131 199,134.2" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="208" y="114" width="128" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="218" y="129" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-text)">d1</text>
+<text x="250" y="129" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:2</text>
+<text x="218" y="142" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:1,6</text>
+<line x1="338" y1="131" x2="356" y2="131" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="352,128.4 356,131 352,133.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="114" width="128" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="370" y="129" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-text)">d4</text>
+<text x="402" y="129" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:1</text>
+<text x="370" y="142" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:7</text>
+<line x1="490" y1="131" x2="508" y2="131" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="504,128.4 508,131 504,133.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="512" y="114" width="128" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="522" y="129" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-text)">d9</text>
+<text x="554" y="129" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:1</text>
+<text x="522" y="142" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:3</text>
+<rect x="28" y="160" width="140" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="98" y="181" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">"query"</text>
+<line x1="170" y1="177" x2="204" y2="177" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="199,173.8 204,177 199,180.2" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="208" y="160" width="138" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="218" y="175" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-accent)">d1</text>
+<text x="250" y="175" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:2</text>
+<text x="218" y="188" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:3,8</text>
+<line x1="348" y1="177" x2="366" y2="177" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="362,174.4 366,177 362,179.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="370" y="160" width="138" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="380" y="175" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-accent)">d4</text>
+<text x="412" y="175" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:1</text>
+<text x="380" y="188" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:5</text>
+<line x1="510" y1="177" x2="528" y2="177" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="524,174.4 528,177 524,179.6" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="532" y="160" width="138" height="34" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="542" y="175" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-accent)">d9</text>
+<text x="574" y="175" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:3</text>
+<text x="542" y="188" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:1,4,12</text>
+<rect x="28" y="206" width="140" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="98" y="227" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">"schema"</text>
+<line x1="170" y1="223" x2="204" y2="223" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round"/>
+<polyline points="199,219.8 204,223 199,226.2" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="208" y="206" width="128" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="218" y="221" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-text)">d3</text>
+<text x="250" y="221" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:1</text>
+<text x="218" y="234" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:2</text>
+<line x1="338" y1="223" x2="356" y2="223" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="352,220.4 356,223 352,225.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="360" y="206" width="128" height="34" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="370" y="221" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700" fill="var(--dg-text)">d8</text>
+<text x="402" y="221" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-muted)">tf:2</text>
+<text x="370" y="234" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--dg-muted)">p:6,11</text>
+<text x="360" y="264" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Sorted docIds allow fast list intersection for AND queries; positions support phrase matching and BM25 ranking.</text>
+</svg>

@@ -167,7 +167,7 @@ Two questions shared all three rounds.
 > "`best[x] − v`" is meaningless when the best way did not use the item. For the items (5,7) and (5,8): the table shows 8, and without the first item it must stay 8.
 
 > [!watch] Removing with a count modulo a prime in the wrong direction
-> For counts, removal runs upwards: `ways[x] −= ways[x − w]`. Downwards, the already changed values are missing.
+> Two items of weight 1 give the ways `1 2 1` for the totals 0, 1, 2. Take one item out with `ways[x] −= ways[x − 1]`. Upwards you get `1 1 0`, and that is right. Downwards you get `1 1 −1`, since `ways[1]` was still the old value. Removing runs upwards, adding runs downwards.
 
 > [!watch] Not dividing the questions
 > In the search for all answers at once, each question must go into exactly one half. Whoever checks all questions at each node has `q·V` steps.
@@ -176,7 +176,7 @@ Two questions shared all three rounds.
 > For `l = r`, the question never crosses a middle in a proper way. Answer it at the leaf, or define `L[mid]` as the empty table.
 
 > [!watch] Forgetting to reduce `k`
-> After going to the right, the smaller elements are no longer in the group. The question must ask for the `(k − count)`-th.
+> You look for the 3rd smallest of `3 1 5 4`. The lower half contains 1 and 3, two numbers, so the question goes to the right. There, 4 is the **first**. If you still ask for the 3rd of only two numbers, nothing is found. Going right, continue with `k − count`, here 1.
 
 ### Check yourself
 

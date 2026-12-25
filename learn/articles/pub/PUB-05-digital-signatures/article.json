@@ -1,0 +1,40 @@
+{
+  "id": "PUB-05",
+  "title": "Digital signatures",
+  "aliases": [
+    "digital signature",
+    "RSA-PSS",
+    "Schnorr",
+    "DSA",
+    "ECDSA",
+    "EdDSA",
+    "Ed25519",
+    "nonce reuse"
+  ],
+  "summaryLine": "Sign and verify with the right scheme, and see why a repeated nonce gives the key away.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "PUB-02 (forward)",
+    "PUB-03 (forward)",
+    "HSH-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-05.01",
+    "PUB-05.02",
+    "PUB-05.03",
+    "PUB-05.04",
+    "PUB-05.05",
+    "PUB-05.06"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

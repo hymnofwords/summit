@@ -250,7 +250,7 @@ False. For the prefix sums 0, 2, 3, 6 the crossing pair gives about 3.73, and th
 <details class="answer">
 <summary>Direction</summary>
 
-For a minimum it must be `<=`. With `>=` good costs are rejected.
+For a minimum it must be `<=`, because the crossing pair on the left may never cost more. With `>=`, good costs are rejected.
 
 </details>
 
@@ -296,10 +296,10 @@ Add a penalty `c_j` that depends only on the start of a block. Predict whether t
 
 ### Variants and extensions
 
-- **SMAWK** for row minima without the logarithm.
-- **Stack of candidates** for one-dimensional recurrences.
+- **SMAWK.** It finds all row minima of an `n × m` table of this kind in `n + m` steps, without the logarithm ([[RARE-06.01]]).
+- **When row `i` needs earlier answers.** Keep a stack or queue of candidates, each with the first index where it wins. Every step costs `log n`.
 - **Penalty search** when the number of parts is fixed.
-- **Three-dimensional Monge** tables in research problems.
+- **Three indices.** The idea extends to tables with three indices, such as `dp[k][i]` with a split `j`. In contests, two are enough.
 
 ### What to practise next
 

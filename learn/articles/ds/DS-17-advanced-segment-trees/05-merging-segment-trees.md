@@ -210,7 +210,7 @@ Four: the root, two inner nodes and the leaf. Each level halves the range of 8.
 <details class="answer">
 <summary>Full trees</summary>
 
-True. The total over all merges is what is bounded.
+True, if both trees are full. But each step of a merge removes a node, so the total over all merges stays bounded.
 
 </details>
 
@@ -237,7 +237,7 @@ Subtrees of `v`'s tree may have been adopted and then modified. Answer offline, 
 <details class="answer">
 <summary>Small-to-large</summary>
 
-A set per vertex, merged smaller into larger ([[TR-06]]).
+A set per vertex, merged smaller into larger ([[TR-06]]). It stores one entry per value, while a tree needs a whole path of nodes for it.
 
 </details>
 
@@ -246,7 +246,7 @@ A set per vertex, merged smaller into larger ([[TR-06]]).
 <details class="answer">
 <summary>Add weights</summary>
 
-Leaves hold totals, pull still takes the larger side. Nothing else changes.
+The leaves hold totals, and `pull` still takes the larger side. Nothing else changes, because two leaves still add up when they merge.
 
 </details>
 

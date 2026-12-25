@@ -215,7 +215,7 @@ The program was compared with a slow one that tries every top-left corner and ev
 > The side of a square is limited by the weakest of the three neighbours, so the transition takes the smallest. A maximum would claim squares that contain rock.
 
 > [!watch] Forgetting that the route must visit every cell it passes
-> If the problem allowed skipping tiles (jumps), the table would look different. Here each move is one step.
+> The floor has a single row: `1 −9 1`. The robot must cross the puddle, so the answer is −7. A solution that takes "the best values" and skips the −9 reports 2. The first problems of this topic allowed skipping, this one does not. Add each cell's own value in every step.
 
 > [!watch] One row for the square table
 > If you keep a single row, `side[c - 1]` is already new, and `side[c]` is still old. That is right for the neighbours on the left and above. But the diagonal value has just been overwritten. Save it in a variable before each write.

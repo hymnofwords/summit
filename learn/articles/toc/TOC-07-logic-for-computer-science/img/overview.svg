@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Resolution refutation derivation tree producing empty clause bottom">
+<title>Resolution Refutation Derivation Tree</title>
+<desc>Top row shows four clauses: (P or Q), (not P or R), (not Q), and (not R). Successive resolution steps cancel P, Q, and R to derive the empty clause contradiction symbol ⊥ at the bottom.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Resolution Refutation Tree: Deriving the Empty Clause (⊥)</text>
+<!-- Top row clauses -->
+<rect x="64" y="54" width="124" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="126" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(P ∨ Q)</text>
+<rect x="220" y="54" width="124" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="282" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(¬P ∨ R)</text>
+<rect x="394" y="54" width="102" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="445" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(¬Q)</text>
+<rect x="546" y="54" width="102" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="597" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(¬R)</text>
+<!-- Level 1 resolution: P -->
+<line x1="126" y1="88" x2="188" y2="124" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="282" y1="88" x2="220" y2="124" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="180,123 188,124 185,116" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="223,116 220,124 228,123" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="204" y="106" font-size="11" text-anchor="middle" fill="var(--dg-muted)">resolve P</text>
+<rect x="142" y="126" width="124" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="204" y="148" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(Q ∨ R)</text>
+<!-- Level 2 resolution: Q -->
+<line x1="204" y1="160" x2="314" y2="186" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="445" y1="88" x2="344" y2="184" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="306,188 314,186 310,179" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="346,176 344,184 352,182" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="328" y="168" font-size="11" text-anchor="middle" fill="var(--dg-muted)">resolve Q</text>
+<rect x="278" y="186" width="102" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="329" y="208" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(R)</text>
+<!-- Level 3 resolution: R -> empty clause -->
+<line x1="358" y1="220" x2="438" y2="238" stroke="var(--dg-accent)" stroke-width="2"/>
+<line x1="597" y1="88" x2="484" y2="236" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="430,240 438,238 434,231" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="486,228 484,236 492,235" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="466" y="220" font-size="11" text-anchor="middle" fill="var(--dg-muted)">resolve R</text>
+<rect x="424" y="238" width="94" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="471" y="260" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">⊥</text>
+<text x="190" y="258" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Deriving ⊥ proves the clause set is unsatisfiable</text>
+</svg>

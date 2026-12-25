@@ -1,0 +1,64 @@
+{
+  "id": "ADV-08",
+  "title": "Consensus and cryptocurrency",
+  "aliases": [
+    "Byzantine fault tolerance",
+    "BFT",
+    "3f+1",
+    "Nakamoto consensus",
+    "Proof of Work",
+    "Proof of Stake",
+    "Casper",
+    "Gasper",
+    "UTXO",
+    "Merkle tree",
+    "SPV",
+    "selfish mining",
+    "DiemBFT",
+    "HotStuff",
+    "smart contracts",
+    "bridges"
+  ],
+  "summaryLine": "How BFT (3f+1), Nakamoto PoW, UTXO vs account models, Merkle/SPV proofs, Proof-of-Stake (Casper/Gasper), HotStuff/DiemBFT and smart-contract bridges work and fail.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "HSH-01",
+    "PUB-05",
+    "NET-01"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-08.01",
+    "ADV-08.02",
+    "ADV-08.03",
+    "ADV-08.04",
+    "ADV-08.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Nakamoto (2008) — Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "url": "https://bitcoin.org/bitcoin.pdf",
+      "kind": "reference"
+    },
+    {
+      "title": "Ethereum Proof-of-Stake Consensus Specifications (Gasper)",
+      "url": "https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADV-01",
+    "ADV-04",
+    "PUB-05",
+    "PUB-08",
+    "DIS-01"
+  ]
+}

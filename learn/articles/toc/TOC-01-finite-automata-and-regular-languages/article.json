@@ -1,0 +1,24 @@
+{
+  "id": "TOC-01",
+  "title": "Finite automata and regular languages",
+  "aliases": ["DFA", "NFA", "finite automaton", "regular language", "regular expression", "subset construction", "pumping lemma", "Myhill-Nerode", "Hopcroft minimisation", "epsilon-NFA"],
+  "summaryLine": "Deterministic and nondeterministic finite automata, subset construction, regular expressions and Kleene's theorem, the pumping lemma, and Myhill-Nerode minimisation.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["MTH-02", "STR-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["TOC-01.01", "TOC-01.02", "TOC-01.03", "TOC-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Michael Sipser: Introduction to the Theory of Computation", "url": "https://math.mit.edu/~sipser/book.html", "kind": "reference" },
+    { "title": "Wikipedia: Deterministic finite automaton", "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton", "kind": "reference" },
+    { "title": "Wikipedia: Myhill-Nerode theorem", "url": "https://en.wikipedia.org/wiki/Myhill%E2%80%93Nerode_theorem", "kind": "reference" }
+  ],
+  "related": ["TOC-02", "TOC-03", "STR-01", "MTH-02"]
+}

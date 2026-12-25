@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="Four-bit LFSR shift register with XOR feedback taps">
+<title>4-bit LFSR with XOR Feedback</title>
+<desc>Four-stage shift register s3, s2, s1, s0 shifting right each clock tick to output keystream bits. Taps from s0 and s1 feed an XOR gate that loops back into s3, corresponding to primitive polynomial x^4 + x + 1.</desc>
+<text x="360" y="32" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4-bit Linear Feedback Shift Register (LFSR)</text>
+<text x="360" y="52" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Primitive polynomial C(x) = 1 + x³ + x⁴ → maximal period 2⁴ − 1 = 15 bits</text>
+
+<line x1="120" y1="145" x2="158" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="150,139 158,145 150,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="160" y="118" width="76" height="54" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="198" y="142" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s₃</text>
+<text x="198" y="160" font-size="11" text-anchor="middle" fill="var(--dg-muted)">bit 3</text>
+
+<line x1="236" y1="145" x2="258" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="250,139 258,145 250,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="260" y="118" width="76" height="54" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="298" y="142" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s₂</text>
+<text x="298" y="160" font-size="11" text-anchor="middle" fill="var(--dg-muted)">bit 2</text>
+
+<line x1="336" y1="145" x2="358" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="350,139 358,145 350,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="360" y="118" width="76" height="54" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.7"/>
+<text x="398" y="142" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">s₁</text>
+<text x="398" y="160" font-size="11" text-anchor="middle" fill="var(--dg-muted)">tap</text>
+
+<line x1="436" y1="145" x2="458" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="450,139 458,145 450,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="460" y="118" width="76" height="54" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.7"/>
+<text x="498" y="142" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">s₀</text>
+<text x="498" y="160" font-size="11" text-anchor="middle" fill="var(--dg-muted)">tap + out</text>
+
+<line x1="536" y1="145" x2="574" y2="145" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="566,139 574,145 566,151" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="576" y="122" width="114" height="46" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="633" y="142" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Keystream z_t</text>
+<text x="633" y="158" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">10011010111…</text>
+
+<line x1="398" y1="118" x2="398" y2="86" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="498" y1="118" x2="498" y2="86" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="498" y1="86" x2="412" y2="86" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<circle cx="398" cy="86" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="398" y="91" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">⊕</text>
+<line x1="384" y1="86" x2="120" y2="86" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<line x1="120" y1="86" x2="120" y2="145" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="250" y="79" font-size="11" text-anchor="middle" fill="var(--dg-accent)">feedback bit = s₁ ⊕ s₀</text>
+
+<rect x="96" y="196" width="528" height="44" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="360" y="215" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Berlekamp–Massey break: just 2L consecutive bits recover all taps</text>
+<text x="360" y="231" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Never use a bare LFSR for secrecy — nonlinear combining is still vulnerable to correlation attacks</text>
+</svg>

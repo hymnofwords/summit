@@ -250,10 +250,10 @@ Several strings must share one automaton, to ask which of them contain a phrase.
 
 ### Variants and extensions
 
-- **Generalised suffix automaton** for many strings.
-- **Path counting** for the k-th smallest substring.
+- **Many strings.** Go back to the start state before each new string, and handle the case that the edge exists already.
+- **The `k`-th smallest substring.** Count paths from each state, then walk down and skip whole branches ([[STR-04.06]]).
 - **Segment tree merging on the link tree** for range occurrence queries.
-- **Map transitions** for large alphabets.
+- **Large alphabets.** Store the edges in a `map`. It costs a logarithm and saves much memory.
 
 ### What to practise next
 

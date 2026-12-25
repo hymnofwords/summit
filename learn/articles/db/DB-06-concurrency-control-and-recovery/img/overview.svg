@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 308" role="img" aria-label="Write-Ahead Log and ARIES three recovery phases">
+<title>WAL and ARIES Recovery</title>
+<desc>Dirty pages are logged sequentially to WAL before flushing to disk; after a crash, ARIES runs Analysis forward, Redo forward, and Undo backward.</desc>
+<text x="360" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Write-Ahead Logging (WAL) &amp; ARIES Recovery</text>
+<rect x="26" y="54" width="166" height="68" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="109" y="80" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Buffer Pool (RAM)</text>
+<text x="109" y="99" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Dirty pages in memory</text>
+<line x1="196" y1="88" x2="240" y2="88" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="234,84.1 240,88 234,91.9" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="75" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1. log first</text>
+<rect x="244" y="54" width="234" height="68" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="361" y="74" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">WAL Log (Sequential Disk)</text>
+<rect x="256" y="84" width="46" height="26" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="279" y="101" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">10:B</text>
+<rect x="308" y="84" width="46" height="26" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="331" y="101" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">11:W</text>
+<rect x="360" y="84" width="46" height="26" rx="4" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="383" y="101" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">12:C</text>
+<rect x="412" y="84" width="52" height="26" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="438" y="101" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">13:W*</text>
+<line x1="482" y1="88" x2="526" y2="88" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="520,84.1 526,88 520,91.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="504" y="75" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2. flush</text>
+<rect x="530" y="54" width="162" height="68" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="611" y="80" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Data Pages (Disk)</text>
+<text x="611" y="99" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Updated lazily later</text>
+<line x1="26" y1="148" x2="692" y2="148" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="360" y="166" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">On restart after crash — ARIES executes 3 recovery phases:</text>
+<rect x="26" y="180" width="198" height="92" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="27" y="181" width="196" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="125.0" y="197.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1. Analysis (→)</text>
+<text x="125.0" y="224.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Scan from last checkpoint</text>
+<text x="125.0" y="241.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Find dirty pages &amp; active</text>
+<text x="125.0" y="258.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">uncommitted transactions</text>
+<line x1="228" y1="226" x2="257" y2="226" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="251,222.1 257,226 251,229.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="261" y="180" width="198" height="92" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<rect x="262" y="181" width="196" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="360.0" y="197.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">2. Redo (→)</text>
+<text x="360.0" y="224.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Repeat history forward</text>
+<text x="360.0" y="241.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">from min recLSN to end</text>
+<text x="360.0" y="258.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Restore exact crash state</text>
+<line x1="463" y1="226" x2="492" y2="226" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="486,222.1 492,226 486,229.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="496" y="180" width="196" height="92" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="497" y="181" width="194" height="24" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="594.0" y="197.0" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">3. Undo (←)</text>
+<text x="594.0" y="224.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Scan backward for losers</text>
+<text x="594.0" y="241.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Reverse uncommitted ops</text>
+<text x="594.0" y="258.0" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Write CLR records</text>
+<text x="360" y="290" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">Rule: force WAL log record to disk BEFORE modifying its corresponding data page (LSN 13:W* is uncommitted).</text>
+</svg>

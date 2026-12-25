@@ -1,0 +1,63 @@
+{
+  "id": "SYM-07",
+  "title": "Breaking block ciphers",
+  "aliases": [
+    "differential cryptanalysis",
+    "linear cryptanalysis",
+    "Matsui",
+    "boomerang attack",
+    "impossible differential",
+    "integral cryptanalysis",
+    "square attack",
+    "biclique",
+    "slide attack",
+    "FEAL"
+  ],
+  "summaryLine": "How cryptanalysts break block ciphers using differential, linear, boomerang, impossible-differential, integral, biclique and side-channel attacks.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "SYM-06",
+    "PRB-01",
+    "CRY-03"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-07.01",
+    "SYM-07.02",
+    "SYM-07.03",
+    "SYM-07.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Biham & Shamir (1991) — Differential Cryptanalysis of DES-like Cryptosystems",
+      "url": "https://link.springer.com/article/10.1007/BF00630563",
+      "kind": "reference"
+    },
+    {
+      "title": "Matsui (1993) — Linear Cryptanalysis Method for DES Cipher",
+      "url": "https://link.springer.com/chapter/10.1007/3-540-48285-7_33",
+      "kind": "reference"
+    },
+    {
+      "title": "Heys — A Tutorial on Linear and Differential Cryptanalysis",
+      "url": "https://www.engr.mun.ca/~howard/PAPERS/ldc_tutorial.pdf",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "SYM-02",
+    "SYM-03",
+    "SYM-06",
+    "SYM-08",
+    "SYM-09",
+    "KEY-07"
+  ]
+}

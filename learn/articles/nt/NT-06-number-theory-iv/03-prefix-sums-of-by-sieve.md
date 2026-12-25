@@ -266,9 +266,9 @@ You need `phi` only for numbers in `[L, L + 10^5]` with `L` near `10^12`. Predic
 ### Variants and extensions
 
 - `mu` **and divisor functions** in the same loop.
-- **Segmented sieve** for a high window.
-- **Sublinear summation** by the recursion above.
-- **Prefix sums with blocks** in divisor sums.
+- **A window far up.** Start with `φ(n) = n` and apply the factor `1 − 1/p` for each prime up to `√R`, then for the prime that is left over.
+- **Without a full table.** The recursion above needs only about `N^(2/3)` steps ([[NT-07.05]]).
+- **Sums with `⌊N/d⌋`.** Equal values form blocks, and each block needs one difference of prefix sums ([[NT-04.07]]).
 
 ### What to practise next
 

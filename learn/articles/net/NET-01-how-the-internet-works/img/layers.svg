@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-label="Each layer wraps the data in its own header">
+<title>Each layer wraps the data in its own header</title>
+<desc>Application data gets a transport header, then an internet header, then a link header and trailer, like letters inside envelopes. The receiver removes them in reverse order.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">going down, each layer adds an envelope</text>
+<text x="16" y="76" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">Application</text>
+<text x="16" y="94" font-size="11.5" font-weight="600" text-anchor="start" fill="var(--dg-muted)">what to say</text>
+<rect x="376" y="52" width="247" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="376" y="52" width="247" height="46" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="499.5" y="79.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">HTTP request</text>
+<line x1="501" y1="102" x2="501" y2="124" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="496.8,117.2 501,124 505.2,117.2" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16" y="154" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">Transport (TCP)</text>
+<text x="16" y="172" font-size="11.5" font-weight="600" text-anchor="start" fill="var(--dg-muted)">which program</text>
+<rect x="276" y="130" width="97" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="276" y="130" width="97" height="46" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="324.5" y="157.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">ports, order</text>
+<rect x="376" y="130" width="247" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="376" y="130" width="247" height="46" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="499.5" y="157.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">HTTP request</text>
+<line x1="501" y1="180" x2="501" y2="202" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="496.8,195.2 501,202 505.2,195.2" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16" y="232" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">Internet (IP)</text>
+<text x="16" y="250" font-size="11.5" font-weight="600" text-anchor="start" fill="var(--dg-muted)">which machine</text>
+<rect x="186" y="208" width="87" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="186" y="208" width="87" height="46" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="229.5" y="235.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">addresses</text>
+<rect x="276" y="208" width="97" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="276" y="208" width="97" height="46" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="324.5" y="235.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">ports, order</text>
+<rect x="376" y="208" width="247" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="376" y="208" width="247" height="46" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="499.5" y="235.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">HTTP request</text>
+<line x1="501" y1="258" x2="501" y2="280" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="496.8,273.2 501,280 505.2,273.2" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16" y="310" font-size="12.5" font-weight="600" text-anchor="start" fill="var(--dg-text)">Link (Wi-Fi, cable)</text>
+<text x="16" y="328" font-size="11.5" font-weight="600" text-anchor="start" fill="var(--dg-muted)">the next hop</text>
+<rect x="126" y="286" width="57" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="126" y="286" width="57" height="46" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="154.5" y="313.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">frame</text>
+<rect x="186" y="286" width="87" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="186" y="286" width="87" height="46" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="229.5" y="313.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">addresses</text>
+<rect x="276" y="286" width="97" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="276" y="286" width="97" height="46" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="324.5" y="313.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">ports, order</text>
+<rect x="376" y="286" width="247" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="376" y="286" width="247" height="46" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="499.5" y="313.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">HTTP request</text>
+<rect x="626" y="286" width="47" height="46" rx="10" fill="var(--dg-node)"/>
+<rect x="626" y="286" width="47" height="46" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="649.5" y="313.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">check</text>
+<text x="696" y="200" font-size="12" font-weight="600" text-anchor="middle" fill="var(--champagne)">send</text>
+<line x1="696" y1="80" x2="696" y2="180" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="691.8,173.2 696,180 700.2,173.2" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="696" y1="340" x2="696" y2="220" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="700.2,226.8 696,220 691.8,226.8" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="376" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the receiver opens the envelopes in the reverse order</text>
+</svg>

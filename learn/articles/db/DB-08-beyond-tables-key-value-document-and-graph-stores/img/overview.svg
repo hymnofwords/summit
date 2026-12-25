@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Four NoSQL data models side by side">
+<title>NoSQL Data Models</title>
+<desc>Key-Value, Document, Wide-Column, and Graph data models compared by structure and primary workload.</desc>
+<text x="360" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Four NoSQL Data Models Side by Side</text>
+<rect x="24" y="52" width="158" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="25" y="53" width="156" height="26" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="103" y="70" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Key-Value</text>
+<rect x="36" y="94" width="54" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<text x="63" y="110" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">u:101</text>
+<line x1="92" y1="106" x2="110" y2="106" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="106,103.4 110,106 106,108.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="113" y="94" width="57" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="141.5" y="110" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">{bytes}</text>
+<rect x="36" y="130" width="54" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<text x="63" y="146" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">sess:9</text>
+<line x1="92" y1="142" x2="110" y2="142" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="106,139.4 110,142 106,144.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="113" y="130" width="57" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="141.5" y="146" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">tok..</text>
+<rect x="36" y="166" width="54" height="24" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<text x="63" y="182" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">cart:4</text>
+<line x1="92" y1="178" x2="110" y2="178" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round"/>
+<polyline points="106,175.4 110,178 106,180.6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="113" y="166" width="57" height="24" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="141.5" y="182" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">[list]</text>
+<text x="103" y="216" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">O(1) key lookups</text>
+<text x="103" y="231" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">Caches, sessions</text>
+<rect x="195" y="52" width="158" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="196" y="53" width="156" height="26" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="274" y="70" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Document</text>
+<rect x="209" y="94" width="130" height="98" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="219" y="112" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-text)">{</text>
+<text x="219" y="126" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-text)">  &quot;id&quot;: 42,</text>
+<text x="219" y="140" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-text)">  &quot;name&quot;: &quot;Ada&quot;,</text>
+<text x="219" y="154" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-text)">  &quot;tags&quot;: [&quot;db&quot;],</text>
+<text x="219" y="168" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-text)">  &quot;addr&quot;: {...}</text>
+<text x="219" y="182" font-family="JetBrains Mono, monospace" font-size="9.5" fill="var(--dg-text)">}</text>
+<text x="274" y="216" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Nested aggregates</text>
+<text x="274" y="231" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">Catalogs, CMS</text>
+<rect x="366" y="52" width="158" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="367" y="53" width="156" height="26" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="445" y="70" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Wide-Column</text>
+<rect x="378" y="96" width="28" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<text x="392" y="111" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">r1</text>
+<rect x="412" y="96" width="30" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="427" y="111" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle" fill="var(--dg-text)">c1</text>
+<rect x="446" y="96" width="30" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="461" y="111" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle" fill="var(--dg-text)">c2</text>
+<rect x="480" y="96" width="30" height="22" rx="3" fill="none" stroke="var(--dg-node-line)" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="378" y="128" width="28" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<text x="392" y="143" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">r2</text>
+<rect x="412" y="128" width="30" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="427" y="143" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle" fill="var(--dg-text)">c1</text>
+<rect x="446" y="128" width="30" height="22" rx="3" fill="none" stroke="var(--dg-node-line)" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="480" y="128" width="30" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="495" y="143" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle" fill="var(--dg-text)">c3</text>
+<rect x="378" y="160" width="28" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1"/>
+<text x="392" y="175" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle" fill="var(--dg-text)">r3</text>
+<rect x="412" y="160" width="30" height="22" rx="3" fill="none" stroke="var(--dg-node-line)" stroke-width="0.8" stroke-dasharray="2 2"/>
+<rect x="446" y="160" width="30" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="461" y="175" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle" fill="var(--dg-text)">c2</text>
+<rect x="480" y="160" width="30" height="22" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="495" y="175" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle" fill="var(--dg-text)">c3</text>
+<text x="445" y="216" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Sparse, write-heavy</text>
+<text x="445" y="231" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">Time-series, logs</text>
+<rect x="537" y="52" width="158" height="190" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<rect x="538" y="53" width="156" height="26" rx="7" fill="var(--dg-accent)" fill-opacity="0.16"/>
+<text x="616" y="70" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">Graph</text>
+<line x1="581" y1="112" x2="651" y2="112" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="581" y1="112" x2="616" y2="174" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<line x1="651" y1="112" x2="616" y2="174" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="651" y1="112" x2="669" y2="162" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<circle cx="581" cy="112" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="581" y="116" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">A</text>
+<circle cx="651" cy="112" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="651" y="116" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">B</text>
+<circle cx="616" cy="174" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="616" y="178" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">C</text>
+<circle cx="669" cy="162" r="14" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="669" y="166" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">D</text>
+<text x="616" y="104" font-family="system-ui, sans-serif" font-size="8.5" text-anchor="middle" fill="var(--dg-muted)">knows</text>
+<text x="616" y="216" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Multi-hop links</text>
+<text x="616" y="231" font-family="system-ui, sans-serif" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">Social, fraud</text>
+<text x="360" y="264" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Polyglot persistence: match the storage model to your dominant access pattern.</text>
+</svg>

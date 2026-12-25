@@ -273,10 +273,10 @@ Find the largest rotation instead. Predict. Reverse the letter order and apply t
 
 ### Variants and extensions
 
-- **Minimum suffix.**
-- **Euler circuit construction.**
-- **Necklace counting.**
-- **Thue–Morse and Fibonacci words.**
+- **Smallest suffix.** It is the last factor of the Lyndon factorisation ([[STR-05.03]]).
+- **All words of length `n` in one string.** Walk an Euler circuit in the graph of words of length `n − 1` ([[GR-09.03]]).
+- **How many necklaces?** Burnside's lemma counts them ([[CMB-04.04]]).
+- **Strings with special habits.** Thue–Morse (0110 1001 …) never contains the same block three times in a row. Fibonacci words (01001010…) have many repetitions. Both are good test inputs.
 
 ### What to practise next
 

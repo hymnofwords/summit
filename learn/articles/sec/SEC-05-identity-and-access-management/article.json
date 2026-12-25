@@ -1,0 +1,38 @@
+{
+  "id": "SEC-05",
+  "title": "Identity and access management",
+  "aliases": [
+    "IAM",
+    "authentication",
+    "authorisation",
+    "RBAC",
+    "ABAC",
+    "SSO",
+    "federation",
+    "PAM",
+    "least privilege"
+  ],
+  "summaryLine": "Make sure the right people, and only they, can do the right things for as long as they need.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SEC-01 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SEC-05.01",
+    "SEC-05.02",
+    "SEC-05.03",
+    "SEC-05.04",
+    "SEC-05.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

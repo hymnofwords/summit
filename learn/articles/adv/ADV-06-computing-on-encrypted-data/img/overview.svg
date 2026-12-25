@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="FHE ciphertext noise growth and bootstrapping reset bar chart">
+<title>FHE Noise Growth and Bootstrapping</title>
+<desc>Bar chart showing ciphertext noise starting small in a fresh encryption, growing slightly on additions, doubling or squaring on multiplications toward the decryption failure ceiling, then dropping back down after Gentry bootstrapping.</desc>
+<text x="360" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">FHE Noise Budget &amp; Bootstrapping Refresh</text>
+<text x="360" y="49" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">Evaluating Dec(Enc(sk), Enc(c)) homomorphically resets noise without decrypting</text>
+
+<line x1="68" y1="204" x2="672" y2="204" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="68" y1="76" x2="672" y2="76" stroke="var(--dg-accent)" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="668" y="69" font-size="10.5" font-weight="600" text-anchor="end" fill="var(--dg-accent)">Noise ceiling (decryption fails above line!)</text>
+
+<rect x="86" y="182" width="60" height="22" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="116" y="220" font-size="10.5" text-anchor="middle" fill="var(--dg-text)">Fresh c</text>
+
+<rect x="170" y="168" width="60" height="36" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="200" y="220" font-size="10.5" text-anchor="middle" fill="var(--dg-text)">Add (+)</text>
+
+<rect x="254" y="138" width="60" height="66" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="284" y="220" font-size="10.5" text-anchor="middle" fill="var(--dg-text)">Mult (×)</text>
+
+<rect x="338" y="88" width="60" height="116" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="368" y="220" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Mult (×)</text>
+
+<line x1="406" y1="126" x2="452" y2="126" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="445,121 452,126 445,131" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<rect x="410" y="96" width="84" height="24" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="452" y="112" font-size="10" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Bootstrap!</text>
+
+<rect x="454" y="170" width="60" height="34" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="484" y="220" font-size="10.5" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">Refreshed</text>
+
+<rect x="538" y="144" width="60" height="60" rx="4" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="568" y="220" font-size="10.5" text-anchor="middle" fill="var(--dg-text)">Next (×)</text>
+
+<rect x="614" y="114" width="44" height="90" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="636" y="220" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">…</text>
+
+<text x="360" y="244" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">TFHE Programmable Bootstrapping refreshes noise AND evaluates a lookup table in ~1–10 ms</text>
+</svg>

@@ -167,7 +167,7 @@ In step 1 a child's own `tin` may be looked at too. It does no harm, since it is
 > Two parallel cables join 1 and 2. If the walk ignores every edge to the parent vertex, `low[2]` stays 2 and the cable is called a bridge. The second cable is a way back. Skip only the edge **id** by which you came.
 
 > [!watch] Resetting the timer per component
-> Harmless for the tests in this topic, but it breaks code that treats `tin` as a unique id.
+> The graph has the parts {1, 2} and {3, 4}. If the timer starts again at 1, the vertices 1 and 3 both have the entry number 1. The bridge test never compares them and stays right. But code that uses `tin` as an index overwrites one with the other. Start the timer once, before the loop over all vertices.
 
 > [!watch] Comparing `low` with `low`
 > Two triangles share vertex 3. Here `low[3] = 1` and `low[4] = 3`, so the test `low[4] > low[3]` calls `3-4` a bridge, although it lies on a triangle. The question is whether the child can reach `v` itself or higher. Compare with `tin[v]`.
@@ -254,10 +254,10 @@ Ask for the second-highest rung too. Predict the storage. Keep the two smallest 
 
 ### Variants and extensions
 
-- **Coverage counts** with plus and minus marks.
+- **Counting back edges over an edge.** Add 1 at the lower end and −1 at the upper end of each back edge. The sum in a subtree tells how many pass over its parent edge.
 - **Strongly connected components** use a similar value with a stack.
-- **Iterative form** for large inputs.
-- **Dynamic graphs** need much heavier tools.
+- **Large inputs.** Write the walk with an own stack ([[TR-02.05]]).
+- **Graphs that change.** If edges come and go, use offline methods ([[DS-14.03]]). The low values themselves cannot be repaired cheaply.
 
 ### What to practise next
 

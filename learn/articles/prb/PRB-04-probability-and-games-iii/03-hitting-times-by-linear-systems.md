@@ -271,10 +271,10 @@ Probability of reaching the hotel before the police station. Predict. Set the tw
 
 ### Variants and extensions
 
-- **Absorption chances.**
-- **Edge costs.**
-- **Tree hitting times.**
-- **Banded elimination.**
+- **Where does it end?** Set the wanted end to 1 and the others to 0. The equations have the same form, without the "+1".
+- **Costs on edges.** Replace the "+1" by the average cost of the next step.
+- **Trees.** Write each vertex as `a·(parent) + b` and go from the leaves to the root. That takes linear time.
+- **Walks along a line.** Each row has only few numbers next to the diagonal. Elimination then costs `n·w²` for width `w` ([[ALG-06.07]]).
 
 ### What to practise next
 

@@ -248,10 +248,10 @@ Ask for the smallest area enclosing rectangle. Predict the extra work: two more 
 
 ### Variants and extensions
 
-- **Minimum area rectangle.**
-- **Distance between convex polygons.**
-- **Largest inscribed triangle.**
-- **Minkowski difference** as an alternative view.
+- **Smallest rectangle around the points.** One side lies on a hull edge. Three pointers follow the other sides ([[GEO-04.01]]).
+- **Distance between two polygons.** Put one jaw on each polygon and turn both, or use the Minkowski difference ([[GEO-04.04]]).
+- **Largest triangle inside.** For a fixed corner, move the second and let the third follow. That takes `n²`.
+- **Another view.** The extent of `P` in a direction is how far `P − P` reaches from 0 in that direction. So the diameter is the distance from 0 to the furthest corner of `P − P` ([[GEO-03.03]]).
 
 ### What to practise next
 

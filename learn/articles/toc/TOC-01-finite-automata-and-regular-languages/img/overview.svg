@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Three-state DFA accepting binary strings ending in 01">
+<title>DFA accepting strings ending in 01</title>
+<desc>State diagram with states q0, q1, and accepting state q2 (double circle). Start arrow enters q0. Transition 0 goes from q0 to q1 and from q2 to q1; transition 1 goes from q1 to q2 and from q2 back to q0; self-loops are 1 on q0 and 0 on q1.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3-State DFA accepting strings over {0, 1} ending in 01</text>
+<!-- start arrow -->
+<line x1="60" y1="142" x2="108" y2="142" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="101,136 108,142 101,148" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="131" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+<!-- self-loop q0 (1) -->
+<path d="M 129 114 C 110 62, 180 62, 161 114" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<polyline points="157,106 161,114 168,108" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="64" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<!-- self-loop q1 (0) -->
+<path d="M 344 114 C 325 62, 395 62, 376 114" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<polyline points="372,106 376,114 383,108" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="64" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<!-- q0 -> q1 (0) -->
+<line x1="177" y1="142" x2="324" y2="142" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="317,136 324,142 317,148" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="251" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0</text>
+<!-- q1 -> q2 (1) -->
+<line x1="392" y1="142" x2="539" y2="142" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="532,136 539,142 532,148" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="466" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<!-- q2 -> q1 (0) -->
+<path d="M 552 165 Q 466 208 380 165" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<polyline points="388,162 380,165 384,173" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="466" y="200" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<!-- q2 -> q0 (1) -->
+<path d="M 575 174 Q 360 250 145 174" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<polyline points="153,171 145,174 150,182" fill="none" stroke="var(--dg-node-line)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="226" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<!-- states -->
+<circle cx="145" cy="142" r="32" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<text x="145" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q0</text>
+<circle cx="360" cy="142" r="32" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<text x="360" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q1</text>
+<circle cx="575" cy="142" r="32" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<circle cx="575" cy="142" r="25" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="575" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">q2</text>
+<!-- caption -->
+<text x="360" y="252" font-size="12" text-anchor="middle" fill="var(--dg-muted)">q0: empty or last != 0  |  q1: last symbol = 0  |  q2 (accept): ends in 01</text>
+</svg>

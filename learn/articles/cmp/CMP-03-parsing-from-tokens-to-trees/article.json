@@ -1,0 +1,25 @@
+{
+  "id": "CMP-03",
+  "title": "Parsing: from tokens to trees",
+  "aliases": ["parsing", "context-free grammar", "CFG", "BNF", "EBNF", "AST", "parse tree", "ambiguity", "dangling else", "LL(1)", "FIRST and FOLLOW", "recursive descent", "left recursion", "LR(1)", "LALR(1)", "SLR", "shift-reduce conflict", "Pratt parser", "precedence climbing", "PEG", "packrat", "GLR", "Earley parser"],
+  "summaryLine": "CFGs and ambiguity, LL(1) and recursive descent, LR shift-reduce parsing (SLR/LALR/LR(1)), Pratt operator-precedence parsing, and PEG, GLR and Earley parsers.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["CMP-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["CMP-03.01", "CMP-03.02", "CMP-03.03", "CMP-03.04", "CMP-03.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Context-free grammar", "url": "https://en.wikipedia.org/wiki/Context-free_grammar", "kind": "reference" },
+    { "title": "Wikipedia: LR parser", "url": "https://en.wikipedia.org/wiki/LR_parser", "kind": "reference" },
+    { "title": "Simple but Powerful Pratt Parsing (matklad)", "url": "https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html", "kind": "reference" },
+    { "title": "Wikipedia: Earley parser", "url": "https://en.wikipedia.org/wiki/Earley_parser", "kind": "reference" }
+  ],
+  "related": ["CMP-02", "CMP-04"]
+}

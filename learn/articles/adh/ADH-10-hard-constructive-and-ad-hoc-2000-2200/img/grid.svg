@@ -1,22 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="One colour, then the other">
-<title>One colour, then the other</title>
-<desc>Consecutive numbers sit on the same colour and never touch.</desc>
-<rect x="254" y="40" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="274" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="298" y="40" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="318" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
-<rect x="342" y="40" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="362" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="254" y="84" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="274" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
-<rect x="298" y="84" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="318" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="342" y="84" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="362" y="109.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
-<rect x="254" y="128" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="274" y="153.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<rect x="298" y="128" width="40" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="318" y="153.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
-<rect x="342" y="128" width="40" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="362" y="153.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Black cells first, then white cells">
+<title>Black cells first, then white cells</title>
+<desc>A 3 by 3 board. The black cells hold 1 to 5, the white cells 6 to 9. The only step between the colours is from 5 in the last corner to 6 in the first row.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Black cells first, then white cells</text>
+<rect x="100" y="62" width="56" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="128" y="96.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="162" y="62" width="56" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="96.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="224" y="62" width="56" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="252" y="96.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="100" y="124" width="56" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="128" y="158.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="162" y="124" width="56" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="190" y="158.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="224" y="124" width="56" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="252" y="158.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<rect x="100" y="186" width="56" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="128" y="220.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="162" y="186" width="56" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="190" y="220.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<rect x="224" y="186" width="56" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="252" y="220.48" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<line x1="232" y1="192" x2="200" y2="106" stroke="var(--dg-bad)" stroke-width="2.2" stroke-dasharray="5 4"/>
+<polyline points="206.8,111.9 200.0,106.0 198.7,114.9" fill="none" stroke="var(--dg-bad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="350" y="92" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">orange: 1 to 5</text>
+<text x="350" y="122" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">blue: 6 to 9</text>
+<text x="350" y="152" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">neighbours have different colours,</text>
+<text x="350" y="182" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">numbers in a row the same colour</text>
+<text x="350" y="212" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">seam: 5 and 6 are far apart</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">for size 2 the seam 2, 3 lies side by side: there is no solution</text>
 </svg>

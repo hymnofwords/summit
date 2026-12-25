@@ -25,7 +25,7 @@ cues: ["2-SAT", "implication graph", "either or constraints", "Boolean satisfiab
 > | "if not a, then b" | an edge `a^1 → b` |
 > | passed forces rejected **and** the other way round | both literals in one component: no solution |
 
-![Literals 2x and 2x+1 differ in the last bit](img/twosat.svg)
+![One clause with two literals gives two arrows, one for each literal that is false](img/twosat.svg)
 
 ### The idea in plain words
 

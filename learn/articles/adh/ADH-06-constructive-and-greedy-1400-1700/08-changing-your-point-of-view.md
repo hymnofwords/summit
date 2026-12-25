@@ -29,7 +29,7 @@ The trouble is that we follow beads by name. Change the thing you follow and the
 >
 > **Where the picture breaks:** the walkers need a moment to hand over. The beads bounce instantly. A delay or a change of speed at each meeting would ruin the trick.
 
-![Two ghost paths cross in a distance and time drawing while the beads turn round at the meeting.](img/08.svg)
+![Three beads on a wire, position across and time upwards: the beads turn at two meetings while the ghost of bead 1 walks straight on.](img/08.svg)
 
 ### The idea in plain words
 

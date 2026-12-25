@@ -175,7 +175,7 @@ This is the lesson of the second problem. Pruning makes a search faster, but whe
 > For a minimisation, `cost + bound > best` keeps branches that can only tie. The program is correct but slow. And `>=` is wrong when you must report how many optimal solutions exist: ties must be kept then.
 
 > [!watch] Bounding a counting problem
-> If the task is "count all solutions", there is no `best`, and a cut against it removes solutions. Only feasibility and symmetry cuts are allowed.
+> The task is "how many plans cost at most 10?". You copy the search for the cheapest plan, with its cut "stop if the cost reaches `best`". After the first plan of cost 5, all plans of cost 6 to 10 are cut off, and the count is far too small. For counting, cut only branches that contain **no** valid plan.
 
 > [!watch] A `best` that survives between test cases
 > Global variables keep their values. A second test case starts with the first case's answer as the bound, and its true optimum is cut. Reset `best` at the start of each case.

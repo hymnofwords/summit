@@ -22,7 +22,7 @@ cues: ["ternary search on integers and reals"]
 > | reported heights | f(m1) and f(m2) |
 > | discarded trail | region containing no needed minimiser |
 
-![Two interior probes split a valley interval into three parts; comparing the probe heights allows one outer part to be removed.](img/02.svg)
+![Two interior probes split a valley interval into three parts; comparing the probe heights allows an outer part to be removed, and both parts when the heights are equal.](img/02.svg)
 
 ### The idea in plain words
 

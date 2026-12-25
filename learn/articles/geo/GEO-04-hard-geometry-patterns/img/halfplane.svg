@@ -1,14 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="What every line allows">
-<title>What every line allows</title>
-<desc>Sorted by angle, a new line can only cut from the two ends.</desc>
-<line x1="240" y1="200" x2="430" y2="200" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="430" y1="200" x2="450" y2="130" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="450" y1="130" x2="350" y2="60" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="350" y1="60" x2="220" y2="110" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="220" y1="110" x2="240" y2="200" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<line x1="150" y1="200" x2="520" y2="200" stroke="var(--dg-muted)" stroke-width="1"/>
-<line x1="418" y1="240" x2="460" y2="95" stroke="var(--dg-muted)" stroke-width="1"/>
-<line x1="500" y1="165" x2="300" y2="25" stroke="var(--dg-muted)" stroke-width="1"/>
-<line x1="395" y1="33" x2="165" y2="133" stroke="var(--dg-muted)" stroke-width="1"/>
-<line x1="250" y1="250" x2="205" y2="45" stroke="var(--dg-muted)" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="Sort the lines by angle, throw out the useless one">
+<title>Sort the lines by angle, throw out the useless one</title>
+<desc>The lines y equal to 0, x plus y equal to 4 and x equal to 0 bound a triangle with area 8. The dashed line x plus y equal to 6 does not touch it.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Sort the lines by angle, throw out the useless one</text>
+<polygon points="90.0,262.0 234.0,262.0 90.0,118.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="54" y1="262" x2="342" y2="262" stroke="var(--dg-edge)" stroke-width="1.3"/>
+<line x1="90" y1="283.6" x2="90" y2="38.8" stroke="var(--dg-edge)" stroke-width="1.3"/>
+<line x1="61.2" y1="89.2" x2="255.6" y2="283.6" stroke="var(--dg-edge)" stroke-width="1.3"/>
+<line x1="90" y1="46" x2="306" y2="262" stroke="var(--dg-bad)" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="162" y1="262" x2="162" y2="233.2" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<polyline points="166.3,241.1 162.0,233.2 157.7,241.1" fill="none" stroke="var(--dg-ok)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="90" y1="190" x2="118.8" y2="190" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<polyline points="110.9,194.3 118.8,190.0 110.9,185.7" fill="none" stroke="var(--dg-ok)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="162" y1="190" x2="142.2" y2="209.8" stroke="var(--dg-ok)" stroke-width="2.4"/>
+<polyline points="144.7,201.2 142.2,209.8 150.8,207.3" fill="none" stroke="var(--dg-ok)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126" y="226" font-size="18" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
+<text x="255.6" y="182.8" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">x + y at most 6</text>
+<text x="382" y="92" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">1. y at least 0</text>
+<text x="382" y="120" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">2. x + y at most 4</text>
+<text x="382" y="148" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">    and the looser 6: same angle, out</text>
+<text x="382" y="176" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">3. x at least 0</text>
+<text x="382" y="204" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">corners (0, 0), (4, 0), (0, 4)</text>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">green: the allowed side. The kept lines wait in a queue open at both ends</text>
 </svg>

@@ -260,8 +260,8 @@ The queries become "the k-th ancestor that is coloured red". Predict a solution.
 ### Variants and extensions
 
 - **k-th node on a path** via the LCA.
-- **Highest ancestor satisfying a monotone property.**
-- **Ladder decomposition** for constant-time queries.
+- **The highest ancestor with a property.** If the property holds up to some height and then never again, try the jumps from large to small.
+- **Constant time.** Cut the tree into long paths and store for each path as many vertices above it as it is long. One jump and one look-up are enough ([[TR-06.06]]).
 - **Persistent stacks** give the same answers while the tree grows.
 
 ### What to practise next

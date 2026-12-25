@@ -1,0 +1,57 @@
+{
+  "id": "ADV-01",
+  "title": "Commitments, coins and cards",
+  "aliases": [
+    "commitment scheme",
+    "Pedersen commitment",
+    "hiding",
+    "binding",
+    "Blum coin flip",
+    "mental poker",
+    "SRA",
+    "oblivious transfer",
+    "linked timestamping"
+  ],
+  "summaryLine": "Play fair games without trusting anyone: hash and Pedersen commitments, Blum coin flips, SRA mental poker, oblivious transfer and linked timestamps.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [
+    "CRY-05",
+    "HSH-01",
+    "CRY-07"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "ADV-01.01",
+    "ADV-01.02",
+    "ADV-01.03",
+    "ADV-01.04",
+    "ADV-01.05"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "Blum (1983) — Coin Flipping by Telephone",
+      "url": "https://dl.acm.org/doi/10.1145/1008908.1008911",
+      "kind": "reference"
+    },
+    {
+      "title": "Haber & Stornetta (1991) — How to Time-Stamp a Digital Document",
+      "url": "https://link.springer.com/article/10.1007/BF00196791",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "ADV-02",
+    "ADV-03",
+    "ADV-05",
+    "ADV-08",
+    "HSH-01"
+  ]
+}

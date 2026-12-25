@@ -338,7 +338,7 @@ Ask for the **largest** total instead. Predict first. Negate all costs, or take 
 
 ### Variants and extensions
 
-- **Maximum branching** with a zero-cost super root.
+- **Not everyone needs a parent.** You want the largest total weight and may leave vertices without a parent. Add a root with edges of weight 0 to all vertices. The heaviest directed tree then contains the best forest.
 - **Counting** arborescences of a directed graph: a determinant of the Laplacian with the root row and column removed.
 - **Lexicographically smallest tree** among optimal ones: scale costs and add edge indices where limits allow.
 - **Packing** several edge-disjoint arborescences: possible for k trees exactly when every vertex set avoiding the root has at least k entering edges.

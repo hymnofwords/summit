@@ -310,8 +310,8 @@ Suppose instead the crews must overlap in exactly one worker. Loop over that wor
 
 - **AND convolution:** the same three steps with sums over supersets.
 - **XOR convolution:** the Walsh-Hadamard transform; no layers, but it needs division by `2^n`.
-- **Set power series exponential, logarithm and inverse.**
-- **Min-sum with small weights** through polynomial coefficients.
+- **Exp and log for set functions.** The exponential of a set function counts all ways to divide a set into parts. It costs `n²·2ⁿ` too.
+- **Smallest sum with small weights.** Write value `w` as `xʷ`. The lowest power in the product is the minimum. The cost grows with the largest weight.
 - **Characteristic-two tricks** used in exact algorithms for finding long paths.
 
 ### What to practise next

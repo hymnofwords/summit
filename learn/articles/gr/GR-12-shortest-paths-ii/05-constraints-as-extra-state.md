@@ -226,10 +226,10 @@ Now each colour change costs a fee, and riding the same colour is allowed for fr
 
 ### Variants and extensions
 
-- Alternating two colours.
-- Change fees between lines.
-- Forbidden turns with edge states.
-- Best two arrivals for many colours.
+- **Two colours in turn.** The state is (vertex, colour of the last edge). It doubles the graph.
+- **A fee for changing trains.** Give each station one vertex per line plus one neutral vertex. Getting in costs the fee, getting out is free.
+- **Forbidden turns.** Make the edges the states. A turn is then a step from edge to edge.
+- **Many colours.** Keep for each vertex the best arrival and the best one with a different last colour. Two are enough.
 
 ### What to practise next
 

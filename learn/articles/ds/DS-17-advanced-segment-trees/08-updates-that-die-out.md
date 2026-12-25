@@ -176,7 +176,7 @@ Segment tree beats ([[DS-17.01]]) also stop early and go deeper when they have t
 > `+1` on everything, then a square root, and so on: with a maximum as the sign, each round can touch all leaves. Use the spread.
 
 > [!watch] Testing only random data
-> Random data die out after a few operations. Test also with many "set" operations to large values.
+> You forgot to renew the maximum after a "set". In a random test, all values are 0 or 1 after a few operations, and nobody notices. Now set one value to 100 and take roots of the whole range: the old maximum 1 says "nothing to do", and 100 stays. Test with many large "set" operations.
 
 ### Check yourself
 

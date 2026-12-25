@@ -167,7 +167,7 @@ For four conditions, you can nest CDQ in CDQ, or use bitsets: for each dimension
 > Suppose (1, 3, 1) stands before (1, 1, 1). Then (1, 3, 1) must count the other point. But that one is in the right half, and the right half never acts on the left one. The program gives 0 in place of 1. Sort by all three coordinates.
 
 > [!watch] Using `<` in the merge
-> Points with an equal second coordinate must be inserted **before** the question. With `<`, they are lost.
+> The point (1, 2) lies in the left half and the question (2, 2) in the right one. Both have the second coordinate 2, so the point counts. With `<`, the loop stops before inserting it, and the answer is 0 instead of 1. "At most" includes equality: insert while `left.y <= right.y`.
 
 > [!watch] Sorting the right half before it has been solved, in the DP version
 > After sorting by the second coordinate, the first order is destroyed, and the later halving has no meaning. Restore the order.

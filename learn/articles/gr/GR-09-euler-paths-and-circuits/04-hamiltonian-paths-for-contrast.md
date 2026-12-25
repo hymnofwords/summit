@@ -184,7 +184,7 @@ What is the time bound?
 <details class="answer">
 <summary>Count masks, endpoints and neighbours.</summary>
 
-`O(2^n · n²)`. With a bit mask of neighbours one factor `n` disappears.
+`O(2^n · n²)`, because each of the `2^n · n` states tries `n` next vertices. With a bit mask of neighbours, one factor `n` disappears.
 
 </details>
 

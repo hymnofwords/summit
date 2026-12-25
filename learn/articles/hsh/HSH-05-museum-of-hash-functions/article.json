@@ -1,0 +1,68 @@
+{
+  "id": "HSH-05",
+  "title": "Museum of hash functions",
+  "aliases": [
+    "MD2",
+    "MD4",
+    "MD5",
+    "SHA-0",
+    "SHA-1",
+    "SHAttered",
+    "RIPEMD-160",
+    "Whirlpool",
+    "Tiger",
+    "Snefru",
+    "BLAKE",
+    "BLAKE2",
+    "BLAKE3",
+    "SHA-3",
+    "Keccak",
+    "sponge construction",
+    "Davies-Meyer"
+  ],
+  "summaryLine": "From broken MD2/MD4/MD5/SHA-0/SHA-1 to RIPEMD-160, Whirlpool, Tiger, BLAKE2/BLAKE3, SHA-3/Keccak sponges and block-cipher hashes.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [
+    "HSH-02",
+    "SYM-03"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "HSH-05.01",
+    "HSH-05.02",
+    "HSH-05.03",
+    "HSH-05.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "SHAttered — First Practical SHA-1 Collision (2017)",
+      "url": "https://shattered.io/",
+      "kind": "reference"
+    },
+    {
+      "title": "NIST FIPS 202 — SHA-3 Standard (Keccak)",
+      "url": "https://csrc.nist.gov/pubs/fips/202/final",
+      "kind": "reference"
+    },
+    {
+      "title": "BLAKE3 Cryptographic Hash Specification",
+      "url": "https://github.com/BLAKE3-team/BLAKE3-specs/blob/master/blake3.pdf",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "HSH-01",
+    "HSH-02",
+    "HSH-03",
+    "SYM-03",
+    "SYM-06"
+  ]
+}

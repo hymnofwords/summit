@@ -1,0 +1,25 @@
+{
+  "id": "NET-08",
+  "title": "The web: HTTP",
+  "aliases": ["HTTP", "HTTPS", "HTTP/1.1", "HTTP/2", "HTTP/3", "TLS 1.3", "CORS", "cookies", "Cache-Control", "ETag", "WebSockets", "SSE", "HPACK", "REST", "idempotent"],
+  "summaryLine": "HTTP/1.1 messages, methods and status codes, headers/cookies/CORS, caching and ETags, HTTP/2 and HTTP/3 multiplexing, TLS 1.3, and real-time WebSockets/SSE.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["NET-01", "NET-05", "NET-07"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-08.01", "NET-08.02", "NET-08.03", "NET-08.04", "NET-08.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "RFC 9110: HTTP Semantics", "url": "https://www.rfc-editor.org/rfc/rfc9110", "kind": "reference" },
+    { "title": "RFC 9113: HTTP/2", "url": "https://www.rfc-editor.org/rfc/rfc9113", "kind": "reference" },
+    { "title": "RFC 9114: HTTP/3", "url": "https://www.rfc-editor.org/rfc/rfc9114", "kind": "reference" },
+    { "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3", "url": "https://www.rfc-editor.org/rfc/rfc8446", "kind": "reference" }
+  ],
+  "related": ["NET-01", "NET-05", "NET-07", "NET-09", "SEC-01"]
+}

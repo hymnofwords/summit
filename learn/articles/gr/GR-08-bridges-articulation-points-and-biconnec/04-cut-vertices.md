@@ -173,7 +173,7 @@ The pattern is common: **first find a bound that shows how small the answer must
 > With two triangles sharing vertex 3, `low[3]` is 1. If 5 takes `low[3]` over the back edge `5-3`, it seems to get above 3, and 3 is not reported. The way from 5 to 1 runs **through** 3, the very vertex you remove. Use `tin[3]`.
 
 > [!watch] Confusing cut vertex with bridge end
-> A leaf is the end of a bridge and is not a cut vertex.
+> In the sample graph, 6–7 is a bridge, and you mark both ends. But 7 is a leaf. If it is removed, all others stay connected, so it is not a cut vertex. Only 6 is one. The end of a bridge is a cut vertex only if it has another neighbour. Use the vertex test, not the bridge test.
 
 > [!watch] Expecting exactly two pieces
 > Removing the centre of a star with five leaves gives five pieces. The number for a vertex that is not the root is one (the part above) plus the number of children with `low[to] >= tin[v]`. For the root it is the number of children. Count them instead of assuming two.
@@ -212,7 +212,7 @@ The root always passes this test, even when it has one child. It needs its own r
 <details class="answer">
 <summary>Same answer</summary>
 
-4 is now judged by the root rule, and the set is still 3, 4, 6.
+4 is now judged by the root rule. It has two tree children, one on each side, so the set is still 3, 4, 6.
 
 </details>
 
@@ -259,9 +259,9 @@ Ask which vertices separate vertex `a` from vertex `b`. Predict the method. They
 ### Variants and extensions
 
 - **Component counts after removal** for every vertex at once.
-- **Block-cut tree** for queries.
-- **Two failures** by brute force over one.
-- **Directed graphs** use dominator trees.
+- **Many questions of the type "does `c` separate `a` and `b`?".** Build the block-cut tree and look at the path ([[GR-08.09]]).
+- **Two failures.** Remove one vertex and look for cut vertices in the rest. That costs `n·(n + m)`.
+- **Directed graphs.** "Which vertices must every route from `s` pass?" is answered by the dominator tree ([[RARE-02.01]]).
 
 ### What to practise next
 

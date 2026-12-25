@@ -1,30 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Carry the identity along">
-<title>Carry the identity along</title>
-<desc>The operations that reduce A build the inverse.</desc>
-<rect x="130" y="60" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="157" y="84.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<rect x="190" y="60" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="217" y="84.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="130" y="104" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="157" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="190" y="104" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="217" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="260" y="60" width="54" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="287" y="84.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="320" y="60" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="347" y="84.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="260" y="104" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="287" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="320" y="104" width="54" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="347" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<line x1="385" y1="100" x2="425" y2="100" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="419,94 425,100 419,106" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="440" y="60" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="467" y="84.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="500" y="60" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="527" y="84.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<rect x="440" y="104" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="467" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<rect x="500" y="104" width="54" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="527" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Do the same to the identity">
+<title>Do the same to the identity</title>
+<desc>Left block 2 1 and 1 1, right block the identity, modulo 5. At the end the left block is the identity and the right block is 1 4 and 4 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Do the same to the identity</text>
+<rect x="30" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="47" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="68" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="116" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="133" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="154" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="171" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="30" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="47" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="68" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="85" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="116" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="133" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="154" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="171" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<line x1="109" y1="84" x2="109" y2="156" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="109" y="178" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">A and I</text>
+<line x1="196" y1="119" x2="232" y2="119" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="224.1,123.3 232.0,119.0 224.1,114.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="240" y="84" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="257" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="278" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="295" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="326" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="343" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="364" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="381" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="240" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="257" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="278" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="295" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="326" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="343" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="364" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="381" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<line x1="319" y1="84" x2="319" y2="156" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="319" y="178" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">swap, row 2 - 2 * row 1</text>
+<line x1="406" y1="119" x2="442" y2="119" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="434.1,123.3 442.0,119.0 434.1,114.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="467" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="488" y="84" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="505" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="536" y="84" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="553" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="574" y="84" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="591" y="106.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="450" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="467" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="488" y="122" width="34" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="505" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="536" y="122" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="553" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="574" y="122" width="34" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="591" y="144.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<line x1="529" y1="84" x2="529" y2="156" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="529" y="178" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">I and the inverse</text>
+<text x="320" y="216" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">then row 2 * 4, because 4 * 4 = 16 = 1, and row 1 - row 2</text>
+<text x="320" y="242" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">test: (2, 1) with column (1, 4) is 2 + 4 = 6 = 1</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">all numbers modulo 5</text>
 </svg>

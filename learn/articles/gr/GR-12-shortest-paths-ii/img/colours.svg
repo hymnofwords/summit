@@ -1,26 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="A state remembers the last colour">
-<title>A state remembers the last colour</title>
-<desc>The same town split by the colour of the road used to reach it</desc>
-<line x1="107.185" y1="117.313" x2="202.815" y2="72.6866" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="196.815,66.6866 202.815,72.6866 196.815,78.6866" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="165" y="89" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">red</text>
-<line x1="260" y1="60" x2="350" y2="60" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="344,54 350,60 344,66" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="315" y="54" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">blue</text>
-<line x1="380" y1="90" x2="380" y2="160" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="374,154 380,160 386,154" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="390" y="119" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">green</text>
-<line x1="410" y1="190" x2="520" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
-<polyline points="514,184 520,190 514,196" fill="none" stroke="var(--dg-edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="475" y="184" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">red</text>
-<rect x="56" y="112" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="80" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">S none</text>
-<rect x="206" y="42" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="230" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A red</text>
-<rect x="356" y="42" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="380" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B blue</text>
-<rect x="356" y="172" width="48" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="380" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A green</text>
-<rect x="526" y="172" width="48" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="550" y="195.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">T red</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Town A is visited through two doors">
+<title>Town A is visited through two doors</title>
+<desc>The state names the town and the colour of the last road. S none, A red, B blue, A green, T red with costs 0 to 4. The direct step from A red to T red is forbidden.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Town A is visited through two doors</text>
+<line x1="80" y1="90" x2="127" y2="90" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="119.1,94.3 127.0,90.0 119.1,85.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="103.5" y="83.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">red</text>
+<line x1="242" y1="90" x2="307" y2="90" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="299.1,94.3 307.0,90.0 299.1,85.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="274.5" y="83.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">blue</text>
+<line x1="366" y1="115" x2="366" y2="178" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="361.7,170.1 366.0,178.0 370.3,170.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="425.28" y="151.1" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">green</text>
+<line x1="422" y1="206" x2="481" y2="206" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="473.1,210.3 481.0,206.0 473.1,201.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="451.5" y="199.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">red</text>
+<line x1="186" y1="116" x2="186" y2="200" stroke="var(--dg-bad)" stroke-width="2.4" stroke-dasharray="5 4"/>
+<polyline points="181.7,192.1 186.0,200.0 190.3,192.1" fill="none" stroke="var(--dg-bad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="222" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">red again: forbidden</text>
+<text x="520" y="100" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4 roads, cost 4</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the way passes town A twice, but never the same state twice</text>
+<rect x="20" y="65" width="60" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="50" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">S</text>
+<text x="50" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">none</text>
+<rect x="130" y="65" width="112" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="186" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<text x="186" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">came by red</text>
+<rect x="310" y="65" width="112" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="366" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<text x="366" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">came by blue</text>
+<rect x="310" y="181" width="112" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="366" y="204" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<text x="366" y="223" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">came by green</text>
+<rect x="484" y="181" width="112" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="540" y="204" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">T</text>
+<text x="540" y="223" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">came by red</text>
 </svg>

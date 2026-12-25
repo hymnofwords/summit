@@ -4,7 +4,7 @@ title: "Digits"
 level: L2
 hard: false
 prereqs: [NT-01.02]
-cues: ["digits", "digit sum", "number of digits", "reverse a number", "palindromic number", "digit by digit", "n % 10", "n / 10", "place value", "casting out nines", "divisible by 9", "digital root", "smallest number with digit sum", "digits in base b", "leading zeros", "number as string"]
+cues: ["digits", "digit sum", "number of digits", "reverse a number", "palindromic number", "digit by digit", "n % 10", "n / 10", "place value", "casting out nines", "divisible by 9", "digital root", "smallest number with digit sum", "digits in base b", "base -2", "negative base", "balanced ternary", "leading zeros", "number as string"]
 ---
 
 ### The number behind the number
@@ -122,6 +122,31 @@ Why does greedy work? Fix the length. Among all numbers with the same length, a 
 > [!why]
 > **Why the digit sum keeps the remainder modulo 9.** Write `n = d₀ + 10·d₁ + 100·d₂ + …`. Each power of 10 equals `1 + 9·(something)`: `10 = 1 + 9`, `100 = 1 + 99 = 1 + 9·11`, and so on. So `n = (d₀ + d₁ + d₂ + …) + 9·(a whole number)`. The first bracket is the digit sum. The second part is a multiple of 9. So `n` and its digit sum differ by a multiple of 9, and they have the same remainder modulo 9. The coins-and-notes picture says the same thing: each exchange moves 9 pieces.
 
+### Example 4 · A base below zero
+
+Can the place values be 1, −2, 4, −8, 16, …? Yes, and then no minus sign is needed any more. With the digits 0 and 1, every whole number has exactly one form in **base −2**. For example, `6 = 16 − 8 − 2`, so 6 is written `11010`. And `−3 = −8 + 4 + 1` is `1101`.
+
+The method is the same as before: take the remainder, divide, repeat. Only one thing needs care. The remainder must be 0 or 1, never −1. C++ gives `−3 % −2 = −1`. So lift the remainder by 2 and raise the quotient by 1. By hand for −3:
+
+| n | digit | why | next n |
+|---:|---:|---|---:|
+| −3 | 1 | −3 = (−2)·2 + 1 | 2 |
+| 2 | 0 | 2 = (−2)·(−1) + 0 | −1 |
+| −1 | 1 | −1 = (−2)·1 + 1 | 1 |
+| 1 | 1 | 1 = (−2)·0 + 1 | 0 |
+
+Read from the bottom up: `1101`. The loop must run while `n != 0`, since `n` changes its sign on the way.
+
+{{code: NT-01/snippets.cpp region=negative-base}}
+
+**Why is there only one form?** The last digit must have the same parity as `n`, so it is forced. After that, the smaller number `(n − digit) / (−2)` has the same question again. No step leaves a choice.
+
+A close relative is **balanced ternary**: place values 1, 3, 9, 27, … and digits −1, 0, 1. The form says how to weigh with one weight of each kind. A digit 1 puts the weight on the free pan, a digit −1 puts it next to the goods. For 5 grams: `5 = 9 − 3 − 1`. The weights 1, 3, 9 and 27 are enough for every whole number up to 40.
+
+{{code: NT-01/snippets.cpp region=balanced-ternary}}
+
+The checks in the program turn every number from −3000 to 3000 into both forms and back. The first form is described in [[book:ARN:70|Arndt, PDF pages 70–72]].
+
 ### What it costs
 
 | Task | Time | Memory |
@@ -223,6 +248,15 @@ Up to 19 digits. The largest `long long` is 9,223,372,036,854,775,807. The numbe
 
 </details>
 
+7. **Q7:** Write 7 in base −2.
+
+<details class="answer">
+<summary>Show answer</summary>
+
+`11011`: 16 − 8 − 2 + 1 = 7. Step by step: 7 gives digit 1 and leaves `(7 − 1)/(−2) = −3`. The digits of −3 are `1101`, and the 1 goes behind them.
+
+</details>
+
 ### Variants and extensions
 
 - **Other bases.** The same loop with `b` gives binary, octal or hexadecimal digits. Counting the one-bits of a number is the digit sum in base 2.
@@ -245,4 +279,5 @@ Up to 19 digits. The largest `long long` is 9,223,372,036,854,775,807. The numbe
 - A `long long` holds up to 19 digits, and 10¹⁸ has 19 digits.
 - A number and its digit sum leave the same remainder modulo 9. The same holds for modulo 3.
 - The digital root of `n > 0` is `1 + (n − 1) mod 9`.
+- In base −2 the loop is the same, but the remainder must be lifted into 0 … 1, and the loop runs while `n != 0`.
 - To build the smallest number with a given digit sum, fill from the right with 9s and keep 1 for the front digit.

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="CNN sliding convolution kernel, max pooling output, and ResNet skip connection">
+<title>CNN Convolution, Pooling and Residual Skip Block</title>
+<desc>Left side shows a 5x5 input feature map with a highlighted 3x3 sliding kernel producing a 3x3 feature map and 2x2 pooled output. Right side shows a ResNet block with an identity skip arrow bypassing two conv layers.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">CNN Convolution Kernel, Max Pooling &amp; ResNet Skip Connection</text>
+<!-- Input 5x5 grid: cell 24px -> 120x120 at (36, 74) -->
+<text x="96" y="64" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Input Map (5×5)</text>
+<rect x="36" y="74" width="120" height="120" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="60" y1="74" x2="60" y2="194" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="84" y1="74" x2="84" y2="194" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="108" y1="74" x2="108" y2="194" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="132" y1="74" x2="132" y2="194" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="36" y1="98" x2="156" y2="98" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="36" y1="122" x2="156" y2="122" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="36" y1="146" x2="156" y2="146" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="36" y1="170" x2="156" y2="170" stroke="var(--dg-node-line)" stroke-width="1"/>
+<!-- 3x3 sliding kernel highlight -->
+<rect x="36" y="74" width="72" height="72" fill="var(--dg-node-hi)" fill-opacity="0.7" stroke="var(--dg-accent)" stroke-width="2.2"/>
+<text x="72" y="114" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3×3 K</text>
+<!-- Arrow to Feature Map -->
+<line x1="164" y1="134" x2="212" y2="134" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="205,128 212,134 205,140" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188" y="122" font-size="10" text-anchor="middle" fill="var(--dg-muted)">conv</text>
+<!-- 3x3 Feature Map at (220, 92) cell 28px -> 84x84 -->
+<text x="262" y="80" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Feature Map (3×3)</text>
+<rect x="220" y="92" width="84" height="84" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<line x1="248" y1="92" x2="248" y2="176" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="276" y1="92" x2="276" y2="176" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="220" y1="120" x2="304" y2="120" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="220" y1="148" x2="304" y2="148" stroke="var(--dg-node-line)" stroke-width="1"/>
+<rect x="220" y="92" width="28" height="28" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="2"/>
+<!-- Arrow to Pooled -->
+<line x1="312" y1="134" x2="364" y2="134" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="357,128 364,134 357,140" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="338" y="122" font-size="10" text-anchor="middle" fill="var(--dg-muted)">pool</text>
+<!-- 2x2 Pooled output at (372, 106) cell 28px -> 56x56 -->
+<text x="400" y="94" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Pooled (2×2)</text>
+<rect x="372" y="106" width="56" height="56" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="400" y1="106" x2="400" y2="162" stroke="var(--dg-node-line)" stroke-width="1"/>
+<line x1="372" y1="134" x2="428" y2="134" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="232" y="228" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Shared weights slide spatially → translation equivariance</text>
+<!-- Divider -->
+<line x1="464" y1="48" x2="464" y2="250" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<!-- Right: ResNet skip block -->
+<text x="588" y="64" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ResNet Residual Block</text>
+<text x="588" y="88" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x</text>
+<line x1="588" y1="94" x2="588" y2="112" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="526" y="114" width="124" height="32" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="588" y="135" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Conv + BN + ReLU</text>
+<line x1="588" y1="146" x2="588" y2="160" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="526" y="162" width="124" height="32" rx="7" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="588" y="183" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Conv + BN</text>
+<line x1="588" y1="194" x2="588" y2="210" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<!-- Sum node -->
+<circle cx="588" cy="224" r="14" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="588" y="229" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">+</text>
+<text x="588" y="254" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ReLU(F(x) + x)</text>
+<!-- Skip connection arc -->
+<path d="M 588 100 L 496 100 L 496 224 L 568 224" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="562,218 570,224 562,230" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="506" y="164" font-size="10" text-anchor="middle" fill="var(--dg-accent)">skip</text>
+</svg>

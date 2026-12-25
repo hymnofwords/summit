@@ -1,0 +1,25 @@
+{
+  "id": "DB-04",
+  "title": "Indexes and B-trees",
+  "aliases": ["index", "B-tree", "B+tree", "B+ tree", "clustered index", "secondary index", "covering index", "composite index", "leftmost prefix", "partial index", "hash index", "GIN", "GiST", "BRIN", "bitmap index", "page", "slotted page", "buffer pool", "write amplification", "sargable"],
+  "summaryLine": "Disk pages and buffer pools; B-trees and B+trees; clustered, secondary, composite and covering indexes; hash, bitmap, GiST/GIN and BRIN indexes; write amplification and tuning.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DB-01", "DS-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-04.01", "DB-04.02", "DB-04.03", "DB-04.04", "DB-04.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "PostgreSQL Documentation: Indexes", "url": "https://www.postgresql.org/docs/current/indexes.html", "kind": "reference" },
+    { "title": "SQLite Documentation: Query Planning", "url": "https://www.sqlite.org/queryplanner.html", "kind": "reference" },
+    { "title": "Use The Index, Luke", "url": "https://use-the-index-luke.com/", "kind": "reference" },
+    { "title": "Wikipedia: B+ tree", "url": "https://en.wikipedia.org/wiki/B%2B_tree", "kind": "reference" }
+  ],
+  "related": ["DB-01", "DB-07", "DS-01", "ARC-01"]
+}

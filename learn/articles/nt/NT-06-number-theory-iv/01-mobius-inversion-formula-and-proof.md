@@ -237,8 +237,8 @@ Count strings of length `n` whose smallest period is at most `m`. Predict the me
 ### Variants and extensions
 
 - **Necklaces** and Lyndon words by dividing by the length.
-- **Multiplicative inversion** for cyclotomic polynomials.
-- **Over multiples** for gcd counting.
+- **Products instead of sums.** If `F(n)` is the product of `f(d)` over `d | n`, then `f(n)` is the product of `F(d)^μ(n/d)`.
+- **Over multiples.** If `F(d)` counts pairs whose gcd is a multiple of `d`, then `f(d) = Σ μ(k)·F(kd)` counts those with gcd exactly `d`.
 - **Subset lattices,** where the sign is the parity of the set difference.
 
 ### What to practise next

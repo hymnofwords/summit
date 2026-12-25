@@ -169,25 +169,25 @@ Compressed maps preserve the connecting network and distances, but additional co
 ### Mistakes and misconceptions
 
 > [!watch] Building a full n-vertex tree for every colour
-> If there are many colours, this costs quadratic work. Compact only the relevant class.
+> There are 10^5 vertices and 10^5 different colours. A walk over the whole tree for each colour takes 10^10 steps, although most colours have a single vertex. Build the virtual tree of the class only: its members and their LCAs, fewer than twice as many vertices as members, plus perhaps the root.
 
 > [!watch] Counting auxiliary LCAs as colour members
-> They are included to preserve paths, not because they belong to the selected colour. Use original selected counts.
+> For the red vertices 4, 5 and 7, the virtual tree holds 0, 1, 4, 5, 7. If you count all five as red, the sum becomes 30 instead of 14. The vertices 0 and 1 are not red, and they only hold the paths together. Count `s` and `k` over the red ones alone.
 
 > [!watch] Using the unweighted virtual diameter
 > For the red vertices 4, 5 and 7, the way from 5 to 7 has 3 virtual edges, but `2 + 1 + 3 = 6` real roads. The total length is 7. With 6 the walk needs `2·7 − 6 = 8`, and with 3 you print 11. Add the stored lengths, and do not count the edges.
 
 > [!watch] Assuming a walk visits every road once
-> Off-route branches require returning to the main path. Only start-to-finish edges can be travelled once.
+> The red vertices 4, 5 and 7 are connected by seven roads, so you print 7. But a walk that goes into a side branch must come back. Only the roads between start and finish are walked once, and here these are at most 6. The answer is `2 · 7 − 6 = 8`.
 
 > [!watch] Forgetting that the walk may start and finish anywhere
-> If both endpoints are fixed, their path length determines the saving, and the connecting subtree must include them.
+> With free ends, the red walk costs 8, because the longest distance, 6, is saved. If the walk must start at 4 and finish at 5, their distance is 3, and the cost is `2 · 7 − 3 = 11`. Read the statement. Fixed ends must also be part of the connecting subtree.
 
 > [!watch] Updating active-pair total by twice S(u)
-> Each new unordered pair has one toggled endpoint. Add or subtract S(u) once.
+> Vertex 5 is active, and you switch on 4. Their distance is 3, so the total is 3. If you add `2 · S(u)`, you get 6. The factor 2 belongs to a sum over all vertices, where each pair is seen from both ends. Here each new pair contains the switched vertex once: add `S(u)`.
 
 > [!watch] Using centroid-tree edge lengths in the distance sum
-> The centroid summaries use original distances, not edges of the decomposition hierarchy.
+> On the path 0 to 6, the centroid is 3, and the left part has the centroid 1. In the centroid tree, 3 and 1 are neighbours, "distance 1". In the real tree the distance is 2. Edges of the centroid tree are not roads. Store for each vertex its **original** distance to every centroid above it.
 
 ### Check yourself
 
@@ -223,7 +223,7 @@ Why must every leaf of a minimal connecting subtree be selected?
 <details class="answer">
 <summary>Try removing an unselected leaf.</summary>
 
-Removing it preserves connectivity of the selected vertices, contradicting minimality.
+An unselected leaf could be removed, and the selected vertices would still be connected. So the subtree would not be minimal.
 
 </details>
 

@@ -172,10 +172,10 @@ Store in the node not two numbers but whatever is needed to evaluate the curve. 
 > Add `y = 0`, then `y = -x`, and ask at 10^9. The answer is -10^9, and the wrong program prints 0.
 
 > [!watch] Splitting the query with `<` instead of `<=`
-> The midpoint belongs to the left child. A segment ending there is missed: the program says none.
+> Over 0 to 7, a stall exists only at metre 3 and costs 5. The query for 3 has `mid = 3`. With `x < mid` it turns to the right half [4, 7] and reports "none". The insert put the stall into the left half, because the middle belongs there. Use `x <= mid`.
 
 > [!watch] Using an unused node as the line `y = 0`
-> An empty tree then answers 0 at every point, not none.
+> A fresh node contains `a = 0, b = 0`, and that is also a real line. If one stall costs 5, the minimum of 5 and 0 is 0, a price that nobody offers. An empty tree answers 0 too. Read a node only if its `used` flag is set.
 
 ### Check yourself
 
@@ -220,7 +220,7 @@ The line may be lower only at `r + 1`, so it walks right forever towards a point
 <details class="answer">
 <summary>Products overflow</summary>
 
-`a·x` no longer fits in 64 bits. Use `__int128` for comparisons.
+`a·x` no longer fits in 64 bits, because `x` alone can be 10^9. Use `__int128` for the comparisons.
 
 </details>
 

@@ -1,13 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Push every wall inwards">
-<title>Push every wall inwards</title>
-<desc>If some room is left after moving each side by r, a circle of radius r fits.</desc>
-<line x1="120" y1="220" x2="520" y2="220" stroke="var(--dg-edge)" stroke-width="3"/>
-<line x1="520" y1="220" x2="320" y2="30" stroke="var(--dg-edge)" stroke-width="3"/>
-<line x1="320" y1="30" x2="120" y2="220" stroke="var(--dg-edge)" stroke-width="3"/>
-<line x1="230" y1="170" x2="410" y2="170" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<line x1="410" y1="170" x2="320" y2="85" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<line x1="320" y1="85" x2="230" y2="170" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<line x1="320" y1="218" x2="320" y2="174" stroke="var(--dg-ok)" stroke-width="2"/>
-<polyline points="314,180 320,174 326,180" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="345" y="200" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">r</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="Move every side inwards by r">
+<title>Move every side inwards by r</title>
+<desc>A right triangle with legs 8 and 6. Moved inwards by 1 a smaller triangle with corners 1 1, 5 1, 1 4 remains. Moved by 2 only the point 2 2 remains, the centre of a circle of radius 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Move every side inwards by r</text>
+<polygon points="60.0,280.0 348.0,280.0 60.0,64.0" fill="none" stroke="var(--dg-edge)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="96.0,244.0 240.0,244.0 96.0,136.0" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="132.0" cy="208.0" r="72.0" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="132" cy="208" r="6" fill="var(--dg-ok)" stroke="none"/>
+<line x1="204" y1="280" x2="204" y2="246" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="208.3,253.9 204.0,246.0 199.7,253.9" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="214" y="267.4" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1</text>
+<text x="204" y="300" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<text x="46" y="172" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">6</text>
+<text x="368" y="92" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-accent)">r = 1: a triangle is left, larger r</text>
+<text x="368" y="124" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">r = 2: one point is left, the best</text>
+<text x="368" y="156" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">r = 3: nothing is left, smaller r</text>
+<text x="368" y="188" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">halve the range about 27 times</text>
+<text x="320" y="330" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">any point of the remaining shape can be the centre of a circle with radius r</text>
 </svg>

@@ -280,9 +280,9 @@ The score is `count[v]^3 x v`. Predict the change on adding. `(3c^2 + 3c + 1) x 
 
 ### Variants and extensions
 
-- **Frequency of frequencies.**
-- **Value blocks** for order statistics.
-- **Rollback** with a union-find.
+- **Counts of counts.** Keep `cnt[x]` and `how[c]`, the number of values that occur `c` times. Both change in one step.
+- **Median or `k`-th value.** Split the values into blocks and store the count per block. Changes cost 1, the search costs `√n`.
+- **Joining groups.** A DSU cannot remove an edge from the middle, but it can undo the last ones ([[DS-16.06]]).
 - **Bitsets** for "is value present" combined across queries.
 - If adding is easy but removing is not, as with a maximum, use the version without removals: [[DS-16.06]].
 

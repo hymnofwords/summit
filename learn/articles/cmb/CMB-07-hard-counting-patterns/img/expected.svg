@@ -1,18 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Add up small chances">
-<title>Add up small chances</title>
-<desc>Each element closes a cycle with chance one over its turn.</desc>
-<rect x="80" y="70" width="100" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="130" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="194" y="70" width="100" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="244" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1/2</text>
-<line x1="180" y1="91" x2="194" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="188,85 194,91 188,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="308" y="70" width="100" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="358" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1/3</text>
-<line x1="294" y1="91" x2="308" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="302,85 308,91 302,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="422" y="70" width="100" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="472" y="96.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1/4</text>
-<line x1="408" y1="91" x2="422" y2="91" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="416,85 422,91 416,97" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Item k opens a new ring with the chance 1/k">
+<title>Item k opens a new ring with the chance 1/k</title>
+<desc>Items 1, 2, 3 open a new cycle with the chances 1, one half and one third. The six permutations of three have 3, 2, 2, 2, 1, 1 cycles, average 11 over 6.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Item k opens a new ring with the chance 1/k</text>
+<text x="235" y="90" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">+</text>
+<text x="405" y="90" font-size="17" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">+</text>
+<text x="585" y="90" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">= 11/6</text>
+<rect x="24" y="152" width="92" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="70" y="175" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1)(2)(3)</text>
+<text x="70" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3 rings</text>
+<rect x="124" y="152" width="92" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="170" y="175" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1 2)(3)</text>
+<text x="170" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 rings</text>
+<rect x="224" y="152" width="92" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="270" y="175" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1 3)(2)</text>
+<text x="270" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 rings</text>
+<rect x="324" y="152" width="92" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="370" y="175" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(2 3)(1)</text>
+<text x="370" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 rings</text>
+<rect x="424" y="152" width="92" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="470" y="175" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1 2 3)</text>
+<text x="470" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1 ring</text>
+<rect x="524" y="152" width="92" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="570" y="175" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">(1 3 2)</text>
+<text x="570" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1 ring</text>
+<text x="320" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">check: (3 + 2 + 2 + 2 + 1 + 1) / 6 = 11/6</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">chances may be added even when the events depend on each other</text>
+<rect x="85" y="59" width="130" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="150" y="101" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">item 1: always</text>
+<rect x="255" y="59" width="130" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="320" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1/2</text>
+<text x="320" y="101" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">or behind 1</text>
+<rect x="425" y="59" width="130" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="490" y="82" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1/3</text>
+<text x="490" y="101" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">or behind 1, 2</text>
 </svg>

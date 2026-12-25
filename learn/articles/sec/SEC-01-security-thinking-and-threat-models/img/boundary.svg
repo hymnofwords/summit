@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="Drawing where data crosses a trust boundary">
+<title>Drawing where data crosses a trust boundary</title>
+<desc>A user on the internet sends requests to a web server, which talks to a database. Dashed lines mark the boundaries where trust changes.</desc>
+<defs><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--danger-text)">draw the system, then mark where trust changes</text>
+<rect x="30" y="130" width="130" height="70" rx="10" fill="var(--dg-node)"/>
+<rect x="30" y="130" width="130" height="70" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="95" y="161.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Visitor</text>
+<text x="95" y="177.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">anyone at all</text>
+<rect x="295" y="130" width="140" height="70" rx="10" fill="var(--dg-node)"/>
+<rect x="295" y="130" width="140" height="70" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="365" y="161.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Web server</text>
+<text x="365" y="177.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">our code</text>
+<path d="M560 129v82c0 9 30 9 60 9s60 0 60 -9v-82" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<ellipse cx="620" cy="129" rx="60" ry="9" fill="var(--dg-node)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="620" y="179" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">database</text>
+<line x1="164" y1="150" x2="291" y2="150" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="284.2,154.2 291,150 284.2,145.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="227.5" y="143" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">requests</text>
+<line x1="291" y1="184" x2="164" y2="184" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="170.8,179.8 164,184 170.8,188.2" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="227.5" y="204" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">pages</text>
+<line x1="439" y1="150" x2="556" y2="150" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="549.2,154.2 556,150 549.2,145.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="497.5" y="143" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">queries</text>
+<line x1="556" y1="184" x2="439" y2="184" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="445.8,179.8 439,184 445.8,188.2" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="497.5" y="204" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">rows</text>
+<line x1="228" y1="60" x2="228" y2="260" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="498" y1="60" x2="498" y2="260" stroke="var(--danger-text)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="228" y="282" font-size="12" font-weight="600" text-anchor="middle" fill="var(--danger-text)">boundary 1: never believe the input</text>
+<text x="498" y="302" font-size="12" font-weight="600" text-anchor="middle" fill="var(--danger-text)">boundary 2: give only needed rights</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "id": "CMP-04",
+  "title": "Meaning: names and type checking",
+  "aliases": ["semantic analysis", "symbol table", "name resolution", "cactus stack", "two-pass resolution", "attribute grammar", "synthesized attribute", "inherited attribute", "bidirectional type checking", "typing judgment", "definite assignment", "exhaustiveness checking", "constant evaluation"],
+  "summaryLine": "Scoped symbol tables and forward declarations, syntax-directed attribute grammars, bidirectional type checking, and static control-flow and exhaustiveness checks.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["CMP-03", "PL-02", "PL-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["CMP-04.01", "CMP-04.02", "CMP-04.03", "CMP-04.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Symbol table", "url": "https://en.wikipedia.org/wiki/Symbol_table", "kind": "reference" },
+    { "title": "Wikipedia: Attribute grammar", "url": "https://en.wikipedia.org/wiki/Attribute_grammar", "kind": "reference" },
+    { "title": "Complete and Easy Bidirectional Typechecking (Dunfield & Krishnaswami)", "url": "https://arxiv.org/abs/1306.6032", "kind": "reference" },
+    { "title": "Warnings for pattern matching (Luc Maranget)", "url": "https://moscova.inria.fr/~maranget/papers/warn/index.html", "kind": "reference" }
+  ],
+  "related": ["CMP-03", "CMP-05", "PL-02", "PL-03"]
+}

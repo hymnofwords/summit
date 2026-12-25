@@ -27,7 +27,7 @@ cues: ["floor sum", "lattice points", "Stern-Brocot tree", "continued fractions"
 > | whole rectangles | integer part of the slope |
 > | the best peg | simplest fraction in a gap |
 
-![One Euclidean recursion serves both.](img/lattice.svg)
+![The tree of fractions: each new fraction is built from its two neighbours above](img/lattice.svg)
 
 ### The idea in plain words
 
@@ -294,10 +294,10 @@ Count points under the line with `x` limited to at most `X`. Predict. Take the s
 
 ### Variants and extensions
 
-- **Pick theorem.**
-- **Best approximation.**
-- **Mod sums.**
-- **Farey neighbours.**
+- **Pick's theorem.** Area = inside points + border points/2 − 1. A floor sum counts points under a slanted line, Pick counts them in a whole polygon ([[GEO-01.06]]).
+- **Best approximation.** The fraction with the smallest denominator between two bounds is the first node of the Stern–Brocot tree that lies between them.
+- **Sums of remainders.** `Σ (a·i mod m)` is `Σ a·i` minus `m` times a floor sum.
+- **Farey neighbours.** Neighbours `a/b < c/d` in the list of all fractions with denominators up to `n` satisfy `bc − ad = 1`. The next one follows from the last two.
 
 ### What to practise next
 

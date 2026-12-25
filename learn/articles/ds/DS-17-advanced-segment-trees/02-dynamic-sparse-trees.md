@@ -171,7 +171,7 @@ Insert numbers up to 10^9 and ask how many lie in `[l, r]`. This is the sum tree
 > Add 4 at position 3 and ask for the 4th item. The right answer is 3, and `need < onLeft` wanders right and prints 999,999,999.
 
 > [!watch] No check against the total
-> Ask an empty tree for the second item. It should print -1, but the walk ends at the last position.
+> Ask an empty tree over the positions 0 to 15 for the second item. The left sum is 0, and that is too small, so the walk goes right at every step and ends at position 15. But nothing is stored there. Compare first: if `need > t[1].sum`, return −1.
 
 > [!watch] Adding only at the leaf
 > Add 1 at position 9 and ask for positions 8 to 11. It prints 0, because ancestors were never updated.
@@ -240,7 +240,7 @@ False for the sum tree. In the paint tree, a count never pushes, so it creates n
 <details class="answer">
 <summary>Compress</summary>
 
-Sort the positions and use a normal array tree. It is smaller and faster.
+Sort the positions and use a normal array tree. It is smaller and faster, because it needs no child indices and no empty levels.
 
 </details>
 

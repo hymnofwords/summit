@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Hybrid encryption">
+<title>Hybrid encryption</title>
+<desc>A random session key encrypts the message and the public key of Bob encrypts only the session key.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--champagne)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--champagne)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">fast cipher for the message, public key for the little key</text>
+<rect x="20" y="70" width="160" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="70" width="160" height="54" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="100" y="93.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">message</text>
+<text x="100" y="109.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">large</text>
+<rect x="20" y="184" width="160" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="184" width="160" height="54" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="100" y="207.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">session key</text>
+<text x="100" y="223.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">random, short</text>
+<rect x="280" y="70" width="190" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="280" y="70" width="190" height="54" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="375" y="93.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">fast cipher</text>
+<text x="375" y="109.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">uses session key</text>
+<rect x="280" y="184" width="190" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="280" y="184" width="190" height="54" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="375" y="207.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">public-key encrypt</text>
+<text x="375" y="223.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">uses Bob&#x27;s public key</text>
+<rect x="560" y="127" width="140" height="54" rx="10" fill="var(--dg-node)"/>
+<rect x="560" y="127" width="140" height="54" rx="10" fill="url(#g-champ)" stroke="var(--champagne)" stroke-width="1.5"/>
+<text x="630" y="150.2" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">send both</text>
+<text x="630" y="166.2" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">to Bob</text>
+<line x1="182" y1="97" x2="278" y2="97" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="271.2,101.2 278,97 271.2,92.8" fill="none" stroke="var(--ok-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="182" y1="211" x2="278" y2="211" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="271.2,215.2 278,211 271.2,206.8" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100" y1="182" x2="278" y2="110" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="273.2,116.4 278,110 270.1,108.7" fill="none" stroke="var(--amber-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="472" y1="97" x2="558" y2="140" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="550.0,140.7 558,140 553.8,133.2" fill="none" stroke="var(--cerulean)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="472" y1="211" x2="558" y2="168" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="553.8,174.8 558,168 550.0,167.3" fill="none" stroke="var(--rank-violet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,6 +1,7 @@
 {
   "seed": 20270122,
   "suites": [
+    {"name": "dlx", "targets": ["dlx.contest.cpp"], "brute": "dlx.brute.cpp", "gen": "dlx.gen.cpp", "edge": "dlx.edge.txt", "tests": 1000, "compare": "tokens"},
     {
       "name": "clique",
       "targets": [

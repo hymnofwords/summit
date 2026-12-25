@@ -1,0 +1,25 @@
+{
+  "id": "DB-05",
+  "title": "Transactions and ACID",
+  "aliases": ["ACID", "transaction", "atomicity", "consistency", "isolation", "durability", "isolation levels", "READ UNCOMMITTED", "READ COMMITTED", "REPEATABLE READ", "SERIALIZABLE", "dirty read", "non-repeatable read", "phantom read", "lost update", "write skew", "serializability", "conflict graph"],
+  "summaryLine": "Atomicity, consistency, isolation and durability; concurrency anomalies from dirty reads to write skew; ANSI SQL isolation levels; conflict serializability and precedence graphs.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-05.01", "DB-05.02", "DB-05.03", "DB-05.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "PostgreSQL Documentation: Transaction Isolation", "url": "https://www.postgresql.org/docs/current/transaction-iso.html", "kind": "reference" },
+    { "title": "A Critique of ANSI SQL Isolation Levels (Berenson et al.)", "url": "https://www.microsoft.com/en-us/research/publication/a-critique-of-ansi-sql-isolation-levels/", "kind": "reference" },
+    { "title": "Wikipedia: ACID", "url": "https://en.wikipedia.org/wiki/ACID", "kind": "reference" },
+    { "title": "Wikipedia: Serializability", "url": "https://en.wikipedia.org/wiki/Serializability", "kind": "reference" }
+  ],
+  "related": ["DB-01", "DB-06", "OS-01"]
+}

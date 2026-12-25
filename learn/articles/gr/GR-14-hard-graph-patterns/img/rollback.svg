@@ -1,22 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Time as a tree">
-<title>Time as a tree</title>
-<desc>Each edge lives on a few segment nodes.</desc>
-<rect x="270" y="30" width="100" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="320" y="55.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">all time</text>
-<rect x="130" y="110" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="180" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">first half</text>
-<rect x="410" y="110" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="460" y="135.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">second half</text>
-<rect x="60" y="180" width="80" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="100" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">step 1</text>
-<rect x="200" y="180" width="80" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="240" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">step 2</text>
-<line x1="320" y1="70" x2="180" y2="110" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="186,104 180,110 186,116" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="320" y1="70" x2="460" y2="110" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="454,104 460,110 454,116" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="180" y1="150" x2="100" y2="180" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="106,174 100,180 106,186" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="180" y1="150" x2="240" y2="180" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="234,174 240,180 234,186" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="A line in service from day 1 to day 6">
+<title>A line in service from day 1 to day 6</title>
+<desc>A tree of time blocks over 8 days. The period 1 to 6 is cut into the blocks 1, 2 to 3, 4 to 5 and 6.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">A line in service from day 1 to day 6</text>
+<rect x="42" y="50" width="556" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="320" y="74.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0 to 7</text>
+<rect x="42" y="98" width="276" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="180" y="122.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0 to 3</text>
+<rect x="322" y="98" width="276" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="460" y="122.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4 to 7</text>
+<rect x="42" y="146" width="136" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="110" y="170.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0 to 1</text>
+<rect x="182" y="146" width="136" height="38" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="250" y="170.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2 to 3</text>
+<rect x="322" y="146" width="136" height="38" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="390" y="170.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4 to 5</text>
+<rect x="462" y="146" width="136" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="530" y="170.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6 to 7</text>
+<rect x="42" y="194" width="66" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="75" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="112" y="194" width="66" height="38" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="145" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="182" y="194" width="66" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="215" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="252" y="194" width="66" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="285" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<rect x="322" y="194" width="66" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="355" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="392" y="194" width="66" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="425" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="462" y="194" width="66" height="38" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="495" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<rect x="532" y="194" width="66" height="38" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="565" y="218.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<path d="M110 248 v6 H530 v-6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="320" y="270" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">in service</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">walk to a day: add the lines on the way down, take them back on the way up</text>
 </svg>

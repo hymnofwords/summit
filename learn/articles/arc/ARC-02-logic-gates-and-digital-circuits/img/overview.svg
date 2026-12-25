@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Combinational logic gates feeding adders and a clocked D flip-flop with feedback">
+<title>Combinational vs Sequential Logic</title>
+<desc>Basic combinational gates (AND, OR, NOT, XOR) compose into half and full adders whose outputs depend only on current inputs. Pairing combinational logic with a clocked D flip-flop creates sequential logic with stored state and feedback.</desc>
+<text x="360" y="26" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Combinational Logic vs. Sequential Logic</text>
+<text x="360" y="44" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Gates build arithmetic; adding a clocked flip-flop adds memory (state)</text>
+
+<!-- Section 1: Basic Gates -->
+<rect x="24" y="60" width="186" height="162" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="117" y="80" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">1. Logic Gates</text>
+<text x="117" y="95" font-size="11" text-anchor="middle" fill="var(--dg-muted)">stateless building blocks</text>
+
+<rect x="38" y="106" width="74" height="44" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="75" y="125" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">AND</text>
+<text x="75" y="140" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">A · B</text>
+
+<rect x="122" y="106" width="74" height="44" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="159" y="125" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">OR</text>
+<text x="159" y="140" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">A + B</text>
+
+<rect x="38" y="162" width="74" height="44" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="75" y="181" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">NOT</text>
+<text x="75" y="196" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">¬A</text>
+
+<rect x="122" y="162" width="74" height="44" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="159" y="181" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">XOR</text>
+<text x="159" y="196" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">A ⊕ B</text>
+
+<!-- Arrow 1 -> 2 -->
+<line x1="210" y1="141" x2="246" y2="141" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="239,136 246,141 239,146" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- Section 2: Combinational Adders -->
+<rect x="248" y="60" width="206" height="162" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="351" y="80" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">2. Combinational Circuit</text>
+<text x="351" y="95" font-size="11" text-anchor="middle" fill="var(--dg-muted)">output = f(current inputs)</text>
+
+<rect x="266" y="108" width="170" height="42" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="351" y="126" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Half Adder</text>
+<text x="351" y="141" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">S = A⊕B · C = A·B</text>
+
+<line x1="351" y1="150" x2="351" y2="164" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="347,158 351,164 355,158" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="266" y="166" width="170" height="42" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.2"/>
+<text x="351" y="184" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Full Adder</text>
+<text x="351" y="199" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">A, B, Cin → S, Cout</text>
+
+<!-- Arrow 2 -> 3 -->
+<line x1="454" y1="141" x2="496" y2="141" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="489,136 496,141 489,146" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="475" y="132" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">D</text>
+
+<!-- Section 3: Sequential D Flip-Flop -->
+<rect x="498" y="60" width="198" height="162" rx="10" fill="var(--dg-node)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="597" y="80" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">3. Sequential (State)</text>
+<text x="597" y="95" font-size="11" text-anchor="middle" fill="var(--dg-muted)">captures D on clock edge</text>
+
+<rect x="536" y="110" width="116" height="92" rx="7" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="594" y="133" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">D Flip-Flop</text>
+<text x="594" y="149" font-size="11" text-anchor="middle" fill="var(--dg-muted)">1-bit register</text>
+
+<!-- D and CLK labels inside flip-flop -->
+<text x="546" y="135" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="start" fill="var(--dg-text)">D</text>
+<polyline points="536,176 547,183 536,190" fill="none" stroke="var(--dg-accent)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="552" y="187" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="start" fill="var(--dg-accent)">CLK ↑</text>
+
+<!-- Q and Q' outputs -->
+<text x="642" y="135" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="end" fill="var(--dg-text)">Q</text>
+<text x="642" y="187" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="end" fill="var(--dg-muted)">Q&#x2032;</text>
+
+<!-- Feedback line from Q back to Combinational Circuit -->
+<line x1="652" y1="131" x2="676" y2="131" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="680" y="135" font-size="11" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="start" fill="var(--dg-text)">Q</text>
+<polyline points="668,131 668,242 351,242 351,224" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="347,231 351,224 355,231" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="404" y="232" width="212" height="20" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="510" y="246" font-size="11" text-anchor="middle" fill="var(--dg-accent)">feedback: next state = f(in, Q)</text>
+</svg>

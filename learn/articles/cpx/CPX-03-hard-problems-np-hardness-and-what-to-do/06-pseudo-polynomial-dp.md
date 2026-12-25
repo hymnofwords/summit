@@ -277,10 +277,10 @@ The target must be hit **exactly** and you must list the coins. Predict the extr
 
 ### Variants and extensions
 
-- **Bitset knapsack** with word tricks.
-- **Money-changing** problems with residues.
+- **Bitsets.** If you only ask "is this sum possible?", a shift and an OR handle 64 sums at once ([[DP-10.07]]).
+- **Remainders.** With endless coins and a huge target, look only at the smallest reachable sum for each remainder ([[GR-12.08]]).
 - **Approximation schemes** that round values to shrink the table.
-- **Min-plus convolution** for groups of items.
+- **Groups with convex values.** If the best value of a group rises by less and less, two groups can be joined in linear time ([[RARE-06.01]]).
 
 ### What to practise next
 

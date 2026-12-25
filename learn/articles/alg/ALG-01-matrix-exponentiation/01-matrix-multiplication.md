@@ -252,10 +252,10 @@ Matrices are sparse, with few non-zero entries. Predict a speed-up. Skip `t` whe
 
 ### Variants and extensions
 
-- **Matrix-vector products** for a few steps.
-- **Bitset boolean products** for reachability.
-- **Min-plus and max-min** semirings.
-- **Gaussian elimination** to solve linear systems.
+- **Matrix–vector products.** For a few steps, multiply a vector by the matrix each time. One step costs `n²`, not `n³`.
+- **Yes/no matrices with bitsets.** If entries only say "reachable or not", a row fits in a bitset and one product costs `n³/64` ([[DS-16.03]]).
+- **Other pairs of operations.** Replace (add, multiply) by (min, add) for cheapest walks ([[ALG-01.04]]) or by (max, min) for widest paths. The code keeps its shape.
+- **Gaussian elimination.** It solves a system of linear equations with the same kind of table ([[ALG-06.01]]).
 
 ### What to practise next
 

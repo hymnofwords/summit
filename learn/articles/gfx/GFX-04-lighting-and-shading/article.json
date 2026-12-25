@@ -1,0 +1,24 @@
+{
+  "id": "GFX-04",
+  "title": "Lighting and shading",
+  "aliases": ["Phong shading", "Blinn-Phong", "Gouraud shading", "PBR", "physically based rendering", "Cook-Torrance", "GGX", "Fresnel Schlick", "normal mapping", "tangent space", "mipmaps", "anisotropic filtering"],
+  "summaryLine": "Surface normals and flat/Gouraud/Phong shading frequencies, Phong and Blinn-Phong reflection, physically based Cook-Torrance microfacet PBR, and texture filtering, mipmaps, and normal mapping.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["GFX-03", "GEO-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["GFX-04.01", "GFX-04.02", "GFX-04.03", "GFX-04.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "LearnOpenGL: Theory (PBR)", "url": "https://learnopengl.com/PBR/Theory", "kind": "reference" },
+    { "title": "LearnOpenGL: Normal Mapping", "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping", "kind": "reference" },
+    { "title": "Epic Games: Real Shading in Unreal Engine 4", "url": "https://blog.selfshadow.com/publications/s2013-shading-course/karis/s2013_pbs_epic_notes_v2.pdf", "kind": "reference" }
+  ],
+  "related": ["GFX-01", "GFX-03", "GFX-05"]
+}

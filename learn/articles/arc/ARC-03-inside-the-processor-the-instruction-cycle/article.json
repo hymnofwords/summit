@@ -1,0 +1,25 @@
+{
+  "id": "ARC-03",
+  "title": "Inside the processor: the instruction cycle",
+  "aliases": ["von Neumann architecture", "Harvard architecture", "fetch decode execute", "instruction cycle", "program counter", "PC", "instruction register", "IR", "MAR", "MDR", "control unit", "single-cycle CPU", "multi-cycle CPU", "microcode", "CPI", "CPU performance equation", "power wall"],
+  "summaryLine": "How a stored-program CPU connects registers, ALU, control unit, and memory; executes fetch-decode-execute; trades single-cycle vs multi-cycle CPI; and handles traps and clock/power limits.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-03.01", "ARC-03.02", "ARC-03.03", "ARC-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Von Neumann architecture", "url": "https://en.wikipedia.org/wiki/Von_Neumann_architecture", "kind": "reference" },
+    { "title": "Wikipedia: Instruction cycle", "url": "https://en.wikipedia.org/wiki/Instruction_cycle", "kind": "reference" },
+    { "title": "Wikipedia: Control unit", "url": "https://en.wikipedia.org/wiki/Control_unit", "kind": "reference" },
+    { "title": "Wikipedia: Classic RISC pipeline", "url": "https://en.wikipedia.org/wiki/Classic_RISC_pipeline", "kind": "reference" }
+  ],
+  "related": ["ARC-02", "ARC-04", "ARC-05", "OS-01"]
+}

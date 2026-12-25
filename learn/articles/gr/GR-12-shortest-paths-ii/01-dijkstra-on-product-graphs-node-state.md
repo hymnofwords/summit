@@ -222,8 +222,8 @@ Suppose the k free rides must be on consecutive roads, as with a day pass. Then 
 
 - Free, half price or fixed discount on up to k edges.
 - Parity states, for shortest walks of even length.
-- Key sets as bit masks on grids.
-- Fuel tank level with refuelling arcs.
+- **Keys and doors.** The state is (cell, set of keys). With 6 keys that is 64 copies of the grid.
+- **Fuel.** The state is (town, litres). Edges are "buy one litre" and "drive".
 
 ### What to practise next
 

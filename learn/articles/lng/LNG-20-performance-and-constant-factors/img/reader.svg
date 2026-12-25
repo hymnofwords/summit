@@ -1,16 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 200" role="img" aria-label="A bucket instead of a spoon">
-<title>A bucket instead of a spoon</title>
-<desc>A big block is read once and digits are taken from it in memory.</desc>
-<rect x="30" y="70" width="120" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="90" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">input</text>
-<line x1="150" y1="95" x2="240" y2="95" stroke="var(--dg-edge-hi)" stroke-width="3"/>
-<polyline points="234,89 240,95 234,101" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="195" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">64 KB</text>
-<rect x="240" y="70" width="150" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="315" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">buffer</text>
-<line x1="390" y1="95" x2="470" y2="95" stroke="var(--dg-ok)" stroke-width="2"/>
-<polyline points="464,89 470,95 464,101" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="470" y="70" width="120" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="530" y="100.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">x = 47</text>
-<text x="310" y="170" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">few trips to the system, cheap work per character</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="One big load, then letter by letter">
+<title>One big load, then letter by letter</title>
+<desc>The buffer holds two spaces, minus, 4, 7 and a line end. The reader skips the spaces, remembers the sign, then x is 4, then 47, then minus 47.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">One big load, then letter by letter</text>
+<line x1="125" y1="100" x2="186" y2="100" stroke="var(--dg-ok)" stroke-width="3"/>
+<polyline points="178.1,104.3 186.0,100.0 178.1,95.7" fill="none" stroke="var(--dg-ok)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="152" y="86" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">64 KB</text>
+<rect x="194" y="78" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="221" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">_</text>
+<rect x="254" y="78" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="281" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">_</text>
+<rect x="314" y="78" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="341" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">-</text>
+<rect x="374" y="78" width="54" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="401" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<rect x="434" y="78" width="54" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="461" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<rect x="494" y="78" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="521" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">end</text>
+<rect x="554" y="78" width="54" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="581" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">...</text>
+<line x1="221" y1="124" x2="221" y2="140" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="281" y1="124" x2="281" y2="140" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="341" y1="124" x2="341" y2="140" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="401" y1="124" x2="401" y2="140" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="461" y1="124" x2="461" y2="140" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<line x1="521" y1="124" x2="521" y2="140" stroke="var(--dg-edge)" stroke-width="1.2"/>
+<text x="251" y="158" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">skip</text>
+<text x="341" y="158" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sign</text>
+<text x="401" y="158" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">4</text>
+<text x="461" y="158" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">47</text>
+<text x="521" y="158" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">-47</text>
+<text x="320" y="206" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4, then 4 * 10 + 7 = 47, then the sign</text>
+<text x="320" y="234" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">about 10,000 such numbers fit into one load</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">few trips to the system; each letter costs a few cheap steps in memory</text>
+<rect x="35" y="78" width="90" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="105.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">input</text>
 </svg>

@@ -297,9 +297,9 @@ The courier must use exactly `k` roads **and** pay a toll for each city visited.
 
 ### Variants and extensions
 
-- **Longest walk** by max-plus.
-- **Widest path** with `min` and `max`.
-- **Convex cases** where faster products exist.
+- **Longest walk.** Replace min by max and start with −∞ for "impossible". With exactly `k` edges there is no trouble from cycles.
+- **Widest path.** Use max and min: a walk is as wide as its narrowest edge, and you want the widest walk ([[GR-05.07]]).
+- **Faster products.** In general `n³` is close to the best known. If the tables have the Monge property, one product costs only about `n²` ([[RARE-06.01]]).
 - **Segment trees of matrices** for queries on paths.
 
 ### What to practise next

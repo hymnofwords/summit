@@ -1,0 +1,24 @@
+{
+  "id": "GFX-05",
+  "title": "Ray tracing",
+  "aliases": ["ray tracing", "path tracing", "Möller-Trumbore", "ray-sphere intersection", "BVH", "bounding volume hierarchy", "SAH", "rendering equation", "BRDF", "Monte Carlo integration", "importance sampling", "Russian roulette"],
+  "summaryLine": "Ray casting with ray-sphere and Möller-Trumbore ray-triangle intersections, BVHs with SAH, the rendering equation and BRDFs, and Monte Carlo path tracing with importance sampling.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["GFX-03", "GEO-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["GFX-05.01", "GFX-05.02", "GFX-05.03", "GFX-05.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Peter Shirley: Ray Tracing in One Weekend (free book)", "url": "https://raytracing.github.io/", "kind": "reference" },
+    { "title": "Matt Pharr, Wenzel Jakob & Greg Humphreys: Physically Based Rendering (free online)", "url": "https://www.pbr-book.org/", "kind": "reference" },
+    { "title": "Wikipedia: Möller-Trumbore intersection algorithm", "url": "https://en.wikipedia.org/wiki/M%C3%B6ller%E2%80%93Trumbore_intersection_algorithm", "kind": "reference" }
+  ],
+  "related": ["GFX-03", "GFX-04", "PRB-01", "GEO-01"]
+}

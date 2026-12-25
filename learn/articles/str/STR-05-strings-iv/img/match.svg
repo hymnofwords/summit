@@ -1,19 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img" aria-label="Several places at once">
-<title>Several places at once</title>
-<desc>A set of pattern positions replaces guessing and backing up.</desc>
-<rect x="60" y="80" width="90" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="105" y="106.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
-<rect x="205" y="80" width="90" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="250" y="106.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1: a</text>
-<rect x="350" y="80" width="90" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="395" y="106.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2: *</text>
-<rect x="495" y="80" width="90" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="540" y="106.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3: b</text>
-<line x1="150" y1="101" x2="203" y2="101" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="197,95 203,101 197,107" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="295" y1="101" x2="348" y2="101" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="342,95 348,101 342,107" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="440" y1="101" x2="493" y2="101" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="487,95 493,101 487,107" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="320" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after reading a, two positions are alive</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Keep every position that is still possible">
+<title>Keep every position that is still possible</title>
+<desc>Pattern a star b with positions 0 to 3. After reading nothing 0 is alive, after a, c and a the positions 1 and 2, after b the positions 1, 2 and 3.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Keep every position that is still possible</text>
+<text x="235" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+<text x="325" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after a</text>
+<text x="415" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after *</text>
+<text x="505" y="58" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after b</text>
+<text x="170" y="88" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">nothing read</text>
+<rect x="200" y="68" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="235" y="89.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="290" y="68" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="380" y="68" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="470" y="68" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="170" y="128" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">read a</text>
+<rect x="200" y="108" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="290" y="108" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="129.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="380" y="108" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="129.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="470" y="108" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="170" y="168" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">read c</text>
+<rect x="200" y="148" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="290" y="148" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="169.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="380" y="148" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="169.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="470" y="148" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="170" y="208" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">read a</text>
+<rect x="200" y="188" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="290" y="188" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="209.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="380" y="188" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="209.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="470" y="188" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="170" y="248" font-size="14" font-weight="600" text-anchor="end" fill="var(--dg-muted)">read b</text>
+<rect x="200" y="228" width="70" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="290" y="228" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="325" y="249.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="380" y="228" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="415" y="249.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="470" y="228" width="70" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="505" y="249.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<text x="560" y="248" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">accepted</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the star keeps 1 and 2 alive for every letter; b moves on to 3 as well</text>
 </svg>

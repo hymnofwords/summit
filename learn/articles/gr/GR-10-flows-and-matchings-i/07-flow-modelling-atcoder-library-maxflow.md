@@ -261,9 +261,9 @@ Make a bonus for taking two items together. Add a vertex for the bonus with that
 
 ### Variants and extensions
 
-- Maximum closure of a graph.
-- Lower bounds and circulations.
-- Costs per unit lead to min-cost flow.
+- **Best closed set.** "If you take `a`, you must take `b`": this is a minimum cut with endless capacities on these rules ([[GR-13.04]]).
+- **At least so much.** Lower bounds on edges are moved to the vertices as demand ([[GR-13.03]]).
+- **Prices.** If each unit has a price per edge, use min-cost flow ([[GR-13.01]]).
 
 ### What to practise next
 

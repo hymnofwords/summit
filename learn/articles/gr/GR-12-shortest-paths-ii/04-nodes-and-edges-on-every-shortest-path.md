@@ -226,10 +226,10 @@ Allow weights of zero. Distances no longer order the tight edges, and two nodes 
 
 ### Variants and extensions
 
-- Compulsory edges only, or nodes only.
+- **Only edges, or only vertices.** The bridges of the shortest-path DAG are the edges on every shortest path. Its cut vertices are the vertices on every one. Keep only the part of the DAG that leads from `s` to `t`.
 - How much to shorten a road so that it joins a shortest path.
-- Critical and pseudo critical roads.
-- Replacement path lengths.
+- **Critical roads.** An edge is critical if its removal makes the way longer. That means exactly: it lies on every shortest path.
+- **Lengths after a failure.** For each edge of one shortest path, find the best detour. In undirected graphs, the distances from both ends and one pass over the other edges are enough.
 
 ### What to practise next
 

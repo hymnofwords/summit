@@ -1,0 +1,24 @@
+{
+  "id": "DIS-07",
+  "title": "Partitioning and consistent hashing",
+  "aliases": ["partitioning", "sharding", "range partitioning", "hash partitioning", "consistent hashing", "virtual nodes", "vnodes", "rendezvous hashing", "HRW", "jump consistent hash", "Maglev", "hot key", "scatter-gather"],
+  "summaryLine": "Range versus hash sharding, consistent hashing rings with virtual nodes, rendezvous and jump consistent hash, dynamic rebalancing, request routing, and hot-key mitigation.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["HSH-01 (forward)", "DIS-03", "DB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DIS-07.01", "DIS-07.02", "DIS-07.03", "DIS-07.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Karger et al. (1997): Consistent Hashing and Random Trees", "url": "https://dl.acm.org/doi/10.1145/258533.258660", "kind": "reference" },
+    { "title": "Lamping & Veach (2014): A Fast, Minimal Memory, Consistent Hash Algorithm (Jump Hash)", "url": "https://arxiv.org/abs/1406.2294", "kind": "reference" },
+    { "title": "Eisenbud et al. (2016): Maglev: A Fast and Reliable Software Network Load Balancer", "url": "https://research.google/pubs/maglev-a-fast-and-reliable-software-network-load-balancer/", "kind": "reference" }
+  ],
+  "related": ["DIS-05", "DIS-08", "HSH-01", "DB-01"]
+}

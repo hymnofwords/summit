@@ -174,7 +174,7 @@ Measured on a random dense network with 500 vertices and about 125,000 arcs: the
 > In the example, raising vertex 1 again before pushing to the sink would make that arc steeper than one step. Then neither rule applies, and water that could reach the sink goes back.
 
 > [!watch] Raising by 1 instead of to the lowest neighbour plus 1
-> This is correct, but slow. In the example vertex 1 would need three raises in place of one.
+> In the example, vertex 1 has the height 1, and the only free arc leads to height 3. It must get to 4. Raising by 1 needs three rounds, and each of them looks at all arcs again. The answer stays right, but the time grows. Find the lowest neighbour with a free arc, and jump to its height plus 1.
 
 > [!watch] Reading the flow from the source at the wrong time
 > The source sends out more than arrives, and gets some back. During the run its total is too large. The excess of the sink is the answer at the end.

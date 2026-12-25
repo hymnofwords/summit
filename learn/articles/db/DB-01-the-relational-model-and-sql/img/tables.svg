@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Two tables linked by a key">
+<title>Two tables linked by a key</title>
+<desc>A books table whose author_id column points at the id column of an authors table.</desc>
+<defs><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--cerulean)">store each fact once, and point to it with a key</text>
+<text x="150" y="52" font-size="14" font-weight="600" text-anchor="middle" fill="var(--rank-violet)">authors</text>
+<text x="510" y="52" font-size="14" font-weight="600" text-anchor="middle" fill="var(--cerulean)">books</text>
+<rect x="20" y="62" width="258" height="130" rx="8" fill="var(--dg-node)"/>
+<rect x="20" y="62" width="258" height="130" rx="8" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<rect x="21" y="63" width="256" height="24" rx="6" fill="var(--rank-violet)" fill-opacity="0.24"/>
+<text x="39" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">id</text>
+<text x="123" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">name</text>
+<text x="233" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">country</text>
+<rect x="21" y="89" width="256" height="24" rx="6" fill="var(--amber-bright)" fill-opacity="0.24"/>
+<text x="39" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="123" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Mira Rao</text>
+<text x="233" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">India</text>
+<line x1="26" y1="88" x2="272" y2="88" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<text x="39" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="123" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Jonas Berg</text>
+<text x="233" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Norway</text>
+<line x1="26" y1="114" x2="272" y2="114" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<text x="39" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="123" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Ada Okoye</text>
+<text x="233" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Nigeria</text>
+<line x1="26" y1="140" x2="272" y2="140" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<text x="39" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="123" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Lin Wei</text>
+<text x="233" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">China</text>
+<line x1="26" y1="166" x2="272" y2="166" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<rect x="304" y="62" width="394" height="182" rx="8" fill="var(--dg-node)"/>
+<rect x="304" y="62" width="394" height="182" rx="8" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<rect x="305" y="63" width="392" height="24" rx="6" fill="var(--cerulean)" fill-opacity="0.24"/>
+<text x="321" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">id</text>
+<text x="413" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">title</text>
+<text x="533" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">author_id</text>
+<text x="608" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">year</text>
+<text x="668" y="79" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">price</text>
+<rect x="305" y="89" width="392" height="24" rx="6" fill="var(--amber-bright)" fill-opacity="0.24"/>
+<text x="321" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="413" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">River Maps</text>
+<text x="533" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="608" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2015</text>
+<text x="668" y="105" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">350</text>
+<line x1="310" y1="88" x2="692" y2="88" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<text x="321" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="413" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Cold Harbour</text>
+<text x="533" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="608" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2019</text>
+<text x="668" y="131" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">500</text>
+<line x1="310" y1="114" x2="692" y2="114" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<rect x="305" y="141" width="392" height="24" rx="6" fill="var(--amber-bright)" fill-opacity="0.24"/>
+<text x="321" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="413" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Paper Lanterns</text>
+<text x="533" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1</text>
+<text x="608" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2021</text>
+<text x="668" y="157" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">420</text>
+<line x1="310" y1="140" x2="692" y2="140" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<text x="321" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">4</text>
+<text x="413" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">The Ledger</text>
+<text x="533" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2</text>
+<text x="608" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2008</text>
+<text x="668" y="183" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">300</text>
+<line x1="310" y1="166" x2="692" y2="166" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<text x="321" y="209" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">5</text>
+<text x="413" y="209" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Harmattan Days</text>
+<text x="533" y="209" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">3</text>
+<text x="608" y="209" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">2021</text>
+<text x="668" y="209" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">450</text>
+<line x1="310" y1="192" x2="692" y2="192" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<text x="321" y="235" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">6</text>
+<text x="413" y="235" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">Old Songs</text>
+<text x="533" y="235" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">NULL</text>
+<text x="608" y="235" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">1999</text>
+<text x="668" y="235" font-size="12" font-weight="500" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">200</text>
+<line x1="310" y1="218" x2="692" y2="218" stroke="var(--dg-muted)" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="304" y1="101" x2="279" y2="101" stroke="var(--amber-bright)" stroke-width="2.6" stroke-linecap="round"/>
+<polyline points="285.8,96.8 279,101 285.8,105.2" fill="none" stroke="var(--amber-bright)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="262" font-size="13" font-weight="600" text-anchor="middle" fill="var(--amber-bright)">books 1 and 3 both hold author_id 1</text>
+<text x="360" y="284" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">so Mira Rao&#x27;s name is written in one place only</text>
+<rect x="60.6" y="300" width="118.8" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="60.6" y="300" width="118.8" height="24" rx="12" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.2"/>
+<text x="120" y="316.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">primary key: id</text>
+<rect x="387.08" y="300" width="165.84" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="387.08" y="300" width="165.84" height="24" rx="12" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.2"/>
+<text x="470" y="316.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">foreign key: author_id</text>
+</svg>

@@ -1,6 +1,7 @@
 {
  "seed": 20271212,
  "suites": [
+    {"name": "finger", "targets": ["finger.contest.cpp"], "brute": "finger.brute.cpp", "gen": "finger.gen.cpp", "edge": "finger.edge.txt", "tests": 1000, "compare": "tokens"},
   {
    "name": "path",
    "targets": [

@@ -1,13 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Mirror across the centre">
-<title>Mirror across the centre</title>
-<desc>The second player copies every move on the opposite side.</desc>
-<rect x="402" y="124" width="36" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<rect x="372.712" y="194.709" width="36" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="302.005" y="224" width="36" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="231.294" y="194.716" width="36" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="202" y="124.009" width="36" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<rect x="231.281" y="53.2975" width="36" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="301.986" y="24" width="36" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<rect x="372.699" y="53.2779" width="36" height="32" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<line x1="220" y1="140" x2="420" y2="140" stroke="var(--dg-edge)" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="After the first move, cut the row in the middle">
+<title>After the first move, cut the row in the middle</title>
+<desc>Six coins in a circle. The first player takes two neighbours. The second takes the two in the middle of the remaining four. Two single coins remain.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">After the first move, cut the row in the middle</text>
+<circle cx="559" cy="87.7705" r="2" fill="var(--dg-edge)" stroke="none"/>
+<circle cx="501" cy="87.7705" r="2" fill="var(--dg-edge)" stroke="none"/>
+<line x1="196" y1="138" x2="236" y2="138" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="228.1,142.3 236.0,138.0 228.1,133.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="406" y1="138" x2="446" y2="138" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="438.1,142.3 446.0,138.0 438.1,133.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">six coins</text>
+<text x="320" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">first takes 2: a row of 4</text>
+<text x="530" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">second takes the middle</text>
+<text x="320" y="264" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">left and right are equal now: copy every move</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">if the first takes 1, a row of 5 is left: the second takes the middle one</text>
+<rect x="123" y="71.7705" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="152" y="122" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="123" y="172.229" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="65" y="172.229" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="36" y="122" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="65" y="71.7705" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="333" y="71.7705" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="349" y="93.1705" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">x</text>
+<rect x="362" y="122" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="333" y="172.229" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="275" y="172.229" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="246" y="122" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="275" y="71.7705" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="291" y="93.1705" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">x</text>
+<rect x="572" y="122" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="543" y="172.229" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="559" y="193.629" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">x</text>
+<rect x="485" y="172.229" width="32" height="32" rx="16.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="501" y="193.629" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">x</text>
+<rect x="456" y="122" width="32" height="32" rx="16.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
 </svg>

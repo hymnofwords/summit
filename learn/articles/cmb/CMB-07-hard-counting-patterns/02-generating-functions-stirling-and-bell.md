@@ -153,6 +153,17 @@ The numbers go 1, 2, 6, 19, 61, 196. Because the factor `m + n - 1` is so simple
 
 For **all** connected shapes of squares (polyominoes) no formula is known, and nobody expects one. The restriction to bars made the problem local: the next row needs to know only the length of the last one.
 
+### Worked example: clocks that never meet
+
+Every whole number is odd, or divisible by 4, or leaves remainder 2 modulo 4. So the three rules `1 mod 2`, `0 mod 4`, `2 mod 4` hit each number exactly once. When does a list of rules `aᵢ mod bᵢ` do this?
+
+Write each rule as a series: `x^a + x^(a+b) + x^(a+2b) + … = x^a/(1 − x^b)`. Every number occurs exactly once, if and only if the sum of all these fractions is `1/(1 − x)`. Two facts can be read off:
+
+- Multiply by `1 − x` and let `x` go to 1. Then `1/b₁ + 1/b₂ + … = 1`. In the example: `½ + ¼ + ¼ = 1` ✓.
+- **The largest step occurs at least twice.** Suppose only one rule had the largest step `B > 1`. Near a primitive `B`-th root of unity, only its fraction grows without limit. Nothing could cancel it, but `1/(1 − x)` stays finite there. That is a contradiction.
+
+So no list with steps such as 2, 3, 6 that are all different can work, although `½ + ⅓ + ⅙ = 1`. The section in the book is [[book:GFO:159|§4.10, PDF pages 159–162]].
+
 ### Families that add up nicely
 
 `(x + y)² = x² + 2xy + y²` has relatives. Let `p(n, x)` be the number of ways to split `n` people into groups and give each group one of `x` colours. For two people it is `x + x²`. Now take `x` red shades and `y` blue ones. Each person ends in a red or in a blue group. So first choose who, and then

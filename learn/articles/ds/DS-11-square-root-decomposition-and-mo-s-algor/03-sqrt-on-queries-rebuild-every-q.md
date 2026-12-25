@@ -256,10 +256,10 @@ Operations may also un-paint a node. Predict. The distance array cannot be patch
 
 ### Variants and extensions
 
-- **Offline query groups** with rollback.
+- **Query groups with rollback.** Join the edges that stay during the whole group. Add the few others per query and undo them ([[DS-14.02]]).
 - **Insert into an array** by rebuilding, or by splitting blocks.
 - **Logarithmic method:** rebuild in doubling sizes for insert-only data.
-- **Time blocks** in graph problems.
+- **Time blocks on graphs.** Within one block the changes touch at most about `2√q` vertices. Shrink everything else once, and answer on the small rest.
 
 ### What to practise next
 

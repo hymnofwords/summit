@@ -1,0 +1,35 @@
+{
+  "id": "SYM-03",
+  "title": "AES: the cipher you use every day",
+  "aliases": [
+    "AES",
+    "Advanced Encryption Standard",
+    "Rijndael",
+    "block cipher",
+    "SubBytes",
+    "MixColumns"
+  ],
+  "summaryLine": "Build AES and see why each of its four steps is needed.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "SYM-02 (forward)",
+    "CRY-06 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "SYM-03.01",
+    "SYM-03.02",
+    "SYM-03.03",
+    "SYM-03.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

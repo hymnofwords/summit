@@ -271,10 +271,10 @@ Queries have `l` close to `r` always. Predict. All points lie near the diagonal,
 
 ### Variants and extensions
 
-- **Hilbert order for Mo on trees.**
-- **Higher-dimensional curves.**
-- **Peano and Z curves** as alternatives.
-- **Sorting points** for cache locality.
+- **Mo on trees.** The two ends in the Euler tour are the coordinates, so the same order works ([[DS-16.02]]).
+- **More dimensions.** With time as a third pointer one can use a curve through a cube. The gain is smaller there.
+- **Other curves.** The Z curve mixes the bits of `x` and `y`. It is easier to compute, but makes longer jumps.
+- **Points in memory.** Points sorted along the curve have neighbours nearby in memory. Loops over neighbours then run faster ([[LNG-20.01]]).
 
 ### What to practise next
 

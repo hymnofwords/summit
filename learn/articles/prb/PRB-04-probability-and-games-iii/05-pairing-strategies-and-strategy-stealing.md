@@ -273,10 +273,10 @@ Coins in a row instead of a ring, `k = 2`. Predict. The first player takes the m
 
 ### Variants and extensions
 
-- **Row version.**
-- **Chomp.**
-- **Pairing on grids.**
-- **Point reflection games.**
+- **In a row.** With coins in a row, take the middle and then copy each move on the other side ([[GAM-01.05]]).
+- **Chomp.** The first player wins on every board larger than 1 × 1. The proof steals a strategy and does not tell the winning move.
+- **Pairs of cells.** Tile the grid with dominoes. Whenever the opponent enters one half, step onto the other.
+- **Mirror at the centre.** On a board with a centre, take it and answer each move at the opposite place. It fails if one move can block its own mirror image.
 
 ### What to practise next
 

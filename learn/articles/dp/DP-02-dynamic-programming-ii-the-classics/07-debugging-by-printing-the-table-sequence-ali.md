@@ -137,13 +137,13 @@ The program was compared with a brute force that tries every alignment recursive
 ### Mistakes and misconceptions
 
 > [!watch] Testing only on big inputs
-> A big input has too many cells to read. Shrink until the failing input has a table you can write by hand.
+> Your alignment is wrong for two words of 1000 letters. The table has a million cells, and nobody reads them. Shorten the words as long as the error stays. Often three or four letters are enough, and that is a table of 5 × 5 which you can fill in by hand and compare.
 
 > [!watch] Believing the recurrence before the base cases
 > For `cat` and `at` the buggy program prints 0 although the answer is 1. The recurrence was right. The first column was wrong.
 
 > [!watch] Printing in the wrong order
-> A table printed column by column hides the first difference. Print rows in the order the program fills them.
+> The program fills row by row, but your debug loop prints column by column. The first wrong number on the screen is then not the first wrong cell. You repair a place that only inherited the error. Print in the order of filling, with row and column labels, and look at the **first** difference.
 
 > [!watch] Forgetting to reverse `b` for the right half
 > Aligning the reversed right half of `a` against the unreversed `b` answers a different question. Both must be reversed so that the entries mean "the last `j` letters".
@@ -152,7 +152,7 @@ The program was compared with a brute force that tries every alignment recursive
 > The cut column is the maximum of *left plus right* at each column. For the common subsequence the left row never decreases along `b`, so its maximum alone always sits at the last column and the cut would always be at the end of `b`.
 
 > [!watch] Expecting the path from two rows
-> Two rows give the score. For the aligned letters themselves, you need the full table or the divide-and-conquer version.
+> You keep only two rows to save memory, and the score is right. Then you want to print the aligned letters. But the way back leads through all rows, and they are overwritten. For the letters you need the full table, or the divide-and-conquer version, which works in linear space.
 
 > [!watch] Zeros where the gap costs belong
 > Alignment scores can be negative. A first row and column of zeros make gaps at the start free: `aaaa` against `a` scores 2 instead of −4. Use the gap costs as the base row and column.

@@ -1,0 +1,25 @@
+{
+  "id": "NET-09",
+  "title": "Sockets and network programming",
+  "aliases": ["sockets", "POSIX sockets", "bind", "listen", "accept", "epoll", "kqueue", "select", "C10K", "framing", "endianness", "Nagle", "TCP_NODELAY", "tcpdump", "backoff", "jitter"],
+  "summaryLine": "The POSIX socket lifecycle, byte-stream framing and endianness, non-blocking I/O with epoll/kqueue, timeouts/backoff/backpressure, and packet debugging with tcpdump and ss.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["NET-01", "NET-05", "OS-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-09.01", "NET-09.02", "NET-09.03", "NET-09.04", "NET-09.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Beej's Guide to Network Programming", "url": "https://beej.us/guide/bgnet/", "kind": "reference" },
+    { "title": "Linux manual page: epoll(7)", "url": "https://man7.org/linux/man-pages/man7/epoll.7.html", "kind": "reference" },
+    { "title": "AWS Builders' Library: Timeouts, retries and backoff with jitter", "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/", "kind": "reference" },
+    { "title": "tcpdump manual page", "url": "https://www.tcpdump.org/manpages/tcpdump.1.html", "kind": "reference" }
+  ],
+  "related": ["NET-01", "NET-05", "NET-06", "OS-01", "DIS-03"]
+}

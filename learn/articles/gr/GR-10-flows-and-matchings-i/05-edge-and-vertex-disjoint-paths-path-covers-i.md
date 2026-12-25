@@ -137,6 +137,14 @@ Take 1-3, 2-3, 3-4, 3-5. Without closure, the best matching uses one edge into 3
 
 After the flow, each used edge is one whose remaining capacity is 0 and whose reverse gained 1. Walk from the start, take any used edge, mark it, and continue until the end. Repeat as many times as the flow value. A walk may pass round a loop on the way; if the statement wants simple paths, cut the loop out when a vertex repeats.
 
+#### Taking any flow apart
+
+The same walk works when pipes carry more than one unit. **Every flow with `m` used edges splits into at most `m` paths from start to end and round trips.** Walk along edges that still carry flow. Either you reach the end, or you meet a vertex again and have found a round trip. Take the smallest amount on this path or round trip and subtract it everywhere on it. At least one edge is now empty. So after at most `m` rounds nothing is left.
+
+A small case: `s → a` carries 3, `a → t` carries 1, `a → b` carries 2, `b → t` carries 2. The path `s, a, t` takes 1 unit. The path `s, a, b, t` takes 2. That is the whole flow of 3.
+
+Two things follow. Round trips add nothing to the value, so you may delete them, and there is always a largest flow without any. And a flow of value `F` always contains one path that carries at least `F/m`. This is why taking the **widest** path first needs few rounds: each round removes at least the share `1/m` of what is still missing. See [[book:ERK:354|Erickson, PDF pages 354–359]].
+
 ### Worked example: chains and their opposite
 
 Take the divisors of 12: 1, 2, 3, 4, 6, 12, ordered by "divides". How few **chains** cover all of them? A chain is a row in which each number divides the next.
@@ -253,8 +261,8 @@ Ask for the fewest junctions to close. It is the same flow; the cut consists of 
 
 ### Variants and extensions
 
-- Menger for edges and for vertices.
-- Weighted vertex capacities.
+- **Menger's theorem.** The largest number of separate paths equals the smallest number of edges (or inner vertices) whose removal cuts `s` from `t`.
+- **Vertices with limits.** Split `v` into "in" and "out" and give the inner edge the limit as capacity.
 - Path cover with path costs needs min-cost flow.
 
 ### What to practise next

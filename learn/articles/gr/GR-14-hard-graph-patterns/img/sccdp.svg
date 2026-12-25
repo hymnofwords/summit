@@ -1,14 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Squash the loops">
-<title>Squash the loops</title>
-<desc>Each strong component becomes one node with its total.</desc>
-<rect x="60" y="100" width="150" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="135" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">loop 3 and 4</text>
-<rect x="300" y="100" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="350" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sum 7</text>
-<rect x="470" y="100" width="100" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="520" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">then DAG</text>
-<line x1="210" y1="120" x2="300" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="294,114 300,120 294,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="400" y1="120" x2="470" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="464,114 470,120 464,126" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Two rooms with doors both ways are one hall">
+<title>Two rooms with doors both ways are one hall</title>
+<desc>Rooms 0 and 1 with 3 and 4 coins and doors in both directions. Room 0 leads to room 2 with 5, room 1 to room 3 with 6. Merged: a hall with 7, then 5 or 6. The best is 13.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two rooms with doors both ways are one hall</text>
+<path d="M97.3 115.0 Q106.0 145.0 98.1 172.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="96.2,163.2 98.1,172.0 104.5,165.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82.7 175.0 Q74.0 145.0 81.9 118.0" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="83.8,126.8 81.9,118.0 75.5,124.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="132" y1="90" x2="175" y2="90" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="167.1,94.3 175.0,90.0 167.1,85.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="132" y1="200" x2="175" y2="200" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="167.1,204.3 175.0,200.0 167.1,195.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="280" y1="145" x2="356" y2="145" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="348.1,149.3 356.0,145.0 348.1,140.7" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="318" y="132" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">merge</text>
+<line x1="462" y1="128.5" x2="515" y2="107.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="509.2,114.6 515.0,107.7 506.1,106.6" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="462" y1="161.5" x2="515" y2="182.3" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<polyline points="506.1,183.4 515.0,182.3 509.2,175.4" fill="none" stroke="var(--dg-edge-hi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="252" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">best: 7 + 6 = 13</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">after merging no way leads back, so a simple DP from the end works</text>
+<rect x="48" y="65" width="84" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="90" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">room 0</text>
+<rect x="48" y="175" width="84" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="90" y="198" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="90" y="217" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">room 1</text>
+<rect x="178" y="65" width="84" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="220" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">room 2</text>
+<rect x="178" y="175" width="84" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="198" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="220" y="217" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">room 3</text>
+<rect x="378" y="120" width="84" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="420" y="143" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="420" y="162" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">hall 0 + 1</text>
+<rect x="518" y="65" width="84" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="560" y="88" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="560" y="107" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">room 2</text>
+<rect x="518" y="175" width="84" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="560" y="198" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="560" y="217" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">room 3</text>
 </svg>

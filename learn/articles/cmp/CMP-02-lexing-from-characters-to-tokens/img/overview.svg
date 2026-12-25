@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Regex to NFA to DFA pipeline and DFA state machine recognising identifier and integer tokens with maximal munch">
+<title>Lexing: Regex to DFA and Maximal Munch</title>
+<desc>Top shows the regex to NFA to DFA construction pipeline. Below is a DFA starting at S0 that accepts identifiers on letters followed by letters or digits, and integers on digits, using maximal munch.</desc>
+<text x="360" y="26" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Lexing: Regex → NFA → DFA (with Maximal Munch)</text>
+
+<rect x="40" y="44" width="186" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="133" y="66" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Regex: [a-z]+ | [0-9]+</text>
+<line x1="226" y1="62" x2="262" y2="62" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="256,57 262,62 256,67" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="264" y="44" width="176" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="352" y="66" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">NFA (Thompson ε)</text>
+<line x1="440" y1="62" x2="476" y2="62" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="470,57 476,62 470,67" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="478" y="44" width="202" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="579" y="66" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">DFA (subset construction)</text>
+
+<rect x="34" y="96" width="652" height="132" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="5 3"/>
+
+<line x1="106" y1="162" x2="152" y2="162" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="146,157 152,162 146,167" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="166" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">start</text>
+
+<circle cx="178" cy="162" r="24" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<text x="178" y="166" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">S0</text>
+
+<line x1="201" y1="152" x2="366" y2="128" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="359,124 366,128 361,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282" y="130" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a–z</text>
+
+<line x1="201" y1="172" x2="366" y2="196" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="361,190 366,196 359,200" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282" y="198" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0–9</text>
+
+<circle cx="394" cy="126" r="24" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<circle cx="394" cy="126" r="19" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="394" y="130" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">S1</text>
+
+<path d="M 417 116 C 454 96, 454 148, 418 134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="424,131 418,134 421,140" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="486" y="128" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">a–z, 0–9</text>
+<text x="596" y="130" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">accept: ID</text>
+
+<circle cx="394" cy="198" r="24" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<circle cx="394" cy="198" r="19" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.2"/>
+<text x="394" y="202" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">S2</text>
+
+<path d="M 417 188 C 454 168, 454 220, 418 206" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="424,203 418,206 421,212" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="478" y="200" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">0–9</text>
+<text x="596" y="202" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">accept: INT</text>
+
+<text x="360" y="254" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">Maximal munch on &quot;count12 + 3&quot;: consumes all of &quot;count12&quot; → ID(&quot;count12&quot;), not ID(&quot;count&quot;) + INT(&quot;12&quot;)</text>
+</svg>

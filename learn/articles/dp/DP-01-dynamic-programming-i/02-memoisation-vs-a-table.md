@@ -178,7 +178,7 @@ The program was compared with a slow one that follows the whole chain for every 
 > A recursion that computes the answer but does not write it into the memory is still the slow plain recursion. After you add the memory, test it on `n = 40` and see that it finishes at once.
 
 > [!watch] Using 0 as the "unknown" marker
-> Zero is often a real answer (zero ways, zero cost). Use `-1`, or a separate array of flags.
+> You count the ways to pay 7 with coins of 2 and 4. There are none, so the stored answer is 0. The next call sees 0, thinks "not computed yet", and does all the work again. The result is right, but the speed is gone. Use `-1`, or a separate array of flags.
 
 > [!watch] A bottom-up loop in the wrong direction
 > If a cell is read before it is written, you get a zero or garbage. Write down the dependency of each cell and loop in a direction that respects it.

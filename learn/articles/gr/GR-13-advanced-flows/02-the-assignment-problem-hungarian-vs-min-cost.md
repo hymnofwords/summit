@@ -207,7 +207,7 @@ These are measured times on random tables. For a full table the Hungarian method
 <details class="answer">
 <summary>Answer</summary>
 
-`4 + 3 = 7` and `1 + 2 = 3`. The second one.
+`4 + 3 = 7` and `1 + 2 = 3`. The second one is cheaper.
 
 </details>
 

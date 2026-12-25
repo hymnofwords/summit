@@ -1,0 +1,25 @@
+{
+  "id": "DB-06",
+  "title": "Concurrency control and recovery",
+  "aliases": ["2PL", "two-phase locking", "strict 2PL", "deadlock", "wait-for graph", "MVCC", "snapshot isolation", "SSI", "optimistic concurrency control", "OCC", "WAL", "write-ahead logging", "ARIES", "fuzzy checkpoint", "steal no-force", "LSN", "redo", "undo", "CLR", "VACUUM"],
+  "summaryLine": "Two-phase locking and deadlock handling; MVCC and garbage collection; optimistic concurrency control and SSI; write-ahead logging and checkpoints; ARIES crash recovery.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["DB-05"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-06.01", "DB-06.02", "DB-06.03", "DB-06.04", "DB-06.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "PostgreSQL Documentation: MVCC", "url": "https://www.postgresql.org/docs/current/mvcc.html", "kind": "reference" },
+    { "title": "PostgreSQL Documentation: Write-Ahead Logging", "url": "https://www.postgresql.org/docs/current/wal-intro.html", "kind": "reference" },
+    { "title": "ARIES: A Transaction Recovery Method (Mohan et al.)", "url": "https://en.wikipedia.org/wiki/Algorithms_for_Recovery_and_Isolation_Exploiting_Semantics", "kind": "reference" },
+    { "title": "Serializable Isolation for Snapshot Databases (Cahill et al.)", "url": "https://en.wikipedia.org/wiki/Snapshot_isolation#Serializable_snapshot_isolation_(SSI)", "kind": "reference" }
+  ],
+  "related": ["DB-05", "OS-01", "ARC-01"]
+}

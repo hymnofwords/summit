@@ -210,7 +210,7 @@ The most important use is connectivity in graphs **with** loops, when edges come
 > Then v>u may come before u>v. On a small run a component of 1 vertex was reported as 3.
 
 > [!watch] Linking two vertices that are already connected
-> `link(2, 2)` must return false. The faulty version tested only for an existing edge and reported success.
+> `link(2, 2)` must return false. A test that looks only for an existing edge 2-2 finds none, adds two arcs, and reports success. The same happens for two ends of a longer route. The sequence is no longer the walk of a tree. Ask `connected(u, v)` first.
 
 > [!watch] Reporting the item count as the vertex count
 > Items include arcs. A two-vertex tree has 4 items, and the faulty program printed 4.
@@ -219,10 +219,10 @@ The most important use is connectivity in graphs **with** loops, when edges come
 > The node gets its new value, but the nodes above it keep their old sums. The root is asked, and it still says 0 for a component that holds -16. Bring the node to the root first, then change it, then recompute it. Now nothing is above it.
 
 > [!watch] Forgetting one of the two arcs
-> Every edge needs both directions in the map. Without one, a later cut cannot find it.
+> The edge 1-2 stands in the sequence twice, as `1>2` and as `2>1`. If you store only the first in the map, `cut(1, 2)` finds one end of the block and not the other, so it does not know where the tree of vertex 2 ends. Enter both directions at every link, and delete both at every cut.
 
 > [!watch] Using the tree for graphs with loops
-> The structure holds forests only. Test `connected` before each link and keep extra edges elsewhere.
+> The pipes 1-2, 2-3 and 3-1 form a loop. The third one has no place in the walk, because a walk around a tree crosses each edge exactly twice. If you link it all the same, later cuts give nonsense. Test `connected` first, and keep the extra edge in a separate list.
 
 ### Check yourself
 
@@ -258,7 +258,7 @@ Only the item of `v` itself. A leaf has nothing else below it.
 <details class="answer">
 <summary>Only pull</summary>
 
-Take the maximum in `pull` instead of the sum. An inverse is never needed here.
+Take the maximum in `pull` instead of the sum. That is enough, because nodes are always recomputed and nothing is ever subtracted.
 
 </details>
 

@@ -189,22 +189,22 @@ Five problems, and a pattern already shows: sortings with greedy, graphs with df
 ### Common mistakes
 
 > [!watch] Looking at tags before solving
-> You lose the main training: finding the family. Turn tags off until you have solved the problem or given up.
+> The tag says "two pointers", and you solve the problem in ten minutes. In the contest nobody shows you the tag, and finding the family is the hard half. You trained only the easy half. Switch the tags off until the problem is solved or you have given it up.
 
 > [!watch] Treating a common pair as a strong pair
-> *greedy + math* is the biggest pair by count, with a lift under 1. Count alone does not mean a link.
+> *greedy* and *math* appear together 1,070 times, and you think that one points to the other. But both tags are so frequent that 1,139 joint problems would be expected by chance. The lift is only 0.94. Compare the number with the expected number, as in the example, before you see a link.
 
 > [!watch] Believing a tag is the only way
-> Tags list ideas that *can* solve the problem. A different method that works is fine.
+> The tag says *data structures*, your solution sorts and uses two pointers, and you throw it away. But tags list ideas that **can** solve the problem, and often there are several. Prove your own method and check its cost. If both hold, submit it, whatever the tag says.
 
 > [!watch] Reading too much into a small count
-> A pair that appears in 12 problems says little. Prefer pairs with a few hundred.
+> Suppose two rare tags appear together in 12 problems, and by chance you would expect 3. The lift is 4, higher than for many well-known pairs. But one author who likes this mix can cause that alone. Trust a lift only if a few hundred joint problems stand behind it.
 
 > [!watch] Expecting the beginner band to look like the whole catalogue
 > *dp* is 22.6% of all problems and 4.3% of the beginner band. Practise the toolkit of your band first.
 
 > [!watch] Never writing the signal
-> A list of tags in your log is a list of labels. The line "which words in the statement matched" is what builds recognition.
+> Your log says "binary search, DP, binary search". A month later you cannot tell how you could have seen it. The missing part is the reason, for example "smallest X such that it works, and larger X is easier". Write down the **words in the statement** that led to the method. They come again.
 
 > [!watch] Adding the counts of two tags
 > 1,104 problems have *dfs and similar* and 1,001 have *trees*. Together these are not 2,105 different problems. 514 carry both tags and were counted twice, so it is `2,105 - 514 = 1,591`. Subtract the common ones whenever you ask how many problems have at least one of two tags.

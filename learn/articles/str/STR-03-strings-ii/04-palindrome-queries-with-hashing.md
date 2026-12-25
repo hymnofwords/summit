@@ -204,7 +204,7 @@ Manacher is exact and fast. Hashing is flexible. Choose hashing when the questio
 <details class="answer">
 <summary>Where is the piece in the reversed string?</summary>
 
-A piece of s read backwards is a piece of reverse(s), starting at n − r.
+A piece of `s` read backwards is a normal piece of `reverse(s)`, starting at `n − r`. So its hash comes from prefix hashes too.
 
 </details>
 
@@ -231,7 +231,7 @@ No. Equal strings always have equal hashes. Only the opposite mistake is possibl
 <details class="answer">
 <summary>What kind of update is a letter change?</summary>
 
-It changes one term of a sum, and we ask for sums over ranges.
+A changed letter changes one term of a sum, and each question asks for the sum over a range. A Fenwick tree does both in `O(log n)`.
 
 </details>
 

@@ -233,7 +233,7 @@ Every integer `k` from `-10^9` to `+10^9` wraps cleanly into `0..25`.
 <details class="answer">
 <summary>Check the type of `char + int`</summary>
 
-It prints `100`. Cast `(char)('a' + 3)` to print `'d'`.
+It prints `100`, because `'a' + 3` is an `int`: `97 + 3`. Write `(char)('a' + 3)` to print `d`.
 
 </details>
 
@@ -242,7 +242,7 @@ It prints `100`. Cast `(char)('a' + 3)` to print `'d'`.
 <details class="answer">
 <summary>Check ASCII codes `91` through `96`</summary>
 
-The six symbols `[`, `\`, `]`, `^`, `_`, and `` ` ``! Check uppercase and lowercase separately.
+The six symbols `[`, `\`, `]`, `^`, `_` and `` ` ``. Their codes 91 to 96 lie between `Z` and `a`. Test capital and small letters separately.
 
 </details>
 

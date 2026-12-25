@@ -250,10 +250,10 @@ Every vertex now has a **weight** and you want the heaviest independent set. Pre
 
 ### Variants and extensions
 
-- **Maximum cliques listing** with Bron and Kerbosch.
+- **All largest groups of friends.** Bron–Kerbosch lists every clique that cannot grow. With a pivot it needs at most about `3^(n/3)` steps.
 - **Parameterised search:** a cover of size at most `k` in `O(2^k m)`.
 - **Colouring by inclusion and exclusion** in `O(2^n n)`.
-- **Hitting set**, the mirror of set cover.
+- **Hitting set.** Choose few elements so that each set contains one of them. Swap the roles of sets and elements, and it is set cover ([[DP-04.08]]).
 
 ### What to practise next
 

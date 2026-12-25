@@ -1,0 +1,25 @@
+{
+  "id": "SE-08",
+  "title": "Working as a team",
+  "aliases": ["code review", "pull request", "PR", "conventional comments", "estimation", "planning", "scope management", "Brooks's law", "async communication", "decision making", "DACI", "RACI", "technical debt", "bus factor", "psychological safety", "pair programming", "onboarding"],
+  "summaryLine": "Constructive code reviews and small PRs; planning, estimation and managing scope; clear written communication and decision making; technical debt, bus factor and psychological safety.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["SE-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SE-08.01", "SE-08.02", "SE-08.03", "SE-08.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Google Engineering Practices: How to do a code review", "url": "https://google.github.io/eng-practices/review/reviewer/", "kind": "reference" },
+    { "title": "Conventional Comments", "url": "https://conventionalcomments.org/", "kind": "reference" },
+    { "title": "Wikipedia: Technical debt", "url": "https://en.wikipedia.org/wiki/Technical_debt", "kind": "reference" },
+    { "title": "Wikipedia: Brooks's law", "url": "https://en.wikipedia.org/wiki/Brooks%27s_law", "kind": "reference" }
+  ],
+  "related": ["SE-01", "SE-02", "SE-03", "SE-07"]
+}

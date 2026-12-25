@@ -1,0 +1,25 @@
+{
+  "id": "NET-01",
+  "title": "How the internet works: layers and packets",
+  "aliases": ["internet", "packet", "TCP/IP", "TCP", "UDP", "IP address", "port", "DNS", "NAT", "HTTP", "HTTPS", "TLS"],
+  "summaryLine": "Packets and routers; the layered protocols; addresses, ports and names; and every step between typing a web address and seeing the page.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-01.01", "NET-01.02", "NET-01.03", "NET-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "MDN Web Docs: An overview of HTTP", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview", "kind": "reference" },
+    { "title": "Beej's Guide to Network Programming", "url": "https://beej.us/guide/bgnet/", "kind": "reference" },
+    { "title": "RFC 9293: Transmission Control Protocol", "url": "https://www.rfc-editor.org/rfc/rfc9293", "kind": "reference" },
+    { "title": "RFC 1034: Domain names, concepts and facilities", "url": "https://www.rfc-editor.org/rfc/rfc1034", "kind": "reference" }
+  ],
+  "related": ["OS-01", "ARC-01"]
+}

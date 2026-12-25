@@ -162,7 +162,7 @@ The depth-first walk gives the ears for free: each back edge, together with the 
 ### Mistakes and misconceptions
 
 > [!watch] Storing vertices on the pile instead of edges
-> A cut vertex is then popped with the first block and missing from the next.
+> In the sample graph, vertex 6 belongs to the block 6–7 and to the second triangle. If the pile holds vertices, 6 is taken off with the first block, and the triangle comes out as {4, 5}. An edge belongs to exactly one block, a vertex may belong to several. Put edges on the pile.
 
 > [!watch] Pushing back edges twice
 > The edge `3-1` of a triangle is seen from 3 and later again from 1. If both push it, the second copy comes after the triangle was popped, and it lands in the next block. Push only when `tin[to] < tin[v]`, seen from the lower end.
@@ -234,7 +234,7 @@ Everything becomes one block. The new ring runs over 3, 4, 6 and 7, and the tria
 <details class="answer">
 <summary>Partition</summary>
 
-Edges are split cleanly; vertices are shared at cut points.
+Each edge belongs to exactly one block, so the edges are split cleanly. A cut vertex belongs to several blocks.
 
 </details>
 
@@ -267,10 +267,10 @@ Ask whether every edge of the graph lies on at most one simple cycle. Predict th
 
 ### Variants and extensions
 
-- **Block-cut tree** next.
-- **Cactus graphs** and their dynamic programming.
+- **Block-cut tree.** It joins the blocks and the cut vertices to one tree. See [[GR-08.09]].
+- **Cactus graphs.** Each edge lies in at most one cycle, so a block is an edge or a cycle. That makes DP over blocks easy.
 - **Ear decompositions** build a block loop by loop.
-- **Vertex-disjoint paths** for larger numbers need flows.
+- **More than two separate ways.** For `k` ways without a common vertex, split each vertex and compute a flow ([[GR-10.05]]).
 
 ### What to practise next
 

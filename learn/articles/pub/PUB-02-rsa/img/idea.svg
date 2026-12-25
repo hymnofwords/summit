@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" role="img" aria-label="encrypt and decrypt">
+<title>encrypt and decrypt</title>
+<desc>Anyone raises the message to the public exponent and only the holder of the private exponent reverses it.</desc>
+<defs><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">encrypt and decrypt</text>
+<rect x="20" y="62" width="147" height="62" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="62" width="147" height="62" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="93.5" y="98.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">message m</text>
+<rect x="197" y="62" width="147" height="62" rx="10" fill="var(--dg-node)"/>
+<rect x="197" y="62" width="147" height="62" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="270.5" y="98.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">c = m^e mod n</text>
+<line x1="169" y1="93" x2="195" y2="93" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="188.2,97.2 195,93 188.2,88.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="374" y="62" width="147" height="62" rx="10" fill="var(--dg-node)"/>
+<rect x="374" y="62" width="147" height="62" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="447.5" y="98.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">m = c^d mod n</text>
+<line x1="346" y1="93" x2="372" y2="93" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="365.2,97.2 372,93 365.2,88.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="551" y="62" width="147" height="62" rx="10" fill="var(--dg-node)"/>
+<rect x="551" y="62" width="147" height="62" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="624.5" y="98.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">message</text>
+<line x1="523" y1="93" x2="549" y2="93" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="542.2,97.2 549,93 542.2,88.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

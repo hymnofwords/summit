@@ -179,7 +179,7 @@ Four corner sums answer it. Everything up to (80, 90) is 15. Take away what lies
 > The left strip must be `below(x1 - 1, ...)`. Using `x1` removes the points on the left edge: a query starting exactly at the point prints 0, not 3.
 
 > [!watch] Skipping the sort of the inner lists
-> `unique` then removes only adjacent repeats, and binary search fails. The checked build stops with an error.
+> The list of one outer node is `70 20 90 70`. `unique` compares only neighbours, so both 70s stay, and `lower_bound` searches in a list without order. It may return the place of another value, and the weight is added there. Sort each list first, then remove the repeats.
 
 > [!watch] A missing row weight
 > In `b.add(r, col, v)` instead of `v * r`, the rectangle query on a 3-row grid prints 18 instead of 9.
@@ -203,7 +203,7 @@ At most about `10 × 10 = 100`: ten outer cells, each with ten inner ones.
 <details class="answer">
 <summary>Fixed lists</summary>
 
-False. The sorted lists and tree sizes are fixed at construction.
+False. The sorted lists and the tree sizes are fixed when it is built, so a new point would have no slot.
 
 </details>
 
@@ -230,7 +230,7 @@ A segment tree of segment trees ([[DS-10.08]]). A maximum cannot be undone by su
 <details class="answer">
 <summary>Updates climb</summary>
 
-Updates use `i += i & -i` up to `n`. Going down is for queries.
+An update must reach all nodes that **cover** `r`, so it goes up: `i += i & -i`, up to `n`. Going down is for queries.
 
 </details>
 

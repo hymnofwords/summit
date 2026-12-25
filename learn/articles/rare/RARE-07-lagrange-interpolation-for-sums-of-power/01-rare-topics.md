@@ -362,7 +362,7 @@ Ask for `Σ_{i ≤ n} Σ_{j ≤ i} j^k`. Predict the degree before reading on: e
 ### Variants and extensions
 
 - **General points:** `O(m²)` formula, used in practice task 02.
-- **Coefficient recovery** by dividing the master product.
+- **The coefficients.** Divide the product of all `(x − xᵢ)` by one factor at a time. That gives all basis polynomials in `n²` steps ([[ALG-05.04]]).
 - **Shifting of sampling points** with one convolution, for `O(m log m)`.
 - **Fast interpolation** with a subproduct tree, `O(m log² m)`.
 - **Secret sharing:** the same uniqueness argument splits a secret among people.

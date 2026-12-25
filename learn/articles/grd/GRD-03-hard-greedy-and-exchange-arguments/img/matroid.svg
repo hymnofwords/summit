@@ -1,18 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Heaviest independent first">
-<title>Heaviest independent first</title>
-<desc>Keep an item unless it depends on kept ones.</desc>
-<rect x="36" y="80" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="101" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">sort by weight</text>
-<rect x="182" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">try add</text>
-<line x1="166" y1="102" x2="182" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="176,96 182,102 176,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="328" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="393" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">independent?</text>
-<line x1="312" y1="102" x2="328" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="322,96 328,102 322,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="474" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="539" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">keep</text>
-<line x1="458" y1="102" x2="474" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="468,96 474,102 468,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Two collections, one rule">
+<title>Two collections, one rule</title>
+<desc>Left: a triangle with edge weights 9, 2 and 1; the edge of weight 1 would close a ring. Right: the numbers 3, 2 and 1 with the same weights; 1 equals 3 XOR 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Two collections, one rule</text>
+<text x="160" y="54" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">roads: no ring</text>
+<text x="470" y="54" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">numbers: no XOR relation</text>
+<line x1="91.9" y1="175.2" x2="148.1" y2="104.8" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="111.41" y="137.728" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">9</text>
+<line x1="171.9" y1="104.8" x2="228.1" y2="175.2" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="208.59" y="137.728" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2</text>
+<line x1="221" y1="190" x2="99" y2="190" stroke="var(--dg-edge)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="160" y="205.6" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">1</text>
+<text x="390" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">number</text>
+<text x="460" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">weight</text>
+<text x="545" y="90" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">verdict</text>
+<line x1="350" y1="100" x2="600" y2="100" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<rect x="352" y="102" width="76" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="390" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">3 = 11</text>
+<text x="460" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
+<text x="545" y="120" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new: keep</text>
+<line x1="350" y1="130" x2="600" y2="130" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<rect x="352" y="132" width="76" height="26" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="390" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">2 = 10</text>
+<text x="460" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="545" y="150" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">new: keep</text>
+<line x1="350" y1="160" x2="600" y2="160" stroke="var(--dg-edge)" stroke-width="0.6"/>
+<text x="390" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1 = 01</text>
+<text x="460" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="545" y="180" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3 XOR 2: drop</text>
+<text x="160" y="238" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">9 + 2 = 11</text>
+<text x="475" y="238" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">9 + 2 = 11</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">heaviest first; keep what does not depend on what you already have</text>
+<rect x="61" y="171" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="80" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="141" y="71" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="160" y="95.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="221" y="171" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="240" y="195.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">C</text>
 </svg>

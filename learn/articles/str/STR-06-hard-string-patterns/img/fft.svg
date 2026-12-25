@@ -1,26 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Slide and score at once">
-<title>Slide and score at once</title>
-<desc>One product of two polynomials gives a score for every alignment.</desc>
-<rect x="140" y="40" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="166" y="65.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
-<rect x="200" y="40" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="226" y="65.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
-<rect x="260" y="40" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="286" y="65.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
-<rect x="320" y="40" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="346" y="65.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
-<rect x="380" y="40" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="406" y="65.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">b</text>
-<rect x="440" y="40" width="52" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="466" y="65.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
-<rect x="320" y="110" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="346" y="135.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">a</text>
-<rect x="380" y="110" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="406" y="135.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">?</text>
-<rect x="440" y="110" width="52" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="466" y="135.76" font-size="16" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-text)">c</text>
-<line x1="400" y1="160" x2="400" y2="196" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="394,190 400,196 406,190" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="330" y="196" width="140" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="400" y="218.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">score 0 = match</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Slide the pattern and add up the errors">
+<title>Slide the pattern and add up the errors</title>
+<desc>Text abcabc and pattern a, wildcard, c at the starts 0 to 3. The scores are 0, 14, 18 and 0.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Slide the pattern and add up the errors</text>
+<text x="138" y="73" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">text</text>
+<rect x="150" y="50" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="173" y="73.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="202" y="50" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="73.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<rect x="254" y="50" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="277" y="73.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c</text>
+<rect x="306" y="50" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="329" y="73.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="358" y="50" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="381" y="73.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">b</text>
+<rect x="410" y="50" width="46" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="433" y="73.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c</text>
+<rect x="150" y="106" width="46" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="173" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="202" y="106" width="46" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="225" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">?</text>
+<rect x="254" y="106" width="46" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="277" y="128.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c</text>
+<text x="480" y="128" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">0 + 0 + 0 = 0, match</text>
+<rect x="202" y="148" width="46" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="225" y="170.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">a</text>
+<rect x="254" y="148" width="46" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="277" y="170.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">?</text>
+<rect x="306" y="148" width="46" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="329" y="170.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">c</text>
+<text x="480" y="170" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">2 + 0 + 12 = 14</text>
+<rect x="254" y="190" width="46" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="277" y="212.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">a</text>
+<rect x="306" y="190" width="46" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="329" y="212.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">?</text>
+<rect x="358" y="190" width="46" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="381" y="212.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">c</text>
+<text x="480" y="212" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">12 + 0 + 6 = 18</text>
+<rect x="306" y="232" width="46" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="329" y="254.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">a</text>
+<rect x="358" y="232" width="46" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="381" y="254.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">?</text>
+<rect x="410" y="232" width="46" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="433" y="254.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">c</text>
+<text x="480" y="254" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">0 + 0 + 0 = 0, match</text>
+<text x="320" y="306" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">with a = 1, b = 2, c = 3, ? = 0; each term is p * t * (p - t)^2</text>
 </svg>

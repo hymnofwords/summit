@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="One exponent reaches the top">
-<title>One exponent reaches the top</title>
-<desc>For each prime, one of the two numbers carries the full power.</desc>
-<rect x="250" y="40" width="44" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="272" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0,0</text>
-<rect x="300" y="40" width="44" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="322" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0,1</text>
-<rect x="350" y="40" width="44" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="372" y="67.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0,2</text>
-<rect x="250" y="90" width="44" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="272" y="117.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1,0</text>
-<rect x="300" y="90" width="44" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="322" y="117.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1,1</text>
-<rect x="350" y="90" width="44" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="372" y="117.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1,2</text>
-<rect x="250" y="140" width="44" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="272" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2,0</text>
-<rect x="300" y="140" width="44" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="322" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2,1</text>
-<rect x="350" y="140" width="44" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="372" y="167.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2,2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="One of the two carries the full power">
+<title>One of the two carries the full power</title>
+<desc>For the prime 2 the exponent pairs from 0 to 2 with a 2 in them: five. For the prime 3 the pairs from 0 to 1 with a 1 in them: three.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">One of the two carries the full power</text>
+<text x="186" y="54" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">exponents of 2</text>
+<rect x="90" y="66" width="58" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="119" y="92.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0, 0</text>
+<rect x="154" y="66" width="58" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="183" y="92.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0, 1</text>
+<rect x="218" y="66" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="247" y="92.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0, 2</text>
+<rect x="90" y="114" width="58" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="119" y="140.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1, 0</text>
+<rect x="154" y="114" width="58" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="183" y="140.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">1, 1</text>
+<rect x="218" y="114" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="247" y="140.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1, 2</text>
+<rect x="90" y="162" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="119" y="188.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2, 0</text>
+<rect x="154" y="162" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="183" y="188.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2, 1</text>
+<rect x="218" y="162" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="247" y="188.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2, 2</text>
+<text x="434" y="54" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">exponents of 3</text>
+<rect x="370" y="66" width="58" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="399" y="92.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">0, 0</text>
+<rect x="434" y="66" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="463" y="92.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0, 1</text>
+<rect x="370" y="114" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="399" y="140.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1, 0</text>
+<rect x="434" y="114" width="58" height="42" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="463" y="140.04" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1, 1</text>
+<text x="186" y="236" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5 good pairs</text>
+<text x="434" y="188" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3 good pairs</text>
+<text x="320" y="266" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5 * 3 = 15 ordered, (15 + 1) / 2 = 8 unordered</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">12 = 2^2 * 3; the choices for the two primes are independent</text>
 </svg>

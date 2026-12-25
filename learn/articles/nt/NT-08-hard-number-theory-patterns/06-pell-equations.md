@@ -276,10 +276,10 @@ Find the largest solution with `x ≤ 10^18`. Predict. Climb the recurrence whil
 
 ### Variants and extensions
 
-- **Negative Pell.**
-- **General right side.**
-- **Square triangular numbers.**
-- **Matrix form.**
+- **Negative Pell.** `x² − n·y² = −1` has solutions exactly if the period of the continued fraction of `√n` is odd. For `n = 2`: `1² − 2·1² = −1`.
+- **Other right sides.** For `x² − n·y² = c`, find the small solutions by search. Multiplying by the basic solution gives all others.
+- **Square triangular numbers.** `k(k + 1)/2 = y²` becomes `(2k + 1)² − 2(2y)² = 1`. The first are 1, 36 and 1225.
+- **Matrix.** `(x, y)` goes to `(x₁x + n·y₁y, y₁x + x₁y)`. Matrix powers give the `k`-th solution modulo a prime ([[ALG-01.02]]).
 
 ### What to practise next
 

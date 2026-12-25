@@ -225,7 +225,7 @@ State (row, column) with both below 10^6.
 <details class="answer">
 <summary>Multiply by a number above the column range</summary>
 
-`row · 1,000,000 + column`, stored in a 64-bit integer.
+`row · 1,000,000 + column`, stored in a 64-bit integer. The largest key is almost 10^12, too much for an `int`.
 
 </details>
 

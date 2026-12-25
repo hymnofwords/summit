@@ -1,0 +1,24 @@
+{
+  "id": "AI-05",
+  "title": "Trees, forests and boosting",
+  "aliases": ["decision tree", "ID3", "CART", "Gini impurity", "entropy", "information gain", "bagging", "random forest", "OOB error", "AdaBoost", "gradient boosting", "XGBoost"],
+  "summaryLine": "Decision trees (ID3, C4.5, CART), pruning and bagging, Random Forests with feature subsampling and OOB validation, and boosting from AdaBoost to gradient boosting and XGBoost.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["AI-01", "AI-04"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-05.01", "AI-05.02", "AI-05.03", "AI-05.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Hastie, Tibshirani & Friedman: Elements of Statistical Learning (free PDF)", "url": "https://hastie.su.domains/ElemStatLearn/", "kind": "reference" },
+    { "title": "scikit-learn user guide: Ensemble methods", "url": "https://scikit-learn.org/stable/modules/ensemble.html", "kind": "reference" },
+    { "title": "XGBoost Documentation: Introduction to Boosted Trees", "url": "https://xgboost.readthedocs.io/en/stable/tutorials/model.html", "kind": "reference" }
+  ],
+  "related": ["AI-01", "AI-04", "AI-06"]
+}

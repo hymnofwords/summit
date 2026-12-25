@@ -1,28 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="The path bites its tail">
-<title>The path bites its tail</title>
-<desc>Values modulo a hidden factor repeat long before values modulo n.</desc>
-<rect x="478" y="105" width="44" height="30" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="500" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<rect x="454.57" y="161.567" width="44" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="476.57" y="182.327" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<rect x="398.004" y="185" width="44" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="420.004" y="205.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
-<rect x="341.435" y="161.572" width="44" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="363.435" y="182.332" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">6</text>
-<rect x="318" y="105.007" width="44" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="340" y="125.767" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">7</text>
-<rect x="341.425" y="48.438" width="44" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="363.425" y="69.198" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">8</text>
-<rect x="397.989" y="25" width="44" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="419.989" y="45.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">9</text>
-<rect x="454.559" y="48.4223" width="44" height="30" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="476.559" y="69.1823" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">10</text>
-<rect x="30" y="105" width="90" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="75" y="131.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<rect x="134" y="105" width="90" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="179" y="131.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<line x1="120" y1="126" x2="134" y2="126" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="128,120 134,126 128,132" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="220" y1="126" x2="318" y2="126" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="312,120 318,126 312,132" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="Four different numbers, one shadow">
+<title>Four different numbers, one shadow</title>
+<desc>Modulo 91 the walk goes 2, 5, 26, 40, 54 and back to 5. Modulo 7 it goes from 2 to 5 and stays there. The difference 26 minus 5 is 21, divisible by 7.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Four different numbers, one shadow</text>
+<line x1="82" y1="130" x2="125" y2="130" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="117.1,134.3 125.0,130.0 117.1,125.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="167.4" y1="116.6" x2="200.2" y2="91.3" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="196.6,99.5 200.2,91.3 191.3,92.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="237.4" y1="89.4" x2="270.2" y2="114.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="261.3,113.3 270.2,114.7 266.6,106.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="272.6" y1="143.4" x2="239.8" y2="168.7" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="243.4,160.5 239.8,168.7 248.7,167.3" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="202.6" y1="170.6" x2="169.8" y2="145.3" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="178.7,146.7 169.8,145.3 173.4,153.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="180" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">modulo 91: a loop of 4</text>
+<line x1="452" y1="130" x2="515" y2="130" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="507.1,134.3 515.0,130.0 507.1,125.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M531 110 C510 74 570 74 549 107" fill="none" stroke="var(--dg-accent)" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="548.3,98.0 549.0,107.0 556.2,101.6" fill="none" stroke="var(--dg-accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="485" y="232" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">modulo 7: a loop of 1</text>
+<text x="320" y="262" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">26 - 5 = 21 and gcd(21, 91) = 7</text>
+<text x="320" y="296" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">5, 26, 40, 54 all leave 5 modulo 7: the shadow meets much earlier</text>
+<rect x="38" y="108" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="128" y="108" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="150" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<rect x="198" y="54" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="220" y="81.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">26</text>
+<rect x="268" y="108" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="290" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">40</text>
+<rect x="198" y="162" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="220" y="189.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">54</text>
+<rect x="408" y="108" width="44" height="44" rx="22.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="430" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
+<rect x="518" y="108" width="44" height="44" rx="22.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="540" y="135.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
 </svg>

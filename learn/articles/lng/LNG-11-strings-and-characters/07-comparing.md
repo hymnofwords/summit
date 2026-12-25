@@ -195,7 +195,7 @@ Always state the tie-breaker explicitly inside your comparator so equal-length w
 > `"-10"` is smaller than `"-9"`, the **opposite** of unsigned comparison! Handle signs before length.
 
 > [!watch] Writing `if ("abc" == "abc")` on two raw literals
-> Compares pointer addresses, not text (compilers may merge or separate them). Make at least one side `std::string`.
+> This asks whether the two texts stand at the same **address**, not whether they are equal. The compiler may store equal literals once or twice, so the result can be true today and false with another compiler. Make one side a string: `string("abc") == "abc"` compares the letters.
 
 > [!watch] Passing `string a, string b` by value into a `sort` comparator
 > Copies both strings on every single comparison inside `sort` (`O(n * L * log n)` allocations → TLE!). Always write `const string& a, const string& b`!
@@ -247,7 +247,7 @@ Strip leading zeros first (leaving `"0"` if all digits were zero): `"00042"` →
 <details class="answer">
 <summary>Remember negative magnitude flips the order</summary>
 
-`"-10"` is strictly smaller than `"-2"`. When both start with `'-'`, flip the result of `numericLess(b_abs, a_abs)`.
+`"-10"` is smaller. Without the minus signs, `2 < 10`, and for negative numbers the order turns round: exchange the two arguments of `numericLess`.
 
 </details>
 

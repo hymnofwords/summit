@@ -1,0 +1,35 @@
+{
+  "id": "PUB-04",
+  "title": "Encrypting to a public key",
+  "aliases": [
+    "hybrid encryption",
+    "KEM",
+    "ECIES",
+    "HPKE",
+    "identity-based encryption"
+  ],
+  "summaryLine": "Send data of any size to someone's public key with a modern design.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [
+    "PUB-02 (forward)",
+    "PUB-03 (forward)",
+    "SYM-05 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-04.01",
+    "PUB-04.02",
+    "PUB-04.03",
+    "PUB-04.04"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [],
+  "related": []
+}

@@ -180,7 +180,7 @@ The program was compared with a brute-force program that, for each node, follows
 > A global array carries the previous test's values. The first test passes, the second is wrong, and the sample alone does not show it.
 
 > [!watch] Mixed `cin` and `scanf`
-> After `ios::sync_with_stdio(false)`, mixing the two readers makes them see the input in a different order. Use one.
+> You read `n` with `cin` and the edges with `scanf`. After `ios::sync_with_stdio(false)`, `cin` fetches a large block of the input for itself. `scanf` then begins somewhere behind it, and edges are missing. On a small file it may read nothing at all. Use one of the two in the whole program.
 
 > [!watch] A loop or repeated pair that the format allows
 > A formula that assumes simple graphs gives the wrong answer on the loop `1 1`. Read the constraints for loops and repeated pairs before choosing the formula.

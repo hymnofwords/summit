@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" role="img" aria-label="Leader-based replication with synchronous and asynchronous followers and the stale read window">
+<title>Leader-based replication: sync vs async and stale reads</title>
+<desc>A client writes to the Leader, which ships WAL entries synchronously to Follower 1 (waiting for ack before replying OK) and asynchronously to Follower 2 (creating a replication lag window where a read returns stale data).</desc>
+<text x="360" y="22" font-size="13.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Leader-Based Replication: Sync vs Async &amp; the Stale Read Window</text>
+
+<rect x="28" y="96" width="112" height="68" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="84" y="124" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Client</text>
+<text x="84" y="141" font-size="9.2" text-anchor="middle" fill="var(--dg-muted)">1. write x = 42</text>
+<text x="84" y="154" font-size="9.2" text-anchor="middle" fill="var(--dg-muted)">4. read x → stale!</text>
+
+<rect x="242" y="88" width="144" height="84" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.9"/>
+<text x="314" y="114" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Leader (Primary)</text>
+<text x="314" y="132" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">Accepts ALL writes</text>
+<rect x="256" y="141" width="116" height="20" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1"/>
+<text x="314" y="155" font-size="9" font-weight="700" text-anchor="middle" fill="var(--dg-text)">WAL: [x=41][x=42]</text>
+
+<rect x="506" y="48" width="184" height="68" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="598" y="72" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Follower 1 (SYNC)</text>
+<text x="598" y="88" font-size="9.2" text-anchor="middle" fill="var(--dg-muted)">WAL: [x=41][x=42] (up to date)</text>
+<text x="598" y="103" font-size="9" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Acks before Leader OK</text>
+
+<rect x="506" y="150" width="184" height="68" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="598" y="174" font-size="11.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Follower 2 (ASYNC)</text>
+<text x="598" y="190" font-size="9.2" text-anchor="middle" fill="var(--dg-muted)">WAL: [x=41]  (lags!)</text>
+<text x="598" y="205" font-size="9" font-weight="700" text-anchor="middle" fill="var(--dg-edge-hi)">Returns old x = 41!</text>
+
+<line x1="140" y1="116" x2="240" y2="116" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="233,111 241,116 233,121" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="108" font-size="9.2" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1. WRITE x=42</text>
+
+<line x1="242" y1="140" x2="142" y2="140" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="149,135 141,140 149,145" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="192" y="156" font-size="9" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3. OK (after F1)</text>
+
+<line x1="386" y1="106" x2="504" y2="78" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="496,75 504,78 498,84" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="442" y="80" font-size="8.8" font-weight="700" text-anchor="middle" fill="var(--dg-text)">2. ship WAL (sync)</text>
+<line x1="506" y1="92" x2="388" y2="120" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="396,123 388,120 394,114" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="454" y="118" font-size="8.6" text-anchor="middle" fill="var(--dg-muted)">ACK</text>
+
+<line x1="386" y1="152" x2="504" y2="180" stroke="var(--dg-muted)" stroke-width="1.7" stroke-dasharray="4 3"/>
+<polyline points="498,174 504,180 496,183" fill="none" stroke="var(--dg-muted)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="444" y="182" font-size="8.8" text-anchor="middle" fill="var(--dg-muted)">async WAL stream</text>
+
+<path d="M 84 164 L 84 228 L 598 228 L 598 218" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-dasharray="5 3"/>
+<polyline points="593,225 598,218 603,225" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="244" font-size="9.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4. Read-after-write hit on lagging F2 returns stale x=41 (fix: route writer's reads to Leader)</text>
+</svg>

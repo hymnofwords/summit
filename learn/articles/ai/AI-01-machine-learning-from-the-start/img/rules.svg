@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Writing rules compared with learning from examples">
+<title>Writing rules compared with learning from examples</title>
+<desc>In ordinary programming a person writes the rules and the computer applies them to data. In machine learning the computer is given data and answers and produces the rules, called a model.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">who writes the rule?</text>
+<text x="20" y="58" font-size="13" font-weight="600" text-anchor="start" fill="var(--cerulean)">ordinary program</text>
+<rect x="20" y="70" width="210" height="36" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="70" width="210" height="36" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="125" y="92.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">data</text>
+<line x1="234" y1="88" x2="300" y2="110" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="292.2,111.8 300,110 294.9,103.9" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="114" width="210" height="36" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="114" width="210" height="36" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="125" y="136.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">rules (written by a person)</text>
+<line x1="234" y1="132" x2="300" y2="110" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="294.9,116.1 300,110 292.2,108.2" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="304" y="80" width="140" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="304" y="80" width="140" height="60" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="374" y="115.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">computer</text>
+<line x1="448" y1="110" x2="520" y2="110" stroke="var(--cerulean)" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="513.2,114.2 520,110 513.2,105.8" fill="none" stroke="var(--cerulean)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="524" y="80" width="176" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="524" y="80" width="176" height="60" rx="10" fill="var(--cerulean)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="612" y="115.04" font-size="14" font-weight="700" text-anchor="middle" fill="#0a0e16">answers</text>
+<text x="20" y="188" font-size="13" font-weight="600" text-anchor="start" fill="var(--ok-text)">machine learning</text>
+<rect x="20" y="200" width="210" height="36" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="200" width="210" height="36" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="125" y="222.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">data</text>
+<line x1="234" y1="218" x2="300" y2="240" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="292.2,241.8 300,240 294.9,233.9" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="244" width="210" height="36" rx="10" fill="var(--dg-node)"/>
+<rect x="20" y="244" width="210" height="36" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="125" y="266.68" font-size="13" font-weight="700" text-anchor="middle" fill="var(--dg-text)">answers (examples)</text>
+<line x1="234" y1="262" x2="300" y2="240" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="294.9,246.1 300,240 292.2,238.2" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="304" y="210" width="140" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="304" y="210" width="140" height="60" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="374" y="245.04" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">training</text>
+<line x1="448" y1="240" x2="520" y2="240" stroke="var(--ok-text)" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="513.2,244.2 520,240 513.2,235.8" fill="none" stroke="var(--ok-text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="524" y="210" width="176" height="60" rx="10" fill="var(--dg-node)"/>
+<rect x="524" y="210" width="176" height="60" rx="10" fill="var(--ok-text)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="612" y="245.04" font-size="14" font-weight="700" text-anchor="middle" fill="#0a0e16">model: the rule</text>
+</svg>

@@ -280,10 +280,10 @@ Additionally, no guest may sit in their own seat. Predict. In the loop, skip `v 
 
 ### Variants and extensions
 
-- **Matrix power** for huge `n`.
+- **Huge `n`.** If each item may move only a few places, the state is a small mask of used places. Then matrix powers do `n = 10¹⁸` ([[ALG-01.06]]).
 - **Broken profile DP** for tilings, the same idea on grids.
-- **Permanent** computation for general allowed matrices.
-- **Rook polynomials** for boards of forbidden cells.
+- **Any allowed table.** The number of allowed permutations is the permanent of a 0/1 matrix. A DP over masks needs `n·2ⁿ` steps ([[DP-04.04]]).
+- **Few forbidden squares.** Then inclusion–exclusion over rooks on these squares is faster than masks ([[CMB-04.01]]).
 
 ### What to practise next
 

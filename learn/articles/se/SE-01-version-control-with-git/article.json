@@ -1,0 +1,25 @@
+{
+  "id": "SE-01",
+  "title": "Version control with Git",
+  "aliases": ["Git", "version control", "commit", "DAG", "blob", "tree", "HEAD", "staging area", "index", "branch", "merge", "fast-forward", "three-way merge", "merge conflict", "rebase", "interactive rebase", "cherry-pick", "reset", "revert", "reflog", "bisect", "stash", "trunk-based development", "GitHub Flow"],
+  "summaryLine": "Git's content-addressable object store and commit DAG; working tree, staging index and HEAD; branching, merging and conflicts; rebasing and cherry-picking; reflog recovery and team workflows.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SE-01.01", "SE-01.02", "SE-01.03", "SE-01.04", "SE-01.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Pro Git (official free book)", "url": "https://git-scm.com/book/en/v2", "kind": "reference" },
+    { "title": "Git Reference Manual", "url": "https://git-scm.com/docs", "kind": "reference" },
+    { "title": "Oh Shit, Git!?!", "url": "https://ohshitgit.com/", "kind": "reference" },
+    { "title": "Learn Git Branching (interactive)", "url": "https://learngitbranching.js.org/", "kind": "reference" }
+  ],
+  "related": ["SE-07", "SE-08", "HSH-01", "GR-03"]
+}

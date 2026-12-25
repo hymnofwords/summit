@@ -259,9 +259,9 @@ Replace `C(i, k)` by `C(i, k) x C(n - i, m)` and sum over `i`. Predict. It is an
 
 ### Variants and extensions
 
-- **Generating functions** prove identities mechanically.
-- **Absorption and symmetry** rules for simplification.
-- **Offline partial row sums** by moving pointers.
+- **Proof by generating functions.** Compare coefficients of `(1 + x)ᵐ(1 + x)ⁿ = (1 + x)ᵐ⁺ⁿ`. Vandermonde's identity appears ([[ALG-05.01]]).
+- **Two rules for tidying up.** `k·C(n, k) = n·C(n − 1, k − 1)` pulls a factor out of a sum. `C(n, k) = C(n, n − k)` turns the index round.
+- **Many partial row sums.** For `S(n, k) = C(n, 0) + … + C(n, k)`: `S(n + 1, k) = 2S(n, k) − C(n, k)`. Sort the queries and move `n` and `k` step by step, as in Mo's algorithm ([[DS-11.04]]).
 - **Stirling and Eulerian numbers** have their own identities.
 
 ### What to practise next

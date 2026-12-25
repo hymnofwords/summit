@@ -290,10 +290,10 @@ The grid wraps around, and you may scroll it as well as turn it. Predict the dif
 
 ### Variants and extensions
 
-- **Cycle index polynomials** for general groups.
+- **Any group of moves.** List the moves by their cycle lengths. This list, written as a polynomial, is the cycle index ([[CMB-05.01]]).
 - **Triangle and hexagon boards** with their own turns.
-- **Counting with colour limits** by DP.
-- **Canonical forms** as the brute-force check.
+- **A fixed number of each colour.** For a move, each cycle gets one colour. Count the ways with a small knapsack over the cycles.
+- **A check by force.** For tiny sizes, turn every colouring in all ways, keep the smallest version, and count the different ones.
 
 ### What to practise next
 

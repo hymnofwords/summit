@@ -158,7 +158,7 @@ What does a group (6,2) mean?
 <details class="answer">
 <summary>Multiplicity</summary>
 
-Two distinct starting positions give the same OR or AND value six.
+Two different starting positions give the value six. They share one group, because equal values behave alike in every later step.
 
 </details>
 

@@ -1,0 +1,25 @@
+{
+  "id": "OS-01",
+  "title": "What an operating system does",
+  "aliases": ["operating system", "kernel", "system call", "user mode", "process", "stack and heap", "interrupt", "context switch", "booting"],
+  "summaryLine": "What the OS hides and shares; kernel mode and system calls; how a program becomes a process with a stack and a heap; interrupts, time slices and booting.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-24",
+  "hard": false,
+  "prereqs": [],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["OS-01.01", "OS-01.02", "OS-01.03", "OS-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Operating Systems: Three Easy Pieces (free online book)", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/", "kind": "reference" },
+    { "title": "Wikipedia: System call", "url": "https://en.wikipedia.org/wiki/System_call", "kind": "reference" },
+    { "title": "Wikipedia: Interrupt", "url": "https://en.wikipedia.org/wiki/Interrupt", "kind": "reference" },
+    { "title": "The Linux man-pages project", "url": "https://www.kernel.org/doc/man-pages/", "kind": "reference" }
+  ],
+  "related": ["ARC-01"]
+}

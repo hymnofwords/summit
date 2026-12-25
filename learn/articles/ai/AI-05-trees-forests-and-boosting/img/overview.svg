@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Decision tree axis-aligned splits and Random Forest majority voting">
+<title>Decision Tree Splits and Random Forest Ensemble</title>
+<desc>Left side shows a 2D feature space split by axis-aligned thresholds into regions A, B, and C. Right side shows three bagged decision trees voting to output final class A.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Axis-Aligned Decision Tree Splits &amp; Random Forest Voting</text>
+<!-- Left: 2D Axis-aligned split plot -->
+<text x="172" y="54" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">CART Feature-Space Partition</text>
+<rect x="64" y="68" width="220" height="170" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<!-- Region fills -->
+<rect x="65" y="69" width="96" height="168" fill="var(--dg-node-hi)"/>
+<!-- Split lines -->
+<line x1="162" y1="68" x2="162" y2="238" stroke="var(--dg-accent)" stroke-width="2"/>
+<line x1="162" y1="154" x2="284" y2="154" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="162" y="254" font-size="11" text-anchor="middle" fill="var(--dg-accent)">x₁ = t₁</text>
+<text x="304" y="158" font-size="11" text-anchor="middle" fill="var(--dg-edge-hi)">x₂=t₂</text>
+<!-- Region labels + sample points -->
+<text x="112" y="102" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Region A</text>
+<circle cx="90" cy="134" r="4" fill="var(--dg-accent)"/>
+<circle cx="122" cy="166" r="4" fill="var(--dg-accent)"/>
+<circle cx="100" cy="200" r="4" fill="var(--dg-accent)"/>
+<text x="223" y="96" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Region B</text>
+<rect x="192" y="114" width="8" height="8" fill="var(--dg-edge-hi)"/>
+<rect x="238" y="120" width="8" height="8" fill="var(--dg-edge-hi)"/>
+<text x="223" y="182" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Region C</text>
+<circle cx="196" cy="206" r="4" fill="var(--dg-muted)"/>
+<circle cx="244" cy="212" r="4" fill="var(--dg-muted)"/>
+<!-- Divider -->
+<line x1="342" y1="46" x2="342" y2="258" stroke="var(--dg-node-line)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<!-- Right: Random Forest Bagging & Voting -->
+<text x="524" y="54" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Random Forest (Bagged Ensemble)</text>
+<!-- Tree boxes -->
+<rect x="372" y="74" width="128" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="436" y="93" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Tree 1 (sample 1)</text>
+<text x="436" y="110" font-size="11" text-anchor="middle" fill="var(--dg-accent)">votes: Class A</text>
+<rect x="372" y="132" width="128" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="436" y="151" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Tree 2 (sample 2)</text>
+<text x="436" y="168" font-size="11" text-anchor="middle" fill="var(--dg-accent)">votes: Class A</text>
+<rect x="372" y="190" width="128" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="436" y="209" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Tree 3 (sample 3)</text>
+<text x="436" y="226" font-size="11" text-anchor="middle" fill="var(--dg-muted)">votes: Class B</text>
+<!-- Converging arrows -->
+<line x1="500" y1="96" x2="554" y2="146" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="500" y1="154" x2="554" y2="154" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="500" y1="212" x2="554" y2="162" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<polyline points="547,148 554,154 547,160" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Majority vote output -->
+<rect x="558" y="122" width="132" height="64" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="624" y="146" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Majority Vote</text>
+<text x="624" y="168" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Class A (2 / 3)</text>
+<text x="524" y="254" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Averaging decorrelated trees cuts variance</text>
+</svg>

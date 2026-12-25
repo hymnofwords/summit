@@ -287,10 +287,10 @@ Each query names any vertex and a new `x`, after the tree is fixed. Predict. Ans
 
 ### Variants and extensions
 
-- **Persistent** Li Chao for online path queries.
-- **Heavy-light** with hulls for path queries.
-- **Rollback disjoint sets** in the same pattern.
-- **Time segment trees** for deletions.
+- **Answers at once.** A persistent Li Chao tree gives each vertex the version of its root path. Then queries need not wait for the DFS.
+- **Any path, not only from the root.** Split the path into heavy chains, with one hull per segment-tree node ([[TR-07.04]]).
+- **The same pattern with groups.** A DSU with rollback also undoes its changes when the DFS leaves a vertex ([[DS-14.02]]).
+- **Lines with a lifetime.** Put each line into a segment tree over time and walk that tree ([[DS-14.03]]).
 
 ### What to practise next
 

@@ -1,0 +1,25 @@
+{
+  "id": "CMP-01",
+  "title": "What a compiler does, stage by stage",
+  "aliases": ["compiler pipeline", "frontend", "middle-end", "backend", "intermediate representation", "IR", "interpreter", "bytecode VM", "JIT", "AOT", "bootstrapping", "T-diagram", "trusting trust", "source spans"],
+  "summaryLine": "Frontend, middle-end and backend stages traced on a concrete expression; AOT vs bytecode VMs vs JITs; diagnostics and source spans; and self-hosting bootstrapping.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-01", "PL-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["CMP-01.01", "CMP-01.02", "CMP-01.03", "CMP-01.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Compiler", "url": "https://en.wikipedia.org/wiki/Compiler", "kind": "reference" },
+    { "title": "Crafting Interpreters", "url": "https://craftinginterpreters.com/", "kind": "reference" },
+    { "title": "Reflections on Trusting Trust (Ken Thompson, 1984)", "url": "https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf", "kind": "reference" },
+    { "title": "LLVM Architecture", "url": "https://llvm.org/docs/", "kind": "reference" }
+  ],
+  "related": ["CMP-02", "CMP-03", "CMP-04", "CMP-05", "CMP-06"]
+}

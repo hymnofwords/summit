@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Virtual-to-physical address translation showing VPN lookup in TLB fast path and Page Table slow path combined with page offset">
+<title>Virtual-to-Physical Address Translation and TLB</title>
+<desc>A virtual address splits into a Virtual Page Number (VPN) and page Offset. The MMU first checks the TLB cache; on a TLB hit it outputs the Physical Frame Number (PFN) immediately, and on a miss it walks the Page Table in RAM. The PFN concatenates with the unchanged Offset to form the physical address.</desc>
+<text x="360" y="25" font-size="14" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Virtual-to-Physical Translation &amp; TLB Fast Path</text>
+
+<!-- Virtual Address -->
+<text x="200" y="54" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Virtual Address (CPU)</text>
+<rect x="86" y="62" width="134" height="34" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="153" y="83" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-accent)">VPN</text>
+<rect x="220" y="62" width="94" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="267" y="83" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">Offset</text>
+
+<!-- VPN -> TLB -->
+<line x1="153" y1="96" x2="153" y2="128" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="149,121 153,128 157,121" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- TLB Fast Path -->
+<rect x="64" y="130" width="178" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="153" y="152" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">TLB (HW Cache)</text>
+<text x="153" y="169" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">VPN → PFN · flags</text>
+<text x="153" y="183" font-size="11" text-anchor="middle" fill="var(--dg-muted)">fast path: ~1 ns</text>
+
+<!-- TLB HIT -> PFN -->
+<line x1="153" y1="190" x2="153" y2="228" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="149,221 153,228 157,221" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="108" y="213" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-accent)">TLB HIT</text>
+
+<!-- TLB MISS -> Page Table -->
+<line x1="242" y1="160" x2="424" y2="160" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-dasharray="5 3"/>
+<polyline points="417,155 424,160 417,165" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="294" y="140" width="84" height="17" rx="3" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="0.8"/>
+<text x="336" y="152" font-size="11" text-anchor="middle" fill="var(--dg-muted)">TLB MISS</text>
+
+<!-- Page Table in RAM -->
+<rect x="426" y="116" width="234" height="86" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge-hi)" stroke-width="1.4"/>
+<text x="543" y="138" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Page Table (in RAM)</text>
+<text x="543" y="156" font-size="11" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-muted)">index = VPN · P R W U bits</text>
+<text x="543" y="174" font-size="11" text-anchor="middle" fill="var(--dg-muted)">slow path: 1–4 RAM reads</text>
+<text x="543" y="191" font-size="11" text-anchor="middle" fill="var(--dg-accent)">P=0 → page fault trap!</text>
+
+<!-- Page Table -> PFN (and refill TLB note) -->
+<polyline points="543,202 543,247 316,247" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="323,243 316,247 323,251" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="434" y="239" font-size="11" text-anchor="middle" fill="var(--dg-muted)">PFN (also refills TLB)</text>
+
+<!-- Offset unchanged straight down -->
+<line x1="267" y1="96" x2="267" y2="228" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<polyline points="263,221 267,228 271,221" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="116" font-size="11" text-anchor="middle" fill="var(--dg-muted)">unchanged</text>
+
+<!-- Physical Address -->
+<rect x="86" y="230" width="134" height="34" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="153" y="251" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-accent)">PFN</text>
+<rect x="220" y="230" width="94" height="34" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.2"/>
+<text x="267" y="251" font-size="12" font-weight="700" font-family="ui-monospace, Consolas, monospace" text-anchor="middle" fill="var(--dg-text)">Offset</text>
+<text x="200" y="280" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Physical Address (DRAM)</text>
+</svg>

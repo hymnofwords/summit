@@ -153,7 +153,7 @@ A general rule: **if the step fails because the smaller problem is slightly diff
 > "It works for 2, 4 and 8, so it always works" is a guess. The step from any `k − 1` to `k` is the proof, and it is also the program.
 
 > [!watch] Copying large boards in the recursion
-> Passing the board by value copies `4^k` cells in each call. Pass a reference and the position of the part.
+> A board of size 2^10 has about a million cells, and the recursion makes 349,525 calls. If the board is passed **by value**, each call copies it: more than 3·10^11 cells. The picture is right for size 8 and never appears for 1024. Pass a reference, the corner of the part and its size.
 
 ### Check yourself
 

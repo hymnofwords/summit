@@ -1,20 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="A bracket string as a mountain path">
-<title>A bracket string as a mountain path</title>
-<desc>The string ( ) ) ( ( ) drawn as steps up and down. It dips below ground after three characters; mirroring those three steps gives a path that ends two units higher.</desc>
-<line x1="60" y1="150" x2="580" y2="150" stroke="var(--dg-edge)" stroke-width="1.5"/>
-<line x1="90" y1="150" x2="166" y2="108" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<line x1="166" y1="108" x2="242" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<line x1="242" y1="150" x2="318" y2="192" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<line x1="318" y1="192" x2="394" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<line x1="394" y1="150" x2="470" y2="108" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<line x1="470" y1="108" x2="546" y2="150" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
-<line x1="90" y1="150" x2="166" y2="192" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
-<line x1="166" y1="192" x2="242" y2="150" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
-<line x1="242" y1="150" x2="318" y2="108" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
-<line x1="318" y1="108" x2="394" y2="66" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
-<line x1="394" y1="66" x2="470" y2="24" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
-<line x1="470" y1="24" x2="546" y2="66" stroke="var(--dg-bad)" stroke-width="2.5" stroke-dasharray="5 4"/>
-<text x="318" y="215.1" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">first dip</text>
-<text x="320" y="225" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">solid: ())(() ; dashed: the start mirrored, so the path ends at +2</text>
-<text x="320" y="248" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bad paths to 0 match all paths to +2, one for one</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" aria-label="Mirror the start, and a bad path ends at 2">
+<title>Mirror the start, and a bad path ends at 2</title>
+<desc>A solid path closes, opens and dips below the line at step 3. The dashed path mirrors the first three steps and ends at plus 2.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Mirror the start, and a bad path ends at 2</text>
+<line x1="60" y1="160" x2="580" y2="160" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<polyline points="90.0,160.0 166.0,120.0 242.0,160.0 318.0,200.0 394.0,160.0 470.0,120.0 546.0,160.0" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="90.0,160.0 166.0,200.0 242.0,160.0 318.0,120.0 394.0,80.0 470.0,40.0 546.0,80.0" fill="none" stroke="var(--dg-bad)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="318" cy="200" r="5" fill="var(--dg-bad)" stroke="none"/>
+<text x="330" y="214" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-bad)">first dip</text>
+<text x="560" y="85" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-bad)">+2</text>
+<text x="560" y="152" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">0</text>
+<text x="320" y="246" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">solid: ())(()   dashed: all steps up to the dip exchanged</text>
+<text x="320" y="276" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">bad paths to 0 match all paths to +2, one for one</text>
 </svg>

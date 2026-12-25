@@ -1,0 +1,24 @@
+{
+  "id": "AI-03",
+  "title": "Knowledge, logic and uncertainty",
+  "aliases": ["Bayesian network", "Bayes net", "d-separation", "Markov blanket", "variable elimination", "HMM", "hidden Markov model", "Viterbi algorithm", "forward-backward", "MDP", "Markov decision process", "value iteration", "knowledge base"],
+  "summaryLine": "Logical knowledge bases with forward/backward chaining, Bayesian networks and d-separation, Markov models and HMMs with Viterbi/forward algorithms, and Markov decision processes.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["PRB-01", "TOC-07"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-03.01", "AI-03.02", "AI-03.03", "AI-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Stuart Russell & Peter Norvig: Artificial Intelligence: A Modern Approach", "url": "https://aima.cs.berkeley.edu/", "kind": "reference" },
+    { "title": "Daphne Koller & Nir Friedman: Probabilistic Graphical Models", "url": "https://mitpress.mit.edu/9780262013192/probabilistic-graphical-models/", "kind": "reference" },
+    { "title": "Wikipedia: Bayesian network", "url": "https://en.wikipedia.org/wiki/Bayesian_network", "kind": "reference" }
+  ],
+  "related": ["TOC-07", "PRB-01", "AI-02", "AI-10", "DP-01"]
+}

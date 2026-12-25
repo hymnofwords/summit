@@ -1,0 +1,25 @@
+{
+  "id": "PL-05",
+  "title": "Functional programming",
+  "aliases": ["functional programming", "lambda calculus", "beta reduction", "Church numerals", "Y combinator", "referential transparency", "immutability", "persistent data structures", "structural sharing", "HAMT", "higher-order functions", "currying", "fold", "tail call optimization", "functor", "applicative", "monad", "Kleisli composition"],
+  "summaryLine": "Lambda calculus and reduction orders, purity and persistent data structures, higher-order functions and tail calls, and functors, applicatives and monads with their laws.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["PL-01", "PL-02", "PL-03"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["PL-05.01", "PL-05.02", "PL-05.03", "PL-05.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Lambda calculus", "url": "https://en.wikipedia.org/wiki/Lambda_calculus", "kind": "reference" },
+    { "title": "Wikipedia: Persistent data structure", "url": "https://en.wikipedia.org/wiki/Persistent_data_structure", "kind": "reference" },
+    { "title": "Wikipedia: Monad (functional programming)", "url": "https://en.wikipedia.org/wiki/Monad_(functional_programming)", "kind": "reference" },
+    { "title": "Wikipedia: Tail call", "url": "https://en.wikipedia.org/wiki/Tail_call", "kind": "reference" }
+  ],
+  "related": ["PL-01", "PL-02", "PL-03", "DS-13"]
+}

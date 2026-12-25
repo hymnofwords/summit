@@ -185,7 +185,7 @@ The program was compared with a slow one that lists all `k^n` colourings and che
 ### Mistakes and misconceptions
 
 > [!watch] Coding before the sentence
-> If you start typing loops and think about the meaning later, the meaning will change as you go. Write the sentence and the transition first.
+> For the fence you write `ways[i]` and start with the loops. Is it "colourings of `i` posts"? Then you cannot know whether the last two posts are equal, and with 3 posts and 2 colours you may get 8 instead of 6. The sentence shows the gap at once: you need `same[i]` and `diff[i]`. Write it first.
 
 > [!watch] Leaving a parameter out of the state
 > A table `cost[i]` cannot tell "exactly `k` blocks" from "any number of blocks". Whenever the problem counts something (blocks, trades, steps), ask whether it belongs in the state.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Merkle-Damgard chaining compared with Keccak SHA-3 sponge construction">
+<title>Merkle-Damgård vs Sponge Construction</title>
+<desc>Top row illustrates Merkle-Damgard compression chaining IV through padded message blocks into a digest. Bottom row illustrates Keccak SHA-3 sponge with rate r absorbing blocks, capacity c untouched, and squeezing output.</desc>
+<text x="360" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Hash Architectures: Merkle–Damgård vs SHA-3 Sponge</text>
+
+<rect x="28" y="48" width="664" height="106" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="46" y="69" font-size="12" font-weight="600" fill="var(--dg-edge-hi)">Merkle–Damgård (MD5, SHA-1, SHA-2)</text>
+
+<rect x="46" y="92" width="56" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="74" y="116" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">IV</text>
+<line x1="102" y1="112" x2="140" y2="112" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="133,107 140,112 133,117" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+
+<rect x="142" y="88" width="94" height="48" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="189" y="110" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">f (M₁)</text>
+<text x="189" y="126" font-size="10" text-anchor="middle" fill="var(--dg-muted)">compress</text>
+<line x1="236" y1="112" x2="274" y2="112" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="267,107 274,112 267,117" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+
+<rect x="276" y="88" width="94" height="48" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="323" y="110" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">f (M₂)</text>
+<text x="323" y="126" font-size="10" text-anchor="middle" fill="var(--dg-muted)">compress</text>
+<line x1="370" y1="112" x2="408" y2="112" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="401,107 408,112 401,117" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+
+<rect x="410" y="88" width="110" height="48" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="465" y="110" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">f (M₃ + pad)</text>
+<text x="465" y="126" font-size="10" text-anchor="middle" fill="var(--dg-muted)">length-padded</text>
+<line x1="520" y1="112" x2="558" y2="112" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="551,107 558,112 551,117" fill="none" stroke="var(--dg-accent)" stroke-width="1.8"/>
+
+<rect x="560" y="92" width="112" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="616" y="116" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Digest H(M)</text>
+
+<rect x="28" y="170" width="664" height="114" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="46" y="191" font-size="12" font-weight="600" fill="var(--dg-accent)">Keccak / SHA-3 Sponge Construction (Absorb → Squeeze)</text>
+
+<rect x="56" y="206" width="90" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="101" y="225" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rate r (⊕ M₁)</text>
+<rect x="56" y="236" width="90" height="30" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="101" y="255" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">capacity c</text>
+
+<line x1="146" y1="236" x2="180" y2="236" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="182" y="216" width="44" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="204" y="241" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">f</text>
+<line x1="226" y1="236" x2="256" y2="236" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+
+<rect x="258" y="206" width="90" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.4"/>
+<text x="303" y="225" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-text)">rate r (⊕ M₂)</text>
+<rect x="258" y="236" width="90" height="30" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="303" y="255" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">capacity c</text>
+
+<line x1="348" y1="236" x2="380" y2="236" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<rect x="382" y="216" width="44" height="40" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="404" y="241" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-edge-hi)">f</text>
+<line x1="426" y1="236" x2="462" y2="236" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="455,231 462,236 455,241" fill="none" stroke="var(--dg-accent)" stroke-width="1.8"/>
+
+<rect x="464" y="206" width="98" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.6"/>
+<text x="513" y="225" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Squeeze Z₁</text>
+<rect x="464" y="236" width="98" height="30" rx="5" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.3"/>
+<text x="513" y="255" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">hidden c</text>
+
+<line x1="562" y1="221" x2="594" y2="221" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="587,216 594,221 587,226" fill="none" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<rect x="596" y="206" width="76" height="30" rx="5" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="634" y="225" font-size="11" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Z₂, …</text>
+<text x="634" y="256" font-size="10" text-anchor="middle" fill="var(--dg-muted)">XOF output</text>
+</svg>

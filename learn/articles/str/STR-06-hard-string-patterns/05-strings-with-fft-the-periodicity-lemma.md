@@ -281,10 +281,10 @@ Report the shifts with **at most** one mismatch. Predict the obstacle. The weigh
 
 ### Variants and extensions
 
-- **Per-letter convolution.**
-- **Bitset matching.**
-- **Square-root split by frequency.**
-- **Three-wildcard formula with random weights.**
+- **Letter by letter.** For each letter, mark its places in text and pattern with 1 and multiply. With 4 letters that is 4 convolutions ([[ALG-04.07]]).
+- **Bitsets.** Keep all places that still fit. For each pattern letter, shift and AND. Cost `n·m/64` ([[BITS-03.04]]).
+- **Frequent and rare letters.** Use FFT for letters that occur often and direct pairs for the rare ones ([[DS-11.02]]).
+- **Wildcards.** `Σ p·t·(p − t)²` is 0 exactly for a match, if a wildcard counts as 0. A formula without squares needs random weights ([[ALG-04.07]]).
 
 ### What to practise next
 

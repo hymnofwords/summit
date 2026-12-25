@@ -271,10 +271,10 @@ You want `f(n)` for many different `n`. Predict a saving. Precompute `T^(2^i)` o
 
 ### Variants and extensions
 
-- **Kitamasa and Bostan-Mori** for large orders.
-- **Periodicity** of sequences modulo `m`.
-- **Affine maps** composed in a segment tree.
-- **Fibonacci identities** for fast doubling.
+- **Kitamasa and Bostan–Mori.** For a recurrence with thousands of terms the matrix is too big. These methods work with polynomials instead ([[ALG-05.05]]).
+- **Periods modulo m.** A state modulo `m` has finitely many values, so the sequence must repeat in the end. For small `m`, find the period and reduce `n`.
+- **Affine maps.** `x ↦ a·x + b` is a 2 × 2 matrix. Stored in a segment tree, a range of such maps can be combined ([[DS-09.03]]).
+- **Fast doubling.** `F(2k) = F(k)·(2F(k+1) − F(k))` and `F(2k+1) = F(k)² + F(k+1)²`. Two numbers replace the whole matrix.
 
 ### What to practise next
 

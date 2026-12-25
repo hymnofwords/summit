@@ -214,7 +214,7 @@ What value does a disjoint sum query return?
 <details class="answer">
 <summary>Identity for addition.</summary>
 
-Zero, which changes nothing when it is added.
+Zero, because the ranges have nothing in common, and adding 0 changes no sum.
 
 </details>
 

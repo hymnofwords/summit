@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 444" role="img" aria-label="Four-bit numbers arranged on a wheel">
+<title>Four-bit numbers arranged on a wheel</title>
+<desc>Sixteen bit patterns around a circle. Going clockwise adds one. The top half from 0000 reads 0 to 7, and the patterns that start with 1 read minus 8 to minus 1.</desc>
+<defs><radialGradient id="o-blue" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.28"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0"/></radialGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--champagne)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--champagne)" stop-opacity="0.06"/></linearGradient></defs>
+<ellipse cx="360" cy="246" rx="200" ry="200" fill="url(#o-blue)"/>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--cerulean)">adding 1 is one step clockwise; the wheel wraps round</text>
+<circle cx="360" cy="96" r="24" fill="var(--dg-node)"/>
+<circle cx="360" cy="96" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="360" y="101.4" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="360" y="58" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0000</text>
+<circle cx="417.403" cy="107.418" r="24" fill="var(--dg-node)"/>
+<circle cx="417.403" cy="107.418" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="417.403" y="112.818" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="433.475" y="72.6151" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0001</text>
+<circle cx="466.066" cy="139.934" r="24" fill="var(--dg-node)"/>
+<circle cx="466.066" cy="139.934" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="466.066" y="145.334" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="495.765" y="114.235" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0010</text>
+<circle cx="498.582" cy="188.597" r="24" fill="var(--dg-node)"/>
+<circle cx="498.582" cy="188.597" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="498.582" y="193.997" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="537.385" y="176.525" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0011</text>
+<circle cx="510" cy="246" r="24" fill="var(--dg-node)"/>
+<circle cx="510" cy="246" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="510" y="251.4" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="552" y="250" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0100</text>
+<circle cx="498.582" cy="303.403" r="24" fill="var(--dg-node)"/>
+<circle cx="498.582" cy="303.403" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="498.582" y="308.803" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="537.385" y="323.475" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0101</text>
+<circle cx="466.066" cy="352.066" r="24" fill="var(--dg-node)"/>
+<circle cx="466.066" cy="352.066" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="466.066" y="357.466" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">6</text>
+<text x="495.765" y="385.765" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0110</text>
+<circle cx="417.403" cy="384.582" r="24" fill="var(--dg-node)"/>
+<circle cx="417.403" cy="384.582" r="24" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.6"/>
+<text x="417.403" y="389.982" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">7</text>
+<text x="433.475" y="427.385" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">0111</text>
+<circle cx="360" cy="396" r="24" fill="var(--dg-node)"/>
+<circle cx="360" cy="396" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="360" y="401.4" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-8</text>
+<text x="360" y="442" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1000</text>
+<circle cx="302.597" cy="384.582" r="24" fill="var(--dg-node)"/>
+<circle cx="302.597" cy="384.582" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="302.597" y="389.982" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-7</text>
+<text x="286.525" y="427.385" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1001</text>
+<circle cx="253.934" cy="352.066" r="24" fill="var(--dg-node)"/>
+<circle cx="253.934" cy="352.066" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="253.934" y="357.466" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-6</text>
+<text x="224.235" y="385.765" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1010</text>
+<circle cx="221.418" cy="303.403" r="24" fill="var(--dg-node)"/>
+<circle cx="221.418" cy="303.403" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="221.418" y="308.803" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-5</text>
+<text x="182.615" y="323.475" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1011</text>
+<circle cx="210" cy="246" r="24" fill="var(--dg-node)"/>
+<circle cx="210" cy="246" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="210" y="251.4" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-4</text>
+<text x="168" y="250" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1100</text>
+<circle cx="221.418" cy="188.597" r="24" fill="var(--dg-node)"/>
+<circle cx="221.418" cy="188.597" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="221.418" y="193.997" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-3</text>
+<text x="182.615" y="176.525" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1101</text>
+<circle cx="253.934" cy="139.934" r="24" fill="var(--dg-node)"/>
+<circle cx="253.934" cy="139.934" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="253.934" y="145.334" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-2</text>
+<text x="224.235" y="114.235" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1110</text>
+<circle cx="302.597" cy="107.418" r="24" fill="var(--dg-node)"/>
+<circle cx="302.597" cy="107.418" r="24" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.6"/>
+<text x="302.597" y="112.818" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">-1</text>
+<text x="286.525" y="72.6151" font-size="12" font-weight="600" text-anchor="middle" font-family="JetBrains Mono, monospace" fill="var(--dg-muted)">1111</text>
+<rect x="302" y="210" width="116" height="34" rx="10" fill="var(--dg-node)"/>
+<rect x="302" y="210" width="116" height="34" rx="10" fill="url(#g-champ)" stroke="var(--champagne)" stroke-width="1.5"/>
+<text x="360" y="231.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-text)">signed value</text>
+<text x="360" y="266" font-size="12" font-weight="600" text-anchor="middle" fill="var(--ok-text)">green: 0 to 7</text>
+<text x="360" y="286" font-size="12" font-weight="600" text-anchor="middle" fill="var(--danger-text)">red: -8 to -1</text>
+<path d="M392 116Q452 124 486 156" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="478.2,154.4 486,156 483.9,148.3" fill="none" stroke="var(--champagne)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="463.5" y="124" font-size="12" font-weight="600" text-anchor="middle" fill="var(--champagne)">+1</text>
+</svg>

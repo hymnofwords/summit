@@ -1,0 +1,25 @@
+{
+  "id": "NET-03",
+  "title": "IP addresses and subnets",
+  "aliases": ["IPv4", "IPv6", "CIDR", "subnet", "subnet mask", "VLSM", "DHCP", "NAT", "ARP", "NDP", "SLAAC", "ICMP", "longest prefix match", "MTU fragmentation"],
+  "summaryLine": "IPv4 and IPv6 packet headers, CIDR subnet calculations and VLSM, longest-prefix matching with tries, DHCP/ARP/NAT mechanics, and IPv6 transition.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["NET-01", "NET-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["NET-03.01", "NET-03.02", "NET-03.03", "NET-03.04", "NET-03.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "RFC 791: Internet Protocol (IPv4)", "url": "https://www.rfc-editor.org/rfc/rfc791", "kind": "reference" },
+    { "title": "RFC 4632: Classless Inter-domain Routing (CIDR)", "url": "https://www.rfc-editor.org/rfc/rfc4632", "kind": "reference" },
+    { "title": "RFC 8200: Internet Protocol, Version 6 (IPv6)", "url": "https://www.rfc-editor.org/rfc/rfc8200", "kind": "reference" },
+    { "title": "RFC 2131: Dynamic Host Configuration Protocol", "url": "https://www.rfc-editor.org/rfc/rfc2131", "kind": "reference" }
+  ],
+  "related": ["NET-01", "NET-02", "NET-04", "NET-05"]
+}

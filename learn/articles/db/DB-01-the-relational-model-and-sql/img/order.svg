@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="The order in which a query is worked out">
+<title>The order in which a query is worked out</title>
+<desc>A query is evaluated in the order FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY, LIMIT, although it is written starting with SELECT.</desc>
+<defs><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-rose" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--danger-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--danger-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--amber-bright)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--amber-bright)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--dg-muted)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--dg-muted)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--champagne)">a query is read in a different order from the one you type</text>
+<rect x="14" y="90" width="88" height="96" rx="10" fill="var(--dg-node)"/>
+<rect x="14" y="90" width="88" height="96" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="58" y="126.25" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">FROM</text>
+<text x="58" y="141.75" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">pick the</text>
+<text x="58" y="157.25" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">tables</text>
+<line x1="103" y1="138" x2="114" y2="138" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="107.2,142.2 114,138 107.2,133.8" fill="none" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="45.64" y="202" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="45.64" y="202" width="24.72" height="24" rx="12" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.2"/>
+<text x="58" y="218.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--cerulean)">1</text>
+<rect x="115" y="90" width="88" height="96" rx="10" fill="var(--dg-node)"/>
+<rect x="115" y="90" width="88" height="96" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="159" y="134" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">WHERE</text>
+<text x="159" y="149.5" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">drop rows</text>
+<line x1="204" y1="138" x2="215" y2="138" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="208.2,142.2 215,138 208.2,133.8" fill="none" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="146.64" y="202" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="146.64" y="202" width="24.72" height="24" rx="12" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.2"/>
+<text x="159" y="218.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--danger-text)">2</text>
+<rect x="216" y="90" width="88" height="96" rx="10" fill="var(--dg-node)"/>
+<rect x="216" y="90" width="88" height="96" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="260" y="134" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">GROUP BY</text>
+<text x="260" y="149.5" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">make piles</text>
+<line x1="305" y1="138" x2="316" y2="138" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="309.2,142.2 316,138 309.2,133.8" fill="none" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="247.64" y="202" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="247.64" y="202" width="24.72" height="24" rx="12" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.2"/>
+<text x="260" y="218.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--rank-violet)">3</text>
+<rect x="317" y="90" width="88" height="96" rx="10" fill="var(--dg-node)"/>
+<rect x="317" y="90" width="88" height="96" rx="10" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.5"/>
+<text x="361" y="134" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">HAVING</text>
+<text x="361" y="149.5" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">drop piles</text>
+<line x1="406" y1="138" x2="417" y2="138" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="410.2,142.2 417,138 410.2,133.8" fill="none" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="348.64" y="202" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="348.64" y="202" width="24.72" height="24" rx="12" fill="url(#g-rose)" stroke="var(--danger-text)" stroke-width="1.2"/>
+<text x="361" y="218.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--danger-text)">4</text>
+<rect x="418" y="90" width="88" height="96" rx="10" fill="var(--dg-node)"/>
+<rect x="418" y="90" width="88" height="96" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="462" y="126.25" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">SELECT</text>
+<text x="462" y="141.75" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">choose</text>
+<text x="462" y="157.25" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">columns</text>
+<line x1="507" y1="138" x2="518" y2="138" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="511.2,142.2 518,138 511.2,133.8" fill="none" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="449.64" y="202" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="449.64" y="202" width="24.72" height="24" rx="12" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.2"/>
+<text x="462" y="218.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--ok-text)">5</text>
+<rect x="519" y="90" width="88" height="96" rx="10" fill="var(--dg-node)"/>
+<rect x="519" y="90" width="88" height="96" rx="10" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.5"/>
+<text x="563" y="134" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">ORDER BY</text>
+<text x="563" y="149.5" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">sort</text>
+<line x1="608" y1="138" x2="619" y2="138" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="612.2,142.2 619,138 612.2,133.8" fill="none" stroke="var(--champagne)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="550.64" y="202" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="550.64" y="202" width="24.72" height="24" rx="12" fill="url(#g-amber)" stroke="var(--amber-bright)" stroke-width="1.2"/>
+<text x="563" y="218.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--amber-bright)">6</text>
+<rect x="620" y="90" width="88" height="96" rx="10" fill="var(--dg-node)"/>
+<rect x="620" y="90" width="88" height="96" rx="10" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="664" y="126.25" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">LIMIT</text>
+<text x="664" y="141.75" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">keep the</text>
+<text x="664" y="157.25" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">first few</text>
+<rect x="651.64" y="202" width="24.72" height="24" rx="12" fill="var(--dg-node)"/>
+<rect x="651.64" y="202" width="24.72" height="24" rx="12" fill="url(#g-grey)" stroke="var(--dg-muted)" stroke-width="1.2"/>
+<text x="664" y="218.32" font-size="12" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">7</text>
+<text x="360" y="286" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">this is why a name made in SELECT cannot be used in WHERE</text>
+</svg>

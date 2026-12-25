@@ -240,7 +240,7 @@ It reorders the items of a subtree. The set of nodes in the subtree is the same.
 <details class="answer">
 <summary>Does anything move?</summary>
 
-No. A Fenwick tree ([[DS-07.02]]) or a segment tree is smaller and faster.
+A Fenwick tree ([[DS-07.02]]) or a segment tree. The order never changes, so a treap would only add pointers and random numbers.
 
 </details>
 

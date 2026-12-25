@@ -240,7 +240,7 @@ Ask whether raising one edge capacity would raise the answer. It would only if i
 
 - Global minimum cut, with no fixed source and sink, has its own algorithm (Stoer–Wagner).
 - Gomory–Hu trees answer all pairs of minimum cuts.
-- Push–relabel is another family of max-flow algorithms.
+- **Push–relabel.** It lets water overflow at single vertices and pushes it downhill, instead of searching whole paths ([[GR-13.07]]).
 
 ### What to practise next
 

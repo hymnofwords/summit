@@ -153,7 +153,7 @@ Where the picture breaks is the flat stretch. On a ridge you would see that the 
 > On the 16-lamp row, asking both halves every time uses 17 questions. Deriving the right half uses 9. The limit for 3 broken lamps is 13.
 
 > [!watch] Asking the same place twice
-> Ternary and Fibonacci search revisit places. Each repeat is a wasted question against the limit. Remember answers in a `map`.
+> In the Fibonacci search, the place 8 of round 1 is needed again in round 2. If you ask for it again, each round costs two questions instead of one. The answer is right, but the limit is broken, and the verdict is "wrong answer". Store each reply in a `map`, and ask only for new places.
 
 > [!watch] Asking `h(mid + 1)` past the end
 > In the slope method `mid < hi ≤ n`, so `mid + 1` exists. A loop written with `mid = (lo + hi + 1) / 2` asks `h(n + 1)`.

@@ -1,18 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Count each bit alone">
-<title>Count each bit alone</title>
-<desc>The answer is a sum of independent bit answers.</desc>
-<rect x="36" y="80" width="130" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="101" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">pairs</text>
-<rect x="182" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="247" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">split by bit</text>
-<line x1="166" y1="102" x2="182" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="176,96 182,102 176,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="328" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="393" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">ones x zeros</text>
-<line x1="312" y1="102" x2="328" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="322,96 328,102 322,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="474" y="80" width="130" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="539" y="107.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">add up</text>
-<line x1="458" y1="102" x2="474" y2="102" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="468,96 474,102 468,108" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Count each binary digit on its own">
+<title>Count each binary digit on its own</title>
+<desc>The numbers 1, 2, 3 in binary 01, 10, 11. In both columns there are two ones and one zero. The columns add 2 times 1 times 2 and 2 times 1 times 1, together 6.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Count each binary digit on its own</text>
+<text x="98" y="98" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">1</text>
+<rect x="110" y="74" width="56" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="138" y="98.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<rect x="172" y="74" width="56" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="98.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="98" y="142" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">2</text>
+<rect x="110" y="118" width="56" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="138" y="142.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="172" y="118" width="56" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="200" y="142.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="98" y="186" font-size="13" font-weight="600" text-anchor="end" fill="var(--dg-muted)">3</text>
+<rect x="110" y="162" width="56" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="138" y="186.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<rect x="172" y="162" width="56" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="200" y="186.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="138" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">twos</text>
+<text x="200" y="62" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">ones</text>
+<text x="290" y="88" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-muted)">a pair counts where its digits differ</text>
+<text x="290" y="118" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">twos: 2 ones * 1 zero * 2 = 4</text>
+<text x="290" y="148" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-text)">ones: 2 ones * 1 zero * 1 = 2</text>
+<text x="290" y="178" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">4 + 2 = 6</text>
+<text x="290" y="208" font-size="14" font-weight="600" text-anchor="start" fill="var(--dg-ok)">check: 3 + 2 + 1 = 6</text>
+<text x="320" y="286" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">one pass over the digits instead of a look at every pair</text>
 </svg>

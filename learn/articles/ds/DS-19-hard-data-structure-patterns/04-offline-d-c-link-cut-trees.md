@@ -176,7 +176,7 @@ Ask "after each change, is the graph still bipartite?" A DSU with parity support
 <details class="answer">
 <summary>Time tree with undo</summary>
 
-A DSU with rollback on a time segment tree ([[DS-14.03]]). No link-cut needed.
+A DSU with rollback on a time segment tree ([[DS-14.03]]). The whole script is known, so no edge ever has to be cut.
 
 </details>
 
@@ -203,7 +203,7 @@ Questions 3, 4, 5 and 6. At question 7 the good has already gone.
 <details class="answer">
 <summary>Changes leak</summary>
 
-Both children edit one table. The second child sees the first child's goods.
+Both children change the same table, and the second child sees the goods of the first. Pass the table by value.
 
 </details>
 

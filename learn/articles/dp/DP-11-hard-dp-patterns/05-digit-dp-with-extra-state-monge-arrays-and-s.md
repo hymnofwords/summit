@@ -348,10 +348,10 @@ Ask for the k-th such number instead. Predict. Walk digit by digit, using the fr
 
 ### Variants and extensions
 
-- **Automaton state in digit DP.**
-- **Sum of digits over a range.**
-- **LARSCH online.**
-- **Divide and conquer** as the simple substitute.
+- **Forbidden digit words.** The extra state is the node of an automaton that reads the digits ([[STR-06.02]]).
+- **Sums, not only counts.** Return a pair: how many numbers, and the sum over them. Each new digit adds `count · digit · 10^place`.
+- **Recurrences that need earlier answers.** There are linear methods for the online Monge case (LARSCH). A stack with binary search costs only a logarithm more.
+- **The simple choice.** Divide and conquer needs `n log n` per layer and few lines of code ([[DP-09.02]]).
 
 ### What to practise next
 

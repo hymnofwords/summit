@@ -239,8 +239,8 @@ Ask for the LCA of a whole set of nodes. Predict a method. Fold the two-node LCA
 
 ### Variants and extensions
 
-- **Distance and path aggregates** follow next.
-- **Change of root** with three queries.
+- **Distances and values on paths.** They follow in the next two sections ([[TR-03.04]], [[TR-03.05]]).
+- **Another root.** The LCA for root `r` is the deepest one of `lca(a, b)`, `lca(a, r)` and `lca(b, r)`.
 - **Virtual trees** built from a set of nodes and their LCAs.
 - **Binary search** on depth with the ancestor test.
 

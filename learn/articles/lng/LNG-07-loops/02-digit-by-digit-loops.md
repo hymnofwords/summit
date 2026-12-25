@@ -124,7 +124,7 @@ The short version uses the number of already processed digits to choose the weig
 ### Six ways a digit loop goes wrong
 
 > [!watch] Remove the digit before reading it
-> On 7, dividing first leaves zero. You record zero and never see the seven. Save the remainder before replacing the working value.
+> For the number 7, `x /= 10` leaves 0, and then `x % 10` reads 0. The seven was never seen. For 47 you record 4 and 0 instead of 7 and 4. The division throws the last digit away for good. First `digit = x % 10`, then `x /= 10`.
 
 > [!watch] Stop when the last digit is zero
 > The test `x % 10 != 0` fails immediately on 30. There is still a 3 to process. Test the number left after removing the current digit.
@@ -136,7 +136,7 @@ The short version uses the number of already processed digits to choose the weig
 > For input 3 the remainder is 3. Adding another 3 gives 6. We need 7 to reach 10. Verify by adding the result back.
 
 > [!watch] Forget the input width
-> The spelling 0003 has four printed characters. An integer read cannot preserve that fact. Check whether the statement says “number” or “code of length four”.
+> The code on a parcel is `0003`, four characters. After `int x; cin >> x;`, only 3 is left, and the length comes out as 1. An integer does not remember its leading zeros. If the statement says "a code of length four", read a `string` and walk through its characters.
 
 > [!watch] Apply a nonnegative recipe to signed input
 > In C++20, integer division truncates toward zero. For minus 12 the remainder on division by ten is minus two. Our proof assumes digits from zero to nine. If signs are allowed, handle the sign separately. Negating the smallest signed value in its own type can overflow.

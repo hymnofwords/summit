@@ -1,0 +1,25 @@
+{
+  "id": "SE-02",
+  "title": "Requirements and design",
+  "aliases": ["requirements engineering", "functional requirements", "non-functional requirements", "NFR", "user stories", "acceptance criteria", "domain modelling", "API contract", "design doc", "RFC", "ADR", "Architecture Decision Record", "trade-off analysis", "idempotency", "backwards compatibility"],
+  "summaryLine": "Eliciting requirements and user stories; functional vs non-functional requirements; domain modelling and interface contracts; design docs, ADRs and trade-off analysis.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["SE-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["SE-02.01", "SE-02.02", "SE-02.03", "SE-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Architecture Decision Records (ADR)", "url": "https://adr.github.io/", "kind": "reference" },
+    { "title": "Design Docs at Google (Malte Ubl)", "url": "https://www.industrialempathy.com/posts/design-docs-at-google/", "kind": "reference" },
+    { "title": "Wikipedia: Non-functional requirement", "url": "https://en.wikipedia.org/wiki/Non-functional_requirement", "kind": "reference" },
+    { "title": "Wikipedia: Software requirements specification", "url": "https://en.wikipedia.org/wiki/Software_requirements_specification", "kind": "reference" }
+  ],
+  "related": ["SE-05", "SE-06", "SE-08", "DB-03"]
+}

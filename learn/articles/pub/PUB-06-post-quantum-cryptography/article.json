@@ -1,0 +1,85 @@
+{
+  "id": "PUB-06",
+  "title": "Post-quantum cryptography",
+  "aliases": [
+    "PQC",
+    "Shor's algorithm",
+    "Grover's algorithm",
+    "LWE",
+    "Ring-LWE",
+    "Module-LWE",
+    "ML-KEM",
+    "Kyber",
+    "ML-DSA",
+    "Dilithium",
+    "Falcon",
+    "FN-DSA",
+    "XMSS",
+    "SPHINCS+",
+    "SLH-DSA",
+    "Classic McEliece",
+    "HQC",
+    "SIDH",
+    "SIKE",
+    "CSIDH",
+    "QKD",
+    "harvest now decrypt later"
+  ],
+  "summaryLine": "How Shor and Grover change cryptography, and how lattice, hash-based, code-based and isogeny systems replace RSA and elliptic curves.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": [
+    "PUB-04",
+    "PUB-05",
+    "HSH-01",
+    "ALG-06 (forward)"
+  ],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": [
+    "PUB-06.01",
+    "PUB-06.02",
+    "PUB-06.03",
+    "PUB-06.04",
+    "PUB-06.05",
+    "PUB-06.06",
+    "PUB-06.07",
+    "PUB-06.08"
+  ],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    {
+      "title": "NIST FIPS 203 — ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism)",
+      "url": "https://csrc.nist.gov/pubs/fips/203/final",
+      "kind": "reference"
+    },
+    {
+      "title": "NIST FIPS 204 — ML-DSA (Module-Lattice-Based Digital Signature)",
+      "url": "https://csrc.nist.gov/pubs/fips/204/final",
+      "kind": "reference"
+    },
+    {
+      "title": "NIST FIPS 205 — SLH-DSA (Stateless Hash-Based Digital Signature)",
+      "url": "https://csrc.nist.gov/pubs/fips/205/final",
+      "kind": "reference"
+    },
+    {
+      "title": "NIST Post-Quantum Cryptography Standardization Project",
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+      "kind": "reference"
+    }
+  ],
+  "related": [
+    "PUB-01",
+    "PUB-02",
+    "PUB-03",
+    "PUB-05",
+    "PUB-07",
+    "KEY-04"
+  ]
+}

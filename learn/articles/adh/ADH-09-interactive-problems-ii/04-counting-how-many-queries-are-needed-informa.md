@@ -172,7 +172,7 @@ Where the picture breaks is that a menu is designed freely, but a question is no
 > A reply may be any count, but if only one broken item exists, it is 0 or 1. The bound then uses 2.
 
 > [!watch] Using floating logarithms
-> `ceil(log(N) / log(3))` can be one too large for an exact power. Multiply integers instead.
+> Each question has five possible replies, and there are 125 candidates. Three questions are the bound, because `5^3 = 125`. But `ceil(log(125.0) / log(5.0))` gives 4, since the quotient is a tiny bit above 3. Multiply integers instead: start with 1, and multiply by 5 until 125 is reached.
 
 > [!watch] Forgetting limited replies
 > With two phones, a `break` reply is rationed. The bound of 10 for 1000 floors ignores that; the truth is 45.

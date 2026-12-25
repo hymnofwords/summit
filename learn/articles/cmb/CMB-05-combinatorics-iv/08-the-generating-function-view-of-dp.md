@@ -124,6 +124,18 @@ $$d_n = h_n - \sum_{k=1}^{n-1} \binom{n-1}{k-1} d_k\, h_{n-k}.$$
 
 This gives $1, 1, 4, 38, 728$ for $n = 1 \ldots 5$, and a brute force over all graphs agrees for $n \le 6$.
 
+**A second use: bipartite graphs.** How many labelled graphs on `n` vertices are bipartite? Count graphs whose vertices are already painted red and green first, with edges only between the colours. Choose the `k` red vertices, then decide each of the `k(n − k)` possible edges:
+
+$$g_n = \sum_{k=0}^{n} \binom{n}{k} 2^{k(n-k)} = 1, 2, 6, 26, 162, \ldots$$
+
+A graph with `c` pieces can be painted in $2^c$ ways, so $g_n$ counts too much. But every **connected** bipartite graph is counted exactly twice. So the function for connected painted graphs is $2D(x)$, and
+
+$$G(x) = e^{2D(x)} = \left(e^{D(x)}\right)^2 = H(x)^2.$$
+
+The wanted function is the square root of $G$. That gives $1, 2, 7, 41, 376$ for $n = 1 \ldots 5$, and a brute force over all graphs agrees. For $n = 3$: of the 8 graphs only the triangle is not bipartite. The argument is in [[book:GFO:92|GFO §3.11, PDF pages 92–94]].
+
+**A third use: only cycles.** How many labelled graphs have exactly two edges at every vertex? Each piece is a cycle with $k \ge 3$ vertices, and there are $(k-1)!/2$ of them. So $D(x) = \sum_{k \ge 3} x^k/(2k)$, and the recurrence gives $1, 3, 12, 70$ for $n = 3 \ldots 6$. Check for 6: one cycle through all, $5!/2 = 60$, or two triangles, $\binom{6}{3}/2 = 10$.
+
 ### Example problem E1: a removed coin, all at once
 
 > Given $m$ kinds with weights and copy limits, and a total $S$, print for each kind the number of ways to make $S$ **without** that kind.

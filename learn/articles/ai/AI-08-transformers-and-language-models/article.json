@@ -1,0 +1,24 @@
+{
+  "id": "AI-08",
+  "title": "Transformers and language models",
+  "aliases": ["Transformer", "self-attention", "multi-head attention", "scaled dot-product attention", "positional encoding", "RoPE", "tokenisation", "BPE", "KV cache", "FlashAttention", "RLHF", "DPO", "LLM"],
+  "summaryLine": "Scaled dot-product and multi-head attention, Transformer blocks and positional encodings (sinusoidal, RoPE), BPE tokenisation, pretraining and KV caching, and alignment via SFT, RLHF, and DPO.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["AI-06", "AI-07"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["AI-08.01", "AI-08.02", "AI-08.03", "AI-08.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Vaswani et al. (2017): Attention Is All You Need", "url": "https://arxiv.org/abs/1706.03762", "kind": "reference" },
+    { "title": "Jay Alammar: The Illustrated Transformer", "url": "https://jalammar.github.io/illustrated-transformer/", "kind": "reference" },
+    { "title": "Andrej Karpathy: Let's build GPT from scratch", "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY", "kind": "reference" }
+  ],
+  "related": ["AI-06", "AI-07", "AI-10"]
+}

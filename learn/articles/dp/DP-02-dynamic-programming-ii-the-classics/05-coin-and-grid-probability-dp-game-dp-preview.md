@@ -168,7 +168,7 @@ The program was compared with a plain recursive minimax with no table. The rando
 > A square wins if *some* move reaches a losing square, not if *all* moves do. On `....` with `k = 2`, the right count of winning squares is 2 and the version with "all" gives 1.
 
 > [!watch] Reading a modular probability as a size
-> A probability modulo a prime is not smaller or larger than another one. Do not compare two such numbers or round them.
+> Modulo 7, the probability 1/2 is stored as 4, and 1/3 as 5. A program that takes the larger number chooses 5, that is 1/3, the smaller chance. Remainders have no order. If a step needs "the better of two", decide it with fractions or `double`, and calculate modulo only for the output.
 
 > [!watch] Moving the walker twice in one minute
 > You use one row and go from left to right. Square 2 gives half of its chance to square 3. When you come to square 3, you move this half again, in the same minute. After one minute, door 4 already has the chance 1/4, though it is two steps away. Write the new values into a second row.

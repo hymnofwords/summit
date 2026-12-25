@@ -1,0 +1,25 @@
+{
+  "id": "ARC-02",
+  "title": "Logic gates and digital circuits",
+  "aliases": ["logic gates", "boolean algebra", "truth table", "NAND", "NOR", "XOR", "De Morgan", "Karnaugh map", "K-map", "multiplexer", "decoder", "adder", "ALU", "flip-flop", "latch", "register", "sequential logic", "combinational logic", "finite state machine"],
+  "summaryLine": "How transistors form logic gates, Boolean algebra and K-maps simplify circuits, combinational blocks build an ALU, and flip-flops create memory and state.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["ARC-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-02.01", "ARC-02.02", "ARC-02.03", "ARC-02.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: Logic gate", "url": "https://en.wikipedia.org/wiki/Logic_gate", "kind": "reference" },
+    { "title": "Wikipedia: Boolean algebra", "url": "https://en.wikipedia.org/wiki/Boolean_algebra", "kind": "reference" },
+    { "title": "Wikipedia: Karnaugh map", "url": "https://en.wikipedia.org/wiki/Karnaugh_map", "kind": "reference" },
+    { "title": "Wikipedia: Flip-flop (electronics)", "url": "https://en.wikipedia.org/wiki/Flip-flop_(electronics)", "kind": "reference" }
+  ],
+  "related": ["ARC-01", "ARC-03", "BITS-01", "TOC-07"]
+}

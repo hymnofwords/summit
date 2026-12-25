@@ -258,7 +258,7 @@ Make each block cost its sum, not its square. Predict what happens to `opt`. Eve
 - **Cost by the largest value** in a block, with its own monotonicity check.
 - **Weighted blocks,** where the cost multiplies a sum by a length.
 - **A limit on block length,** which adds a moving lower bound.
-- **Circular arrays,** handled by doubling.
+- **Circles.** Write the array twice in a row. An arc is then an interval of length up to `n`.
 
 ### What to practise next
 

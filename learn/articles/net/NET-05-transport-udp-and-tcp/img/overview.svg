@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="TCP 3-way handshake and 4-way connection teardown sequence diagram">
+<title>TCP 3-way handshake and 4-way teardown</title>
+<desc>Sequence diagram between Client and Server showing SYN, SYN-ACK, ACK establishing a TCP connection, followed by data transfer, then FIN, ACK, FIN, ACK closing it with TIME_WAIT.</desc>
+<rect x="86" y="20" width="136" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="154" y="42" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Client</text>
+<rect x="498" y="20" width="136" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="566" y="42" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">Server</text>
+
+<line x1="154" y1="54" x2="154" y2="306" stroke="var(--dg-node-line)" stroke-width="2"/>
+<line x1="566" y1="54" x2="566" y2="306" stroke="var(--dg-node-line)" stroke-width="2"/>
+
+<text x="36" y="90" font-size="9.5" font-weight="700" fill="var(--dg-muted)">SYN_SENT</text>
+<text x="580" y="96" font-size="9.5" font-weight="700" fill="var(--dg-muted)">LISTEN</text>
+<line x1="154" y1="74" x2="564" y2="96" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="556,91 564,96 556,100" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="79" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">1. SYN  seq = x</text>
+
+<text x="580" y="128" font-size="9.5" font-weight="700" fill="var(--dg-muted)">SYN_RCVD</text>
+<line x1="566" y1="112" x2="156" y2="134" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="164,129 156,134 164,138" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="117" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">2. SYN-ACK  seq = y, ack = x + 1</text>
+
+<text x="36" y="160" font-size="9.5" font-weight="700" fill="var(--dg-text)">ESTABLISHED</text>
+<text x="580" y="170" font-size="9.5" font-weight="700" fill="var(--dg-text)">ESTABLISHED</text>
+<line x1="154" y1="146" x2="564" y2="168" stroke="var(--dg-accent)" stroke-width="2"/>
+<polyline points="556,163 564,168 556,172" fill="none" stroke="var(--dg-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="151" font-size="11" font-weight="700" text-anchor="middle" fill="var(--dg-text)">3. ACK  ack = y + 1</text>
+
+<rect x="176" y="176" width="368" height="22" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="360" y="191" font-size="10" font-weight="700" text-anchor="middle" fill="var(--dg-muted)">Full-duplex byte stream (data + sliding window ACKs)</text>
+
+<text x="36" y="218" font-size="9.5" font-weight="700" fill="var(--dg-muted)">FIN_WAIT_1</text>
+<line x1="154" y1="210" x2="564" y2="228" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="556,223 564,228 556,232" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="214" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">4. FIN  seq = u</text>
+
+<text x="580" y="236" font-size="9.5" font-weight="700" fill="var(--dg-muted)">CLOSE_WAIT</text>
+<line x1="566" y1="234" x2="156" y2="252" stroke="var(--dg-muted)" stroke-width="1.7"/>
+<polyline points="164,247 156,252 164,256" fill="none" stroke="var(--dg-muted)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="238" font-size="10.5" text-anchor="middle" fill="var(--dg-muted)">5. ACK  ack = u + 1 (half-closed)</text>
+
+<text x="580" y="264" font-size="9.5" font-weight="700" fill="var(--dg-muted)">LAST_ACK</text>
+<line x1="566" y1="258" x2="156" y2="276" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<polyline points="164,271 156,276 164,280" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="262" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">6. FIN  seq = w</text>
+
+<text x="36" y="286" font-size="9.5" font-weight="700" fill="var(--dg-text)">TIME_WAIT</text>
+<text x="36" y="298" font-size="8.8" fill="var(--dg-muted)">(2×MSL ≈ 60s)</text>
+<text x="580" y="298" font-size="9.5" font-weight="700" fill="var(--dg-muted)">CLOSED</text>
+<line x1="154" y1="282" x2="564" y2="300" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<polyline points="556,295 564,300 556,304" fill="none" stroke="var(--dg-accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="286" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--dg-text)">7. ACK  ack = w + 1</text>
+
+<text x="64" y="128" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">3-way</text>
+<text x="64" y="140" font-size="9.5" text-anchor="middle" fill="var(--dg-muted)">open</text>
+<text x="360" y="320" font-size="9.8" text-anchor="middle" fill="var(--dg-muted)">TIME_WAIT lets the final ACK be retransmitted and drains delayed packets from old incarnations.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Primitives, schemes and protocols">
+<title>Primitives, schemes and protocols</title>
+<desc>Three layers: protocols at the top use schemes, which are built from primitives at the bottom.</desc>
+<defs><linearGradient id="g-violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--rank-violet)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--rank-violet)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cerulean)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--cerulean)" stop-opacity="0.06"/></linearGradient><linearGradient id="g-mint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ok-text)" stop-opacity="0.30"/><stop offset="1" stop-color="var(--ok-text)" stop-opacity="0.06"/></linearGradient></defs>
+<text x="360" y="24" font-size="14" font-weight="700" text-anchor="middle" fill="var(--cerulean)">build upward: each layer uses the one below</text>
+<rect x="200" y="56" width="320" height="66" rx="10" fill="var(--dg-node)"/>
+<rect x="200" y="56" width="320" height="66" rx="10" fill="url(#g-violet)" stroke="var(--rank-violet)" stroke-width="1.5"/>
+<text x="360" y="85.5" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">protocols</text>
+<text x="360" y="101.5" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">TLS, Signal, Kerberos</text>
+<rect x="130" y="146" width="460" height="66" rx="10" fill="var(--dg-node)"/>
+<rect x="130" y="146" width="460" height="66" rx="10" fill="url(#g-blue)" stroke="var(--cerulean)" stroke-width="1.5"/>
+<text x="360" y="175.5" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">schemes</text>
+<text x="360" y="191.5" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">HMAC, AES-GCM, ChaCha20-Poly1305</text>
+<rect x="60" y="236" width="600" height="66" rx="10" fill="var(--dg-node)"/>
+<rect x="60" y="236" width="600" height="66" rx="10" fill="url(#g-mint)" stroke="var(--ok-text)" stroke-width="1.5"/>
+<text x="360" y="265.5" font-size="15" font-weight="700" text-anchor="middle" fill="var(--dg-text)">primitives</text>
+<text x="360" y="281.5" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">AES, SHA-256, RSA, Diffie–Hellman</text>
+<line x1="360" y1="232" x2="360" y2="216" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="364.2,222.8 360,216 355.8,222.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="142" x2="360" y2="126" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round"/>
+<polyline points="364.2,132.8 360,126 355.8,132.8" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="326" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">a standard writes any of these down with test values</text>
+</svg>

@@ -258,9 +258,9 @@ Store only `first` and the depths, without node names, and answer distance queri
 
 ### Variants and extensions
 
-- **Linear-time build** with block decomposition.
-- **Offline union-find** instead of a table.
-- **Virtual trees** from sorted entry times.
+- **Linear preparation.** Neighbouring depths differ by exactly 1. Cut the tour into short blocks and store the answers for each of the few block shapes.
+- **All questions known in advance.** Then one DFS with a DSU is enough ([[TR-03.08]]).
+- **Virtual trees.** Entry times and LCAs of neighbours build the small tree of some chosen vertices ([[TR-09.01]]).
 - **Subtree queries** use the same walk, see [[TR-04]].
 
 ### What to practise next

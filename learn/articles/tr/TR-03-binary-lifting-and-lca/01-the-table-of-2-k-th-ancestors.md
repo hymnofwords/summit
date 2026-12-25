@@ -243,7 +243,7 @@ Store jumps of length `3^j` instead of `2^j`. Predict the query cost. A distance
 
 ### Variants and extensions
 
-- **Aggregates on jumps** for path queries.
+- **More than the ancestor.** Store the smallest or largest edge of each jump, too ([[TR-03.05]]).
 - **Offline alternative:** keep the DFS stack and index into it.
 - **Ladder and long-path methods** give `O(1)` queries with more work.
 - **Functional graphs** use the same table without a root.

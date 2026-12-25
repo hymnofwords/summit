@@ -1,0 +1,24 @@
+{
+  "id": "TOC-03",
+  "title": "Turing machines",
+  "aliases": ["Turing machine", "TM", "Church-Turing thesis", "universal Turing machine", "UTM", "decider", "recogniser", "recursively enumerable", "decidable language", "enumerator", "multi-tape Turing machine"],
+  "summaryLine": "The 7-tuple Turing machine model, configurations, multi-tape and nondeterministic variants, the Church-Turing thesis, universal machines, and decidable versus recognisable languages.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["TOC-01", "TOC-02"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["TOC-03.01", "TOC-03.02", "TOC-03.03", "TOC-03.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Michael Sipser: Introduction to the Theory of Computation", "url": "https://math.mit.edu/~sipser/book.html", "kind": "reference" },
+    { "title": "Stanford Encyclopedia of Philosophy: Turing Machines", "url": "https://plato.stanford.edu/entries/turing-machine/", "kind": "reference" },
+    { "title": "Wikipedia: Church-Turing thesis", "url": "https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis", "kind": "reference" }
+  ],
+  "related": ["TOC-02", "TOC-04", "TOC-05", "ARC-01"]
+}

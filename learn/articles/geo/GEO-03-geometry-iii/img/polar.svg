@@ -1,20 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Half first, then turn">
-<title>Half first, then turn</title>
-<desc>The upper half comes before the lower; inside a half the cross product decides.</desc>
-<line x1="160" y1="130" x2="480" y2="130" stroke="var(--dg-muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
-<line x1="320" y1="130" x2="440" y2="130" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="434,124 440,130 434,136" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="454" y="130" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1</text>
-<line x1="320" y1="130" x2="380" y2="40" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="374,46 380,40 386,46" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="394" y="40" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2</text>
-<line x1="320" y1="130" x2="230" y2="70" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="236,64 230,70 236,76" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="244" y="70" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3</text>
-<line x1="320" y1="130" x2="210" y2="190" stroke="var(--dg-ok)" stroke-width="2"/>
-<polyline points="216,184 210,190 216,196" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="224" y="190" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4</text>
-<line x1="320" y1="130" x2="400" y2="210" stroke="var(--dg-ok)" stroke-width="2"/>
-<polyline points="394,204 400,210 394,216" fill="none" stroke="var(--dg-ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="414" y="210" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">5</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="First the upper half, then the lower half">
+<title>First the upper half, then the lower half</title>
+<desc>Five vectors in order: 1 0, 0 1, minus 3 1, then minus 1 0 and 0 minus 1. The first three belong to the first half.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">First the upper half, then the lower half</text>
+<line x1="40" y1="170" x2="360" y2="170" stroke="var(--dg-muted)" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="200" y1="170" x2="300" y2="170" stroke="var(--dg-accent)" stroke-width="2.8"/>
+<polyline points="292.1,174.3 300.0,170.0 292.1,165.7" fill="none" stroke="var(--dg-accent)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="328" y="160" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">1: (1, 0)</text>
+<line x1="200" y1="170" x2="200" y2="70" stroke="var(--dg-accent)" stroke-width="2.8"/>
+<polyline points="204.3,77.9 200.0,70.0 195.7,77.9" fill="none" stroke="var(--dg-accent)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="228" y="74" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">2: (0, 1)</text>
+<line x1="200" y1="170" x2="86.2" y2="132.1" stroke="var(--dg-accent)" stroke-width="2.8"/>
+<polyline points="95.0,130.5 86.2,132.1 92.3,138.6" fill="none" stroke="var(--dg-accent)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84.158" y="120.053" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">3: (-3, 1)</text>
+<line x1="200" y1="170" x2="110" y2="170" stroke="var(--dg-ok)" stroke-width="2.8"/>
+<polyline points="117.9,165.7 110.0,170.0 117.9,174.3" fill="none" stroke="var(--dg-ok)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86" y="192" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4: (-1, 0)</text>
+<line x1="200" y1="170" x2="200" y2="260" stroke="var(--dg-ok)" stroke-width="2.8"/>
+<polyline points="195.7,252.1 200.0,260.0 204.3,252.1" fill="none" stroke="var(--dg-ok)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="264" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">5: (0, -1)</text>
+<text x="382" y="104" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-accent)">first half: y &gt; 0, or y = 0 and x &gt; 0</text>
+<text x="382" y="134" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-ok)">second half: all the others</text>
+<text x="382" y="164" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-muted)">inside a half: cross product</text>
+<text x="382" y="194" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">(0, 1) x (-3, 1) = 0 + 3 = 3 &gt; 0</text>
+<text x="382" y="224" font-size="13" font-weight="600" text-anchor="start" fill="var(--dg-text)">so 2 stands before 3</text>
+<text x="320" y="316" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">no angle is computed, so whole numbers stay exact</text>
 </svg>

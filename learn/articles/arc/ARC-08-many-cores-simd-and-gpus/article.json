@@ -1,0 +1,25 @@
+{
+  "id": "ARC-08",
+  "title": "Many cores, SIMD and GPUs",
+  "aliases": ["multicore", "cache coherence", "MESI", "snooping", "directory coherence", "NUMA", "false sharing", "memory consistency", "TSO", "sequential consistency", "memory fence", "CAS", "LL/SC", "SIMD", "AVX", "NEON", "vectorization", "roofline model", "GPU", "SIMT", "warp divergence", "memory coalescing"],
+  "summaryLine": "Multicore cache coherence (MESI, NUMA); hardware memory consistency models and atomic primitives; SIMD vector lanes and the roofline model; and GPU SIMT architecture, warp divergence, and coalescing.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": true,
+  "prereqs": ["ARC-05", "ARC-06"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["ARC-08.01", "ARC-08.02", "ARC-08.03", "ARC-08.04"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "Wikipedia: MESI protocol", "url": "https://en.wikipedia.org/wiki/MESI_protocol", "kind": "reference" },
+    { "title": "Wikipedia: Memory ordering", "url": "https://en.wikipedia.org/wiki/Memory_ordering", "kind": "reference" },
+    { "title": "Wikipedia: Single instruction, multiple data", "url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data", "kind": "reference" },
+    { "title": "Wikipedia: Graphics processing unit", "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit", "kind": "reference" }
+  ],
+  "related": ["ARC-05", "ARC-06", "DIS-01", "OS-04", "GFX-01"]
+}

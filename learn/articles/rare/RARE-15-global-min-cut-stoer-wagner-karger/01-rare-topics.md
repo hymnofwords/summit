@@ -228,31 +228,31 @@ For unweighted edge connectivity of a sparse graph, checking for value 1 is just
 ### Mistakes and misconceptions
 
 > [!watch] Only trying single vertices
-> The lightest vertex gives an upper bound, not the answer. Two dense groups joined by a thin link are the standard counterexample.
+> In the museum, each single hall costs at least 4, so you print 4. But {0, 1} against {2, 3} costs only 3. Two dense wings with a thin link between them are the typical case. The lightest vertex gives an upper bound, no more. Let the phases glue vertices together, and record the cut each time.
 
 > [!watch] Using the heaviest single edge to choose the next vertex
 > The order needs the total pull from the whole chosen set. Using one edge turns it into a spanning tree and the lemma fails.
 
 > [!watch] Reading the answer from the last phase only
-> The best cut can be found in any phase. Keep a running minimum.
+> In the museum, the phases record 4, then 3, then 4. The last one is 4, but the answer is 3. Each phase only finds the best cut that separates its own pair `s` and `t`. The global minimum can appear in any phase. Keep the smallest value of all phases.
 
 > [!watch] Forgetting to merge both row and column
 > A triangle has the weights 1 (0–1), 4 (0–2) and 4 (1–2). The minimum cut is 5. A test program that added only the rows printed 4: the entries `g[s][v]` and `g[v][s]` differed, and the next pull was read from the old one. After adding to a row, copy the value to the column as well.
 
 > [!watch] Overwriting parallel edges
-> Two corridors between the same halls add their weights. Self-loops are ignored because they never cross a cut.
+> Halls 2 and 3 are glued. Hall 1 had a corridor of weight 1 to each of them, so the new weight is 2. If you write `w[1][s] = w[1][t]`, one corridor disappears and the cut looks too cheap. Add: `w[1][s] += w[1][t]`. The corridor between 2 and 3 itself no longer counts.
 
 > [!watch] Choosing a random edge uniformly in a weighted graph
 > Halls a and b are joined with weight 1000, and b and c with weight 1. The best cut has the value 1. If both edges are equally likely, half of all runs glue b and c together and lose it. With a chance proportional to the weight, this happens only once in 1,001 runs.
 
 > [!watch] Running contraction once
-> A single run succeeds with probability that can be as low as about 2 over n squared. It needs many independent runs.
+> You contract random edges once, get 4 and print it. The right value is 3. For `n = 100`, one run is guaranteed only a chance of about 1 in 5000 (2 divided by `n(n − 1)`) of keeping the minimum cut. Repeat the run many times, about `n² ln n` for a safe result, and keep the smallest value.
 
 > [!watch] Reseeding with the same value inside the loop
-> Every run then repeats the same choices. Create the generator once, outside.
+> You repeat the run 1000 times, but each one begins with `mt19937 rng(7)`. All runs then draw the same edges and find the same cut: 1000 runs are worth one. More repetitions change nothing, and that is the sign of this mistake. Create the generator once, **before** the loop.
 
 > [!watch] Contracting a disconnected graph
-> When no edge joins different groups the total is zero and the random draw divides by zero. Test connectivity first and answer 0.
+> Halls 0 and 1 are joined, but 2 and 3 have no corridor at all. After one contraction there are still three groups, and no edge is left between them. The total weight is 0, and the random draw divides by zero. The answer is known: a split of weight 0 exists. Test connectivity first.
 
 ### Check yourself
 
@@ -297,7 +297,7 @@ Use the sum of all edges into the set. Several light edges can pull harder than 
 <details class="answer">
 <summary>Two cases</summary>
 
-The best cut separating them is recorded; all other cuts keep them together.
+The best cut that separates them is already recorded. All other cuts keep them on the same side, so gluing them loses nothing.
 
 </details>
 
@@ -306,7 +306,7 @@ The best cut separating them is recorded; all other cuts keep them together.
 <details class="answer">
 <summary>Lemma</summary>
 
-The induction fails; the general problem contains maximum cut, which is hard.
+The induction in the key lemma fails, because it needs weights of at least 0. The general problem then contains maximum cut, which is hard.
 
 </details>
 
@@ -335,10 +335,10 @@ Suppose each split must put at least two vertices on each side. Predict whether 
 
 ### Variants and extensions
 
-- **Edge connectivity:** all weights 1.
+- **Counting edges only.** With all weights 1, the result is the smallest number of edges whose loss cuts the graph.
 - **Vertex connectivity:** split each vertex into two and use flows; contraction does not handle vertex removal.
-- **Karger–Stein:** branch after partial contraction.
-- **Gomory–Hu tree:** minimum cuts for all pairs.
+- **Karger–Stein.** Shrink the graph to about `n/√2` vertices, and continue twice from there. Errors late in the process then cost less.
+- **All pairs.** A Gomory–Hu tree stores the minimum cut of every pair in `n − 1` flows ([[RARE-03.01]]).
 - **k-way cut:** contract down to k groups; the success probability drops quickly with k.
 - **Sparsification:** for unweighted graphs, keeping a union of a few spanning forests preserves small cuts and shrinks m before running a cubic method.
 

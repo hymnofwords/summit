@@ -1,0 +1,25 @@
+{
+  "id": "DB-02",
+  "title": "Joins, grouping and subqueries",
+  "aliases": ["joins", "INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL OUTER JOIN", "CROSS JOIN", "self join", "GROUP BY", "HAVING", "subquery", "CTE", "WITH", "window functions", "OVER", "PARTITION BY", "relational algebra", "UNION", "INTERSECT", "EXCEPT"],
+  "summaryLine": "Relational algebra and join semantics; inner, outer, cross and self joins; GROUP BY and HAVING; correlated subqueries and CTEs; window functions and set operations.",
+  "status": "review",
+  "version": 1,
+  "updated": "2026-12-25",
+  "hard": false,
+  "prereqs": ["DB-01"],
+  "cfTags": [],
+  "ladderBlocks": [],
+  "modules": [],
+  "sectionOrder": ["DB-02.01", "DB-02.02", "DB-02.03", "DB-02.04", "DB-02.05"],
+  "sources": [],
+  "exercises": [],
+  "practice": [],
+  "external": [
+    { "title": "PostgreSQL Documentation: Queries", "url": "https://www.postgresql.org/docs/current/queries.html", "kind": "reference" },
+    { "title": "PostgreSQL Documentation: Window Functions", "url": "https://www.postgresql.org/docs/current/tutorial-window.html", "kind": "reference" },
+    { "title": "SQLite Documentation: Window Functions", "url": "https://www.sqlite.org/windowfunctions.html", "kind": "reference" },
+    { "title": "Wikipedia: Relational algebra", "url": "https://en.wikipedia.org/wiki/Relational_algebra", "kind": "reference" }
+  ],
+  "related": ["DB-01", "DB-03", "DB-07"]
+}

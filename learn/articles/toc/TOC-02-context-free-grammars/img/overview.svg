@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-label="Chomsky hierarchy concentric language classes">
+<title>Chomsky Hierarchy of Formal Languages</title>
+<desc>Five nested ellipses showing strict inclusions: Regular inside Context-Free inside Context-Sensitive inside Decidable inside Recursively Enumerable.</desc>
+<text x="360" y="26" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Chomsky Hierarchy: Regular ⊂ Context-Free ⊂ Context-Sensitive ⊂ Decidable ⊂ RE</text>
+<ellipse cx="360" cy="166" rx="322" ry="110" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="360" y="76" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Recursively Enumerable (RE) — Turing Machines</text>
+<ellipse cx="360" cy="182" rx="266" ry="91" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="360" y="112" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Decidable (Recursive) — Halting TMs</text>
+<ellipse cx="360" cy="198" rx="210" ry="72" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="360" y="148" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Context-Sensitive — LBA</text>
+<ellipse cx="360" cy="214" rx="154" ry="52" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="360" y="185" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Context-Free — CFG / PDA</text>
+<ellipse cx="360" cy="229" rx="98" ry="31" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.8"/>
+<text x="360" y="233" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Regular — DFA / Regex</text>
+</svg>

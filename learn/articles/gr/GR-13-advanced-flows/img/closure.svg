@@ -1,19 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-label="Cut what you give up">
-<title>Cut what you give up</title>
-<desc>Source side is the chosen set.</desc>
-<rect x="40" y="100" width="80" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="80" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
-<rect x="210" y="40" width="80" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="250" y="65.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">gain</text>
-<rect x="360" y="160" width="80" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
-<text x="400" y="185.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">cost</text>
-<rect x="520" y="100" width="80" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
-<text x="560" y="125.76" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t</text>
-<line x1="120" y1="112" x2="210" y2="66" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="204,60 210,66 204,72" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="290" y1="70" x2="370" y2="165" stroke="var(--dg-bad)" stroke-width="3"/>
-<polyline points="364,159 370,165 376,159" fill="none" stroke="var(--dg-bad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="440" y1="176" x2="520" y2="128" stroke="var(--dg-edge-hi)" stroke-width="2"/>
-<polyline points="514,122 520,128 514,134" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="330" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">infinite</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 342" role="img" aria-label="Cut one string for every item">
+<title>Cut one string for every item</title>
+<desc>Source to A 4, B 5, D 6. Camera to sink 7, drill to sink 8. A and B need the camera, D needs the drill. The cut removes D at 6 and the camera at 7.</desc>
+<text x="320" y="24" font-size="16" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">Cut one string for every item</text>
+<line x1="76.8" y1="161.1" x2="197" y2="97.5" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="192.0,105.0 197.0,97.5 188.0,97.4" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130.979" y="124.169" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">+4</text>
+<line x1="79" y1="168.9" x2="197" y2="161.9" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="189.4,166.7 197.0,161.9 188.9,158.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="137.326" y="159.032" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">+5</text>
+<line x1="77.2" y1="178.1" x2="197" y2="234.5" stroke="var(--dg-bad)" stroke-width="2.6" stroke-dasharray="5 4"/>
+<polyline points="188.0,235.0 197.0,234.5 191.7,227.2" fill="none" stroke="var(--dg-bad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125.254" y="227.167" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">6 cut</text>
+<line x1="260" y1="86.7" x2="365" y2="110" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="356.4,112.5 365.0,110.0 358.2,104.1" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="260" y1="153.3" x2="365" y2="130" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="358.2,135.9 365.0,130.0 356.4,127.5" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="260" y1="250" x2="365" y2="250" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="357.1,254.3 365.0,250.0 357.1,245.7" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="452" y1="132.4" x2="558.9" y2="163.8" stroke="var(--dg-bad)" stroke-width="2.6" stroke-dasharray="5 4"/>
+<polyline points="550.1,165.7 558.9,163.8 552.5,157.4" fill="none" stroke="var(--dg-bad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="509.672" y="142.12" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">7 cut</text>
+<line x1="450.4" y1="231" x2="560.1" y2="179.4" stroke="var(--dg-edge)" stroke-width="1.8"/>
+<polyline points="554.8,186.6 560.1,179.4 551.1,178.8" fill="none" stroke="var(--dg-edge)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512.047" y="224.261" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">8</text>
+<text x="320" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">needs</text>
+<text x="320" y="238" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">needs</text>
+<text x="320" y="294" font-size="14" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">4 + 5 + 6 - (6 + 7) = 2: take A, B and the camera</text>
+<text x="320" y="328" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-muted)">the arcs &quot;needs&quot; are endless, so the cut can never go through them</text>
+<rect x="41" y="151" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="60" y="175.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">s</text>
+<rect x="561" y="151" width="38" height="38" rx="19.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="580" y="175.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">t</text>
+<rect x="200" y="61" width="60" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="85.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">A</text>
+<rect x="200" y="141" width="60" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="230" y="165.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">B</text>
+<rect x="200" y="231" width="60" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="230" y="255.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">D</text>
+<rect x="368" y="101" width="84" height="38" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<text x="410" y="125.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">camera</text>
+<rect x="368" y="231" width="84" height="38" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="410" y="255.4" font-size="15" font-weight="600" text-anchor="middle" fill="var(--dg-text)">drill</text>
 </svg>
