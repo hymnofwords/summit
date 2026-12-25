@@ -48,7 +48,14 @@ const verdict = { AC: 'Passed', WA: 'Wrong answer', OK: 'Unchecked', TLE: 'Time 
 const failed = r => r && !['OK', 'AC'].includes(r.status);
 const clipped = s => s == null ? '(missing)' : s === '' ? '(empty)' : s.length > 70 ? s.slice(0, 67) + '…' : s;
 
-export function createJudge({ container, samples, tests, meta, save, source, isBusy, setBusy, esc, openPanel }) {
+// Tasks where comparing with a sample is not enough.
+const TASK_NOTES = {
+  interactive: 'Interactive task. Your program talks to a judge that is not available offline, so a sample cannot confirm it. Use Run to play the judge by hand.',
+  several: 'This task accepts more than one correct answer. A different output may still be right: check it against the statement.',
+  function: 'This task asks for a function. Write a main that reads your own input format, then add your cases.'
+};
+
+export function createJudge({ container, taskNote = null, samples, tests, meta, save, source, isBusy, setBusy, esc, openPanel }) {
   const find = q => container.querySelector(q);
   const results = new Map();
   // A code edit invalidates the verdicts, but the failing inputs are still useful.
@@ -73,6 +80,7 @@ export function createJudge({ container, samples, tests, meta, save, source, isB
       <label class="judge-toggle"><input type="checkbox" id="judge-on-save" ${onSave ? 'checked' : ''}> Run on Ctrl+S</label>
     </div>
     <div class="judge-caption">${samples.length ? `${samples.length} statement sample${samples.length === 1 ? '' : 's'}` : 'No input/output pairs found. Add a custom case.'} · Local checks only</div>
+    ${TASK_NOTES[taskNote] ? `<div class="judge-caption judge-note">${TASK_NOTES[taskNote]}</div>` : ''}
     <div id="ide-tests-summary" role="status" aria-live="polite"></div>
     <div id="ide-tests-list"></div>
     <p class="small muted judge-foot">Checks lines and tokens, allowing extra spaces and 10⁻⁶ float tolerance. Other valid answers may differ from the sample. Hidden judge tests are unavailable offline.</p>`;
@@ -92,7 +100,7 @@ export function createJudge({ container, samples, tests, meta, save, source, isB
     find('#ide-failed-tests').hidden = !retry || !!inFlight;
     find('#ide-failed-tests').disabled = !ready;
     find('#ide-reset-tests').hidden = !samples.some(s => !tests.some(t => t.sample === s.name));
-    for (const el of container.querySelectorAll('#ide-add-test, #ide-reset-tests, #judge-limit, #ide-lang, #ide-mode, #ide-btn-template, #ide-btn-wide')) el.disabled = isBusy() || (el.id === 'ide-mode' && !['cpp', 'c'].includes(source().lang));
+    for (const el of container.querySelectorAll('#ide-add-test, #ide-reset-tests, #judge-limit, #ide-lang, #ide-mode, #ide-btn-template')) el.disabled = isBusy() || (el.id === 'ide-mode' && !['cpp', 'c'].includes(source().lang));
     for (const el of container.querySelectorAll('#ide-btn-run, #ide-run-pack-btn, #ide-run-stress-btn, [data-judge-run]')) el.disabled = !ready;
     summary();
   }

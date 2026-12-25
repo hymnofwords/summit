@@ -1,6 +1,8 @@
+import { chooseAccount, leaveOpening, signOut } from './opening.js';
 import {
   renderLearn,
   renderLearnArticle,
+  renderLearnCatalog,
   renderLearnIndex,
   renderLearnShelf,
   openBookDrawer,
@@ -11,9 +13,15 @@ import {
   cleanupLearnView
 } from './learn-ui.js';
 import { mountOfflineIde } from './ide-ui.js';
+import { bindWorkspace } from './workspace.js';
+import { createB08Figure } from './b08-figure.js';
+import { renderDsaMap, renderDsaTopic, showDsaLesson } from './dsa-ui.js';
+import { renderQuantHome, renderQuantArea, renderQuantTopic } from './quant-ui.js';
+import { renderSettings } from './settings-ui.js';
 
 const state = {
-  view: 'ladder',
+  view: 'today',
+  settingsPage: '',
   bootstrap: null,
   ladder: { tab: 'days', phase: null, week: null, q: '', kind: '', blockPhase: 'all', blockQ: '' },
   learnArticleId: null,
@@ -36,8 +44,9 @@ const state = {
   activeProblemId: 'CSES:1620',
   activeProblemTitle: '',
   activeContestId: null,
+  contestSearch: null,
   pathStageFilter: 'ready',     // 'ready' | 'all' | 'A'..'G'
-  libraryFilters: { scope: 'offline', platform: '', stage: '', status: '', difficulty: '', minRating: '', maxRating: '', blindOnly: false, q: '', spoilerFree: true, page: 1 },
+  libraryFilters: { scope: 'all', platform: '', stage: '', status: '', difficulty: '', minRating: '', maxRating: '', blindOnly: false, q: '', spoilerFree: true, page: 1 },
   archiveFilters: { platform: '', division: '', q: '', includeExternal: false },
   activeContestStatementId: null,
   traceStep: 0,
@@ -64,6 +73,143 @@ function esc(value) {
     .replaceAll("'", '&#39;');
 }
 
+// ==================== PROBLEM STATEMENTS ====================
+
+const NOT_READ = {
+  offline: 'Could not reach the judge. Check the internet connection.',
+  check: 'The judge wants to check that you are human. Open its page, finish the check, then try again.',
+  missing: 'No statement was found on the judge\'s page. Open the page to see what it says.',
+  premium: 'LeetCode shows this text to paying members only. Sign in on its page, then try again.'
+};
+
+function statementHtml(stmt) {
+  if (stmt.kind === 'pdf') return `
+    <div class="card">
+      <div class="row-between" style="margin-bottom:8px">
+        <h3>Problem statement</h3>
+        <a class="btn btn-sm btn-accent" href="${esc(stmt.pdfUrl)}" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
+      </div>
+      <iframe src="${esc(stmt.pdfUrl)}#navpanes=0&amp;view=FitH" title="Problem statement" style="width:100%;height:70vh;border:1px solid var(--border);border-radius:10px;background:#fff"></iframe>
+    </div>`;
+  return `
+    <details class="card" open>
+      <summary style="cursor:pointer;font-weight:700;margin-bottom:8px">Problem statement</summary>
+      <div class="statement-body">${stmt.html}</div>
+    </details>`;
+}
+
+/**
+ * Swaps the shown text for the language chosen in Settings, or for English when none is chosen and the judge wrote
+ * the statement in another one. The original stays one click away.
+ */
+async function translateStatement(slot, prob, stmt) {
+  const chosen = state.bootstrap?.statementLanguage;
+  const language = chosen || { code: 'en', name: 'English', rtl: false };
+  const note = document.createElement('div');
+  note.className = 'row small muted translation-note';
+  note.setAttribute('role', 'status');
+  const say = (text, button = '') => { note.innerHTML = `<span>${esc(text)}</span>${button}`; };
+  const body = slot.querySelector('.statement-body');
+  (body || slot.querySelector('.card').lastElementChild).before(note);
+  if (!body) return chosen ? say('This statement is a PDF, so it cannot be translated.') : note.remove();
+  if (chosen) say(`Translating to ${language.name}…`);
+  try {
+    let res;
+    for (;;) {
+      res = await api('/api/translate', { method: 'POST', body: JSON.stringify({ html: stmt.html, problemId: prob.id }) });
+      if (res.reason !== 'downloading') break;
+      if (res.error) {
+        say(res.error, '<button type="button" class="btn btn-sm">Try again</button>');
+        note.querySelector('button').onclick = () => { note.remove(); translateStatement(slot, prob, stmt); };
+        return undefined;
+      }
+      const size = res.total ? `: ${Math.floor(res.done / 1e6)} of ${Math.ceil(res.total / 1e6)} MB` : '';
+      say(`Getting the ${res.from.name} translator from Mozilla, only this once${size}`);
+      await new Promise((done) => setTimeout(done, 700));
+      if (!note.isConnected) return undefined;
+    }
+    if (res.reason === 'same' || (res.reason === 'unknown' && !chosen)) return note.remove();
+    if (res.reason === 'unknown') return say('Summit does not know the language of this text, so it was not translated.');
+    if (res.reason) {
+      say(`${language.name} is not on this computer yet.`, '<button type="button" class="btn btn-sm">Open translation settings</button>');
+      note.querySelector('button').onclick = () => navigate('settings', { settingsPage: 'translation' });
+      return undefined;
+    }
+    const show = (translated) => {
+      body.innerHTML = translated ? res.html : stmt.html;
+      body.lang = translated ? language.code : res.from.code;
+      body.dir = translated && language.rtl ? 'rtl' : 'ltr';
+      const left = translated && res.left ? ` · ${res.left} ${res.left === 1 ? 'line' : 'lines'} stayed as written` : '';
+      say(translated ? `Translated from ${res.from.name} to ${language.name}${left}` : `Original text in ${res.from.name}`, `<button type="button" class="btn btn-sm">${translated ? 'Show original' : `Show ${esc(language.name)}`}</button>`);
+      note.querySelector('button').onclick = () => { show(!translated); note.querySelector('button').focus(); };
+    };
+    return show(true);
+  } catch (err) {
+    return say(`The translation did not work: ${err.message}`);
+  }
+}
+
+const getStatement = (id) => api(`/api/problems/statement?id=${encodeURIComponent(id)}&spoilerFree=1`);
+
+/**
+ * Shows a statement in `slot`. When Summit has no copy, its window reads the statement from the judge's page
+ * and keeps it, so the next time works offline. `onSaved` runs after that first read.
+ */
+async function showStatement(slot, prob, stmt, onSaved = () => {}) {
+  if (stmt.available) { slot.innerHTML = statementHtml(stmt); translateStatement(slot, prob, stmt); return; }
+  const shell = window.summitWindow;
+  const message = (text, retry) => {
+    slot.innerHTML = `
+      <div class="alert ${stmt.failed ? 'alert-warn' : 'alert-info'} small" role="status">${esc(text)}
+        <div class="row" style="margin-top:8px">
+          ${retry ? '<button type="button" class="btn btn-sm btn-accent" data-read-again>Try again</button>' : ''}
+          ${prob.url ? `<a class="btn btn-sm" href="${esc(prob.url)}" target="_blank" rel="noopener noreferrer" data-judge-page>Open ${esc(prob.platform)} page</a>` : ''}
+        </div>
+      </div>`;
+    if (!retry) return;
+    slot.querySelector('[data-read-again]').onclick = read;
+    slot.querySelector('[data-judge-page]').onclick = (e) => { e.preventDefault(); shell.openJudgePage(prob.url); };
+  };
+  async function read() {
+    slot.innerHTML = `<div class="card" role="status"><p class="small muted" style="margin:0">Getting the statement from ${esc(prob.platform)}…</p></div>`;
+    try {
+      const found = await shell.readStatement(prob.url);
+      if (!found || found.problem) return message(NOT_READ[prob.access === 'Premium' && found?.problem === 'missing' ? 'premium' : found?.problem] || NOT_READ.missing, true);
+      await api('/api/problems/saved-statement', { method: 'POST', body: JSON.stringify({ problemId: prob.id, ...found }) });
+      const saved = await getStatement(prob.id);
+      if (!slot.isConnected) return undefined;
+      slot.innerHTML = statementHtml(saved);
+      translateStatement(slot, prob, saved);
+      return onSaved();
+    } catch (err) {
+      return message(err.message, true);
+    }
+  }
+  if (stmt.failed || !prob.url) message(stmt.reason, false);
+  else if (!shell) message(`Summit has no copy of this statement. Open it on ${prob.platform}.`, false);
+  else if (prob.access === 'Premium') message(NOT_READ.premium, true);
+  else await read();
+}
+
+/** Lesson text: escaped, with `code` spans. */
+const prose = (value) => esc(value).replace(/`([^`]+)`/g, '<code>$1</code>');
+
+/** Empty, failed and locked states: what happened and what to do next (DESIGN.md §6.3). */
+function statePanel(kind, title, text, actions = '') {
+  return `<div class="state-panel" data-state="${kind}" role="${kind === 'failed' ? 'alert' : 'status'}">
+    <div class="state-title">${esc(title)}</div>
+    <p class="state-text">${esc(text)}</p>
+    ${actions ? `<div class="state-actions">${actions}</div>` : ''}
+  </div>`;
+}
+
+function renderFairModeLock(root, name) {
+  root.innerHTML = statePanel('locked', `${name} is locked during your timed round`,
+    'Study content, snippets and private notes come back when the round ends.',
+    '<button type="button" class="btn btn-accent" data-go="contests">Return to Contest Room</button>');
+  bindCommonLinks(root);
+}
+
 function fmtSec(totalSec) {
   const s = Math.max(0, Math.floor(Number(totalSec || 0)));
   const h = Math.floor(s / 3600);
@@ -84,20 +230,48 @@ function toast(msg, kind = 'info') {
 
 async function api(url, options = {}) {
   const res = await fetch(url, {
-    headers: { 'Content-Type': 'application/json', ...(options.headers || {}) },
-    ...options
+    ...options,
+    headers: {
+      'Content-Type': 'application/json',
+      ...(state.accountId ? { 'X-Summit-Account': state.accountId } : {}),
+      ...(options.headers || {})
+    }
   });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
-    throw new Error(data.error || `Request failed (${res.status})`);
+    throw Object.assign(new Error(data.error || `Request failed (${res.status})`), { data });
   }
   return data;
+}
+
+/**
+ * Run one completion save. fx.js celebrates only from 'summit:saved', sent after the server has accepted it.
+ * `burst` is the kind of celebration, or null for an undo. Returns true when saved and the learner is still there.
+ */
+async function saveCompletion(button, burst, write) {
+  const { left, top, width, height } = button.getBoundingClientRect(); // the re-render replaces the button
+  const account = state.accountId;
+  const view = state.view;
+  button.disabled = true;
+  try {
+    await write();
+  } catch (err) {
+    button.disabled = false;
+    toast(`Not saved. ${err.message}`, 'error');
+    return false;
+  }
+  if (state.accountId !== account || state.view !== view) return false;
+  if (burst) document.dispatchEvent(new CustomEvent('summit:saved', { detail: { ...burst, x: left + width / 2, y: top + height / 2 } }));
+  return true;
 }
 
 function applyAppearance(profile) {
   const scale = Math.max(90, Math.min(140, Number(profile.text_scale || 100))) / 100;
   document.documentElement.style.setProperty('--scale', String(scale));
   document.documentElement.classList.toggle('reduced-motion', Boolean(profile.reduced_motion));
+  // The opening screen paints before the profile is known.
+  if (profile.reduced_motion) localStorage.setItem('summit-reduced-motion', '1');
+  else localStorage.removeItem('summit-reduced-motion');
 }
 
 function statusPill(status) {
@@ -145,6 +319,7 @@ function closeMobileNav() {
 async function refreshBootstrap() {
   const data = await api('/api/bootstrap');
   state.bootstrap = data;
+  state.accountId = data.account?.activeAccountId || null;
   applyAppearance(data.profile);
 
   // R01-05: Active Fair Mode banner & live clock + hide lesson shortcuts during contest!
@@ -187,12 +362,6 @@ async function refreshBootstrap() {
   badge.textContent = String(data.dueReviewCount || 0);
   badge.classList.toggle('hidden', !data.dueReviewCount || data.contestActive);
 
-  // Hide Setup & Level from the sidebar once completed; reappears after RESET or on a fresh account
-  const setupBtn = document.getElementById('nav-setup-btn');
-  if (setupBtn) {
-    setupBtn.classList.toggle('hidden', Boolean(data.setupHidden));
-  }
-
   // Show live Day N badge on Today nav button (auto-advances Day 1 -> Day 2 -> ...)
   const dayBadge = document.getElementById('nav-day-badge');
   const calDay = data.dayTracker?.calendarDay || 1;
@@ -204,25 +373,34 @@ async function refreshBootstrap() {
     state.lastSeenDate = data.dayTracker.todayDate;
   }
 
-  const p = data.profile;
-  const acc = data.account || { username: p.display_name, accountCreated: true };
-  const initial = (acc.username || p.display_name || 'L').trim().charAt(0).toUpperCase() || 'L';
-  const footEl = document.getElementById('sidebar-profile-meta');
-  if (footEl) {
-    footEl.innerHTML = `
-      <div class="account-avatar-sm" aria-hidden="true">${esc(initial)}</div>
-      <div style="min-width:0;flex:1">
-        <div style="color:var(--champagne);font-weight:700;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(acc.username || p.display_name)}</div>
-        <div style="font-size:0.74rem;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Day ${esc(calDay)} · Stage ${esc(p.stage_override || p.starting_stage)} · CF ${esc(p.practice_band)}</div>
-      </div>
-      <span style="font-size:0.95rem;color:var(--amber-bright);font-weight:700" aria-hidden="true">›</span>
-    `;
-    footEl.classList.toggle('active', state.view === 'account');
-  }
+  renderDayLessons(data.dayLessons);
+
+  const level = data.levels.find((l) => l.phase === data.dayTracker?.phaseNumber);
+  const initial = data.account.username.trim().charAt(0).toUpperCase() || 'L';
+  document.getElementById('user-menu-btn').innerHTML = `
+    <span class="account-avatar-sm" aria-hidden="true">${esc(initial)}</span>
+    <span class="user-text"><strong>${esc(data.account.username)}</strong><small>Day ${esc(calDay)}${level ? ` · ${esc(level.name)}` : ''}</small></span>
+    <span aria-hidden="true">⌃</span>`;
+}
+
+/** The sidebar shows the lessons of the Ladder day the student is on. */
+function renderDayLessons(plan) {
+  const panel = document.getElementById('sidebar-quick-panel');
+  panel.classList.toggle('hidden', !plan?.lessons.length);
+  if (!plan?.lessons.length) return;
+  const isNew = plan.fromDay === plan.day;
+  panel.innerHTML = `
+    <div class="sidebar-quick-title">${isNew ? `Lessons for Day ${plan.day}` : `Review from Day ${plan.fromDay}`}</div>
+    ${plan.lessons.slice(0, 5).map((l) => `<button type="button" class="quick-link" data-section="${esc(l.id)}" data-article="${esc(l.articleId || l.id.split('.')[0])}" ${l.comingSoon ? 'disabled' : ''}>${esc(l.title)}</button>`).join('')}
+    ${plan.reviews.length ? `<div class="sidebar-quick-title">Due for review</div>
+    ${plan.reviews.slice(0, 3).map((r) => `<button type="button" class="quick-link" data-section="" data-article="${esc(r.articleId)}">${esc(r.title)}</button>`).join('')}` : ''}`;
+  panel.querySelectorAll('.quick-link').forEach((b) => {
+    b.onclick = () => navigate('learn-article', { learnArticleId: b.dataset.article, learnSectionId: b.dataset.section });
+  });
 }
 
 function isLearnViewName(view) {
-  return view === 'learn' || view === 'learn-article' || view === 'learn-index' || view === 'learn-shelf';
+  return view === 'learn' || view === 'learn-catalog' || view === 'learn-article' || view === 'learn-index' || view === 'learn-shelf' || view === 'dsa' || view === 'dsa-topic' || view === 'learn-quant' || view === 'quant-area' || view === 'quant-topic';
 }
 
 function setActiveNav(view) {
@@ -233,15 +411,65 @@ function setActiveNav(view) {
       btn.dataset.view === view || (view === 'lesson' && btn.dataset.view === 'path') || (isLearn && btn.dataset.view === 'learn')
     );
   });
-  const footEl = document.getElementById('sidebar-profile-meta');
-  if (footEl) footEl.classList.toggle('active', view === 'account');
+  document.getElementById('user-menu-btn').classList.toggle('active', view === 'settings');
+}
+
+function openProblemSet() {
+  Object.assign(state.libraryFilters, { q: '', scope: 'all', platform: 'Problem set', page: 1 });
+  navigate('library');
 }
 
 function getLearnCtx() {
-  return { api, esc, toast, state, navigate };
+  return { api, esc, toast, state, navigate, openProblemSet };
+}
+
+// Older links still say account and setup. Both are Settings pages now.
+const SETTINGS_ALIAS = { account: 'profile', setup: 'level' };
+
+// Pages load one after another and only the newest click counts, so a slow page can never cover the one opened after it.
+let newestLoad = 0;
+let pageLoad = Promise.resolve();
+let lastPopstateAt = 0;
+
+function historySnapshot(view, opts = {}) {
+  const cleanOpts = {};
+  if (view === 'settings') cleanOpts.settingsPage = state.settingsPage || '';
+  if (view === 'lesson') cleanOpts.lessonId = state.activeLessonId;
+  if (view === 'practice') {
+    cleanOpts.problemId = state.activeProblemId;
+    if (state.dsaFrom) cleanOpts.dsaFrom = state.dsaFrom;
+  }
+  if (view === 'contests' && state.activeContestId) cleanOpts.contestId = state.activeContestId;
+  if (view === 'learn' && state.learnQuery) cleanOpts.learnQuery = state.learnQuery;
+  if (view === 'learn-article') {
+    cleanOpts.learnArticleId = state.learnArticleId;
+    cleanOpts.learnSectionId = state.learnSectionId || null;
+  }
+  if (view === 'learn-index') {
+    cleanOpts.learnIndexKind = state.learnIndexKind;
+    cleanOpts.learnIndexLevel = state.learnIndexLevel;
+  }
+  if (view === 'learn-shelf') {
+    cleanOpts.learnShelfId = state.learnShelfId;
+    cleanOpts.learnCardId = state.learnCardId || null;
+  }
+  if (view === 'dsa-topic') cleanOpts.dsaTopic = state.dsaTopic;
+  if (view === 'quant-area') cleanOpts.quantArea = state.quantArea;
+  if (view === 'quant-topic') {
+    cleanOpts.quantTopic = state.quantTopic;
+    cleanOpts.quantTab = state.quantTab || 'frame';
+  }
+  if (state.learnReturnTo) cleanOpts.returnTo = state.learnReturnTo;
+  else if (opts.returnTo === null) cleanOpts.returnTo = null;
+  return { summit: true, view, opts: cleanOpts };
+}
+
+function sameHistoryEntry(a, b) {
+  return Boolean(a?.summit && b?.summit && a.view === b.view && JSON.stringify(a.opts || {}) === JSON.stringify(b.opts || {}));
 }
 
 async function navigate(view, opts = {}) {
+  if (SETTINGS_ALIAS[view]) return navigate('settings', { ...opts, settingsPage: SETTINGS_ALIAS[view] });
   const editor = document.querySelector('#ide-mount-slot');
   if (editor?.closeEditor && !await editor.closeEditor()) return;
   const prevView = state.view;
@@ -261,7 +489,7 @@ async function navigate(view, opts = {}) {
         label: state.activeProblemTitle || state.activeProblemId
       };
     } else if (prevView === 'ladder') {
-      state.learnReturnTo = { view: 'ladder', label: '0 → 2600+ Ladder' };
+      state.learnReturnTo = { view: 'ladder', label: 'The Ladder' };
     } else if (prevView === 'today') {
       state.learnReturnTo = { view: 'today', label: 'Today' };
     } else if (prevView === 'lesson' && state.activeLessonId) {
@@ -277,6 +505,7 @@ async function navigate(view, opts = {}) {
     state.learnReturnTo = null;
   }
   state.view = view;
+  if (view === 'settings') state.settingsPage = opts.settingsPage || '';
   if (opts.lessonId) state.activeLessonId = opts.lessonId;
   if (opts.problemId) state.activeProblemId = opts.problemId;
   if (opts.contestId) state.activeContestId = opts.contestId;
@@ -287,38 +516,77 @@ async function navigate(view, opts = {}) {
   if (opts.learnIndexLevel !== undefined && opts.learnIndexLevel !== null) state.learnIndexLevel = opts.learnIndexLevel;
   if (opts.learnShelfId !== undefined) state.learnShelfId = opts.learnShelfId;
   if (opts.learnCardId !== undefined) state.learnCardId = opts.learnCardId;
+  if (opts.dsaTopic) state.dsaTopic = opts.dsaTopic;
+  if (opts.quantArea) state.quantArea = opts.quantArea;
+  if (opts.quantTopic) state.quantTopic = opts.quantTopic;
+  if (opts.quantTab) state.quantTab = opts.quantTab;
+  if (view === 'practice') state.dsaFrom = opts.dsaFrom || null;
+  sessionStorage.setItem('summit-place', JSON.stringify({ account: state.accountId, view, opts }));
+  if (!opts._fromHistory) {
+    const snap = historySnapshot(view, opts);
+    if (opts.replaceHistory || !history.state?.summit) {
+      history.replaceState({ ...snap, summitIdx: history.state?.summitIdx ?? 0 }, '');
+    } else if (!sameHistoryEntry(history.state, snap)) {
+      history.pushState({ ...snap, summitIdx: (history.state?.summitIdx ?? 0) + 1 }, '');
+    }
+  }
 
   setActiveNav(view);
+  const thisLoad = ++newestLoad;
   await refreshBootstrap();
+  await pageLoad;
+  if (thisLoad !== newestLoad) return;
+  let loaded;
+  pageLoad = new Promise((resolve) => { loaded = resolve; });
 
   const root = document.getElementById('view-root');
   root.innerHTML = '<div class="fx-skeleton" role="status" aria-label="Loading"><div class="sk sk-hero"></div><div class="sk-row"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div><div class="sk sk-block"></div></div>';
   try {
     if (view === 'ladder') await renderLadder(root);
     else if (view === 'today') await renderToday(root);
-    else if (view === 'setup') await renderSetup(root);
-    else if (view === 'account') await renderAccount(root);
     else if (view === 'path') await renderPath(root);
     else if (view === 'lesson') await renderLesson(root, state.activeLessonId);
     else if (view === 'learn') await renderLearn(root, getLearnCtx());
+    else if (view === 'learn-catalog') await renderLearnCatalog(root, getLearnCtx());
     else if (view === 'learn-article') await renderLearnArticle(root, state.learnArticleId, state.learnSectionId, getLearnCtx());
     else if (view === 'learn-index') await renderLearnIndex(root, state.learnIndexKind, state.learnIndexLevel, getLearnCtx());
     else if (view === 'learn-shelf') await renderLearnShelf(root, state.learnShelfId, state.learnCardId, getLearnCtx());
+    else if (view === 'dsa') await renderDsaMap(root, getLearnCtx());
+    else if (view === 'dsa-topic') await renderDsaTopic(root, state.dsaTopic, getLearnCtx());
+    else if (view === 'learn-quant') await renderQuantHome(root, getLearnCtx());
+    else if (view === 'quant-area') await renderQuantArea(root, state.quantArea, getLearnCtx());
+    else if (view === 'quant-topic') await renderQuantTopic(root, state.quantTopic, getLearnCtx());
     else if (view === 'library') await renderLibrary(root);
     else if (view === 'practice') await renderPractice(root, state.activeProblemId);
     else if (view === 'contests') await renderContests(root);
     else if (view === 'progress') await renderProgress(root);
-    else if (view === 'settings') await renderSettings(root);
+    else if (view === 'settings') {
+      await renderSettings(root, {
+        api, esc, toast, state, navigate, refreshBootstrap, statePanel, bindCommonLinks, renderPlacementArea,
+        placementStatus: humanizePlacementStatus, openReset: openResetProgressModal
+      });
+    }
   } catch (err) {
-    root.innerHTML = `<div class="alert alert-danger"><strong>Action could not be completed:</strong> ${esc(err.message)}</div>`;
+    root.innerHTML = statePanel('failed', 'This page could not be opened', err.message,
+      `<button type="button" class="btn btn-accent" id="btn-view-retry">Try again</button>
+       ${view === 'ladder' ? '' : '<button type="button" class="btn" data-go="ladder">Back to Ladder</button>'}`);
+    root.querySelector('#btn-view-retry').onclick = () => navigate(view, opts);
+    bindCommonLinks(root);
+  } finally {
+    loaded();
   }
+  if (thisLoad !== newestLoad) return;
   const eventKey = view === 'lesson'
     ? state.activeLessonId
     : view === 'practice'
       ? state.activeProblemId
       : view === 'contests'
         ? state.activeContestId
-        : (view === 'learn-article' ? (state.learnSectionId || state.learnArticleId || '') : '');
+        : view === 'dsa-topic'
+          ? state.dsaTopic
+          : view === 'quant-area'
+            ? state.quantArea
+          : (view === 'learn-article' ? (state.learnSectionId || state.learnArticleId || '') : '');
   document.dispatchEvent(new CustomEvent('summit:view', {
     detail: { view, key: eventKey }
   }));
@@ -338,19 +606,65 @@ function ladderKindBadge(kind) {
   return `<span class="pill ${cls}">${esc(label)}</span>`;
 }
 
-function renderLadderRungCard(d, currentDayNum, calendarDayNum = null, learnDayLinks = []) {
+/** Attributes that make an element open something. bindCommonLinks() handles all of them. */
+const openArticle = (id) => (id ? `data-open-article="${esc(id)}"` : 'data-go="learn"');
+const openSection = (l) => `data-open-section="${esc(l.id)}" data-article-id="${esc(l.articleId || l.id.split('.')[0])}"`;
+const openRoom = ({ view, contest }) => `data-room="${esc(view)}"${contest ? ` data-contest-platform="${esc(contest.platform)}" data-contest-q="${esc(contest.q)}"` : ''}`;
+
+/** One row of a day. The label and the text open the same thing. */
+function dayRow(label, tagClass, open, html, more = '') {
+  if (!open) return `<div class="rung-row"><span class="rung-tag ${tagClass}">${label}</span><div>${html}</div></div>`;
+  return `<div class="rung-row">
+    <button type="button" class="rung-tag ${tagClass}" tabindex="-1" ${open}>${label}</button>
+    <div><button type="button" class="rung-link" ${open}>${html}</button>${more}</div>
+  </div>`;
+}
+
+function practiceRow(parts) {
+  const next = (problems) => problems.find((p) => !p.solved) || problems[0];
+  const openPart = (part) => (part.problems.length ? `data-open-problem="${esc(next(part.problems).id)}"` : openRoom(part.go));
+  const lines = parts.map((part) => `
+    <div class="rung-part">
+      ${part.go?.url
+        ? `<a class="rung-link" href="${esc(part.go.url)}" target="_blank" rel="noopener noreferrer">${esc(part.text)} ↗</a>`
+        : `<button type="button" class="rung-link" ${openPart(part)}>${esc(part.text)}</button>`}
+      ${part.problems.length ? `<div class="row rung-chips">${part.problems.map((p) => `
+        <button type="button" class="prob-chip ${p.hasOffline ? '' : 'external'}" data-open-problem="${esc(p.id)}">${p.solved ? '✓ ' : ''}${esc(p.label)}${p.rating ? ` · ${esc(p.rating)}` : ''}</button>`).join('')}</div>` : ''}
+    </div>`).join('');
+  const all = parts.flatMap((part) => part.problems);
+  const room = parts.find((part) => part.go?.view);
+  const open = all.length ? `data-open-problem="${esc(next(all).id)}"` : room ? openRoom(room.go) : '';
+  return `<div class="rung-row">
+    ${open ? `<button type="button" class="rung-tag tag-practice" tabindex="-1" ${open}>Practice</button>` : '<span class="rung-tag tag-practice">Practice</span>'}
+    <div>${lines}</div>
+  </div>`;
+}
+
+/** What a day asks for, with every line opening its lesson, problem, topic or room. Used by the Ladder and Today. */
+function dayRows(d) {
+  const ready = d.lessons.filter((l) => !l.comingSoon);
+  const noteLabel = { gate: 'Gate', contest: 'Contest', rest: 'Rest' }[d.kind] || 'Task';
+  return `<div class="rung-detail-grid">
+    ${d.learn ? dayRow('Learn', '', ready.length ? openSection(ready[0]) : openArticle(d.topicArticle), esc(d.learn),
+      ready.length ? `<div class="row rung-chips">${ready.map((l) => `<a class="learn-chip" href="#" ${openSection(l)}>◫ ${esc(l.title)}</a>`).join('')}</div>` : '') : ''}
+    ${d.practiceParts.length ? practiceRow(d.practiceParts) : ''}
+    ${d.notes.map((n) => dayRow(noteLabel, 'tag-note', d.go && openRoom(d.go), esc(n))).join('')}
+    ${d.reviews.map((r) => dayRow(`Review ${esc(r.step || '')}`, 'tag-review', r.articleId && openArticle(r.articleId), `${r.block ? `<strong>${esc(r.block)}</strong> — ` : ''}${esc(r.text)}`)).join('')}
+  </div>`;
+}
+
+/** The day's title opens its topic, or its room on contest, review and gate days. */
+function dayTitle(d) {
+  const open = d.topicArticle ? openArticle(d.topicArticle) : d.go ? openRoom(d.go) : '';
+  const name = esc(d.blockName || d.title);
+  return open ? `<button type="button" class="rung-link rung-title" ${open}>${name}</button>` : name;
+}
+
+function renderLadderRungCard(d, currentDayNum, calendarDayNum = null) {
   const isCurrent = d.day === currentDayNum;
   const isCalendarToday = calendarDayNum !== null && d.day === calendarDayNum;
-  const offlineProbs = (d.matchedProblems || []).filter((p) => p.hasOffline);
-  const extProbs = (d.matchedProblems || []).filter((p) => !p.hasOffline);
-  const learnChipsHtml = learnDayLinks.length > 0
-    ? `<div class="row" style="margin-top:6px;gap:6px">${learnDayLinks.map((lk) => lk.comingSoon
-        ? `<span class="learn-chip disabled" aria-disabled="true">◫ ${esc(lk.title)} (coming soon)</span>`
-        : `<a class="learn-chip" href="#" data-open-section="${esc(lk.id)}" data-article-id="${esc(lk.articleId || lk.id.split('.')[0])}">◫ Open in Learn: ${esc(lk.title)}</a>`
-      ).join('')}</div>`
-    : '';
   return `
-    <div class="ladder-rung kind-${esc(d.kind)} ${d.completed ? 'done' : ''} ${isCurrent || isCalendarToday ? 'current' : ''}" data-rung-day="${d.day}">
+    <div class="ladder-rung kind-${esc(d.kind)} ${d.completed ? 'done' : ''} ${isCurrent || isCalendarToday ? 'current' : ''} ${isCurrent ? 'is-active' : ''} ${isCalendarToday ? 'is-calendar' : ''}" data-rung-day="${d.day}">
       <div class="row-between">
         <div class="row" style="gap:10px;align-items:flex-start;flex:1;min-width:0">
           <button type="button" class="ladder-check ${d.completed ? 'checked' : ''}" data-toggle-day="${d.day}" data-next-done="${d.completed ? '0' : '1'}" aria-label="${d.completed ? `Mark Day ${d.day} incomplete` : `Complete Day ${d.day}`}">
@@ -365,53 +679,20 @@ function renderLadderRungCard(d, currentDayNum, calendarDayNum = null, learnDayL
               ${isCurrent ? '<span class="pill pill-warn">▸ Active Rung</span>' : ''}
               ${d.blockStep ? `<span class="pill">${esc(d.blockStep)}</span>` : ''}
             </div>
-            <div style="font-weight:700;margin-top:5px;color:var(--text)">${esc(d.blockName || d.title)}</div>
+            <div style="font-weight:700;margin-top:5px;color:var(--text)">${dayTitle(d)}</div>
           </div>
         </div>
         <span class="small muted">P${d.phase} · W${d.week}</span>
       </div>
 
-      <div class="rung-detail-grid">
-        ${d.learn ? `
-          <div class="rung-row">
-            <span class="rung-tag">Learn</span>
-            <div>
-              <div>${esc(d.learn)}</div>
-              ${learnChipsHtml}
-            </div>
-          </div>` : ''}
-        ${d.practice ? `
-          <div class="rung-row">
-            <span class="rung-tag tag-practice">Practice</span>
-            <div>
-              <div>${esc(d.practice)}</div>
-              ${offlineProbs.length > 0 ? `
-                <div class="row" style="margin-top:8px;gap:6px">
-                  ${offlineProbs.map((p) => `<button type="button" class="prob-chip" data-open-problem="${esc(p.id)}" title="Open offline statement in Practice & Notebook">● ${esc(p.label)}${p.ratingLabel ? ` · ${esc(p.ratingLabel)}` : ''}</button>`).join('')}
-                </div>` : ''}
-              ${extProbs.length > 0 ? `
-                <div class="row" style="margin-top:5px;gap:6px">
-                  ${extProbs.map((p) => `<button type="button" class="prob-chip external" data-open-problem="${esc(p.id)}" title="Open notebook (external judge link)">↗ ${esc(p.label)}</button>`).join('')}
-                </div>` : ''}
-            </div>
-          </div>` : ''}
-        ${(d.notes || []).map((n) => `
-          <div class="rung-row">
-            <span class="rung-tag tag-note">${d.kind === 'gate' ? 'Gate' : d.kind === 'contest' ? 'Contest' : d.kind === 'rest' ? 'Rest' : 'Task'}</span>
-            <div>${esc(n)}</div>
-          </div>`).join('')}
-        ${(d.reviews || []).map((r) => `
-          <div class="rung-row">
-            <span class="rung-tag tag-review">Review ${r.step ? esc(r.step) : ''}</span>
-            <div>${r.block ? `<strong>${esc(r.block)}</strong> — ` : ''}${esc(r.text)}</div>
-          </div>`).join('')}
-      </div>
+      ${dayRows(d)}
     </div>
   `;
 }
 
 async function renderLadder(root) {
   const ov = await api('/api/ladder/overview');
+  if (ov.fairModeLocked) return renderFairModeLock(root, 'The Ladder');
   const L = state.ladder;
 
   // Initialize selected phase & week from active rung (Day 1 -> Phase 0, Week 1 on first launch!)
@@ -430,7 +711,6 @@ async function renderLadder(root) {
 
   // Fetch days for selected week OR global search
   let daysPayload = { total: 0, days: [] };
-  let ladderLearnMap = {};
   if (L.tab === 'days') {
     const qs = new URLSearchParams();
     if (L.q.trim()) {
@@ -445,34 +725,27 @@ async function renderLadder(root) {
       qs.set('week', String(selWeek.week));
     }
     daysPayload = await api(`/api/ladder/days?${qs}`);
-    if (!ov.contestActive && daysPayload.days.length > 0 && !L.q.trim() && !L.kind) {
-      const fromD = daysPayload.days[0].day;
-      const toD = daysPayload.days[daysPayload.days.length - 1].day;
-      try {
-        ladderLearnMap = await api(`/api/learn/ladder-links?fromDay=${fromD}&toDay=${toD}`);
-      } catch { ladderLearnMap = {}; }
-    }
   }
 
   const curDay = ov.currentDayObj;
   const curPhaseObj = ov.phases.find((p) => p.phase === ov.currentPhase) || ov.phases[0];
-  const curOfflineProbs = (curDay?.matchedProblems || []).filter((p) => p.hasOffline);
   const selPhaseBlocks = ov.blocks.filter((b) => b.phase === selPhase.phase);
 
   root.innerHTML = `
     <!-- HERO RATING SUMMIT LADDER -->
     <div class="ladder-hero" data-current-day="${ov.currentDay}" data-total-days="${ov.stats.totalDays}" data-phase-starts="${ov.phases.map((p) => p.startDay).join(',')}">
-      <div class="row-between">
-        <div>
-          <div class="eyebrow">ZERO TO 2600+ IGM · 1,918-DAY COMPETITIVE PROGRAMMING LADDER</div>
-          <h1 style="margin:6px 0 4px">Your 0 → 2600+ Ascent Ladder</h1>
-          <p class="small" style="margin:0;color:var(--text-muted);max-width:74ch">
-            Today is <strong>Day ${ov.calendarDay || 1}</strong> (account started ${esc(ov.startDate || '')}) — automatically advances each calendar day.
-            Every topic block carries 6 automatic spaced reviews (${ov.stats.totalReviews} total), checkpoint weeks, and phase gates.
-          </p>
-        </div>
-        <div class="row">
-          <div style="width:128px"><input id="ld-jump-day" type="number" min="1" max="${ov.stats.totalDays}" placeholder="Jump Day #" aria-label="Jump to day number"></div>
+      <div class="ladder-intro">
+        <div class="eyebrow">1,918-DAY COMPETITIVE PROGRAMMING LADDER</div>
+        <h1 style="margin:6px 0 4px">The Ladder</h1>
+        <p class="small" style="margin:0;color:var(--text-muted)">
+          Today is <strong>Day ${ov.calendarDay || 1}</strong> (account started ${esc(ov.startDate || '')}). The ladder advances each calendar day.
+        </p>
+        <details class="ladder-about">
+          <summary>How the schedule works</summary>
+          <p class="small">Every topic block carries 6 automatic spaced reviews (${ov.stats.totalReviews} total), checkpoint weeks, and phase gates.</p>
+        </details>
+        <div class="row ladder-jump">
+          <input id="ld-jump-day" type="number" min="1" max="${ov.stats.totalDays}" placeholder="Jump Day #" aria-label="Jump to day number">
           <button type="button" class="btn btn-sm btn-accent" id="btn-ld-jump">Jump</button>
           <button type="button" class="btn btn-sm" id="btn-ld-goto-current">Go to Day ${ov.currentDay}</button>
         </div>
@@ -497,37 +770,20 @@ async function renderLadder(root) {
     <div class="ladder-command-band">
       ${curDay ? `
         <div class="spotlight-rung">
-          <div class="row-between">
-            <div>
-              <div class="row" style="gap:6px">
-                <span class="pill pill-ok">▶ UP NEXT · DAY ${curDay.day} (${esc(curDay.dow)})</span>
-                <span class="pill pill-info">Phase ${curDay.phase}: ${esc(curPhaseObj.short)}</span>
-                <span class="pill">Week ${curDay.week}</span>
-                ${curDay.blockStep ? `<span class="pill">${esc(curDay.blockStep)}</span>` : ''}
-              </div>
-              <h2 style="margin:8px 0 4px;font-size:1.3rem">${esc(curDay.blockName || curDay.title)}</h2>
+          <div>
+            <div class="row" style="gap:6px">
+              <span class="pill pill-ok">▶ UP NEXT · DAY ${curDay.day} (${esc(curDay.dow)})</span>
+              <span class="pill pill-info">Phase ${curDay.phase}: ${esc(curPhaseObj.short)}</span>
+              <span class="pill">Week ${curDay.week}</span>
+              ${curDay.blockStep ? `<span class="pill">${esc(curDay.blockStep)}</span>` : ''}
             </div>
-            <div class="row">
-              <button type="button" class="btn btn-accent" id="btn-complete-current" data-day="${curDay.day}">
-                ✓ Complete Day ${curDay.day}${curDay.day < ov.stats.totalDays ? ` &amp; Climb to Day ${curDay.day + 1} →` : ''}
-              </button>
-            </div>
+            <h2 style="margin:8px 0 4px;font-size:1.3rem">${dayTitle(curDay)}</h2>
+            ${dayRows(curDay)}
           </div>
-          <div class="rung-detail-grid">
-            ${curDay.learn ? `<div class="rung-row"><span class="rung-tag">Learn</span><div>${esc(curDay.learn)}</div></div>` : ''}
-            ${curDay.practice ? `
-              <div class="rung-row">
-                <span class="rung-tag tag-practice">Practice</span>
-                <div>
-                  <div>${esc(curDay.practice)}</div>
-                  ${curOfflineProbs.length ? `
-                    <div class="row" style="margin-top:8px;gap:6px">
-                      ${curOfflineProbs.map((p) => `<button type="button" class="prob-chip" data-open-problem="${esc(p.id)}">● Open Offline · ${esc(p.label)}</button>`).join('')}
-                    </div>` : ''}
-                </div>
-              </div>` : ''}
-            ${(curDay.notes || []).map((n) => `<div class="rung-row"><span class="rung-tag tag-note">Action</span><div>${esc(n)}</div></div>`).join('')}
-            ${(curDay.reviews || []).map((r) => `<div class="rung-row"><span class="rung-tag tag-review">Review ${r.step ? esc(r.step) : ''}</span><div>${r.block ? `<strong>${esc(r.block)}</strong> — ` : ''}${esc(r.text)}</div></div>`).join('')}
+          <div class="today-day-foot">
+            <button type="button" class="btn btn-accent" id="btn-complete-current" data-day="${curDay.day}">
+              ✓ Complete Day ${curDay.day}${curDay.day < ov.stats.totalDays ? ` &amp; Climb to Day ${curDay.day + 1} →` : ''}
+            </button>
           </div>
         </div>` : '<div></div>'}
 
@@ -539,7 +795,7 @@ async function renderLadder(root) {
         </div>
         <div class="kpi">
           <div class="kpi-label">Days Completed</div>
-          <div class="kpi-val">${ov.stats.completedDays.toLocaleString()} <span class="small muted">(${ov.stats.percentComplete}%)</span></div>
+          <div class="kpi-val"><span data-count>${ov.stats.completedDays.toLocaleString()}</span> <span class="small muted">(${ov.stats.percentComplete}%)</span></div>
           <div class="bar-track" style="margin-top:7px"><div class="bar-seg-indep" style="width:${Math.max(ov.stats.completedDays > 0 ? 2 : 0, ov.stats.percentComplete)}%"></div></div>
         </div>
         <div class="kpi">
@@ -549,7 +805,7 @@ async function renderLadder(root) {
         </div>
         <div class="kpi">
           <div class="kpi-label">C++ Snippet Library</div>
-          <div class="kpi-val">${ov.stats.completedSnippets} <span class="small muted">/ ${ov.stats.totalSnippets}</span></div>
+          <div class="kpi-val"><span data-count>${ov.stats.completedSnippets}</span> <span class="small muted">/ ${ov.stats.totalSnippets}</span></div>
           <div class="kpi-sub">${ov.stats.starredSnippets} ★ write-from-memory templates</div>
         </div>
       </div>
@@ -640,7 +896,7 @@ async function renderLadder(root) {
             <div class="ladder-spine">
               ${daysPayload.days.length === 0
                 ? '<div class="alert alert-info small">No days matched that filter.</div>'
-                : daysPayload.days.map((d) => renderLadderRungCard(d, ov.currentDay, ov.calendarDay || 1, ladderLearnMap[String(d.day)] || [])).join('')}
+                : daysPayload.days.map((d) => renderLadderRungCard(d, ov.currentDay, ov.calendarDay || 1)).join('')}
             </div>
           </div>
         </div>
@@ -687,6 +943,13 @@ async function renderLadder(root) {
     : renderLadderRulesTab(ov)}
   `;
 
+  // On a narrow hero the phases are one strip: keep the chosen one in sight without moving the page.
+  const track = root.querySelector('.summit-track');
+  const chosen = track.querySelector('.active');
+  if (chosen && track.scrollWidth > track.clientWidth) {
+    track.scrollLeft += chosen.getBoundingClientRect().left - track.getBoundingClientRect().left - (track.clientWidth - chosen.offsetWidth) / 2;
+  }
+
   // Bind phase switching
   root.querySelectorAll('[data-ld-phase]').forEach((b) => {
     b.onclick = () => {
@@ -714,7 +977,13 @@ async function renderLadder(root) {
       L.q = '';
       L.kind = '';
       L.tab = 'days';
-      renderLadder(root);
+      // Bring the asked-for day into view once its week is drawn, and mark it for a moment.
+      renderLadder(root).then(() => {
+        const rung = root.querySelector(`[data-rung-day="${target}"]`);
+        if (!rung) return;
+        rung.scrollIntoView({ block: 'center', behavior: 'instant' });
+        rung.classList.add('fx-target');
+      });
     }
   };
   root.querySelector('#btn-ld-jump').onclick = () => {
@@ -730,7 +999,10 @@ async function renderLadder(root) {
   if (compCur) {
     compCur.onclick = async () => {
       const dNum = Number(compCur.dataset.day);
-      const res = await api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: true }) });
+      let res;
+      if (!await saveCompletion(compCur, { kind: 'rung' }, async () => {
+        res = await api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: true }) });
+      })) return;
       toast(`Day ${dNum} complete! Active rung is now Day ${res.currentDay}.`);
       const nextWeek = ov.weeks.find((wk) => res.currentDay >= wk.startDay && res.currentDay <= wk.endDay);
       if (nextWeek) { L.phase = nextWeek.phase; L.week = nextWeek.week; }
@@ -743,7 +1015,8 @@ async function renderLadder(root) {
     btn.onclick = async () => {
       const dNum = Number(btn.dataset.toggleDay);
       const nextDone = btn.dataset.nextDone === '1';
-      await api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: nextDone }) });
+      if (!await saveCompletion(btn, nextDone ? { kind: 'tick', day: dNum } : null,
+        () => api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: nextDone }) }))) return;
       toast(nextDone ? `Day ${dNum} ticked off!` : `Day ${dNum} marked pending.`);
       renderLadder(root);
     };
@@ -770,13 +1043,16 @@ async function renderLadder(root) {
   const tickWeekBtn = root.querySelector('#btn-complete-week');
   if (tickWeekBtn) {
     tickWeekBtn.onclick = async () => {
-      for (const d of daysPayload.days) {
-        if (!d.completed) {
-          await api(`/api/ladder/days/${d.day}`, { method: 'POST', body: JSON.stringify({ completed: true }) });
+      const saved = await saveCompletion(tickWeekBtn, { kind: 'week' }, async () => {
+        for (const d of daysPayload.days) {
+          if (!d.completed) {
+            await api(`/api/ladder/days/${d.day}`, { method: 'POST', body: JSON.stringify({ completed: true }) });
+          }
         }
-      }
-      toast(`Week ${selWeek.week} (Days ${selWeek.startDay}–${selWeek.endDay}) ticked off!`);
-      renderLadder(root);
+      });
+      if (saved) toast(`Week ${selWeek.week} (Days ${selWeek.startDay}–${selWeek.endDay}) ticked off!`);
+      // A week can fail part way through: redraw either way so the ticks match what was saved.
+      if (state.view === 'ladder') renderLadder(root);
     };
   }
 
@@ -799,10 +1075,11 @@ async function renderLadder(root) {
     gateForm.onsubmit = async (e) => {
       e.preventDefault();
       const ratingVal = root.querySelector('#gate-rating').value;
-      await api('/api/ladder/gates', {
-        method: 'POST',
-        body: JSON.stringify({ phase: selPhase.phase, passed: !selPhase.gatePassed, ratingAtGate: ratingVal ? Number(ratingVal) : null })
-      });
+      if (!await saveCompletion(gateForm.querySelector('button[type="submit"]'), selPhase.gatePassed ? null : { kind: 'gate' },
+        () => api('/api/ladder/gates', {
+          method: 'POST',
+          body: JSON.stringify({ phase: selPhase.phase, passed: !selPhase.gatePassed, ratingAtGate: ratingVal ? Number(ratingVal) : null })
+        }))) return;
       toast(selPhase.gatePassed ? `Phase ${selPhase.phase} gate reopened.` : `Phase ${selPhase.phase} gate marked passed!`);
       renderLadder(root);
     };
@@ -824,7 +1101,8 @@ async function renderLadder(root) {
     b.onclick = async () => {
       const key = b.dataset.toggleSnippet;
       const next = b.dataset.nextDone === '1';
-      await api('/api/ladder/snippets', { method: 'POST', body: JSON.stringify({ snippetKey: key, completed: next }) });
+      if (!await saveCompletion(b, next ? { kind: 'snippet' } : null,
+        () => api('/api/ladder/snippets', { method: 'POST', body: JSON.stringify({ snippetKey: key, completed: next }) }))) return;
       renderLadder(root);
     };
   });
@@ -976,11 +1254,11 @@ function renderLadderRulesTab(ov) {
 // ==================== 1. TODAY (AUTO-TRACKED DAY 1 -> DAY 2 -> ... + ADAPTIVE QUEUE) ====================
 async function renderToday(root) {
   const p = state.bootstrap.profile;
-  const { plan, dayTracker, todayLearnLinks = [], account, beginnerSessions } = await api(`/api/today?mode=${encodeURIComponent(p.session_mode || 'standard')}`);
+  const today = await api(`/api/today?mode=${encodeURIComponent(p.session_mode || 'standard')}`);
+  if (today.fairModeLocked) return renderFairModeLock(root, 'Today');
+  const { plan, dayTracker, account, beginnerSessions } = today;
   const primaryItem = plan.items.find((i) => i.status === 'pending') || plan.items[0] || null;
   const td = dayTracker?.todayDay || null;
-  const tdOfflineProbs = (td?.matchedProblems || []).filter((pr) => pr.hasOffline);
-  const tdExtProbs = (td?.matchedProblems || []).filter((pr) => !pr.hasOffline);
   const calDay = dayTracker?.calendarDay || 1;
   const totalDays = dayTracker?.totalDays || 1918;
 
@@ -990,55 +1268,49 @@ async function renderToday(root) {
         <div>
           <div class="eyebrow">TODAY · DAY ${esc(calDay)} OF ${esc(totalDays)} · ${esc(dayTracker?.todayDate || plan.planDate)} · STAGE ${esc(p.stage_override || p.starting_stage)} · CF ${esc(p.practice_band)}</div>
           <h1>Today — Day ${esc(calDay)}</h1>
-          <p>Account <strong>${esc(account?.username || p.display_name)}</strong> started ${esc(dayTracker?.startDate || plan.planDate)}. Advances automatically every calendar day (Day ${calDay}${calDay < totalDays ? ` → Day ${calDay + 1} tomorrow` : ''}).</p>
+          <p>Account <strong>${esc(account?.username || p.display_name)}</strong> · started ${esc(dayTracker?.startDate || plan.planDate)} · advances each calendar day.</p>
         </div>
         <div class="row">
-          ${!p.setup_completed ? `<button type="button" class="btn btn-sm btn-accent" data-go="setup">Complete Setup &amp; Level →</button>` : ''}
+          ${!p.setup_completed ? `<button type="button" class="btn btn-sm btn-accent" data-go="setup">Choose your level</button>` : ''}
           <button type="button" class="btn btn-sm" id="btn-today-open-ladder">Open Day ${esc(calDay)} in Ladder →</button>
         </div>
       </div>
     </div>
 
+    ${primaryItem ? `
+      <div class="card hero-card today-next">
+        <div class="row" style="gap:6px">
+          <span class="pill pill-ok">Recommended now · about ${esc(primaryItem.estimatedMinutes)} min</span>
+          <span class="pill pill-info">${esc(primaryItem.eligibilityLabel || primaryItem.kind)}</span>
+        </div>
+        <div class="today-next-head">
+          <h2>${esc(primaryItem.title)}</h2>
+          ${primaryItem.moduleId && primaryItem.kind === 'lesson' ? `<button type="button" class="btn btn-accent" data-open-lesson="${esc(primaryItem.moduleId)}">Open Lesson →</button>` : ''}
+          ${primaryItem.problemId && (primaryItem.kind === 'practice' || primaryItem.kind === 'upsolve') ? `<button type="button" class="btn btn-accent" data-open-problem="${esc(primaryItem.problemId)}">Start Practice →</button>` : ''}
+          ${primaryItem.kind === 'review' ? `<button type="button" class="btn btn-accent" data-go="progress">Open Review →</button>` : ''}
+        </div>
+        <p class="small"><strong>Why now:</strong> ${esc(primaryItem.reason)}</p>
+        <p class="small muted"><strong>Goal for this step:</strong> ${esc(primaryItem.evidenceTarget)}</p>
+      </div>` : ''}
+
     ${td ? `
       <div class="today-day-hero">
-        <div class="row-between" style="align-items:flex-start;gap:12px">
-          <div style="min-width:0;flex:1">
-            <div class="row" style="gap:6px">
-              <span class="today-day-pill">◎ DAY ${td.day} · ${esc(td.dow)}</span>
-              ${ladderKindBadge(td.kind)}
-              <span class="pill pill-info">Phase ${td.phase} · Week ${td.week}</span>
-              ${td.blockStep ? `<span class="pill">${esc(td.blockStep)}</span>` : ''}
-              ${td.completed ? '<span class="pill pill-ok">✓ Completed</span>' : ''}
-            </div>
-            <h2 style="margin:10px 0 4px;font-size:1.34rem">${esc(td.blockName || td.title)}</h2>
-            <p class="small muted" style="margin:0">${esc(dayTracker.phaseTitle || '')} · ${dayTracker.completedDaysCount.toLocaleString()} / ${totalDays.toLocaleString()} ladder days completed</p>
-          </div>
-          <div class="row">
-            <button type="button" class="btn ${td.completed ? '' : 'btn-accent'}" id="btn-today-toggle-day" data-day="${td.day}" data-next-done="${td.completed ? '0' : '1'}">
-              ${td.completed ? `↺ Mark Day ${td.day} Pending` : `✓ Complete Day ${td.day}`}
-            </button>
-          </div>
+        <div class="row" style="gap:6px">
+          <span class="today-day-pill">◎ DAY ${td.day} · ${esc(td.dow)}</span>
+          ${ladderKindBadge(td.kind)}
+          <span class="pill pill-info">Phase ${td.phase} · Week ${td.week}</span>
+          ${td.blockStep ? `<span class="pill">${esc(td.blockStep)}</span>` : ''}
+          ${td.completed ? '<span class="pill pill-ok today-done">✓ Completed</span>' : ''}
         </div>
+        <h2 class="today-day-title">${dayTitle(td)}</h2>
+        <p class="small muted" style="margin:0">${dayTracker.phaseTitle && dayTracker.phaseTitle !== (td.blockName || td.title) ? `${esc(dayTracker.phaseTitle)} · ` : ''}${dayTracker.completedDaysCount.toLocaleString()} / ${totalDays.toLocaleString()} ladder days completed</p>
 
-        <div class="rung-detail-grid" style="margin-top:14px">
-          ${td.learn ? `<div class="rung-row"><span class="rung-tag">Learn</span><div><div>${esc(td.learn)}</div>${todayLearnLinks.length ? `<div class="row" style="margin-top:6px;gap:6px">${todayLearnLinks.map((lk) => lk.comingSoon ? `<span class="learn-chip disabled">◫ ${esc(lk.title)} (coming soon)</span>` : `<a class="learn-chip" href="#" data-open-section="${esc(lk.id)}" data-article-id="${esc(lk.articleId || lk.id.split('.')[0])}">◫ Read today: ${esc(lk.title)}</a>`).join('')}</div>` : ''}</div></div>` : ''}
-          ${td.practice ? `
-            <div class="rung-row">
-              <span class="rung-tag tag-practice">Practice</span>
-              <div>
-                <div>${esc(td.practice)}</div>
-                ${tdOfflineProbs.length ? `
-                  <div class="row" style="margin-top:8px;gap:6px">
-                    ${tdOfflineProbs.map((pr) => `<button type="button" class="prob-chip" data-open-problem="${esc(pr.id)}">● Open Offline · ${esc(pr.label)}${pr.ratingLabel ? ` · ${esc(pr.ratingLabel)}` : ''}</button>`).join('')}
-                  </div>` : ''}
-                ${tdExtProbs.length ? `
-                  <div class="row" style="margin-top:5px;gap:6px">
-                    ${tdExtProbs.map((pr) => `<button type="button" class="prob-chip external" data-open-problem="${esc(pr.id)}">↗ ${esc(pr.label)}</button>`).join('')}
-                  </div>` : ''}
-              </div>
-            </div>` : ''}
-          ${(td.notes || []).map((n) => `<div class="rung-row"><span class="rung-tag tag-note">${td.kind === 'gate' ? 'Gate' : td.kind === 'contest' ? 'Contest' : td.kind === 'rest' ? 'Rest' : 'Task'}</span><div>${esc(n)}</div></div>`).join('')}
-          ${(td.reviews || []).map((r) => `<div class="rung-row"><span class="rung-tag tag-review">Review ${r.step ? esc(r.step) : ''}</span><div>${r.block ? `<strong>${esc(r.block)}</strong> — ` : ''}${esc(r.text)}</div></div>`).join('')}
+        ${dayRows(td)}
+
+        <div class="today-day-foot">
+          <button type="button" class="btn ${td.completed ? '' : 'btn-accent'}" id="btn-today-toggle-day" data-day="${td.day}" data-next-done="${td.completed ? '0' : '1'}">
+            ${td.completed ? `↺ Mark Day ${td.day} Pending` : `✓ Complete Day ${td.day}`}
+          </button>
         </div>
 
         ${td.completed && dayTracker?.tomorrowDay ? `
@@ -1065,24 +1337,6 @@ async function renderToday(root) {
         </div>
       </details>` : ''}
 
-    ${primaryItem ? `
-      <div class="card hero-card">
-        <div class="row-between">
-          <div>
-            <span class="pill pill-ok">Adaptive Coach Action · ~${esc(primaryItem.estimatedMinutes)} min</span>
-            <span class="pill pill-info" style="margin-left:6px">${esc(primaryItem.eligibilityLabel || primaryItem.kind)}</span>
-            <h2 style="margin:8px 0 4px">${esc(primaryItem.title)}</h2>
-            <p class="small" style="margin:0 0 4px"><strong>Why now:</strong> ${esc(primaryItem.reason)}</p>
-            <p class="small muted" style="margin:0"><strong>Goal for this step:</strong> ${esc(primaryItem.evidenceTarget)}</p>
-          </div>
-          <div class="row">
-            ${primaryItem.moduleId && primaryItem.kind === 'lesson' ? `<button type="button" class="btn btn-accent" data-open-lesson="${esc(primaryItem.moduleId)}">Open Lesson →</button>` : ''}
-            ${primaryItem.problemId && (primaryItem.kind === 'practice' || primaryItem.kind === 'upsolve') ? `<button type="button" class="btn btn-accent" data-open-problem="${esc(primaryItem.problemId)}">Start Practice →</button>` : ''}
-            ${primaryItem.kind === 'review' ? `<button type="button" class="btn btn-accent" data-go="progress">Open Review →</button>` : ''}
-          </div>
-        </div>
-      </div>` : ''}
-
     <div class="today-workspace">
       <div class="card">
         <div class="row-between">
@@ -1090,35 +1344,34 @@ async function renderToday(root) {
             <h2>Today's Queue (${esc(plan.budgetMinutes)} min · ${esc(plan.sessionMode)})</h2>
             <p class="muted small" style="margin:0">${esc(plan.rationale)}</p>
           </div>
-          <div class="row">
+          <div class="row" style="gap:6px">
             <button type="button" class="btn btn-sm ${plan.sessionMode === 'short' ? 'btn-accent' : ''}" data-mode="short">Short (30m)</button>
             <button type="button" class="btn btn-sm ${plan.sessionMode === 'standard' ? 'btn-accent' : ''}" data-mode="standard">Standard (90m)</button>
             <button type="button" class="btn btn-sm ${plan.sessionMode === 'deep' ? 'btn-accent' : ''}" data-mode="deep">Deep (150m)</button>
-            <button type="button" class="btn btn-sm" id="btn-regen-plan">Refresh Queue</button>
+            <button type="button" class="btn btn-sm" id="btn-regen-plan" style="margin-left:8px">Refresh Queue</button>
           </div>
         </div>
 
-        <div class="stack" style="margin-top:12px">
-          ${plan.items.length === 0 ? '<p class="muted small">No items queued yet.</p>' : plan.items.map((item, idx) => `
-            <div class="card card-muted" style="margin:0">
-              <div class="row-between">
-                <div>
-                  <span class="pill ${item.status === 'completed' ? 'pill-ok' : item.status === 'deferred' ? 'pill-warn' : 'pill-info'}">${idx + 1}. ${esc(item.eligibilityLabel || item.kind)}</span>
-                  <strong style="margin-left:8px">${esc(item.title)}</strong>
-                  <span class="muted small" style="margin-left:8px">~${esc(item.estimatedMinutes)} min · ${esc(item.status)}</span>
-                </div>
-                <div class="row">
-                  ${item.moduleId && item.kind === 'lesson' ? `<button type="button" class="btn btn-sm btn-accent" data-open-lesson="${esc(item.moduleId)}">Open</button>` : ''}
-                  ${item.problemId && (item.kind === 'practice' || item.kind === 'upsolve') ? `<button type="button" class="btn btn-sm btn-accent" data-open-problem="${esc(item.problemId)}">Open</button>` : ''}
-                  ${item.kind === 'review' ? `<button type="button" class="btn btn-sm btn-accent" data-go="progress">Review</button>` : ''}
-                  ${item.kind === 'practice' && item.status !== 'completed' ? `<button type="button" class="btn btn-sm" data-item-action="replace" data-item-id="${esc(item.id)}">Replace</button>` : ''}
-                  ${item.status === 'pending' ? `<button type="button" class="btn btn-sm" data-item-action="defer" data-item-id="${esc(item.id)}">Defer</button>` : ''}
-                </div>
+        ${plan.items.length === 0 ? statePanel('empty', 'Nothing in the queue', 'Refresh the queue to plan new work, or pick a task yourself.', '<button type="button" class="btn" data-go="library">Open Problem Library</button>') : `
+        <ol class="queue">
+          ${plan.items.map((item, idx) => `
+            <li class="queue-row ${item === primaryItem ? 'is-next' : ''}">
+              <span class="queue-num">${String(idx + 1).padStart(2, '0')}</span>
+              <div class="queue-main">
+                <strong>${esc(item.title)}</strong>
+                <div class="small muted">${esc(item.eligibilityLabel || item.kind)} · ~${esc(item.estimatedMinutes)} min${item.status === 'pending' ? '' : ` · <span class="pill ${item.status === 'completed' ? 'pill-ok' : item.status === 'deferred' ? 'pill-warn' : ''}">${esc(item.status)}</span>`}</div>
+                ${item === primaryItem ? '' : `<p class="small">${esc(item.reason)}</p>`}
               </div>
-              <p class="small" style="margin:6px 0 2px">${esc(item.reason)}</p>
-            </div>
+              <div class="row queue-actions">
+                ${item.moduleId && item.kind === 'lesson' ? `<button type="button" class="btn btn-sm btn-accent" data-open-lesson="${esc(item.moduleId)}">Open</button>` : ''}
+                ${item.problemId && (item.kind === 'practice' || item.kind === 'upsolve') ? `<button type="button" class="btn btn-sm btn-accent" data-open-problem="${esc(item.problemId)}">Open</button>` : ''}
+                ${item.kind === 'review' ? `<button type="button" class="btn btn-sm btn-accent" data-go="progress">Review</button>` : ''}
+                ${item.kind === 'practice' && item.status !== 'completed' ? `<button type="button" class="btn btn-sm" data-item-action="replace" data-item-id="${esc(item.id)}">Replace</button>` : ''}
+                ${item.status === 'pending' ? `<button type="button" class="btn btn-sm" data-item-action="defer" data-item-id="${esc(item.id)}">Defer</button>` : ''}
+              </div>
+            </li>
           `).join('')}
-        </div>
+        </ol>`}
       </div>
 
       <!-- R01-18: Three-goal Weekly Cadence -->
@@ -1176,7 +1429,8 @@ async function renderToday(root) {
     toggleTodayBtn.onclick = async () => {
       const dNum = Number(toggleTodayBtn.dataset.day);
       const nextDone = toggleTodayBtn.dataset.nextDone === '1';
-      await api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: nextDone }) });
+      if (!await saveCompletion(toggleTodayBtn, nextDone ? { kind: 'today' } : null,
+        () => api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: nextDone }) }))) return;
       toast(nextDone ? `Day ${dNum} completed!` : `Day ${dNum} marked pending.`);
       navigate('today');
     };
@@ -1184,7 +1438,8 @@ async function renderToday(root) {
   root.querySelectorAll('[data-today-tick-missed]').forEach((b) => {
     b.onclick = async () => {
       const dNum = Number(b.dataset.todayTickMissed);
-      await api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: true }) });
+      if (!await saveCompletion(b, { kind: 'tick', day: dNum },
+        () => api(`/api/ladder/days/${dNum}`, { method: 'POST', body: JSON.stringify({ completed: true }) }))) return;
       toast(`Day ${dNum} caught up!`);
       navigate('today');
     };
@@ -1213,263 +1468,36 @@ async function renderToday(root) {
 }
 
 // ==================== 2. SETUP & LEVEL (HIDES FROM SIDEBAR ONCE COMPLETED) ====================
-async function renderSetup(root) {
-  const p = state.bootstrap.profile;
-  const acc = state.bootstrap.account || { username: p.display_name, accountCreated: false, startDate: '' };
-  const isReturning = Boolean(p.setup_completed);
-
-  root.innerHTML = `
-    <div class="page-header">
-      <div class="row-between">
-        <div>
-          <div class="eyebrow">${isReturning ? 'RECONFIGURE SETUP & LEVEL' : 'ACCOUNT SETUP & LEVEL CALIBRATION'}</div>
-          <h1>${acc.accountCreated ? `Setup & Level — ${esc(acc.username)}` : 'Create Your Account & Choose Your Level'}</h1>
-          <p>${isReturning
-            ? 'Updating your starting stage, band, or preferences keeps all existing progress intact. Once saved, Setup & Level stays hidden from the sidebar.'
-            : 'All your progress, Day 1 → Day 2 tracking, attempts, and ladder climbs live inside your local account. Once you finish Setup & Level, this page hides automatically from the sidebar.'}</p>
-        </div>
-        <div class="row">
-          ${isReturning ? '<button type="button" class="btn btn-sm" data-go="account">← Back to Account</button>' : ''}
-          <button type="button" class="btn btn-accent" id="btn-finish-setup">${isReturning ? 'Done — Return to Today →' : 'Finish Setup & Start Day 1 →'}</button>
-        </div>
-      </div>
-    </div>
-
-    ${!acc.accountCreated ? `
-      <div class="card hero-card" style="margin-bottom:16px">
-        <div class="eyebrow">STEP 1 · CREATE LOCAL ACCOUNT</div>
-        <h2 style="margin:6px 0 4px">Name your Summit 2.0 account</h2>
-        <p class="small muted" style="margin:0 0 12px">Your Day 1 tracker starts today and advances automatically each calendar day. You can create or switch accounts anytime from the Account tab.</p>
-        <form id="form-create-first-account" class="row" style="gap:10px;align-items:flex-end">
-          <div style="flex:1 1 220px"><label for="fa-name">Account Name</label><input id="fa-name" type="text" placeholder="Enter your name or handle" value="${p.display_name !== 'Learner' ? esc(p.display_name) : ''}" required></div>
-          <div style="width:160px"><label for="fa-lang">Language</label><input id="fa-lang" type="text" value="${esc(p.language)}"></div>
-          <div style="width:200px"><label for="fa-exp">Experience</label>
-            <select id="fa-exp">
-              <option value="beginner" ${p.experience_level === 'beginner' ? 'selected' : ''}>Beginner / Unrated</option>
-              <option value="intermediate" ${p.experience_level === 'intermediate' ? 'selected' : ''}>Intermediate (900–1600)</option>
-              <option value="experienced" ${p.experience_level === 'experienced' ? 'selected' : ''}>Experienced (1600+)</option>
-            </select>
-          </div>
-          <button type="submit" class="btn btn-accent">Create Account</button>
-        </form>
-      </div>` : ''}
-
-    <div class="grid grid-2">
-      <div class="card">
-        <h2>1. Account Preferences</h2>
-        <form id="form-prefs" class="stack">
-          <div class="grid grid-2">
-            <div><label for="pf-name">Account Name</label><input id="pf-name" type="text" value="${esc(p.display_name)}"></div>
-            <div><label for="pf-exp">Experience</label>
-              <select id="pf-exp">
-                <option value="beginner" ${p.experience_level === 'beginner' ? 'selected' : ''}>Beginner / Unrated</option>
-                <option value="intermediate" ${p.experience_level === 'intermediate' ? 'selected' : ''}>Intermediate (900–1600)</option>
-                <option value="experienced" ${p.experience_level === 'experienced' ? 'selected' : ''}>Experienced (1600+)</option>
-              </select>
-            </div>
-          </div>
-          <div class="grid grid-3">
-            <div><label for="pf-lang">Language</label><input id="pf-lang" type="text" value="${esc(p.language)}"></div>
-            <div><label for="pf-ed">Editor</label><input id="pf-ed" type="text" value="${esc(p.editor)}"></div>
-            <div><label for="pf-tz">Local Timezone</label><input id="pf-tz" type="text" value="${esc(p.timezone)}" placeholder="e.g. Asia/Calcutta"></div>
-          </div>
-          <div class="grid grid-3">
-            <div><label for="pf-min">Weekday min</label><input id="pf-min" type="number" min="15" max="360" value="${esc(p.weekday_minutes)}"></div>
-            <div><label for="pf-ac-target">AtCoder goal</label><input id="pf-ac-target" type="number" min="400" max="3600" step="100" value="${esc(p.atcoder_target)}"></div>
-            <div><label for="pf-cf">CF handle (opt)</label><input id="pf-cf" type="text" value="${esc(p.cf_handle)}" placeholder="Optional"></div>
-          </div>
-          <button type="submit" class="btn btn-accent">Save Preferences</button>
-        </form>
-      </div>
-
-      <div class="card">
-        <h2>2. Choose Starting Stage &amp; Level</h2>
-        <p class="muted small">Pick your stage and practice band directly to complete setup immediately. Placement status: <strong>${esc(humanizePlacementStatus(p.placement_status))}</strong>.</p>
-        <form id="form-manual-place" class="stack">
-          <div class="grid grid-2">
-            <div>
-              <label for="mp-stage">Starting Stage</label>
-              <select id="mp-stage">
-                ${state.bootstrap.stages.map((s) => `<option value="${s.id}" ${(p.stage_override || p.starting_stage) === s.id ? 'selected' : ''}>Stage ${s.id} · ${esc(s.name)} (${esc(s.practiceBand)})</option>`).join('')}
-              </select>
-            </div>
-            <div>
-              <label for="mp-band">Initial Practice Band (CF)</label>
-              <input id="mp-band" type="number" min="800" max="2600" step="100" value="${esc(p.practice_band)}">
-            </div>
-          </div>
-          <button type="submit" class="btn btn-accent">Apply Starting Stage &amp; Complete Setup</button>
-        </form>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>3. Ten-Minute C++20 Setup Check</h2>
-      <p class="small">Compile a C++20 sum program locally, redirect an input file (<code>Sum.exe &lt; input.txt</code> in cmd.exe, or <code>Get-Content input.txt | .\\Sum.exe</code> in PowerShell), and check your three outputs.</p>
-      <form id="form-setup-check" class="stack">
-        <div class="grid grid-3">
-          <div><label for="sc-1">Output for [3, -2, 9]</label><input id="sc-1" type="text" placeholder="Enter output"></div>
-          <div><label for="sc-2">Output for empty (n = 0)</label><input id="sc-2" type="text" placeholder="Enter output"></div>
-          <div><label for="sc-3">Output for [2000000000, 2000000000]</label><input id="sc-3" type="text" placeholder="Enter output"></div>
-        </div>
-        <div class="row">
-          <label class="row" style="margin:0"><input id="sc-redir" type="checkbox" style="width:auto"> Redirected input from a file</label>
-          <label class="row" style="margin:0"><input id="sc-idx" type="checkbox" style="width:auto"> Confirmed 0-based indexing</label>
-          <label class="row" style="margin:0"><input id="sc-ovf" type="checkbox" style="width:auto"> Identified 32-bit signed overflow risk</label>
-        </div>
-        <div class="row">
-          <button type="submit" class="btn btn-accent">Verify Setup Check</button>
-          <button type="button" class="btn btn-warning" id="btn-setup-blocked">Blocked on Compiler -> Open A01 Walkthrough</button>
-        </div>
-      </form>
-      <div id="setup-check-result"></div>
-    </div>
-
-    <div class="card">
-      <h2>4. Adaptive Blind Level Probe (Tags Hidden)</h2>
-      <p class="small muted">Probes up to 3 pairs of unseen CF tasks. Skipping a previously seen task replaces it at the same band with zero penalty. 2/2 moves +200, 0/2 moves -200, 1/2 holds.</p>
-      <div class="row">
-        <div style="width:220px"><label for="pl-start-rating">Starting estimate (optional)</label><input id="pl-start-rating" type="number" min="800" max="2400" step="100" placeholder="800 (unrated)"></div>
-        <button type="button" class="btn btn-accent" id="btn-start-placement" style="margin-top:20px">Start Level Probe</button>
-      </div>
-      <div id="placement-area" style="margin-top:14px"></div>
-    </div>
-  `;
-
-  const firstAccForm = root.querySelector('#form-create-first-account');
-  if (firstAccForm) {
-    firstAccForm.onsubmit = async (e) => {
-      e.preventDefault();
-      try {
-        await api('/api/accounts', {
-          method: 'POST',
-          body: JSON.stringify({
-            username: root.querySelector('#fa-name').value.trim(),
-            language: root.querySelector('#fa-lang').value.trim() || 'C++20',
-            experienceLevel: root.querySelector('#fa-exp').value,
-            claimDefault: true
-          })
-        });
-        toast('Account created! Now choose your starting stage or complete Setup & Level.');
-        navigate('setup');
-      } catch (err) { toast(err.message, 'error'); }
-    };
-  }
-
-  root.querySelector('#btn-finish-setup').onclick = async () => {
-    const nameInput = root.querySelector('#fa-name')?.value?.trim() || root.querySelector('#pf-name')?.value?.trim();
-    if (!acc.accountCreated && nameInput) {
-      await api('/api/accounts', {
-        method: 'POST',
-        body: JSON.stringify({
-          username: nameInput,
-          language: root.querySelector('#fa-lang')?.value?.trim() || p.language,
-          experienceLevel: root.querySelector('#fa-exp')?.value || p.experience_level,
-          claimDefault: true
-        })
-      });
-    }
-    await api('/api/setup/complete', { method: 'POST', body: '{}' });
-    toast('Setup & Level complete! Reopen it anytime from Account.');
-    navigate('today');
-  };
-
-  root.querySelector('#form-prefs').onsubmit = async (e) => {
-    e.preventDefault();
-    await api('/api/profile', {
-      method: 'PATCH',
-      body: JSON.stringify({
-        display_name: root.querySelector('#pf-name').value.trim() || 'Learner',
-        experience_level: root.querySelector('#pf-exp').value,
-        language: root.querySelector('#pf-lang').value.trim() || 'C++20',
-        editor: root.querySelector('#pf-ed').value.trim() || 'External Editor',
-        timezone: root.querySelector('#pf-tz').value.trim() || 'UTC',
-        weekday_minutes: Number(root.querySelector('#pf-min').value || 90),
-        atcoder_target: Number(root.querySelector('#pf-ac-target').value || 2400),
-        cf_handle: root.querySelector('#pf-cf').value.trim()
-      })
-    });
-    toast('Preferences saved.');
-    await refreshBootstrap();
-  };
-
-  root.querySelector('#form-manual-place').onsubmit = async (e) => {
-    e.preventDefault();
-    const res = await api('/api/placement/manual', {
-      method: 'POST',
-      body: JSON.stringify({
-        startingStage: root.querySelector('#mp-stage').value,
-        practiceBand: Number(root.querySelector('#mp-band').value)
-      })
-    });
-    await api('/api/setup/complete', { method: 'POST', body: '{}' });
-    toast(`Starting stage set to Stage ${res.profile.starting_stage} (CF ${res.profile.practice_band}). Setup & Level is now hidden under Account.`);
-    navigate('today');
-  };
-
-  root.querySelector('#form-setup-check').onsubmit = async (e) => {
-    e.preventDefault();
-    const res = await api('/api/setup/check', {
-      method: 'POST',
-      body: JSON.stringify({
-        sum10: root.querySelector('#sc-1').value,
-        sumEmpty: root.querySelector('#sc-2').value,
-        sumOverflow: root.querySelector('#sc-3').value,
-        redirectOk: root.querySelector('#sc-redir').checked,
-        indexingZeroBased: root.querySelector('#sc-idx').checked,
-        overflow32Detected: root.querySelector('#sc-ovf').checked
-      })
-    });
-    const box = root.querySelector('#setup-check-result');
-    if (res.passed) {
-      await api('/api/setup/complete', { method: 'POST', body: '{}' });
-      box.innerHTML = `<div class="alert alert-ok"><strong>Setup check passed!</strong> Setup &amp; Level is complete and hidden from the sidebar. <button type="button" class="btn btn-sm btn-accent" data-go="today" style="margin-left:8px">Go to Today →</button></div>`;
-      bindCommonLinks(box);
-    } else {
-      box.innerHTML = `<div class="alert alert-warn"><strong>Setup check incomplete.</strong> Routed to <strong>A01</strong> compiler walkthrough; timed placement deferred. <button type="button" class="btn btn-sm btn-accent" data-open-lesson="A01" style="margin-left:8px">Open A01</button></div>`;
-      bindCommonLinks(box);
-    }
-    await refreshBootstrap();
-  };
-
-  root.querySelector('#btn-setup-blocked').onclick = async () => {
-    await api('/api/setup/check', { method: 'POST', body: JSON.stringify({ sum10: '', redirectOk: false }) });
-    toast('Routed to A01 compiler walkthrough.', 'warn');
-    navigate('lesson', { lessonId: 'A01' });
-  };
-
-  root.querySelector('#btn-start-placement').onclick = async () => {
-    const ratingVal = root.querySelector('#pl-start-rating').value;
-    state.placementSession = await api('/api/placement/start', {
-      method: 'POST',
-      body: JSON.stringify({ currentRating: ratingVal ? Number(ratingVal) : null })
-    });
-    renderPlacementArea(root.querySelector('#placement-area'));
-  };
-
-  if (state.placementSession) renderPlacementArea(root.querySelector('#placement-area'));
-  bindCommonLinks(root);
-}
-
 // ==================== ACCOUNT MANAGEMENT & TWO-STEP RESET MODAL ====================
 function closeModal() {
   const modal = document.getElementById('modal-root');
-  if (!modal) return;
+  if (!modal || modal.classList.contains('hidden')) return;
   modal.classList.add('hidden');
   modal.innerHTML = '';
+  if (state.modalOpener?.isConnected) state.modalOpener.focus();
+  state.modalOpener = null;
 }
 
 function openResetProgressModal(username) {
   const modal = document.getElementById('modal-root');
   if (!modal) return;
+  state.modalOpener = document.activeElement;
+  modal.onkeydown = (e) => {
+    if (e.key !== 'Tab') return;
+    const stops = [...modal.querySelectorAll('button:not(:disabled), input')];
+    const edge = e.shiftKey ? stops[0] : stops[stops.length - 1];
+    if (document.activeElement !== edge) return;
+    e.preventDefault();
+    (e.shiftKey ? stops[stops.length - 1] : stops[0]).focus();
+  };
 
   const renderStep1 = () => {
     modal.innerHTML = `
-      <div class="modal-dialog" role="document">
+      <div class="modal-dialog">
         <div class="eyebrow" style="color:var(--danger-text)">CONFIRM PROGRESS RESET</div>
         <h2 id="modal-title">Are you really sure about this?</h2>
         <p class="small" style="color:var(--text-soft);margin:8px 0 14px">
-          Resetting <strong>${esc(username)}</strong> will clear all ladder days, attempts, reviews, contests, lessons, and level calibration, and restart your tracker at <strong>Day 1</strong> so you can choose Setup &amp; Level again.
+          Resetting <strong>${esc(username)}</strong> will clear all ladder days, attempts, reviews, contests, lessons, and level calibration, and restart at <strong>Day 1</strong>. You choose your level again after that.
         </p>
         <div class="row" style="justify-content:flex-end;gap:10px;margin-top:18px">
           <button type="button" class="btn" id="modal-reset-no">No</button>
@@ -1485,11 +1513,11 @@ function openResetProgressModal(username) {
 
   const renderStep2 = () => {
     modal.innerHTML = `
-      <div class="modal-dialog" role="document">
+      <div class="modal-dialog">
         <div class="eyebrow" style="color:var(--danger-text)">FINAL CONFIRMATION · STEP 2 OF 2</div>
         <h2 id="modal-title">Type RESET to confirm</h2>
         <p class="small" style="color:var(--text-soft);margin:8px 0 6px">
-          Type <code>RESET</code> in the box below to wipe all progress for <strong>${esc(username)}</strong> and choose Setup &amp; Level again.
+          Type <code>RESET</code> in the box below to wipe all progress for <strong>${esc(username)}</strong>.
         </p>
         <input id="modal-reset-input" class="modal-reset-input" type="text" autocomplete="off" spellcheck="false" placeholder="Type RESET" aria-label="Type RESET to confirm progress reset">
         <div id="modal-reset-hint" class="small muted" style="margin-top:6px">Must match <code>RESET</code> exactly.</div>
@@ -1507,7 +1535,7 @@ function openResetProgressModal(username) {
       const ok = input.value === 'RESET';
       submitBtn.disabled = !ok;
       hint.innerHTML = ok
-        ? '<span style="color:var(--danger-text)">Confirmed. Click <strong>Reset Progress</strong> to wipe progress and reopen Setup &amp; Level.</span>'
+        ? '<span style="color:var(--danger-text)">Confirmed. Click <strong>Reset Progress</strong> to wipe your progress.</span>'
         : 'Must match <code>RESET</code> exactly (all caps).';
     };
     input.oninput = updateState;
@@ -1528,7 +1556,7 @@ function openResetProgressModal(username) {
         state.ladder = { tab: 'days', phase: null, week: null, q: '', kind: '', blockPhase: 'all', blockQ: '' };
         state.placementSession = null;
         state.skipOnboarding = false;
-        toast('All progress has been reset to Day 1. Choose your Setup & Level again.');
+        toast('Your progress is reset. Choose your level to start.');
         navigate('setup');
       } catch (err) {
         toast(err.message, 'error');
@@ -1545,176 +1573,6 @@ function openResetProgressModal(username) {
   renderStep1();
 }
 
-async function renderAccount(root) {
-  const data = await api('/api/accounts');
-  const { account, profile: p, dayTracker, stats, contestActive } = data;
-  const calDay = dayTracker?.calendarDay || 1;
-  const initial = (account.username || p.display_name || 'L').trim().charAt(0).toUpperCase() || 'L';
-
-  root.innerHTML = `
-    <div class="page-header">
-      <div class="eyebrow">LOCAL ACCOUNT · DAY ${esc(calDay)} TRACKING &amp; PROGRESS CONTROLS</div>
-      <h1>Account</h1>
-      <p>All your ladder days, Today tracking, lessons, attempts, and level calibration are saved inside your local account.</p>
-    </div>
-
-    ${contestActive ? '<div class="alert alert-warn small"><strong>Fair Mode Active:</strong> Switching accounts or resetting progress is locked while your timed contest is running.</div>' : ''}
-
-    <div class="card hero-card">
-      <div class="row-between" style="gap:16px">
-        <div class="row" style="gap:14px">
-          <div class="account-avatar-lg" aria-hidden="true">${esc(initial)}</div>
-          <div>
-            <div class="row" style="gap:8px">
-              <h2 style="margin:0;font-size:1.35rem">${esc(account.username)}</h2>
-              <span class="pill pill-ok">Active Account</span>
-              <span class="pill pill-info">Day ${esc(calDay)}</span>
-            </div>
-            <div class="small muted" style="margin-top:4px">
-              Started ${esc(account.startDate)} · Stage ${esc(p.stage_override || p.starting_stage)} · Practice Band CF ${esc(p.practice_band)} · ${esc(p.language)}
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <button type="button" class="btn btn-accent" id="btn-rechoose-setup">Choose setup &amp; level again</button>
-          <button type="button" class="btn btn-danger" id="btn-open-reset-modal" ${contestActive ? 'disabled' : ''}>Reset Progress</button>
-        </div>
-      </div>
-
-      <div class="grid grid-4" style="margin-top:16px">
-        <div class="kpi"><div class="kpi-label">Current Day</div><div class="kpi-val">Day ${esc(calDay)}</div><div class="kpi-sub">Auto-advances daily</div></div>
-        <div class="kpi"><div class="kpi-label">Ladder Days Done</div><div class="kpi-val">${esc(stats.completedDays)}</div><div class="kpi-sub">of ${esc(dayTracker?.totalDays || 1918)} days</div></div>
-        <div class="kpi"><div class="kpi-label">Attempts Logged</div><div class="kpi-val">${esc(stats.attempts)}</div><div class="kpi-sub">${esc(stats.contests)} timed contest(s)</div></div>
-        <div class="kpi"><div class="kpi-label">Setup &amp; Level</div><div class="kpi-val">${p.setup_completed ? 'Complete' : 'Pending'}</div><div class="kpi-sub">${p.setup_completed ? 'Hidden from sidebar' : 'Visible in sidebar'}</div></div>
-      </div>
-    </div>
-
-    <div class="grid grid-2" style="margin-bottom:16px">
-      <div class="account-action-card">
-        <div>
-          <div class="eyebrow">LEVEL &amp; PREFERENCES</div>
-          <h3 style="margin:6px 0 4px">Choose setup &amp; level again</h3>
-          <p class="small muted" style="margin:0">
-            Reopen Setup &amp; Level anytime to change your starting stage, CF practice band, compiler check, or run a fresh blind level probe — without losing any saved progress.
-          </p>
-        </div>
-        <div class="row">
-          <button type="button" class="btn btn-accent" id="btn-rechoose-setup-card">Choose setup &amp; level again →</button>
-        </div>
-      </div>
-
-      <div class="account-action-card danger-zone">
-        <div>
-          <div class="eyebrow" style="color:var(--danger-text)">DANGER ZONE</div>
-          <h3 style="margin:6px 0 4px">Reset entire progress</h3>
-          <p class="small muted" style="margin:0">
-            Wipes all ladder completions, attempts, reviews, contests, and lessons for <strong>${esc(account.username)}</strong>, resets back to Day 1, and lets you choose Setup &amp; Level from scratch. Requires two-step confirmation + typing <code>RESET</code>.
-          </p>
-        </div>
-        <div class="row">
-          <button type="button" class="btn btn-danger" id="btn-open-reset-modal-card" ${contestActive ? 'disabled' : ''}>Reset Progress</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="account-workspace">
-      <div class="card">
-        <h2>Saved Accounts on This Device (${account.accounts.length})</h2>
-        <p class="small muted">Each account has its own isolated SQLite database, Day 1 → Day N calendar tracker, ladder progress, and notebook.</p>
-        <div class="stack" style="margin-top:12px">
-          ${account.accounts.map((a) => `
-            <div class="account-list-item ${a.isActive ? 'active' : ''}">
-              <div class="row" style="gap:10px;min-width:0">
-                <div class="account-avatar-sm" aria-hidden="true">${esc((a.username || 'L').charAt(0).toUpperCase())}</div>
-                <div style="min-width:0">
-                  <div><strong>${esc(a.username)}</strong> ${a.isActive ? '<span class="pill pill-ok" style="margin-left:6px">Active</span>' : ''}</div>
-                  <div class="small muted">Started ${esc(a.startDate || (a.createdAt || '').slice(0, 10))}</div>
-                </div>
-              </div>
-              <div>
-                ${a.isActive
-                  ? '<span class="small muted">Signed in</span>'
-                  : `<button type="button" class="btn btn-sm btn-accent" data-switch-account="${esc(a.id)}" ${contestActive ? 'disabled' : ''}>Switch</button>`}
-              </div>
-            </div>
-          `).join('')}
-        </div>
-
-        <form id="form-rename-account" class="row" style="margin-top:14px;gap:8px;align-items:flex-end">
-          <div style="flex:1"><label for="acc-rename-input">Rename Active Account</label><input id="acc-rename-input" type="text" value="${esc(account.username)}" required></div>
-          <button type="submit" class="btn btn-sm">Save Name</button>
-        </form>
-      </div>
-
-      <div class="card">
-        <h2>Create New Account</h2>
-        <p class="small muted">Start a fresh local account beginning at Day 1 with its own Setup &amp; Level calibration.</p>
-        <form id="form-new-account" class="stack" style="margin-top:10px">
-          <div><label for="new-acc-name">Account Name</label><input id="new-acc-name" type="text" placeholder="e.g. Clay, Alt Practice..." required></div>
-          <div><label for="new-acc-lang">Language</label><input id="new-acc-lang" type="text" value="${esc(p.language)}"></div>
-          <div><label for="new-acc-exp">Experience Level</label>
-            <select id="new-acc-exp">
-              <option value="beginner">Beginner / Unrated</option>
-              <option value="intermediate">Intermediate (900–1600)</option>
-              <option value="experienced">Experienced (1600+)</option>
-            </select>
-          </div>
-          <button type="submit" class="btn btn-accent" ${contestActive ? 'disabled' : ''}>Create Account &amp; Start Setup</button>
-        </form>
-      </div>
-    </div>
-  `;
-
-  const goSetup = () => navigate('setup');
-  root.querySelector('#btn-rechoose-setup').onclick = goSetup;
-  root.querySelector('#btn-rechoose-setup-card').onclick = goSetup;
-
-  const openReset = () => openResetProgressModal(account.username);
-  const r1 = root.querySelector('#btn-open-reset-modal');
-  const r2 = root.querySelector('#btn-open-reset-modal-card');
-  if (r1) r1.onclick = openReset;
-  if (r2) r2.onclick = openReset;
-
-  root.querySelectorAll('[data-switch-account]').forEach((b) => {
-    b.onclick = async () => {
-      try {
-        const res = await api(`/api/accounts/${encodeURIComponent(b.dataset.switchAccount)}/switch`, { method: 'POST', body: '{}' });
-        state.ladder = { tab: 'days', phase: null, week: null, q: '', kind: '', blockPhase: 'all', blockQ: '' };
-        state.placementSession = null;
-        toast(`Switched to account "${res.account.username}".`);
-        navigate(res.profile.setup_completed ? 'today' : 'setup');
-      } catch (err) { toast(err.message, 'error'); }
-    };
-  });
-
-  root.querySelector('#form-rename-account').onsubmit = async (e) => {
-    e.preventDefault();
-    const nextName = root.querySelector('#acc-rename-input').value.trim();
-    if (!nextName) return;
-    await api('/api/profile', { method: 'PATCH', body: JSON.stringify({ display_name: nextName }) });
-    toast(`Account renamed to "${nextName}".`);
-    navigate('account');
-  };
-
-  root.querySelector('#form-new-account').onsubmit = async (e) => {
-    e.preventDefault();
-    try {
-      const res = await api('/api/accounts', {
-        method: 'POST',
-        body: JSON.stringify({
-          username: root.querySelector('#new-acc-name').value.trim(),
-          language: root.querySelector('#new-acc-lang').value.trim() || 'C++20',
-          experienceLevel: root.querySelector('#new-acc-exp').value
-        })
-      });
-      state.ladder = { tab: 'days', phase: null, week: null, q: '', kind: '', blockPhase: 'all', blockQ: '' };
-      state.placementSession = null;
-      toast(`Account "${res.account.username}" created! Complete Setup & Level to begin Day 1.`);
-      navigate('setup');
-    } catch (err) { toast(err.message, 'error'); }
-  };
-}
-
 function renderPlacementArea(container) {
   const s = state.placementSession;
   if (!s) return;
@@ -1723,7 +1581,7 @@ function renderPlacementArea(container) {
     container.innerHTML = `
       <div class="alert alert-ok">
         <strong>Provisional Placement Complete:</strong> Stage <strong>${esc(s.provisionalStage)}</strong> · Practice Band <strong>CF ${esc(s.provisionalBand)}</strong>.
-        <div class="small" style="margin-top:4px">${esc(s.reason || '')} Official ratings remain unchanged. Setup &amp; Level is now complete and hidden under Account.</div>
+        <div class="small" style="margin-top:4px">${esc(s.reason || '')} Official ratings remain unchanged.</div>
         ${missing ? `<div class="small" style="margin-top:4px"><strong>Unverified earlier prerequisites to review:</strong> ${esc(missing)}</div>` : ''}
         <div class="row" style="margin-top:10px"><button type="button" class="btn btn-sm btn-accent" data-go="today">Continue to Today →</button></div>
       </div>`;
@@ -1768,13 +1626,10 @@ function renderPlacementArea(container) {
         return;
       }
       slot.classList.remove('hidden');
-      slot.innerHTML = '<p class="small muted">Loading offline statement…</p>';
+      slot.innerHTML = '<p class="small muted">Loading statement…</p>';
       btn.textContent = 'Hide Statement';
       try {
-        const stmt = await api(`/api/problems/statement?id=${encodeURIComponent(btn.dataset.plRead)}&spoilerFree=1`);
-        slot.innerHTML = stmt.available && stmt.kind === 'html'
-          ? `<div class="statement-body">${stmt.html}</div>`
-          : `<div class="alert alert-info small">${esc(stmt.reason || 'Offline statement unavailable.')}</div>`;
+        await showStatement(slot, s.activePair.find((p) => p.id === btn.dataset.plRead), await getStatement(btn.dataset.plRead));
       } catch (err) {
         slot.innerHTML = `<div class="alert alert-danger small">${esc(err.message)}</div>`;
       }
@@ -1808,7 +1663,7 @@ async function renderPath(root) {
       : modules.filter((m) => m.stage === filter);
 
   root.innerHTML = `
-    <div class="page-header">
+    <div class="page-header browse">
       <div class="eyebrow">CURRICULUM PATH · 96 MODULES ACROSS STAGES A–G</div>
       <h1>Skill Path &amp; Lessons</h1>
       <p>Filter to ready interactive lessons or browse any stage's syllabus and prerequisite graph.</p>
@@ -1822,8 +1677,7 @@ async function renderPath(root) {
       <button type="button" class="btn btn-sm ${filter === 'all' ? 'btn-accent' : ''}" data-stage-tab="all">All 96 Modules</button>
     </div>
 
-    <div class="card">
-      <div class="grid-auto-cards">
+    <div class="grid-auto-cards">
         ${visibleModules.map((m) => `
           <div class="module-tile ${m.isAuthored ? 'authored' : ''}">
             <div class="row-between">
@@ -1837,7 +1691,6 @@ async function renderPath(root) {
             </div>
           </div>
         `).join('')}
-      </div>
     </div>
   `;
 
@@ -1883,7 +1736,7 @@ async function renderLesson(root, moduleId) {
   const unlockedProof = Boolean(state.lessonPredictionUnlocked[moduleId] || state.lessonOpenExplore[moduleId] || state.lessonAuthorMode);
 
   root.innerHTML = `
-    <div class="page-header">
+    <div class="page-header work">
       <div class="row-between">
         <div>
           <div class="eyebrow">STAGE ${esc(mod.stage)} · ${mod.isAuthored ? 'INTERACTIVE LESSON' : 'SYLLABUS SPECIFICATION (CONTENT PENDING)'}</div>
@@ -1900,37 +1753,38 @@ async function renderLesson(root, moduleId) {
       </div>
     </div>
 
-    ${lessonLearnRefs.length ? `
-      <div class="card card-muted lesson-learn-refs">
-        <div class="eyebrow" style="margin-bottom:6px">STUDY REFERENCES IN LEARN</div>
-        <div class="row" style="gap:8px;flex-wrap:wrap">
-          ${lessonLearnRefs.map((t) => `<a class="learn-chip" href="#" data-learn-target="${esc(t.id)}">◫ ${esc(t.id)} · ${esc(t.title)}${t.level !== null ? ` (L${t.level})` : ''}</a>`).join('')}
-        </div>
-      </div>` : ''}
-
     ${authored ? `
-      <div class="section-nav" aria-label="Lesson section navigation">
+      <nav class="section-nav" aria-label="Lesson section navigation">
         <a class="btn btn-sm" href="#sec-ready">1. Readiness</a>
         <a class="btn btn-sm" href="#sec-predict">2. Predict</a>
         <a class="btn btn-sm" href="#sec-trace">3. Trace</a>
         <a class="btn btn-sm" href="#sec-code">4. Code &amp; Errors</a>
         <a class="btn btn-sm" href="#sec-practice">5. Practice &amp; Labs</a>
         <a class="btn btn-sm" href="#sec-exam">6. Mastery Exam</a>
-      </div>` : ''}
+      </nav>` : ''}
 
-    ${authored ? `
-      <details class="card card-muted" style="padding:10px 14px">
-        <summary style="cursor:pointer;font-weight:600" class="small">Local test &amp; verification notes</summary>
-        <p class="small muted" style="margin:6px 0 0">${esc(authored.verificationNote)}</p>
-      </details>`
-      : `<div class="alert alert-warn small"><strong>Syllabus specification only:</strong> Full interactive lesson content has not been authored yet. Use the study resources and blueprint below to self-study.</div>`}
+    <div class="lesson-refs">
+      ${lessonLearnRefs.length ? `
+        <details class="lesson-learn-refs">
+          <summary>Study references in Learn (${lessonLearnRefs.length})</summary>
+          <div class="row">
+            ${lessonLearnRefs.map((t) => `<a class="learn-chip" href="#" data-learn-target="${esc(t.id)}">◫ ${esc(t.id)} · ${esc(t.title)}${t.level !== null ? ` (L${t.level})` : ''}</a>`).join('')}
+          </div>
+        </details>` : ''}
+      <details>
+        <summary>External study references (${resources.length}) ↗</summary>
+        <div class="row">
+          ${resources.map((r, i) => `<a class="btn btn-sm" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${i + 1}. ${esc(r.title)} <span class="pill" style="margin-left:4px">${esc(r.provenanceTag)}</span> ↗</a>`).join('')}
+        </div>
+      </details>
+      ${authored ? `
+        <details>
+          <summary>Local test &amp; verification notes</summary>
+          <p class="small muted">${esc(authored.verificationNote)}</p>
+        </details>` : ''}
+    </div>
 
-    <details class="card">
-      <summary style="cursor:pointer;font-weight:700">External Study References (${resources.length} primary &amp; alternative links)</summary>
-      <div class="row" style="margin-top:10px">
-        ${resources.map((r, i) => `<a class="btn btn-sm" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${i + 1}. ${esc(r.title)} <span class="pill" style="margin-left:4px">${esc(r.provenanceTag)}</span> ↗</a>`).join('')}
-      </div>
-    </details>
+    ${authored ? '' : `<div class="alert alert-warn small"><strong>Syllabus specification only:</strong> Full interactive lesson content has not been authored yet. Use the study resources and blueprint below to self-study.</div>`}
 
     ${authored ? renderAuthoredTwelveParts(mod, authored, practiceTasks, poolSufficiency, progress, unlockedProof) : renderBlueprintTwelveParts(mod, practiceTasks)}
   `;
@@ -1940,7 +1794,26 @@ async function renderLesson(root, moduleId) {
     renderLesson(root, moduleId);
   };
   bindCommonLinks(root);
-  if (authored) bindAuthoredLessonInteractions(root, moduleId, authored, unlockedProof);
+  if (authored) {
+    bindAuthoredLessonInteractions(root, moduleId, authored, unlockedProof);
+    markLessonSection(root);
+  }
+}
+
+/** Mark, in the lesson's section bar, the part now under the reader's eye. */
+function markLessonSection(root) {
+  const links = [...root.querySelectorAll('.section-nav a')];
+  const seen = new Set();
+  const spy = new IntersectionObserver((entries) => {
+    if (!links[0]?.isConnected) return spy.disconnect();
+    for (const e of entries) e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id);
+    const current = links.find((a) => seen.has(a.hash.slice(1)));
+    if (!current) return;
+    for (const a of links) a.toggleAttribute('aria-current', a === current);
+    const bar = current.parentElement;
+    if (bar.scrollWidth > bar.clientWidth) bar.scrollLeft = current.offsetLeft - (bar.clientWidth - current.offsetWidth) / 2;
+  }, { rootMargin: '-80px 0px -55% 0px' });
+  root.querySelectorAll('.part-card[id^="sec-"]').forEach((el) => spy.observe(el));
 }
 
 function renderBlueprintTwelveParts(mod, practiceTasks) {
@@ -1986,7 +1859,7 @@ function renderAuthoredTwelveParts(mod, a, practiceTasks, poolSufficiency, progr
       <form id="form-readiness" class="stack" style="margin-top:8px">
         ${a.readinessQuestions.map((q, idx) => `
           <div>
-            <label for="rq_${esc(q.id)}">${idx + 1}. ${esc(q.prompt)}</label>
+            <label for="rq_${esc(q.id)}">${idx + 1}. ${prose(q.prompt)}</label>
             ${q.type === 'choice'
               ? `<select id="rq_${esc(q.id)}" name="${esc(q.id)}">
                   <option value="">— Select answer —</option>
@@ -2007,9 +1880,9 @@ function renderAuthoredTwelveParts(mod, a, practiceTasks, poolSufficiency, progr
         <div class="part-num">2 · Predict First, Then Derive</div>
         <button type="button" class="btn btn-sm" id="btn-open-explore">${state.lessonOpenExplore[mod.id] ? 'Open Exploration: ON' : 'Open Exploration Mode'}</button>
       </div>
-      <p>${esc(a.intuition.prompt)}</p>
+      <p>${prose(a.intuition.prompt)}</p>
       <form id="form-predict" class="row" style="margin-top:8px">
-        <div style="flex:1;min-width:200px"><label for="pred-val">${esc(a.intuition.predictionPrompt)}</label><input id="pred-val" type="text" placeholder="Your prediction before seeing proof"></div>
+        <div style="flex:1;min-width:200px"><label for="pred-val">${prose(a.intuition.predictionPrompt)}</label><input id="pred-val" type="text" placeholder="Your prediction before seeing proof"></div>
         <button type="submit" class="btn btn-accent btn-sm" style="margin-top:20px">Check Prediction &amp; Unlock Proof</button>
       </form>
       <div id="predict-feedback"></div>
@@ -2018,11 +1891,11 @@ function renderAuthoredTwelveParts(mod, a, practiceTasks, poolSufficiency, progr
         <div class="grid grid-2" style="margin-top:12px">
           <div class="card card-muted" style="margin:0">
             <h3>Formal Model &amp; Setup</h3>
-            <p class="small">${esc(a.theory)}</p>
+            <p class="small">${prose(a.theory)}</p>
           </div>
           <div class="card card-muted" style="margin:0">
             <h3>Proof &amp; Complexity</h3>
-            <p class="small">${esc(a.proof)}</p>
+            <p class="small">${prose(a.proof)}</p>
           </div>
         </div>`
       : `<div class="alert alert-info small" style="margin-top:10px">Proof, theory, and future trace rows stay hidden until you submit a prediction above (or switch on Open Exploration Mode).</div>`}
@@ -2036,20 +1909,20 @@ function renderAuthoredTwelveParts(mod, a, practiceTasks, poolSufficiency, progr
       </div>
       <div id="trace-controls" class="row" style="margin:8px 0"></div>
       <div id="trace-visual" class="trace-stage"></div>
-      <div class="table-wrap" id="trace-table-wrap"></div>
-      <div class="row" style="margin-top:8px">
+      <div class="row trace-steps">
         <button type="button" class="btn btn-sm" id="btn-trace-prev">← Back</button>
         <button type="button" class="btn btn-sm btn-accent" id="btn-trace-next">Step Forward →</button>
         <button type="button" class="btn btn-sm" id="btn-trace-reset">Reset</button>
-        <button type="button" class="btn btn-sm btn-accent" id="btn-trace-verify">Verify Edited Trace Steps</button>
+        <button type="button" class="btn btn-sm" id="btn-trace-verify">Verify Edited Trace Steps</button>
       </div>
       <div id="trace-verify-msg"></div>
+      <div class="table-wrap" id="trace-table-wrap"></div>
     </div>
 
     <!-- 04 Implementation & Errors -->
     <div class="part-card" id="sec-code">
       <div class="part-num">4 · C++20 Implementation &amp; Common Counterexamples</div>
-      <p class="small">${esc(a.implementation.prompt)}</p>
+      <p class="small">${prose(a.implementation.prompt)}</p>
       <div class="small muted">Compile command: <code>${esc(a.implementation.compileCommand)}</code></div>
       <div class="grid grid-2" style="margin-top:8px">
         <div><label>Sample stdin</label><pre>${esc(a.implementation.sampleInput)}</pre></div>
@@ -2072,25 +1945,25 @@ function renderAuthoredTwelveParts(mod, a, practiceTasks, poolSufficiency, progr
       <div class="grid grid-2">
         ${a.commonErrors.map((e) => `
           <div class="card card-muted" style="margin:0">
-            <strong>${esc(e.title)}</strong>
+            <strong>${prose(e.title)}</strong>
             <div class="small" style="margin:4px 0"><strong>Failing case:</strong> <code>${esc(e.badCase)}</code></div>
-            <div class="small muted">${esc(e.diagnosis)}</div>
-            <div class="small" style="margin-top:4px"><strong>Fix:</strong> ${esc(e.fix)}</div>
+            <div class="small muted">${prose(e.diagnosis)}</div>
+            <div class="small" style="margin-top:4px"><strong>Fix:</strong> ${prose(e.fix)}</div>
           </div>
         `).join('')}
       </div>
 
       <h3 style="margin-top:14px">Progressive Hints (${a.hintsUnlockedCount} / ${a.totalHints} unlocked)</h3>
       <div class="stack" style="margin:8px 0">
-        ${a.unlockedHints.length === 0 ? '<p class="muted small">No hints unlocked yet.</p>'
-          : a.unlockedHints.map((h) => `<div class="alert alert-info small" style="margin:0">${esc(h)}</div>`).join('')}
+        ${a.unlockedHints.length === 0 ? statePanel('empty', 'No hints used', 'Try the problem first. Each hint you unlock below marks the linked tasks as assisted.')
+          : a.unlockedHints.map((h) => `<div class="alert alert-info small" style="margin:0">${prose(h)}</div>`).join('')}
       </div>
       <div class="row">
         ${[1, 2, 3, 4].map((lvl) => `<button type="button" class="btn btn-sm ${lvl <= a.hintsUnlockedCount ? '' : 'btn-warning'}" data-unlock-hint="${lvl}" ${lvl <= a.hintsUnlockedCount ? 'disabled' : ''}>Unlock Hint ${lvl}</button>`).join('')}
       </div>
 
       <div class="card card-muted" style="margin-top:12px">
-        <strong>Harder Variation:</strong> <span class="small">${esc(a.variation)}</span>
+        <strong>Harder Variation:</strong> <span class="small">${prose(a.variation)}</span>
         ${mod.id === 'B08' ? `
           <div class="row" style="margin-top:8px">
             <div style="flex:1"><label for="b08-del-in">Machines (delay:period)</label><input id="b08-del-in" type="text" value="2:3, 0:5"></div>
@@ -2142,7 +2015,7 @@ function renderAuthoredTwelveParts(mod, a, practiceTasks, poolSufficiency, progr
                   <strong>${esc(ex.id)} · ${esc(ex.title)}</strong>
                   ${done ? '<span class="pill pill-ok">✓ Recorded</span>' : `<span class="pill">${ex.isDelayedDemo ? '7+ day delayed demo' : 'Lab exercise'}</span>`}
                 </div>
-                <p class="small muted" style="margin:4px 0 8px">${esc(ex.prompt)}</p>
+                <p class="small muted" style="margin:4px 0 8px">${prose(ex.prompt)}</p>
                 <form class="form-lab stack" data-lab-id="${esc(ex.id)}">
                   <div class="grid grid-2">
                     <input type="text" name="codeEvidence" placeholder="Paste compile command / key code snippet (>=15 chars)" required>
@@ -2155,72 +2028,61 @@ function renderAuthoredTwelveParts(mod, a, practiceTasks, poolSufficiency, progr
         </div>` : ''}
     </div>
 
-    <!-- 06 Mastery Exam (R01-02: Unrated defaults + Required Evidence + Alternate Variant on Author Mode!) -->
+    <!-- 06 Mastery Exam: every mark is checked by the server (R02-03) -->
     <div class="part-card" id="sec-exam">
       <div class="row-between">
-        <div class="part-num">6 · Mastery Exam (Requires Evidence + >= 8/10 Rubric)</div>
-        <span id="badge-exam">${progress.exam_passed ? `<span class="pill pill-ok">✓ Passed (${progress.exam_score}/10)</span>` : progress.exam_score !== null ? `<span class="pill pill-danger">Needs repair (${progress.exam_score}/10)</span>` : '<span class="pill">Not attempted</span>'}</span>
+        <div class="part-num">6 · Mastery Exam (8/10 to pass)</div>
+        <span id="badge-exam">${examBadge(progress)}</span>
       </div>
-      ${a.exam.primaryRetiredByAuthorMode ? `<div class="alert alert-warn small"><strong>Primary exam retired as practice</strong> because Author Mode was opened. Complete the Alternate Fresh Exam below for mastery credit.</div>` : ''}
-      <p class="small"><strong>${a.exam.variant === 'alternate' ? 'Alternate Fresh Exam:' : 'Exam Prompt:'}</strong> ${esc(a.exam.prompt)}</p>
-      ${a.exam.expectedAnswer ? `<div class="alert alert-warn small"><strong>Author Key:</strong> <code>${esc(a.exam.expectedAnswer)}</code></div>` : ''}
-      ${a.exam.primaryKeyRetiredNote ? `<div class="alert alert-info small">${esc(a.exam.primaryKeyRetiredNote)}</div>` : ''}
-
-      <form id="form-exam" class="stack">
-        <div><label for="ex-ans">Computed answer (verified server-side)</label><input id="ex-ans" type="text" placeholder="Enter exact answer"></div>
-        <div class="grid grid-2">
-          <div><label for="ex-proof">Written invariant &amp; proof (required)</label><textarea id="ex-proof" placeholder="State why the invariant holds and why the algorithm terminates..."></textarea></div>
-          <div><label for="ex-comp">Time &amp; auxiliary space complexity (required)</label><textarea id="ex-comp" placeholder="State O(...) time and space in input parameters..."></textarea></div>
+      ${a.exam.primaryRetiredByAuthorMode ? '<div class="alert alert-warn small">Author Mode showed the first exam, so this one uses new input.</div>' : ''}
+      <p class="small">Each part gives 2 marks and is checked against the correct values. Answer, invariant and program need full marks. After a failed attempt you get new input.</p>
+      <form id="form-exam" class="stack" data-variant="${esc(a.exam.variant)}">
+        <div><label for="ex-answer">${prose(a.exam.prompt)}</label><input id="ex-answer" type="text" autocomplete="off" placeholder="Computed answer"></div>
+        ${a.exam.fields.map((f) => `
+          <div><label for="ex-${esc(f.key)}"><strong>${esc(f.label)}.</strong> ${prose(f.hint)}</label><input id="ex-${esc(f.key)}" type="text" autocomplete="off" placeholder="Numbers separated by spaces"></div>`).join('')}
+        <div>
+          <div class="small" style="margin-bottom:6px"><strong>Complexity.</strong> ${prose(a.exam.complexityNote)}</div>
+          <div class="grid grid-2">
+            ${[['time', 'Time'], ['space', 'Extra space']].map(([k, label]) => `
+              <div><label for="ex-${k}">${label}</label><select id="ex-${k}"><option value="">Choose</option>${a.exam.complexityChoices.map((c) => `<option>${esc(c)}</option>`).join('')}</select></div>`).join('')}
+          </div>
         </div>
-        <div class="grid grid-2">
-          <div><label for="ex-ce">Overflow or failure counterexample (required)</label><textarea id="ex-ce" placeholder="Give a minimal failing input for a wrong approach and the repair..."></textarea></div>
-          <div><label for="ex-code">Local implementation / test run evidence (required)</label><textarea id="ex-code" placeholder="Paste your key function or compile + test outputs..."></textarea></div>
-        </div>
-        ${a.exam.requireFields.includes('delayedStartText') ? `
-          <div><label for="ex-delay">B08 Delayed-start adaptation (required)</label><textarea id="ex-delay" placeholder="Write the delayed-start contribution formula, feasible upper bound, and monotonicity argument..."></textarea></div>` : ''}
-        <div class="grid grid-5">
-          ${['model', 'proof', 'complexity', 'implementation', 'debugging'].map((dim) => `
-            <div>
-              <label for="rub_${dim}">${dim[0].toUpperCase() + dim.slice(1)} (0–2)</label>
-              <select id="rub_${dim}">
-                <option value="">— Rate —</option>
-                <option value="2">2 · Full</option>
-                <option value="1">1 · Partial</option>
-                <option value="0">0 · Missing</option>
-              </select>
-            </div>
-          `).join('')}
-        </div>
-        <div><button type="submit" class="btn btn-accent">Submit Mastery Exam</button></div>
+        <div><label for="ex-code"><strong>Program (C++20).</strong> ${prose(a.exam.program)}</label><textarea id="ex-code" style="font-family:var(--mono)" rows="12" spellcheck="false" placeholder="Paste the complete program. It is compiled and run on small, edge and large tests."></textarea></div>
+        <div><label for="ex-proofText">Your proof in words (optional, saved with the attempt, not scored)</label><textarea id="ex-proofText" placeholder="Why the invariant holds and why the algorithm stops"></textarea></div>
+        <div><button type="submit" class="btn btn-accent">Check Mastery Exam</button></div>
       </form>
       <div id="exam-feedback"></div>
     </div>
   `;
 }
 
+function examBadge(progress) {
+  if (progress.exam_passed) return `<span class="pill pill-ok">✓ Passed (${progress.exam_score}/10)</span>`;
+  if (progress.exam_score != null) return `<span class="pill pill-danger">Needs repair (${progress.exam_score}/10)</span>`;
+  return '<span class="pill">Not attempted</span>';
+}
+
 function bindAuthoredLessonInteractions(root, moduleId, authored, unlockedProof) {
-  // Restore persisted exam draft (R01-11)
+  // Restore persisted exam draft (R01-11). Answers belong to one exam input; the program does not.
+  const examForm = root.querySelector('#form-exam');
+  const examKeys = [...examForm.querySelectorAll('[id^="ex-"]')].map((el) => el.id.slice(3));
+  const readExam = () => ({
+    variant: examForm.dataset.variant,
+    ...Object.fromEntries(examKeys.map((k) => [k, examForm.querySelector(`#ex-${k}`).value]))
+  });
   api(`/api/drafts?key=${encodeURIComponent(`exam:${moduleId}`)}`).then(({ draft }) => {
     if (!draft?.payload) return;
-    const map = { '#ex-ans': 'answer', '#ex-proof': 'proofText', '#ex-comp': 'complexityText', '#ex-ce': 'counterexampleText', '#ex-code': 'codeEvidence', '#ex-delay': 'delayedStartText' };
-    for (const [sel, k] of Object.entries(map)) {
-      const el = root.querySelector(sel);
-      if (el && draft.payload[k]) el.value = draft.payload[k];
+    for (const k of examKeys) {
+      if (draft.payload[k] && (draft.payload.variant === examForm.dataset.variant || k === 'code')) {
+        examForm.querySelector(`#ex-${k}`).value = draft.payload[k];
+      }
     }
   }).catch(() => {});
 
   const saveExamDraft = () => {
-    const payload = {
-      answer: root.querySelector('#ex-ans')?.value || '',
-      proofText: root.querySelector('#ex-proof')?.value || '',
-      complexityText: root.querySelector('#ex-comp')?.value || '',
-      counterexampleText: root.querySelector('#ex-ce')?.value || '',
-      codeEvidence: root.querySelector('#ex-code')?.value || '',
-      delayedStartText: root.querySelector('#ex-delay')?.value || ''
-    };
-    api('/api/drafts', { method: 'POST', body: JSON.stringify({ key: `exam:${moduleId}`, payload }) }).catch(() => {});
+    api('/api/drafts', { method: 'POST', body: JSON.stringify({ key: `exam:${moduleId}`, payload: readExam() }) }).catch(() => {});
   };
-  root.querySelectorAll('#form-exam input, #form-exam textarea').forEach((el) => {
+  root.querySelectorAll('#form-exam input, #form-exam textarea, #form-exam select').forEach((el) => {
     el.addEventListener('change', saveExamDraft);
   });
 
@@ -2236,7 +2098,7 @@ function bindAuthoredLessonInteractions(root, moduleId, authored, unlockedProof)
         root.querySelector('#badge-readiness').innerHTML = '<span class="pill pill-ok">✓ Passed</span>';
         fb.innerHTML = `<div class="alert alert-ok small"><strong>Readiness passed!</strong> Proceed to Predict &amp; Trace.</div>`;
       } else {
-        fb.innerHTML = `<div class="alert alert-danger small"><strong>Review needed:</strong><ul>${res.results.filter((r) => !r.correct).map((r) => `<li>${esc(r.repairHint)} <button type="button" class="btn btn-sm" data-open-lesson="${esc(r.repairModule)}">Repair in ${esc(r.repairModule)}</button></li>`).join('')}</ul></div>`;
+        fb.innerHTML = `<div class="alert alert-danger small"><strong>Review needed:</strong><ul>${res.results.filter((r) => !r.correct).map((r) => `<li>${prose(r.repairHint)} <button type="button" class="btn btn-sm" data-open-lesson="${esc(r.repairModule)}">Repair in ${esc(r.repairModule)}</button></li>`).join('')}</ul></div>`;
         bindCommonLinks(fb);
       }
     } catch (err) { toast(err.message, 'error'); }
@@ -2345,7 +2207,9 @@ function bindAuthoredLessonInteractions(root, moduleId, authored, unlockedProof)
     reserveBtn.onclick = async () => {
       try {
         const res = await api(`/api/lessons/${encodeURIComponent(moduleId)}/reserve`, { method: 'POST', body: JSON.stringify({ count: 3 }) });
-        toast(`Reserved ${res.reserved.length} unseen task(s) for ${moduleId}.`);
+        toast(res.reserved.length
+          ? `Reserved ${res.reserved.length} unseen task(s) for ${moduleId}.`
+          : `No unseen task left that practices ${moduleId}.`, res.reserved.length ? 'info' : 'warn');
         renderLesson(root, moduleId);
       } catch (err) { toast(err.message, 'error'); }
     };
@@ -2372,40 +2236,30 @@ function bindAuthoredLessonInteractions(root, moduleId, authored, unlockedProof)
     };
   });
 
-  // 6. Mastery Exam submit (R01-02 + R01-20 instant header & badge sync!)
-  root.querySelector('#form-exam').onsubmit = async (e) => {
+  // 6. Mastery Exam submit
+  examForm.onsubmit = async (e) => {
     e.preventDefault();
+    const button = examForm.querySelector('button[type="submit"]');
+    button.disabled = true;
+    button.textContent = 'Compiling and checking';
     try {
-      const res = await api(`/api/lessons/${encodeURIComponent(moduleId)}/exam`, {
-        method: 'POST',
-        body: JSON.stringify({
-          answer: root.querySelector('#ex-ans').value,
-          proofText: root.querySelector('#ex-proof').value,
-          complexityText: root.querySelector('#ex-comp').value,
-          counterexampleText: root.querySelector('#ex-ce').value,
-          codeEvidence: root.querySelector('#ex-code').value,
-          delayedStartText: root.querySelector('#ex-delay')?.value || '',
-          rubric: {
-            model: root.querySelector('#rub_model').value,
-            proof: root.querySelector('#rub_proof').value,
-            complexity: root.querySelector('#rub_complexity').value,
-            implementation: root.querySelector('#rub_implementation').value,
-            debugging: root.querySelector('#rub_debugging').value
-          }
-        })
-      });
-      const fb = root.querySelector('#exam-feedback');
-      fb.innerHTML = `<div class="alert ${res.passed ? 'alert-ok' : 'alert-warn'} small"><strong>${res.passed ? `Passed (${res.totalScore}/${res.maxScore})` : res.totalScore === null ? 'Incomplete Evidence' : `Needs Repair (${res.totalScore}/${res.maxScore})`}:</strong> ${esc(res.feedback)}</div>`;
-      // Immediately sync badges with zero stale state!
-      if (res.gate) {
-        root.querySelector('#lesson-header-status').innerHTML = statusPill(res.gate.status);
-      }
-      if (res.passed) {
-        root.querySelector('#badge-exam').innerHTML = `<span class="pill pill-ok">✓ Passed (${res.totalScore}/10)</span>`;
-      } else if (res.totalScore !== null) {
-        root.querySelector('#badge-exam').innerHTML = `<span class="pill pill-danger">Needs repair (${res.totalScore}/10)</span>`;
+      saveExamDraft();
+      const res = await api(`/api/lessons/${encodeURIComponent(moduleId)}/exam`, { method: 'POST', body: JSON.stringify(readExam()) });
+      const names = { model: 'Answer', proof: 'Invariant', complexity: 'Complexity', implementation: 'Program', debugging: 'Failure case' };
+      root.querySelector('#exam-feedback').innerHTML = `
+        <div class="alert ${res.passed ? 'alert-ok' : 'alert-warn'} small"><strong>${esc(res.feedback)}</strong>
+          ${res.checks.length ? `<ul>${res.checks.map((c) => `<li>${names[c.dim]} ${c.marks}/2. ${esc(c.note)}</li>`).join('')}</ul>` : ''}
+          ${res.complete && !res.passed ? '<button type="button" class="btn btn-sm" id="btn-exam-next">Load new input</button>' : ''}
+        </div>`;
+      const next = root.querySelector('#btn-exam-next');
+      if (next) next.onclick = () => renderLesson(root, moduleId);
+      if (res.gate) root.querySelector('#lesson-header-status').innerHTML = statusPill(res.gate.status);
+      if (res.complete && !(res.gate?.examPassed && !res.passed)) {
+        root.querySelector('#badge-exam').innerHTML = examBadge({ exam_passed: res.passed, exam_score: res.totalScore });
       }
     } catch (err) { toast(err.message, 'error'); }
+    button.disabled = false;
+    button.textContent = 'Check Mastery Exam';
   };
 }
 
@@ -2427,19 +2281,16 @@ function renderTraceControls(root, moduleId) {
       state.lessonInputs[moduleId] = { periods, target };
       state.traceData = await api('/api/lessons/B08/trace', { method: 'POST', body: JSON.stringify({ action: 'compute', periods, target }) });
       state.traceStep = 0;
-      const maxT = Math.min(1000, Math.max(12, Number(state.traceData.answer) * 2));
+      root.querySelector('#trace-verify-msg').innerHTML = '';
+      // The first upper bound, not the answer, sets how far the slider goes.
+      const maxT = Math.min(1000, Math.max(12, Number(state.traceData.rows?.[0]?.hiBefore || 0)));
       box.querySelector('#tr-slider').max = String(maxT);
       renderTraceView(root, moduleId, unlocked);
     };
     box.querySelector('#tr-slider').oninput = (e) => {
       const t = Number(e.target.value);
       box.querySelector('#tr-slider-val').textContent = String(t);
-      const periods = state.traceData.periods.map(Number);
-      const counts = periods.map((p) => Math.floor(t / p));
-      const sum = counts.reduce((a, b) => a + b, 0);
-      const target = Number(state.traceData.target);
-      const el = root.querySelector('#slider-live-readout');
-      if (el) el.textContent = `At t = ${t}: per-machine counts [${counts.join(' + ')}] = ${sum} (${sum >= target ? 'Feasible' : `Below ${target}`})`;
+      root.querySelector('#trace-visual').b08?.probe(t);
     };
   } else if (moduleId === 'A01' || moduleId === 'A03') {
     const def = moduleId === 'A01' ? '3, -2, 9' : '8, 3, 7, 10';
@@ -2487,6 +2338,7 @@ function renderTraceView(root, moduleId, unlockedAll = false) {
   const wrap = root.querySelector('#trace-table-wrap');
   const data = state.traceData;
   if (!data || !data.rows || data.rows.length === 0) {
+    visual.b08 = null;
     visual.innerHTML = `<p class="small">Result = <strong>${esc(data?.answer ?? '0')}</strong> (zero target returns 0 immediately).</p>`;
     wrap.innerHTML = '';
     return;
@@ -2497,13 +2349,32 @@ function renderTraceView(root, moduleId, unlockedAll = false) {
   const visibleRows = unlockedAll ? data.rows : data.rows.slice(0, idx + 1);
 
   if (moduleId === 'B08') {
-    visual.innerHTML = `
+    if (!visual.b08) {
+      visual.innerHTML = '<div class="b08-figure"></div><div class="b08-step"></div>';
+      visual.b08 = createB08Figure(visual.firstElementChild);
+    }
+    visual.b08.show({
+      periods: data.periods,
+      tMax: Number(data.rows[0].hiBefore),
+      target: data.target,
+      t: row.probe,
+      source: `from step ${row.step}`,
+      before: [row.loBefore, row.hiBefore],
+      after: [row.loAfter, row.hiAfter],
+      bounds: `still possible ${row.boundsAfter}`
+    });
+    const slider = root.querySelector('#tr-slider');
+    if (slider) {
+      slider.value = row.probe;
+      root.querySelector('#tr-slider-val').textContent = slider.value === row.probe ? row.probe : `${slider.value} (step probe ${row.probe})`;
+    }
+    visual.querySelector('.b08-step').innerHTML = `
       <div class="row-between">
         <div><strong>Step ${row.step} of ${data.rows.length}</strong> · Bounds before: <code>${esc(row.boundsBefore)}</code> → Probe <code>mid = ${esc(row.probe)}</code></div>
         <span class="pill ${row.feasible ? 'pill-ok' : 'pill-warn'}">${row.feasible ? '✓ Feasible -> hi = mid' : `× ${esc(row.decision)} -> lo = mid`}</span>
       </div>
       <div class="small" style="margin-top:6px">Counts at t = ${esc(row.probe)}: <strong>${esc(row.countsText)}</strong> = <strong>${esc(row.total)}</strong> (target ${esc(data.target)}) → Bounds after: <code>${esc(row.boundsAfter)}</code></div>
-      <div id="slider-live-readout" class="small muted" style="margin-top:4px">${unlockedAll ? `Minimal feasible answer: ${esc(data.answer)}.` : 'Step forward to reveal remaining rows, or submit your prediction above.'}</div>
+      <div class="small muted" style="margin-top:4px">${unlockedAll ? `Minimal feasible answer: ${esc(data.answer)}.` : 'Step forward to reveal remaining rows, or submit your prediction above.'}</div>
     `;
     wrap.innerHTML = `<table>
       <thead><tr><th>Step</th><th>Bounds before</th><th>Probe</th><th>Counts</th><th>Decision</th><th>Bounds after</th></tr></thead>
@@ -2533,19 +2404,16 @@ function renderTraceView(root, moduleId, unlockedAll = false) {
 }
 
 // ==================== 5. PROBLEM LIBRARY (OFFLINE LIBRARY + SEPARATE EXTERNAL LINKS SECTION) ====================
+let newestList = 0;
 async function renderLibrary(root) {
+  const [thisList, thisLoad] = [++newestList, newestLoad];
   const f = state.libraryFilters;
   const inv = state.bootstrap.inventory;
   const cols = state.bootstrap.collections || [];
-  const isExternalSection = f.scope === 'external';
   const offlineCount = inv.offlineReadingsCount || inv.totalProblems;
-  const externalCount = inv.externalOnlyCount ?? Math.max(0, (inv.fullLibraryProblems || 0) - offlineCount);
+  const allCount = inv.fullLibraryProblems || offlineCount;
 
-  const visibleCols = f.scope === 'offline'
-    ? cols.filter((c) => Number(c.offline_readings) > 0)
-    : f.scope === 'external'
-      ? cols.filter((c) => Number(c.judge_records) - Number(c.offline_readings) > 0)
-      : cols;
+  const visibleCols = f.scope === 'offline' ? cols.filter((c) => Number(c.offline_readings) > 0) : cols;
 
   const qs = new URLSearchParams({
     scope: f.scope,
@@ -2562,6 +2430,8 @@ async function renderLibrary(root) {
     pageSize: '100'
   });
   const data = await api(`/api/problems?${qs}`);
+  // A slow search must not draw over a newer one, or over a page opened meanwhile.
+  if (thisList !== newestList || thisLoad !== newestLoad) return;
 
   const pageSize = data.pageSize || 100;
   const totalPages = Math.max(1, Math.ceil(data.total / pageSize));
@@ -2569,37 +2439,35 @@ async function renderLibrary(root) {
   const startIdx = (curPage - 1) * pageSize;
   const pageItems = data.problems;
 
+  const sections = [
+    ['all', 'Library', allCount, 'Problem Library'],
+    ['offline', 'Offline', offlineCount, 'Offline Problems'],
+    ['baseline', 'Curriculum Based', inv.baselineProblems || 604, 'Curriculum Problems']
+  ];
+  const [, , sectionCount, title] = sections.find(([scope]) => scope === f.scope) || sections[0];
   root.innerHTML = `
     <div class="page-header">
-      <div class="eyebrow">${isExternalSection ? 'EXTERNAL LINKS SECTION · ONLINE JUDGE RECORDS' : `OFFLINE PROBLEM LIBRARY · ${Number(offlineCount).toLocaleString()} FULL STATEMENTS READY IN-APP`}</div>
-      <h1>${isExternalSection ? 'External Judge Links Library' : 'Offline Problem Library'}</h1>
-      <p>${isExternalSection
-        ? `These ${Number(externalCount).toLocaleString()} records link out to official online judges (including DMOJ, oj.uz, LeetCode Premium, and remaining archive items without downloaded offline statements).`
-        : `${Number(offlineCount).toLocaleString()} full offline statements across ${cols.filter((c) => Number(c.offline_readings) > 0).length || 11} platforms — click any task to read and practice directly inside Summit 2.0.`}</p>
+      <div class="eyebrow">${Number(sectionCount).toLocaleString()} PROBLEMS</div>
+      <h1>${title}</h1>
     </div>
 
     <div class="row" style="margin-bottom:12px">
-      <button type="button" class="btn btn-sm ${f.scope === 'offline' ? 'btn-accent' : ''}" data-lib-scope="offline">Offline Library (${Number(offlineCount).toLocaleString()})</button>
-      <button type="button" class="btn btn-sm ${f.scope === 'baseline' ? 'btn-accent' : ''}" data-lib-scope="baseline">Curriculum Baseline (${inv.baselineProblems || 604})</button>
-      <button type="button" class="btn btn-sm ${f.scope === 'external' ? 'btn-warning' : ''}" data-lib-scope="external">External Links Only (${Number(externalCount).toLocaleString()})</button>
+      ${sections.map(([scope, name, n]) => `<button type="button" class="btn btn-sm ${f.scope === scope ? 'btn-accent' : ''}" data-lib-scope="${scope}">${name} (${Number(n).toLocaleString()})</button>`).join('')}
     </div>
 
-    ${isExternalSection ? `<div class="alert alert-info small"><strong>Separate External Links Section:</strong> Problems listed here do not have offline statements bundled yet. Click <strong>Judge ↗</strong> to read on the official judge or <strong>Log Attempt</strong> to record your notebook &amp; timer locally.</div>` : ''}
-
     <div class="card">
-      <div class="grid grid-5">
+      <div class="lib-filters">
         <div><label for="lib-q">Search (title, code)</label><input id="lib-q" type="text" value="${esc(f.q)}" placeholder="Title or code..."></div>
+        <details class="lib-more" ${matchMedia('(min-width: 961px)').matches ? 'open' : ''}>
+        <summary>More filters${[f.platform, f.difficulty, f.status, f.minRating, f.maxRating].filter(Boolean).length ? ` (${[f.platform, f.difficulty, f.status, f.minRating, f.maxRating].filter(Boolean).length} set)` : ''}</summary>
+        <div class="lib-more-grid">
         <div><label for="lib-plat">Collection / Platform</label>
           <select id="lib-plat">
             <option value="">All ${visibleCols.length || 11} platforms</option>
             ${visibleCols.length > 0
               ? visibleCols.map((c) => {
-                  const cnt = f.scope === 'offline'
-                    ? Number(c.offline_readings)
-                    : f.scope === 'external'
-                      ? Math.max(0, Number(c.judge_records) - Number(c.offline_readings))
-                      : Number(c.judge_records);
-                  return `<option value="${esc(c.name)}" ${f.platform === c.name ? 'selected' : ''}>${esc(c.name)} (${cnt.toLocaleString()})</option>`;
+                  const cnt = Number(f.scope === 'offline' ? c.offline_readings : c.judge_records);
+                  return `<option value="${esc(c.name)}" ${f.platform === c.name ? 'selected' : ''}>${esc(c.name)}${f.scope === 'baseline' ? '' : ` (${cnt.toLocaleString()})`}</option>`;
                 }).join('')
               : ['CSES', 'AtCoder', 'Codeforces'].map((name) => `<option value="${name}" ${f.platform === name ? 'selected' : ''}>${name}</option>`).join('')}
           </select>
@@ -2624,6 +2492,8 @@ async function renderLibrary(root) {
           <div><label for="lib-min">Min rating</label><input id="lib-min" type="number" value="${esc(f.minRating)}" placeholder="800"></div>
           <div><label for="lib-max">Max rating</label><input id="lib-max" type="number" value="${esc(f.maxRating)}" placeholder="2600"></div>
         </div>
+        </div>
+        </details>
       </div>
 
       <div class="row-between" style="margin-top:10px">
@@ -2639,10 +2509,10 @@ async function renderLibrary(root) {
       </div>
 
       <div style="margin:12px 0 4px">
-        <p class="small muted" style="margin:0">Showing ${data.total === 0 ? 0 : (startIdx + 1).toLocaleString()}–${(startIdx + pageItems.length).toLocaleString()} of <strong>${Number(data.total).toLocaleString()}</strong> matching tasks (Page ${curPage.toLocaleString()} of ${totalPages.toLocaleString()}).</p>
+        <p class="small muted" style="margin:0">${data.corrected ? `Nothing found for "${esc(f.q)}". Results for <strong>${esc(data.corrected)}</strong>: ` : ''}Showing ${data.total === 0 ? 0 : (startIdx + 1).toLocaleString()}–${(startIdx + pageItems.length).toLocaleString()} of <strong>${Number(data.total).toLocaleString()}</strong> matching tasks (Page ${curPage.toLocaleString()} of ${totalPages.toLocaleString()}).</p>
       </div>
-      <div class="table-wrap">
-        <table>
+      <div class="table-wrap" role="region" aria-label="Problem list" tabindex="0">
+        <table class="lib-table">
           <thead><tr><th>Title</th><th>Series / Platform</th><th>Difficulty</th><th>Status</th>${data.spoilerFree ? '' : '<th>Tags / Module / Objective</th>'}<th>Action</th></tr></thead>
           <tbody>
             ${pageItems.map((p) => `
@@ -2650,14 +2520,15 @@ async function renderLibrary(root) {
                 <td>
                   <button type="button" class="title-link" data-open-problem="${esc(p.id)}">${esc(p.title)}</button>
                   ${p.access === 'Premium' ? ' <span class="pill pill-warn">Premium</span>' : ''}
+                  ${p.statementSaved ? ' <span class="pill pill-ok">Saved</span>' : ''}
                 </td>
                 <td class="small muted">${esc(p.series || p.platform)}</td>
                 <td>${difficultyPill(p)}</td>
                 <td>${statusPill(p.status)}</td>
                 ${data.spoilerFree ? '' : `<td class="small muted">${p.home ? `<strong>${esc(p.home)}</strong> · ` : ''}${esc(p.objective || (p.tags || []).join(', ') || p.role)}</td>`}
                 <td class="row">
-                  <button type="button" class="btn btn-sm btn-accent" style="white-space:nowrap" data-open-problem="${esc(p.id)}">${p.hasOfflineReading ? 'Read &amp; Practice' : 'Open Notebook'}</button>
-                  ${(!p.hasOfflineReading || isExternalSection) ? `<a class="btn btn-sm" style="white-space:nowrap" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Judge ↗</a>` : ''}
+                  <button type="button" class="btn btn-sm btn-accent" style="white-space:nowrap" data-open-problem="${esc(p.id)}">Read &amp; Practice</button>
+                  ${!p.hasOfflineReading && p.platform !== 'Problem set' ? `<a class="btn btn-sm" style="white-space:nowrap" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Judge ↗</a>` : ''}
                 </td>
               </tr>
             `).join('')}
@@ -2675,10 +2546,10 @@ async function renderLibrary(root) {
 
     ${cols.length > 0 ? `
       <details class="card">
-        <summary style="cursor:pointer;font-weight:700">${cols.length} Collections Coverage Breakdown (${Number(offlineCount).toLocaleString()} Offline · ${Number(externalCount).toLocaleString()} External Links)</summary>
+        <summary style="cursor:pointer;font-weight:700">${cols.length} Collections Coverage Breakdown (${Number(offlineCount).toLocaleString()} Offline · ${Number(allCount - offlineCount).toLocaleString()} Online)</summary>
         <div class="table-wrap" style="margin-top:10px">
           <table>
-            <thead><tr><th>Collection</th><th>Offline Statements</th><th>External Links Only</th><th>Total Indexed</th><th>Editorial Refs</th></tr></thead>
+            <thead><tr><th>Collection</th><th>Offline</th><th>Online</th><th>Total</th><th>Editorial Refs</th></tr></thead>
             <tbody>
               ${cols.map((c) => {
                 const off = Number(c.offline_readings || 0);
@@ -2732,7 +2603,7 @@ async function renderLibrary(root) {
 async function renderPractice(root, problemId) {
   const [data, stmt] = await Promise.all([
     api(`/api/problems/detail?id=${encodeURIComponent(problemId)}&spoilerFree=1`),
-    api(`/api/problems/statement?id=${encodeURIComponent(problemId)}&spoilerFree=1`).catch(() => ({ available: false }))
+    getStatement(problemId).catch((err) => ({ available: false, reason: err.message, failed: true }))
   ]);
   const { problem: prob, aliases = [], attempts, timer, knownAssistance, draft, contestActive, offlineLibraryAvailable } = data;
   state.activeProblemTitle = prob.title || prob.id;
@@ -2742,40 +2613,36 @@ async function renderPractice(root, problemId) {
   const defaultAssist = minAssistRank > 0 ? knownAssistance : (saved.assistanceLevel || '');
 
   root.innerHTML = `
+    <div class="practice-stage">
     <div class="page-header">
       <div class="row-between">
         <div>
           <div class="eyebrow">PRACTICE &amp; NOTEBOOK · ${esc(prob.platform)}${prob.access === 'Premium' ? ' · PREMIUM' : ''}</div>
-          <h1>${esc(prob.id)} · ${esc(prob.title)}</h1>
-          <p>Read the offline problem statement below, code locally in your editor, and log your honest attempt.${aliases.length ? ` Mirrored alias: ${esc(aliases.join(', '))}.` : ''}</p>
+          <h1>${prob.platform === 'Problem set' ? '' : `${esc(prob.id)} · `}${esc(prob.title)}</h1>
+          ${aliases.length ? `<p>Mirrored alias: ${esc(aliases.join(', '))}.</p>` : ''}
         </div>
         <div class="row">
           ${prob.hasEditorial && !contestActive ? `<button type="button" class="btn btn-warning" id="btn-open-editorial">Unlock Editorial (Marks Assisted)</button>` : ''}
-          <button type="button" class="btn" data-go="library">← Library</button>
+          <button type="button" class="btn" id="btn-practice-log">Timer &amp; notes ↓</button>
+          ${data.hasLesson ? '<button type="button" class="btn" id="btn-dsa-lesson" title="It explains the solution, so it counts as reading the editorial.">Lesson (marks assisted)</button>' : ''}
+          ${state.dsaFrom ? `<button type="button" class="btn" id="btn-dsa-back">← ${esc(state.dsaFrom.title)}</button>` : '<button type="button" class="btn" data-go="library">← Library</button>'}
         </div>
       </div>
     </div>
     <div class="practice-workspace">
       <div class="practice-statement-col">
         <div id="editorial-reveal-slot"></div>
-        ${stmt?.available && stmt.kind === 'html' ? `
-          <details class="card" open>
-            <summary style="cursor:pointer;font-weight:700;margin-bottom:8px">Offline Problem Statement (${esc(stmt.format)} · Spoilers &amp; Hints Stripped)</summary>
-            <div class="statement-body">${stmt.html}</div>
-          </details>`
-        : stmt?.available && stmt.kind === 'pdf' ? `
-          <div class="card">
-            <div class="row-between" style="margin-bottom:8px">
-              <h3>Offline IOI Task PDF</h3>
-              <a class="btn btn-sm btn-accent" href="${esc(stmt.pdfUrl)}" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
-            </div>
-            <iframe src="${esc(stmt.pdfUrl)}" title="Offline IOI Problem PDF" style="width:100%;height:70vh;border:1px solid var(--border);border-radius:10px;background:#fff"></iframe>
-          </div>`
-        : `<div class="alert alert-info small"><strong>External Link Record:</strong> ${esc(stmt?.reason || 'No offline statement is bundled for this record.')} See the <strong>External Links</strong> section on the right to open the official judge page.</div>`}
+        <div id="statement-slot"></div>
       </div>
 
-      <div class="practice-work-col">
-        <div id="ide-mount-slot"></div>
+      <div class="work-divider" data-divider="split" role="separator" tabindex="0" aria-orientation="vertical" aria-label="Width of the statement" title="Drag to resize. Double-click to reset."></div>
+
+      <div class="practice-work-col" id="ide-mount-slot"></div>
+    </div>
+    </div>
+
+    <div class="grid grid-2 practice-log" id="practice-log">
+      <div>
         ${minAssistRank > 0 ? `<div class="alert alert-warn small"><strong>Prior disclosure recorded (${esc(knownAssistance)}):</strong> Because hints or reference code for this task's lesson were already revealed, this attempt is automatically marked assisted (coverage + Day 1 review) and cannot count as an independent fresh solve.</div>` : ''}
 
         <div class="card">
@@ -2836,10 +2703,12 @@ async function renderPractice(root, problemId) {
           </form>
         </div>
 
+      </div>
+      <div>
         <div class="card">
           <h2>Attempt History (${attempts.length})</h2>
           ${contestActive ? '<div class="alert alert-warn small">Prior notes are hidden while Fair Mode is active.</div>'
-            : attempts.length === 0 ? '<p class="muted small">No attempts recorded for this task yet.</p>'
+            : attempts.length === 0 ? statePanel('empty', 'No attempts yet', 'Solve the task, then record the verdict in Log Honest Attempt. Your history and notes appear here.')
             : `<div class="stack">${attempts.map((a) => `
                 <div class="card card-muted" style="margin:0">
                   <div class="row-between">
@@ -2860,14 +2729,14 @@ async function renderPractice(root, problemId) {
               `).join('')}</div>`}
         </div>
 
-        <details class="card" ${!stmt?.available ? 'open' : ''}>
+        ${prob.platform === 'Problem set' ? '' : `<details class="card" ${!stmt?.available ? 'open' : ''}>
           <summary style="cursor:pointer;font-weight:700">External Links &amp; Raw Files (Separate Section)</summary>
           <p class="small muted" style="margin:8px 0">Use these links only when you want to submit your solution on the official judge or inspect the raw archive file.</p>
           <div class="row">
             <a class="btn btn-sm" href="${esc(prob.url)}" target="_blank" rel="noopener noreferrer">Open Official Judge ↗</a>
             ${offlineLibraryAvailable && prob.localPath && !contestActive ? `<a class="btn btn-sm" href="/library-file/${encodeURI(prob.localPath)}" target="_blank" rel="noopener noreferrer">Raw Offline Archive File ↗</a>` : ''}
           </div>
-        </details>
+        </details>`}
       </div>
     </div>
   `;
@@ -2890,8 +2759,10 @@ async function renderPractice(root, problemId) {
   });
 
   if (timer && timer.status === 'running') {
+    // Read the clock: a window in the background gets far fewer ticks than one per second.
+    const startedAt = Date.now() - elapsed * 1000;
     state.tickInterval = setInterval(() => {
-      elapsed++;
+      elapsed = Math.floor((Date.now() - startedAt) / 1000);
       const el = root.querySelector('#practice-clock');
       if (el) el.textContent = fmtSec(elapsed);
     }, 1000);
@@ -2902,14 +2773,27 @@ async function renderPractice(root, problemId) {
     stuckBtn.onclick = () => openPracticeStuckDrawer(prob.id, getLearnCtx(), prob.title);
   }
 
-  mountOfflineIde(root.querySelector('#ide-mount-slot'), {
-    problemId,
-    api,
-    toast,
-    contestActive
+  bindWorkspace(root.querySelector('.practice-stage'));
+  root.querySelector('#btn-practice-log').onclick = () => root.querySelector('#practice-log').scrollIntoView();
+  const ideSlot = root.querySelector('#ide-mount-slot');
+  const mountIde = () => mountOfflineIde(ideSlot, { problemId, api, toast, contestActive });
+  const ideReady = mountIde();
+  showStatement(root.querySelector('#statement-slot'), prob, stmt, async () => {
+    // The new statement brings samples. Open the editor again with them, at the same place in the code.
+    await ideReady;
+    const caret = document.activeElement?.id === 'ide-editor' ? document.activeElement.selectionStart : null;
+    if (!ideSlot.isConnected || !ideSlot.closeEditor || ideSlot.querySelector('#ide-btn-run')?.disabled || !await ideSlot.closeEditor()) return;
+    await mountIde();
+    const editor = ideSlot.querySelector('#ide-editor');
+    if (caret !== null && editor) { editor.focus(); editor.setSelectionRange(caret, caret); }
   });
 
   // Spoiler-gated editorial reveal (logs 'editorial' assistance across problem & aliases BEFORE displaying!)
+  const lessonBtn = root.querySelector('#btn-dsa-lesson');
+  if (lessonBtn) lessonBtn.onclick = () => showDsaLesson(root.querySelector('#editorial-reveal-slot'), prob.id.split(':')[1], getLearnCtx(), state.dsaFrom).catch((err) => toast(err.message, 'warn'));
+  const backBtn = root.querySelector('#btn-dsa-back');
+  if (backBtn) backBtn.onclick = () => (state.dsaFrom.slug ? navigate('dsa-topic', { dsaTopic: state.dsaFrom.slug }) : navigate('dsa'));
+
   const edBtn = root.querySelector('#btn-open-editorial');
   if (edBtn) {
     edBtn.onclick = async () => {
@@ -2996,17 +2880,31 @@ async function renderPractice(root, problemId) {
 }
 
 // ==================== 7. CONTEST ROOM (6,555 100%-OFFLINE ARCHIVED CONTESTS + SEPARATE EXTERNAL ARCHIVES) ====================
+function archiveListHtml(contests) {
+  if (contests.length === 0) return statePanel('empty', 'No contest found', 'Try another name or number, or choose All platforms.');
+  return contests.map((f) => `
+    <label class="archive-item">
+      <input type="radio" name="cn-archive" value="${esc(f.key)}">
+      <span class="archive-title">${esc(f.title)}</span>
+      <span class="small muted">${[f.platform, f.division === f.platform ? '' : f.division, String(f.startDate || '').slice(0, 10), `${f.durationMin} min`, `${f.taskCount} tasks`, f.allOffline ? 'Offline' : 'Some tasks online only'].filter(Boolean).map(esc).join(' · ')}</span>
+    </label>`).join('');
+}
+
 async function renderContests(root) {
-  const { contests, archiveFixtures, totalOfflineContests = 0, totalArchivedContests = 0 } = await api('/api/contests');
+  const { contests, totalOfflineContests = 0, totalArchivedContests = 0 } = await api('/api/contests');
   const active = contests.find((c) => c.id === state.activeContestId) || contests[0] || null;
   if (active) state.activeContestId = active.id;
+  // While a clock is running the round comes first; setting up another can wait below it.
+  const live = active?.status === 'running';
 
   root.innerHTML = `
-    <div class="page-header">
+    <div class="page-header work">
       <div class="eyebrow">CONTEST ROOM · ${Number(totalOfflineContests).toLocaleString()} COMPLETE OFFLINE CONTESTS + CUSTOM DRILLS</div>
       <h1>Archived Official Replays &amp; Custom Timed Drills</h1>
       <p>Replay ${Number(totalOfflineContests).toLocaleString()} official Codeforces, AtCoder (ABC/ARC/AGC), and LeetCode contests completely offline in exact slot order, or spin up a blind drill. Tasks stay concealed until Start.</p>
     </div>
+
+    ${live ? renderContestDetail(active) : ''}
 
     <div class="grid grid-2">
       <div class="card">
@@ -3015,7 +2913,7 @@ async function renderContests(root) {
           <div><label for="cn-kind">Round Mode</label>
             <select id="cn-kind">
               <option value="custom_drill">Custom Local Drill (Offline Blind Tasks)</option>
-              <option value="archived_replay">Archived Official Replay (${Number(totalOfflineContests).toLocaleString()} 100%-offline contests)</option>
+              <option value="archived_replay">Archived Official Replay (${Number(totalArchivedContests).toLocaleString()} contests)</option>
             </select>
           </div>
           <div id="cn-archive-wrap" class="hidden stack">
@@ -3031,13 +2929,7 @@ async function renderContests(root) {
               <div><label for="cn-ar-q">Search contest</label><input id="cn-ar-q" type="text" placeholder="e.g. abc350, 1004, Weekly"></div>
               <div style="display:flex;align-items:flex-end"><button type="button" class="btn btn-sm" id="btn-ar-search" style="width:100%">Find Contests</button></div>
             </div>
-            <label class="row small" style="margin:0"><input id="cn-ar-ext" type="checkbox" style="width:auto"> Include contests with external-link-only tasks (${Number(totalArchivedContests).toLocaleString()} total)</label>
-            <div>
-              <label for="cn-archive">Select Official Single-Contest Archive</label>
-              <select id="cn-archive">
-                ${archiveFixtures.map((f) => `<option value="${esc(f.key)}">[${esc(f.platform)} ${esc(f.division || '')}] ${esc(f.title)} (${f.durationMin}m, ${f.taskCount} tasks${f.allOffline ? ' · Offline' : ''})</option>`).join('')}
-              </select>
-            </div>
+            <p class="small muted" id="cn-chosen" role="status" style="margin:0"></p>
           </div>
           <div id="cn-drill-wrap" class="grid grid-2">
             <div><label for="cn-dur">Duration (min)</label><input id="cn-dur" type="number" min="15" max="300" value="90"></div>
@@ -3048,9 +2940,14 @@ async function renderContests(root) {
         </form>
       </div>
 
+      <div>
+      <div class="card hidden" id="cn-found">
+        <h2 id="cn-archive-label" role="status"></h2>
+        <div id="cn-archive" class="archive-list" role="radiogroup" aria-labelledby="cn-archive-label"></div>
+      </div>
       <div class="card">
         <h2>Saved Rounds (${contests.length})</h2>
-        ${contests.length === 0 ? '<p class="muted small">No rounds created yet.</p>' : `<div class="stack">
+        ${contests.length === 0 ? statePanel('empty', 'No rounds yet', 'Create one with the form on this page.') : `<div class="stack">
           ${contests.map((c) => `
             <div class="row-between card card-muted" style="margin:0;padding:10px 12px">
               <div>
@@ -3062,16 +2959,26 @@ async function renderContests(root) {
           `).join('')}
         </div>`}
       </div>
+      </div>
     </div>
 
-    ${active ? renderContestDetail(active) : ''}
+    ${active && !live ? renderContestDetail(active) : ''}
   `;
 
   const kindSel = root.querySelector('#cn-kind');
+  const found = root.querySelector('#cn-found');
+  const list = root.querySelector('#cn-archive');
+  const showChosen = () => {
+    const title = list.querySelector('input:checked')?.closest('label').querySelector('.archive-title').textContent;
+    root.querySelector('#cn-chosen').textContent = title ? `Chosen: ${title}` : 'Find contests, then choose one from the list.';
+  };
+  list.onchange = showChosen;
+  showChosen();
   const syncKind = () => {
     const isArch = kindSel.value === 'archived_replay';
     root.querySelector('#cn-archive-wrap').classList.toggle('hidden', !isArch);
     root.querySelector('#cn-drill-wrap').classList.toggle('hidden', isArch);
+    found.classList.toggle('hidden', !isArch || !list.childElementCount);
   };
   kindSel.onchange = syncKind;
   syncKind();
@@ -3079,28 +2986,38 @@ async function renderContests(root) {
   const searchArchives = async () => {
     const plat = root.querySelector('#cn-ar-plat').value;
     const q = root.querySelector('#cn-ar-q').value;
-    const includeExt = root.querySelector('#cn-ar-ext').checked;
-    const res = await api(`/api/contests/archives?platform=${encodeURIComponent(plat)}&q=${encodeURIComponent(q)}&offlineOnly=${includeExt ? '0' : '1'}&limit=50`);
-    const sel = root.querySelector('#cn-archive');
-    sel.innerHTML = res.contests.length === 0
-      ? '<option value="">No matching archived contests found</option>'
-      : res.contests.map((f) => `<option value="${esc(f.key)}">[${esc(f.platform)} ${esc(f.division || '')}] ${esc(f.title)} (${f.durationMin}m, ${f.taskCount} tasks${f.allOffline ? ' · Offline' : ' · External'})</option>`).join('');
-    toast(`Found ${Number(res.total).toLocaleString()} matching archived contest(s).`);
+    const res = await api(`/api/contests/archives?platform=${encodeURIComponent(plat)}&q=${encodeURIComponent(q)}&offlineOnly=0&limit=20000`);
+    list.innerHTML = archiveListHtml(res.contests);
+    list.scrollTop = 0;
+    root.querySelector('#cn-archive-label').textContent = `${plat || q.trim() ? 'Contests found' : 'All contests'} (${Number(res.total).toLocaleString()})`;
+    showChosen();
+    syncKind();
+    found.scrollIntoView({ block: 'nearest' });
   };
   root.querySelector('#btn-ar-search').onclick = searchArchives;
-  root.querySelector('#cn-ar-plat').onchange = searchArchives;
-  root.querySelector('#cn-ar-ext').onchange = searchArchives;
+  root.querySelector('#cn-ar-q').onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); searchArchives(); } };
+  root.querySelector('#cn-ar-plat').onchange = () => { if (list.childElementCount) searchArchives(); };
+  if (state.contestSearch) {
+    // A Ladder day named the kind of contest: show those rounds straight away.
+    kindSel.value = 'archived_replay';
+    syncKind();
+    root.querySelector('#cn-ar-plat').value = state.contestSearch.platform;
+    root.querySelector('#cn-ar-q').value = state.contestSearch.q;
+    state.contestSearch = null;
+    searchArchives();
+  }
 
   root.querySelector('#form-new-contest').onsubmit = async (e) => {
     e.preventDefault();
     try {
       const kind = kindSel.value;
+      if (kind === 'archived_replay' && !list.querySelector('input:checked')) return toast('Find contests and choose one from the list first.', 'warn');
       const created = await api('/api/contests', {
         method: 'POST',
         body: JSON.stringify({
           title: root.querySelector('#cn-title').value.trim(),
           kind,
-          archiveKey: kind === 'archived_replay' ? root.querySelector('#cn-archive').value : null,
+          archiveKey: kind === 'archived_replay' ? list.querySelector('input:checked')?.value : null,
           durationMin: Number(root.querySelector('#cn-dur').value || 90),
           autoSelectCount: Number(root.querySelector('#cn-cnt').value || 3)
         })
@@ -3120,7 +3037,7 @@ async function renderContests(root) {
 
 function renderContestDetail(c) {
   return `
-    <div class="card">
+    <div class="card contest-detail">
       <div class="row-between">
         <div>
           <span class="pill pill-info">${esc(c.kindLabel)}</span>
@@ -3138,7 +3055,7 @@ function renderContestDetail(c) {
       ${c.status === 'setup' ? `<div class="alert alert-info small">Tasks and judge links stay concealed until you click <strong>Start Fair-Mode Clock</strong>.</div>` : ''}
 
       <div class="table-wrap" style="margin-top:12px">
-        <table>
+        <table class="cnt-table">
           <thead><tr><th>Slot</th><th>Problem</th><th>Round Attempts</th><th>Upsolving (Post-Freeze)</th><th>Action</th></tr></thead>
           <tbody>
             ${c.tasks.map((t) => `
@@ -3211,9 +3128,9 @@ function renderContestDetail(c) {
 
 function bindContestInteractions(root, c) {
   if (c.status === 'running') {
-    let rem = c.remainingSec;
+    const endsAt = Date.now() + c.remainingSec * 1000;
     state.tickInterval = setInterval(async () => {
-      rem = Math.max(0, rem - 1);
+      const rem = Math.max(0, Math.ceil((endsAt - Date.now()) / 1000));
       const el = root.querySelector('#contest-countdown');
       if (el) el.textContent = fmtSec(rem);
       if (rem === 0) { clearInterval(state.tickInterval); await navigate('contests'); }
@@ -3236,26 +3153,18 @@ function bindContestInteractions(root, c) {
       const panel = root.querySelector('#contest-statement-panel');
       if (!panel) return;
       panel.classList.remove('hidden');
-      panel.innerHTML = `<div class="card card-muted" style="margin:0"><p class="small muted">Loading offline statement for Slot ${esc(btn.dataset.cntSlot)}…</p></div>`;
+      panel.innerHTML = `<div class="card card-muted" style="margin:0"><p class="small muted">Loading statement for Slot ${esc(btn.dataset.cntSlot)}…</p></div>`;
       try {
-        const stmt = await api(`/api/problems/statement?id=${encodeURIComponent(btn.dataset.cntRead)}&spoilerFree=1`);
-        if (stmt.available && stmt.kind === 'html') {
-          panel.innerHTML = `
-            <div class="card card-muted" style="margin:0">
-              <div class="row-between" style="margin-bottom:8px">
-                <strong>Slot ${esc(btn.dataset.cntSlot)} · Offline Statement (Spoilers Stripped)</strong>
-                <button type="button" class="btn btn-sm" id="btn-close-cnt-stmt">Close</button>
-              </div>
-              <div class="statement-body">${stmt.html}</div>
-            </div>`;
-        } else {
-          panel.innerHTML = `
-            <div class="alert alert-info small">
-              <strong>Slot ${esc(btn.dataset.cntSlot)}:</strong> ${esc(stmt.reason || 'Offline statement unavailable — use the External Judge Links section below.')}
-            </div>`;
-        }
+        const stmt = await getStatement(btn.dataset.cntRead);
+        panel.innerHTML = `
+          <div class="row-between" style="margin-bottom:8px">
+            <strong>Slot ${esc(btn.dataset.cntSlot)}</strong>
+            <button type="button" class="btn btn-sm" id="btn-close-cnt-stmt">Close</button>
+          </div>
+          <div id="contest-statement-slot"></div>`;
+        showStatement(panel.querySelector('#contest-statement-slot'), c.tasks.find((t) => t.problem.id === btn.dataset.cntRead).problem, stmt);
         const closeBtn = panel.querySelector('#btn-close-cnt-stmt');
-        if (closeBtn) closeBtn.onclick = () => panel.classList.add('hidden');
+        closeBtn.onclick = () => panel.classList.add('hidden');
       } catch (err) {
         panel.innerHTML = `<div class="alert alert-danger small">${esc(err.message)}</div>`;
       }
@@ -3305,9 +3214,13 @@ function bindContestInteractions(root, c) {
 async function renderProgress(root) {
   const [report, reviews] = await Promise.all([api('/api/progress'), api('/api/reviews')]);
   const todayDefault = new Date().toISOString().slice(0, 10);
+  // A missing official value is a dash, never "Unknown"; a real zero stays a zero.
+  const metric = (v) => v ?? '—';
+  const headline = (v) => v == null ? '<div class="kpi-val">—</div><div class="small">No official results yet</div>' : `<div class="kpi-val">${v}</div>`;
+  const nextDue = (reviews.upcoming || []).map((r) => r.due_date).sort()[0];
 
   root.innerHTML = `
-    <div class="page-header">
+    <div class="page-header work">
       <div class="eyebrow">SPACED REVIEWS &amp; THREE INDEPENDENT OUTCOME TRACKS</div>
       <h1>Review Queue &amp; Progress Scorecards</h1>
       <p>Codeforces 2200+, CSES 400 completion, and AtCoder performance are tracked independently.</p>
@@ -3319,9 +3232,9 @@ async function renderProgress(root) {
         ${reviews.overloaded ? '<span class="pill pill-danger">Overload Guard: Consolidated by skill</span>' : ''}
       </div>
       ${reviews.fairModeLocked ? '<div class="alert alert-warn small">Reviews and saved invariants are locked while a timed round is active.</div>'
-        : reviews.due.length === 0 ? `<p class="muted small">No reconstructions due today. Upcoming scheduled reviews: ${(reviews.upcoming || []).length}.</p>`
+        : reviews.due.length === 0 ? `<p class="muted small">No reconstructions due today. Upcoming scheduled reviews: ${(reviews.upcoming || []).length}${nextDue ? `, next on ${esc(nextDue)}` : ''}.</p>`
         : `<div class="stack">${reviews.due.map((r) => `
-            <div class="card card-muted" style="margin:0">
+            <div class="card card-muted rev-item" style="margin:0">
               <div class="row-between">
                 <div><strong>${esc(r.problem_id)}</strong> <span class="pill">${esc(r.schedule_type)} · Day +${r.interval_days}</span> <span class="muted small">Due ${esc(r.due_date)} (anchored ${esc(r.anchor_date || r.due_date)})</span></div>
               </div>
@@ -3345,8 +3258,8 @@ async function renderProgress(root) {
     <div class="grid grid-3">
       <div class="card">
         <h3>Track 1 · Codeforces 2200+</h3>
-        <div class="kpi-val">${report.codeforces.currentOfficial ?? 'Unknown'}</div>
-        <div class="small muted">Official current · Peak: ${report.codeforces.peakOfficial ?? 'Unknown'} · Last-5 median: ${report.codeforces.medianLast5Official ?? 'Unknown'}</div>
+        ${headline(report.codeforces.currentOfficial)}
+        <div class="small muted">Official current · Peak: ${metric(report.codeforces.peakOfficial)} · Last-5 median: ${metric(report.codeforces.medianLast5Official)}</div>
         <hr style="border:0;border-top:1px solid var(--border);margin:10px 0">
         <div class="small"><strong>Practice band (separate):</strong> CF ${report.codeforces.practiceBandSeparate}</div>
         <div class="small"><strong>Qualifying rolling 10 timed CF:</strong> ${report.codeforces.rolling10Fresh.count}/10 (${report.codeforces.rolling10Fresh.independent} independent, ${report.codeforces.rolling10Fresh.uniqueAccepted} unique AC)</div>
@@ -3354,31 +3267,34 @@ async function renderProgress(root) {
 
       <div class="card">
         <h3>Track 2 · CSES 400 Completion</h3>
-        <div class="kpi-val">${report.cses.independent} / ${report.cses.baselineTotal}</div>
-        <div class="small muted">Independent · Assisted: ${report.cses.assisted} · Imported: ${report.cses.imported} · Unseen: ${report.cses.unknown}</div>
-        <div class="bar-track" style="margin:10px 0">
+        <div class="kpi-val"><span data-count>${report.cses.independent}</span> / ${report.cses.baselineTotal}</div>
+        <div class="cses-split">
+        <div class="small muted">${[['indep', 'Independent', report.cses.independent], ['assist', 'Assisted', report.cses.assisted], ['import', 'Imported', report.cses.imported], ['unseen', 'Unseen', report.cses.unknown]]
+          .map(([key, label, n]) => `<span class="cses-key" tabindex="0" data-seg="${key}">${label}: ${n}</span>`).join(' · ')}</div>
+        <div class="bar-track" style="margin:10px 0" aria-hidden="true">
           <div class="bar-seg-indep" style="width:${(report.cses.independent / report.cses.baselineTotal) * 100}%"></div>
           <div class="bar-seg-assist" style="width:${(report.cses.assisted / report.cses.baselineTotal) * 100}%"></div>
           <div class="bar-seg-import" style="width:${(report.cses.imported / report.cses.baselineTotal) * 100}%"></div>
+        </div>
         </div>
         <div class="small muted">Baseline snapshot: 400 IDs across 18 official sections.</div>
       </div>
 
       <div class="card">
         <h3>Track 3 · AtCoder Performance</h3>
-        <div class="kpi-val">${report.atcoder.currentOfficial ?? 'Unknown'}</div>
-        <div class="small muted">Goal: ${report.atcoder.target} · Peak: ${report.atcoder.peakOfficial ?? 'Unknown'} · Rated rounds: ${report.atcoder.sampleSize}</div>
+        ${headline(report.atcoder.currentOfficial)}
+        <div class="small muted">Goal: ${report.atcoder.target} · Peak: ${metric(report.atcoder.peakOfficial)} · Rated rounds: ${report.atcoder.sampleSize}</div>
         <hr style="border:0;border-top:1px solid var(--border);margin:10px 0">
-        <div class="small">ABC median top %: ${report.atcoder.divisions.ABC.medianTopPercentLast10 ?? 'Unknown'} (ranked n=${report.atcoder.divisions.ABC.percentileSampleSize}/${report.atcoder.divisions.ABC.totalRounds})</div>
-        <div class="small">ARC median top %: ${report.atcoder.divisions.ARC.medianTopPercentLast10 ?? 'Unknown'} (ranked n=${report.atcoder.divisions.ARC.percentileSampleSize}/${report.atcoder.divisions.ARC.totalRounds})</div>
-        <div class="small">AGC median top %: ${report.atcoder.divisions.AGC.medianTopPercentLast10 ?? 'Unknown'} (ranked n=${report.atcoder.divisions.AGC.percentileSampleSize}/${report.atcoder.divisions.AGC.totalRounds})</div>
+        <div class="small">ABC median top %: ${metric(report.atcoder.divisions.ABC.medianTopPercentLast10)} (ranked n=${report.atcoder.divisions.ABC.percentileSampleSize}/${report.atcoder.divisions.ABC.totalRounds})</div>
+        <div class="small">ARC median top %: ${metric(report.atcoder.divisions.ARC.medianTopPercentLast10)} (ranked n=${report.atcoder.divisions.ARC.percentileSampleSize}/${report.atcoder.divisions.ARC.totalRounds})</div>
+        <div class="small">AGC median top %: ${metric(report.atcoder.divisions.AGC.medianTopPercentLast10)} (ranked n=${report.atcoder.divisions.AGC.percentileSampleSize}/${report.atcoder.divisions.AGC.totalRounds})</div>
       </div>
     </div>
 
     <!-- R01-15: Compatible platform/division + required contest date! -->
-    <div class="card">
-      <h2>Log Official Rated Contest Result (Manual Provenance)</h2>
-      <form id="form-official-rating" class="grid grid-4">
+    <details class="card">
+      <summary class="card-summary">Log Official Rated Contest Result (Manual Provenance)</summary>
+      <form id="form-official-rating" class="grid grid-4" style="margin-top:14px">
         <div><label for="or-plat">Platform</label>
           <select id="or-plat"><option value="Codeforces">Codeforces</option><option value="AtCoder">AtCoder</option></select>
         </div>
@@ -3392,7 +3308,7 @@ async function renderProgress(root) {
         <div><label for="or-tot">Total Ranked (if rank set)</label><input id="or-tot" type="number" min="1" placeholder="e.g. 1000"></div>
         <div style="display:flex;align-items:flex-end"><button type="submit" class="btn btn-accent" style="width:100%">Record Official Result</button></div>
       </form>
-    </div>
+    </details>
 
     <div class="card">
       <h2>CSES 400 Coverage by Official Section</h2>
@@ -3463,12 +3379,21 @@ async function renderProgress(root) {
   platSel.onchange = syncDivisions;
   syncDivisions();
 
+  const clearReview = async (button) => {
+    const row = button.closest('.rev-item');
+    const next = [...root.querySelectorAll('.rev-item')].indexOf(row);
+    const still = document.documentElement.classList.contains('reduced-motion') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still) await row.animate([{ opacity: 1 }, { opacity: 0, transform: 'translateY(-6px)' }], { duration: 200, easing: 'ease-out', fill: 'forwards' }).finished;
+    await navigate('progress');
+    const rows = root.querySelectorAll('.rev-item');
+    rows[Math.min(next, rows.length - 1)]?.querySelector('summary')?.focus({ preventScroll: true });
+  };
   root.querySelectorAll('[data-rev-ok]').forEach((b) => {
     b.onclick = async () => {
       try {
         const res = await api(`/api/reviews/${b.dataset.revOk}/complete`, { method: 'POST', body: JSON.stringify({ succeeded: true }) });
         toast(res.outcome === 'retired' ? 'Review retired after Day 30!' : `Review advanced — next due ${res.nextDueDate} (Day +${res.nextIntervalDays}).`);
-        navigate('progress');
+        await clearReview(b);
       } catch (err) { toast(err.message, 'error'); }
     };
   });
@@ -3477,7 +3402,7 @@ async function renderProgress(root) {
       try {
         const res = await api(`/api/reviews/${b.dataset.revMiss}/complete`, { method: 'POST', body: JSON.stringify({ succeeded: false }) });
         toast(`Review missed — new recovery sequence starting Day 1 (due ${res.nextDueDate}).`, 'warn');
-        navigate('progress');
+        await clearReview(b);
       } catch (err) { toast(err.message, 'error'); }
     };
   });
@@ -3504,217 +3429,6 @@ async function renderProgress(root) {
 }
 
 // ==================== 9. SETTINGS, IMPORTS & RECOVERY (R01-01, R01-05, R01-14) ====================
-async function renderSettings(root) {
-  const p = state.bootstrap.profile;
-  const locked = Boolean(state.bootstrap.contestActive);
-  state.previewedRestorePayload = null;
-  state.previewedLegacyPayload = null;
-
-  root.innerHTML = `
-    <div class="page-header">
-      <div class="eyebrow">DISPLAY, BACKUP &amp; MIGRATION</div>
-      <h1>Settings &amp; Crash-Safe Recovery</h1>
-      <p>Local SQLite database at <code>${esc(state.bootstrap.dataDir)}</code>. Restores validate every table and count before touching live records and save an automatic recovery copy first.</p>
-    </div>
-
-    <div class="grid grid-2">
-      <div class="card">
-        <h2>Display &amp; Accessibility</h2>
-        <div class="stack">
-          <div>
-            <label for="set-scale">Text Scaling (${p.text_scale}%)</label>
-            <input id="set-scale" type="range" min="90" max="140" step="5" value="${p.text_scale}">
-          </div>
-          <label class="row" style="margin:0"><input id="set-motion" type="checkbox" style="width:auto" ${p.reduced_motion ? 'checked' : ''}> Reduced motion</label>
-          <button type="button" class="btn btn-accent" id="btn-save-a11y">Apply Display Settings</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <h2>Export Backup &amp; Markdown Notebook</h2>
-        <p class="small muted">Export a complete versioned JSON backup (<code>summit.backup.2</code>) or human-readable Markdown notes.</p>
-        ${locked ? '<div class="alert alert-warn small">Exports are locked while Fair Mode is active.</div>' : `
-          <div class="row">
-            <button type="button" class="btn btn-accent" id="btn-export-json">Download JSON Backup</button>
-            <a class="btn" href="/api/backup/markdown" download="summit-notebook.md">Download Markdown Notes</a>
-          </div>`}
-      </div>
-    </div>
-
-    <div class="card" id="settings-learn-card">
-      <div class="row-between">
-        <div>
-          <h2>Learn &amp; Local Books</h2>
-          <p class="small muted" style="margin:0" id="settings-learn-meta">Checking Learn database and local Books folder…</p>
-        </div>
-        <button type="button" class="btn btn-sm" id="btn-learn-books-recheck" ${locked ? 'disabled' : ''}>Re-check Books</button>
-      </div>
-      <div id="settings-learn-body" class="small muted" style="margin-top:10px"></div>
-    </div>
-
-    <div class="card">
-      <h2>Safe Restore (Preview Exact Payload First + Auto-Snapshot)</h2>
-      <p class="small muted">Paste a backup JSON and click <strong>Validate &amp; Preview</strong>. Apply Restore unlocks only for the exact validated payload.</p>
-      <textarea id="restore-json" placeholder='{"schema": "summit.backup.2", ...}' ${locked ? 'disabled' : ''}></textarea>
-      <div class="row" style="margin-top:8px">
-        <button type="button" class="btn" id="btn-preview-restore" ${locked ? 'disabled' : ''}>Validate &amp; Preview Restore</button>
-        <button type="button" class="btn btn-danger" id="btn-apply-restore" disabled>Apply Previewed Restore</button>
-      </div>
-      <div id="restore-output"></div>
-    </div>
-
-    <div class="grid grid-2">
-      <div class="card">
-        <h2>Judge Submission Import (Coverage Only)</h2>
-        <p class="small muted">Paste a JSON array of records with <code>problemId</code>, <code>externalSubmissionId</code>, and <code>verdict</code>. Deduplicates automatically and never inflates fresh independent solves.</p>
-        <textarea id="judge-import-json" placeholder='[{"problemId":"CSES:1068","externalSubmissionId":"12345","verdict":"AC"}]'></textarea>
-        <button type="button" class="btn btn-accent btn-sm" id="btn-judge-import" style="margin-top:8px">Import Judge Records</button>
-        <div id="judge-import-out"></div>
-      </div>
-
-      <div class="card">
-        <h2>Migrate Legacy Prototype Export (Preview First)</h2>
-        <p class="small muted">Supports Summit 1 browser-storage exports (<code>version: 1</code> with <code>log</code>) and simple solved lists. Preserves notes and due dates; imported solves count as coverage only.</p>
-        <textarea id="legacy-import-json" placeholder='{"version":1,"log":{"s1068":{"solved":true,"notes":"..."}}}'></textarea>
-        <div class="row" style="margin-top:8px">
-          <button type="button" class="btn btn-sm" id="btn-legacy-preview">Preview Migration</button>
-          <button type="button" class="btn btn-accent btn-sm" id="btn-legacy-import" disabled>Apply Previewed Migration</button>
-        </div>
-        <div id="legacy-import-out"></div>
-      </div>
-    </div>
-  `;
-
-  root.querySelector('#btn-save-a11y').onclick = async () => {
-    await api('/api/profile', {
-      method: 'PATCH',
-      body: JSON.stringify({
-        text_scale: Number(root.querySelector('#set-scale').value),
-        reduced_motion: root.querySelector('#set-motion').checked
-      })
-    });
-    await refreshBootstrap();
-    toast('Display settings saved.');
-  };
-
-  // §15.5: Populate Settings -> Learn card (books folder, n of 25 found, learn.db status)
-  const loadLearnSettingsCard = async () => {
-    const metaEl = root.querySelector('#settings-learn-meta');
-    const bodyEl = root.querySelector('#settings-learn-body');
-    if (!metaEl || !bodyEl) return;
-    if (locked) {
-      metaEl.textContent = 'Learn status is locked while Fair Mode is active.';
-      bodyEl.innerHTML = '';
-      return;
-    }
-    try {
-      const [ov, bks] = await Promise.all([api('/api/learn/overview'), api('/api/learn/books')]);
-      metaEl.innerHTML = ov.available
-        ? `learn.db built ${esc(ov.builtAt || '')} · <strong>${esc(ov.counts?.articles || 0)}</strong> articles, <strong>${esc(ov.counts?.sections || 0)}</strong> sections · <strong>${esc(bks.foundCount)} of ${esc(bks.totalCount)}</strong> books found.`
-        : `Learn content is not built yet (<code>npm run build-learn</code>) · <strong>${esc(bks.foundCount)} of ${esc(bks.totalCount)}</strong> books found.`;
-      bodyEl.innerHTML = `
-        <div>Books folder: <code>${esc(bks.booksDir || 'Not configured')}</code></div>
-        ${bks.totalCount > 0 && bks.foundCount < bks.totalCount
-          ? `<div class="small" style="color:var(--amber-bright);margin-top:4px">Missing: ${bks.books.filter((b) => !b.available).map((b) => esc(b.code)).join(', ')}</div>`
-          : ''}
-      `;
-    } catch (err) {
-      metaEl.textContent = err.message;
-    }
-  };
-  loadLearnSettingsCard();
-  const recheckBtn = root.querySelector('#btn-learn-books-recheck');
-  if (recheckBtn) recheckBtn.onclick = () => { loadLearnSettingsCard(); toast('Books folder re-checked.'); };
-
-  const expBtn = root.querySelector('#btn-export-json');
-  if (expBtn) expBtn.onclick = async () => {
-    try {
-      const backup = await api('/api/backup/export');
-      const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = `summit-backup-${new Date().toISOString().slice(0, 10)}.json`;
-      a.click();
-      toast('Versioned JSON backup downloaded.');
-    } catch (err) { toast(err.message, 'error'); }
-  };
-
-  // R01-01: Invalidate preview lock whenever textarea edits!
-  const restoreBox = root.querySelector('#restore-json');
-  const applyBtn = root.querySelector('#btn-apply-restore');
-  restoreBox.oninput = () => {
-    state.previewedRestorePayload = null;
-    applyBtn.disabled = true;
-  };
-
-  root.querySelector('#btn-preview-restore').onclick = async () => {
-    const raw = restoreBox.value;
-    const out = root.querySelector('#restore-output');
-    try {
-      const res = await api('/api/backup/preview', { method: 'POST', body: JSON.stringify({ payload: raw }) });
-      if (!res.valid) {
-        state.previewedRestorePayload = null;
-        applyBtn.disabled = true;
-        out.innerHTML = `<div class="alert alert-danger small"><strong>Validation Rejected:</strong> ${esc(res.error)} Live profile untouched.</div>`;
-      } else {
-        state.previewedRestorePayload = raw;
-        applyBtn.disabled = false;
-        out.innerHTML = `<div class="alert alert-info small"><strong>Valid Backup Preview:</strong> "${esc(res.incomingProfileName)}" (exported ${esc(res.exportedAt)}). Incoming attempts: ${res.incomingCounts.attempts} (current: ${res.currentCounts.attempts}), reviews: ${res.incomingCounts.reviews}, contests: ${res.incomingCounts.contests}.</div>`;
-      }
-    } catch (err) { out.innerHTML = `<div class="alert alert-danger small">${esc(err.message)}</div>`; }
-  };
-
-  applyBtn.onclick = async () => {
-    if (!state.previewedRestorePayload) return;
-    const out = root.querySelector('#restore-output');
-    try {
-      const res = await api('/api/backup/restore', { method: 'POST', body: JSON.stringify({ payload: state.previewedRestorePayload }) });
-      state.previewedRestorePayload = null;
-      applyBtn.disabled = true;
-      out.innerHTML = `<div class="alert alert-ok small"><strong>Restore complete!</strong> Pre-restore recovery copy saved to <code>${esc(res.recoveryFile)}</code>.</div>`;
-      await refreshBootstrap();
-    } catch (err) { out.innerHTML = `<div class="alert alert-danger small"><strong>Restore Blocked:</strong> ${esc(err.message)}</div>`; }
-  };
-
-  root.querySelector('#btn-judge-import').onclick = async () => {
-    try {
-      const records = JSON.parse(root.querySelector('#judge-import-json').value);
-      const res = await api('/api/imports/judge', { method: 'POST', body: JSON.stringify({ records }) });
-      root.querySelector('#judge-import-out').innerHTML = `<div class="alert alert-ok small">Imported ${res.inserted} record(s), skipped ${res.duplicatesSkipped} duplicate(s), ${res.unknownSkipped} unknown.</div>`;
-    } catch (err) { root.querySelector('#judge-import-out').innerHTML = `<div class="alert alert-danger small">${esc(err.message)}</div>`; }
-  };
-
-  // R01-14: Legacy migration preview & exact-payload apply!
-  const legBox = root.querySelector('#legacy-import-json');
-  const legApplyBtn = root.querySelector('#btn-legacy-import');
-  legBox.oninput = () => { state.previewedLegacyPayload = null; legApplyBtn.disabled = true; };
-
-  root.querySelector('#btn-legacy-preview').onclick = async () => {
-    const out = root.querySelector('#legacy-import-out');
-    const res = await api('/api/imports/legacy/preview', { method: 'POST', body: JSON.stringify({ payload: legBox.value }) });
-    if (!res.valid) {
-      state.previewedLegacyPayload = null;
-      legApplyBtn.disabled = true;
-      out.innerHTML = `<div class="alert alert-danger small"><strong>Unrecognized Format:</strong> ${esc(res.error)}</div>`;
-    } else {
-      state.previewedLegacyPayload = legBox.value;
-      legApplyBtn.disabled = false;
-      out.innerHTML = `<div class="alert alert-info small"><strong>Detected format: ${esc(res.format)}</strong> · Solves (coverage only): ${res.summary.solvesCount} · Notes: ${res.summary.notesCount} · Due reviews: ${res.summary.dueReviewsCount} · Unknown IDs: ${res.summary.unknownCount}${res.unsupportedFields.length ? ` · Unsupported fields preserved in raw archive: ${esc(res.unsupportedFields.join(', '))}` : ''}.</div>`;
-    }
-  };
-
-  legApplyBtn.onclick = async () => {
-    if (!state.previewedLegacyPayload) return;
-    const out = root.querySelector('#legacy-import-out');
-    try {
-      const res = await api('/api/imports/legacy', { method: 'POST', body: JSON.stringify({ payload: state.previewedLegacyPayload }) });
-      state.previewedLegacyPayload = null;
-      legApplyBtn.disabled = true;
-      out.innerHTML = `<div class="alert alert-ok small">Migrated (${esc(res.format)}): ${res.importedSolves} coverage solve(s), ${res.importedNotes} note(s), ${res.importedDueReviews} due review(s). Pre-migration snapshot &amp; original export archived safely.</div>`;
-    } catch (err) { out.innerHTML = `<div class="alert alert-danger small">${esc(err.message)}</div>`; }
-  };
-}
-
 function bindCommonLinks(root) {
   root.querySelectorAll('[data-open-lesson]').forEach((b) => {
     b.onclick = () => navigate('lesson', { lessonId: b.dataset.openLesson });
@@ -3725,17 +3439,56 @@ function bindCommonLinks(root) {
   root.querySelectorAll('[data-go]').forEach((b) => {
     b.onclick = () => navigate(b.dataset.go);
   });
+  root.querySelectorAll('[data-room]').forEach((b) => {
+    b.onclick = () => {
+      const { room, contestPlatform, contestQ } = b.dataset;
+      if (room === 'snippets') state.ladder.tab = 'snippets';
+      state.contestSearch = contestQ ? { platform: contestPlatform, q: contestQ } : null;
+      navigate(room === 'snippets' ? 'ladder' : room);
+    };
+  });
   bindLearnLinks(root, getLearnCtx());
 }
 
 // ==================== GLOBAL INIT ====================
-document.querySelectorAll('.nav-btn').forEach((btn) => {
+document.getElementById('nav-terminal').onclick = async () => {
+  if (state.bootstrap?.contestActive) return toast('The terminal is locked during your timed round.', 'error');
+  if (!window.summitWindow) return toast('The terminal opens from the Summit app, not from a browser.', 'error');
+  try { toast(`Terminal opened in ${await window.summitWindow.openTerminal()}`); } catch (err) { toast(`The terminal could not be opened: ${err.message}`, 'error'); }
+};
+document.querySelectorAll('.nav-btn[data-view]').forEach((btn) => {
   btn.onclick = () => navigate(btn.dataset.view, { fromSidebarNav: true });
 });
-document.querySelectorAll('.quick-link').forEach((btn) => {
-  btn.onclick = () => navigate('lesson', { lessonId: btn.dataset.lesson });
+
+const userMenu = document.getElementById('user-menu');
+const userMenuBtn = document.getElementById('user-menu-btn');
+function toggleUserMenu(open) {
+  userMenu.classList.toggle('hidden', !open);
+  userMenuBtn.setAttribute('aria-expanded', String(open));
+  if (open) userMenu.querySelector('button').focus();
+}
+userMenuBtn.onclick = () => toggleUserMenu(userMenu.classList.contains('hidden'));
+userMenu.querySelectorAll('[data-menu]').forEach((b) => {
+  b.onclick = () => {
+    toggleUserMenu(false);
+    if (b.dataset.menu === 'sign-out') signOut();
+    else navigate('settings', { settingsPage: b.dataset.menu });
+  };
 });
-document.getElementById('sidebar-profile-meta')?.addEventListener('click', () => navigate('account'));
+userMenu.onkeydown = (e) => {
+  const items = [...userMenu.querySelectorAll('button')];
+  const step = { ArrowDown: 1, ArrowUp: -1 }[e.key];
+  if (step) {
+    e.preventDefault();
+    items[(items.indexOf(document.activeElement) + step + items.length) % items.length].focus();
+  } else if (e.key === 'Escape') {
+    toggleUserMenu(false);
+    userMenuBtn.focus();
+  }
+};
+document.addEventListener('pointerdown', (e) => {
+  if (!e.target.closest('.user-area')) toggleUserMenu(false);
+});
 document.getElementById('banner-open-contest').onclick = () => navigate('contests');
 document.getElementById('btn-toggle-nav').onclick = (e) => {
   const sb = document.getElementById('sidebar-panel');
@@ -3769,7 +3522,7 @@ async function checkCalendarDayRollover() {
     if (latestDate && latestDate !== state.lastSeenDate) {
       state.lastSeenDate = latestDate;
       toast(`Welcome to Day ${data.dayTracker.calendarDay}!`);
-      if (state.view === 'today' || state.view === 'ladder' || state.view === 'account') {
+      if (state.view === 'today' || state.view === 'ladder') {
         navigate(state.view);
       } else {
         refreshBootstrap();
@@ -3780,12 +3533,64 @@ async function checkCalendarDayRollover() {
 window.addEventListener('focus', checkCalendarDayRollover);
 state.dayRolloverInterval = setInterval(checkCalendarDayRollover, 60000);
 
+window.addEventListener('popstate', (e) => {
+  lastPopstateAt = Date.now();
+  closeModal();
+  closeBookDrawer();
+  closePracticeStuckDrawer();
+  document.querySelectorAll('dialog.fx-figure-dialog[open]').forEach((d) => d.close());
+  // If a catalog subject dialog was open, its own popstate listener closes it without reloading the catalog.
+  if (document.querySelector('dialog.cat-dialog[open]')) return;
+  if (e.state?.summit && e.state.view) {
+    if (sameHistoryEntry(e.state, historySnapshot(state.view))) return;
+    navigate(e.state.view, { ...(e.state.opts || {}), _fromHistory: true });
+  }
+});
+
+// Mouse back/forward buttons (XBUTTON1 = 3, XBUTTON2 = 4) fallback for environments where the host
+// does not translate them into browser history navigation, or when reloaded directly onto a sub-view.
+window.addEventListener('mouseup', (e) => {
+  if (e.button !== 3 && e.button !== 4) return;
+  const beforePop = lastPopstateAt;
+  const isBack = e.button === 3;
+  setTimeout(() => {
+    if (lastPopstateAt !== beforePop) return;
+    if (!isBack) {
+      history.forward();
+      return;
+    }
+    const openDialog = document.querySelector('dialog[open]');
+    if (openDialog) { openDialog.close(); return; }
+    const modal = document.getElementById('modal-root');
+    if (modal && !modal.classList.contains('hidden')) { closeModal(); return; }
+    const bookDrawer = document.getElementById('learn-book-drawer-root');
+    if (bookDrawer && !bookDrawer.classList.contains('hidden')) { closeBookDrawer(); return; }
+    const stuckDrawer = document.getElementById('learn-stuck-drawer-root');
+    if (stuckDrawer && !stuckDrawer.classList.contains('hidden')) { closePracticeStuckDrawer(); return; }
+    if ((history.state?.summitIdx || 0) > 0) {
+      history.back();
+      return;
+    }
+    const backBtn = document.querySelector('#btn-back-learn, #btn-qt-home, [data-dsa-map], [data-dsa-home], #btn-dsa-back, #btn-idx-back, #btn-shelf-back, #btn-learn-return');
+    if (backBtn) backBtn.click();
+  }, 50);
+});
+
 (async () => {
   try {
+    // A reload of the window goes back to the page that was open. A new start opens Today.
+    let place = JSON.parse(sessionStorage.getItem('summit-place') || 'null');
     await refreshBootstrap();
-    const initialView = state.bootstrap?.setupHidden ? 'ladder' : 'setup';
-    await navigate(initialView);
+    if (!document.documentElement.classList.contains('fx-entered')) {
+      place = null;
+      await chooseAccount({ boot: state.bootstrap, api, esc });
+      await refreshBootstrap();
+    }
+    if (!state.bootstrap?.setupHidden) await navigate('setup', { replaceHistory: true });
+    else if (place?.account === state.accountId && place.view) await navigate(place.view, { ...(place.opts || {}), replaceHistory: true });
+    else await navigate('today', { replaceHistory: true });
   } catch {
-    await navigate('ladder');
+    await navigate('ladder', { replaceHistory: true });
   }
+  leaveOpening();
 })();

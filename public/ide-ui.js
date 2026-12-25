@@ -154,7 +154,7 @@ function updateGutter(gutterEl, code) {
 
 const PAIRS = { '(': ')', '{': '}', '[': ']', '"': '"', "'": "'" };
 
-function bindSmartTextarea(ta, { onChange, onRun, onTest, onSave }) {
+function bindSmartTextarea(ta, { onChange, onRun, onTest, onSave, comment }) {
   ta.addEventListener('keydown', (e) => {
     if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
       e.preventDefault();
@@ -168,7 +168,8 @@ function bindSmartTextarea(ta, { onChange, onRun, onTest, onSave }) {
       if (!e.repeat) onSave?.();
       return;
     }
-    if (e.isComposing || e.ctrlKey || e.metaKey || e.altKey) return;
+    const toggleComment = (e.ctrlKey || e.metaKey) && !e.altKey && e.key === '/';
+    if (e.isComposing || (!toggleComment && (e.ctrlKey || e.metaKey || e.altKey))) return;
     const start = ta.selectionStart, end = ta.selectionEnd, val = ta.value;
     const lineStart = start === 0 ? 0 : val.lastIndexOf('\n', start - 1) + 1;
     const insert = (text, from = start, to = end, left = from + text.length, right = left) => {
@@ -182,18 +183,28 @@ function bindSmartTextarea(ta, { onChange, onRun, onTest, onSave }) {
       ta.setSelectionRange(left, right);
     };
 
-    if (e.key === 'Tab') {
-      if (start === end && !e.shiftKey) return insert('    ');
+    if (e.key === 'Tab' && start === end && !e.shiftKey) return insert('    ');
+    if (e.key === 'Tab' || toggleComment) {
       e.preventDefault();
       // Exclude the following line if the selection stops at its first column.
       const through = end > start && val[end - 1] === '\n' ? end - 1 : end;
       const newline = val.indexOf('\n', through);
       const last = newline < 0 ? val.length : newline;
       const lines = val.slice(lineStart, last).split('\n');
-      const remove = line => line.match(/^(?:\t| {1,4})/)?.[0].length || 0;
-      const text = lines.map(line => e.shiftKey ? line.slice(remove(line)) : '    ' + line).join('\n');
+      const written = lines.filter(line => line.trim());
+      const mark = comment();
+      const commented = written.length > 0 && written.every(line => line.trimStart().startsWith(mark));
+      const column = Math.min(...written.map(line => line.search(/\S/)));
+      const change = line => {
+        if (!toggleComment) return e.shiftKey ? line.replace(/^(?:\t| {1,4})/, '') : '    ' + line;
+        if (!line.trim()) return line;
+        const at = commented ? line.indexOf(mark) : column;
+        return commented ? line.slice(0, at) + line.slice(at + mark.length).replace(/^ /, '') : `${line.slice(0, at)}${mark} ${line.slice(at)}`;
+      };
+      const changed = lines.map(change);
+      const text = changed.join('\n');
       if (text === val.slice(lineStart, last)) return;
-      const left = e.shiftKey ? Math.max(lineStart, start - remove(lines[0])) : start + 4;
+      const left = Math.max(lineStart, start + changed[0].length - lines[0].length);
       const right = end === start ? left : Math.max(left, end + text.length - (last - lineStart));
       return insert(text, lineStart, last, left, right);
     }
@@ -217,6 +228,8 @@ function bindSmartTextarea(ta, { onChange, onRun, onTest, onSave }) {
     if (e.key === 'Backspace' && start && next && PAIRS[val[start - 1]] === next) {
       return insert('', start - 1, start + 1);
     }
+    // A quote after a letter or digit is an apostrophe or closes something: don't, 1'000.
+    if (/["']/.test(e.key) && /\w/.test(val[start - 1] || '')) return;
     if (Object.hasOwn(PAIRS, e.key) && (!next || /[\s)\]},;]/.test(next))) {
       return insert(e.key + PAIRS[e.key], start, end, start + 1);
     }
@@ -308,7 +321,6 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
   let lang = languageIds.includes(meta.lang) ? meta.lang : 'cpp';
   let mode = meta.mode === 'debug' ? 'debug' : 'release';
   let activeTab = 'tests';
-  let wideMode = false;
   let running = false;
   let saveTimer = null;
 
@@ -328,30 +340,30 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
   });
   let customStdin = meta.stdin ?? (sampleData?.samples?.[0]?.input || '');
   const samples = sampleData?.samples || [];
+  const taskNote = sampleData?.note || null;
   const { tests, sampleNames } = initialCases(samples, meta);
   const judge = createJudge({
-    container, samples, tests, meta, esc,
+    taskNote, container, samples, tests, meta, esc,
     save: immediate => immediate ? persistDraft(true) : scheduleSave(),
     source: () => ({ lang, mode, code: buffers[lang], available: toolchains[lang]?.available }),
     isBusy: () => running,
     setBusy: value => { running = value; },
     openPanel: () => {
       container.querySelector('[data-ide-tab="tests"]').click();
-      const panel = container.querySelector('#ide-tests-summary');
-      container.querySelector('#ide-panel-tests').scrollTop = 0;
-      if (panel.getBoundingClientRect().top > window.innerHeight - 130 || panel.getBoundingClientRect().top < 0) {
-        container.querySelector('.ide-tabs').scrollIntoView({ block: 'start' });
-      }
+      const panel = container.querySelector('#ide-panel-tests');
+      panel.scrollTop = 0;
+      panel.scrollIntoView({ block: 'nearest' });
     }
   });
   let stressRounds = Number(meta.stressRounds) || 50;
 
+  const isFull = () => Boolean(container.closest('.full'));
   const render = () => {
     const tc = toolchains[lang] || { available: false, version: '' };
     const code = buffers[lang] || '';
     const sampleCount = tests.length;
     container.innerHTML = `
-      <div class="card ide-card${wideMode ? ' ide-wide' : ''}">
+      <div class="card ide-card">
         <div class="ide-toolbar">
           <div class="row" style="gap:6px;flex-wrap:wrap">
             <select id="ide-lang" class="ide-select" aria-label="Language">
@@ -367,14 +379,18 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
             <span class="small muted" id="ide-save-state">${contestActive ? "Fair Mode · session only" : "Saved locally"}</span>
           </div>
           <div class="row" style="gap:6px;flex-wrap:wrap">
-            <button type="button" class="btn btn-sm" id="ide-btn-template" title="Reset editor to starter template">Template</button>
-            <button type="button" class="btn btn-sm" id="ide-btn-copy" title="Copy code to clipboard">Copy</button>
-            <button type="button" class="btn btn-sm" id="ide-btn-wide">${wideMode ? 'Split View' : 'Wide Editor'}</button>
-            <button type="button" class="btn btn-sm btn-accent" id="ide-btn-run" ${running || !tc.available ? 'disabled' : ''}>${running ? 'Running…' : '▶ Run'}</button>
+            <button type="button" class="btn btn-sm ide-tool" id="ide-btn-template" title="Reset editor to starter template">Template</button>
+            <button type="button" class="btn btn-sm ide-tool" id="ide-btn-copy" title="Copy code to clipboard">Copy</button>
+            <button type="button" class="btn btn-sm ide-tool" data-font="-1" title="Smaller code text" aria-label="Smaller code text">A−</button>
+            <button type="button" class="btn btn-sm ide-tool" data-font="1" title="Larger code text" aria-label="Larger code text">A+</button>
+            <button type="button" class="btn btn-sm" id="ide-btn-tools" aria-expanded="false">Tools ▾</button>
+            <button type="button" class="btn btn-sm" id="ide-btn-full" aria-pressed="${isFull()}">${isFull() ? 'Exit full screen' : 'Full screen'}</button>
+            <button type="button" class="btn btn-sm btn-accent" id="ide-btn-run" title="Run with your own input (Ctrl+Enter)" ${running || !tc.available ? 'disabled' : ''}>${running ? 'Running…' : '▶ Run'}</button>
             <button type="button" class="btn btn-sm" id="ide-btn-test-all" title="Run enabled cases (Ctrl+Alt+B or Ctrl+Shift+Enter)" ${running || !tc.available || sampleCount === 0 ? 'disabled' : ''}>Run Tests (${sampleCount})</button>
           </div>
         </div>
 
+        <div class="ide-work">
         <div class="ide-editor-wrap">
           <div class="ide-gutter" id="ide-gutter" aria-hidden="true"></div>
           <div class="ide-code-stack">
@@ -382,11 +398,9 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
             <textarea class="ide-textarea" id="ide-editor" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" aria-label="Source code editor">${esc(code)}</textarea>
           </div>
         </div>
-        <div class="ide-hint-bar small muted">
-          <span>Offline local execution · 3s manual run · Temp folder auto-cleaned</span>
-          <span><code>Ctrl+Enter</code> Run · <code>Ctrl+Alt+B</code> Judge · <code>Tab</code> Indent</span>
-        </div>
+        <div class="work-divider" data-divider="code" role="separator" tabindex="0" aria-orientation="horizontal" aria-label="Height of the code area" title="Drag to resize. Double-click to reset."></div>
 
+        <div class="ide-lower">
         <div class="ide-tabs" role="tablist">
           <button type="button" class="ide-tab ${activeTab === 'run' ? 'active' : ''}" data-ide-tab="run">Run (I/O)</button>
           <button type="button" class="ide-tab ${activeTab === 'tests' ? 'active' : ''}" data-ide-tab="tests">Tests (${sampleCount})</button>
@@ -449,6 +463,8 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
             <button type="button" class="btn btn-sm" id="ide-stop-stress" hidden>Stop</button>
           </div>
           <div id="ide-stress-result" style="margin-top:10px"></div>
+        </div>
+        </div>
         </div>
       </div>
     `;
@@ -635,6 +651,7 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
     bindSmartTextarea(ta, {
       onChange: () => { syncEditor(); scheduleSave(); },
       onRun: doRun,
+      comment: () => (lang === 'python' ? '#' : '//'),
       onTest: () => judge.run(),
       onSave: () => {
         if (judge.preferences().judgeOnSave && !running && tests.some(t => t.enabled !== false) && toolchains[lang]?.available) judge.run();
@@ -655,6 +672,10 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
       mode = e.target.value;
       scheduleSave();
     };
+    container.querySelector('#ide-btn-tools').onclick = (e) => {
+      const open = container.querySelector('.ide-toolbar').classList.toggle('tools-open');
+      e.currentTarget.setAttribute('aria-expanded', String(open));
+    };
     container.querySelector('#ide-btn-template').onclick = () => {
       if (ta.value.trim() && ta.value !== templates[lang] && !window.confirm('Replace editor contents with the starter template?')) return;
       judge.invalidate();
@@ -671,13 +692,6 @@ export async function mountOfflineIde(container, { problemId, api, toast, contes
         document.execCommand('copy');
         toast?.('Code copied.', 'info');
       }
-    };
-    container.querySelector('#ide-btn-wide').onclick = () => {
-      wideMode = !wideMode;
-      const ws = container.closest('.practice-workspace');
-      if (ws) ws.classList.toggle('ide-expanded', wideMode);
-      render();
-      container.querySelector('.ide-toolbar').scrollIntoView({ block: 'start' });
     };
     container.querySelector('#ide-btn-run').onclick = doRun;
     const stdinEl = container.querySelector('#ide-stdin');

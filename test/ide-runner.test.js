@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -166,5 +166,25 @@ test('IDE HTTP routes work end-to-end on localhost', async () => {
     storage?.close?.();
     catalog?.close?.();
     try { rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 50 }); } catch {}
+  }
+});
+
+test('practice pack list is remembered, and follows a changed or removed tests.json', () => {
+  const root = mkdtempSync(path.join(os.tmpdir(), 'summit-packs-'));
+  const dir = path.join(root, 'learn', 'work', 'ABC-01', 'Practice');
+  const file = path.join(dir, 'tests.json');
+  try {
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(file, '[{"id":"01","tests":[{}]}]');
+    assert.equal(listLearnPracticePacks(root)[0].tasks[0].testCount, 1);
+    assert.equal(listLearnPracticePacks(root)[0].tasks[0].testCount, 1);
+    writeFileSync(file, '[{"id":"01","tests":[{},{}]}]');
+    assert.equal(listLearnPracticePacks(root)[0].tasks[0].testCount, 2);
+    writeFileSync(file, '[{"id":"0'); // half written
+    assert.deepEqual(listLearnPracticePacks(root), []);
+    rmSync(file);
+    assert.deepEqual(listLearnPracticePacks(root), []);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
   }
 });

@@ -26,6 +26,7 @@ const GREEK_UPPER = {
 };
 
 const SYMBOLS_MO = {
+  boxtimes: '⊠', bigstar: '★',
   le: '≤', leq: '≤', ge: '≥', geq: '≥', ne: '≠', neq: '≠',
   approx: '≈', equiv: '≡', sim: '∼', simeq: '≃', cong: '≅', propto: '∝',
   mid: '∣', nmid: '∤', cdot: '⋅', times: '×', div: '÷', pm: '±', mp: '∓',
@@ -39,7 +40,11 @@ const SYMBOLS_MO = {
   ldots: '…', dots: '…', cdots: '⋯', vdots: '⋮', ddots: '⋱',
   bmod: 'mod', coloneqq: '≔', colon: ':', lvert: '|', rvert: '|', lVert: '‖', rVert: '‖',
   '{': '{', '}': '}', '|': '‖', '%': '%', '&': '&', '_': '_', '$': '$', '#': '#',
-  partial: '∂', nabla: '∇', prime: '′', top: '⊤', bot: '⊥', vdash: '⊢', models: '⊨'
+  partial: '∂', nabla: '∇', prime: '′', top: '⊤', bot: '⊥', vdash: '⊢', models: '⊨',
+  lt: '<', gt: '>', lbrace: '{', rbrace: '}', lbrack: '[', rbrack: ']', vert: '|', And: '&', and: '∧', or: '∨', backslash: '\\',
+  leqslant: '⩽', geqslant: '⩾', leqq: '≦', geqq: '≧', nleq: '≰', ngeq: '≱', ll: '≪', gg: '≫', doteq: '≐', prec: '≺', succ: '≻', preceq: '⪯', succeq: '⪰',
+  dagger: '†', ddagger: '‡', odot: '⊙', boxplus: '⊞', barwedge: '⊼', sharp: '♯', flat: '♭', leadsto: '⇝', diamond: '⋄', spadesuit: '♠', heartsuit: '♥', diamondsuit: '♦', clubsuit: '♣', S: '§', angle: '∠', bullet: '•', bigcirc: '◯', triangle: '△', square: '□', parallel: '∥', perp: '⊥',
+  dotsc: '…', dotsb: '⋯', dotsm: '⋯', uparrow: '↑', downarrow: '↓', longrightarrow: '⟶', longleftarrow: '⟵', longleftrightarrow: '⟷', Longrightarrow: '⟹', subsetneq: '⊊', therefore: '∴', because: '∵'
 };
 
 const SYMBOLS_MI = {
@@ -60,7 +65,7 @@ const NAMED_FUNCS = new Set([
 
 const SPACES = {
   ',': '0.167em', ':': '0.222em', ';': '0.278em', '!': '-0.167em',
-  ' ': '0.25em', quad: '1em', qquad: '2em'
+  ' ': '0.25em', '>': '0.222em', thinspace: '0.167em', space: '0.25em', enspace: '0.5em', quad: '1em', qquad: '2em'
 };
 
 const ACCENTS = {
@@ -71,6 +76,7 @@ const ACCENTS = {
   widehat: ['mover', '<mo stretchy="true">^</mo>'],
   tilde: ['mover', '<mo>~</mo>'],
   widetilde: ['mover', '<mo stretchy="true">~</mo>'],
+  overrightarrow: ['mover', '<mo stretchy="true">→</mo>'],
   vec: ['mover', '<mo>→</mo>'],
   dot: ['mover', '<mo>˙</mo>'],
   ddot: ['mover', '<mo>¨</mo>']
@@ -98,8 +104,17 @@ const ENV_DELIMS = {
   aligned: ['', ''],
   align: ['', ''],
   'align*': ['', ''],
+  alignat: ['', ''],
+  gather: ['', ''],
+  split: ['', ''],
   array: ['', '']
 };
+
+const TEXT_GROUPS = {
+  text: '', pu: '', textrm: '', textnormal: '', mbox: '', texttt: 'monospace', textbf: 'bold', textit: 'italic', textsf: 'sans-serif'
+};
+// Old switches: they style everything up to the end of the group.
+const STYLE_SWITCHES = { tt: 'monospace', bf: 'bold', it: 'italic', sf: 'sans-serif', cal: 'script', rm: 'normal' };
 
 function tokenizeTex(input) {
   const tokens = [];
@@ -127,10 +142,22 @@ function tokenizeTex(input) {
         let j = i + 1;
         while (j < n && ((s[j] >= 'a' && s[j] <= 'z') || (s[j] >= 'A' && s[j] <= 'Z'))) j++;
         const cmd = s.slice(i + 1, j);
+        if (cmd === 'verb' && j < n) {
+          const end = s.indexOf(s[j], j + 1);
+          if (end < 0) throw new Error('Unclosed \\verb in TeX expression.');
+          tokens.push({ type: 'verb', value: s.slice(j + 1, end) });
+          i = end + 1;
+          continue;
+        }
+        if (cmd === 'cr') {
+          tokens.push({ type: 'cr', value: '\\\\' });
+          i = j;
+          continue;
+        }
         tokens.push({ type: 'cmd', value: cmd });
         i = j;
         // Spaces inside \text{...} are part of the text; everywhere else TeX ignores them.
-        if ((cmd === 'text' || cmd === 'textrm' || cmd === 'mbox') && s[i] === '{') {
+        if (TEXT_GROUPS[cmd] !== undefined && s[i] === '{') {
           textDepth = 1;
           tokens.push({ type: '{', value: '{' });
           i++;
@@ -184,6 +211,15 @@ class TexParser {
   parseSequence(stopCheck = () => false) {
     const items = [];
     while (this.pos < this.tokens.length && !stopCheck(this.peek())) {
+      const infix = this.peek();
+      if (infix.type === 'cmd' && (infix.value === 'over' || infix.value === 'choose')) {
+        this.next();
+        const top = `<mrow>${items.join('')}</mrow>`;
+        const bottom = this.parseSequence(stopCheck);
+        return infix.value === 'over'
+          ? `<mfrac>${top}${bottom}</mfrac>`
+          : `<mrow><mo stretchy="true">(</mo><mfrac linethickness="0">${top}${bottom}</mfrac><mo stretchy="true">)</mo></mrow>`;
+      }
       const atom = this.parseScriptedAtom();
       items.push(atom.xml);
       if (atom.isNamedFunc && this.pos < this.tokens.length && !stopCheck(this.peek())) {
@@ -199,10 +235,12 @@ class TexParser {
   }
 
   parseScriptedAtom() {
-    const baseInfo = this.parseAtom();
+    // "^{th}" or "_i" at the start hangs on the text before the formula.
+    const first = this.peek()?.type;
+    const baseInfo = first === '^' || first === '_' ? { xml: '<mrow></mrow>' } : this.parseAtom();
     let sub = null;
     let sup = null;
-    let forceLimits = baseInfo.isBigOp && this.displayMode;
+    let forceLimits = baseInfo.isBrace || (baseInfo.isBigOp && this.displayMode);
 
     while (this.pos < this.tokens.length) {
       const t = this.peek();
@@ -261,6 +299,7 @@ class TexParser {
 
   parseRawGroupText() {
     const t = this.next();
+    if (t && ['ident', 'num'].includes(t.type)) return t.value;
     if (!t || t.type !== '{') throw new Error('Expected "{" group in TeX command.');
     let depth = 1;
     const parts = [];
@@ -312,11 +351,14 @@ class TexParser {
       if (!close || close.type !== '}') throw new Error('Unclosed "{" in TeX expression.');
       return { xml: inner, isBigOp: false };
     }
+    if (t.type === 'verb') return { xml: `<mtext mathvariant="monospace">${esc(t.value)}</mtext>`, isBigOp: false };
+    if (t.value === '~') return { xml: '<mspace width="0.25em"/>', isBigOp: false };
     if (t.type === 'num') return { xml: `<mn>${esc(t.value)}</mn>`, isBigOp: false };
     if (t.type === 'ident') return { xml: `<mi>${esc(t.value)}</mi>`, isBigOp: false };
     if (t.type === 'op' || t.type === '[' || t.type === ']') {
       const mapped = t.value === '-' ? '−' : t.value;
-      return { xml: `<mo>${esc(mapped)}</mo>`, isBigOp: false };
+      // Only \left and \right make brackets grow, as in TeX.
+      return { xml: `<mo${'()[]|'.includes(mapped) ? ' stretchy="false"' : ''}>${esc(mapped)}</mo>`, isBigOp: false };
     }
     if (t.type === 'cmd') return this.parseCommand(t.value);
     throw new Error(`Unexpected token "${t.value}" in TeX expression.`);
@@ -327,8 +369,8 @@ class TexParser {
     if (GREEK_UPPER[cmd]) return { xml: `<mi mathvariant="normal">${GREEK_UPPER[cmd]}</mi>`, isBigOp: false };
     if (SYMBOLS_MI[cmd]) return { xml: `<mi>${SYMBOLS_MI[cmd]}</mi>`, isBigOp: false };
     if (SYMBOLS_MO[cmd]) {
-      const isFence = ['lfloor', 'rfloor', 'lceil', 'rceil', 'langle', 'rangle', '{', '}', '|', 'lvert', 'rvert', 'lVert', 'rVert'].includes(cmd);
-      return { xml: isFence ? `<mo fence="true" stretchy="true">${esc(SYMBOLS_MO[cmd])}</mo>` : `<mo>${esc(SYMBOLS_MO[cmd])}</mo>`, isBigOp: false };
+      const isFence = ['lfloor', 'rfloor', 'lceil', 'rceil', 'langle', 'rangle', '{', '}', '|', 'lvert', 'rvert', 'lVert', 'rVert', 'lbrace', 'rbrace', 'lbrack', 'rbrack', 'vert'].includes(cmd);
+      return { xml: isFence ? `<mo fence="true" stretchy="false">${esc(SYMBOLS_MO[cmd])}</mo>` : `<mo>${esc(SYMBOLS_MO[cmd])}</mo>`, isBigOp: false };
     }
     if (BIG_OPS[cmd]) return { xml: `<mo largeop="true" movablelimits="true">${BIG_OPS[cmd]}</mo>`, isBigOp: true };
     if (SPACES[cmd]) return { xml: `<mspace width="${SPACES[cmd]}"/>`, isBigOp: false };
@@ -338,7 +380,12 @@ class TexParser {
       return { xml: `<mi mathvariant="normal">${esc(cmd)}</mi>`, isBigOp: isLimitOp, isNamedFunc: true };
     }
 
-    if (cmd === 'frac' || cmd === 'dfrac' || cmd === 'tfrac') {
+    if (cmd === 'frac' || cmd === 'cfrac' || cmd === 'dfrac' || cmd === 'tfrac') {
+      const digits = this.peek();
+      // "\frac12" means one half
+      if (digits?.type === 'num' && /^\d{2,}$/.test(digits.value)) {
+        this.tokens.splice(this.pos, 1, { type: 'num', value: digits.value[0] }, { type: 'num', value: digits.value.slice(1) });
+      }
       const num = this.parseArg();
       const den = this.parseArg();
       const wrap = cmd === 'dfrac' ? `<mstyle displaystyle="true"><mfrac>${num}${den}</mfrac></mstyle>` : `<mfrac>${num}${den}</mfrac>`;
@@ -362,9 +409,68 @@ class TexParser {
       return { xml: `<mrow><mspace width="0.4em"/><mo>(</mo><mi mathvariant="normal">mod</mi><mspace width="0.25em"/>${arg}<mo>)</mo></mrow>`, isBigOp: false };
     }
 
-    if (cmd === 'text' || cmd === 'textrm' || cmd === 'mbox') {
+    if (TEXT_GROUPS[cmd] !== undefined) {
       const txt = this.parseRawGroupText();
-      return { xml: `<mtext>${esc(txt)}</mtext>`, isBigOp: false };
+      const variant = TEXT_GROUPS[cmd] ? ` mathvariant="${TEXT_GROUPS[cmd]}"` : '';
+      return { xml: `<mtext${variant}>${esc(txt)}</mtext>`, isBigOp: false };
+    }
+
+    if (STYLE_SWITCHES[cmd] && this.peek()?.type !== '{') {
+      const inner = this.parseSequence((tk) => tk.type === '}' || tk.type === '&' || tk.type === 'cr' || (tk.type === 'cmd' && tk.value === 'end'));
+      return { xml: `<mstyle mathvariant="${STYLE_SWITCHES[cmd]}">${inner}</mstyle>`, isBigOp: false };
+    }
+    if (cmd === 'tt' || cmd === 'bf' || cmd === 'it' || cmd === 'sf' || cmd === 'cal') {
+      return { xml: `<mstyle mathvariant="${STYLE_SWITCHES[cmd]}">${this.parseArg()}</mstyle>`, isBigOp: false };
+    }
+
+    // Colours carry no meaning here. Layout commands have nothing to show.
+    if (cmd === 'color' || cmd === 'hspace' || cmd === 'vspace' || cmd === 'require') {
+      this.parseRawGroupText();
+      return { xml: '', isBigOp: false };
+    }
+    if (cmd === 'textcolor') {
+      this.parseRawGroupText();
+      return { xml: this.parseArg(), isBigOp: false };
+    }
+    if (cmd === 'hline') return { xml: '', isBigOp: false };
+    if (cmd === 'phantom') return { xml: `<mphantom>${this.parseArg()}</mphantom>`, isBigOp: false };
+    if (cmd === 'unicode') {
+      const code = Number(`0${this.parseRawGroupText()}`);
+      return { xml: `<mtext>${esc(String.fromCodePoint(code))}</mtext>`, isBigOp: false };
+    }
+    if (cmd === 'enclose') {
+      if (this.parseRawGroupText() !== 'circle') throw new Error('Unsupported \\enclose notation.');
+      return { xml: `<menclose notation="circle" class="math-circle">${this.parseArg()}</menclose>`, isBigOp: false };
+    }
+    if (cmd === 'substack' || cmd === 'displaylines') {
+      if (this.next()?.type !== '{') throw new Error(`Expected "{" after "\\${cmd}".`);
+      const rows = [];
+      let end;
+      do {
+        rows.push(`<mtr><mtd>${this.parseSequence((tk) => tk.type === 'cr' || tk.type === '}')}</mtd></mtr>`);
+        end = this.next();
+      } while (end?.type === 'cr');
+      if (!end) throw new Error('Unclosed "{" in TeX expression.');
+      return { xml: `<mtable>${rows.join('')}</mtable>`, isBigOp: false };
+    }
+    if (cmd === 'mathbin' || cmd === 'mathrel' || cmd === 'mathop' || cmd === 'mathord' || cmd === 'mathopen' || cmd === 'mathclose') return { xml: this.parseArg(), isBigOp: cmd === 'mathop' };
+
+    if (cmd === 'underbrace' || cmd === 'overbrace') {
+      const inner = this.parseArg();
+      const [tag, mark] = cmd === 'underbrace' ? ['munder', '⏟'] : ['mover', '⏞'];
+      return { xml: `<${tag}>${inner}<mo stretchy="true">${mark}</mo></${tag}>`, isBigOp: false, isBrace: true };
+    }
+    if (cmd === 'overset' || cmd === 'stackrel' || cmd === 'underset') {
+      const mark = this.parseArg();
+      const base = this.parseArg();
+      const tag = cmd === 'underset' ? 'munder' : 'mover';
+      return { xml: `<${tag}>${base}${mark}</${tag}>`, isBigOp: false };
+    }
+    if (cmd === 'xrightarrow' || cmd === 'xleftarrow') {
+      const below = this.parseOptionalBracketArg();
+      const above = this.parseArg();
+      const arrow = `<mo stretchy="true">${cmd === 'xrightarrow' ? '→' : '←'}</mo>`;
+      return { xml: below ? `<munderover>${arrow}${below}${above}</munderover>` : `<mover>${arrow}${above}</mover>`, isBigOp: false };
     }
 
     if (cmd === 'operatorname') {
@@ -372,7 +478,7 @@ class TexParser {
       return { xml: `<mi mathvariant="normal">${esc(txt)}</mi>`, isBigOp: false, isNamedFunc: true };
     }
 
-    if (cmd === 'mathbb') {
+    if (cmd === 'mathbb' || cmd === 'Bbb') {
       const txt = this.parseRawGroupText();
       const mapped = Array.from(txt).map((c) => BLACKBOARD[c] || c).join('');
       return { xml: `<mi mathvariant="double-struck">${esc(mapped)}</mi>`, isBigOp: false };
@@ -427,12 +533,12 @@ class TexParser {
       return { xml: `<mrow>${openXml}${inner}${closeXml}</mrow>`, isBigOp: false };
     }
 
-    if (cmd === 'big' || cmd === 'Big' || cmd === 'bigg' || cmd === 'Bigg' || cmd === 'bigl' || cmd === 'bigr' || cmd === 'Bigl' || cmd === 'Bigr') {
+    if (/^[bB]igg?[lr]?$/.test(cmd)) {
       const d = this.parseDelimiter();
       return { xml: d ? `<mo stretchy="true">${esc(d)}</mo>` : '', isBigOp: false };
     }
 
-    if (cmd === 'displaystyle' || cmd === 'textstyle') {
+    if (['displaystyle', 'textstyle', 'small', 'large', 'scriptsize'].includes(cmd)) {
       return { xml: '', isBigOp: false };
     }
 
@@ -442,7 +548,7 @@ class TexParser {
         throw new Error(`Unsupported TeX environment "\\begin{${envName}}".`);
       }
       // Consume optional column spec for \begin{array}{ccc}
-      if (envName === 'array' && this.peek()?.type === '{') {
+      if ((envName === 'array' || envName === 'alignat') && this.peek()?.type === '{') {
         this.parseRawGroupText();
       }
       const rows = [];
@@ -548,4 +654,9 @@ export function texToUnicodePlain(tex) {
   s = s.replace(/[{}]/g, '').replace(/\s+/g, ' ').trim();
   s = s.replace(/\s+([,.)\]⌉⌋⟩])/g, '$1').replace(/([(\[⌈⌊⟨])\s+/g, '$1');
   return s;
+}
+
+/** The character for a plain symbol command such as "leq", or null. */
+export function texSymbol(name) {
+  return SYMBOLS_MO[name] || SYMBOLS_MI[name] || GREEK_LOWER[name] || GREEK_UPPER[name] || BIG_OPS[name] || (NAMED_FUNCS.has(name) ? name : null);
 }

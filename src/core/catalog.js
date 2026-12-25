@@ -2,6 +2,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { correctSpelling, makeRanker, plainWords } from './search-rank.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const DEFAULT_CATALOG_PATH = path.resolve(__dirname, '../../data/Summit-Data.json');
@@ -414,25 +415,37 @@ function attachCatalogMethods(catalog) {
    * Fast indexed + FTS5 search across all 64,317 problems (or baseline 604).
    * Spoiler-free mode NEVER searches against tags or objective!
    */
-  catalog.queryProblems = ({
-    scope = 'all',
-    platform = '',
-    stage = '',
-    moduleId = '',
-    series = '',
-    minRating = null,
-    maxRating = null,
-    ratingLabel = '',
-    difficulty = '',
-    blindOnly = false,
-    hasOffline = false,
-    access = '',
-    q = '',
-    spoilerFree = true,
-    contestActive = false,
-    page = 1,
-    pageSize = 50
-  } = {}) => {
+  let wordCounts = null;
+  const titleWords = () => {
+    if (!wordCounts) {
+      wordCounts = new Map();
+      for (const { title } of catalog.catalogDb.prepare('SELECT title FROM problems').iterate()) {
+        for (const w of new Set(plainWords(title).split(' '))) if (w.length > 2) wordCounts.set(w, (wordCounts.get(w) || 0) + 1);
+      }
+    }
+    return wordCounts;
+  };
+
+  catalog.queryProblems = (filters = {}) => {
+    const {
+      scope = 'all',
+      platform = '',
+      stage = '',
+      moduleId = '',
+      series = '',
+      minRating = null,
+      maxRating = null,
+      ratingLabel = '',
+      difficulty = '',
+      blindOnly = false,
+      hasOffline = false,
+      access = '',
+      q = '',
+      spoilerFree = true,
+      contestActive = false,
+      page = 1,
+      pageSize = 50
+    } = filters;
     const cleanQ = String(q || '').trim();
     const limit = Math.max(1, Math.min(200, Number(pageSize || 50)));
     const offset = Math.max(0, (Math.max(1, Number(page || 1)) - 1) * limit);
@@ -459,7 +472,7 @@ function attachCatalogMethods(catalog) {
 
     const where = [];
     const params = [];
-    let fromSql = 'FROM problems p';
+    const fromSql = 'FROM problems p';
 
     if (scope === 'baseline') where.push('p.is_baseline_604 = 1');
     else if (scope === 'offline') where.push('p.has_offline = 1');
@@ -482,17 +495,18 @@ function attachCatalogMethods(catalog) {
 
     if (cleanQ) {
       // Exact canonical ID / code prefix or FTS5 spoiler-free search (NEVER touches tags/objective in spoilerFree/contestActive!)
-      const ftsTokens = cleanQ.replace(/[^a-zA-Z0-9_/:\-\s]/g, ' ').trim().split(/\s+/).filter(Boolean);
+      const ftsTokens = cleanQ.replace(/[^a-zA-Z0-9_/:\-\s]/g, ' ').trim().split(/\s+/).filter((t) => /[a-zA-Z0-9]/.test(t));
+      const ftsExpr = ftsTokens.map((t) => `"${t}"*`).join(' AND ');
+      // "1788B" is how people write Codeforces 1788/B.
+      const cfId = `Codeforces:${cleanQ.toUpperCase().replace(/^(\d+)\s*([A-Z]\d?)$/, '$1/$2')}`;
       if (!spoilerFree && !contestActive && cleanQ.length >= 2) {
         // In spoilers-visible mode, allow matching tags/objective/module too
         const like = `%${cleanQ}%`;
-        where.push('(p.id LIKE ? OR p.title LIKE ? OR p.series LIKE ? OR p.tags LIKE ? OR p.home_module LIKE ? OR p.objective LIKE ?)');
-        params.push(like, like, like, like, like, like);
-      } else if (ftsTokens.length > 0 && !cleanQ.includes(':') && !cleanQ.includes('/')) {
-        const ftsExpr = ftsTokens.map((t) => `"${t.replace(/"/g, '')}"*`).join(' AND ');
-        fromSql = 'FROM problems_fts f JOIN problems p ON p.rowid = f.rowid';
-        where.push('problems_fts MATCH ?');
-        params.push(ftsExpr);
+        where.push(`(p.id LIKE ? OR p.title LIKE ? OR p.series LIKE ? OR p.tags LIKE ? OR p.home_module LIKE ? OR p.objective LIKE ? OR p.id = ?${ftsExpr ? ' OR p.rowid IN (SELECT rowid FROM problems_fts WHERE problems_fts MATCH ?)' : ''})`);
+        params.push(like, like, like, like, like, like, cfId, ...(ftsExpr ? [ftsExpr] : []));
+      } else if (ftsExpr && !cleanQ.includes(':') && !cleanQ.includes('/')) {
+        where.push('(p.id = ? OR p.rowid IN (SELECT rowid FROM problems_fts WHERE problems_fts MATCH ?))');
+        params.push(cfId, ftsExpr);
       } else {
         const like = `%${cleanQ}%`;
         where.push('(p.id LIKE ? OR p.code LIKE ? OR p.title LIKE ?)');
@@ -502,9 +516,18 @@ function attachCatalogMethods(catalog) {
 
     const whereSql = where.length > 0 ? `WHERE ${where.join(' AND ')}` : '';
     const total = catalog.catalogDb.prepare(`SELECT COUNT(*) AS c ${fromSql} ${whereSql}`).get(...params).c;
+    if (!total && cleanQ && !filters.corrected) {
+      const corrected = correctSpelling(cleanQ, titleWords());
+      if (corrected) {
+        const found = catalog.queryProblems({ ...filters, q: corrected, corrected });
+        if (found.total) return { ...found, corrected };
+      }
+    }
+    // With a search the best fit comes first, otherwise the curriculum and then the easier problems.
+    const byFit = cleanQ ? 'search_rank(?, p.id, p.code, p.title, p.platform), ' : '';
     const rows = catalog.catalogDb.prepare(
-      `SELECT p.* ${fromSql} ${whereSql} ORDER BY p.is_baseline_604 DESC, p.rating_num IS NULL, p.rating_num ASC, p.id ASC LIMIT ? OFFSET ?`
-    ).all(...params, limit, offset);
+      `SELECT p.* ${fromSql} ${whereSql} ORDER BY ${byFit}p.is_baseline_604 DESC, ${cleanQ ? 'p.solves DESC, ' : ''}p.rating_num IS NULL, p.rating_num ASC, p.id ASC LIMIT ? OFFSET ?`
+    ).all(...params, ...(cleanQ ? [cleanQ] : []), limit, offset);
 
     return { total, items: rows.map(normalizeDbProblemRow) };
   };
@@ -576,7 +599,7 @@ function attachCatalogMethods(catalog) {
     const total = catalog.catalogDb.prepare(`SELECT COUNT(*) AS c FROM archived_contests ${whereSql}`).get(...params).c;
     const rows = catalog.catalogDb.prepare(
       `SELECT * FROM archived_contests ${whereSql} ORDER BY start_date DESC, key DESC LIMIT ? OFFSET ?`
-    ).all(...params, Math.min(100, Number(limit || 40)), Math.max(0, Number(offset || 0)));
+    ).all(...params, Math.min(20000, Number(limit || 40)), Math.max(0, Number(offset || 0)));
 
     return {
       total,
@@ -646,6 +669,12 @@ export function loadCatalog(catalogPath = DEFAULT_CATALOG_PATH, catalogDbPath = 
   if (catalogDbPath && existsSync(catalogDbPath)) {
     const db = new DatabaseSync(catalogDbPath, { readOnly: true });
     catalog.catalogDb = db;
+    let rank = null;
+    let ranked = null;
+    db.function('search_rank', { deterministic: true }, (query, id, code, title, platform) => {
+      if (query !== ranked) { rank = makeRanker(query); ranked = query; }
+      return rank(id, code, title, platform);
+    });
     catalog.hasFullLibrary = true;
 
     const metaRows = Object.fromEntries(db.prepare('SELECT key, value FROM meta').all().map((r) => [r.key, r.value]));

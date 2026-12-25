@@ -1,5 +1,5 @@
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
@@ -121,6 +121,11 @@ function capText(str, limit = MAX_OUTPUT_BYTES) {
   return { text: prefix + '\n... [output truncated]', truncated: true };
 }
 
+// Messages name the file, not the temporary folder it was compiled in.
+function hideDir(text, dir) {
+  return text.replaceAll(dir + path.sep, '').replaceAll(`${dir.replaceAll('\\', '/')}/`, '');
+}
+
 function makeTempDir() {
   return mkdtempSync(path.join(os.tmpdir(), 'summit-ide-'));
 }
@@ -149,7 +154,7 @@ function compileSource({ dir, lang, code, mode, stem = 'solution' }) {
     srcPath = path.join(classes, `${className}.java`);
     buildArgs = ['-encoding', 'UTF-8', '-proc:none', '-d', classes, srcPath];
     cmd = tc.runtime;
-    args = ['-Dfile.encoding=UTF-8', '-cp', classes, className];
+    args = ['-Xss64m', '-Dfile.encoding=UTF-8', '-cp', classes, className];
   } else if (lang === 'python' || lang === 'javascript') {
     srcPath = path.join(dir, `${stem}.${lang === 'python' ? 'py' : 'cjs'}`);
     buildArgs = lang === 'python' ? ['-m', 'py_compile', srcPath] : ['--check', srcPath];
@@ -160,6 +165,12 @@ function compileSource({ dir, lang, code, mode, stem = 'solution' }) {
     const flags = mode === 'debug' ? ['-O1', '-g', '-Wshadow'] : ['-O2'];
     buildArgs = [lang === 'c' ? '-std=c17' : '-std=c++20', ...flags, '-Wall', '-Wextra', srcPath, '-o', cmd];
     if (lang === 'c') buildArgs.push('-lm');
+    if (process.platform === 'win32') {
+      // Judges give recursion the whole memory limit. The Windows default is only 2 MiB.
+      buildArgs.push('-Wl,--stack,268435456');
+      // Otherwise another program's libstdc++ on PATH (Git ships one) can be loaded and break input.
+      buildArgs.push('-static');
+    }
     args = [];
   }
 
@@ -169,7 +180,7 @@ function compileSource({ dir, lang, code, mode, stem = 'solution' }) {
     timeout: ['python', 'javascript'].includes(lang) ? 8000 : DEFAULT_COMPILE_TIMEOUT_MS,
     maxBuffer: 2 * 1024 * 1024
   });
-  const compilerOutput = capText(build.stderr || build.stdout || '').text;
+  const compilerOutput = capText(hideDir(build.stderr || build.stdout || '', dir)).text;
   if (build.error || build.status !== 0) {
     const timedOut = build.error?.code === 'ETIMEDOUT';
     return {
@@ -179,6 +190,15 @@ function compileSource({ dir, lang, code, mode, stem = 'solution' }) {
   }
   return { ok: true, cmd, args, compilerOutput };
 }
+
+// Windows reports a crash as a bare number. Say what it means.
+const CRASHES = {
+  0xC0000005: 'Segmentation fault: the program used memory outside an array or through a bad pointer.',
+  0xC00000FD: 'Stack overflow: recursion is too deep or a local array is too large.',
+  0xC0000094: 'Integer division by zero.',
+  0xC0000374: 'Heap corruption: the program wrote outside an allocated block.',
+  0xC0000409: 'The program aborted.'
+};
 
 function runExecutable({ dir, cmd, args = [], extraArgs = [], stdin = '', outputLimit = MAX_OUTPUT_BYTES, timeLimitMs = DEFAULT_RUN_TIMEOUT_MS }) {
   const limit = Math.round(Math.max(250, Math.min(MAX_RUN_TIMEOUT_MS, Number(timeLimitMs) || DEFAULT_RUN_TIMEOUT_MS)));
@@ -193,7 +213,7 @@ function runExecutable({ dir, cmd, args = [], extraArgs = [], stdin = '', output
   });
   const timeMs = Math.round(performance.now() - t0);
   const outCap = capText(r.stdout || '', outputLimit);
-  const errCap = capText(r.stderr || '');
+  const errCap = capText(hideDir(r.stderr || '', dir));
 
   if (r.error?.code === 'ENOBUFS') {
     return { status: 'OLE', stdout: outCap.text, stderr: errCap.text, exitCode: null, timeMs, truncated: true };
@@ -201,11 +221,14 @@ function runExecutable({ dir, cmd, args = [], extraArgs = [], stdin = '', output
   if (r.error && r.error.code === 'ETIMEDOUT') {
     return { status: 'TLE', stdout: outCap.text, stderr: errCap.text, exitCode: null, timeMs: limit, truncated: outCap.truncated || errCap.truncated };
   }
-  if (r.error) {
+  // A program may answer without reading all of its input. The closed pipe is not a crash.
+  const closedPipe = ['EOF', 'EPIPE', 'ECONNRESET'].includes(r.error?.code) && r.status !== null;
+  if (r.error && !closedPipe) {
     return { status: 'RE', stdout: outCap.text, stderr: errCap.text || String(r.error.message || r.error), exitCode: null, timeMs, truncated: outCap.truncated || errCap.truncated };
   }
   if (r.status !== 0) {
-    return { status: 'RE', stdout: outCap.text, stderr: errCap.text, exitCode: r.status, timeMs, truncated: outCap.truncated || errCap.truncated };
+    const stderr = [errCap.text.trimEnd(), CRASHES[r.status]].filter(Boolean).join('\n');
+    return { status: 'RE', stdout: outCap.text, stderr, exitCode: r.status, timeMs, truncated: outCap.truncated || errCap.truncated };
   }
   // Never compare a partial answer, even if two programs share the same prefix.
   const truncated = outCap.truncated || errCap.truncated;
@@ -305,7 +328,7 @@ export function compileAndRun({ lang = 'cpp', code = '', stdin = '', mode = 'rel
 }
 
 export function runBatchTests({ lang = 'cpp', code = '', tests = [], mode = 'release', timeLimitMs = DEFAULT_RUN_TIMEOUT_MS },
-  { onResult, cancelled, comparison, learnPack = false } = {}) {
+  { onResult, cancelled, comparison, learnPack = false, accepts } = {}) {
   validateInputs({ lang, code, stdin: '' });
   if (!Array.isArray(tests) || tests.length === 0) {
     throw new Error('Provide at least one test case.');
@@ -361,7 +384,8 @@ export function runBatchTests({ lang = 'cpp', code = '', tests = [], mode = 'rel
       let status = run.status;
       let diff = null;
       if (status === 'OK' && t.check !== false) {
-        diff = firstDifference(run.stdout, exp, comparison);
+        // Tasks with several valid answers bring their own check.
+        diff = accepts?.(inp, run.stdout, exp) ? null : firstDifference(run.stdout, exp, comparison);
         status = diff ? 'WA' : 'AC';
         if (!diff) passed++;
       }
@@ -458,7 +482,10 @@ export function runStressTest({
   }
 }
 
-export { extractSamplesFromHtml, extractSamplesFromText } from './ide-samples.js';
+export { extractSamplesFromHtml, extractSamplesFromText, judgeNote } from './ide-samples.js';
+
+/* Each pack's summary is kept until its tests.json changes: reading them all takes about a second. */
+const packSummaries = new Map();
 
 export function listLearnPracticePacks(rootDir) {
   const workDir = path.join(rootDir, 'learn', 'work');
@@ -467,19 +494,28 @@ export function listLearnPracticePacks(rootDir) {
   for (const entry of readdirSync(workDir, { withFileTypes: true })) {
     if (!entry.isDirectory() || entry.name.startsWith('_')) continue;
     const testsPath = path.join(workDir, entry.name, 'Practice', 'tests.json');
-    if (!existsSync(testsPath)) continue;
-    try {
-      const items = JSON.parse(readFileSync(testsPath, 'utf8'));
-      if (!Array.isArray(items) || items.length === 0) continue;
-      packs.push({
-        articleId: entry.name,
-        tasks: items.map((t) => ({
-          id: String(t.id),
-          title: String(t.title || `Task ${t.id}`),
-          testCount: Array.isArray(t.tests) ? t.tests.length : 0
-        }))
-      });
-    } catch {}
+    const file = statSync(testsPath, { throwIfNoEntry: false });
+    if (!file) continue;
+    const stamp = `${file.mtimeMs}:${file.size}`;
+    let known = packSummaries.get(testsPath);
+    if (known?.stamp !== stamp) {
+      known = { stamp, pack: null };
+      try {
+        const items = JSON.parse(readFileSync(testsPath, 'utf8'));
+        if (Array.isArray(items) && items.length > 0) {
+          known.pack = {
+            articleId: entry.name,
+            tasks: items.map((t) => ({
+              id: String(t.id),
+              title: String(t.title || `Task ${t.id}`),
+              testCount: Array.isArray(t.tests) ? t.tests.length : 0
+            }))
+          };
+        }
+        packSummaries.set(testsPath, known);
+      } catch {} // a half-written file is read again next time
+    }
+    if (known.pack) packs.push(known.pack);
   }
   packs.sort((a, b) => a.articleId.localeCompare(b.articleId));
   return packs;

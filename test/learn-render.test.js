@@ -176,13 +176,17 @@ test('Learn Render §22 (G6, G9, G10, G11): MathML function spacing, Unicode sea
   const mlLog = texToMathML('\\lceil \\log_2 n \\rceil + \\operatorname{lcp}(i, j)');
   assert.match(mlLog, /<mi mathvariant="normal">log<\/mi>/);
   assert.match(mlLog, /<mo rspace="0\.1667em">&#x2061;<\/mo><mi>n<\/mi>/);
-  assert.match(mlLog, /<mo fence="true" stretchy="true">⌈<\/mo>/);
-  assert.match(mlLog, /<mo fence="true" stretchy="true">⌉<\/mo>/);
+  assert.match(mlLog, /<mo fence="true" stretchy="false">⌈<\/mo>/);
+  assert.match(mlLog, /<mo fence="true" stretchy="false">⌉<\/mo>/);
 
   const mlSimpleLog = texToMathML('\\log n');
   assert.match(mlSimpleLog, /<mi mathvariant="normal">log<\/mi><mo rspace="0\.1667em">&#x2061;<\/mo><mi>n<\/mi>/);
 
   // G9: texToUnicodePlain converts TeX cleanly to readable Unicode
+  const mlSum = texToMathML('\\sum_{k=0}^{n} 2 = O(\\log n) + \\left( \\frac{a}{b} \\right)');
+  assert.match(mlSum, /<mo stretchy="false">\(<\/mo>/);
+  assert.match(mlSum, /<mo stretchy="true">\(<\/mo>/);
+
   const uni = texToUnicodePlain('\\lceil \\log_2 n \\rceil \\le 2 \\cdot 10^5');
   assert.ok(!uni.includes('\\lceil') && !uni.includes('\\log'), `Raw TeX leaked: ${uni}`);
   assert.ok(uni.includes('⌈') && uni.includes('⌉') && uni.includes('≤'));

@@ -126,6 +126,8 @@ function checkArticle(dir) {
     if (SPATIAL.has(id.split('-')[0]) && kind !== 'variant') need.diagram = 1;
     const have = count(md);
     const short = [];
+    // No word quota for the cryptography topics (user, 24 December).
+    if (/^(CRY|SYM|HSH|PUB|KEY|ADV|SEC)-/.test(id)) need.words = 0;
     if (w < need.words) short.push(`words ${w}/${need.words}`);
     for (const [k, v] of Object.entries(need)) if (k !== 'words' && (have[k] || 0) < v) short.push(`${k} ${have[k] || 0}/${v}`);
     if (need.picture && !have.breaks) short.push('no "Where the picture breaks"');
@@ -145,7 +147,8 @@ function checkArticle(dir) {
     const fw = words(t);
     total += fw;
     rows.push(`  ${'article.md (frame)'.padEnd(34)} frame    --  ${String(fw).padStart(6)} words`);
-    if (fw < 1200) problems.push(`gate 2: article.md frame has ${fw} words (floor 1,200)`);
+    // The cryptography topics have no word quota (user, 24 December).
+    if (fw < (/^(CRY|SYM|HSH|PUB|KEY|ADV|SEC)-/.test(id) ? 100 : 1200)) problems.push(`gate 2: article.md frame has only ${fw} words`);
     const banned = [...t.matchAll(BANNED)].map((m) => m[0].toLowerCase());
     if (banned.length) problems.push(`gate 10: article.md: banned words: ${[...new Set(banned)].join(', ')}`);
   }

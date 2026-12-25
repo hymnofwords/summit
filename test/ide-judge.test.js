@@ -4,7 +4,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { initialCases } from '../public/ide-judge.js';
-import { extractSamplesFromHtml, extractSamplesFromText, firstDifference, runBatchTests } from '../src/core/runner.js';
+import { compileAndRun, extractSamplesFromHtml, extractSamplesFromText, firstDifference, judgeNote, runBatchTests } from '../src/core/runner.js';
 import { createSummitApp } from '../src/server.js';
 
 test('Offline archive labels, CF rows, entities, CSES examples and hidden details', () => {
@@ -91,4 +91,36 @@ test('Judge HTTP streams results, preserves normal JSON and grades real offline 
     app.catalog.close?.();
     rmSync(dir, { recursive: true, force: true, maxRetries: 5 });
   }
+});
+
+test('Archive quirks: no-input tasks, lost inputs, labels on one line, prose after outputs', () => {
+  const text = (body) => extractSamplesFromText(body).map(t => [t.input, t.expected]);
+  assert.deepEqual(text('## Sample Input 1\n```\nNone\n```\n## Sample Output 1\n```\n51\n```'), [['', '51']]);
+  assert.deepEqual(text('## Sample Input 1\n```\n4 2\n```\n## Sample Output 1\n```\n1\n```\n## Sample Input 2\n```\nNone\n```\n## Sample Output 2\n```\n2\n```'), [['4 2', '1']]);
+  assert.deepEqual(text('## Sample Input 1\n```\nNone\n```\n## Sample Output 1\n```\n1 1\n:\n```'), []);
+  assert.deepEqual(text('-----Example:-----Input:\n2 3Output:\n5'), [['2 3', '5']]);
+  // A SPOJ record without its output is missing data, not a test for empty output
+  assert.deepEqual(extractSamplesFromText('Example\nInput:\n5\n\nOutput:\n\n', { emptyOutput: false }), []);
+});
+
+test('Judge notes: interactive tasks and tasks with several correct answers', () => {
+  assert.equal(judgeNote('<p>This is an <b>interactive</b> problem.</p>'), 'interactive');
+  assert.equal(judgeNote('If there are multiple answers, you may print any of them.'), 'several');
+  assert.equal(judgeNote('Any valid Euler tour will be accepted.'), 'several');
+  assert.equal(judgeNote('How many different values can f(a) have, where a is an arbitrary array?'), null);
+  assert.equal(judgeNote('You can print each letter in any case.'), null);
+  assert.equal(judgeNote('There are multiple test cases. For any pair of numbers print the sum.'), null);
+});
+
+test('Runner: unread input, deep recursion, crash text, and cin mixed with scanf', () => {
+  const run = (code, stdin = '') => compileAndRun({ lang: 'cpp', code: '#include <bits/stdc++.h>\nusing namespace std;\n' + code, stdin });
+  // A foreign libstdc++ first on PATH must not reach compiled programs
+  const mixed = run('int main(){string w;cin>>w;long long a=-1,b=-1;scanf("%lld",&a);cin>>b;printf("%s %lld %lld",w.c_str(),a,b);}', 'word\n5 2\n');
+  assert.equal(mixed.stdout, 'word 5 2');
+  assert.equal(run('int main(){puts("early");}', '1 '.repeat(250000)).status, 'OK');
+  const deep = run('int f(int n){volatile int x=n;return n?f(n-1)+1:x;}int main(){cout<<f(1000000);}');
+  assert.equal(deep.stdout, '1000000', deep.stderr);
+  const crash = run('int main(){volatile int*p=nullptr;*p=1;}');
+  assert.equal(crash.status, 'RE');
+  if (process.platform === 'win32') assert.match(crash.stderr, /Segmentation fault/);
 });

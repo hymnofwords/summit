@@ -173,3 +173,105 @@ test('Accounts, Setup & Level hiding, Choose Setup Again, and strict RESET confi
     safeCleanup(dir);
   }
 });
+
+test('Naming a used profile keeps its Day 1, and account names are unique on the device', async () => {
+  const dir = makeTempDir();
+  let fakeNow = new Date('2026-12-17T10:00:00.000Z');
+  const { server, storage, catalog } = createSummitApp({ dataDir: dir, nowFn: () => fakeNow });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const post = (url, body) => fetch(`${base}${url}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+
+  try {
+    storage.updateProfile({ timezone: 'UTC' }, fakeNow.toISOString());
+    await fetch(`${base}/api/bootstrap`);
+    await post('/api/ladder/days/1', { completed: true });
+
+    fakeNow = new Date('2026-12-20T10:00:00.000Z');
+    const named = await (await post('/api/accounts', { username: 'Asha', claimDefault: true })).json();
+    assert.equal(named.account.startDate, '2026-12-17');
+    assert.equal(named.dayTracker.calendarDay, 4);
+    assert.equal(named.account.accounts.length, 1);
+
+    const twin = await post('/api/accounts', { username: ' asha ' });
+    assert.ok(twin.status >= 400);
+    assert.match((await twin.json()).error, /already exists/);
+    assert.equal((await (await fetch(`${base}/api/accounts`)).json()).account.accounts.length, 1);
+
+    const second = await (await post('/api/accounts', { username: 'Ben' })).json();
+    assert.equal(second.account.startDate, '2026-12-20');
+    assert.equal((await (await fetch(`${base}/api/accounts`)).json()).stats.completedDays, 0);
+    await post(`/api/accounts/${named.account.activeAccountId}/switch`, {});
+    assert.equal((await (await fetch(`${base}/api/accounts`)).json()).stats.completedDays, 1);
+  } finally {
+    await new Promise((r) => server.close(r));
+    storage.close();
+    catalog.close();
+    safeCleanup(dir);
+  }
+});
+
+test('the opening screen is in the page itself, ahead of the app', async () => {
+  const dir = makeTempDir();
+  const { server, storage, catalog } = createSummitApp({ dataDir: dir });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  try {
+    const page = await (await fetch(base)).text();
+    assert.ok(page.indexOf('id="fx-opening"') > 0 && page.indexOf('id="fx-opening"') < page.indexOf('class="shell"'));
+    assert.match(page, /<svg class="fx-logo"/);
+    for (const file of ['/entered.js', '/opening.js', '/icon.svg']) assert.equal((await fetch(base + file)).status, 200, file);
+  } finally {
+    await new Promise((r) => server.close(r));
+    storage.close();
+    catalog.close();
+    safeCleanup(dir);
+  }
+});
+
+test('a password locks an account: login, switch and change all need it', async () => {
+  const dir = makeTempDir();
+  const { server, storage, catalog } = createSummitApp({ dataDir: dir });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const post = async (url, body) => {
+    const res = await fetch(base + url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    return { status: res.status, data: await res.json() };
+  };
+  const list = async () => (await (await fetch(`${base}/api/accounts`)).text());
+  try {
+    const asha = (await post('/api/accounts', { username: 'Asha', password: 'peak', claimDefault: true })).data.account.activeAccountId;
+    const ben = (await post('/api/accounts', { username: 'Ben' })).data.account.activeAccountId;
+    const seen = await list();
+    assert.doesNotMatch(seen, /peak|salt|"hash"/);
+    assert.deepEqual(JSON.parse(seen).account.accounts.map((a) => a.hasPassword), [true, false]);
+
+    assert.equal((await post(`/api/accounts/${asha}/switch`, {})).status, 401);
+    assert.equal((await post('/api/accounts/login', { username: 'asha', password: 'no' })).status, 401);
+    assert.equal((await post('/api/accounts/login', { username: 'Nobody', password: '' })).status, 404);
+    assert.equal((await post('/api/accounts/login', { username: ' asha ', password: 'peak' })).data.accountId, asha);
+    assert.equal((await post('/api/accounts/login', { username: 'Ben', password: '' })).data.accountId, ben);
+    assert.equal((await post('/api/accounts/login', { username: 'Asha' })).status, 401);
+    await post('/api/accounts/login', { username: 'Asha', password: 'peak' });
+
+    assert.equal((await post('/api/password', { current: 'no', password: '' })).status, 401);
+    assert.equal((await post('/api/password', { current: 'peak', password: 'x'.repeat(129) })).status, 400);
+    assert.equal((await post('/api/password', { current: 'peak', password: '' })).data.hasPassword, false);
+    assert.equal((await post(`/api/accounts/${ben}/switch`, {})).status, 200);
+    assert.equal((await post(`/api/accounts/${asha}/switch`, {})).status, 200);
+
+    // Another web page cannot lock someone out.
+    const foreign = await fetch(`${base}/api/password`, { method: 'POST', headers: { 'Content-Type': 'application/json', Origin: 'http://example.test' }, body: '{"password":"x"}' });
+    assert.equal(foreign.status, 403);
+
+    const film = await fetch(`${base}/media/opening.mp4`, { headers: { Range: 'bytes=0-99' } });
+    assert.equal(film.status, 206);
+    assert.equal(film.headers.get('content-type'), 'video/mp4');
+    assert.equal((await film.arrayBuffer()).byteLength, 100);
+  } finally {
+    await new Promise((r) => server.close(r));
+    storage.close();
+    catalog.close();
+    safeCleanup(dir);
+  }
+});

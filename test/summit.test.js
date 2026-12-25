@@ -24,6 +24,7 @@ import {
   gradeMasteryExam
 } from '../src/core/lessons.js';
 import { createSummitApp } from '../src/server.js';
+import { validEvidence } from './mastery-helpers.js';
 
 function makeTempDir() {
   return mkdtempSync(path.join(os.tmpdir(), 'summit2-test-'));
@@ -34,14 +35,6 @@ function safeCleanup(dir) {
     rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 50 });
   } catch { /* Windows WAL handle release */ }
 }
-
-const VALID_B08_EVIDENCE = {
-  proofText: 'Each floor(t/p_i) is nondecreasing, lo=0 is infeasible, hi=min(p)*target is feasible, invariant (lo,hi] terminates at hi-lo=1.',
-  complexityText: 'O(n log(U+1)) time and O(1) auxiliary space.',
-  counterexampleText: 'periods=[2,2], target=3 jumps from 2 to 4 so exact equality fails; also narrow 32-bit min(p)*target overflows.',
-  delayedStartText: 'Contribution is floor(max(0, t-d_i)/p_i), monotone in t, upper bound min(d_i + p_i*target).',
-  codeEvidence: 'Compiled Factory.cpp with g++ -std=c++20 -O2; passed CheckFactory.cpp (5 boundary + 10000 differential tests).'
-};
 
 // ==================== BATCH N1: MODEL & CATALOG VALIDATION ====================
 test('N1: Catalog imports all 96 modules, 1152 fields, 195 resources, 604 problems with zero solves on fresh profile', () => {
@@ -105,7 +98,7 @@ test('N1: Importer rejects unsupported schema, duplicate IDs, cycles, absent pre
 });
 
 // ==================== BATCH N2: B08 FOUR-ROW FIXTURE & SPOILER GUARD ====================
-test('N2: Exact B08 four-row regression fixture from §16 and corrupted-result rejection', () => {
+test('N2: Exact B08 four-row regression fixture from §16 and corrupted-result rejection', async () => {
   const trace = computeB08Trace([3, 5], 4);
   assert.equal(trace.answer, '9');
   assert.equal(trace.rows.length, 4);
@@ -150,19 +143,13 @@ test('N2: Exact B08 four-row regression fixture from §16 and corrupted-result r
     assert.equal(failReady.results[1].repairModule, 'B01');
     assert.equal(gradeReadinessCheck('B08', { b08_q1: '3', b08_q2: '3', b08_q3: 'No' }, storage).passed, true);
 
-    const badExam = gradeMasteryExam('B08', {
-      answer: '11',
-      ...VALID_B08_EVIDENCE,
-      rubric: { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 2 }
-    }, storage, engine);
+    const badExam = await gradeMasteryExam('B08', { ...validEvidence('B08'), answer: '11' }, storage, engine);
     assert.equal(badExam.passed, false);
+    assert.equal(badExam.totalScore, 8);
 
-    const goodExam = gradeMasteryExam('B08', {
-      answer: '12',
-      ...VALID_B08_EVIDENCE,
-      rubric: { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 1 }
-    }, storage, engine);
-    assert.equal(goodExam.passed, true);
+    // After the failed attempt the exam has new input; one wrong complexity choice still passes
+    const goodExam = await gradeMasteryExam('B08', { ...validEvidence('B08', 'alternate'), space: 'O(n)' }, storage, engine);
+    assert.equal(goodExam.passed, true, JSON.stringify(goodExam.checks));
     assert.equal(goodExam.totalScore, 9);
 
     const h4 = unlockLessonHint('B08', 4, catalog, storage);

@@ -36,8 +36,8 @@ test('64k Library: Loads all 64,317+ problems across 13+ collections, 9,339+ arc
   assert.equal(catalog.getProblem('Codeforces:2067/C').rating, 1500);
   assert.equal(catalog.getProblem('USACO:100').platform, 'USACO');
   assert.equal(catalog.getProblem('Library Checker:addition_of_big_integers').platform, 'Library Checker');
-  const pe1 = catalog.getProblem('Project Euler:1');
-  if (pe1) assert.equal(pe1.platform, 'Project Euler');
+  assert.equal(catalog.getProblem('Project Euler:1').platform, 'Project Euler');
+  assert.equal(catalog.queryProblems({ platform: 'Project Euler', hasOffline: true }).total, 1023);
 
   // Benchmark 20 repeated FTS5 & indexed queries across all 64,317 problems
   const queries = [

@@ -752,7 +752,8 @@ function choreograph() {
 
 const NUM_RE = /\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?/g;
 function countUp(scope) {
-  const els = scope.querySelectorAll('.kpi-val, .summit-step-rating');
+  // Only earned counts climb. Dates, targets, denominators, ratings and ids stay exact from first paint.
+  const els = scope.querySelectorAll('[data-count]');
   const jobs = [];
   els.forEach((el) => {
     const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
@@ -773,7 +774,7 @@ function countUp(scope) {
     return ref.includes(',') ? Number(s).toLocaleString('en-US') : s;
   };
   const step = (now) => {
-    const k = clamp((now - start) / D, 0, 1);
+    const k = reduced() ? 1 : clamp((now - start) / D, 0, 1);
     const e = 1 - Math.pow(2, -10 * k);
     for (const j of jobs) {
       if (!j.node.isConnected) continue;
@@ -856,39 +857,15 @@ if (root) {
   }).observe(root, { childList: true, subtree: true });
 }
 
-// Completion celebrations: capture phase so we read the button before the view re-renders.
-document.addEventListener('click', (e) => {
-  const el = e.target instanceof Element ? e.target : null;
-  if (!el) return;
-  const center = (node) => { const r = node.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
-  const tick = el.closest('[data-toggle-day]');
-  if (tick && tick.dataset.nextDone === '1') {
-    sparkBurst(...center(tick), 1);
-    pending.popDay = tick.dataset.toggleDay;
-    pending.until = performance.now() + 5000;
-    return;
-  }
-  const cur = el.closest('#btn-complete-current');
-  if (cur) {
-    sparkBurst(...center(cur), 1.6);
-    pending.spotlight = true;
-    pending.until = performance.now() + 5000;
-    return;
-  }
-  const week = el.closest('#btn-complete-week');
-  if (week) { sparkBurst(...center(week), 1.4); return; }
-  const snip = el.closest('[data-toggle-snippet]');
-  if (snip && snip.dataset.nextDone === '1') { sparkBurst(...center(snip), 0.6); return; }
-}, true);
-document.addEventListener('submit', (e) => {
-  if (e.target?.id === 'form-phase-gate') {
-    const btn = e.target.querySelector('button[type="submit"]');
-    if (btn && btn.classList.contains('btn-accent')) {
-      const r = btn.getBoundingClientRect();
-      sparkBurst(r.left + r.width / 2, r.top + r.height / 2, 2);
-    }
-  }
-}, true);
+// Completion celebrations. app.js sends this only once the server has accepted the save.
+const BURST_POWER = { tick: 1, rung: 1.6, week: 1.4, snippet: 0.6, gate: 2 };
+document.addEventListener('summit:saved', (e) => {
+  const { kind, day, x, y } = e.detail;
+  sparkBurst(x, y, BURST_POWER[kind] || 1);
+  if (kind === 'tick') pending.popDay = day;
+  if (kind === 'rung') pending.spotlight = true;
+  pending.until = performance.now() + 5000;
+});
 
 // View change hook (dispatched by app.js navigate())
 document.addEventListener('summit:view', (e) => {

@@ -5,6 +5,19 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const DEFAULT_LADDER_PATH = path.resolve(__dirname, '../../data/ladder-2600.json');
 
+// Placement for each phase: its name for a learner, where they stand now, and the stage and rating band to practice at.
+const LEVELS = [
+  ['Absolute beginner', 'Never programmed before', 'A', 800, 'beginner'],
+  ['C++ from zero', 'Can run a program, new to C++', 'A', 800, 'beginner'],
+  ['Newbie to Pupil', 'Rated up to 1200', 'B', 900, 'beginner'],
+  ['Pupil to Specialist', 'Rated 1200 to 1400', 'C', 1200, 'intermediate'],
+  ['Specialist to Expert', 'Rated 1400 to 1600', 'C', 1400, 'intermediate'],
+  ['Expert to Candidate Master', 'Rated 1600 to 1900', 'D', 1600, 'experienced'],
+  ['Candidate Master to Master', 'Rated 1900 to 2100', 'E', 1900, 'experienced'],
+  ['Master to Grandmaster', 'Rated 2100 to 2400', 'F', 2100, 'experienced'],
+  ['Grandmaster to 2600+', 'Rated 2400 and above', 'G', 2400, 'experienced']
+];
+
 export function loadLadder(ladderPath = DEFAULT_LADDER_PATH) {
   if (!existsSync(ladderPath)) {
     return null;
@@ -43,14 +56,20 @@ export function loadLadder(ladderPath = DEFAULT_LADDER_PATH) {
     };
   };
 
-  const computeCurrentDay = (dayMap) => {
-    for (let day = 1; day <= raw.days.length; day++) {
+  const computeCurrentDay = (dayMap, firstDay) => {
+    for (let day = firstDay; day <= raw.days.length; day++) {
       if (dayMap.get(day)?.status !== 'done') return day;
     }
     return raw.days.length;
   };
 
-  const computeCalendarDay = (startDate, todayDate) => {
+  const levels = LEVELS.map(([name, about, stage, band, experience], phase) => ({
+    phase, name, about, stage, band, experience,
+    startDay: phasesByNum.get(phase).startDay, endDay: phasesByNum.get(phase).endDay
+  }));
+
+  const computeCalendarDay = (anchor, startDate, todayDate) => {
+    if (anchor) return Math.min(raw.days.length, anchor.day - 1 + computeCalendarDay(null, anchor.date, todayDate));
     if (!startDate || !todayDate) return 1;
     const [y1, m1, d1] = String(startDate).split('-').map(Number);
     const [y2, m2, d2] = String(todayDate).split('-').map(Number);
@@ -64,6 +83,19 @@ export function loadLadder(ladderPath = DEFAULT_LADDER_PATH) {
     daysByNum,
     phasesByNum,
     weeksByNum,
+    levels,
+
+    /** Moves the account to a level. It continues at the first open day there; choosing the same level again changes nothing. */
+    setLevel(storage, phase, { startDate, todayDate, nowIso }) {
+      const level = levels[phase];
+      const anchor = storage.getDayAnchor();
+      const today = daysByNum.get(computeCalendarDay(anchor, startDate, todayDate));
+      if (today.phase === level.phase) return level;
+      const { dayMap } = getProgressMaps(storage);
+      const open = daysByPhase.get(level.phase).find((d) => dayMap.get(d.day)?.status !== 'done');
+      storage.setDayAnchor({ day: open?.day ?? level.startDay, date: todayDate }, nowIso);
+      return level;
+    },
 
     getDayTracker(storage, { startDate, todayDate } = {}) {
       const { dayMap } = getProgressMaps(storage);
@@ -71,15 +103,17 @@ export function loadLadder(ladderPath = DEFAULT_LADDER_PATH) {
       for (const r of dayMap.values()) {
         if (r.status === 'done') completedDaysCount++;
       }
-      const calendarDay = computeCalendarDay(startDate, todayDate);
-      const nextUncompletedDay = computeCurrentDay(dayMap);
+      const anchor = storage.getDayAnchor();
+      const firstDay = anchor?.day ?? 1;
+      const calendarDay = computeCalendarDay(anchor, startDate, todayDate);
+      const nextUncompletedDay = computeCurrentDay(dayMap, firstDay);
       const todayDayObj = hydrateDay(daysByNum.get(calendarDay), dayMap);
       const tomorrowDayObj = calendarDay < raw.days.length
         ? hydrateDay(daysByNum.get(calendarDay + 1), dayMap)
         : null;
       const phaseObj = phasesByNum.get(todayDayObj.phase) || raw.phases[0];
       const missedDays = [];
-      for (let d = 1; d < calendarDay; d++) {
+      for (let d = firstDay; d < calendarDay; d++) {
         if (dayMap.get(d)?.status !== 'done') {
           const dayRec = daysByNum.get(d);
           if (dayRec) {
@@ -121,8 +155,9 @@ export function loadLadder(ladderPath = DEFAULT_LADDER_PATH) {
         if (r.status === 'done') completedCount++;
       }
 
-      const calendarDay = computeCalendarDay(startDate, todayDate);
-      const currentDayNum = computeCurrentDay(dayMap);
+      const anchor = storage.getDayAnchor();
+      const calendarDay = computeCalendarDay(anchor, startDate, todayDate);
+      const currentDayNum = computeCurrentDay(dayMap, anchor?.day ?? 1);
       const currentDayObj = hydrateDay(daysByNum.get(currentDayNum), dayMap);
       const calendarDayObj = hydrateDay(daysByNum.get(calendarDay), dayMap);
       const currentPhaseNum = currentDayObj.phase;
@@ -265,7 +300,7 @@ export function loadLadder(ladderPath = DEFAULT_LADDER_PATH) {
       ).run(num, status, completed ? nowIso : '', finalNote);
 
       const { dayMap } = getProgressMaps(storage);
-      const currentDay = computeCurrentDay(dayMap);
+      const currentDay = computeCurrentDay(dayMap, storage.getDayAnchor()?.day ?? 1);
       return {
         day: hydrateDay(daysByNum.get(num), dayMap),
         currentDay

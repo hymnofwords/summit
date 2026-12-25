@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildLearn } from '../scripts/build-learn.js';
+import { LearnStore } from '../src/core/learn.js';
 import { generateLearnMiniFixture } from './helpers/generate-learn-mini.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -246,5 +247,23 @@ test('Learn Build §18: Every broken validator rule fails with expected rule and
     } finally {
       safeCleanup(tmp);
     }
+  }
+});
+
+test('A build published while the app reads the old library reaches the running app (R04-01)', () => {
+  const tmp = makeTempDir();
+  const outPath = path.join(tmp, 'learn.db');
+  const cacheDir = path.join(tmp, 'cache');
+  assert.equal(buildLearn({ learnDir: MINI_DIR, outPath, strict: true, cacheDir }).ok, true);
+  const store = new LearnStore(outPath);
+  try {
+    assert.equal(store.db.prepare('SELECT COUNT(*) AS c FROM articles').get().c, 3);
+    assert.equal(buildLearn({ learnDir: MINI_DIR, outPath, strict: false, cacheDir }).ok, true);
+    store.lastStatCheck = 0;
+    assert.equal(store.maybeReload(), true);
+    assert.equal(store.db.prepare('SELECT COUNT(*) AS c FROM articles').get().c, 4);
+  } finally {
+    store.close();
+    safeCleanup(tmp);
   }
 });

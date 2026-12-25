@@ -18,6 +18,7 @@ import {
   computeA04Trace
 } from '../src/core/lessons.js';
 import { createSummitApp } from '../src/server.js';
+import { validEvidence } from './mastery-helpers.js';
 
 function makeTempDir() {
   return mkdtempSync(path.join(os.tmpdir(), 'summit-r01-'));
@@ -65,64 +66,37 @@ test('R01-01: Damaged backup with missing table or count mismatch fails preview 
 });
 
 // ==================== R01-02: HONEST EXAM EVIDENCE & AUTHOR MODE RETIREMENT ====================
-test('R01-02: Empty proof/code or unrated rubric cannot pass exam; Author Mode retires primary variant', () => {
+test('R01-02: Missing evidence cannot pass exam; Author Mode retires primary variant', async () => {
   const catalog = loadCatalog();
   const dir = makeTempDir();
   try {
     const storage = new SummitStorage(dir);
     const engine = new SummitEngine(storage, catalog);
 
-    // Failing case 1: Number only, empty proof/code -> numerical feedback only, NO code credit, NO pass!
-    const emptyRes = gradeMasteryExam('B08', {
-      answer: '12',
-      rubric: { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 2 }
-    }, storage, engine);
-    assert.equal(emptyRes.numericalCorrect, true);
+    // Failing case 1: the number alone is not graded, whatever marks the learner claims
+    const rubric = { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 2 };
+    const emptyRes = await gradeMasteryExam('B08', { answer: '12', rubric }, storage, engine);
     assert.equal(emptyRes.passed, false);
-    assert.equal(emptyRes.codeCredited, false);
+    assert.equal(emptyRes.totalScore, null);
     assert.equal(storage.db.prepare('SELECT code_submitted FROM module_progress WHERE module_id = ?').get('B08').code_submitted, 0);
 
-    // Failing case 2: Unrated rubric items rejected
-    const unratedRes = gradeMasteryExam('B08', {
-      answer: '12',
-      proofText: 'Monotone floor sum, lo=0 infeasible, hi=min(p)*target feasible, halving preserves (lo,hi].',
-      complexityText: 'O(n log U) time, O(1) space.',
-      counterexampleText: '[2,2] target 3 jumps from 2 to 4.',
-      delayedStartText: 'floor(max(0, t-d)/p) with hi=min(d+p*target).',
-      codeEvidence: 'Compiled Factory.cpp with g++ -std=c++20; passed CheckFactory.cpp.',
-      rubric: { model: '', proof: 2, complexity: 2, implementation: 2, debugging: 2 }
-    }, storage, engine);
-    assert.equal(unratedRes.passed, false);
-    assert.equal(unratedRes.rubricComplete, false);
+    // Failing case 2: one empty field keeps the exam ungraded
+    const partRes = await gradeMasteryExam('B08', { ...validEvidence('B08'), code: '' }, storage, engine);
+    assert.equal(partRes.complete, false);
+    assert.match(partRes.feedback, /C\+\+ program/);
 
     // Author Mode exposes primary key -> retires primary and forces Alternate Fresh Exam (answer 18, NOT 12!)
     const authorView = getLessonBundle('B08', catalog, storage, engine, { authorMode: true });
     assert.equal(authorView.authored.exam.variant, 'alternate');
     assert.equal(authorView.authored.exam.primaryRetiredByAuthorMode, true);
 
-    // Submitting old primary answer 12 now FAILS against alternate variant!
-    const oldKeyAttempt = gradeMasteryExam('B08', {
-      answer: '12',
-      proofText: 'Monotone floor sum, lo=0 infeasible, hi=min(p)*target feasible, halving preserves (lo,hi].',
-      complexityText: 'O(n log U) time, O(1) space.',
-      counterexampleText: '[2,2] target 3 jumps from 2 to 4.',
-      delayedStartText: 'floor(max(0, t-d)/p) with hi=min(d+p*target).',
-      codeEvidence: 'Compiled Factory.cpp with g++ -std=c++20; passed CheckFactory.cpp.',
-      rubric: { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 2 }
-    }, storage, engine);
-    assert.equal(oldKeyAttempt.passed, false);
+    // The retired exam is refused as stale, and its answers fail against the alternate one
+    const stale = await gradeMasteryExam('B08', validEvidence('B08'), storage, engine);
+    assert.equal(stale.passed, false);
+    assert.equal(stale.totalScore, null);
 
-    // Submitting alternate answer 18 with full evidence PASSES!
-    const altPass = gradeMasteryExam('B08', {
-      answer: '18',
-      proofText: 'Monotone floor sum, lo=0 infeasible, hi=min(p)*target feasible, halving preserves (lo,hi].',
-      complexityText: 'O(n log U) time, O(1) space.',
-      counterexampleText: '[2,2] target 3 jumps from 2 to 4.',
-      delayedStartText: 'floor(max(0, t-d)/p) with hi=min(d+p*target).',
-      codeEvidence: 'Compiled Factory.cpp with g++ -std=c++20; passed CheckFactory.cpp.',
-      rubric: { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 2 }
-    }, storage, engine);
-    assert.equal(altPass.passed, true);
+    const altPass = await gradeMasteryExam('B08', validEvidence('B08', 'alternate'), storage, engine);
+    assert.equal(altPass.passed, true, JSON.stringify(altPass.checks));
     assert.equal(altPass.variant, 'alternate');
 
     storage.close();
@@ -130,7 +104,7 @@ test('R01-02: Empty proof/code or unrated rubric cannot pass exam; Author Mode r
 });
 
 // ==================== R01-03: SAME-DAY EXAMPLES REJECTED, DAY-6 FAILS, DAY-7 UNSEEN SUCCEEDS, A01 LAB PATH ====================
-test('R01-03: Exposed B08 examples & day-6 transfer cannot grant Retained; day-7 fresh unseen task & A01 lab route succeed', () => {
+test('R01-03: Exposed B08 examples & day-6 transfer cannot grant Retained; day-7 fresh unseen task & A01 lab route succeed', async () => {
   const catalog = loadCatalog();
   const dir = makeTempDir();
   let now = new Date('2026-12-17T08:00:00.000Z');
@@ -140,15 +114,7 @@ test('R01-03: Exposed B08 examples & day-6 transfer cannot grant Retained; day-7
     const engine = new SummitEngine(storage, catalog, { nowFn: () => now });
 
     // Pass B08 exam cleanly
-    gradeMasteryExam('B08', {
-      answer: '12',
-      proofText: 'Monotone floor sum, lo=0 infeasible, hi=min(p)*target feasible, invariant (lo,hi].',
-      complexityText: 'O(n log U) time, O(1) space.',
-      counterexampleText: '[2,2] target 3 jumps from 2 to 4.',
-      delayedStartText: 'floor(max(0, t-d)/p) with hi=min(d+p*target).',
-      codeEvidence: 'Compiled Factory.cpp with g++ -std=c++20; passed CheckFactory.cpp.',
-      rubric: { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 2 }
-    }, storage, engine, now.toISOString());
+    await gradeMasteryExam('B08', validEvidence('B08'), storage, engine, now.toISOString());
 
     // Curator reproduction: attempt CSES:1620 & CSES:1085 same-day with checkbox isDelayedTransfer=true
     for (const id of ['CSES:1620', 'CSES:1085']) {
@@ -187,14 +153,7 @@ test('R01-03: Exposed B08 examples & day-6 transfer cannot grant Retained; day-7
 
     // Verify A01 lab route reaches Applied -> Retained legitimately after 7 days!
     now = new Date('2026-12-17T08:00:00.000Z');
-    gradeMasteryExam('A01', {
-      answer: '0, 0, 4000000000',
-      proofText: 'After k reads, accumulator equals sum of first k elements; base 0, terminates at n.',
-      complexityText: 'O(n) time, O(1) space.',
-      counterexampleText: '2e9 + 2e9 overflows signed 32-bit int (UB); use 64-bit long long.',
-      codeEvidence: 'Compiled Sum.cpp with g++ -std=c++20; redirected input.txt -> 10, 0, 4000000000.',
-      rubric: { model: 2, proof: 2, complexity: 2, implementation: 2, debugging: 2 }
-    }, storage, engine, now.toISOString());
+    await gradeMasteryExam('A01', validEvidence('A01'), storage, engine, now.toISOString());
     assert.equal(engine.recomputeModuleGate('A01').status, 'learning'); // Exam alone NOT Applied!
 
     recordLabExercise('A01', { exerciseId: 'A01-L1', codeEvidence: 'g++ Sum.cpp && Sum.exe < input.txt', testSummary: 'Outputs 10, 0, 4000000000' }, storage, engine, now.toISOString());

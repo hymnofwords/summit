@@ -5,6 +5,7 @@ import { AUTHORED_MODULES } from './lessons.js';
 
 export const ASSISTED_REVIEW_DAYS = [1, 3, 7, 14, 30];
 export const SOLO_REVIEW_DAYS = [7, 30];
+const RETENTION_DELAY_MS = 7 * 86400000;
 
 export const ASSISTANCE_RANK = {
   none: 0,
@@ -135,10 +136,11 @@ export function humanizeModuleStatus(status) {
 }
 
 export class SummitEngine {
-  constructor(storage, catalog, { nowFn = () => new Date() } = {}) {
+  constructor(storage, catalog, { nowFn = () => new Date(), learnTasks = () => [] } = {}) {
     this.storage = storage;
     this.catalog = catalog;
     this.nowFn = nowFn;
+    this.learnTasks = learnTasks;
   }
 
   nowIso() {
@@ -148,11 +150,6 @@ export class SummitEngine {
   todayKey() {
     const tz = this.storage.getProfile().timezone || 'UTC';
     return toLocalDateKey(this.nowFn(), tz);
-  }
-
-  calendarDaysBetween(isoA, isoB) {
-    const tz = this.storage.getProfile().timezone || 'UTC';
-    return diffCalendarDays(toLocalDateKey(new Date(isoA), tz), toLocalDateKey(new Date(isoB), tz));
   }
 
   // ==================== RUNNING CONTEST GUARD (R01-05) ====================
@@ -849,9 +846,72 @@ export class SummitEngine {
   }
 
   /**
-   * R01-03: Server-side delayed transfer certification.
-   * Requires: fresh unseen task (not exposed/imported/repeat/assisted/upsolve),
-   * distinct from prior module solves, AND >= 7 full calendar days after prior qualifying skill evidence!
+   * R02-04: Tasks that can prove a module: its own practice list plus the practice lists of the
+   * Learn topics that teach it. Modules without such a topic fall back to their Codeforces tag.
+   */
+  moduleTaskFilter(moduleId) {
+    const mod = this.catalog.modulesById.get(moduleId);
+    const learnIds = this.learnTasks(moduleId);
+    const groups = new Set([...(mod.practiceIds || []), ...learnIds].map((id) => this.catalog.resolveGroupKey(id)));
+    return (problemId) => {
+      if (groups.has(this.catalog.resolveGroupKey(problemId))) return true;
+      if (learnIds.length > 0 || !mod.cfDiscoveryTag) return false;
+      return (this.catalog.getProblem(problemId)?.tags || []).includes(mod.cfDiscoveryTag);
+    };
+  }
+
+  /** Counted solves and labs of a module, and the moment when all requirements of "Applied" first held. */
+  moduleEvidence(moduleId) {
+    const mod = this.catalog.modulesById.get(moduleId);
+    const progress = this.storage.db.prepare('SELECT * FROM module_progress WHERE module_id = ?').get(moduleId);
+    const isModuleTask = this.moduleTaskFilter(moduleId);
+    const mappedIds = mod.practiceIds || [];
+    const inMapped = mappedIds.length > 0 ? `OR problem_id IN (${mappedIds.map(() => '?').join(', ')})` : '';
+    const rows = this.storage.db.prepare(
+      `SELECT problem_id, is_delayed_transfer, created_at FROM attempts
+       WHERE (skill_module_id = ? ${inMapped})
+         AND is_independent = 1 AND verdict = 'AC' AND assistance_level = 'none' AND is_upsolve = 0 AND verification_source != 'imported_judge'
+       ORDER BY created_at ASC`
+    ).all(moduleId, ...mappedIds).filter((r) => isModuleTask(r.problem_id));
+
+    const solved = new Map();
+    const delayed = new Map();
+    for (const r of rows) {
+      const target = r.is_delayed_transfer === 1 ? delayed : solved;
+      const key = this.catalog.resolveGroupKey(r.problem_id);
+      if (!target.has(key)) target.set(key, r.created_at);
+    }
+
+    const labs = safeJsonParse(progress?.lab_completions_json || '[]', []);
+    const doneLabs = labs.filter((l) => !l.isDelayedDemo);
+    const hasLabRoute = Boolean(mod.practicalLab || AUTHORED_MODULES[moduleId]?.labRequirements);
+    const examPassed = Boolean(progress?.exam_passed);
+    const work = [...solved.values(), ...(hasLabRoute ? doneLabs.map((l) => l.completedAt) : [])].sort();
+    const passedAt = safeJsonParse(progress?.exam_rubric_json || '{}', {}).passedAt || progress?.first_qualifying_at || null;
+    const appliedAt = examPassed && work.length >= 2 ? [work[1], passedAt || work[1]].sort().at(-1) : null;
+    const longAfter = (iso) => Boolean(appliedAt) && Date.parse(iso) - Date.parse(appliedAt) >= RETENTION_DELAY_MS;
+    const retentionCount = [...delayed].filter(([key, at]) => !solved.has(key) && longAfter(at)).length
+      + labs.filter((l) => l.isDelayedDemo && l.delayedQualified && longAfter(l.completedAt)).length;
+    return { progress, solvedCount: solved.size, labCount: doneLabs.length, examPassed, appliedAt, retentionCount };
+  }
+
+  /** Retention needs seven full days (to the second) after the module became Applied. */
+  checkRetentionDelay(moduleId, nowIso) {
+    const { appliedAt } = this.moduleEvidence(moduleId);
+    if (!appliedAt) {
+      return { ok: false, reason: `${moduleId} is not Applied yet. Pass its exam and finish two independent tasks first.` };
+    }
+    const left = Date.parse(appliedAt) + RETENTION_DELAY_MS - Date.parse(nowIso);
+    if (left > 0) {
+      const hours = Math.ceil(left / 3600000);
+      return { ok: false, reason: `${moduleId} became Applied less than 7 full days ago. Come back in ${hours >= 48 ? `${Math.ceil(hours / 24)} days` : `${hours} hour(s)`}.` };
+    }
+    return { ok: true };
+  }
+
+  /**
+   * Server-side delayed transfer certification: an unseen, unassisted, relevant task
+   * at least seven full days after the module became Applied.
    */
   evaluateDelayedTransferEligibility(problem, moduleId, isFresh, assistanceLevel, verdict, isUpsolve, verificationSource, nowIso) {
     if (!moduleId || !this.catalog.modulesById.has(moduleId)) {
@@ -864,43 +924,12 @@ export class SummitEngine {
       return { qualified: false, reason: 'Problem was already exposed, attempted, or part of exposed lesson examples — delayed transfer requires a genuinely unseen task.' };
     }
 
-    const modRow = this.storage.db.prepare('SELECT exam_passed, first_qualifying_at FROM module_progress WHERE module_id = ?').get(moduleId);
-    const priorIndep = this.storage.db.prepare(
-      `SELECT problem_id, created_at FROM attempts
-       WHERE (skill_module_id = ? OR problem_id IN (SELECT id FROM (SELECT '' AS id WHERE 0)))
-         AND is_independent = 1 AND verdict = 'AC' AND problem_id != ?
-       ORDER BY created_at ASC`
-    ).all(moduleId, problem.id);
-
-    // Also include independent solves on the module's mapped practiceIds
-    const mod = this.catalog.modulesById.get(moduleId);
-    let earliestAnchor = modRow?.first_qualifying_at || null;
-    const distinctPriorIds = new Set(priorIndep.map((r) => r.problem_id));
-    if (priorIndep[0]?.created_at && (!earliestAnchor || priorIndep[0].created_at < earliestAnchor)) {
-      earliestAnchor = priorIndep[0].created_at;
+    if (!this.moduleTaskFilter(moduleId)(problem.id)) {
+      return { qualified: false, reason: `${problem.id} does not practice the skill of ${moduleId}, so it cannot prove retention.` };
     }
-
-    if (mod.practiceIds && mod.practiceIds.length > 0) {
-      const ph = mod.practiceIds.map(() => '?').join(', ');
-      const mappedPrior = this.storage.db.prepare(
-        `SELECT problem_id, created_at FROM attempts WHERE problem_id IN (${ph}) AND is_independent = 1 AND verdict = 'AC' AND problem_id != ? ORDER BY created_at ASC`
-      ).all(...mod.practiceIds, problem.id);
-      for (const r of mappedPrior) {
-        distinctPriorIds.add(r.problem_id);
-        if (!earliestAnchor || r.created_at < earliestAnchor) earliestAnchor = r.created_at;
-      }
-    }
-
-    if (!earliestAnchor || (!modRow?.exam_passed && distinctPriorIds.size === 0)) {
-      return { qualified: false, reason: `No prior qualifying mastery/practice evidence exists for ${moduleId} to anchor a 7-day delay.` };
-    }
-
-    const daysElapsed = this.calendarDaysBetween(earliestAnchor, nowIso);
-    if (daysElapsed < 7) {
-      return { qualified: false, reason: `Only ${daysElapsed} calendar day(s) elapsed since prior qualifying ${moduleId} evidence; delayed transfer requires >= 7 full days.` };
-    }
-
-    return { qualified: true, reason: `Verified unseen delayed transfer for ${moduleId} (${daysElapsed} days after prior qualifying evidence).` };
+    const wait = this.checkRetentionDelay(moduleId, nowIso);
+    if (!wait.ok) return { qualified: false, reason: wait.reason };
+    return { qualified: true, reason: `Unseen ${moduleId} task solved at least 7 full days after the module became Applied.` };
   }
 
   /**
@@ -1660,89 +1689,64 @@ export class SummitEngine {
   }
 
   /**
-   * Reserve unseen fresh tasks from the broader catalog for a module whose mapped tasks are all exposed examples (e.g. B08) or sparse (A02/A04)!
+   * Reserve unseen tasks that practice the module's own skill. May return fewer than asked:
+   * an unrelated task of the right rating is never used as a stand-in.
    */
   reserveModuleTransferTasks(moduleId, count = 3) {
     const mod = this.catalog.modulesById.get(moduleId);
     if (!mod) throw new Error(`Unknown module "${moduleId}".`);
-    const targetBand = stageToDefaultBand(mod.stage);
     const exposed = this.getExposedProblemIds();
-    const exposedGroups = this.getExposedGroupKeys(exposed);
-    const candidates = this.catalog.drawCfCandidates({
-      targetBand,
-      count,
-      excludeIds: exposed,
-      excludeGroupKeys: exposedGroups,
-      blindFirst: true
-    });
+    const seenGroups = this.getExposedGroupKeys(exposed);
+    const learnIds = this.learnTasks(moduleId);
+    const pool = learnIds.length > 0
+      ? learnIds.map((id) => this.catalog.getProblem(id)).filter((p) => p && !p.isInteractive)
+      : this.catalog.drawCfCandidates({
+        targetBand: stageToDefaultBand(mod.stage),
+        count: 400,
+        excludeIds: exposed,
+        excludeGroupKeys: seenGroups,
+        blindFirst: true
+      }).filter((p) => (p.tags || []).includes(mod.cfDiscoveryTag));
 
-    for (const c of candidates) {
-      this.reserveProblem(c.id, 'module_assessment', `mod:${moduleId}`, moduleId);
+    const picked = [];
+    for (const p of pool) {
+      if (picked.length >= count) break;
+      const key = this.catalog.resolveGroupKey(p.id);
+      if (exposed.has(p.id) || seenGroups.has(key)) continue;
+      seenGroups.add(key);
+      picked.push(p);
+      this.reserveProblem(p.id, 'module_assessment', `mod:${moduleId}`, moduleId);
     }
-    return candidates.map((p) => sanitizeProblemForView(p, { spoilerFree: true, hideBlindTitle: true }));
+    return picked.map((p) => sanitizeProblemForView(p, { spoilerFree: true, hideBlindTitle: true }));
   }
 
   recomputeModuleGate(moduleId) {
-    const now = this.nowIso();
-    const existing = this.storage.db.prepare('SELECT * FROM module_progress WHERE module_id = ?').get(moduleId);
-    const mod = this.catalog.modulesById.get(moduleId);
-    if (!mod) return null;
-    const authored = AUTHORED_MODULES[moduleId] || null;
-
-    // Gather ONLY genuine fresh independent solves linked to this module (mapped OR explicitly skill-linked)
-    const mappedIds = mod.practiceIds || [];
-    let rows = [];
-    if (mappedIds.length > 0) {
-      const ph = mappedIds.map(() => '?').join(', ');
-      rows = this.storage.db.prepare(
-        `SELECT problem_id, is_fresh, is_independent, is_delayed_transfer, created_at
-         FROM attempts
-         WHERE (skill_module_id = ? OR problem_id IN (${ph}))
-           AND verdict = 'AC' AND assistance_level = 'none' AND is_upsolve = 0 AND verification_source != 'imported_judge'`
-      ).all(moduleId, ...mappedIds);
-    } else {
-      rows = this.storage.db.prepare(
-        `SELECT problem_id, is_fresh, is_independent, is_delayed_transfer, created_at
-         FROM attempts
-         WHERE skill_module_id = ? AND verdict = 'AC' AND assistance_level = 'none' AND is_upsolve = 0 AND verification_source != 'imported_judge'`
-      ).all(moduleId);
-    }
-
-    const indepIds = new Set(rows.filter((r) => r.is_independent === 1 && r.is_delayed_transfer === 0).map((r) => r.problem_id));
-    const delayedIds = new Set(rows.filter((r) => r.is_independent === 1 && r.is_delayed_transfer === 1).map((r) => r.problem_id));
-
-    // Distinct practical lab completions (for A01-A04 lab route)
-    const labs = safeJsonParse(existing?.lab_completions_json || '[]', []);
-    const distinctLabs = new Set(labs.filter((l) => !l.isDelayedDemo).map((l) => l.exerciseId)).size;
-    const delayedLabPassed = labs.some((l) => l.isDelayedDemo && l.delayedQualified);
-
-    const examPassed = Boolean(existing?.exam_passed);
-    const hasTwoIndependent = indepIds.size >= 2 || (Boolean(mod.practicalLab || authored?.labRequirements) && (indepIds.size + distinctLabs) >= 2);
-    const hasDelayedRetention = delayedIds.size >= 1 || delayedLabPassed;
+    if (!this.catalog.modulesById.has(moduleId)) return null;
+    const { progress: existing, solvedCount, labCount, examPassed, appliedAt, retentionCount } = this.moduleEvidence(moduleId);
 
     let status = existing?.status || 'not_started';
     if (existing) {
-      if (examPassed && hasTwoIndependent && hasDelayedRetention) {
+      if (appliedAt && retentionCount >= 1) {
         status = 'retained';
-      } else if (examPassed && hasTwoIndependent) {
+      } else if (appliedAt) {
         status = 'applied';
       } else if (existing.exam_score !== null && !examPassed) {
         status = 'due_for_repair';
-      } else if (existing.reading_step > 1 || existing.readiness_passed || existing.trace_verified || existing.code_submitted || examPassed || indepIds.size > 0 || distinctLabs > 0) {
+      } else if (existing.reading_step > 1 || existing.readiness_passed || existing.trace_verified || existing.code_submitted || examPassed || solvedCount > 0 || labCount > 0) {
         status = 'learning';
       } else {
         status = 'not_started';
       }
-      this.storage.db.prepare('UPDATE module_progress SET status = ?, updated_at = ? WHERE module_id = ?').run(status, now, moduleId);
+      this.storage.db.prepare('UPDATE module_progress SET status = ?, updated_at = ? WHERE module_id = ?').run(status, this.nowIso(), moduleId);
     }
 
     return {
       moduleId,
       status,
       statusLabel: humanizeModuleStatus(status),
-      freshIndepCount: indepIds.size,
-      distinctLabsCount: distinctLabs,
-      delayedTransferCount: delayedIds.size + (delayedLabPassed ? 1 : 0),
+      freshIndepCount: solvedCount,
+      distinctLabsCount: labCount,
+      delayedTransferCount: retentionCount,
       examPassed
     };
   }

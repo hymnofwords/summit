@@ -11,6 +11,8 @@ import {
   computeA04Trace
 } from './b08-trace.js';
 import { safeJsonParse } from './storage.js';
+import { runBatchTests } from './runner.js';
+import { getMasteryExam, nextExamVariant } from './mastery-exams.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CPP_ROOT = path.resolve(__dirname, '../../cpp');
@@ -93,19 +95,6 @@ export const AUTHORED_MODULES = {
         { id: 'A01-L2', title: 'EOF Sum Variation (Unseen Data)', prompt: 'Read an unknown count of signed 64-bit integers until EOF on a fresh file with negative and large values.' },
         { id: 'A01-DELAYED', title: '7-Day Blank-File Demonstration', prompt: 'At least 7 days after A01-L1/L2, compile and redirect a fresh sum + min/max program from a blank folder unaided.', isDelayedDemo: true }
       ]
-    },
-    exam: {
-      primary: {
-        prompt: 'Fresh assessment input (different from the visualizer): compute the exact outputs for [-5, 12, -7], [], and [1500000000, 1500000000, 1000000000] separated by commas (no extra text).',
-        expectedAnswer: '0, 0, 4000000000',
-        acceptedAnswers: ['0, 0, 4000000000', '0,0,4000000000', '0 0 4000000000']
-      },
-      alternate: {
-        prompt: 'Alternate fresh exam (issued because primary key was viewed in Author Mode): compute exact outputs for [7, -15, 2], [], and [-2000000000, -2000000000] separated by commas.',
-        expectedAnswer: '-6, 0, -4000000000',
-        acceptedAnswers: ['-6, 0, -4000000000', '-6,0,-4000000000', '-6 0 -4000000000']
-      },
-      requireFields: ['proofText', 'complexityText', 'counterexampleText', 'codeEvidence']
     }
   },
 
@@ -168,19 +157,6 @@ export const AUTHORED_MODULES = {
         { id: 'A02-L2', title: 'Step-Limited Simulation Exercise', prompt: 'Implement a step-capped state machine with custom termination counter and boundary checks.' },
         { id: 'A02-DELAYED', title: '7-Day Fresh Control-Flow Transfer', prompt: 'Solve a fresh unseen simulation task >= 7 days later unaided.', isDelayedDemo: true }
       ]
-    },
-    exam: {
-      primary: {
-        prompt: 'Fresh start (not shown in visualizer): for n = 6, write the complete output sequence separated by single spaces.',
-        expectedAnswer: '6 3 10 5 16 8 4 2 1',
-        acceptedAnswers: ['6 3 10 5 16 8 4 2 1']
-      },
-      alternate: {
-        prompt: 'Alternate fresh exam: for n = 7, write the first 5 terms separated by single spaces (stopping after term 5).',
-        expectedAnswer: '7 22 11 34 17',
-        acceptedAnswers: ['7 22 11 34 17']
-      },
-      requireFields: ['proofText', 'complexityText', 'counterexampleText', 'codeEvidence']
     }
   },
 
@@ -234,21 +210,7 @@ export const AUTHORED_MODULES = {
       'Hint 3 (Overflow): With n = 2e5 and values up to 1e9, total cost can reach 2e14 — use 64-bit `cost`.',
       'Hint 4 (Reference): Stream in O(1) space updating `cost += running_max - x` whenever `x < running_max`.'
     ],
-    variation: 'Require strictly increasing output (`b[i] > b[i-1]`): for `[5, 5, 5]`, non-strict cost is `0` while strict cost is `3` (`5, 6, 7`).',
-    exam: {
-      primary: {
-        prompt: 'Fresh assessment input with negative and repeated values (different from visualizer): what is the minimum nondecreasing cost for [5, -2, 5, 1]?',
-        expectedAnswer: '11',
-        acceptedAnswers: ['11']
-      },
-      alternate: {
-        prompt: 'Alternate fresh exam: what is the minimum STRICTLY increasing cost for [4, 4, 2, 5]?',
-        expectedAnswer: '6',
-        acceptedAnswers: ['6'],
-        authorKeyNote: '4 -> 4 (+0), 4 -> 5 (+1), 2 -> 6 (+4), 5 -> 7 (+2)? Wait: 4, 5 (+1), 6 (+4), 7 (+2) = 7! Let us verify carefully!'
-      },
-      requireFields: ['proofText', 'complexityText', 'counterexampleText', 'codeEvidence']
-    }
+    variation: 'Require strictly increasing output (`b[i] > b[i-1]`): for `[5, 5, 5]`, non-strict cost is `0` while strict cost is `3` (`5, 6, 7`).'
   },
 
   A04: {
@@ -310,19 +272,6 @@ export const AUTHORED_MODULES = {
         { id: 'A04-L2', title: 'T90 020 or Overflow/Complexity Diagnosis', prompt: 'Solve Typical 90 020 (Log Inequality) safely in integers without floating-point precision error.' },
         { id: 'A04-DELAYED', title: '7-Day Fresh Complexity Transfer', prompt: 'Diagnose and fix a TLE/overflow bug on a fresh unseen problem >= 7 days later.', isDelayedDemo: true }
       ]
-    },
-    exam: {
-      primary: {
-        prompt: 'Fresh size (not shown in visualizer): how many exact pair comparisons does an all-pairs loop execute on n = 500 distinct elements?',
-        expectedAnswer: '124750',
-        acceptedAnswers: ['124750', '124,750']
-      },
-      alternate: {
-        prompt: 'Alternate fresh exam: how many exact pair comparisons does an all-pairs loop execute on n = 200 distinct elements?',
-        expectedAnswer: '19900',
-        acceptedAnswers: ['19900', '19,900']
-      },
-      requireFields: ['proofText', 'complexityText', 'counterexampleText', 'codeEvidence']
     }
   },
 
@@ -387,21 +336,6 @@ export const AUTHORED_MODULES = {
       'Hint 4 (Proof, Reference & Alternative): Keep T* in (lo, hi] until hi - lo == 1. Alternative: a min-heap simulates events in O(n + target log n) time and O(n) space — better only when target is tiny and n is huge.'
     ],
     variation: 'Delayed start: each machine i has nonnegative start delay d_i and period p_i. Contribution by time t is `floor(max(0, t - d_i) / p_i)`. Monotonicity survives; feasible upper bound becomes `min_i (d_i + p_i * target)` with checked arithmetic. Exact-equality search still fails when completions coincide.',
-    exam: {
-      primary: {
-        prompt: 'For machine periods [2, 7, 11] and demand 8, what is the earliest feasible completion time? You must also provide your proof, complexity, overflow counterexample, delayed-start adaptation, and local code/test evidence.',
-        expectedAnswer: '12',
-        acceptedAnswers: ['12'],
-        authorKeyNote: 'At t = 11: 5+1+1 = 7 < 8. At t = 12: 6+1+1 = 8 >= 8.'
-      },
-      alternate: {
-        prompt: 'Alternate fresh exam (issued because primary key was viewed in Author Mode): for machine periods [3, 4, 10] and demand 11, what is the earliest feasible completion time?',
-        expectedAnswer: '18',
-        acceptedAnswers: ['18'],
-        authorKeyNote: 'At t = 17: floor(17/3)+floor(17/4)+floor(17/10) = 5+4+1 = 10 < 11. At t = 18: 6+4+1 = 11 >= 11.'
-      },
-      requireFields: ['proofText', 'complexityText', 'counterexampleText', 'delayedStartText', 'codeEvidence']
-    },
     exposedPracticeIds: ['CSES:1620', 'CSES:1085', 'CSES:2422', 'AtCoder:typical90_a'],
     reviewPlan: [
       'Day 1: Reconstruct the false (lo) and true (hi) endpoints and half-open invariant from memory.',
@@ -412,11 +346,6 @@ export const AUTHORED_MODULES = {
     ]
   }
 };
-
-// Fix A03 alternate expected answer cleanly: [4, 4, 2, 5] -> strict: 4 (+0), 5 (+1), 6 (+4), 7 (+2) = 7!
-AUTHORED_MODULES.A03.exam.alternate.expectedAnswer = '7';
-AUTHORED_MODULES.A03.exam.alternate.acceptedAnswers = ['7'];
-AUTHORED_MODULES.A03.exam.alternate.authorKeyNote = '4->4 (+0), 4->5 (+1), 2->6 (+4), 5->7 (+2) => total 7.';
 
 function ensureProgressRow(storage, moduleId, now) {
   storage.db.prepare(
@@ -496,7 +425,7 @@ export function getLessonBundle(moduleId, catalog, storage, engine, { authorMode
   if (authorMode && authored && !progress.author_mode_exposed) {
     ensureProgressRow(storage, moduleId, now);
     storage.db.prepare(
-      `UPDATE module_progress SET author_mode_exposed = 1, exam_variant = 'alternate', updated_at = ? WHERE module_id = ?`
+      `UPDATE module_progress SET author_mode_exposed = 1, exam_variant = CASE exam_variant WHEN 'primary' THEN 'alternate' ELSE exam_variant END, updated_at = ? WHERE module_id = ?`
     ).run(now, moduleId);
     progress = storage.db.prepare('SELECT * FROM module_progress WHERE module_id = ?').get(moduleId);
     propagateLessonDisclosureToProblems(moduleId, 'code', catalog, storage, now);
@@ -530,20 +459,17 @@ export function getLessonBundle(moduleId, catalog, storage, engine, { authorMode
       }))
     : [];
 
-  const activeVariantKey = progress.exam_variant === 'alternate' ? 'alternate' : 'primary';
-  const activeExamSpec = authored ? authored.exam[activeVariantKey] : null;
-  const safeExam = authored
+  const activeVariantKey = progress.exam_variant || 'primary';
+  const examSpec = authored ? getMasteryExam(moduleId, activeVariantKey) : null;
+  const safeExam = examSpec
     ? {
         variant: activeVariantKey,
         primaryRetiredByAuthorMode: Boolean(progress.author_mode_exposed),
-        prompt: activeExamSpec.prompt,
-        requireFields: authored.exam.requireFields || [],
-        // Even in author mode, never leak the alternate variant's answer key!
-        ...(authorMode && activeVariantKey === 'primary'
-          ? { expectedAnswer: activeExamSpec.expectedAnswer, authorKeyNote: activeExamSpec.authorKeyNote || '' }
-          : authorMode
-            ? { primaryKeyRetiredNote: `Primary key (${authored.exam.primary.expectedAnswer}) was viewed in Author Mode and retired as practice. Complete the Alternate Fresh Exam below for mastery credit.` }
-            : {})
+        prompt: examSpec.prompt,
+        fields: examSpec.fields,
+        complexityNote: examSpec.complexityNote,
+        complexityChoices: examSpec.complexityChoices,
+        program: examSpec.program
       }
     : null;
 
@@ -777,14 +703,8 @@ export function recordLabExercise(moduleId, { exerciseId, codeEvidence = '', tes
         error: `Complete ${authored.labRequirements.distinctExercisesNeeded} distinct lab exercises first before attempting the 7-day delayed demonstration.`
       };
     }
-    const anchorIso = row.first_qualifying_at || priorNormal[0].completedAt;
-    const daysElapsed = engine.calendarDaysBetween(anchorIso, now);
-    if (daysElapsed < authored.labRequirements.delayedDemoDays) {
-      return {
-        recorded: false,
-        error: `Delayed demonstration requires at least ${authored.labRequirements.delayedDemoDays} full calendar days since prior qualifying evidence (only ${daysElapsed} day(s) elapsed).`
-      };
-    }
+    const wait = engine.checkRetentionDelay(moduleId, now);
+    if (!wait.ok) return { recorded: false, error: wait.reason };
     delayedQualified = true;
   }
 
@@ -808,139 +728,110 @@ export function recordLabExercise(moduleId, { exerciseId, codeEvidence = '', tes
 }
 
 /**
- * R01-02: Honest Mastery Exam Grading.
- * - Starts unrated (rejects missing rubric selections!).
- * - Separates numerical correctness, required written/code evidence, and self-assessment.
- * - Blank proof/code NEVER grants code_submitted = 1 or mastery pass!
- * - Uses alternate exam variant automatically if Author Mode exposed the primary key!
+ * Grade a mastery exam from checked evidence only (R02-03).
+ * The written proof is saved with the attempt but never scored. Self-ratings are ignored.
+ * `runTests(code, tests)` runs the submitted C++ program outside the app process.
  */
-export function gradeMasteryExam(moduleId, payload, storage, engine, now = new Date().toISOString()) {
-  const authored = AUTHORED_MODULES[moduleId];
-  if (!authored) throw new Error(`Module "${moduleId}" does not have an authored mastery exam yet.`);
+export async function gradeMasteryExam(moduleId, payload, storage, engine, now = new Date().toISOString(),
+  runTests = (code, tests) => runBatchTests({ lang: 'cpp', code, tests, timeLimitMs: 3000 }, { learnPack: true })) {
+  if (!AUTHORED_MODULES[moduleId]) throw new Error(`Module "${moduleId}" does not have an authored mastery exam yet.`);
   ensureProgressRow(storage, moduleId, now);
+  const readRow = () => storage.db.prepare(
+    'SELECT exam_variant, exam_passed, exam_rubric_json, first_qualifying_at FROM module_progress WHERE module_id = ?'
+  ).get(moduleId);
+  const variant = readRow().exam_variant || 'primary';
+  const exam = getMasteryExam(moduleId, variant);
+  const incomplete = (feedback) => ({
+    moduleId, variant, complete: false, passed: false, totalScore: null, maxScore: 10, checks: [],
+    gate: engine.recomputeModuleGate(moduleId), feedback
+  });
 
-  const row = storage.db.prepare('SELECT exam_variant, author_mode_exposed, first_qualifying_at FROM module_progress WHERE module_id = ?').get(moduleId);
-  const variantKey = row.exam_variant === 'alternate' ? 'alternate' : 'primary';
-  const examSpec = authored.exam[variantKey];
+  if (payload.variant && payload.variant !== variant) {
+    return incomplete('This exam was replaced by a newer one. Reload the lesson and answer the current input.');
+  }
 
-  const normalizedAns = String(payload.answer ?? '').trim().replace(/\s+/g, ' ');
-  const numericalCorrect = examSpec.acceptedAnswers.some((a) => a.toLowerCase() === normalizedAns.toLowerCase());
-
-  // 1. Validate required evidence fields (R01-02: blank proof/code NEVER gets credit!)
-  const proofText = String(payload.proofText ?? '').trim();
-  const complexityText = String(payload.complexityText ?? '').trim();
-  const counterexampleText = String(payload.counterexampleText ?? '').trim();
-  const delayedStartText = String(payload.delayedStartText ?? '').trim();
-  const codeEvidence = String(payload.codeEvidence ?? payload.codeNotes ?? '').trim();
-
-  const missingEvidence = [];
-  const req = authored.exam.requireFields || [];
-  if (req.includes('proofText') && proofText.length < 15) missingEvidence.push('written invariant / proof (at least 15 chars)');
-  if (req.includes('complexityText') && complexityText.length < 6) missingEvidence.push('time and auxiliary space complexity');
-  if (req.includes('counterexampleText') && counterexampleText.length < 10) missingEvidence.push('overflow or failure counterexample');
-  if (req.includes('delayedStartText') && delayedStartText.length < 12) missingEvidence.push('B08 delayed-start adaptation');
-  if (req.includes('codeEvidence') && codeEvidence.length < 15) missingEvidence.push('actual implementation snippet or external test/compile evidence');
-
-  // 2. Validate that all 5 rubric items were explicitly rated (never pre-filled!)
-  const dims = ['model', 'proof', 'complexity', 'implementation', 'debugging'];
-  const rawRubric = payload.rubric || {};
-  const unratedDims = dims.filter((d) => rawRubric[d] === undefined || rawRubric[d] === null || rawRubric[d] === '');
-
-  if (missingEvidence.length > 0 || unratedDims.length > 0) {
-    // Numerical feedback ONLY — do NOT set code_submitted = 1 and do NOT award exam pass!
-    const repairItems = [
-      ...missingEvidence.map((m) => `Supply ${m}`),
-      ...unratedDims.map((d) => `Rate "${d}" explicitly (0–2)`)
-    ];
+  const text = (key) => String(payload[key] ?? '').trim();
+  const missing = [
+    !text('answer') && 'computed answer',
+    ...exam.fields.map((f) => !text(f.key) && f.label.toLowerCase()),
+    !text('time') && 'time complexity',
+    !text('space') && 'extra space',
+    !text('code') && 'C++ program'
+  ].filter(Boolean);
+  if (missing.length > 0) {
     storage.db.prepare(
       `UPDATE module_progress SET status = CASE WHEN status = 'not_started' THEN 'learning' ELSE status END, updated_at = ? WHERE module_id = ?`
     ).run(now, moduleId);
-
-    return {
-      moduleId,
-      variant: variantKey,
-      numericalCorrect,
-      evidenceComplete: missingEvidence.length === 0,
-      rubricComplete: unratedDims.length === 0,
-      missingEvidence,
-      unratedDims,
-      totalScore: null,
-      maxScore: 10,
-      passed: false,
-      codeCredited: false,
-      gate: engine.recomputeModuleGate(moduleId),
-      feedback: numericalCorrect
-        ? `Numerical answer is correct, but mastery credit requires complete evidence and explicit self-assessment. Missing: ${repairItems.join('; ')}.`
-        : `Numerical answer is incorrect and required evidence is incomplete (${repairItems.join('; ')}). Review the derivation and counterexamples before retrying.`
-    };
+    return incomplete(`Not graded yet. Still empty: ${missing.join(', ')}.`);
   }
 
-  const clamp2 = (v) => Math.max(0, Math.min(2, Math.floor(Number(v))));
-  const scoredRubric = {
-    model: numericalCorrect ? clamp2(rawRubric.model) : 0,
-    proof: clamp2(rawRubric.proof),
-    complexity: clamp2(rawRubric.complexity),
-    implementation: clamp2(rawRubric.implementation),
-    debugging: clamp2(rawRubric.debugging)
-  };
-  const totalScore = Object.values(scoredRubric).reduce((a, b) => a + b, 0);
+  const tests = exam.programTests();
+  const run = await runTests(text('code'), tests);
+  if (run.status === 'UNAVAILABLE') return incomplete('No C++ compiler was found, so the program cannot be checked. Nothing was graded.');
+  // The exam may have been answered or replaced in another window while the program was running.
+  const row = readRow();
+  if ((row.exam_variant || 'primary') !== variant) return incomplete('This exam was replaced while the program was running. Reload the lesson.');
 
-  const passed =
-    numericalCorrect &&
-    totalScore >= 8 &&
-    scoredRubric.model === 2 &&
-    scoredRubric.proof === 2 &&
-    scoredRubric.implementation === 2;
+  const wrongFields = exam.fields.filter((f) => !exam.checkField(f.key, payload[f.key]));
+  const fieldOk = (key) => !wrongFields.some((f) => f.key === key);
+  const answerOk = exam.checkAnswer(payload.answer);
+  const delayedOk = fieldOk('delayed');
+  const complexity = exam.complexityMarks(text('time'), text('space'));
+  const firstFailure = (run.results || []).findIndex((r) => r.status !== 'AC');
+  const allPassed = run.compileOk && run.total === tests.length && run.passed === run.total;
+  const checks = [
+    { dim: 'model', marks: answerOk && delayedOk ? 2 : 0, note: !answerOk ? 'The computed answer is wrong.' : delayedOk ? 'Computed answer is correct.' : 'The delayed start answer is wrong.' },
+    { dim: 'proof', marks: fieldOk('proof') ? 2 : 0, note: fieldOk('proof') ? 'Every value of the certificate holds.' : 'At least one value does not match the invariant.' },
+    { dim: 'complexity', marks: complexity, note: ['Time and extra space are both wrong.', 'One of time and extra space is wrong.', 'Time and extra space are correct.'][complexity] },
+    {
+      dim: 'implementation',
+      marks: allPassed ? 2 : firstFailure > 0 ? 1 : 0,
+      note: !run.compileOk ? 'The program does not compile.'
+        : allPassed ? `The program passed all ${tests.length} tests.`
+          : `The program passed ${run.passed} of ${tests.length} tests. First failure: test ${firstFailure + 1} (${run.results[firstFailure]?.status || 'not run'}).`
+    },
+    { dim: 'debugging', marks: fieldOk('debugging') ? 2 : 0, note: fieldOk('debugging') ? 'The failure case works.' : 'This case does not cause the failure that was asked for.' }
+  ];
+  const marks = Object.fromEntries(checks.map((c) => [c.dim, c.marks]));
+  const totalScore = checks.reduce((acc, c) => acc + c.marks, 0);
+  const passed = totalScore >= 8 && marks.model === 2 && marks.proof === 2 && marks.implementation === 2;
 
-  const firstQual = passed ? (row.first_qualifying_at || now) : row.first_qualifying_at;
-
-  storage.db.prepare(
-    `UPDATE module_progress
-     SET exam_score = ?, exam_rubric_json = ?, exam_passed = ?, code_submitted = 1,
-         first_qualifying_at = ?,
-         notes = ?,
-         status = CASE WHEN ? = 1 THEN status ELSE 'due_for_repair' END,
-         updated_at = ?
-     WHERE module_id = ?`
-  ).run(
-    totalScore,
-    JSON.stringify({
-      variant: variantKey,
-      ...scoredRubric,
-      numericalCorrect,
-      proofText,
-      complexityText,
-      counterexampleText,
-      delayedStartText,
-      codeEvidence
-    }),
-    passed ? 1 : 0,
-    firstQual,
-    codeEvidence,
-    passed ? 1 : 0,
-    now,
-    moduleId
-  );
+  // A failed retake uses up its input but does not take back an exam that was already passed.
+  if (passed || !row.exam_passed) {
+    const passedAt = passed ? (safeJsonParse(row.exam_rubric_json, {}).passedAt || now) : undefined;
+    const evidence = Object.fromEntries(['answer', 'time', 'space', 'code', 'proofText', ...exam.fields.map((f) => f.key)].map((k) => [k, text(k)]));
+    storage.db.prepare(
+      `UPDATE module_progress
+       SET exam_score = ?, exam_rubric_json = ?, exam_passed = ?, code_submitted = 1,
+           first_qualifying_at = ?, notes = ?, updated_at = ?
+       WHERE module_id = ?`
+    ).run(
+      totalScore,
+      JSON.stringify({ variant, marks, checks, evidence, passedAt }),
+      passed ? 1 : 0,
+      passed ? (row.first_qualifying_at || now) : row.first_qualifying_at,
+      evidence.code,
+      now,
+      moduleId
+    );
+  }
+  if (!passed) {
+    storage.db.prepare('UPDATE module_progress SET exam_variant = ? WHERE module_id = ?').run(nextExamVariant(variant), moduleId);
+  }
 
   const gate = engine.recomputeModuleGate(moduleId);
-
   return {
     moduleId,
-    variant: variantKey,
-    numericalCorrect,
-    evidenceComplete: true,
-    rubricComplete: true,
-    rubric: scoredRubric,
+    variant,
+    complete: true,
+    checks,
     totalScore,
     maxScore: 10,
     passed,
-    codeCredited: true,
     gate,
-    feedback: !numericalCorrect
-      ? 'Numerical answer is incorrect — wrong answers cannot award mastery credit. Repair the predicate/bounds and retry.'
-      : passed
-        ? `Mastery exam passed (${totalScore}/10, variant: ${variantKey}). Module status: ${gate.statusLabel}.`
-        : `Score ${totalScore}/10 did not meet the 8/10 gate with full model, proof, and implementation credit. Targeted repair scheduled.`
+    feedback: passed
+      ? `Mastery exam passed (${totalScore}/10). Module status: ${gate.statusLabel}.`
+      : `Score ${totalScore}/10. Passing needs 8/10 with full marks for answer, invariant and program. The next attempt gets new input.`
   };
 }
 

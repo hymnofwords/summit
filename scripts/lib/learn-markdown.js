@@ -16,7 +16,7 @@ export const CALLOUT_KINDS = {
   hard: 'Hard part'
 };
 
-export const ALLOWED_FENCE_LANGS = new Set(['text', 'pseudo', 'input', 'output']);
+export const ALLOWED_FENCE_LANGS = new Set(['text', 'pseudo', 'input', 'output', 'sql', 'python', 'asm', 'bash', 'html', 'js']);
 export const ALLOWED_INLINE_HTML_TAGS = new Set(['kbd', 'sub', 'sup', 'br']);
 export const ALLOWED_DETAILS_CLASSES = new Set(['answer', 'spoiler', 'proof']);
 

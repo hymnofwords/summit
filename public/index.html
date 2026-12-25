@@ -4,13 +4,81 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Summit 2.0 · Competitive Programming Coach</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/entered.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
+  <section id="fx-opening" aria-label="Summit 2.0">
+    <video id="fx-open-film" class="fx-open-film" muted loop playsinline preload="none" poster="/media/opening-poster.jpg" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+    <div class="fx-open-card">
+    <div class="fx-open-head">
+    <div class="fx-open-mark">
+      <div class="fx-open-corona" aria-hidden="true"></div>
+      <svg class="fx-logo" viewBox="0 0 400 400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="lg-ring" x1="70" y1="50" x2="330" y2="350" gradientUnits="userSpaceOnUse" gradientTransform="rotate(128 200 200)">
+            <stop offset="0" stop-color="#f2dfc4"/><stop offset=".2" stop-color="#f7b267"/><stop offset=".46" stop-color="#ea8834"/>
+            <stop offset=".72" stop-color="#1b6599"/><stop offset="1" stop-color="#092038"/>
+          </linearGradient>
+          <linearGradient id="lg-sky" x1="0" y1="50" x2="0" y2="330" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#030508"/><stop offset=".5" stop-color="#071a2d"/><stop offset=".82" stop-color="#12466e"/><stop offset="1" stop-color="#1b6599"/>
+          </linearGradient>
+          <radialGradient id="lg-sun" cx="262" cy="196" r="120" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff3de"/><stop offset=".13" stop-color="#f7dcb4"/><stop offset=".3" stop-color="#f7b267" stop-opacity=".78"/>
+            <stop offset=".62" stop-color="#ea8834" stop-opacity=".24"/><stop offset="1" stop-color="#ea8834" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="lg-lit" x1="250" y1="96" x2="262" y2="330" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#fff0d8"/><stop offset=".22" stop-color="#f7dcb4"/><stop offset=".5" stop-color="#f7b267"/><stop offset=".78" stop-color="#ea8834"/><stop offset="1" stop-color="#b84d0e"/>
+          </linearGradient>
+          <linearGradient id="lg-shade" x1="190" y1="96" x2="110" y2="330" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#2a75a8"/><stop offset=".4" stop-color="#134468"/><stop offset="1" stop-color="#061423"/>
+          </linearGradient>
+          <linearGradient id="lg-far" x1="0" y1="190" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#1d5f8d"/><stop offset="1" stop-color="#0a2740"/>
+          </linearGradient>
+          <radialGradient id="lg-flare" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#fff7ec"/><stop offset=".25" stop-color="#f7dcb4" stop-opacity=".85"/><stop offset="1" stop-color="#f7b267" stop-opacity="0"/>
+          </radialGradient>
+          <clipPath id="lg-disc"><circle cx="200" cy="200" r="150"/></clipPath>
+        </defs>
+        <circle class="fx-logo-hair" cx="200" cy="200" r="181" fill="none" stroke="#f2dfc4" stroke-opacity=".2" stroke-width="1"/>
+        <circle class="fx-logo-ring" cx="200" cy="200" r="162" fill="none" stroke="url(#lg-ring)" stroke-width="11" stroke-linecap="round" pathLength="1000" transform="rotate(-128 200 200)"/>
+        <g clip-path="url(#lg-disc)">
+          <circle class="fx-logo-sky" cx="200" cy="200" r="151" fill="url(#lg-sky)"/>
+          <g class="fx-logo-stars" fill="#f2dfc4">
+            <circle cx="118" cy="118" r="1.7"/><circle cx="150" cy="84" r="1.2"/><circle cx="96" cy="160" r="1.1"/><circle cx="140" cy="142" r="1"/><circle cx="244" cy="74" r="1.3"/><circle cx="284" cy="112" r="1"/><circle cx="176" cy="66" r="1"/><circle cx="78" cy="196" r="1"/>
+          </g>
+          <circle class="fx-logo-sun" cx="262" cy="196" r="120" fill="url(#lg-sun)"/>
+          <path class="fx-logo-far" fill="url(#lg-far)" d="M30 330 88 236 112 256 142 214 196 290 262 226 288 250 318 206 380 330Z"/>
+          <g class="fx-logo-peak">
+            <path fill="url(#lg-shade)" d="M204 96 188 130 176 142 158 178 146 186 118 238 100 252 52 344H218L196 300 210 262 192 226 208 186 196 154Z"/>
+            <path fill="url(#lg-lit)" d="M204 96 222 128 232 134 250 174 264 184 286 230 302 242 352 344H218L196 300 210 262 192 226 208 186 196 154Z"/>
+            <path fill="#fff7ec" fill-opacity=".5" d="M204 96 222 128 232 134 239 150 226 144 220 158 212 146 203 168 196 154Z"/>
+            <path fill="#4fa1d6" fill-opacity=".42" d="M204 96 188 130 176 142 168 158 180 152 184 164 196 154Z"/>
+            <path fill="#b84d0e" fill-opacity=".42" d="M250 174 264 184 286 230 302 242 352 344H300L276 292 282 262 256 226 262 204Z"/>
+            <path fill="#030508" fill-opacity=".3" d="M158 178 146 186 118 238 100 252 52 344H112L134 288 128 266 154 224 150 204Z"/>
+            <path fill="none" stroke="#fff0d8" stroke-opacity=".75" stroke-width="1.6" stroke-linejoin="round" d="M204 96 196 154 208 186 192 226 210 262 196 300 218 344"/>
+          </g>
+          <path class="fx-logo-route" fill="none" stroke="#fff7ec" stroke-width="2.7" stroke-linecap="round" pathLength="1000" d="M262 322L292.2 304.5Q300 300 291.5 296.9L242.5 279.1Q234 276 241.7 271.3L272.3 252.7Q280 248 271.8 244.2L236.2 227.8Q228 224 235.0 218.3L253.0 203.7Q260 198 251.9 194.1L226.1 181.9Q218 178 223.8 171.1L232.2 160.9Q238 154 230.2 149.4L216.8 141.6Q209 137 207.6 128.1L204.5 108"/>
+          <path class="fx-logo-near" fill="#04080f" d="M30 360V318L78 292 112 308 150 284 196 312 244 290 282 308 326 286 376 316V360Z"/>
+        </g>
+        <g class="fx-logo-beacon">
+          <circle cx="204" cy="94" r="30" fill="url(#lg-flare)"/>
+          <path fill="#fffaf2" d="M204 72 207.2 90.8 226 94 207.2 97.2 204 116 200.8 97.2 182 94 200.8 90.8Z"/>
+        </g>
+      </svg>
+    </div>
+    <div class="fx-open-word" role="img" aria-label="Summit"><span aria-hidden="true">S</span><span aria-hidden="true">U</span><span aria-hidden="true">M</span><span aria-hidden="true">M</span><span aria-hidden="true">I</span><span aria-hidden="true">T</span></div>
+    </div>
+    <div class="fx-open-slot"><div id="fx-open-panel" class="fx-open-panel"></div></div>
+    </div>
+  </section>
+
   <div id="contest-lock-banner" class="contest-banner hidden" role="alert">
-    <span><strong>FAIR MODE ACTIVE</strong> — Timed round in progress (<span id="banner-clock">--:--</span> remaining). Lessons, hints, notes, and exports are locked.</span>
+    <span><strong>FAIR MODE ACTIVE</strong> — Timed round in progress (<span id="banner-clock">--:--</span> remaining). The Ladder, Today, Learn, local books, lessons, hints, notes and exports are locked.</span>
     <button type="button" id="banner-open-contest" class="btn btn-sm btn-warning">Return to Contest Room</button>
   </div>
 
@@ -33,36 +101,39 @@
         <div class="brand-mark" aria-hidden="true"></div>
         <div>
           <div class="brand-title">Summit 2.0</div>
-          <div class="brand-sub">0 → 2600+ Offline Coach</div>
+          <div class="brand-sub">Offline Coach</div>
         </div>
       </div>
 
-      <nav class="nav-list" id="primary-nav">
-        <button type="button" class="nav-btn" data-view="ladder"><span class="nav-ico" aria-hidden="true">◈</span><span>0 → 2600 Ladder</span></button>
-        <button type="button" class="nav-btn" data-view="today"><span class="nav-ico" aria-hidden="true">◎</span><span>Today</span><span id="nav-day-badge" class="badge hidden">D1</span></button>
-        <button type="button" class="nav-btn" id="nav-setup-btn" data-view="setup"><span class="nav-ico" aria-hidden="true">▸</span><span>Setup &amp; Level</span></button>
-        <button type="button" class="nav-btn" data-view="path"><span class="nav-ico" aria-hidden="true">❖</span><span>Path &amp; Lessons</span></button>
-        <button type="button" class="nav-btn" data-view="learn"><span class="nav-ico" aria-hidden="true">◫</span><span>Learn</span></button>
-        <button type="button" class="nav-btn" data-view="library"><span class="nav-ico" aria-hidden="true">▤</span><span>Problem Library</span></button>
-        <button type="button" class="nav-btn" data-view="practice"><span class="nav-ico" aria-hidden="true">✎</span><span>Practice &amp; Notebook</span></button>
-        <button type="button" class="nav-btn" data-view="contests"><span class="nav-ico" aria-hidden="true">◷</span><span>Contest Room</span></button>
-        <button type="button" class="nav-btn" data-view="progress"><span class="nav-ico" aria-hidden="true">◔</span><span>Review &amp; Progress</span><span id="nav-review-badge" class="badge hidden">0</span></button>
-        <button type="button" class="nav-btn" data-view="account"><span class="nav-ico" aria-hidden="true">◉</span><span>Account</span></button>
-        <button type="button" class="nav-btn" data-view="settings"><span class="nav-ico" aria-hidden="true">⚙</span><span>Settings &amp; Backup</span></button>
-      </nav>
-
-      <div class="sidebar-quick" id="sidebar-quick-panel">
-        <div class="sidebar-quick-title">Ready Lessons</div>
-        <button type="button" class="quick-link" data-lesson="A01">A01 · Setup &amp; First Sum</button>
-        <button type="button" class="quick-link" data-lesson="A02">A02 · Control Flow</button>
-        <button type="button" class="quick-link" data-lesson="A03">A03 · Sequences &amp; Types</button>
-        <button type="button" class="quick-link" data-lesson="A04">A04 · Complexity Lab</button>
-        <button type="button" class="quick-link quick-pilot" data-lesson="B08">B08 · Binary Search Pilot ★</button>
+      <div class="sidebar-scroll">
+        <nav class="nav-list" id="primary-nav">
+          <div class="nav-group">Study</div>
+          <button type="button" class="nav-btn" data-view="today"><span class="nav-ico" aria-hidden="true">◎</span><span>Today</span><span id="nav-day-badge" class="badge hidden">D1</span></button>
+          <button type="button" class="nav-btn" data-view="ladder"><span class="nav-ico" aria-hidden="true">◈</span><span>The Ladder</span></button>
+          <button type="button" class="nav-btn" data-view="learn"><span class="nav-ico" aria-hidden="true">◫</span><span>Learn</span></button>
+          <button type="button" class="nav-btn" data-view="path"><span class="nav-ico" aria-hidden="true">❖</span><span>Path &amp; Lessons</span></button>
+          <div class="nav-group">Practice</div>
+          <button type="button" class="nav-btn" data-view="library"><span class="nav-ico" aria-hidden="true">▤</span><span>Problem Library</span></button>
+          <button type="button" class="nav-btn" data-view="practice"><span class="nav-ico" aria-hidden="true">✎</span><span>Practice &amp; Notebook</span></button>
+          <button type="button" class="nav-btn" data-view="contests"><span class="nav-ico" aria-hidden="true">◷</span><span>Contest Room</span></button>
+          <button type="button" class="nav-btn" data-view="progress"><span class="nav-ico" aria-hidden="true">◔</span><span>Review &amp; Progress</span><span id="nav-review-badge" class="badge hidden">0</span></button>
+          <div class="nav-group">Tools</div>
+          <button type="button" class="nav-btn" id="nav-terminal"><span class="nav-ico" aria-hidden="true">❯</span><span>Terminal</span></button>
+        </nav>
+        <div class="sidebar-quick hidden" id="sidebar-quick-panel" aria-live="polite"></div>
       </div>
 
-      <button type="button" class="sidebar-foot sidebar-account-trigger" id="sidebar-profile-meta" title="Open Account">
-        Loading local account…
-      </button>
+      <div class="user-area">
+        <div id="user-menu" class="user-menu hidden" role="menu" aria-label="Your account">
+          <button type="button" role="menuitem" data-menu="profile">Profile</button>
+          <button type="button" role="menuitem" data-menu="level">Change level</button>
+          <button type="button" role="menuitem" data-menu="">Settings</button>
+          <hr>
+          <button type="button" role="menuitem" data-menu="accounts">Switch account</button>
+          <button type="button" role="menuitem" data-menu="sign-out">Sign out</button>
+        </div>
+        <button type="button" id="user-menu-btn" class="user-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="user-menu">Loading…</button>
+      </div>
     </aside>
 
     <main id="main-content" class="main" tabindex="-1">

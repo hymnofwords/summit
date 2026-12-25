@@ -4,16 +4,24 @@ import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadCatalog, sanitizeProblemForView, isAllowlistedUrl } from './core/catalog.js';
+import { SavedStatements } from './core/saved-statements.js';
+import { LANGUAGES, Translator } from './core/translator.js';
+import { formatStatementHtml, formatStatementText, statementLimits } from './core/statement-html.js';
 import { loadLadder } from './core/ladder.js';
+import { loadDsa } from './core/dsa.js';
+import { loadQuant } from './core/quant.js';
+import { lessonLinks, lessonsOfDay } from './core/day-lessons.js';
+import { createDayPlanner } from './core/day-plan.js';
 import { loadLearn, ARTICLE_ID_RE, SECTION_ID_RE, SHELF_ID_RE, CARD_ID_RE, BOOK_CODE_RE } from './core/learn.js';
 import { BookManager, resolveSafeSubpath, servePdfWithRange } from './core/book-reader.js';
-import { SummitStorage } from './core/storage.js';
+import { APP_VERSION, SummitStorage } from './core/storage.js';
 import { SummitEngine, BEGINNER_FOURTEEN_SESSIONS } from './core/engine.js';
 import {
   TEMPLATES as IDE_TEMPLATES,
   detectToolchains,
   extractSamplesFromHtml,
   extractSamplesFromText,
+  judgeNote,
   listLearnPracticePacks,
   getLearnPracticeTests
 } from './core/runner.js';
@@ -36,10 +44,23 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.resolve(__dirname, '../public');
 
+/* The editor's slow first questions (which compilers, which practice packs) are answered
+   while the login screen is up, not when the first problem is opened. */
+let ideWarmed = false;
+function warmIde() {
+  if (ideWarmed) return;
+  ideWarmed = true;
+  setTimeout(() => {
+    detectToolchains();
+    listLearnPracticePacks(path.resolve(__dirname, '..'));
+  }, 1000).unref();
+}
+
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.js': 'application/javascript; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.woff2': 'font/woff2',
@@ -47,11 +68,12 @@ const MIME_TYPES = {
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
-  '.gif': 'image/gif'
+  '.gif': 'image/gif',
+  '.mp4': 'video/mp4'
 };
 
 const DEFAULT_OFFLINE_LIBRARY_DIR = process.env.SUMMIT_LIBRARY_DIR
-  || 'C:\\Users\\clayg\\OneDrive\\Documents\\Summit Plan\\Summit Library\\Collection';
+  || path.resolve(__dirname, '..', '..', 'Summit Library', 'Collection');
 const DEFAULT_BOOKS_DIR = process.env.SUMMIT_BOOKS_DIR
   || path.resolve(__dirname, '..', '..', 'Books');
 
@@ -127,51 +149,13 @@ function sanitizeLocalHtmlSnippet(rawHtml, anchor = '', { spoilerFree = true } =
   // Ensure external links inside statements open safely in a new tab without replacing the app
   snippet = snippet.replace(/<a\s+([^>]*href="https?:\/\/[^"]*"[^>]*)>/gi, '<a $1 target="_blank" rel="noopener noreferrer">');
 
-  // Clean Codeforces $$$...$$$ math delimiters into readable inline code chips
-  snippet = snippet.replace(/\$\$\$([\s\S]*?)\$\$\$/g, (_, expr) => `<code class="math-chip">${expr}</code>`);
-  return snippet;
+  return formatStatementHtml(snippet);
 }
 
-function renderExtraStatementHtml(extra) {
-  const parts = [];
-  if (extra.time_limit || extra.memory_limit) {
-    const pills = [];
-    if (extra.time_limit) pills.push(`<span class="pill">Time limit: ${escapeHtml(extra.time_limit)}</span>`);
-    if (extra.memory_limit) pills.push(`<span class="pill">Memory limit: ${escapeHtml(extra.memory_limit)}</span>`);
-    parts.push(`<div class="row" style="margin-bottom:10px">${pills.join(' ')}</div>`);
-  }
-
-  // Split around fenced code blocks (```...```) so code samples stay verbatim
-  const text = String(extra.content_text || '').replace(/\r\n/g, '\n').trim();
-  const segments = text.split(/(```[\s\S]*?```)/g);
-
-  for (const seg of segments) {
-    if (!seg) continue;
-    if (seg.startsWith('```') && seg.endsWith('```')) {
-      const inner = seg.replace(/^```[^\n]*\n?/, '').replace(/```$/, '');
-      parts.push(`<pre><code>${escapeHtml(inner.trimEnd())}</code></pre>`);
-      continue;
-    }
-    const blocks = seg.split(/\n{2,}/);
-    for (const rawBlock of blocks) {
-      const b = rawBlock.trim();
-      if (!b) continue;
-      if (/^#{1,4}\s+/.test(b) && !b.includes('\n')) {
-        const heading = b.replace(/^#{1,4}\s+/, '');
-        parts.push(`<h4>${escapeHtml(heading)}</h4>`);
-        continue;
-      }
-      let safe = escapeHtml(b);
-      // Format $$$...$$$ and inline $...$ math expressions into math chips
-      safe = safe.replace(/\$\$\$([\s\S]*?)\$\$\$/g, (_, expr) => `<code class="math-chip">${expr}</code>`);
-      safe = safe.replace(/\$([^$\n]{1,120})\$/g, (_, expr) => `<code class="math-chip">${expr}</code>`);
-      safe = safe.replace(/\*\*([^*\n]{1,120})\*\*/g, '<strong>$1</strong>');
-      safe = safe.replace(/`([^`\n]{1,120})`/g, '<code>$1</code>');
-      safe = safe.replace(/\n/g, '<br>');
-      parts.push(`<p>${safe}</p>`);
-    }
-  }
-  return parts.join('\n');
+/** Limits above the body. `body` is formatted HTML. */
+function withLimits(record, body) {
+  const pills = statementLimits(record).map(([label, value]) => `<span class="pill">${label}: ${escapeHtml(value)}</span>`);
+  return (pills.length ? `<div class="row" style="margin-bottom:10px">${pills.join(' ')}</div>\n` : '') + body;
 }
 
 // Compilation and synchronous child processes stay off the HTTP event loop.
@@ -206,6 +190,65 @@ function serveIdeRun(res, operation, body, stream, pack, isLocked) {
   });
 }
 
+/** Run an exam program on its tests in the judge worker. */
+function runExamProgram(code, tests) {
+  return new Promise((resolve, reject) => {
+    const job = new Worker(new URL('./core/ide-worker.js', import.meta.url), {
+      workerData: {
+        operation: 'run-learn-pack',
+        body: { lang: 'cpp', code, timeLimitMs: 3000 },
+        stop: new Int32Array(new SharedArrayBuffer(4)),
+        pack: { tests }
+      }
+    });
+    let final;
+    job.on('message', (message) => { final = message; });
+    job.once('error', reject);
+    job.once('exit', () => (final?.result ? resolve(final.result) : reject(new Error(final?.error || 'Judge ended before returning a result.'))));
+  });
+}
+
+/** Submitted source runs on this computer: accept it only from this local, same-origin window. */
+function isLocalJsonRequest(req, res) {
+  const host = req.headers.host || '';
+  if (!/^(?:localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/i.test(host)
+      || (req.headers.origin && req.headers.origin !== `http://${host}`)
+      || (req.headers['sec-fetch-site'] && !['same-origin', 'none'].includes(req.headers['sec-fetch-site']))) {
+    sendJson(res, 403, { error: 'Run code from this local Summit window.' });
+    return false;
+  }
+  if (!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type'] || '')) {
+    sendJson(res, 415, { error: 'IDE requests require JSON.' });
+    return false;
+  }
+  return true;
+}
+
+const safeJsonList = (text) => { try { return JSON.parse(text || '[]'); } catch { return []; } };
+
+/** The calendar part of the day tracker: no lesson content and no private notes. */
+function daySummary(t) {
+  return t && {
+    startDate: t.startDate,
+    todayDate: t.todayDate,
+    calendarDay: t.calendarDay,
+    nextUncompletedDay: t.nextUncompletedDay,
+    totalDays: t.totalDays,
+    weekNumber: t.weekNumber,
+    phaseNumber: t.phaseNumber,
+    phaseShort: t.phaseShort,
+    completedDaysCount: t.completedDaysCount,
+    isTodayCompleted: t.isTodayCompleted,
+    missedDaysCount: t.missedDaysCount
+  };
+}
+
+/** Reads an optional Ladder level from a request. Undefined when absent, null when it is not one. */
+function readLevel(ladder, value) {
+  if (value === undefined || value === null || value === '') return undefined;
+  return ladder?.levels[Number(value)] ?? null;
+}
+
 export function createSummitApp({
   dataDir = null,
   catalogPath = undefined,
@@ -213,17 +256,41 @@ export function createSummitApp({
   libraryDir = DEFAULT_OFFLINE_LIBRARY_DIR,
   learnDbPath = undefined,
   booksDir = DEFAULT_BOOKS_DIR,
+  quantDir = undefined,
+  quantBooksDir = undefined,
   nowFn = () => new Date()
 } = {}) {
   const catalog = loadCatalog(catalogPath, catalogDbPath);
   const ladder = loadLadder();
+  const dsa = loadDsa();
+  const quant = loadQuant({
+    ...(quantDir ? { quantDir } : {}),
+    ...(quantBooksDir !== undefined ? { quantBooksDir } : {})
+  });
   const learn = loadLearn(learnDbPath);
   const bookManager = new BookManager(booksDir);
   const storage = new SummitStorage(dataDir);
-  const engine = new SummitEngine(storage, catalog, { nowFn });
+  const savedStatements = new SavedStatements(storage.rootDir);
+  const translator = new Translator(storage.rootDir);
+  const engine = new SummitEngine(storage, catalog, { nowFn, learnTasks: (moduleId) => learn.moduleProblemIds(moduleId) });
   const offlineLibraryDir = libraryDir && existsSync(libraryDir) ? path.resolve(libraryDir) : null;
 
-  let judgeBusy = false;
+  const planDay = ladder ? createDayPlanner(ladder, catalog, learn) : null;
+  const planDays = (days) => {
+    const options = {
+      solved: new Set(storage.db.prepare("SELECT DISTINCT problem_id FROM attempts WHERE verdict = 'AC'").all().map((r) => r.problem_id)),
+      band: storage.getProfile().practice_band,
+      includeDrafts: storage.getLearnSettings().showDrafts
+    };
+    return days.map((day) => planDay(day, options));
+  };
+
+  const applyLevel = (level, startDate) => {
+    ladder.setLevel(storage, level.phase, { startDate, todayDate: engine.todayKey(), nowIso: engine.nowIso() });
+    engine.applyManualPlacement({ startingStage: level.stage, practiceBand: level.band, reason: `Ladder level: ${level.name}` });
+  };
+
+  let judgeJob = null;
   const server = http.createServer(async (req, res) => {
     try {
       const url = new URL(req.url, 'http://127.0.0.1');
@@ -237,12 +304,19 @@ export function createSummitApp({
       const runningContest = engine.getRunningContest();
       const contestActive = Boolean(runningContest && runningContest.status === 'running');
 
+      // A window opened under another account must not save into the active one.
+      const windowAccount = req.headers['x-summit-account'];
+      if (method !== 'GET' && windowAccount && !pathname.startsWith('/api/accounts')
+        && windowAccount !== storage.accountRegistry.activeAccountId) {
+        return sendJson(res, 409, { error: 'This window belongs to another account. Nothing was saved. Reload the window to continue.' });
+      }
+
       // ==================== HEALTH & BOOTSTRAP ====================
       if (method === 'GET' && pathname === '/api/health') {
         return sendJson(res, 200, {
           ok: true,
           app: 'Summit 2.0',
-          version: '2.1.0',
+          version: APP_VERSION,
           catalogSchema: catalog.schema,
           inventory: catalog.inventory,
           dataDir: storage.dataDir,
@@ -251,23 +325,11 @@ export function createSummitApp({
       }
 
       if (method === 'GET' && pathname === '/api/bootstrap') {
+        warmIde();
         const profile = storage.getProfile();
         const todayDate = engine.todayKey();
         const account = storage.getAccountState(todayDate, engine.nowIso());
-        const dayTrackerFull = ladder ? ladder.getDayTracker(storage, { startDate: account.startDate, todayDate }) : null;
-        const dayTracker = dayTrackerFull ? {
-          startDate: dayTrackerFull.startDate,
-          todayDate: dayTrackerFull.todayDate,
-          calendarDay: dayTrackerFull.calendarDay,
-          nextUncompletedDay: dayTrackerFull.nextUncompletedDay,
-          totalDays: dayTrackerFull.totalDays,
-          weekNumber: dayTrackerFull.weekNumber,
-          phaseNumber: dayTrackerFull.phaseNumber,
-          phaseShort: dayTrackerFull.phaseShort,
-          completedDaysCount: dayTrackerFull.completedDaysCount,
-          isTodayCompleted: dayTrackerFull.isTodayCompleted,
-          missedDaysCount: dayTrackerFull.missedDaysCount
-        } : null;
+        const dayTracker = ladder ? daySummary(ladder.getDayTracker(storage, { startDate: account.startDate, todayDate })) : null;
         const activeTimers = storage.db.prepare('SELECT * FROM active_timers').all();
         const reviews = engine.getReviewQueue();
         const needsOnboarding = !profile.setup_completed && !profile.setup_blocked && profile.placement_status === 'not_started';
@@ -282,6 +344,9 @@ export function createSummitApp({
           hasFullLibrary: catalog.hasFullLibrary,
           offlineLibraryAvailable: Boolean(offlineLibraryDir),
           stages: catalog.stages,
+          levels: ladder ? ladder.levels.map(({ phase, name, about, startDay, endDay }) => ({ phase, name, about, startDay, endDay })) : [],
+          dayLessons: contestActive || !dayTracker ? null : lessonsOfDay(ladder, learn, dayTracker.calendarDay, { includeDrafts: storage.getLearnSettings().showDrafts }),
+          version: APP_VERSION,
           contestActive,
           runningContestId: contestActive ? runningContest.id : null,
           runningContestRemainingSec: contestActive ? Math.max(0, Math.floor((new Date(runningContest.expires_at).getTime() - engine.nowFn().getTime()) / 1000)) : 0,
@@ -289,7 +354,8 @@ export function createSummitApp({
           dueReviewCount: reviews.dueCount,
           beginnerSessions: BEGINNER_FOURTEEN_SESSIONS,
           archiveFixtures: engine.listArchiveFixtures({ limit: 30 }),
-          dataDir: storage.dataDir
+          dataDir: storage.dataDir,
+          statementLanguage: LANGUAGES.find((l) => l.code === storage.getMeta('statement_language')) || null
         });
       }
 
@@ -306,7 +372,7 @@ export function createSummitApp({
           modulesTouched: storage.db.prepare(`SELECT COUNT(*) AS c FROM module_progress WHERE status != 'not_started'`).get().c,
           contests: storage.db.prepare('SELECT COUNT(*) AS c FROM contests').get().c
         };
-        return sendJson(res, 200, { account, profile, dayTracker, stats, contestActive });
+        return sendJson(res, 200, { account, profile, dayTracker: contestActive ? daySummary(dayTracker) : dayTracker, stats, contestActive });
       }
 
       if (method === 'POST' && pathname === '/api/accounts') {
@@ -314,13 +380,16 @@ export function createSummitApp({
           return sendJson(res, 403, { error: 'Finish or freeze the active timed contest before creating or switching accounts.' });
         }
         const body = await readJsonBody(req);
+        const level = readLevel(ladder, body.level);
+        if (level === null) return sendJson(res, 400, { error: 'Choose one of the Ladder levels.' });
         const todayDate = engine.todayKey();
         const nowIso = engine.nowIso();
-        const account = storage.createAccount(
+        const created = storage.createAccount(
           {
             username: body.username,
+            password: body.password,
             language: body.language,
-            experienceLevel: body.experienceLevel,
+            experienceLevel: level?.experience ?? body.experienceLevel,
             timezone: body.timezone
           },
           {
@@ -329,6 +398,8 @@ export function createSummitApp({
             claimDefaultIfUninitialized: Boolean(body.claimDefault)
           }
         );
+        if (level) applyLevel(level, created.startDate);
+        const account = level ? storage.getAccountState(engine.todayKey(), nowIso) : created;
         const profile = storage.getProfile();
         const dayTracker = ladder ? ladder.getDayTracker(storage, { startDate: account.startDate, todayDate: engine.todayKey() }) : null;
         return sendJson(res, 201, { account, profile, dayTracker });
@@ -340,11 +411,50 @@ export function createSummitApp({
           return sendJson(res, 403, { error: 'Finish or freeze the active timed contest before switching accounts.' });
         }
         const targetId = decodeURIComponent(switchAccMatch[1]);
+        const { password } = await readJsonBody(req);
+        if (targetId !== storage.accountRegistry.activeAccountId && !storage.verifyPassword(targetId, password)) {
+          return sendJson(res, 401, { error: 'This account has a password. Sign out and log in to it.' });
+        }
         const nowIso = engine.nowIso();
         const account = storage.switchAccount(targetId, { todayDate: engine.todayKey(), nowIso });
         const profile = storage.getProfile();
         const dayTracker = ladder ? ladder.getDayTracker(storage, { startDate: account.startDate, todayDate: engine.todayKey() }) : null;
         return sendJson(res, 200, { account, profile, dayTracker });
+      }
+
+      if (method === 'POST' && pathname === '/api/accounts/login') {
+        if (!isLocalJsonRequest(req, res)) return;
+        const body = await readJsonBody(req);
+        const { id, known } = storage.findLogin(body.username, body.password);
+        if (!id) return sendJson(res, known ? 401 : 404, { error: known ? 'Wrong password.' : 'No account has that name.' });
+        if (id !== storage.accountRegistry.activeAccountId) {
+          if (contestActive) {
+            return sendJson(res, 403, { error: 'Finish or freeze the active timed contest before switching accounts.' });
+          }
+          storage.switchAccount(id, { todayDate: engine.todayKey(), nowIso: engine.nowIso() });
+        }
+        return sendJson(res, 200, { accountId: id });
+      }
+
+      // Outside /api/accounts, so a window left on another account cannot change this one's password.
+      if (method === 'POST' && pathname === '/api/password') {
+        if (!isLocalJsonRequest(req, res)) return;
+        const body = await readJsonBody(req);
+        const id = storage.accountRegistry.activeAccountId;
+        if (!storage.verifyPassword(id, body.current)) return sendJson(res, 401, { error: 'The current password is wrong.' });
+        storage.setPassword(id, body.password);
+        return sendJson(res, 200, { hasPassword: Boolean(body.password) });
+      }
+
+      if (method === 'POST' && pathname === '/api/setup/level') {
+        if (contestActive) return sendJson(res, 403, { error: 'Finish or freeze the active timed contest before changing your level.' });
+        const level = readLevel(ladder, (await readJsonBody(req)).level);
+        if (!level) return sendJson(res, 400, { error: 'Choose one of the Ladder levels.' });
+        const startDate = storage.ensureAccountStartDate(engine.todayKey(), engine.nowIso());
+        applyLevel(level, startDate);
+        storage.updateProfile({ experience_level: level.experience }, engine.nowIso());
+        const dayTracker = ladder.getDayTracker(storage, { startDate, todayDate: engine.todayKey() });
+        return sendJson(res, 200, { level: level.phase, profile: storage.getProfile(), dayTracker });
       }
 
       if (method === 'POST' && pathname === '/api/setup/complete') {
@@ -412,11 +522,21 @@ export function createSummitApp({
       }
 
       // ==================== 0 -> 2600+ DAY-BY-DAY LADDER DASHBOARD ====================
+      // The Ladder and Today hold study content, snippets and private notes, so they close during a timed round.
+      if (contestActive && (pathname.startsWith('/api/ladder/') || pathname === '/api/today' || pathname === '/api/today/item')) {
+        if (method === 'GET' && (pathname === '/api/ladder/overview' || pathname === '/api/today')) {
+          return sendJson(res, 200, { fairModeLocked: true, contestActive: true });
+        }
+        return sendJson(res, 403, { error: 'The Ladder and Today are locked while a timed contest is running.', fairModeLocked: true });
+      }
+
       if (method === 'GET' && pathname === '/api/ladder/overview') {
         if (!ladder) return sendJson(res, 404, { error: '0 to 2600 Ladder dataset is not built yet. Run npm run build-ladder.' });
         const todayDate = engine.todayKey();
         const startDate = storage.ensureAccountStartDate(todayDate, engine.nowIso());
-        return sendJson(res, 200, { ...ladder.getOverview(storage, { startDate, todayDate }), contestActive });
+        const overview = ladder.getOverview(storage, { startDate, todayDate });
+        [overview.currentDayObj] = planDays([overview.currentDayObj]);
+        return sendJson(res, 200, overview);
       }
 
       if (method === 'GET' && pathname === '/api/ladder/days') {
@@ -427,7 +547,8 @@ export function createSummitApp({
         const kind = url.searchParams.get('kind') || '';
         const q = url.searchParams.get('q') || '';
         const limit = Number(url.searchParams.get('limit') || 80);
-        return sendJson(res, 200, ladder.queryDays(storage, { phase, week, day, kind, q, limit }));
+        const found = ladder.queryDays(storage, { phase, week, day, kind, q, limit });
+        return sendJson(res, 200, { ...found, days: planDays(found.days) });
       }
 
       const ladderDayMatch = pathname.match(/^\/api\/ladder\/days\/(\d+)$/);
@@ -465,11 +586,8 @@ export function createSummitApp({
         const account = storage.getAccountState(todayDate, engine.nowIso());
         const dayTracker = ladder ? ladder.getDayTracker(storage, { startDate: account.startDate, todayDate }) : null;
         const plan = engine.getTodayPlan({ sessionMode, regenerate });
-        const settings = storage.getLearnSettings();
-        const todayLearnLinks = (!contestActive && learn.maybeReload() && dayTracker)
-          ? (learn.ladderLinks(dayTracker.calendarDay, dayTracker.calendarDay, { includeDrafts: settings.showDrafts })[String(dayTracker.calendarDay)] || [])
-          : [];
-        return sendJson(res, 200, { plan, dayTracker, todayLearnLinks, account, beginnerSessions: BEGINNER_FOURTEEN_SESSIONS });
+        if (dayTracker) [dayTracker.todayDay] = planDays([dayTracker.todayDay]);
+        return sendJson(res, 200, { plan, dayTracker, account, beginnerSessions: BEGINNER_FOURTEEN_SESSIONS });
       }
 
       if (method === 'POST' && pathname === '/api/today/item') {
@@ -486,6 +604,124 @@ export function createSummitApp({
             return sendJson(res, 200, { fairModeLocked: true, contestActive: true });
           }
           return sendJson(res, 403, { error: 'Learn is locked while a timed contest is running.', fairModeLocked: true });
+        }
+
+        // Quant Trading: separate namespace, works without learn.db, locked by Fair Mode guard above
+        if (pathname === '/api/learn/quant' || pathname.startsWith('/api/learn/quant/')) {
+          if (method === 'GET' && (pathname === '/api/learn/quant' || pathname === '/api/learn/quant/overview')) {
+            return sendJson(res, 200, quant.overview(storage, { today: engine.todayKey() }));
+          }
+          if (method === 'GET' && pathname === '/api/learn/quant/progress') {
+            return sendJson(res, 200, quant.progress(storage, { today: engine.todayKey() }));
+          }
+          if (method === 'GET' && pathname.startsWith('/api/learn/quant/topic/')) {
+            const topic = quant.getTopic(storage, pathname.slice('/api/learn/quant/topic/'.length), { today: engine.todayKey() });
+            if (!topic) return sendJson(res, 404, { error: 'Unknown Quant topic ID.' });
+            return sendJson(res, 200, topic);
+          }
+          if (method === 'GET' && pathname.startsWith('/api/learn/quant/fixture/')) {
+            const fx = quant.getFixture(pathname.slice('/api/learn/quant/fixture/'.length));
+            if (!fx) return sendJson(res, 404, { error: 'Unknown Quant fixture ID.' });
+            return sendJson(res, 200, fx);
+          }
+          if (method === 'GET' && pathname.startsWith('/api/learn/quant/source/')) {
+            const code = decodeURIComponent(pathname.slice('/api/learn/quant/source/'.length)).toUpperCase();
+            const info = quant.resolveSourceAvailability(code);
+            if (!info) return sendJson(res, 404, { error: 'Unknown Quant source ID.' });
+            return sendJson(res, 200, info);
+          }
+          if (method === 'GET' && pathname.startsWith('/api/learn/quant/book/')) {
+            const code = decodeURIComponent(pathname.slice('/api/learn/quant/book/'.length)).toUpperCase();
+            const found = quant.getPrivateBookFile(code);
+            if (!found) return sendJson(res, 404, { error: 'Local Quant book copy is not present on this machine.', code });
+            if (found.kind === 'pdf') {
+              servePdfWithRange(req, res, found.fullPath);
+              return;
+            }
+            if (found.kind === 'epub' || found.kind === 'html') {
+              const ch = quant.readBookChapter(code);
+              if (!ch?.ok) return sendJson(res, 404, { error: 'Requested chapter could not be extracted from local book.', code });
+              res.writeHead(200, {
+                'Content-Type': 'text/html; charset=utf-8',
+                'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; img-src data:",
+                'X-Content-Type-Options': 'nosniff',
+                'Cache-Control': 'no-store'
+              });
+              res.end(ch.html);
+              return;
+            }
+            return sendJson(res, 200, { code: found.bookCode, kind: found.kind, availableLocally: true, note: 'Open this local reference in your reader.' });
+          }
+          if (method === 'POST' && pathname === '/api/learn/quant/reading') {
+            const body = await readJsonBody(req, 1024 * 1024);
+            const result = quant.markReading(storage, {
+              topicId: body.topicId,
+              sectionKey: body.sectionKey,
+              readMarked: Boolean(body.readMarked)
+            });
+            if (result.error) return sendJson(res, result.status || 400, { error: result.error });
+            return sendJson(res, 200, result);
+          }
+          if (method === 'POST' && pathname === '/api/learn/quant/attempt') {
+            const body = await readJsonBody(req, 1024 * 1024);
+            const result = quant.submitAttempt(storage, {
+              topicId: body.topicId,
+              taskId: body.taskId,
+              submitted: body.submitted,
+              taskVersion: body.taskVersion,
+              idempotencyKey: body.idempotencyKey || req.headers['idempotency-key'] || null,
+              today: engine.todayKey()
+            });
+            if (result.error) return sendJson(res, result.status || 400, { error: result.error, code: result.code, problems: result.problems });
+            return sendJson(res, 200, result);
+          }
+          const quantActions = new Map([['self-check', quant.selfCheck], ['hint', quant.nextHint], ['review/postpone', quant.postponeReview]]);
+          const quantAction = method === 'POST' && quantActions.get(pathname.slice('/api/learn/quant/'.length));
+          if (quantAction) {
+            const body = await readJsonBody(req, 1024 * 1024);
+            const result = quantAction(storage, { ...body, today: engine.todayKey() });
+            if (result.error) return sendJson(res, result.status || 400, { error: result.error, code: result.code });
+            return sendJson(res, 200, result);
+          }
+          if (method === 'POST' && pathname === '/api/learn/quant/reveal') {
+            const body = await readJsonBody(req, 1024 * 1024);
+            const result = quant.revealAnswer(storage, {
+              topicId: body.topicId,
+              taskId: body.taskId,
+              reason: body.reason
+            });
+            if (result.error) return sendJson(res, result.status || 400, { error: result.error, code: result.code });
+            return sendJson(res, 200, result);
+          }
+          if (method === 'POST' && pathname === '/api/learn/quant/project-review') {
+            const body = await readJsonBody(req, 1024 * 1024);
+            const result = quant.submitProjectReview(storage, { ...body, today: engine.todayKey() });
+            if (result.error) return sendJson(res, result.status || 400, { error: result.error, code: result.code, problems: result.problems });
+            return sendJson(res, 200, result);
+          }
+          return sendJson(res, 404, { error: `Quant route ${method} ${pathname} not found.` });
+        }
+
+        // DSA Map: works without learn.db
+        if (method === 'GET' && pathname === '/api/learn/dsa') {
+          return sendJson(res, 200, { tiers: dsa.map(storage) });
+        }
+        if (method === 'GET' && pathname.startsWith('/api/learn/dsa/')) {
+          const topic = dsa.topic(storage, pathname.slice('/api/learn/dsa/'.length));
+          if (!topic) return sendJson(res, 404, { error: 'This topic is not in the Data Structures and Algorithms Map.' });
+          return sendJson(res, 200, { topic, tiers: dsa.map(storage) });
+        }
+        if (method === 'POST' && ['/api/learn/dsa/open', '/api/learn/dsa/random', '/api/learn/dsa/lesson'].includes(pathname)) {
+          const body = await readJsonBody(req, 1024 * 1024);
+          const pick = pathname.endsWith('/random') ? dsa.random(storage, Number(body.tier)) : dsa.problem(String(body.slug || ''));
+          const prob = pick && catalog.getProblem(`Problem set:${pick.slug}`);
+          if (!prob) return sendJson(res, 404, { error: 'This problem is not in the Data Structures and Algorithms Map.' });
+          // A random problem hides its topic. A topic page names the technique, and a lesson holds the solution.
+          const level = { open: 'hint_1', lesson: 'editorial' }[pathname.split('/').pop()];
+          if (level) {
+            for (const sid of catalog.getGroupMemberIds(catalog.resolveGroupKey(prob.id))) engine.markExposed(sid, 'dsa_map', pick.slug, level);
+          }
+          return sendJson(res, 200, { problemId: prob.id, ...(level === 'editorial' && { html: pick.lesson, topic: pick.topic, topicTitle: pick.topicTitle }) });
         }
 
         const settings = storage.getLearnSettings();
@@ -602,7 +838,10 @@ export function createSummitApp({
             ...data,
             sections,
             bookAvailability: bookStatusMap,
-            practiceRevealed: storage.hasLearnPracticeRevealed(data.article.id),
+            practice: learn.practiceFor(data.article.id).map(({ order, id }) => ({ order, prob: catalog.getProblem(id) })).filter(({ prob }) => prob).map(({ order, prob }) => {
+              const { id, title, difficultyLabel } = sanitizeProblemForView(prob, { spoilerFree: true, contestActive: false, hideBlindTitle: false });
+              return { order, id, title, difficultyLabel };
+            }),
             collapseAboveLevel: Boolean(settings.collapseAboveLevel),
             userLevel: getUserLevel()
           });
@@ -671,7 +910,7 @@ export function createSummitApp({
           if (!Number.isInteger(fromDay) || !Number.isInteger(toDay) || fromDay < 1 || toDay < fromDay) {
             return sendJson(res, 400, { error: 'Invalid fromDay/toDay range.' });
           }
-          return sendJson(res, 200, learn.ladderLinks(fromDay, toDay, { includeDrafts }));
+          return sendJson(res, 200, lessonLinks(ladder, learn, fromDay, toDay, { includeDrafts }));
         }
 
         if (method === 'GET' && pathname === '/api/learn/module-links') {
@@ -864,7 +1103,7 @@ export function createSummitApp({
           const problem = catalog.getProblem(body.problemId);
           if (!problem) return sendJson(res, 404, { error: `Unknown problem "${body.problemId}".` });
 
-          const targets = learn.tagTargets(problem.tags || [], { includeDrafts });
+          const targets = learn.problemTargets(problem, { includeDrafts });
           const targetIds = targets.map((t) => t.id);
           const groupKey = catalog.resolveGroupKey(problem.id);
           const siblings = catalog.getGroupMemberIds(groupKey);
@@ -885,52 +1124,17 @@ export function createSummitApp({
           });
         }
 
-        // Recorded disclosure flow 2: Article Practice Ladder Reveal (§15.4)
-        if (method === 'POST' && pathname === '/api/learn/practice/reveal') {
+        // A problem opened from an article's practice ladder: the article already named the technique (§15.4)
+        if (method === 'POST' && pathname === '/api/learn/practice/open') {
           const body = await readJsonBody(req, 1024 * 1024);
-          if (body.confirm !== true) {
-            return sendJson(res, 400, { error: 'Explicit confirmation (confirm: true) is required before revealing the practice ladder.' });
-          }
           const artId = String(body.articleId || '').toUpperCase();
           if (!ARTICLE_ID_RE.test(artId)) return sendJson(res, 400, { error: `Invalid articleId "${artId}".` });
-          const art = learn.getArticle(artId, { includeDrafts });
-          if (!art) return sendJson(res, 404, { error: `Article "${artId}" not found.` });
-
-          const rawList = learn.practiceFor(artId);
-          const hydrated = [];
-          for (const item of rawList) {
-            const prob = catalog.getProblem(item.id);
-            if (!prob) continue;
-            const groupKey = catalog.resolveGroupKey(prob.id);
-            for (const sid of catalog.getGroupMemberIds(groupKey)) {
-              engine.markExposed(sid, 'learn_practice_ladder', artId, 'hint_1');
-            }
-            const view = sanitizeProblemForView(prob, { spoilerFree: true, contestActive: false, hideBlindTitle: false });
-            hydrated.push({
-              order: item.order,
-              id: view.id,
-              title: view.title,
-              platform: view.platform,
-              difficultyLabel: view.difficultyLabel,
-              difficultyTier: view.difficultyTier,
-              hasOffline: Boolean(prob.hasOffline)
-            });
+          const prob = learn.practiceFor(artId).some((p) => p.id === body.problemId) && catalog.getProblem(body.problemId);
+          if (!prob) return sendJson(res, 404, { error: 'This problem is not in the practice ladder of the article.' });
+          for (const sid of catalog.getGroupMemberIds(catalog.resolveGroupKey(prob.id))) {
+            engine.markExposed(sid, 'learn_practice_ladder', artId, 'hint_1');
           }
-          const alreadyRevealed = storage.hasLearnPracticeRevealed(art.article.id);
-          if (!alreadyRevealed) {
-            storage.recordLearnEvent({
-              kind: 'practice_reveal',
-              targetId: art.article.id,
-              detail: `Revealed ${hydrated.length} practice problem(s)`
-            }, engine.nowIso());
-          }
-
-          return sendJson(res, 200, {
-            articleId: art.article.id,
-            problems: hydrated,
-            exposureRecorded: hydrated.length,
-            alreadyRevealed
-          });
+          return sendJson(res, 200, { problemId: prob.id, assistanceRecorded: 'hint_1' });
         }
 
         return sendJson(res, 404, { error: `Learn route ${method} ${pathname} not found.` });
@@ -1031,8 +1235,15 @@ export function createSummitApp({
       const examMatch = pathname.match(/^\/api\/lessons\/([A-G]\d{2})\/exam$/);
       if (method === 'POST' && examMatch) {
         if (contestActive) return sendJson(res, 403, { error: 'Lesson exams are locked while a timed contest is running.' });
+        if (!isLocalJsonRequest(req, res)) return;
         const body = await readJsonBody(req);
-        return sendJson(res, 200, gradeMasteryExam(examMatch[1], body, storage, engine, engine.nowIso()));
+        return sendJson(res, 200, await gradeMasteryExam(examMatch[1], body, storage, engine, engine.nowIso(), async (code, tests) => {
+          if (judgeJob?.res.destroyed) await judgeJob.done;
+          if (judgeJob) throw new Error('A local run is still finishing. Try again shortly.');
+          const done = runExamProgram(code, tests).finally(() => { judgeJob = null; });
+          judgeJob = { res, done: done.catch(() => {}) };
+          return done;
+        }));
       }
 
       // ==================== PROBLEM LIBRARY (64,317 TASKS · FAST SQL/FTS5 PAGINATION · SPOILER-SAFE) ====================
@@ -1115,11 +1326,12 @@ export function createSummitApp({
           const st = getStatus(p.id);
           if (statusFilter === 'unknown' && st.status !== 'unknown') continue;
           const view = sanitizeProblemForView(p, { spoilerFree, contestActive, hideBlindTitle: false });
-          results.push({ ...view, status: st.status, attemptCount: st.count });
+          results.push({ ...view, status: st.status, attemptCount: st.count, statementSaved: !p.hasOffline && savedStatements.has(p.id) });
         }
 
         return sendJson(res, 200, {
           total: queried.total,
+          corrected: queried.corrected,
           page,
           pageSize,
           contestActive,
@@ -1158,9 +1370,26 @@ export function createSummitApp({
           knownAssistance,
           draft,
           contestActive,
+          hasLesson: !contestActive && problem.platform === 'Problem set' && Boolean(dsa.problem(problem.id.split(':')[1])),
           offlineLibraryAvailable: Boolean(offlineLibraryDir),
           urlAllowlisted: isAllowlistedUrl(problem.url, catalog)
         });
+      }
+
+      // ==================== STATEMENTS IN THE LEARNER'S LANGUAGE ====================
+      if (method === 'GET' && pathname === '/api/translation') return sendJson(res, 200, translator.status());
+
+      if (method === 'POST' && pathname === '/api/translation') {
+        const language = String((await readJsonBody(req)).language || '');
+        if (language) translator.install(language);
+        storage.setMeta('statement_language', language, engine.nowIso());
+        return sendJson(res, 200, translator.status());
+      }
+
+      if (method === 'POST' && pathname === '/api/translate') {
+        const { html, problemId } = await readJsonBody(req);
+        const title = catalog.getProblem(problemId)?.title.replace(/[<>&]/g, ' ') || '';
+        return sendJson(res, 200, await translator.translate(storage.getMeta('statement_language') || '', String(html || ''), title));
       }
 
       if (method === 'GET' && pathname === '/api/problems/statement') {
@@ -1215,7 +1444,21 @@ export function createSummitApp({
             format: extra.format || 'Offline dataset statement',
             source: extra.source || '',
             spoilersStripped: true,
-            html: renderExtraStatementHtml(extra)
+            html: withLimits(extra, extra.format === 'HTML' ? formatStatementHtml(extra.content_text) : formatStatementText(extra.content_text))
+          });
+        }
+
+        // 3. A statement read from the judge's page earlier
+        const saved = savedStatements.get(problem.id);
+        if (saved) {
+          return sendJson(res, 200, {
+            available: true,
+            problemId: problem.id,
+            format: `Saved from ${problem.platform} on ${saved.savedAt.slice(0, 10)}`,
+            spoilersStripped: true,
+            ...(saved.pdf
+              ? { kind: 'pdf', pdfUrl: `/saved-statement?id=${encodeURIComponent(problem.id)}` }
+              : { kind: 'html', html: withLimits(saved, formatStatementHtml(saved.html)) })
           });
         }
 
@@ -1224,6 +1467,24 @@ export function createSummitApp({
           problemId: problem.id,
           reason: 'No offline statement is bundled for this record.'
         });
+      }
+
+      const taskLocked = (id) => contestActive && !safeJsonList(runningContest.problem_ids_json).includes(id);
+
+      if (method === 'POST' && pathname === '/api/problems/saved-statement') {
+        const body = await readJsonBody(req, 60 * 1024 * 1024);
+        const problem = catalog.getProblem(body.problemId);
+        if (!problem || problem.hasOffline) return sendJson(res, 400, { error: 'This problem does not need a saved statement.' });
+        if (taskLocked(problem.id)) return sendJson(res, 403, { error: 'Only active contest task statements may be opened while Fair Mode is running.' });
+        savedStatements.save(problem.id, body, engine.nowIso());
+        return sendJson(res, 201, { saved: true });
+      }
+
+      if (method === 'GET' && pathname === '/saved-statement') {
+        const saved = savedStatements.get(url.searchParams.get('id') || '');
+        if (!saved?.pdfPath || !existsSync(saved.pdfPath)) return sendJson(res, 404, { error: 'No saved statement.' });
+        if (taskLocked(url.searchParams.get('id'))) return sendJson(res, 403, { error: 'Only active contest task statements may be opened while Fair Mode is running.' });
+        return servePdfWithRange(req, res, saved.pdfPath);
       }
 
       if (method === 'POST' && pathname === '/api/problems/editorial') {
@@ -1301,6 +1562,7 @@ export function createSummitApp({
         }
 
         let samples = [];
+        let statement = '';
         if (offlineLibraryDir && problem.localPath && !problem.localPath.startsWith('Solutions/') && !problem.localPath.startsWith('http') && !problem.localPath.toLowerCase().endsWith('.pdf')) {
           const [relFile, anchor = ''] = problem.localPath.split('#');
           const safePath = resolveSafeSubpath(offlineLibraryDir, relFile);
@@ -1308,16 +1570,25 @@ export function createSummitApp({
             const rawHtml = readFileSync(safePath, 'utf8');
             const snippet = sanitizeLocalHtmlSnippet(rawHtml, anchor, { spoilerFree: true });
             // Never import samples from the next article on a shared archive page.
-            if (!anchor || rawHtml.includes(`<article id="${anchor}"`)) samples = extractSamplesFromHtml(snippet);
+            if (!anchor || rawHtml.includes(`<article id="${anchor}"`)) {
+              samples = extractSamplesFromHtml(snippet);
+              statement = snippet;
+            }
           }
         }
         if (samples.length === 0) {
           const extra = catalog.getExtraStatement(problem.id);
           if (extra?.content_text) {
-            samples = extractSamplesFromText(extra.content_text);
+            statement ||= extra.content_text;
+            samples = extra.format === 'HTML' ? extractSamplesFromHtml(extra.content_text) : extractSamplesFromText(extra.content_text, { emptyOutput: problem.platform !== 'SPOJ' });
+          } else {
+            const saved = savedStatements.get(problem.id);
+            statement ||= saved?.html || '';
+            samples = extractSamplesFromHtml(statement);
           }
         }
-        return sendJson(res, 200, { problemId: problem.id, samples });
+        const note = problem.isInteractive ? 'interactive' : ['LeetCode', 'Problem set'].includes(problem.platform) ? 'function' : judgeNote(statement);
+        return sendJson(res, 200, { problemId: problem.id, samples, note });
       }
 
       if (method === 'POST' && /^\/api\/ide\/(run|test|stress|run-learn-pack)$/.test(pathname)) {
@@ -1327,29 +1598,24 @@ export function createSummitApp({
         if (isPack && contestActive) {
           return sendJson(res, 403, { error: 'Learn Practice graders are locked while Fair Mode is active.' });
         }
-        // The runner executes local source. Accept only local, same-origin browser requests.
-        const host = req.headers.host || '';
-        if (!/^(?:localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/i.test(host)
-            || (req.headers.origin && req.headers.origin !== `http://${host}`)
-            || (req.headers['sec-fetch-site'] && !['same-origin', 'none'].includes(req.headers['sec-fetch-site']))) {
-          return sendJson(res, 403, { error: 'Run code from this local Summit window.' });
-        }
-        if (!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type'] || '')) {
-          return sendJson(res, 415, { error: 'IDE requests require JSON.' });
-        }
+        if (!isLocalJsonRequest(req, res)) return;
         const body = await readJsonBody(req, 2 * 1024 * 1024);
         if (!body || typeof body !== 'object' || Array.isArray(body)) {
           return sendJson(res, 400, { error: 'Expected a JSON object.' });
         }
         if (isPack && locked()) return sendJson(res, 403, { error: 'Learn grading is locked in Fair Mode.' });
-        if (judgeBusy) return sendJson(res, 409, { error: 'A local run is still finishing. Try again shortly.' });
+        // After Stop or a code edit the old program may need a moment to exit. Wait for it.
+        if (judgeJob?.res.destroyed) await judgeJob.done;
+        if (judgeJob) return sendJson(res, 409, { error: 'A local run is still finishing. Try again shortly.' });
         const pack = isPack ? getLearnPracticeTests(path.resolve(__dirname, '..'), body.articleId, body.taskId) : null;
-        judgeBusy = true;
+        let finished;
+        judgeJob = { res, done: new Promise(resolve => { finished = resolve; }) };
         try {
           const stream = operation === 'test' && req.headers.accept === 'application/x-ndjson';
           await serveIdeRun(res, operation, body, stream, pack, locked);
         } finally {
-          judgeBusy = false;
+          judgeJob = null;
+          finished();
         }
         return;
       }
@@ -1517,7 +1783,18 @@ export function createSummitApp({
         try {
           const content = readFileSync(safePath);
           const ext = path.extname(safePath);
-          res.writeHead(200, { 'Content-Type': MIME_TYPES[ext] || 'application/octet-stream' });
+          const type = MIME_TYPES[ext] || 'application/octet-stream';
+          // A video player asks for byte ranges; without them it cannot seek back to loop.
+          const range = ext === '.mp4' && /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || '');
+          if (range) {
+            const from = Number(range[1]);
+            const to = Math.min(range[2] ? Number(range[2]) : content.length - 1, content.length - 1);
+            if (from <= to) {
+              res.writeHead(206, { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Content-Range': `bytes ${from}-${to}/${content.length}` });
+              return res.end(content.subarray(from, to + 1));
+            }
+          }
+          res.writeHead(200, { 'Content-Type': type });
           return res.end(content);
         } catch {
           const indexHtml = readFileSync(path.join(PUBLIC_DIR, 'index.html'));
@@ -1532,7 +1809,7 @@ export function createSummitApp({
     }
   });
 
-  return { server, storage, catalog, engine, learn, bookManager };
+  return { server, storage, catalog, engine, learn, bookManager, quant };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -1546,6 +1823,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     console.log(`SQLite user database: ${storage.dbPath}`);
   });
   process.on('SIGINT', () => {
+    translator.close();
     learn.close();
     bookManager.close();
     storage.close();

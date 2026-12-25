@@ -4,7 +4,7 @@
  * validates schema version, and enforces no-silent-disclosure invariants.
  */
 
-import { existsSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, renameSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
@@ -17,8 +17,8 @@ export const DEFAULT_BOOKS_JSON = existsSync(LOCAL_BOOKS_JSON)
   : path.resolve(__dirname, '../../learn/books.public.json');
 export const SUPPORTED_LEARN_SCHEMA_VERSION = 1;
 
-export const ARTICLE_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE)-\d{2}$/;
-export const SECTION_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE)-\d{2}\.\d{2}$/;
+export const ARTICLE_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE|ARC|OS|NET|DIS|DB|SE|PL|CMP|TOC|AI|GFX|SEC|CRY|SYM|HSH|PUB|KEY|ADV)-\d{2}$/;
+export const SECTION_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE|ARC|OS|NET|DIS|DB|SE|PL|CMP|TOC|AI|GFX|SEC|CRY|SYM|HSH|PUB|KEY|ADV)-\d{2}\.\d{2}$/;
 export const SHELF_ID_RE = /^REF-\d{2}$/;
 export const CARD_ID_RE = /^REF-\d{2}\.\d{3}$/;
 export const BOOK_CODE_RE = /^[A-Z0-9-]{2,12}$/;
@@ -44,7 +44,25 @@ const DOMAIN_NAMES = {
   ALG: 'Linear Algebra & Transforms',
   ADH: 'Problem Solving & Ad Hoc',
   CON: 'Contest Craft',
-  RARE: 'Rare Topics'
+  RARE: 'Rare Topics',
+  ARC: 'Computer Architecture',
+  OS: 'Operating Systems',
+  NET: 'Computer Networks',
+  DIS: 'Distributed & Parallel Systems',
+  DB: 'Databases',
+  SE: 'Software Engineering',
+  PL: 'Programming Languages',
+  CMP: 'Compilers & Interpreters',
+  TOC: 'Theory of Computation',
+  AI: 'Artificial Intelligence',
+  GFX: 'Computer Graphics',
+  SEC: 'Cybersecurity',
+  CRY: 'Foundations of Cryptography',
+  SYM: 'Ciphers',
+  HSH: 'Hashes, MACs & Randomness',
+  PUB: 'Public-Key Cryptography',
+  KEY: 'Keys, Identity & Secure Systems',
+  ADV: 'Advanced Protocols'
 };
 
 function escHtml(s) {
@@ -80,6 +98,13 @@ export class LearnStore {
   }
 
   _openIfAvailable() {
+    // A build that finished while this app had the library open waits as "<name>.next".
+    const next = `${this.dbPath}.next`;
+    if (this.dbPath && existsSync(next)) {
+      this._closeDb();
+      this.mtimeMs = 0;
+      try { renameSync(next, this.dbPath); } catch { /* another window still reads the old one: try again later */ }
+    }
     if (!this.dbPath || !existsSync(this.dbPath)) {
       this._closeDb();
       this.available = false;
@@ -724,6 +749,20 @@ export class LearnStore {
     return null;
   }
 
+  /** Every section of these articles, in reading order. */
+  sectionsOf(articleIds, { includeDrafts = false } = {}) {
+    if (!this.available) return [];
+    const stmt = this.db.prepare(`
+      SELECT s.id, s.article_id, s.title, s.level, a.status, a.title AS article_title
+      FROM sections s JOIN articles a ON a.id = s.article_id
+      WHERE s.article_id = ? ORDER BY s.ord
+    `);
+    return articleIds.flatMap((id) => stmt.all(id)).map((s) => ({
+      id: s.id, articleId: s.article_id, title: s.title, level: s.level,
+      comingSoon: !includeDrafts && s.status === 'draft', articleTitle: s.article_title
+    }));
+  }
+
   ladderLinks(fromDay, toDay, { includeDrafts = false } = {}) {
     this.maybeReload();
     if (!this.available) return {};
@@ -760,6 +799,17 @@ export class LearnStore {
     });
   }
 
+  /** Practice problems of every Learn topic that teaches this module, in teaching order. */
+  moduleProblemIds(moduleId) {
+    this.maybeReload();
+    if (!this.available) return [];
+    return this.db.prepare(
+      `SELECT p.problem_id AS id, MIN(m.ord * 1000 + p.ord) AS ord FROM module_links m
+       JOIN practice p ON p.article_id = m.target_id
+       WHERE m.module_id = ? GROUP BY p.problem_id ORDER BY 2`
+    ).all(moduleId).map((r) => r.id);
+  }
+
   /**
    * Used ONLY by the recorded "Suggest concepts" flow (§15.3) and Review revisit links (§15.5).
    */
@@ -787,8 +837,31 @@ export class LearnStore {
   }
 
   /**
-   * Used ONLY by the recorded Practice Ladder reveal flow (§15.4).
+   * The Learn sections that teach what a problem needs, each with the evidence behind it (`basis`).
+   * Reads data/problem-links.db (scripts/build-problem-links.py), and falls back to the problem's tags.
+   * Used ONLY by the recorded "Suggest concepts" flow (§15.3).
    */
+  problemTargets(problem, { includeDrafts = false } = {}) {
+    this.maybeReload();
+    if (!this.available) return [];
+    const file = path.join(path.dirname(this.dbPath), 'problem-links.db');
+    let rows = [];
+    if (existsSync(file)) {
+      const db = new DatabaseSync(file, { readOnly: true });
+      try {
+        rows = db.prepare('SELECT target_id, basis FROM links WHERE problem_id = ? ORDER BY ord').all(problem.id);
+      } finally {
+        db.close();
+      }
+    }
+    const status = this.db.prepare('SELECT status FROM articles WHERE id = ?');
+    const targets = this._hydrateTargetList(rows.map((r) => r.target_id))
+      .map((t, i) => ({ ...t, basis: rows[i].basis }))
+      .filter((t) => t.kind !== 'unknown' && (includeDrafts || status.get(t.articleId)?.status !== 'draft'));
+    return targets.length ? targets : this.tagTargets(problem.tags || [], { includeDrafts }).map((t) => ({ ...t, basis: 'tags' }));
+  }
+
+  /** The practice ladder of an article (§15.4). */
   practiceFor(articleId) {
     this.maybeReload();
     if (!this.available) return [];

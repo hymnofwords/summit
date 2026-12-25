@@ -4,6 +4,8 @@ import path from 'node:path';
 import os from 'node:os';
 import crypto from 'node:crypto';
 
+export const APP_VERSION = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8')).version;
+
 export const DB_SCHEMA_VERSION = 4;
 export const BACKUP_SCHEMA = 'summit.backup.2';
 
@@ -104,6 +106,33 @@ export const BACKUP_TABLE_SCHEMAS = {
   ],
   learn_events: [
     'id', 'at', 'kind', 'problem_id', 'target_id', 'detail'
+  ],
+  ladder_day_progress: [
+    'day', 'status', 'completed_at', 'note'
+  ],
+  ladder_snippets: [
+    'snippet_key', 'completed', 'updated_at'
+  ],
+  ladder_gates: [
+    'phase', 'status', 'rating_at_gate', 'note', 'updated_at'
+  ],
+  quant_reading: [
+    'topic_id', 'section_key', 'first_opened_at', 'last_opened_at', 'read_marked', 'read_marked_at', 'content_version'
+  ],
+  quant_attempts: [
+    'id', 'topic_id', 'task_id', 'content_version', 'task_version', 'passed', 'score',
+    'hints_seen', 'revealed_before', 'submitted_json', 'details_json',
+    'evidence_hash', 'evaluator', 'idempotency_key', 'attempt_at'
+  ],
+  quant_reveals: [
+    'topic_id', 'task_id', 'revealed_at', 'reason'
+  ],
+  quant_reviews: [
+    'id', 'topic_id', 'task_id', 'due_date', 'interval_days', 'status', 'completed_at', 'created_at'
+  ],
+  quant_project_reviews: [
+    'id', 'topic_id', 'project_code', 'content_version', 'run_reference', 'inputs_hash',
+    'author_name', 'reviewer_name', 'verdict', 'status', 'critical_errors', 'packet_json', 'reviewed_at'
   ]
 };
 
@@ -115,6 +144,15 @@ const V2_REQUIRED_TABLES = [
 
 const V3_REQUIRED_TABLES = [...V2_REQUIRED_TABLES, 'drafts', 'reservations'];
 
+function safeAnchor(text) {
+  try {
+    const { day, date } = JSON.parse(text);
+    return Number.isInteger(day) && day >= 1 && /^\d{4}-\d{2}-\d{2}$/.test(date) ? { day, date } : null;
+  } catch {
+    return null;
+  }
+}
+
 const LEARN_USER_TABLES = [
   'learn_reading', 'learn_bookmarks', 'learn_notes', 'learn_quiz',
   'learn_checklist', 'learn_settings', 'learn_events'
@@ -122,12 +160,29 @@ const LEARN_USER_TABLES = [
 
 const V4_REQUIRED_TABLES = [...V3_REQUIRED_TABLES, ...LEARN_USER_TABLES];
 
+// Exported since 23 December 2026. Older v4 backups do not contain them, so they stay optional on restore.
+const LADDER_TABLES = ['ladder_day_progress', 'ladder_snippets', 'ladder_gates'];
+// Optional Quant Trading progress tables (never mixed into competitive solve events or older backups).
+const QUANT_TABLES = ['quant_reading', 'quant_attempts', 'quant_reveals', 'quant_reviews', 'quant_project_reviews'];
+
 export function resolveDataDir(overrideDir) {
   if (overrideDir) return path.resolve(overrideDir);
   if (process.env.SUMMIT_DATA_DIR) return path.resolve(process.env.SUMMIT_DATA_DIR);
   const localAppData = process.env.LOCALAPPDATA || path.join(os.homedir(), 'AppData', 'Local');
   return path.join(localAppData, 'Summit2');
 }
+
+/* A password is a lock on the opening screen. It does not encrypt the data on disk. */
+const hashPassword = (password) => {
+  const salt = crypto.randomBytes(16);
+  return { salt: salt.toString('hex'), hash: crypto.scryptSync(password, salt, 32).toString('hex') };
+};
+
+const cleanPassword = (password) => {
+  const text = String(password ?? '');
+  if (text.length > 128) throw new Error('A password can have at most 128 characters.');
+  return text;
+};
 
 export class SummitStorage {
   constructor(dataDirOverride = null) {
@@ -216,6 +271,7 @@ export class SummitStorage {
     if (currentVersion < 3) this.applyMigration3();
     if (currentVersion < 4) this.applyMigration4();
     this.ensureLadderTables();
+    this.ensureQuantTables();
   }
 
   applyMigration4() {
@@ -298,6 +354,72 @@ export class SummitStorage {
         note TEXT NOT NULL DEFAULT '',
         updated_at TEXT NOT NULL
       );
+    `);
+  }
+
+  ensureQuantTables() {
+    this.db.exec(`
+      CREATE TABLE IF NOT EXISTS quant_reading (
+        topic_id TEXT NOT NULL,
+        section_key TEXT NOT NULL,
+        first_opened_at TEXT NOT NULL,
+        last_opened_at TEXT NOT NULL,
+        read_marked INTEGER NOT NULL DEFAULT 0,
+        read_marked_at TEXT,
+        content_version INTEGER NOT NULL DEFAULT 1,
+        PRIMARY KEY (topic_id, section_key)
+      );
+      CREATE TABLE IF NOT EXISTS quant_attempts (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        topic_id TEXT NOT NULL,
+        task_id TEXT NOT NULL,
+        content_version INTEGER NOT NULL DEFAULT 1,
+        task_version INTEGER NOT NULL DEFAULT 1,
+        passed INTEGER NOT NULL CHECK (passed IN (0, 1)),
+        score INTEGER NOT NULL DEFAULT 0,
+        hints_seen INTEGER NOT NULL DEFAULT 0,
+        revealed_before INTEGER NOT NULL DEFAULT 0 CHECK (revealed_before IN (0, 1)),
+        submitted_json TEXT NOT NULL DEFAULT '{}',
+        details_json TEXT NOT NULL DEFAULT '[]',
+        evidence_hash TEXT NOT NULL DEFAULT '',
+        evaluator TEXT NOT NULL DEFAULT 'summit-quant-deterministic-v1',
+        idempotency_key TEXT UNIQUE,
+        attempt_at TEXT NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_quant_attempts_topic ON quant_attempts(topic_id, task_id);
+      CREATE TABLE IF NOT EXISTS quant_reveals (
+        topic_id TEXT NOT NULL,
+        task_id TEXT NOT NULL,
+        revealed_at TEXT NOT NULL,
+        reason TEXT NOT NULL DEFAULT 'requested',
+        PRIMARY KEY (topic_id, task_id)
+      );
+      CREATE TABLE IF NOT EXISTS quant_reviews (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        topic_id TEXT NOT NULL,
+        task_id TEXT NOT NULL,
+        due_date TEXT NOT NULL,
+        interval_days INTEGER NOT NULL DEFAULT 1,
+        status TEXT NOT NULL DEFAULT 'pending',
+        completed_at TEXT,
+        created_at TEXT NOT NULL
+      );
+      CREATE TABLE IF NOT EXISTS quant_project_reviews (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        topic_id TEXT NOT NULL,
+        project_code TEXT NOT NULL,
+        content_version INTEGER NOT NULL DEFAULT 1,
+        run_reference TEXT NOT NULL,
+        inputs_hash TEXT NOT NULL,
+        author_name TEXT NOT NULL,
+        reviewer_name TEXT NOT NULL,
+        verdict TEXT NOT NULL,
+        status TEXT NOT NULL,
+        critical_errors INTEGER NOT NULL DEFAULT 0,
+        packet_json TEXT NOT NULL DEFAULT '{}',
+        reviewed_at TEXT NOT NULL
+      );
+      CREATE INDEX IF NOT EXISTS idx_quant_project_reviews_topic ON quant_project_reviews(topic_id);
     `);
   }
 
@@ -682,6 +804,15 @@ export class SummitStorage {
     return cleanDate;
   }
 
+  /** The Ladder day an account was placed on and the date of that choice. Null means Day 1 on the start date. */
+  getDayAnchor() {
+    return safeAnchor(this.getMeta('ladder_day_anchor'));
+  }
+
+  setDayAnchor(anchor, nowIso) {
+    this.setMeta('ladder_day_anchor', JSON.stringify(anchor), nowIso);
+  }
+
   getAccountState(todayDate, nowIso = new Date().toISOString()) {
     const profile = this.getProfile();
     const startDate = this.ensureAccountStartDate(todayDate, nowIso);
@@ -694,6 +825,11 @@ export class SummitStorage {
     }
     if (active.startDate !== startDate) {
       active.startDate = startDate;
+      dirty = true;
+    }
+    const dayAnchor = this.getDayAnchor();
+    if (JSON.stringify(active.dayAnchor ?? null) !== JSON.stringify(dayAnchor)) {
+      active.dayAnchor = dayAnchor;
       dirty = true;
     }
     if (dirty) this._saveRegistry();
@@ -716,19 +852,49 @@ export class SummitStorage {
         username: a.username,
         createdAt: a.createdAt,
         startDate: a.startDate,
+        dayAnchor: a.dayAnchor ?? null,
+        hasPassword: Boolean(a.password),
         isActive: a.id === active.id
       }))
     };
   }
 
+  /** True when the account has no password, or this is it. */
+  verifyPassword(accountId, password) {
+    const stored = this.accountRegistry.accounts.find((a) => a.id === accountId)?.password;
+    if (!stored) return true;
+    const given = crypto.scryptSync(String(password ?? ''), Buffer.from(stored.salt, 'hex'), 32);
+    return crypto.timingSafeEqual(given, Buffer.from(stored.hash, 'hex'));
+  }
+
+  /** An empty password removes the lock. */
+  setPassword(accountId, password) {
+    const entry = this.accountRegistry.accounts.find((a) => a.id === accountId);
+    const text = cleanPassword(password);
+    if (text) entry.password = hashPassword(text);
+    else delete entry.password;
+    this._saveRegistry();
+  }
+
+  /** The account a name and password open. `known` tells a wrong password from a wrong name. */
+  findLogin(username, password) {
+    const name = String(username ?? '').trim().toLowerCase();
+    const active = this.accountRegistry.activeAccountId;
+    const named = this.accountRegistry.accounts
+      .filter((a) => String(a.username).toLowerCase() === name)
+      .sort((a, b) => (b.id === active) - (a.id === active));
+    return { id: named.find((a) => this.verifyPassword(a.id, password))?.id ?? null, known: named.length > 0 };
+  }
+
   createAccount(
-    { username, language = 'C++20', experienceLevel = 'beginner', timezone = null },
+    { username, password = '', language = 'C++20', experienceLevel = 'beginner', timezone = null },
     { todayDate, nowIso = new Date().toISOString(), claimDefaultIfUninitialized = false } = {}
   ) {
     const cleanName = String(username || '').trim().slice(0, 48);
     if (!cleanName) {
       throw new Error('Please enter an account name.');
     }
+    const lock = cleanPassword(password);
     const cleanLang = String(language || 'C++20').trim().slice(0, 32) || 'C++20';
     const cleanExp = ['beginner', 'intermediate', 'experienced'].includes(experienceLevel)
       ? experienceLevel
@@ -741,19 +907,29 @@ export class SummitStorage {
       && this.accountRegistry.activeAccountId === 'acc_default'
       && this.getMeta('account_created') !== '1';
 
+    const others = this.accountRegistry.accounts.filter((a) => !(isDefaultUnclaimed && a.id === 'acc_default'));
+    if (others.some((a) => String(a.username).toLowerCase() === cleanName.toLowerCase())) {
+      throw new Error(`An account named "${cleanName}" already exists. Choose another name.`);
+    }
+
     if (isDefaultUnclaimed) {
+      // Naming a profile that already holds work must not move its Day 1.
+      const started = this.getMeta('account_start_date');
+      const used = ['attempts', 'ladder_day_progress', 'ladder_snippets', 'module_progress']
+        .some((table) => this.db.prepare(`SELECT 1 FROM ${table} LIMIT 1`).get());
+      const startDate = used && started ? started : cleanDate;
       const patch = { display_name: cleanName, language: cleanLang, experience_level: cleanExp };
       if (timezone) patch.timezone = String(timezone).trim();
       this.updateProfile(patch, nowIso);
       this.setMeta('account_created', '1', nowIso);
-      this.setMeta('account_start_date', cleanDate, nowIso);
+      this.setMeta('account_start_date', startDate, nowIso);
       const active = this.accountRegistry.accounts.find((a) => a.id === 'acc_default');
       if (active) {
         active.username = cleanName;
-        active.startDate = cleanDate;
+        active.startDate = startDate;
       }
-      this._saveRegistry();
-      this.logAudit('account', 'acc_default', 'create', { username: cleanName, startDate: cleanDate }, nowIso);
+      this.setPassword('acc_default', lock);
+      this.logAudit('account', 'acc_default', 'create', { username: cleanName, startDate }, nowIso);
       return this.getAccountState(cleanDate, nowIso);
     }
 
@@ -763,7 +939,8 @@ export class SummitStorage {
       username: cleanName,
       createdAt: nowIso,
       startDate: cleanDate,
-      isLegacyRoot: false
+      isLegacyRoot: false,
+      ...(lock ? { password: hashPassword(lock) } : {})
     };
     this.accountRegistry.accounts.push(entry);
     this.accountRegistry.activeAccountId = id;
@@ -841,6 +1018,7 @@ export class SummitStorage {
       `).run(nowIso);
       this.setMeta('account_created', '1', nowIso);
       this.setMeta('account_start_date', cleanDate, nowIso);
+      this.db.exec("DELETE FROM metadata WHERE key = 'ladder_day_anchor'");
       this.setMeta('last_reset_at', nowIso, nowIso);
       this.logAudit('account', this.accountRegistry.activeAccountId, 'reset_progress', { startDate: cleanDate, recoveryFile }, nowIso);
       this.db.exec('COMMIT');
@@ -1007,13 +1185,6 @@ export class SummitStorage {
       .map((r) => ({ sectionId: r.section_id, body: r.body, updatedAt: r.updated_at }));
   }
 
-  hasLearnPracticeRevealed(articleId) {
-    const row = this.db.prepare(
-      `SELECT 1 FROM learn_events WHERE kind = 'practice_reveal' AND target_id = ? LIMIT 1`
-    ).get(String(articleId || '').toUpperCase());
-    return Boolean(row);
-  }
-
   saveLearnNote({ sectionId, body = '' }, nowIso = new Date().toISOString()) {
     const text = String(body || '');
     if (Buffer.byteLength(text, 'utf8') > 64 * 1024) {
@@ -1087,7 +1258,7 @@ export class SummitStorage {
   exportBackup(now = new Date().toISOString()) {
     const data = {};
     const counts = {};
-    for (const t of V4_REQUIRED_TABLES) {
+    for (const t of [...V4_REQUIRED_TABLES, ...LADDER_TABLES, ...QUANT_TABLES]) {
       const rows = this.db.prepare(`SELECT * FROM ${t}`).all();
       data[t] = rows;
       counts[t] = rows.length;
@@ -1095,7 +1266,7 @@ export class SummitStorage {
     this.setMeta('last_backup_at', now, now);
     return {
       schema: BACKUP_SCHEMA,
-      appVersion: '2.1.0',
+      appVersion: APP_VERSION,
       dbSchemaVersion: DB_SCHEMA_VERSION,
       exportedAt: now,
       counts,
@@ -1149,7 +1320,9 @@ export class SummitStorage {
       : parsed.dbSchemaVersion === 3
         ? V3_REQUIRED_TABLES
         : V4_REQUIRED_TABLES;
-    for (const t of requiredTables) {
+    const ladderTables = LADDER_TABLES.filter((t) => t in parsed.data || t in parsed.counts);
+    const quantTables = QUANT_TABLES.filter((t) => t in parsed.data || t in parsed.counts);
+    for (const t of [...requiredTables, ...ladderTables, ...quantTables]) {
       if (!Object.prototype.hasOwnProperty.call(parsed.data, t) || !Array.isArray(parsed.data[t])) {
         return { valid: false, error: `Damaged backup: required table "data.${t}" is missing or not an array.` };
       }
@@ -1250,7 +1423,9 @@ export class SummitStorage {
 
     this.db.exec('BEGIN IMMEDIATE');
     try {
-      for (const t of V4_REQUIRED_TABLES) {
+      // A backup without Ladder or Quant tables leaves that progress alone.
+      const optTables = [...LADDER_TABLES, ...QUANT_TABLES].filter((name) => name in parsed.data);
+      for (const t of [...V4_REQUIRED_TABLES, ...optTables]) {
         this.db.exec(`DELETE FROM ${t}`);
         const rows = Array.isArray(parsed.data[t]) ? parsed.data[t] : [];
         for (const row of rows) {

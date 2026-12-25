@@ -1,5 +1,6 @@
 import { parentPort, workerData } from 'node:worker_threads';
 import { compileAndRun, runBatchTests, runStressTest } from './runner.js';
+import { PACK_CHECKERS } from './pack-checkers.js';
 
 // Existing Summit processes spawned the test worker without an operation name.
 const { operation = 'test', body, stop, stream, pack } = workerData;
@@ -13,7 +14,8 @@ function execute() {
       return runStressTest(body, { cancelled });
     case 'run-learn-pack': {
       const { articleId, taskId, title, tests, comparison } = pack;
-      const result = runBatchTests({ ...body, tests }, { comparison, cancelled, learnPack: true });
+      const accepts = PACK_CHECKERS[`${articleId}/${taskId}`];
+      const result = runBatchTests({ ...body, tests }, { comparison, cancelled, learnPack: true, accepts });
       return { ...result, articleId, taskId, title };
     }
     case 'test': {

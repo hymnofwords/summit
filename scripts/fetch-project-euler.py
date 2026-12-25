@@ -22,7 +22,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 META_OUT = ROOT / "data" / "project-euler.json"
 EXTRA_DB = ROOT / "data" / "extra-statements.db"
-UA = "Summit-2-Personal-Offline-Study/1.0"
+ASSET_DIR = ROOT / "public" / "project-euler"
+UA = "offline-study-downloader/1.0"
 DELAY_SEC = 0.2
 SOURCE_LABEL = "Project Euler (CC BY-NC-SA)"
 FORMAT_LABEL = "Public Project Euler statement"
@@ -141,7 +142,38 @@ def html_to_text(raw_html):
     return s
 
 
+def fetch_assets():
+    """Pictures and data files named in the stored statements, for offline reading."""
+    con = sqlite3.connect(f"file:{EXTRA_DB.as_posix()}?mode=ro", uri=True)
+    urls = set()
+    for (text,) in con.execute("SELECT content_text FROM extra_statements WHERE problem_id LIKE 'Project Euler:%'"):
+        urls.update(re.findall(r"https://projecteuler\.net/resources/(?:images|documents)/[\w.-]+", text))
+    con.close()
+    ASSET_DIR.mkdir(parents=True, exist_ok=True)
+    kinds = {".png": b"\x89PNG", ".gif": b"GIF8", ".jpg": b"\xff\xd8", ".jpeg": b"\xff\xd8", ".txt": b""}
+    failed = []
+    for url in sorted(urls):
+        out = ASSET_DIR / url.rsplit("/", 1)[1]
+        if out.exists():
+            continue
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                body = resp.read()
+            if not body or out.suffix.lower() not in kinds or not body.startswith(kinds[out.suffix.lower()]):
+                raise ValueError(f"unexpected content, starts with {body[:12]!r}")
+            out.write_bytes(body)
+        except Exception as e:
+            failed.append((url, str(e)))
+        time.sleep(DELAY_SEC)
+    print(f"Assets: {len(urls)} named, {len(failed)} failed", flush=True)
+    for item in failed:
+        print("  ", *item, flush=True)
+
+
 def main():
+    if "--assets" in sys.argv:
+        return fetch_assets()
     meta_only = "--meta-only" in sys.argv
     limit = None
     for a in sys.argv[1:]:
@@ -240,6 +272,7 @@ def main():
     print(f"DONE: fetched={fetched}, failed={len(failed)}, total_in_db={total_pe}", flush=True)
     if failed:
         print("Failed IDs (first 20):", failed[:20], flush=True)
+    fetch_assets()
 
 
 if __name__ == "__main__":

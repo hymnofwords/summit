@@ -2,14 +2,19 @@ import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, readdirSync, existsSync, rmSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { cleanStatement } from '../src/core/saved-statements.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const SUMMIT_DATA_PATH = path.join(ROOT, 'data', 'Summit-Data.json');
 const DEFAULT_LIBRARY_DIR = process.env.SUMMIT_LIBRARY_DIR
-  || 'C:\\Users\\clayg\\OneDrive\\Documents\\Summit Plan\\Summit Library\\Collection';
+  || path.resolve(ROOT, '..', 'Summit Library', 'Collection');
 const EXTRA_STMT_DB_PATH = path.join(ROOT, 'data', 'extra-statements.db');
 const PROJECT_EULER_PATH = path.join(ROOT, 'data', 'project-euler.json');
+const PROBLEM_SET_PATH = path.join(ROOT, 'data', 'problem-set.json');
+const DSA_PATH = path.join(ROOT, 'data', 'dsa.json');
+const PROBLEM_SET_STATEMENTS_PATH = path.join(ROOT, 'data', 'problem-set-statements.json');
+const LEETCODE_STATEMENTS_PATH = path.join(ROOT, 'data', 'leetcode-statements.json');
 const OUT_DB_PATH = process.env.SUMMIT_CATALOG_OUT
   || path.join(ROOT, 'data', 'catalog.db');
 
@@ -252,6 +257,12 @@ function computeDifficulty(o, { ratingNum, ratingLabel, stage, solves, slot, ser
     return { score: est, tier: scoreToTier(est), label: `~${est} · ${scoreToTier(est)}` };
   }
 
+  // 15. Problem set (bronze, silver, gold, platinum arrive in ratingLabel)
+  if (plat === 'Problem set') {
+    const est = { bronze: 1000, silver: 1400, gold: 1800, platinum: 2100 }[ratingLabel];
+    return { score: est, tier: scoreToTier(est), label: `~${est} · ${scoreToTier(est)}` };
+  }
+
   return { score: 1400, tier: 'Medium', label: '~1400 · Medium' };
 }
 
@@ -344,6 +355,23 @@ if (existsSync(EXTRA_STMT_DB_PATH)) {
   }
   extraDb.close();
   console.log(`Loaded ${extraStatementsMap.size} extra public offline statements from ${EXTRA_STMT_DB_PATH}`);
+}
+
+// Statements in Summit's own words, written by scripts/write-leetcode-statements.py
+for (const [id, text] of Object.entries(JSON.parse(readFileSync(LEETCODE_STATEMENTS_PATH, 'utf8')))) {
+  extraStatementsMap.set(id, { source: 'Summit (own wording)', format: 'Text', content_text: text });
+}
+
+// Problems of the DSA Map, also in Summit's own words (scripts/build-dsa.js)
+for (const p of JSON.parse(readFileSync(DSA_PATH, 'utf8')).flatMap((t) => t.problems)) {
+  extraStatementsMap.set(`Problem set:${p.slug}`, { source: 'Summit (own wording)', format: 'Text', content_text: p.statement });
+}
+
+// The other Problem set statements, as the source site wrote them (scripts/fetch-problem-set-statements.py). Only on this computer.
+if (existsSync(PROBLEM_SET_STATEMENTS_PATH)) {
+  for (const [id, s] of Object.entries(JSON.parse(readFileSync(PROBLEM_SET_STATEMENTS_PATH, 'utf8')))) {
+    extraStatementsMap.set(id, { source: 'AlgoBlazer', format: 'HTML', time_limit: s.time_limit, memory_limit: s.memory_limit, content_text: cleanStatement(s.html) });
+  }
 }
 
 // Recreate catalog.db cleanly
@@ -721,6 +749,26 @@ if (existsSync(PROJECT_EULER_PATH)) {
   }
 }
 
+// 2c. Problem set (data/problem-set.json). A statement that is not here is read from the source page when the problem is opened.
+const problemSet = JSON.parse(readFileSync(PROBLEM_SET_PATH, 'utf8'));
+let problemSetOffline = 0;
+for (const p of problemSet.problems) {
+  const diff = computeDifficulty({ platform: 'Problem set' }, { ratingLabel: p.level });
+  const own = extraStatementsMap.get(p.id);
+  if (own) {
+    extraStmtCount++;
+    offlineCount++;
+    offlineProblemIds.add(p.id);
+    insExtra.run(p.id, own.source, own.format, own.time_limit || '', own.memory_limit || '', own.content_text);
+    problemSetOffline++;
+  }
+  insProb.run(p.id, 'Problem set', p.code, p.title, p.url, 'Problem set', null, '', diff.score, diff.tier, diff.label, p.topics.join(' | '), 'Problem set',
+    '', '', own ? 1 : 0, p.id, null, '', '', p.date, own ? own.format : 'Judge link', 'Free', 0, 0, 0, 0, 0, null, null, '[]', '[]', '', 'Practice', `Indexed from ${problemSet.source}`, '');
+  totalInserted++;
+}
+insCol.run('Problem set', problemSet.count, 0, 0, 'Practice problems with a function to write. Levels are estimated.');
+insProv.run('Problem set', problemSet.source, `${problemSet.count} problems: titles, levels, topics and links`);
+
 // 3. Build Real Archived Official Contests (Codeforces + AtCoder ABC/ARC/AGC/DP/ACL + LeetCode Weekly/Biweekly!)
 const insContest = db.prepare(`
   INSERT OR IGNORE INTO archived_contests
@@ -897,5 +945,6 @@ const elapsed = ((performance.now() - t0) / 1000).toFixed(2);
 console.log(`DONE in ${elapsed}s -> ${OUT_DB_PATH}`);
 console.log(`  Problems: ${totalInserted} (${totalCollections} collections, ${offlineCount} offline [${localLibraryCount} Summit Library + ${extraStmtCount} extra public], ${reviewCount} editorial refs, ${blindCount} blind candidates)`);
 if (peInserted > 0) console.log(`  Project Euler: ${peInserted} added (${peOffline} offline statements)`);
+console.log(`  Problem set: ${problemSet.count} added (${problemSetOffline} offline statements)`);
 console.log(`  Archived contests: ${cfContestCount} Codeforces + ${acContestCount} AtCoder + ${lcContestCount} LeetCode (+ 3 mini fixtures); ${offlineCompleteContests} 100%-offline contests`);
 console.log(`  Aliases: ${aliasToPrimary.size} Codeforces alias links`);

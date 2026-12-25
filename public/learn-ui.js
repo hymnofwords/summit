@@ -5,6 +5,8 @@
  * Strictly zero inline style="..." attributes (G13) so DESIGN.md / styles.css owns all styling.
  */
 
+import { renderCatalog, catalogDoor, dsaDoor, quantDoor, headerArt } from './learn-catalog.js';
+
 let activeCleanupFns = [];
 let bookDrawerPrevFocus = null;
 let stuckDrawerPrevFocus = null;
@@ -149,7 +151,7 @@ async function loadEpubReader(shell, code, initialChapter, { api, esc, toast }) 
       return;
     }
 
-    const loadChap = async (href) => {
+    const loadChap = async (href, frag = null) => {
       const chap = await api(`/api/learn/book/${encodeURIComponent(code)}/chapter?href=${encodeURIComponent(href || chapters[0].href)}`);
       shell.innerHTML = `
         <div class="row-between learn-epub-bar">
@@ -171,9 +173,10 @@ async function loadEpubReader(shell, code, initialChapter, { api, esc, toast }) 
       shell.querySelectorAll('[data-epub-href]').forEach((a) => {
         a.onclick = (e) => {
           e.preventDefault();
-          loadChap(a.dataset.epubHref);
+          loadChap(a.dataset.epubHref, a.dataset.epubFrag);
         };
       });
+      if (frag) shell.querySelector(`[id="${CSS.escape(frag)}"]`)?.scrollIntoView({ block: 'start' });
     };
 
     await loadChap(initialChapter || chapters[0].href);
@@ -195,6 +198,17 @@ export function closePracticeStuckDrawer() {
   }
   stuckDrawerPrevFocus = null;
 }
+
+/** Where a suggested concept comes from (the `basis` of /api/learn/stuck/suggest). */
+const SUGGEST_BASIS = {
+  known: 'Linked by hand',
+  tags: 'From the problem\'s tags',
+  editorial: 'Named in the editorial',
+  statement: 'Worked out from the statement',
+  title: 'Worked out from the title',
+  twin: 'From a problem with the same title on another site',
+  guess: 'Best guess from the title and level'
+};
 
 export function openPracticeStuckDrawer(problemId, ctx, problemTitle = '') {
   const { api, esc, toast, navigate } = ctx;
@@ -231,12 +245,12 @@ export function openPracticeStuckDrawer(problemId, ctx, problemTitle = '') {
         <div class="card learn-card-flush learn-tier2-card">
           <div class="eyebrow learn-eyebrow-warn">TIER 2 · PROBLEM-SPECIFIC (RECORDED AS HINT 1)</div>
           <p class="small muted learn-desc">
-            <strong>Warning:</strong> Suggesting concepts uses this problem's hidden tags and records <strong>Hint 1</strong> on this attempt (so it can no longer count as an unassisted independent solve).
+            <strong>Warning:</strong> Suggesting concepts uses this problem's hidden tags, editorial or statement and records <strong>Hint 1</strong> on this attempt (so it can no longer count as an unassisted independent solve).
           </p>
           <button type="button" class="btn btn-warning btn-sm" id="btn-practice-suggest">Suggest concepts for this problem (Hint 1)</button>
           <div id="stuck-suggest-confirm" class="hidden learn-confirm-box">
             <div class="alert alert-warn small learn-confirm-alert">
-              This uses the problem's hidden tags and counts as <strong>Hint 1</strong> for this attempt. Continue?
+              This tells you which topics the problem likely needs and counts as <strong>Hint 1</strong> for this attempt. Continue?
             </div>
             <div class="row learn-gap-md">
               <button type="button" class="btn btn-sm" id="btn-suggest-cancel">Cancel</button>
@@ -308,13 +322,17 @@ export function openPracticeStuckDrawer(problemId, ctx, problemTitle = '') {
       confirmBox.classList.add('hidden');
       const box = root.querySelector('#stuck-suggest-results');
       if (!res.targets.length) {
-        box.innerHTML = '<div class="alert alert-info small">Recorded Hint 1, but no Learn articles are mapped to this problem\'s tags yet.</div>';
+        box.innerHTML = '<div class="alert alert-info small">Recorded Hint 1, but the Learn library is not available.</div>';
       } else {
         box.innerHTML = `
           <div class="alert alert-warn small learn-card-flush">Recorded <strong>Hint 1</strong> for ${esc(problemId)}. Suggested Learn concepts:</div>
+          ${res.targets.every((t) => t.basis === 'guess') ? '<p class="small muted learn-desc">The library has no tags or statement for this problem, so these are guesses and may be wrong. Trust your own reading first.</p>' : ''}
           ${res.targets.map((t) => `
             <button type="button" class="learn-result-item" data-sugg-id="${esc(t.id)}" data-sugg-art="${esc(t.articleId || t.id)}" data-sugg-kind="${esc(t.kind)}">
-              <span><strong>${esc(t.id)}</strong> · ${esc(t.title)}</span>
+              <div class="learn-result-copy">
+                <span><strong>${esc(t.id)}</strong> · ${esc(t.title)}</span>
+                <div class="small muted">${esc(SUGGEST_BASIS[t.basis] || '')}</div>
+              </div>
               ${t.level !== null ? `<span class="pill">L${esc(t.level)}</span>` : ''}
             </button>
           `).join('')}
@@ -432,6 +450,7 @@ export function bindLearnLinks(container, ctx, opts = {}) {
 export async function renderLearn(root, ctx) {
   cleanupLearnView();
   const { api, esc, state, navigate, toast } = ctx;
+  state.learnHome = 'learn';
   const ov = await api('/api/learn/overview');
 
   if (ov.fairModeLocked) {
@@ -441,6 +460,7 @@ export async function renderLearn(root, ctx) {
         <p class="small learn-desc">Study articles, indexes, and local books are unavailable while a timed contest is running.</p>
         <button type="button" class="btn btn-sm btn-accent" data-go="contests">Return to Contest Room →</button>
       </div>`;
+    root.querySelector('[data-go]').onclick = () => navigate('contests');
     return;
   }
 
@@ -456,10 +476,19 @@ export async function renderLearn(root, ctx) {
         <h1>Learn</h1>
       </div>
       <div class="alert alert-info learn-empty">
-        <strong>${esc(ov.reason || 'Learn content has not been built yet (npm run build-learn)')}</strong>
-        <p class="small muted learn-mt-xs">Run <code>npm run build-learn</code> once articles are authored under <code>learn/</code>. Hot reload will pick up <code>data/learn.db</code> automatically.</p>
+        <strong>${ov.newerSchema ? 'This Learn library needs a newer version of Summit' : 'The Learn library is not on this computer yet'}</strong>
+        <p class="small muted learn-mt-xs">${ov.newerSchema ? 'Update Summit to read it.' : 'The Ladder and the Problem Library work without it.'} Your notes and reading progress are safe.</p>
+        <button type="button" class="btn btn-sm btn-accent" id="btn-learn-empty-ladder">Open the Ladder</button>
+        <div id="learn-empty-books" class="row learn-gap-sm learn-mt-sm"></div>
       </div>`;
     bindReturnBar(root, ctx);
+    root.querySelector('#btn-learn-empty-ladder').onclick = () => navigate('ladder');
+    const { books = [] } = await api('/api/learn/books').catch(() => ({}));
+    const shelf = root.querySelector('#learn-empty-books');
+    if (shelf) {
+      shelf.innerHTML = books.filter((b) => b.available).map((b) => `<button type="button" class="btn btn-sm" data-empty-book="${esc(b.code)}">${esc(b.title)}</button>`).join('');
+      shelf.querySelectorAll('[data-empty-book]').forEach((b) => { b.onclick = () => openBookDrawer({ book: b.dataset.emptyBook }, ctx); });
+    }
     return;
   }
 
@@ -473,11 +502,12 @@ export async function renderLearn(root, ctx) {
   const allInScopeQs = new URLSearchParams();
   if (levelFilter !== 'all') allInScopeQs.set('level', String(levelFilter));
 
-  const [{ articles }, scopeAllRes, bmData, noteData] = await Promise.all([
+  const [{ articles }, scopeAllRes, bmData, noteData, whole] = await Promise.all([
     api(`/api/learn/articles?${qs}`),
     domainFilter ? api(`/api/learn/articles?${allInScopeQs}`) : Promise.resolve(null),
     api('/api/learn/bookmarks').catch(() => ({ bookmarks: [] })),
-    api('/api/learn/notes').catch(() => ({ notes: [] }))
+    api('/api/learn/notes').catch(() => ({ notes: [] })),
+    api('/api/learn/articles?maxLevel=all')
   ]);
   const scopeArticles = scopeAllRes ? scopeAllRes.articles : articles;
   const domainCounts = new Map();
@@ -494,45 +524,62 @@ export async function renderLearn(root, ctx) {
     ? `L${levelFilter}`
     : (maxLv !== null ? `UP TO L${maxLv}` : 'ALL LEVELS');
 
+  const mode = state.learnSettings.maxLevelMode;
+  const prefsSummary = [
+    mode === 'all' ? 'all levels' : `up to L${mode === 'mine' ? ov.userLevel : mode}`,
+    state.learnSettings.includeBeyond ? 'beyond contests' : '',
+    state.learnSettings.showDrafts ? '' : 'unfinished hidden'
+  ].filter(Boolean).join(' · ');
+
   root.innerHTML = `
     ${returnBarHtml}
-    <div class="page-header learn-header">
+    <div class="page-header learn-header browse">
       <div class="row-between">
         <div>
           <div class="eyebrow">SUMMIT LEARN · ${esc(ov.counts?.articles || articles.length)} ARTICLES · ${esc(ov.counts?.sections || 0)} SECTIONS · ${esc(booksFound)} LOCAL BOOKS</div>
           <h1>Learn</h1>
-          <p>Plain-English explanations from zero to 2600+, with traced examples, tested C++20 code, and 1-click links to your local books.</p>
         </div>
-        <div class="learn-header-controls">
-          <label class="small learn-toggle-inline">Reading level
-            <select id="learn-maxlevel" class="learn-compact-select">
-              <option value="mine" ${state.learnSettings.maxLevelMode === 'mine' ? 'selected' : ''}>Up to my level (L${esc(ov.userLevel)})</option>
-              <option value="all" ${state.learnSettings.maxLevelMode === 'all' ? 'selected' : ''}>All levels (L0–L8)</option>
-              ${[0,1,2,3,4,5,6,7,8].map((lv) => `<option value="${lv}" ${String(state.learnSettings.maxLevelMode) === String(lv) ? 'selected' : ''}>Up to L${lv}</option>`).join('')}
-            </select>
-          </label>
-          <label class="small learn-toggle-inline"><input id="learn-beyond" type="checkbox" class="learn-checkbox" ${state.learnSettings.includeBeyond ? 'checked' : ''}> Beyond contests</label>
-          <label class="small learn-toggle-inline"><input id="learn-drafts" type="checkbox" class="learn-checkbox" ${state.learnSettings.showDrafts ? 'checked' : ''}> Show unfinished articles</label>
+        <div class="learn-head-actions">
+          <details class="learn-prefs" ${state.learnPrefsOpen ? 'open' : ''}>
+            <summary class="btn btn-sm">Reading preferences · ${esc(prefsSummary)}</summary>
+            <div class="learn-header-controls">
+              <label class="small learn-toggle-inline">Reading level
+                <select id="learn-maxlevel" class="learn-compact-select">
+                  <option value="mine" ${state.learnSettings.maxLevelMode === 'mine' ? 'selected' : ''}>Up to my level (L${esc(ov.userLevel)})</option>
+                  <option value="all" ${state.learnSettings.maxLevelMode === 'all' ? 'selected' : ''}>All levels (L0–L8)</option>
+                  ${[0,1,2,3,4,5,6,7,8].map((lv) => `<option value="${lv}" ${String(state.learnSettings.maxLevelMode) === String(lv) ? 'selected' : ''}>Up to L${lv}</option>`).join('')}
+                </select>
+              </label>
+              <label class="small learn-toggle-inline"><input id="learn-beyond" type="checkbox" class="learn-checkbox" ${state.learnSettings.includeBeyond ? 'checked' : ''}> Beyond contests</label>
+              <label class="small learn-toggle-inline"><input id="learn-drafts" type="checkbox" class="learn-checkbox" ${state.learnSettings.showDrafts ? 'checked' : ''}> Show unfinished articles</label>
+            </div>
+          </details>
         </div>
       </div>
     </div>
 
+    <div class="learn-doors">${dsaDoor()}${catalogDoor()}${quantDoor()}</div>
+
     <div class="card learn-search-wrap">
       <form id="form-learn-search" class="row learn-gap-md">
-        <input id="learn-q" type="search" class="learn-search-input" value="${esc(state.learnQuery || '')}" placeholder="Search concepts, symptoms, IDs (DS-08.01), or books (CLRS:590)… press / to focus">
+        <input id="learn-q" type="search" class="learn-search-input" value="${esc(state.learnQuery || '')}" aria-label="Search concepts, symptoms, IDs or books" placeholder="Search concepts, IDs or books…">
+        <kbd class="learn-slash" title="Press / to search">/</kbd>
         <button type="submit" class="btn btn-accent btn-sm">Search</button>
         ${state.learnQuery ? '<button type="button" class="btn btn-sm" id="btn-learn-q-clear">Clear</button>' : ''}
       </form>
+      <details class="learn-lookups" ${matchMedia('(min-width: 961px)').matches ? 'open' : ''}>
+        <summary>Lookup tools</summary>
+        <div class="learn-stuck-panel" aria-label="I'm stuck lookup tools">
+          <button type="button" class="btn" data-open-index="stuck">◈ Stuck Method</button>
+          <button type="button" class="btn" data-open-index="constraints">⊞ Constraint → Technique</button>
+          <button type="button" class="btn" data-open-index="symptoms">✦ Symptom Index</button>
+          <button type="button" class="btn" data-open-index="cf-tags">Codeforces Tags</button>
+          <button type="button" class="btn" data-open-index="cses">CSES Sections</button>
+          <button type="button" class="btn" data-open-index="acl">AtCoder Library</button>
+          <span class="small muted learn-help">Also try DS-08.01 or CLRS:590</span>
+        </div>
+      </details>
       <div id="learn-results" class="learn-results" role="listbox" aria-label="Search results"></div>
-    </div>
-
-    <div class="learn-stuck-panel" aria-label="I'm stuck lookup tools">
-      <button type="button" class="btn" data-open-index="stuck">◈ Stuck Method</button>
-      <button type="button" class="btn" data-open-index="constraints">⊞ Constraint → Technique</button>
-      <button type="button" class="btn" data-open-index="symptoms">✦ Symptom Index</button>
-      <button type="button" class="btn" data-open-index="cf-tags">Codeforces Tags</button>
-      <button type="button" class="btn" data-open-index="cses">CSES Sections</button>
-      <button type="button" class="btn" data-open-index="acl">AtCoder Library</button>
     </div>
 
     ${(ov.continue || []).length > 0 ? `
@@ -546,6 +593,8 @@ export async function renderLearn(root, ctx) {
           `).join('')}
         </div>
       </div>` : ''}
+
+    <section class="card cat" id="learn-catalog" aria-label="Competitive Programming subjects"></section>
 
     <div class="card">
       <div class="eyebrow learn-eyebrow-mb">BROWSE BY LEVEL &amp; DOMAIN · SHOWING ${articles.length} ARTICLE${articles.length === 1 ? '' : 'S'} (${esc(scopeLabel)})</div>
@@ -648,8 +697,14 @@ export async function renderLearn(root, ctx) {
         </div>
       </div>
     </div>
+
   `;
 
+  root.querySelector('#btn-dsa-map').onclick = () => navigate('dsa');
+  root.querySelector('#btn-computer-science').onclick = () => navigate('learn-catalog');
+  root.querySelector('#btn-quant-trading').onclick = () => navigate('learn-quant');
+  renderCatalog(root.querySelector('#learn-catalog'), { only: 'cp', articles: whole.articles, domains: ov.domains || [], userLevel: ov.userLevel, state, navigate, esc });
+  root.querySelector('.learn-prefs').ontoggle = (e) => { state.learnPrefsOpen = e.target.open; };
   bindReturnBar(root, ctx);
 
   // Search handling (live + keyboard navigation + exact ID jump)
@@ -754,6 +809,26 @@ export async function renderLearn(root, ctx) {
 
 // ==================== 2. ARTICLE READER (renderLearnArticle, §14.3, §14.5 & §22) ====================
 
+function enlargeFigure(fig, button) {
+  const dialog = document.createElement('dialog');
+  dialog.className = 'fx-figure-dialog';
+  dialog.setAttribute('aria-label', fig.querySelector('figcaption')?.textContent.trim() || 'Diagram');
+  const place = document.createComment('enlarged figure');
+  fig.replaceWith(place);
+  dialog.append(fig);
+  document.body.append(dialog);
+  button.textContent = 'Close';
+  dialog.onclick = (e) => { if (e.target === dialog) dialog.close(); };
+  dialog.onclose = () => {
+    button.textContent = 'Enlarge';
+    if (place.isConnected) place.replaceWith(fig);
+    dialog.remove();
+    if (fig.isConnected) button.focus({ preventScroll: true });
+  };
+  registerCleanup(() => dialog.open && dialog.close());
+  dialog.showModal();
+}
+
 function computeSectionScrollPct(secEl) {
   const rect = secEl.getBoundingClientRect();
   const vh = window.innerHeight || 800;
@@ -762,7 +837,40 @@ function computeSectionScrollPct(secEl) {
   }
   const readPast = Math.max(0, vh * 0.5 - rect.top);
   const maxTravel = Math.max(1, rect.height - vh * 0.5);
-  return Math.max(0, Math.min(100, Math.round((readPast / maxTravel) * 100)));
+  return Math.min(100, Math.round((readPast / maxTravel) * 10000) / 100);
+}
+
+/** The catalog of the computer science subjects, opened with the Computer Science button. */
+export async function renderLearnCatalog(root, ctx) {
+  const { api, esc, state, navigate } = ctx;
+  const ov = await api('/api/learn/overview');
+  // Learn's home explains a locked or missing library.
+  if (ov.fairModeLocked || !ov.available) return renderLearn(root, ctx);
+  const { articles } = await api('/api/learn/articles?maxLevel=all');
+  state.learnHome = 'learn-catalog';
+  root.innerHTML = `
+    ${renderReturnBarHtml(state, esc)}
+    <button type="button" class="btn btn-sm learn-back-btn cat-back" id="btn-back-learn">← Learn</button>
+    <section class="card cat" id="learn-catalog" aria-label="Computer Science subjects"></section>`;
+  bindReturnBar(root, ctx);
+  root.querySelector('#btn-back-learn').onclick = () => navigate('learn');
+  renderCatalog(root.querySelector('#learn-catalog'), { only: 'cs', articles, domains: ov.domains || [], userLevel: ov.userLevel, state, navigate, esc });
+}
+
+/** One shelf and one contents list: which of them folds depends on the width the reader really has. */
+export function foldReader(root) {
+  const reader = root.querySelector('.learn-reader');
+  const tocBox = root.querySelector('.learn-toc-toggle');
+  const shelfBox = root.querySelector('.learn-side-toggle');
+  let threeColumns = null;
+  let oneColumn = null;
+  new ResizeObserver(() => {
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+    const three = reader.clientWidth > 82 * rem; // same numbers as the container queries
+    const one = reader.clientWidth <= 60 * rem;
+    if (three !== threeColumns) { threeColumns = three; shelfBox.open = three; }
+    if (one !== oneColumn) { oneColumn = one; tocBox.open = !one; }
+  }).observe(reader);
 }
 
 export async function renderLearnArticle(root, articleId, sectionId, ctx) {
@@ -776,7 +884,7 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
     related,
     bookAvailability,
     practiceCount,
-    practiceRevealed = false,
+    practice = [],
     collapseAboveLevel = false,
     userLevel = 0
   } = data;
@@ -793,7 +901,6 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
   const partUse = tmpFrame.querySelector('.learn-usewhen')?.outerHTML || '';
   const partStuck = tmpFrame.querySelector('.learn-stuck-questions')?.outerHTML || '';
   const partCheat = tmpFrame.querySelector('.learn-cheat-card')?.outerHTML || '';
-  const isNarrow = typeof window !== 'undefined' && window.innerWidth <= 1180;
 
   const renderStubHtml = (s) => `
     <div class="row-between learn-stub-row">
@@ -807,11 +914,12 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
 
   root.innerHTML = `
     ${renderReturnBarHtml(state, esc)}
-    <div class="page-header learn-header">
+    <div class="page-header learn-header has-art">
+      ${headerArt(art.domain)}
       <div class="row-between">
         <div>
           <div class="eyebrow">
-            <button type="button" class="btn btn-sm learn-back-btn" id="btn-back-learn">← Learn</button>
+            <button type="button" class="btn btn-sm learn-back-btn" id="btn-back-learn">← ${state.learnHome === 'learn-catalog' ? 'The Catalog' : 'Learn'}</button>
             ${esc(art.id)} · ${esc(art.domainName)} · L${art.levelMin}${art.levelMax !== art.levelMin ? `–L${art.levelMax}` : ''} · ${esc(art.minutes)} min
             ${art.status === 'draft' ? ' <span class="pill learn-draft-badge">Unfinished</span>' : ''}
           </div>
@@ -827,9 +935,10 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
       </div>
     </div>
 
+    <div class="learn-reader">
     <div class="learn-reader-layout">
-      <!-- LEFT STICKY TOC (collapsible disclosure below 1180px, §22.4) -->
-      <details class="learn-toc-toggle" ${isNarrow ? '' : 'open'}>
+      <!-- LEFT STICKY TOC: folds into a disclosure when the reader is too narrow for a rail -->
+      <details class="learn-toc-toggle" open>
         <summary class="learn-toc-summary">Sections (${sections.length})</summary>
         <nav class="learn-toc" aria-label="Article sections">
           <div class="eyebrow learn-toc-heading">SECTIONS (${sections.length})</div>
@@ -839,6 +948,7 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
               <span class="pill learn-toc-level" data-level="L${s.level}">L${s.level}</span>
             </button>
           `).join('')}
+          <button type="button" class="learn-toc-shelf">Books &amp; practice ↓</button>
         </nav>
       </details>
 
@@ -846,13 +956,14 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
       <article class="learn-article" data-article-id="${esc(art.id)}">
         <div class="learn-frame">
           ${part60}
+          ${sections.length ? `<div><button type="button" class="btn btn-sm" data-open-section="${esc(sections[0].id)}" data-article-id="${esc(art.id)}" data-level="L${sections[0].level}">Start the first section →</button></div>` : ''}
           ${partUse}
-          <div class="learn-map">
-            <h3>Map of this article</h3>
+          <details class="learn-map">
+            <summary>Map of this article</summary>
             <ol class="small">
               ${sections.map((s) => `<li><a href="#" data-open-section="${esc(s.id)}" data-article-id="${esc(art.id)}" data-level="L${s.level}">${esc(s.title)}</a> <span class="muted">(L${s.level} · ${s.minutes} min)</span></li>`).join('')}
             </ol>
-          </div>
+          </details>
         </div>
 
         <div id="learn-sections-host" class="stack">
@@ -885,29 +996,24 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
         </div>
       </article>
 
-      <!-- RIGHT STICKY SIDEBAR -->
+      <!-- BOOKS AND PRACTICE: a third column when there is room, otherwise a disclosure above the article -->
+      <details class="learn-side-toggle">
+      <summary class="learn-toc-summary learn-side-summary">Books &amp; practice</summary>
       <aside class="learn-side" aria-label="Book shelf, practice, and external links">
         <div class="card learn-card-flush learn-bookshelf">
           <div class="eyebrow learn-eyebrow-mb">BOOK SHELF</div>
           ${art.bookshelfHtml || '<p class="small muted">No book references mapped yet.</p>'}
         </div>
 
-        <div class="card learn-card-flush learn-practice" data-practice-revealed="${practiceRevealed ? '1' : '0'}">
+        <div class="card learn-card-flush learn-practice">
           <div class="eyebrow learn-eyebrow-mb">PRACTICE LADDER (${practiceCount})</div>
           ${practiceCount === 0
             ? '<p class="small muted">No practice tasks linked yet.</p>'
-            : `<p class="small muted learn-desc">Opening this list marks these problems as guided practice (Hint 1). They will not count as fresh solves.</p>
-               <button type="button" class="btn btn-sm btn-warning ${practiceRevealed ? 'hidden' : ''}" id="btn-learn-reveal-practice">Reveal ${practiceCount} practice problem(s)</button>
-               <div id="learn-practice-confirm" class="hidden learn-confirm-box">
-                 <div class="alert alert-warn small learn-confirm-alert">
-                   This marks all <strong>${practiceCount}</strong> listed problem(s) as guided practice (<strong>Hint 1</strong>). Continue?
-                 </div>
-                 <div class="row learn-gap-md">
-                   <button type="button" class="btn btn-sm" id="btn-practice-reveal-cancel">Cancel</button>
-                   <button type="button" class="btn btn-sm btn-warning" id="btn-practice-reveal-confirm">Yes, reveal practice ladder</button>
-                 </div>
-               </div>
-               <div id="learn-practice-list" class="stack learn-mt-sm"></div>`}
+            : `<div class="stack">${practice.map((pr) => `
+                <button type="button" class="btn btn-sm learn-list-btn" data-practice-problem="${esc(pr.id)}">
+                  <span>${pr.order}. ${esc(pr.title)}</span>
+                  <span class="pill">${esc(pr.difficultyLabel)}</span>
+                </button>`).join('')}</div>`}
         </div>
 
         ${art.externalHtml ? `
@@ -916,11 +1022,14 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
             ${art.externalHtml}
           </div>` : ''}
       </aside>
+      <button type="button" class="btn btn-sm learn-side-back" hidden>↑ Back to where you were reading</button>
+      </details>
+    </div>
     </div>
   `;
 
   bindReturnBar(root, ctx);
-  root.querySelector('#btn-back-learn').onclick = () => navigate('learn');
+  root.querySelector('#btn-back-learn').onclick = () => navigate(state.learnHome || 'learn');
 
   // Mark missing book rows in Book shelf (§14.3)
   root.querySelectorAll('.bookshelf-row[data-book-code]').forEach((row) => {
@@ -930,46 +1039,16 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
     }
   });
 
-  // Recorded Practice Ladder Reveal — two-step confirm + auto-rehydration (G4)
-  const practiceCard = root.querySelector('.learn-practice');
-  const revBtn = root.querySelector('#btn-learn-reveal-practice');
-  const revConfirmBox = root.querySelector('#learn-practice-confirm');
-  const hydratePracticeList = async ({ silent = false } = {}) => {
-    try {
-      const res = await api('/api/learn/practice/reveal', {
-        method: 'POST',
-        body: JSON.stringify({ articleId: art.id, confirm: true })
-      });
-      if (practiceCard) practiceCard.dataset.practiceRevealed = '1';
-      if (revBtn) revBtn.classList.add('hidden');
-      if (revConfirmBox) revConfirmBox.classList.add('hidden');
-      const listEl = root.querySelector('#learn-practice-list');
-      if (listEl) {
-        listEl.innerHTML = res.problems.map((pr) => `
-          <button type="button" class="btn btn-sm learn-list-btn" data-open-problem="${esc(pr.id)}">
-            <span>${pr.order}. ${esc(pr.title)}</span>
-            <span class="pill">${esc(pr.difficultyLabel)}</span>
-          </button>
-        `).join('');
-        listEl.querySelectorAll('[data-open-problem]').forEach((b) => {
-          b.onclick = () => navigate('practice', { problemId: b.dataset.openProblem });
-        });
-      }
-      if (!silent) {
-        toast(`Practice ladder revealed (${res.exposureRecorded} guided task(s) recorded).`);
-      }
-    } catch (err) {
-      if (!silent) toast(err.message, 'error');
-    }
-  };
-  if (revBtn && revConfirmBox) {
-    revBtn.onclick = () => revConfirmBox.classList.remove('hidden');
-    root.querySelector('#btn-practice-reveal-cancel').onclick = () => revConfirmBox.classList.add('hidden');
-    root.querySelector('#btn-practice-reveal-confirm').onclick = () => hydratePracticeList({ silent: false });
-  }
-  if (practiceRevealed && practiceCount > 0) {
-    hydratePracticeList({ silent: true });
-  }
+  // The article names the technique, so a problem opened from here counts as guided practice.
+  root.querySelectorAll('[data-practice-problem]').forEach((b) => {
+    b.onclick = async () => {
+      const problemId = b.dataset.practiceProblem;
+      try {
+        await api('/api/learn/practice/open', { method: 'POST', body: JSON.stringify({ articleId: art.id, problemId }) });
+        navigate('practice', { problemId });
+      } catch (err) { toast(err.message, 'error'); }
+    };
+  });
 
   // Active TOC helper (G1)
   const setCurrentToc = (sid) => {
@@ -981,7 +1060,28 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
     });
   };
 
-  // Visibility dwell tracker for accurate "opened" state (G5: >= 50% visible for 5s)
+  const shelfBox = root.querySelector('.learn-side-toggle');
+  foldReader(root);
+
+  const back = root.querySelector('.learn-side-back');
+  let place = null;
+  root.querySelector('.learn-toc-shelf').onclick = () => {
+    const at = root.querySelector(`#sec-${CSS.escape(activeSectionId || '')}`) || root.querySelector('.learn-article');
+    place = { at, top: at.getBoundingClientRect().top };
+    // Opening pushes the article down. Without this the browser shifts the scroll to hold the article in place.
+    document.documentElement.style.overflowAnchor = 'none';
+    shelfBox.open = true;
+    back.hidden = false;
+    shelfBox.scrollIntoView({ block: 'start', behavior: 'instant' });
+    setTimeout(() => { document.documentElement.style.overflowAnchor = ''; }, 400);
+  };
+  back.onclick = () => {
+    back.hidden = true;
+    shelfBox.open = false;
+    scrollBy({ top: place.at.getBoundingClientRect().top - place.top, behavior: 'instant' });
+  };
+
+  // A section counts as opened after 5 s on screen: half of it, or half the window when it is taller than the window.
   const openedSections = new Set();
   const dwellTimers = new Map();
   let dwellObserver = null;
@@ -991,7 +1091,9 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
         const secEl = entry.target;
         const sid = secEl.dataset.sectionId;
         if (!sid || openedSections.has(sid) || secEl.classList.contains('is-stub')) continue;
-        if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
+        const windowHeight = entry.rootBounds?.height || window.innerHeight;
+        const enough = entry.intersectionRect.height >= 0.5 * Math.min(entry.boundingClientRect.height, windowHeight);
+        if (entry.isIntersecting && enough && !document.hidden) {
           if (!dwellTimers.has(sid)) {
             const timer = setTimeout(() => {
               dwellTimers.delete(sid);
@@ -1009,12 +1111,32 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
           dwellTimers.delete(sid);
         }
       }
-    }, { threshold: 0.5 });
+    }, { threshold: Array.from({ length: 201 }, (_, i) => i / 200) });
+    // Time in a hidden window is not reading time.
+    const onVisibility = () => {
+      for (const t of dwellTimers.values()) clearTimeout(t);
+      dwellTimers.clear();
+      if (document.hidden) return;
+      for (const sid of loadedSections) {
+        const el = root.querySelector(`section.learn-section[data-section-id="${sid}"]`);
+        if (el) { dwellObserver.unobserve(el); dwellObserver.observe(el); }
+      }
+    };
+    document.addEventListener('visibilitychange', onVisibility);
     registerCleanup(() => {
+      document.removeEventListener('visibilitychange', onVisibility);
       dwellObserver.disconnect();
       for (const t of dwellTimers.values()) clearTimeout(t);
       dwellTimers.clear();
     });
+  }
+
+  // The last section may be too short to reach the top, so a clicked entry stays marked until the reader scrolls.
+  let tocHeld = false;
+  const releaseToc = () => { tocHeld = false; };
+  for (const type of ['wheel', 'touchmove', 'keydown', 'pointerdown']) {
+    window.addEventListener(type, releaseToc, { passive: true });
+    registerCleanup(() => window.removeEventListener(type, releaseToc));
   }
 
   // Scroll-spy IntersectionObserver on sections (G1)
@@ -1027,7 +1149,7 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
         if (entry.isIntersecting) visibleSpy.add(sid);
         else visibleSpy.delete(sid);
       }
-      if (visibleSpy.size > 0) {
+      if (visibleSpy.size > 0 && !tocHeld) {
         const ordered = sections.find((s) => visibleSpy.has(s.id));
         if (ordered) setCurrentToc(ordered.id);
       }
@@ -1048,6 +1170,7 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
       const secEl = root.querySelector(`section.learn-section[data-section-id="${sid}"]`);
       if (!secEl) return;
       forcedOpenAbove.add(sid);
+      tocHeld = true;
       setCurrentToc(sid);
       if (!loadedSections.has(sid)) {
         await loadSectionInto(secEl, { scrollToIt: false, restoreScroll: false });
@@ -1058,7 +1181,7 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
     }
   };
 
-  // Hydrate individual sections lazily (§14.5 + G5 + G6 + G16)
+  // Fill in one section (§14.5 + G5 + G6 + G16)
   const loadSectionInto = async (secEl, { scrollToIt = false, restoreScroll = false } = {}) => {
     const sid = secEl.dataset.sectionId;
     if (!sid || loadedSections.has(sid)) return;
@@ -1163,6 +1286,17 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
         fig.appendChild(ctrl);
       });
 
+      // Diagrams can fill the window. The figure itself moves, so frame controls keep working there.
+      secEl.querySelectorAll('figure.learn-figure, figure.learn-frames').forEach((fig) => {
+        if (!fig.querySelector('svg')) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'btn btn-sm fx-enlarge';
+        button.textContent = 'Enlarge';
+        button.onclick = () => (fig.closest('dialog') ? fig.closest('dialog').close() : enlargeFigure(fig, button));
+        fig.prepend(button);
+      });
+
       // Attach self-check Got-it / Missed buttons inside <details class="answer" data-q="..."> (G6)
       secEl.querySelectorAll('details.answer').forEach((det, qIdx) => {
         const qKey = det.dataset.q || `q_${qIdx + 1}`;
@@ -1239,11 +1373,12 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
       // Restore saved scroll_pct when opening a section (G5)
       if (restoreScroll && st.scrollPct > 0 && st.scrollPct < 100) {
         requestAnimationFrame(() => {
-          const rect = secEl.getBoundingClientRect();
-          const secTop = rect.top + window.scrollY;
+          // Layout position: the entrance animation still moves the section at this moment.
+          let secTop = 0;
+          for (let el = secEl; el; el = el.offsetParent) secTop += el.offsetTop;
           const vh = window.innerHeight || 800;
           const travel = Math.max(0, secEl.offsetHeight - vh * 0.5);
-          const targetY = Math.max(0, Math.round(secTop + travel * (st.scrollPct / 100) - vh * 0.1));
+          const targetY = Math.max(0, Math.round(secTop + travel * (st.scrollPct / 100) - vh * 0.5));
           window.scrollTo({ top: targetY, behavior: 'auto' });
         });
       } else if (scrollToIt) {
@@ -1293,24 +1428,13 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
     };
   }
 
-  // Load target section immediately (with saved scroll restoration, G5)
+  // Every section is fetched as the article opens, so the scrollbar shows its whole length from the start.
+  // A section counts as read only after time on screen, so fetching one records nothing.
+  // The target comes last: the saved place is found once everything above it has its height.
   const targetEl = targetSectionId ? root.querySelector(`section.learn-section[data-section-id="${targetSectionId}"]`) : null;
+  const rest = [...root.querySelectorAll('section.learn-section[data-lazy="pending"]')].filter((el) => el !== targetEl);
+  await Promise.all(rest.map((el) => loadSectionInto(el)));
   if (targetEl) await loadSectionInto(targetEl, { scrollToIt: Boolean(sectionId), restoreScroll: true });
-
-  // Lazy-load remaining sections via IntersectionObserver (§14.5)
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting && entry.target.dataset.lazy === 'pending') {
-          loadSectionInto(entry.target);
-        }
-      }
-    }, { rootMargin: '100% 0px' });
-    root.querySelectorAll('section.learn-section[data-lazy="pending"]').forEach((el) => io.observe(el));
-    registerCleanup(() => io.disconnect());
-  } else {
-    root.querySelectorAll('section.learn-section[data-lazy="pending"]').forEach((el) => loadSectionInto(el));
-  }
 
   // Per-section bounding-box scroll-percentage saving (max once every 5s + on view exit, G5)
   let lastSavedAt = 0;
@@ -1325,6 +1449,9 @@ export async function renderLearnArticle(root, articleId, sectionId, ctx) {
     }).catch(() => {});
   };
   const onScroll = () => {
+    if (!tocHeld && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+      setCurrentToc(sections[sections.length - 1]?.id);
+    }
     const now = Date.now();
     if (now - lastSavedAt >= 5000) {
       lastSavedAt = now;
@@ -1449,8 +1576,8 @@ export async function renderLearnShelf(root, shelfId, cardId, ctx) {
       <h1>${esc(shelf.title)}</h1>
     </div>
     <div class="learn-shelf-layout">
-      <div class="card learn-card-flush">
-        <div class="eyebrow learn-eyebrow-mb">CARDS (${shelf.cards.length})</div>
+      <details class="card learn-card-flush learn-shelf-list" ${matchMedia('(min-width: 961px)').matches ? 'open' : ''}>
+        <summary class="eyebrow learn-eyebrow-mb">CARDS (${shelf.cards.length})${cardData ? `<span class="learn-shelf-current">${esc(cardData.card.title)}</span>` : ''}</summary>
         <div class="stack">
           ${shelf.cards.map((c) => `
             <button type="button" class="btn btn-sm learn-list-btn ${c.id === targetCardId ? 'btn-accent' : ''}" data-open-shelf="${esc(shelf.id)}" data-open-card="${esc(c.id)}">
@@ -1459,7 +1586,7 @@ export async function renderLearnShelf(root, shelfId, cardId, ctx) {
             </button>
           `).join('')}
         </div>
-      </div>
+      </details>
       <div class="card learn-card-flush">
         ${cardData ? `
           <div class="row-between learn-card-head">

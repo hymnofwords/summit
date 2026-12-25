@@ -163,9 +163,8 @@ test('Learn API §18: Routes, search, level/draft filters, Fair Mode lock, PDF R
 
     // Level filter marks L6 section aboveLevel=true when maxLevel=2; G2 & G4 flags present
     const srcArt = await (await fetch(`${base}/api/learn/articles/SRC-03?maxLevel=2`)).json();
-    assert.equal(srcArt.practiceCount, 1); // count only; no problem IDs leaked!
-    assert.equal(srcArt.problems, undefined);
-    assert.equal(srcArt.practiceRevealed, false);
+    assert.equal(srcArt.practiceCount, 1);
+    assert.ok(srcArt.practice.length === 1 && srcArt.practice[0].id && srcArt.practice[0].title);
     assert.equal(srcArt.collapseAboveLevel, true);
     assert.equal(srcArt.sections.find((s) => s.id === 'SRC-03.01').aboveLevel, false);
     assert.equal(srcArt.sections.find((s) => s.id === 'SRC-03.03').aboveLevel, true);
@@ -276,24 +275,19 @@ test('Learn API §18: Routes, search, level/draft filters, Fair Mode lock, PDF R
     })).json();
     assert.equal(attRes.attempt.is_independent, 0);
 
-    // Practice reveal marks all listed problems as hint_1, sets practiceRevealed, and writes only 1 learn_events row (G4)
-    const rev1 = await (await fetch(`${base}/api/learn/practice/reveal`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ articleId: 'DS-08', confirm: true })
-    })).json();
-    assert.equal(rev1.exposureRecorded, 2);
-    assert.equal(rev1.alreadyRevealed, false);
-    assert.equal(storage.db.prepare('SELECT highest_assistance FROM problem_exposure WHERE problem_id = ?').get('CSES:1648').highest_assistance, 'hint_1');
-    const dsAfterRev = await (await fetch(`${base}/api/learn/articles/DS-08`)).json();
-    assert.equal(dsAfterRev.practiceRevealed, true);
-    const rev2 = await (await fetch(`${base}/api/learn/practice/reveal`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ articleId: 'DS-08', confirm: true })
-    })).json();
-    assert.equal(rev2.exposureRecorded, 2);
-    assert.equal(rev2.alreadyRevealed, true);
-    const evCount = storage.db.prepare(`SELECT COUNT(*) AS c FROM learn_events WHERE kind = 'practice_reveal' AND target_id = 'DS-08'`).get().c;
-    assert.equal(evCount, 1);
+    // The practice ladder is visible at once. Only a problem opened from it becomes guided practice.
+    const exposure = (id) => storage.db.prepare('SELECT highest_assistance FROM problem_exposure WHERE problem_id = ?').get(id)?.highest_assistance;
+    const dsPractice = (await (await fetch(`${base}/api/learn/articles/DS-08`)).json()).practice.map((p) => p.id);
+    assert.equal(dsPractice.length, 2);
+    assert.ok(dsPractice.includes('CSES:1648'));
+    const openFrom = (body) => fetch(`${base}/api/learn/practice/open`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const other = dsPractice.find((id) => id !== 'CSES:1648');
+    const [before, otherBefore] = [exposure('CSES:1648'), exposure(other)];
+    assert.notEqual(before, 'hint_1');
+    assert.equal((await openFrom({ articleId: 'DS-08', problemId: 'CSES:1648' })).status, 200);
+    assert.equal(exposure('CSES:1648'), 'hint_1');
+    assert.equal(exposure(other), otherBefore);
+    assert.equal((await openFrom({ articleId: 'DS-08', problemId: 'CSES:9999999' })).status, 404);
 
     // 7. User state round trip, per-account isolation, and v4 backup/restore (+ v3 backward compatibility)
     await fetch(`${base}/api/learn/state/reading`, {
@@ -401,7 +395,7 @@ test('Learn API §18: Routes, search, level/draft filters, Fair Mode lock, PDF R
       ['/api/learn/state/quiz', { sectionId: 'DS-08.01', questionNo: 1, result: 'got-it' }],
       ['/api/learn/state/checklist', { level: 4, targetId: 'DS-08.01', ticked: true }],
       ['/api/learn/stuck/suggest', { problemId: 'CSES:1068', confirm: true }],
-      ['/api/learn/practice/reveal', { articleId: 'DS-08', confirm: true }]
+      ['/api/learn/practice/open', { articleId: 'DS-08', problemId: 'CSES:1648' }]
     ]) {
       const r = await fetch(`${base}${ep}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },

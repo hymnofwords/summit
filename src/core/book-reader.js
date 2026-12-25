@@ -375,6 +375,9 @@ export function sanitizeEpubChapterHtml(rawHtml, { code, chapterHref, manifestBy
     return `<${rawTag}${all.length ? ' ' + all.join(' ') : ''}${selfClose ? ' /' : ''}>`;
   });
 
+  // Pages that only repeat a listing as a picture: the chapter already has the code as text.
+  html = html.replace(/<a\b[^>]*data-epub-href="[^"]*_images\.x?html"[^>]*>[\s\S]*?<\/a>/gi, '');
+
   return html.trim();
 }
 

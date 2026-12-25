@@ -30,10 +30,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 export const LEARN_SCHEMA_VERSION = 1;
-export const RENDERER_VERSION = 4;
+export const RENDERER_VERSION = 5;
 
-export const ARTICLE_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE)-\d{2}$/;
-export const SECTION_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE)-\d{2}\.\d{2}$/;
+export const ARTICLE_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE|ARC|OS|NET|DIS|DB|SE|PL|CMP|TOC|AI|GFX|SEC|CRY|SYM|HSH|PUB|KEY|ADV)-\d{2}$/;
+export const SECTION_ID_RE = /^(LNG|CPX|MTH|SRC|SRT|GRD|DS|BITS|DP|GR|TR|NT|CMB|PRB|GAM|STR|GEO|ALG|ADH|CON|RARE|ARC|OS|NET|DIS|DB|SE|PL|CMP|TOC|AI|GFX|SEC|CRY|SYM|HSH|PUB|KEY|ADV)-\d{2}\.\d{2}$/;
 export const SHELF_ID_RE = /^REF-\d{2}$/;
 export const CARD_ID_RE = /^REF-\d{2}\.\d{3}$/;
 export const INDEX_ID_RE = /^IDX-(constraints|symptoms|stuck|cf-tags|cses|acl|L[0-8])$/;
@@ -288,6 +288,7 @@ export function buildLearn({
   reportPath = null,
   cacheDir = path.join(ROOT, 'data', '.learn-cache'),
   catalogDbPath = path.join(ROOT, 'data', 'catalog.db'),
+  publicBooks = false,
   ladderPath = path.join(ROOT, 'data', 'ladder-2600.json'),
   summitDataPath = path.join(ROOT, 'data', 'Summit-Data.json')
 } = {}) {
@@ -306,7 +307,7 @@ export function buildLearn({
   // 1. Load registries & external datasets
   // books.json is the private local registry; books.public.json is the tracked fallback
   const localBooksJson = path.join(learnDir, 'books.json');
-  const booksJsonPath = existsSync(localBooksJson) ? localBooksJson : path.join(learnDir, 'books.public.json');
+  const booksJsonPath = !publicBooks && existsSync(localBooksJson) ? localBooksJson : path.join(learnDir, 'books.public.json');
   let booksList = [];
   const booksByCode = new Map();
   if (existsSync(booksJsonPath)) {
@@ -1428,7 +1429,16 @@ export function buildLearn({
     db.close();
   }
 
-  renameSync(tmpPath, outPath);
+  const nextPath = `${outPath}.next`;
+  try {
+    renameSync(tmpPath, outPath);
+    if (existsSync(nextPath)) unlinkSync(nextPath);
+  } catch (err) {
+    // Windows cannot replace a file that a running app has open. The app swaps it in itself (LearnStore).
+    if (!['EPERM', 'EBUSY', 'EACCES'].includes(err.code)) throw err;
+    renameSync(tmpPath, nextPath);
+    report.waiting = nextPath;
+  }
   return report;
 }
 
@@ -1452,6 +1462,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const report = buildLearn({ learnDir, outPath, strict, onlyIds, reportPath });
   console.log(`Learn build (${report.mode}) finished in ${report.durationMs} ms · hash=${report.contentHash.slice(0, 12)}`);
   console.log(`  Articles: ${report.counts.articles} · Sections: ${report.counts.sections} · Shelves: ${report.counts.shelves} (${report.counts.shelfCards} cards) · Words: ${report.counts.words}`);
+  if (report.waiting) console.log(`  Summit is open: the new library waits in ${report.waiting} and the app loads it on the next visit to Learn.`);
   if (report.warnings.length > 0) {
     console.log(`  Warnings (${report.warnings.length}):`);
     for (const w of report.warnings.slice(0, 15)) console.log(`    [WARN ${w.rule}] ${w.file}:${w.line} ${w.message}`);

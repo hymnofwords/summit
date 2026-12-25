@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const PLAN_MD_PATH = process.env.SUMMIT_LADDER_MD
-  || 'C:\\Users\\clayg\\OneDrive\\Documents\\Summit Plan\\Zero to 2600 Competitive Programming Plan.md';
+  || path.resolve(ROOT, '..', 'Zero to 2600 Competitive Programming Plan.md');
 const CATALOG_DB_PATH = path.join(ROOT, 'data', 'catalog.db');
 const OUT_JSON_PATH = path.join(ROOT, 'data', 'ladder-2600.json');
 
@@ -247,7 +247,7 @@ for (let i = 0; i < lines.length; i++) {
     }
 
     // Day line examples:
-    // - [ ] **Day 1 · Mon** — Set up and learn how to practise (1 of 5)
+    // - [ ] **Day 1 · Mon** — Set up and learn how to practice (1 of 5)
     // - [ ] **Day 6 · Sat — Contest day** (about 3 h)
     // - [ ] **Day 7 · Sun — Review day**
     // - [ ] **Day 78 · Mon — Checkpoint**
@@ -401,7 +401,7 @@ const payload = {
   ],
   solvingRules: [
     'Think before you look — spend the full phase time box before reading any hint.',
-    'Practise 100–300 above your current rating; shift targets with your real level.',
+    'Practice 100–300 above your current rating; shift targets with your real level.',
     'Mix topic practice with random "tags hidden" problems to train recognition.',
     'Prove your idea (even one sentence) or stress-test against brute force before coding.',
     'Never copy-paste templates you cannot explain or write from memory.',
@@ -417,7 +417,8 @@ const payload = {
 };
 
 mkdirSync(path.dirname(OUT_JSON_PATH), { recursive: true });
-writeFileSync(OUT_JSON_PATH, JSON.stringify(payload), 'utf8');
+// The plan file writes "practise". The app uses one spelling: practice.
+writeFileSync(OUT_JSON_PATH, JSON.stringify(payload).replace(/([Pp])ractis(?=e[sd]?\b|ing\b)/g, '$1ractic'), 'utf8');
 
 console.log(`DONE -> ${OUT_JSON_PATH} (${(Buffer.byteLength(JSON.stringify(payload)) / 1024).toFixed(1)} KB)`);
 console.log(`  Phases: ${phases.length} | Weeks: ${weeks.length} | Days: ${days.length}`);
