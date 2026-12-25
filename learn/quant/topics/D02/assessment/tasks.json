@@ -1,0 +1,155 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D02.X1",
+      "prompt": "(a) Expected profit is 1.20q - 0.002q^2 and you may hold at most 250 units. Find the best size and the profit, and say what the derivative there tells you. (b) Find the highest and lowest values of g(x) = x^3 - 3x^2 - 9x + 10 for x from -2 to 6, listing every candidate.",
+      "fields": [
+        {
+          "name": "size",
+          "label": "Best size in (a)",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "profit",
+          "label": "Profit at that size",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "max",
+          "label": "Highest value in (b)",
+          "type": "number"
+        },
+        {
+          "name": "min",
+          "label": "Lowest value in (b)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What the derivative at the best size tells you, and your list of candidates",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "(a) Where would the best size be without the limit? (b) Set the derivative to zero, and do not forget the two ends.",
+        "(a) If the slope is still positive at 250, what would one more unit do? (b) Put every candidate into g and compare."
+      ]
+    },
+    {
+      "id": "QT-D02.X2",
+      "prompt": "A payment of 100 in 8 years is worth 100/(1 + y)^8. For y between 5% and 6%: find the average slope, give a guaranteed upper bound on the price change for a 1 point move using the slope, and explain why one price cannot correspond to two yields.",
+      "fields": [
+        {
+          "name": "avg",
+          "label": "Average slope from 5% to 6%, per 1.00 of yield (nearest whole number, a fall is negative)",
+          "type": "number"
+        },
+        {
+          "name": "bound",
+          "label": "Guaranteed upper bound on the size of the price change (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Why can one price not belong to two yields?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The average slope is the difference of the two prices divided by the difference of the two yields.",
+        "Where in this range is the curve steepest? No move can be faster than that."
+      ]
+    },
+    {
+      "id": "QT-D02.X3",
+      "prompt": "The same payment, starting at y = 5%. Estimate the value after a rise of half a percentage point, first with the slope only, then adding the curvature term. Compare both with the exact value. Would you use this estimate for a rise of 8 points?",
+      "fields": [
+        {
+          "name": "line",
+          "label": "Estimate with the slope only (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "curve",
+          "label": "Estimate with the curvature term (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "exact",
+          "label": "Exact value (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Compare the two estimates, and would you use them for a rise of 8 points?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The line uses the slope times the change. The curvature term uses half the second derivative times the change squared.",
+        "How far is 8 points compared with the half point you just tested?"
+      ]
+    },
+    {
+      "id": "QT-D02.X4",
+      "prompt": "A bond pays 3 after one year and 103 after two, and is quoted at 96.50. Show that 0% to 10% is a bracket, do three bisection steps, then one Newton step from 5%. Say which estimate you trust more and how you would check it.",
+      "fields": [
+        {
+          "name": "low",
+          "label": "Lower end of the bracket after three bisection steps, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "high",
+          "label": "Upper end of the bracket, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "newton",
+          "label": "Estimate after one Newton step from 5%, in percent (3 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Show the bracket and the three tries. Which estimate do you trust more, and how would you check it?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write the difference between the bond's value and its quote. What sign does it have at 0% and at 10%?",
+        "After each halving, keep the half in which the sign changes."
+      ]
+    },
+    {
+      "id": "QT-D02.X5",
+      "prompt": "A colleague's solver reports success whenever the last step is below 0.002. Using Newton on x^8 from x = 1, show what goes wrong. Then explain what a bracketing solver should return when there is no sign change, and why it must not return the nearer end.",
+      "fields": [
+        {
+          "name": "stop",
+          "label": "Value of x where the solver reports success (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What goes wrong, and what should a bracketing solver return with no sign change?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out one step by hand: for x^8, how large is a Newton step compared with x itself?",
+        "If the function has the same sign at both ends, what do you know about a root in between?"
+      ]
+    }
+  ]
+}

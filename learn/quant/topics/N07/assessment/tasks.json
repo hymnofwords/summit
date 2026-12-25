@@ -1,0 +1,46 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N07.X1",
+      "prompt": "Half of an option's life runs at 20% annual volatility and half at 40%. What single volatility matches? A colleague says 30%.",
+      "fields": [
+        {
+          "name": "vol",
+          "label": "Matching volatility",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Which adds up over time: volatility or variance?",
+        "Average the squares, then take the root."
+      ]
+    },
+    {
+      "id": "QT-N07.X2",
+      "prompt": "Average daily squared return is 0.0004. Give annual volatility (252 days) and say whether an implied 25% is above it.",
+      "fields": [
+        {
+          "name": "vol",
+          "label": "Annual volatility",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Turn the daily figure into a yearly one by multiplying by the days.",
+        "That is a variance. What do you do to get a volatility?"
+      ]
+    },
+    {
+      "id": "QT-N07.X3",
+      "prompt": "Implied is 30% and last month's realised 18%, with results due in two weeks. Say what you check before calling the option expensive.",
+      "hints": [
+        "Did last month contain a results day?",
+        "Make both numbers cover the same length of time and the same kind of days."
+      ]
+    }
+  ]
+}

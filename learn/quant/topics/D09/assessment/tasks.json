@@ -1,0 +1,84 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D09.X1",
+      "prompt": "Minimise (x - 5)^2 with x <= 3. Give x, the multiplier (taken as non-negative), a check of all four conditions, and the predicted and actual change in the minimum if the limit becomes 3.1. A fall is negative.",
+      "fields": [
+        {
+          "name": "x",
+          "label": "x",
+          "type": "number"
+        },
+        {
+          "name": "mu",
+          "label": "Multiplier",
+          "type": "number"
+        },
+        {
+          "name": "predicted",
+          "label": "Predicted change in the minimum (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "actual",
+          "label": "Actual change in the minimum (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Check all four conditions",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Without the limit, x would be 5. Is that allowed?",
+        "Set the derivative of the whole expression to zero at the limit. The multiplier then predicts the change."
+      ]
+    },
+    {
+      "id": "QT-D09.X2",
+      "prompt": "Minimise half of (0.09 w1^2 + 0.01 w2^2) with w1 + w2 = 1 and w2 <= 0.6. Give the weights and both multipliers, writing the Lagrangian as objective − λ(w1 + w2 − 1) + μ(w2 − 0.6).",
+      "fields": [
+        {
+          "name": "w1",
+          "label": "w1",
+          "type": "number"
+        },
+        {
+          "name": "w2",
+          "label": "w2",
+          "type": "number"
+        },
+        {
+          "name": "lambda",
+          "label": "λ (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "mu",
+          "label": "μ (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Which limit is binding, and your two first-order conditions",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Solve it without the cap first. Does that answer break the cap?",
+        "If the cap holds, one weight is known and the other follows from the sum."
+      ]
+    },
+    {
+      "id": "QT-D09.X3",
+      "prompt": "Two assets, each capped at 0.45, weights must add to 1. What should the optimiser return, and why is 'nearest portfolio' not acceptable?",
+      "hints": [
+        "What is the most you can place with these two caps?",
+        "Who should decide which rule may be broken: the solver or a person?"
+      ]
+    }
+  ]
+}

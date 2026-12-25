@@ -1,0 +1,94 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B09",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-B09.X1",
+      "title": "Audit a reproducible chart and summary table",
+      "kind": "transfer",
+      "prompt": "A frozen series for SIMA covers 8 days on which the market was open: 48, 50, MISSING, 49, MISSING, 53, 55, 54 (in SIM, as of 2026-12-24). Give the number of observed prices, the number of missing prices and the mean of the observed prices. A line chart must not connect prices across a missing day: how many separate pieces of line does it have (a piece joins at least two prices), and how many single dots? Then explain why calling datetime.now() for the chart title breaks a test that compares two outputs byte by byte.",
+      "fields": [
+        {
+          "name": "nObs",
+          "label": "Observed prices",
+          "type": "integer",
+          "unit": "prices"
+        },
+        {
+          "name": "nMissing",
+          "label": "Missing prices",
+          "type": "integer",
+          "unit": "prices"
+        },
+        {
+          "name": "meanObs",
+          "label": "Mean of the observed prices",
+          "type": "number",
+          "unit": "SIM"
+        },
+        {
+          "name": "lineSegments",
+          "label": "Separate pieces of line",
+          "type": "integer",
+          "unit": "pieces"
+        },
+        {
+          "name": "isolatedDots",
+          "label": "Single dots",
+          "type": "integer",
+          "unit": "dots"
+        },
+        {
+          "name": "whyNoNow",
+          "label": "Why does datetime.now() in the chart title break the test?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Leave the missing days out of both the sum and the count.",
+        "Mark each day as price or gap, then connect only neighbours that both have a price.",
+        "What does the title contain when you run the same report one minute later?"
+      ],
+      "rubric": [
+        "Says that the title contains the time of the run, so the output is different each time although data and settings are the same.",
+        "Gives the repair: pass the as-of date in as a setting."
+      ]
+    },
+    {
+      "id": "QT-B09.X2",
+      "title": "The report that depends on arrival order",
+      "kind": "transfer",
+      "prompt": "A report reads four rows for symbol K, sorts them by date and symbol with a stable sort, and keeps the first row it finds for each date and symbol. Then it calculates the mean close.\n\nMonday morning's file: (Mon, 50), (Tue, 52), (Tue, 58), (Wed, 54).\nMonday evening's file has the same four rows, but (Tue, 58) comes before (Tue, 52).\n\n(a) What mean does the report give for each file?\n\n(b) The author says: \"The sort is stable, so the order of the input cannot matter.\" Judge that claim and say what the report should do.",
+      "fields": [
+        {
+          "name": "meanMorning",
+          "label": "Mean from the morning file",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "meanEvening",
+          "label": "Mean from the evening file",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "claim",
+          "label": "Is the author right? What should the report do?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Both Tuesday rows have the same date and the same symbol. What does a stable sort do with ties?",
+        "Only three rows are left when the mean is calculated."
+      ],
+      "rubric": [
+        "Says the claim is wrong: a stable sort keeps tied rows in their arrival order.",
+        "Points out that the sort key is not unique here, so \"keep the first\" depends on the file.",
+        "Says the report should stop and show the two different Tuesday prices. Averaging them or always taking the larger one gives a repeatable result and may still be wrong."
+      ]
+    }
+  ]
+}

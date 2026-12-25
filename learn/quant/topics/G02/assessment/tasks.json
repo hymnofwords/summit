@@ -1,0 +1,105 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "G02",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-G02.X1",
+      "title": "Compute survivorship bias and per-session exclusion counts",
+      "kind": "transfer",
+      "prompt": "A master table has 5 stocks. In session S1, A (+14%), B (+4%) and C (−54%, bankrupt some months later) are eligible, D is NOT_IN_INDEX and E is STALE_DATA. Today's list no longer contains C. Give: (1) the equal-weight mean return of the stocks that were eligible in S1, (2) the mean you get if you use today's list and leave C out, (3) the number of excluded stocks in S1, and (4) how many percentage points the second mean is above the first. Then explain why a very large drop should go into quarantine for a check instead of being deleted.",
+      "fields": [
+        {
+          "name": "honestMeanPct",
+          "label": "Mean of the stocks eligible in S1",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "fakeMeanPct",
+          "label": "Mean without C",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "excludedCount",
+          "label": "Excluded stocks in S1",
+          "type": "integer",
+          "unit": "stocks"
+        },
+        {
+          "name": "biasGapPctPts",
+          "label": "Second mean minus first mean",
+          "type": "number",
+          "unit": "percentage points"
+        },
+        {
+          "name": "whyQuarantine",
+          "label": "Why quarantine a very large drop instead of deleting it?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Which stocks could you have bought in S1, using only what was known on that day?",
+        "Divide by the number of stocks in each mean.",
+        "An excluded stock has one of the reason codes."
+      ],
+      "rubric": [
+        "Says that a very large drop may be real, such as a crash or a bankruptcy, and that deleting it hides a real loss.",
+        "Says that quarantine keeps the row and the reason, so it can be compared with a second source and put back or corrected."
+      ]
+    },
+    {
+      "id": "QT-G02.X2",
+      "title": "Is a 45-day lag safe?",
+      "kind": "transfer",
+      "prompt": "A quarter ends on 31 March. You have no filing dates for your backtest, so you assume that every company's earnings are known 45 days after the quarter ends. Later you find the real filing dates of three companies:\n\nP: 28 April\nQ: 12 May\nR: 29 May\n\n(a) On which day in May does the backtest start to use the earnings?\n\n(b) For which company does the backtest use earnings before they were public, and by how many days?\n\n(c) A decision is made on 20 May. How many of the three earnings figures were really public then?\n\n(d) A colleague says: \"45 days is conservative, so there is no look-ahead.\" Judge that claim and suggest something better.",
+      "fields": [
+        {
+          "name": "ruleDay",
+          "label": "Day in May on which the assumed lag ends",
+          "type": "integer",
+          "unit": "May"
+        },
+        {
+          "name": "leakFirm",
+          "label": "Company used too early",
+          "type": "choice",
+          "options": [
+            "P",
+            "Q",
+            "R"
+          ]
+        },
+        {
+          "name": "leakDays",
+          "label": "Days too early",
+          "type": "integer",
+          "unit": "days"
+        },
+        {
+          "name": "publicOn20May",
+          "label": "Figures really public on 20 May",
+          "type": "integer",
+          "unit": "companies"
+        },
+        {
+          "name": "claim",
+          "label": "Is the colleague right? What would be better?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "April has 30 days.",
+        "Compare each filing date with the day from (a). Later than that day means the backtest was too early."
+      ],
+      "rubric": [
+        "Says the claim is wrong for late filers, and names R.",
+        "Explains why it matters: late filers are not a random group, since companies with problems often file late.",
+        "Suggests something better: real filing dates, or a longer lag together with a test of how the result changes.",
+        "May add that the lag also makes the test use P and Q later than necessary, which is a cost but not a look-ahead."
+      ]
+    }
+  ]
+}

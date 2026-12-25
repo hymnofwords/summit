@@ -1,0 +1,113 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "H03",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-H03.X1",
+      "title": "One fold, two rules",
+      "kind": "transfer",
+      "prompt": "Rows are days 0 to 29. Row t is decided after the close of day t, and its outcome runs from that close to the close of day t + 4. You train after the close of day 20 and test rows 20 to 24. Give the latest training row if outcomes only need to be known. Give the latest one if they may also share no closing price with a test outcome. Under the first rule, how many rows from before the test are left out, and how many are used for training? Then explain what goes wrong if you scale the inputs with the mean and spread of all 30 rows.",
+      "fields": [
+        {
+          "name": "latestKnown",
+          "label": "Latest row, known rule",
+          "type": "integer",
+          "unit": "row"
+        },
+        {
+          "name": "latestDisjoint",
+          "label": "Latest row, share-nothing rule",
+          "type": "integer",
+          "unit": "row"
+        },
+        {
+          "name": "leftOut",
+          "label": "Rows left out, known rule",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "trainRows",
+          "label": "Training rows, known rule",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "scaling",
+          "label": "What goes wrong with the scaling?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write the close on which each outcome ends.",
+        "Row 0 counts as a row."
+      ],
+      "rubric": [
+        "The mean and spread include the test rows and rows after them",
+        "So training inputs carry information that did not exist on day 20",
+        "Fix: work them out on the training rows only and reuse them on the test rows"
+      ]
+    },
+    {
+      "id": "QT-H03.X2",
+      "title": "A rolling fold and a choice",
+      "kind": "transfer",
+      "prompt": "Outcomes take 10 days. You train after the close of day 50 on a rolling window of the latest 25 rows whose outcomes are known. Give the first and the last training row. In each outer fold you compare 6 settings on 3 inner splits, then train the winner once on all usable rows. How many models do you train over 4 outer folds? The winners averaged 1.4 when they were chosen and 0.5 on the outer data. Choose the number to report. Then say why the other number is too high, and what you may and may not do if 0.5 disappoints you.",
+      "fields": [
+        {
+          "name": "first",
+          "label": "First training row",
+          "type": "integer",
+          "unit": "row"
+        },
+        {
+          "name": "last",
+          "label": "Last training row",
+          "type": "integer",
+          "unit": "row"
+        },
+        {
+          "name": "models",
+          "label": "Models trained",
+          "type": "integer",
+          "unit": "models"
+        },
+        {
+          "name": "report",
+          "label": "Number to report",
+          "type": "choice",
+          "options": [
+            {
+              "value": "inner",
+              "label": "1.4"
+            },
+            {
+              "value": "outer",
+              "label": "0.5"
+            },
+            {
+              "value": "mean",
+              "label": "The average, 0.95"
+            }
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Why is the other too high, and what now?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Find the last row first, then count back.",
+        "Count the models in one outer fold before multiplying."
+      ],
+      "rubric": [
+        "The higher number is the best of several noisy scores, so it includes luck",
+        "Changing the settings after seeing the outer score makes that data part of the choice",
+        "Any further try is counted, and a final holdout or new data is needed to judge"
+      ]
+    }
+  ]
+}

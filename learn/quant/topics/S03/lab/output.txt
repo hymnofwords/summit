@@ -1,0 +1,16 @@
+the log
+  at night: cash 7844.00, shares 3
+  as it arrives, together, IDs remembered: cash 7844.00, shares 3
+  as it arrives, books first, IDs remembered: cash 7844.00, shares 3
+    messages H3 sent: 2
+  as it arrives, place first, IDs remembered: cash 7433.00, shares 11
+  as it arrives, books first, no memory of IDs: cash 7994.00, shares 0
+  F1 again at another price: F1 came twice with different content
+the bar from 10:00 to 10:01
+  by arrival time: 50
+  waiting 5 seconds: in time, late = (100, 40)
+  waiting 6 seconds: in time, late = (100, 40)
+  waiting 7 seconds: in time, late = (140, 0)
+  complete: 140
+correction entries: [('take back', 501.0), ('book again', -503.0)] together -2.0
+S03 parity_stream.py PASS

@@ -1,0 +1,117 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P02.X1": {
+      "answer": "Quoted 0.20, effective 0.16, realised 0.06",
+      "working": "Mid 250; 2 x 0.08; 2 x (250.08 - 250.05).",
+      "needs": "Computes quoted, effective, and realised spreads from the quote midpoint.",
+      "fields": {
+        "quoted": {
+          "value": 0.2,
+          "tolerance": 0.005
+        },
+        "effective": {
+          "value": 0.16,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.08,
+              "feedback": "Effective spread is twice the distance from the midpoint."
+            }
+          ]
+        },
+        "realised": {
+          "value": 0.06,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.03,
+              "feedback": "Realised spread is twice (trade price minus later midpoint)."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P02.X2": {
+      "answer": "8 basis points",
+      "working": "0.20 / 250 = 0.0008.",
+      "needs": "Converts the quoted spread into basis points of the midpoint.",
+      "fields": {
+        "quotedBp": {
+          "value": 8,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Use the full quoted spread, not half of it."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P02.X3": {
+      "answer": "15:25, at 1.6 times usual; 11:00 is 0.75",
+      "working": "40,000/25,000 and 9,000/12,000.",
+      "needs": "Compares each slot against its own usual volume rather than raw share counts.",
+      "fields": {
+        "busier": {
+          "value": "15:25",
+          "misconceptions": [
+            {
+              "value": "11:00",
+              "feedback": "Compare each time with its own usual volume."
+            }
+          ]
+        },
+        "factor1525": {
+          "value": 1.6,
+          "tolerance": 0.02
+        },
+        "factor1100": {
+          "value": 0.75,
+          "tolerance": 0.02
+        }
+      }
+    },
+    "QT-P02.X4": {
+      "answer": "+1 (buy); stale or mistimed quotes",
+      "working": "Trade and quote clocks may not line up.",
+      "needs": "Sign and a failure.",
+      "fields": {
+        "sign": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": -1,
+              "feedback": "Trades above the midpoint are classified as buyer-initiated."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P02.X5": {
+      "answer": "0 or -0.02, half each; average -0.01; successive changes are negatively related",
+      "working": "The last trade was at 50.01. The next is at 50.01 (change 0) or 49.99 (change -0.02).",
+      "needs": "Both outcomes, average and direction.",
+      "fields": {
+        "avgNext": {
+          "value": -0.01,
+          "tolerance": 0.001
+        },
+        "relation": {
+          "value": "Negatively related (bid-ask bounce)",
+          "misconceptions": [
+            {
+              "value": "Positively related (momentum)",
+              "feedback": "After jumping to the ask, the price can only stay or fall back to the bid."
+            },
+            {
+              "value": "Unrelated",
+              "feedback": "Check the average next change after a +0.02 jump."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

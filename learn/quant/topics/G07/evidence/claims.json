@@ -1,0 +1,108 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "G07",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        106,
+        107,
+        108,
+        111
+      ],
+      "note": "Ch 5 Transaction Cost Models verified at PDF p106-111."
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "pagesRead": [
+        440
+      ],
+      "note": "Ch 21 Liquidity and Transaction Cost Measurement verified at PDF p440."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.T2: Spot-checked EPUB Tactic 2 Execution (AdvancedFutures_ebook_060423-50.xhtml) in Wave 4."
+    }
+  ],
+  "claims": [
+    {
+      "id": "G07-C1",
+      "lesson": "QT-G07.01",
+      "sourceType": "book",
+      "sourceCode": "BK50.05",
+      "disposition": "teach",
+      "claim": "Fees depend on order size, price and minimums; rebates are negative costs."
+    },
+    {
+      "id": "G07-C2",
+      "lesson": "QT-G07.02",
+      "sourceType": "book",
+      "sourceCode": "BK50.05",
+      "disposition": "teach",
+      "claim": "The spread is counted once: in the fill price or as a separate charge."
+    },
+    {
+      "id": "G07-C3",
+      "lesson": "QT-G07.03",
+      "sourceType": "book",
+      "sourceCode": "BK50.05",
+      "disposition": "teach",
+      "claim": "Temporary and permanent impact; square-root growth of the rate with participation, with notional held fixed or scaled stated separately."
+    },
+    {
+      "id": "G07-C4",
+      "lesson": "QT-G07.04",
+      "sourceType": "book",
+      "sourceCode": "BK06.21",
+      "disposition": "teach",
+      "claim": "Implementation shortfall split into delay, execution, fees and missed shares, reconciled to the difference between two accounts."
+    },
+    {
+      "id": "G07-C5",
+      "lesson": "QT-G07.05",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Under a square-root impact rule the profit-maximising size is 4/9 of the break-even size; checked by search in the lab."
+    },
+    {
+      "id": "G07-PBK27_T2",
+      "lesson": "QT-G07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.T2",
+      "disposition": "teach",
+      "claim": "BK27.T2 (Tactic two: Execution) is mapped to G07 strategy/tactic coverage (and tracked as a BK27 variant in T04/P8)."
+    },
+    {
+      "id": "G07-S_BK11_03",
+      "lesson": "QT-G07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "link",
+      "destination": "QT-G01",
+      "claim": "Supporting unit BK11.03 (Chapter 3 Backtesting, PDF 57) — \"Chan 2e · PDF 57\". Primary teaching lives in QT-G01; G07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "G07-S_BK35_14",
+      "lesson": "QT-G07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "link",
+      "destination": "QT-H02",
+      "claim": "Supporting unit BK35.14 (Chapter 14 Backtest Statistics, EPUB 14 (text00002.html#filepos0000682127)) — \"López de Prado · EPUB 14\". Primary teaching lives in QT-H02; G07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Impact numbers are invented to show the arithmetic.",
+    "Shortfall uses the middle price at decision, arrival and cancellation."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N07.X1": {
+      "answer": "About 31.6%",
+      "working": "sqrt((0.04 + 0.16)/2).",
+      "needs": "Averages variances.",
+      "fields": {
+        "vol": {
+          "value": 31.622777,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 30,
+              "feedback": "Average the variances, not the volatilities."
+            }
+          ]
+        }
+      }
+    },
+    "QT-N07.X2": {
+      "answer": "31.7%; implied is below",
+      "working": "sqrt(252 x 0.0004).",
+      "needs": "Same units.",
+      "fields": {
+        "vol": {
+          "value": 31.749016,
+          "tolerance": 0.06
+        }
+      }
+    },
+    "QT-N07.X3": {
+      "answer": "Event variance, horizon match, estimate error, strike and costs",
+      "working": "Add an expected results move estimated from past events.",
+      "needs": "Mentions the event and uncertainty."
+    }
+  }
+}

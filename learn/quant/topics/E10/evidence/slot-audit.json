@@ -1,0 +1,285 @@
+{
+ "note": "One original analogue per problem slot of BK15 (Mosteller, problems 1-56). Problem statements were read; printed solutions were not. Internal audit, not learner-facing.",
+ "slots": [
+  {
+   "slot": 1,
+   "analogue": "A bag holds red and white beads. Two are drawn; both red has chance 1/3. Smallest possible bag?",
+   "answer": "3 beads"
+  },
+  {
+   "slot": 2,
+   "analogue": "You must win two games in a row out of three. Win chance is 0.7 against the weak player W and 0.4 against the strong player S. Order W-S-W or S-W-S?",
+   "answer": "W-S-W 0.364, S-W-S 0.448"
+  },
+  {
+   "slot": 3,
+   "analogue": "A panel of three: two are right with chance 0.8 each, the third guesses. Majority rules. Compare with one expert at 0.8.",
+   "answer": "panel 0.8, equal"
+  },
+  {
+   "slot": 4,
+   "analogue": "How many rolls of an eight-sided die on average until the first 8?",
+   "answer": "8"
+  },
+  {
+   "slot": 5,
+   "analogue": "A disc of diameter 1 lands at random on 3 by 3 tiles. Chance it lies wholly inside one tile?",
+   "answer": "4/9"
+  },
+  {
+   "slot": 6,
+   "analogue": "Four eight-sided dice; stake 1 on a number; you win 1 per die showing it, else lose the stake. Expected result?",
+   "answer": "-0.0862"
+  },
+  {
+   "slot": 7,
+   "analogue": "A bet wins with chance 1/10 and pays 8 to 1. You bet 1 nine times; a friend bets you 5 at even money that you end behind. Your total expected result?",
+   "answer": "you are behind only with zero wins (0.3874); game EV -0.9, side bet EV 1.1258, total 0.2258"
+  },
+  {
+   "slot": 8,
+   "analogue": "Chance that a 5-card hand from 52 is all one suit?",
+   "answer": "0.001981"
+  },
+  {
+   "slot": 9,
+   "analogue": "Two four-sided dice. A first total of 5 wins, 2 or 8 loses; any other total is your point, roll until the point (win) or 5 (lose). Chance to win?",
+   "answer": "0.494"
+  },
+  {
+   "slot": 10,
+   "analogue": "Box X holds 6 gold and 6 silver tokens; box Y holds 12 in an unknown mix. You call the colour by tossing your own coin. Chance of being right for each box?",
+   "answer": "0.5 and 0.5"
+  },
+  {
+   "slot": 11,
+   "analogue": "Coordination: you and a stranger each name a card; you win only if they match. What do you name and why?",
+   "answer": "a focal choice such as the ace of spades; judged by the reason, no unique answer"
+  },
+  {
+   "slot": 12,
+   "analogue": "Coordination: meet a stranger at an agreed hour in an airport you both do not know, no place agreed. Where?",
+   "answer": "a focal place such as the main information desk; judged by the reason"
+  },
+  {
+   "slot": 13,
+   "analogue": "Four players, two chosen at random to advance. A helper must name one advancing player other than you, choosing at random if two qualify. Does hearing the name change your chance?",
+   "answer": "no, it stays 1/2"
+  },
+  {
+   "slot": 14,
+   "analogue": "Each packet has one of 4 equally likely cards. Expected packets to own all four?",
+   "answer": "8.3333"
+  },
+  {
+   "slot": 15,
+   "analogue": "Six left-handers and four right-handers sit at random in a row of 10. Expected neighbouring pairs of different kind?",
+   "answer": "4.8"
+  },
+  {
+   "slot": 16,
+   "analogue": "Four players in a random knockout draw; stronger always wins. Chance the second best reaches the final?",
+   "answer": "0.6667"
+  },
+  {
+   "slot": 17,
+   "analogue": "16 evenly matched players in a random knockout. Chance that two named players meet?",
+   "answer": "1/8"
+  },
+  {
+   "slot": 18,
+   "analogue": "Chance of exactly 10 heads in 20 fair tosses?",
+   "answer": "0.1762"
+  },
+  {
+   "slot": 19,
+   "analogue": "Four-sided die: which is likeliest, at least 1 four in 4 rolls, 2 in 8, or 3 in 12?",
+   "answer": "1 in 4: 0.6836, 2 in 8: 0.6329, 3 in 12: 0.6093"
+  },
+  {
+   "slot": 20,
+   "analogue": "Three-way contest, turns A, B, C: hit chances A 0.2, B 1, C 0.5. What should A do first?",
+   "answer": "miss on purpose: 0.2 against 0.1933 firing at B and 0.16 firing at C (B removes C first, since C is the stronger rival)"
+  },
+  {
+   "slot": 21,
+   "analogue": "Urn U: 3 red, 1 black. Urn V: 41 red, 40 black. One is picked at random; you draw twice and name it, choosing after draw one whether to replace.",
+   "answer": "after red: replace; after black: either choice gives the same success; overall 0.6531"
+  },
+  {
+   "slot": 22,
+   "analogue": "Votes are counted in random order, 5 for P and 3 for Q. Chance the count is tied at least once after the first ballot?",
+   "answer": "0.75"
+  },
+  {
+   "slot": 23,
+   "analogue": "Six fair coin bets of 1. Chance your running total is never zero after any bet?",
+   "answer": "20/64"
+  },
+  {
+   "slot": 24,
+   "analogue": "Buses north arrive on the hour and every 10 minutes after; buses south arrive 2 minutes after each northbound one. You arrive at random and take the first. Chance of going north?",
+   "answer": "0.8"
+  },
+  {
+   "slot": 25,
+   "analogue": "A chord is fixed by two points picked uniformly on a circle. Chance it is longer than the radius?",
+   "answer": "2/3 (other ways of picking a random chord give other answers, so state the method)"
+  },
+  {
+   "slot": 26,
+   "analogue": "Two people each arrive at random within an hour and wait 15 minutes. Chance they meet?",
+   "answer": "0.4375"
+  },
+  {
+   "slot": 27,
+   "analogue": "50 sacks of 50 coins, each with exactly 1 fake; test one coin per sack. Chance no fake is found?",
+   "answer": "0.3642"
+  },
+  {
+   "slot": 28,
+   "analogue": "20 boxes of 10 items with 2 faulty each; test one per box. Chance of exactly 4 faulty in the sample?",
+   "answer": "0.2182"
+  },
+  {
+   "slot": 29,
+   "analogue": "Faults on a sheet are Poisson with mean 2. Fraction of sheets with exactly 2?",
+   "answer": "0.2707"
+  },
+  {
+   "slot": 30,
+   "analogue": "Orders in a minute are Poisson with mean 4. Chance of an even number?",
+   "answer": "0.5002"
+  },
+  {
+   "slot": 31,
+   "analogue": "Tickets are numbered 1 to 100 at random with repeats allowed. Fewest people for a better than even chance that two match?",
+   "answer": "13"
+  },
+  {
+   "slot": 32,
+   "analogue": "Same tickets. Fewest others to ask for at least an even chance one matches yours?",
+   "answer": "69"
+  },
+  {
+   "slot": 33,
+   "analogue": "15 people hold such tickets. How many comparisons against your own give about the same match chance as any pair among them?",
+   "answer": "about 110 (close to 15×14/2 = 105)"
+  },
+  {
+   "slot": 34,
+   "analogue": "A shop closes on any of 100 days that is some worker's special day (random, independent). How many workers maximise expected worker-days?",
+   "answer": "99 or 100 tie"
+  },
+  {
+   "slot": 35,
+   "analogue": "A token at 1 step from a trap moves away with chance 0.6, toward it with 0.4. Chance of never being trapped?",
+   "answer": "0.3333"
+  },
+  {
+   "slot": 36,
+   "analogue": "You have 2, the other side 3, stakes of 1, you win each with chance 0.6. Chance you take everything?",
+   "answer": "0.6398"
+  },
+  {
+   "slot": 37,
+   "analogue": "You need to turn 10 into 20 betting on a 0.45 even-money game. One bet of 10, or bets of 1?",
+   "answer": "bold 0.45, cautious 0.1185"
+  },
+  {
+   "slot": 38,
+   "analogue": "A disc coin of radius 1: model landing by where the upward direction from the centre of mass meets the surrounding sphere. Thickness for edge chance 1/2?",
+   "answer": "1.1547 under this idealised model; a real toss can differ"
+  },
+  {
+   "slot": 39,
+   "analogue": "A 12 cm rope is cut at two uniform random points. Average length of the piece holding one marked end?",
+   "answer": "4 cm"
+  },
+  {
+   "slot": 40,
+   "analogue": "A deck of 20 cards has 3 jokers. Expected cards turned to see the first joker?",
+   "answer": "5.25"
+  },
+  {
+   "slot": 41,
+   "analogue": "Tickets are numbered 1 to N. You see four and the largest is 80. Give an estimate of N.",
+   "answer": "99 (maximum × 5/4 − 1)"
+  },
+  {
+   "slot": 42,
+   "analogue": "A 30 cm stick breaks at one uniform point. Average shorter piece, and average shorter÷longer?",
+   "answer": "7.5 cm; 0.3863"
+  },
+  {
+   "slot": 43,
+   "analogue": "A 36 cm bar breaks at two uniform points. Average smallest, middle and largest pieces?",
+   "answer": "4, 10 and 22 cm"
+  },
+  {
+   "slot": 44,
+   "analogue": "You win each point with chance 0.4, need more than half, and choose an even number of points. How many?",
+   "answer": "4 or 6, tied (chance 0.1792)"
+  },
+  {
+   "slot": 45,
+   "analogue": "Ten keys go back onto ten hooks at random. Expected number on the right hook?",
+   "answer": "1"
+  },
+  {
+   "slot": 46,
+   "analogue": "Five coats returned at random. Chance exactly two people get their own?",
+   "answer": "0.1667"
+  },
+  {
+   "slot": 47,
+   "analogue": "Ten unknown prices arrive in random order; accept one on the spot, only the highest wins. Rule?",
+   "answer": "pass 3, then take the first that beats all seen; success 0.3987"
+  },
+  {
+   "slot": 48,
+   "analogue": "Two uniform numbers on 0 to 1 appear one at a time; you win only by keeping the larger. Keep the first if above what, and success chance?",
+   "answer": "above 0.5; success 0.75"
+  },
+  {
+   "slot": 49,
+   "analogue": "A scale has error spread σ per reading. With two readings for two weights, can you beat weighing each once?",
+   "answer": "yes: weigh them together and then their difference; half the sum and difference give variance σ²/2 each"
+  },
+  {
+   "slot": 50,
+   "analogue": "Here b is uniform on −2 to 2 and c uniform on −1 to 1 for x² + 2bx + c = 0. Chance of real roots?",
+   "answer": "0.833"
+  },
+  {
+   "slot": 51,
+   "analogue": "A ±1 walk on a line: chance of being back at the start at least once within 4 steps? Does it surely return eventually?",
+   "answer": "10/16; yes on a line (and in two dimensions)"
+  },
+  {
+   "slot": 52,
+   "analogue": "In three dimensions each step moves ±1 on all three axes. Does the walk surely return to the start?",
+   "answer": "no; it returns with chance about 0.282"
+  },
+  {
+   "slot": 53,
+   "analogue": "A 3 cm pin is dropped on parallel lines 5 cm apart. Chance it crosses one?",
+   "answer": "0.382"
+  },
+  {
+   "slot": 54,
+   "analogue": "A 0.5 unit pin on a square grid of spacing 1. Expected number of lines crossed?",
+   "answer": "0.6366"
+  },
+  {
+   "slot": 55,
+   "analogue": "A 7 unit wire on the same grid, any shape. Expected number of crossings?",
+   "answer": "8.9127"
+  },
+  {
+   "slot": 56,
+   "analogue": "Two boxes have equal totals. Find three-draw (with replacement) odds where all-white from box I equals all-one-colour from box II, both colours present.",
+   "answer": "no solution up to 60 balls: it would need x³ = y³ + z³ in positive whole numbers, which has none"
+  }
+ ]
+}

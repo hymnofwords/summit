@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 260">
+<title>Two price paths that start and finish at 80</title>
+<line x1="60" y1="185.7" x2="550" y2="185.7" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="52" y="189.7" font-size="12" text-anchor="end" fill="var(--dg-muted)">75</text>
+<line x1="60" y1="161.4" x2="550" y2="161.4" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="52" y="165.4" font-size="12" text-anchor="end" fill="var(--dg-muted)">80</text>
+<line x1="60" y1="137.1" x2="550" y2="137.1" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="52" y="141.1" font-size="12" text-anchor="end" fill="var(--dg-muted)">85</text>
+<line x1="60" y1="64.3" x2="550" y2="64.3" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="52" y="68.3" font-size="12" text-anchor="end" fill="var(--dg-muted)">100</text>
+<polyline points="60.0,161.4 114.4,156.6 168.9,166.3 223.3,161.4 277.8,151.7 332.2,156.6 386.7,166.3 441.1,161.4 495.6,156.6 550.0,161.4" fill="none" stroke="var(--dg-accent)" stroke-width="3"/>
+<polyline points="60.0,161.4 114.4,142.0 168.9,122.6 223.3,98.3 277.8,78.9 332.2,64.3 386.7,88.6 441.1,117.7 495.6,142.0 550.0,161.4" fill="none" stroke="var(--dg-text)" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="330" y="54.3" font-size="12" text-anchor="middle" fill="var(--dg-text)">path B: spike to 100</text>
+<text x="200" y="181.7" font-size="12" text-anchor="middle" fill="var(--dg-accent)">path A: quiet</text>
+<text x="60" y="238" font-size="12" text-anchor="start" fill="var(--dg-muted)">sold</text>
+<text x="550" y="238" font-size="12" text-anchor="end" fill="var(--dg-muted)">expiry</text>
+<text x="305" y="255" font-size="12" text-anchor="middle" fill="var(--dg-muted)">time (the price scale is on the left)</text>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-L06.X1",
+      "prompt": "The range over the previous days is 50 to 70 and today's price is 75. Give the breakout score and say why today is excluded from the range.",
+      "fields": [
+        {
+          "name": "score",
+          "label": "Breakout score",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Find the middle of the range. How far above it is the price, compared with the width?",
+        "If today's price were part of the range, could the price ever be outside it?"
+      ]
+    },
+    {
+      "id": "QT-L06.X2",
+      "prompt": "Returns are 1, 1, 1, 1 and -4 percent. Compute the skew, then say what happens without the last value.",
+      "fields": [
+        {
+          "name": "skew",
+          "label": "Skew",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The average is zero, which makes this easy. Find the average square and the average cube.",
+        "Without the last value, how much do the returns vary?"
+      ]
+    },
+    {
+      "id": "QT-L06.X3",
+      "prompt": "A colleague adds breakout, trend and acceleration and calls it three independent bets. Respond with one test.",
+      "hints": [
+        "All three are made from the same prices. On how many days do they disagree?",
+        "Compare the mix with trend on its own."
+      ]
+    }
+  ]
+}

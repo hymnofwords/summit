@@ -1,0 +1,10 @@
+effective_bets: calm=2.78 bad_weeks=1.19
+nearest: lots={'X': 4, 'Y': -4, 'Z': 3} residual={'X': -10000, 'Y': 10000, 'Z': 7500} gross=402500 net=42500 gross_ok=False
+capped: lots={'X': 3, 'Y': -3, 'Z': 3} residual={'X': 25000, 'Y': -35000, 'Z': 7500} gross=322500 net=52500 gross_ok=True
+floor: lots={'X': 3, 'Y': -4, 'Z': 3} residual={'X': 25000, 'Y': 10000, 'Z': 7500} gross=367500 net=7500 gross_ok=True
+half_budget_all_trade: lots={'X': 1, 'Y': -1, 'Z': 1} gross=107500 net=17500
+half_budget_Y_closed: lots={'X': 1, 'Y': -3, 'Z': 1} gross=197500 net=-72500
+margin=84000 cover=92000 spare=8000 | stress margin=105000 cover=80000 spare=-25000
+extra_interest_1.5pts=9000
+bridge: net=40000 (8.0%) without_fx=24500 (4.9%)
+T04 multi_asset_lab.py PASS

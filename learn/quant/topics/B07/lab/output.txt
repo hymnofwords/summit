@@ -1,0 +1,35 @@
+B07 tables_lab.py PASS · row explosion caught, NaN preserved, grouped returns clean
+
+worksheet, wide table
+symbol  DUNE  OAKS  RIVR
+day                     
+Mon        -  20.0  50.0
+Tue        -  19.0  52.0
+Wed      8.0  19.0     -
+Thu      8.4  20.9  53.0
+returns from the wide table, percent
+symbol  DUNE  OAKS  RIVR
+day                     
+Mon        -     -     -
+Tue        -  -5.0   4.0
+Wed        -   0.0     -
+Thu      5.0  10.0     -
+returns from the long table, percent
+symbol day  close  grouped  ungrouped
+  DUNE Wed    8.0        -          -
+  DUNE Thu    8.4     5.00       5.00
+  OAKS Mon   20.0        -     138.10
+  OAKS Tue   19.0    -5.00      -5.00
+  OAKS Wed   19.0     0.00       0.00
+  OAKS Thu   20.9    10.00      10.00
+  RIVR Mon   50.0        -     139.23
+  RIVR Tue   52.0     4.00       4.00
+  RIVR Thu   53.0     1.92       1.92
+rows: prices 9 | merged 13 | after repair 9 | without a sector 2
+returns after filling gaps with 0, percent
+symbol  DUNE  OAKS   RIVR
+day                      
+Mon        -     -      -
+Tue        -  -5.0    4.0
+Wed      inf   0.0 -100.0
+Thu      5.0  10.0    inf

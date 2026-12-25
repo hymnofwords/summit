@@ -1,0 +1,7 @@
+falls to 49.60: delay 12.00, execution 8.00, fees 6.00, missed 32.00, total 58.00
+rises to 50.30: delay 12.00, execution 8.00, fees 6.00, missed -24.00, total 2.00
+execution 8.00 = half spread 3.60 + the rest 4.40
+fee on 30 shares at 0.02 each, minimum 1.50: 1.5
+impact at 1% and 16% of volume: 5.0 and 20.0 bp, money ratio 64
+best size 272,222 earns 63.52; break-even size 612,500
+G07 shortfall_lab.py PASS

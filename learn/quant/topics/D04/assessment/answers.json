@@ -1,0 +1,47 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D04.X1": {
+      "answer": "Net 20, gross 180; affine, not linear",
+      "working": "100 - 80 = 20; 100 + 80 = 180.",
+      "needs": "Names the constant term.",
+      "fields": {
+        "net": {
+          "value": 20,
+          "tolerance": 0.005
+        },
+        "gross": {
+          "value": 180,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D04.X2": {
+      "answer": "0.96",
+      "working": "24 / 25. Stretching one axis changes the two directions unequally.",
+      "needs": "Number plus reason.",
+      "fields": {
+        "cosine": {
+          "value": 0.96,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D04.X3": {
+      "answer": "Rank 2",
+      "working": "(1,2) + (2,1) = (3,3).",
+      "needs": "The dependency equation.",
+      "fields": {
+        "rank": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Three funds, but one is the sum of the other two."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

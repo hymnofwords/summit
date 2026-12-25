@@ -1,0 +1,45 @@
+{
+  "id": "H06",
+  "appId": "QT-H06",
+  "area": "H",
+  "title": "Advanced validation",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 20,
+  "requires": [
+    "H04",
+    "H05"
+  ],
+  "summary": "Split overlapping data without leaking, tell a sturdiness test from a real history, and judge how much a good result proves.",
+  "figures": [
+    {
+      "file": "figures/purge-rows.svg",
+      "alt": "Twelve rows as bars across days 0 to 13. Rows 2, 3, 7 and 8 share days with the test rows and are removed."
+    },
+    {
+      "file": "figures/purge-embargo.svg",
+      "alt": "The timeline from left to right: kept, purged, test, purged, embargoed, kept."
+    },
+    {
+      "file": "figures/cpcv-split.svg",
+      "alt": "Six blocks. In one split, blocks 1 and 4 are tested while later blocks sit in training."
+    },
+    {
+      "file": "figures/best-of-noise.svg",
+      "alt": "The average best result of pure noise climbs as more strategies are tried."
+    },
+    {
+      "file": "figures/hit-rate.svg",
+      "alt": "Sharpe ratio falling quickly as the hit rate slips from 72 to 67 percent, with the target line crossed just under 70."
+    }
+  ],
+  "exitCheck": "A combinatorial estimate cannot be presented as attainable live history. State assumptions behind deflated performance claims.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

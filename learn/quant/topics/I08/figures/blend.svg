@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 170">
+<title>The update lies between the prediction and the reading</title>
+<line x1="50.0" y1="90.0" x2="500.0" y2="90.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="60.0" y1="86.0" x2="60.0" y2="94.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="60.0" y="112.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">98</text>
+<line x1="130.0" y1="86.0" x2="130.0" y2="94.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="130.0" y="112.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">99</text>
+<line x1="200.0" y1="86.0" x2="200.0" y2="94.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="200.0" y="112.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">100</text>
+<line x1="270.0" y1="86.0" x2="270.0" y2="94.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="270.0" y="112.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">101</text>
+<line x1="340.0" y1="86.0" x2="340.0" y2="94.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="340.0" y="112.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">102</text>
+<line x1="410.0" y1="86.0" x2="410.0" y2="94.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="410.0" y="112.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">103</text>
+<line x1="480.0" y1="86.0" x2="480.0" y2="94.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="480.0" y="112.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">104</text>
+<circle cx="200.0" cy="90.0" r="7" fill="var(--dg-muted)"/>
+<text x="200.0" y="66.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">prediction 100</text>
+<text x="200.0" y="50.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">variance 4</text>
+<circle cx="480.0" cy="90.0" r="7" fill="var(--dg-muted)"/>
+<text x="480.0" y="66.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">reading 104</text>
+<text x="480.0" y="50.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">noise variance 4</text>
+<circle cx="340.0" cy="90.0" r="9" fill="var(--dg-accent)"/>
+<text x="340.0" y="140.0" font-size="12" text-anchor="middle" fill="var(--dg-accent)">update 102</text>
+<text x="340.0" y="158.0" font-size="12" text-anchor="middle" fill="var(--dg-accent)">equal trust, so halfway</text>
+</svg>

@@ -1,0 +1,102 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B08",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML #c12 (time-series) sub-anchors python_builtin, time_zones, resampling, moving_funcs and #c9 (merge_asof) all verified present."
+    },
+    {
+      "code": "BK12",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML SHA-256 verified."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        163
+      ],
+      "note": "Data chapter intro verified at PDF p163."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B08-C1",
+      "lesson": "QT-B08.01",
+      "sourceType": "book",
+      "sourceCode": "BK07.11",
+      "disposition": "teach",
+      "claim": "Describing, publication and tradable times are separate; corrections are added as new rows."
+    },
+    {
+      "id": "B08-C2",
+      "lesson": "QT-B08.02",
+      "sourceType": "book",
+      "sourceCode": "BK07.11",
+      "disposition": "teach",
+      "claim": "Store in UTC; a repeated local hour is ambiguous without an offset."
+    },
+    {
+      "id": "B08-C3",
+      "lesson": "QT-B08.03",
+      "sourceType": "book",
+      "sourceCode": "BK07.11",
+      "disposition": "teach",
+      "claim": "closed= and label= are separate choices; a bar is known at its right edge."
+    },
+    {
+      "id": "B08-C4",
+      "lesson": "QT-B08.04",
+      "sourceType": "book",
+      "sourceCode": "BK07.11",
+      "disposition": "teach",
+      "claim": "Integer rolling windows wait for a full window by default, time-offset windows do not; a lag is needed when deciding before the bar completes."
+    },
+    {
+      "id": "B08-C5",
+      "lesson": "QT-B08.05",
+      "sourceType": "book",
+      "sourceCode": "BK07.08",
+      "disposition": "teach",
+      "claim": "merge_asof matched within one instrument, strictly before the decision, with a maximum age; newest-period rule for late corrections is original."
+    },
+    {
+      "id": "B08-C6",
+      "lesson": "QT-B08.05",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Without `by`, a decision on A receives B's signal; checked against a row-by-row matcher with pandas 2.3.3."
+    },
+    {
+      "id": "B08-PBK12_01",
+      "lesson": "QT-B08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK12.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to B08: BK12.01 (1 Getting started) supplements the topic's primary source."
+    },
+    {
+      "id": "B08-S_BK50_08",
+      "lesson": "QT-B08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.08",
+      "disposition": "link",
+      "destination": "QT-G01",
+      "claim": "Supporting unit BK50.08 (Chapter 8 Data, PDF 163) — \"Narang · PDF 163\". Primary teaching lives in QT-G01; B08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Publication time stands in for arrival time in the examples. Equal timestamps count as too late.",
+    "Profit figures and signals are invented."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2."
+  ]
+}

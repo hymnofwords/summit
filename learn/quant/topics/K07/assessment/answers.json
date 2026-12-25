@@ -1,0 +1,38 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-K07.X1": {
+      "answer": "103.05; sell the future, buy and finance spot",
+      "working": "100 e^0.03.",
+      "needs": "Two of margin, financing rate, dividends, delivery terms.",
+      "fields": {
+        "fair": {
+          "value": 103.045453,
+          "tolerance": 0.02,
+          "misconceptions": [
+            {
+              "value": 103,
+              "feedback": "Use continuous compounding, S x e^((r - q) x T), as in lesson 3."
+            }
+          ]
+        }
+      }
+    },
+    "QT-K07.X2": {
+      "answer": "32%",
+      "working": "4 / 12.5.",
+      "needs": "Maximum gap, exit rule or size.",
+      "fields": {
+        "loss": {
+          "value": 32,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-K07.X3": {
+      "answer": "Recall, fee rise or margin call forces closure before convergence",
+      "working": "Loss is realised at the wide gap.",
+      "needs": "A concrete mechanism."
+    }
+  }
+}

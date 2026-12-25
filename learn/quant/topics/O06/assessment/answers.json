@@ -1,0 +1,94 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-O06.X1": {
+      "answer": "Ordinary 2, average 1, lookback 8, down-and-out 0",
+      "working": "Average 51; maximum 58; 44 touches the barrier.",
+      "needs": "Evaluates ordinary, average-price, lookback, and barrier payoffs on the same price path.",
+      "fields": {
+        "ordinary": {
+          "value": 2,
+          "tolerance": 0.01
+        },
+        "average": {
+          "value": 1,
+          "tolerance": 0.01
+        },
+        "lookback": {
+          "value": 8,
+          "tolerance": 0.01
+        },
+        "downAndOut": {
+          "value": 0,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "Check whether the path touched or fell below 45."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O06.X2": {
+      "answer": "6.8, assuming same terms and no rebate",
+      "working": "9.1 - 2.3.",
+      "needs": "Value and condition.",
+      "fields": {
+        "knockOut": {
+          "value": 6.8,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-O06.X3": {
+      "answer": "Too low, crossings between steps are missed",
+      "working": "Fewer knock-ins are recorded.",
+      "needs": "Direction and reason.",
+      "fields": {
+        "bias": {
+          "value": "Too low — barrier crossings between daily steps are missed",
+          "misconceptions": [
+            {
+              "value": "Too high — daily monitoring overstates knock-ins",
+              "feedback": "A discrete path only checks the price once per day, missing intraday dips and bounces."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O06.X4": {
+      "answer": "About 16.4",
+      "working": "p = 5/11; 5/11 x 260 + 6/11 x 180 = 216.36; minus 200.",
+      "needs": "Probability and value.",
+      "fields": {
+        "abandonValue": {
+          "value": 16.36,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 216.36,
+              "feedback": "Subtract the base project value of 200 to isolate the option value."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O06.X5": {
+      "answer": "For example vesting lowers value; early exercise lowers value",
+      "working": "Also no sale, forfeiture, dilution.",
+      "needs": "Two with directions.",
+      "fields": {
+        "direction": {
+          "value": "Vesting, forfeiture, and early exercise lower value relative to a traded call",
+          "misconceptions": [
+            {
+              "value": "Employee restrictions raise option value",
+              "feedback": "Restrictions take away flexibility compared with an unrestricted traded option."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

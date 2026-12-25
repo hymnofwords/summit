@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 178" role="img">
+<title>Two versions of one bar</title>
+<line x1="30.0" y1="80.0" x2="665.0" y2="80.0" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="150.0" y1="74.0" x2="150.0" y2="86.0" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="150" y="104" font-size="12" text-anchor="middle" fill="var(--dg-muted)">9:35:12</text>
+<line x1="400.0" y1="74.0" x2="400.0" y2="86.0" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<text x="400" y="104" font-size="12" text-anchor="middle" fill="var(--dg-muted)">9:35:20</text>
+<rect x="80.0" y="24.0" width="140.0" height="38.0" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="150" y="48" font-size="14" text-anchor="middle" fill="var(--dg-text)">version 1: 300</text>
+<rect x="330.0" y="24.0" width="140.0" height="38.0" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="400" y="48" font-size="14" text-anchor="middle" fill="var(--dg-text)">version 2: 340</text>
+<line x1="180.0" y1="86.0" x2="212.0" y2="128.0" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="212.0" y1="128.0" x2="203.8" y2="124.3" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="212.0" y1="128.0" x2="210.6" y2="119.1" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="220" y="136" font-size="13" text-anchor="start" fill="var(--dg-text)">decision uses 300</text>
+<line x1="430.0" y1="86.0" x2="462.0" y2="128.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="462.0" y1="128.0" x2="453.8" y2="124.3" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="462.0" y1="128.0" x2="460.6" y2="119.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="470" y="136" font-size="13" text-anchor="start" fill="var(--dg-accent)">report uses 340</text>
+<text x="275" y="68" font-size="12" text-anchor="middle" fill="var(--dg-muted)">40 late shares arrive</text>
+<text x="30" y="168" font-size="13" text-anchor="start" fill="var(--dg-muted)">A backtest has to see what the decision saw.</text>
+</svg>

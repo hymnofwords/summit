@@ -1,0 +1,42 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-M04.X1": {
+      "answer": "6.21 with standard error 0.2; about 153,700 paths",
+      "working": "10/50 = 0.2; 1.96 x 10 / sqrt(N) = 0.05 gives N = 153664.",
+      "needs": "Error bar and count.",
+      "fields": {
+        "se": {
+          "value": 0.2,
+          "tolerance": 0.001
+        },
+        "paths": {
+          "value": 153664,
+          "tolerance": 400,
+          "misconceptions": [
+            {
+              "value": 160000,
+              "feedback": "Use 1.96 for a 95% half-width."
+            }
+          ]
+        }
+      }
+    },
+    "QT-M04.X2": {
+      "answer": "Stability ratio rose four times",
+      "working": "For example 0.4 to 1.6, above 0.5.",
+      "needs": "Smaller time step or an implicit scheme.",
+      "fields": {
+        "factor": {
+          "value": 4,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-M04.X3": {
+      "answer": "Compare with a known case, size the standard error, refine steps",
+      "working": "Also check drift is r and discounting matches.",
+      "needs": "Separates sampling from discretisation."
+    }
+  }
+}

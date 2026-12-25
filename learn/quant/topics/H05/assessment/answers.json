@@ -1,0 +1,73 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-H05.X1": {
+      "answer": "0.02; resolution 0.005",
+      "working": "(3 + 1)/(199 + 1).",
+      "needs": "Reordered histories as likely as the real one under the null.",
+      "fields": {
+        "pValue": {
+          "value": 0.02,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.0151,
+              "feedback": "Include the observed run itself in both numerator and denominator: (k + 1) / (M + 1)."
+            }
+          ]
+        },
+        "resolution": {
+          "value": 0.005,
+          "tolerance": 0.00001,
+          "misconceptions": [
+            {
+              "value": 0.005025,
+              "feedback": "Divide 1 by M + 1 (200), not M (199): include the observed run itself."
+            },
+            {
+              "value": 0.00503,
+              "feedback": "Divide 1 by M + 1 (200), not M (199): include the observed run itself."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H05.X2": {
+      "answer": "0.5% and -1%",
+      "working": "2 x 3 - 7.",
+      "needs": "Selection among trials and changes in the future.",
+      "fields": {
+        "pctLower": {
+          "value": 0.5,
+          "tolerance": 0.01
+        },
+        "basicLower": {
+          "value": -1,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "Basic lower bound reflects around the point estimate: 2 × estimate − upper."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H05.X3": {
+      "answer": "Resample blocks of dates of account returns, all assets together",
+      "working": "Blocks longer than holding periods; horizon matched to use.",
+      "needs": "Same dates for every asset and a percentile range.",
+      "fields": {
+        "method": {
+          "value": "Resample blocks of dates across all five assets together",
+          "misconceptions": [
+            {
+              "value": "Resample each asset independently row by row",
+              "feedback": "Independent row draws break both holding-period overlap and cross-asset crashes."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

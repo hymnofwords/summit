@@ -1,0 +1,147 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C05.X1",
+      "prompt": "A manager's bonus is 3% of sales. Plan P: sales 800, profit before bonus 60. Plan Q: sales 1,300, profit before bonus 35. Which does the manager prefer, what does that choice cost the owners, and what change to the reward or checks would you suggest? Give one weakness of your suggestion.",
+      "fields": [
+        {
+          "name": "bonusQ",
+          "label": "Manager's bonus under plan Q",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "cost",
+          "label": "What that choice costs the owners, after the bonus",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Which plan the manager prefers, your suggested change, and one weakness of it",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out the manager's bonus under each plan first.",
+        "Then take each bonus off the profit to see what the owners keep."
+      ]
+    },
+    {
+      "id": "QT-C05.X2",
+      "prompt": "A company's sales rose from 2,400 to 2,520. Its selling prices rose 8% over the same year. Did it sell more or less, and by how much? Then say why a test run today using revised inflation figures could mislead.",
+      "fields": [
+        {
+          "name": "real",
+          "label": "Change in quantity sold, in percent (2 decimals, a fall is negative)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Did it sell more or less, and why could revised figures mislead a test?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "By what factor did sales grow, and by what factor did prices grow?",
+        "Divide the two factors. A result below 1 means fewer goods."
+      ]
+    },
+    {
+      "id": "QT-C05.X3",
+      "prompt": "A shop buys 60 chairs at 25 each for cash. It delivers 45 of them at 40 each and receives 1,000 now, with the rest due later. Nothing else happens. Give profit and cash change, and explain the difference item by item.",
+      "fields": [
+        {
+          "name": "profit",
+          "label": "Profit",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "cash",
+          "label": "Change in cash (a fall is negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Explain the difference between profit and cash, item by item",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Profit counts only the 45 chairs that were delivered. What did those 45 cost?",
+        "For cash, list only money that moved: what was paid and what was received."
+      ]
+    },
+    {
+      "id": "QT-C05.X4",
+      "prompt": "Net profit 90, depreciation 35, receivables up 50, inventory down 20, payables down 15, equipment bought 70, new loan 40, new shares 25, dividend 30, opening cash 80. Give operating, investing and financing cash flow and closing cash.",
+      "fields": [
+        {
+          "name": "op",
+          "label": "Operating cash flow",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "inv",
+          "label": "Investing cash flow (money out is negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "fin",
+          "label": "Financing cash flow",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "close",
+          "label": "Closing cash",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "How each line enters its section",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Start with profit. Add back what cost no cash, then ask for each change whether it used cash or freed it.",
+        "Customers who owe you more have not paid yet."
+      ]
+    },
+    {
+      "id": "QT-C05.X5",
+      "prompt": "Firm R: margin 4%, asset turnover 3, assets to equity 2.5. Firm S: margin 18%, turnover 1.2, assets to equity 1.25. Compare their returns on equity and say what drives each. R's figures are for the year to 30 June and were published on 20 September. May a rule use them on 1 August?",
+      "fields": [
+        {
+          "name": "roeR",
+          "label": "R's return on equity, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "roeS",
+          "label": "S's return on equity, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "What drives each return, and may a rule use the figures on 1 August?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply the three numbers for each firm. Then multiply only the first two.",
+        "When could somebody outside the firm first read R's accounts?"
+      ]
+    }
+  ]
+}

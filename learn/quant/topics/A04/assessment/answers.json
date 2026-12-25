@@ -1,0 +1,74 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-A04.X1": {
+      "answer": "Fair 4.5; dealer by face -2,-1,0,0,0,0,-1,-2; 0.75 per roll; 1.5 per fill",
+      "working": "Customer sells on 1,2 and buys on 7,8. Total loss 6 over 8 rolls and over 4 fills.",
+      "needs": "Signs correct and both bases named.",
+      "fields": {
+        "fair": {
+          "value": 4.5,
+          "tolerance": 0.005
+        },
+        "perRoll": {
+          "value": 0.75,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1.5,
+              "feedback": "That averages only over rolls that trade. Per roll includes the rolls with no trade."
+            }
+          ]
+        },
+        "perFill": {
+          "value": 1.5,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.75,
+              "feedback": "That is the average over all eight rolls. Per fill uses only the rolls that trade."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A04.X2": {
+      "answer": "Two thirds",
+      "working": "Uninformed give 4.5-3 = 1.5 per trade. (1-a) x 1.5 = a x 0.75, so a = 2/3.",
+      "needs": "Uses the per-arrival loss, not the per-fill loss.",
+      "fields": {
+        "share": {
+          "value": 66.6666666667,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 50,
+              "feedback": "The two kinds of customer do not earn and cost the dealer the same amount per arrival."
+            },
+            {
+              "value": 33.3333333333,
+              "feedback": "That is the share that cannot see the roll."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A04.X3": {
+      "answer": "Buying now (50) beats waiting (50.40)",
+      "working": "4 x 48 + 6 x 52 = 504 over 10.",
+      "needs": "Average includes misses; names adverse fills, a larger miss price or a lower fill rate.",
+      "fields": {
+        "waitCost": {
+          "value": 50.4,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 48,
+              "feedback": "That leaves out the six times in ten when the bid does not fill."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

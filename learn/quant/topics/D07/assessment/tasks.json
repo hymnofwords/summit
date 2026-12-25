@@ -1,0 +1,74 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D07.X1",
+      "prompt": "For f = 3x^2 + xy + y^2 give the gradient and Hessian at (1, 2), and the rate of change along the unit direction (0.6, 0.8).",
+      "fields": [
+        {
+          "name": "gx",
+          "label": "Gradient, x part",
+          "type": "number"
+        },
+        {
+          "name": "gy",
+          "label": "Gradient, y part",
+          "type": "number"
+        },
+        {
+          "name": "rate",
+          "label": "Rate of change along (0.6, 0.8)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Give the Hessian",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Differentiate for x while y stands still, then the other way round.",
+        "The rate along a direction is the gradient times that direction, added up."
+      ]
+    },
+    {
+      "id": "QT-D07.X2",
+      "prompt": "An optimiser stops at (0, 0) of f = x^2 - 4xy + y^2 because the gradient is zero. Is it a minimum? Show a direction that settles it.",
+      "hints": [
+        "Walk away from (0, 0) along x = y. Then walk along the x axis.",
+        "A minimum must go up in every direction."
+      ]
+    },
+    {
+      "id": "QT-D07.X3",
+      "prompt": "Split 1 unit between two independent assets with variances 0.09 and 0.01 to minimise variance. Give the weights, the multiplier for half the variance, and what the multiplier means.",
+      "fields": [
+        {
+          "name": "w1",
+          "label": "Weight on the asset with variance 0.09",
+          "type": "number"
+        },
+        {
+          "name": "w2",
+          "label": "Weight on the asset with variance 0.01",
+          "type": "number"
+        },
+        {
+          "name": "lambda",
+          "label": "Multiplier for half the variance (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What does the multiplier mean?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "At the best split, moving a little from one to the other changes nothing. What must then be equal?",
+        "The multiplier says how much the smallest value changes if the budget grows a little."
+      ]
+    }
+  ]
+}

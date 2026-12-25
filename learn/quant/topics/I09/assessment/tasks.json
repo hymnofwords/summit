@@ -1,0 +1,43 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I09.X1",
+      "prompt": "You believe calm with 0.8. Today's return has density 0.02 in calm and 0.08 in stormy. Give the new probability of calm. If calm persists with 0.96, what is its average spell?",
+      "fields": [
+        {
+          "name": "calm",
+          "label": "New probability of calm",
+          "type": "number"
+        },
+        {
+          "name": "spell",
+          "label": "Average calm spell",
+          "type": "number",
+          "unit": "days"
+        }
+      ],
+      "hints": [
+        "Multiply each belief by how well that state explains the return.",
+        "How long does a state last on average if it ends with a chance of 4% a day?"
+      ]
+    },
+    {
+      "id": "QT-I09.X2",
+      "prompt": "A regime strategy backtests beautifully using labels from a model fitted on the full history. Name both leaks and the fair test.",
+      "hints": [
+        "When the label for March was made, which months had the model already seen?",
+        "There are two ways in for the future: the parameters and the labels."
+      ]
+    },
+    {
+      "id": "QT-I09.X3",
+      "prompt": "Your change alarm fires often during volatile weeks. Explain why and propose a repair and how you would measure it.",
+      "hints": [
+        "The alarm compares a move with a fixed size. Is that size still normal in a wild week?",
+        "You need two measures: how late a true alarm comes, and how often it rings for nothing."
+      ]
+    }
+  ]
+}

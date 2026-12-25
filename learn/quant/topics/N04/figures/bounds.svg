@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 240">
+<title>Lines of shares and cash above and below the call at three outcomes</title>
+<line x1="60" y1="190" x2="540" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="118.88888888888889" y1="190" x2="461.1111111111111" y2="46" stroke="var(--dg-accent)" stroke-width="2"/>
+<line x1="118.88888888888889" y1="190" x2="461.1111111111111" y2="70" stroke="var(--dg-edge)" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="461.1111111111111" cy="46" r="6" fill="var(--dg-text)"/>
+<circle cx="290" cy="130" r="6" fill="var(--dg-text)"/>
+<circle cx="118.88888888888889" cy="190" r="6" fill="var(--dg-text)"/>
+<text x="461.1111111111111" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">96</text>
+<text x="290" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">82</text>
+<text x="118.88888888888889" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">68</text>
+<text x="475.1111111111111" y="50" font-size="13" text-anchor="start" fill="var(--dg-text)">24</text>
+<text x="290" y="152" font-size="13" text-anchor="middle" fill="var(--dg-text)">10</text>
+<text x="118.88888888888889" y="178" font-size="13" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="70" y="30" font-size="12" text-anchor="start" fill="var(--dg-accent)">solid: never below the call (cost 11.43)</text>
+<text x="70" y="50" font-size="12" text-anchor="start" fill="var(--dg-muted)">dashed: never above the call (cost 9.52)</text>
+<text x="70" y="70" font-size="12" text-anchor="start" fill="var(--dg-text)">dots: what the call pays</text>
+<text x="300" y="232" font-size="12" text-anchor="middle" fill="var(--dg-muted)">share price at expiry</text>
+</svg>

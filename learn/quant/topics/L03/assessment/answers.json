@@ -1,0 +1,75 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-L03.X1": {
+      "answer": "2-day 52.5, 4-day 51.5, long",
+      "working": "(53+52)/2; 206/4.",
+      "needs": "All three.",
+      "fields": {
+        "two": {
+          "value": 52.5,
+          "tolerance": 0.001
+        },
+        "four": {
+          "value": 51.5,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-L03.X2": {
+      "answer": "Forecast 9; 4.5 contracts before rounding",
+      "working": "6 x 6/4 = 9; 5 x 0.9.",
+      "needs": "Both and mention rounding.",
+      "fields": {
+        "fc": {
+          "value": 9,
+          "tolerance": 0.001
+        },
+        "pos": {
+          "value": 4.5,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-L03.X3": {
+      "answer": "7 contracts, 84",
+      "working": "2 to close and 5 to open.",
+      "needs": "Both.",
+      "fields": {
+        "traded": {
+          "value": 7,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Going from +2 to -5 crosses zero: 2 to close and 5 to open."
+            }
+          ]
+        },
+        "cost": {
+          "value": 84,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-L03.X4": {
+      "answer": "B: 7 against 6",
+      "working": "9/1.5 = 6.",
+      "needs": "Ratio.",
+      "fields": {
+        "a": {
+          "value": 6,
+          "tolerance": 0.01
+        },
+        "b": {
+          "value": 7,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-L03.X5": {
+      "answer": "It is highly correlated with the others and adds little new information",
+      "working": "Also selection risk.",
+      "needs": "Correlation."
+    }
+  }
+}

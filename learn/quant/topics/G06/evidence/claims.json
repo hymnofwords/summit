@@ -1,0 +1,80 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "G06",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        117
+      ],
+      "note": "Ch 5 Execution verified at PDF p117."
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "pagesRead": [
+        81
+      ],
+      "note": "Trading and Exchanges order processing verified at PDF p81."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB OEBPS/ch07.html and ch08.html verified present."
+    }
+  ],
+  "claims": [
+    {
+      "id": "G06-C1",
+      "lesson": "QT-G06.01",
+      "sourceType": "book",
+      "sourceCode": "BK11.05",
+      "disposition": "teach",
+      "claim": "Orders are checked against free cash and limits, and named, before they are sent."
+    },
+    {
+      "id": "G06-C2",
+      "lesson": "QT-G06.02",
+      "sourceType": "book",
+      "sourceCode": "BK06.04",
+      "disposition": "teach",
+      "claim": "An order is accepted, rejected or unknown; silence keeps the reserve."
+    },
+    {
+      "id": "G06-C3",
+      "lesson": "QT-G06.03",
+      "sourceType": "book",
+      "sourceCode": "BK11.05",
+      "disposition": "teach",
+      "claim": "Filled, cancelled and working shares add to the order; cash moves at the fill price and the reserve at the limit."
+    },
+    {
+      "id": "G06-C4",
+      "lesson": "QT-G06.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.08",
+      "disposition": "teach",
+      "claim": "Messages between two systems can be delayed or reordered; a cancel is confirmed only by the exchange, for a stated quantity."
+    },
+    {
+      "id": "G06-C5",
+      "lesson": "QT-G06.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.07",
+      "disposition": "teach",
+      "claim": "A booking and its execution ID are saved in one step; repeats are ignored and conflicts stop the system."
+    }
+  ],
+  "assumptions": [
+    "Buy orders only, no fees, one account.",
+    "Exchange behaviour is simplified; real venues differ in message order, corrections and duplicate-ID rules."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "Selling and short positions are not covered here."
+  ]
+}

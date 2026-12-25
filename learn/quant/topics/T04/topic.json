@@ -1,0 +1,39 @@
+{
+  "id": "T04",
+  "appId": "QT-T04",
+  "area": "T",
+  "title": "Multi-asset research desk",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 28,
+  "requires": [
+    "T03",
+    "K07",
+    "K08",
+    "K05",
+    "L08",
+    "J08",
+    "J09",
+    "I10"
+  ],
+  "summary": "Assemble a portfolio across several markets and defend it. Choose a fair benchmark in advance, count how many different bets there are, round targets to whole contracts with their signs, check collateral and currencies, test financing shocks, and explain the result with pieces that add up.",
+  "figures": [
+    {
+      "file": "figures/multi-asset-pnl-bridge.svg",
+      "alt": "Waterfall P&L bridge decomposing gross multi-asset returns into signal alpha, FX translation, financing/borrow carry, and execution slippage to isolate what truly earned money."
+    },
+    {
+      "file": "figures/effective-bets-breadth.svg",
+      "alt": "Comparison showing 10 nominal assets collapsing to fewer than 2 effective independent bets when tightly correlated versus balanced orthogonal sleeve weights approaching 4 independent risk sources."
+    }
+  ],
+  "exitCheck": "Show point-in-time allocation, executable lots, collateral, FX and separate signal, financing and execution effects.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

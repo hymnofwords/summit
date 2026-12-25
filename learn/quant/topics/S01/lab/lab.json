@@ -1,0 +1,8 @@
+{
+  "id": "LAB-S01",
+  "topicId": "S01",
+  "title": "Convert old fills without moving the money",
+  "prompt": "Convert six old fill records to a new version, decide which to refuse, and prove that shares and money are unchanged.",
+  "script": "lab/contracts_lab.py",
+  "checkScript": "lab/check.mjs"
+}

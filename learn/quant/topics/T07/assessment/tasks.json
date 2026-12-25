@@ -1,0 +1,112 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "T07",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-T07.X1",
+      "title": "Smaller than promised",
+      "kind": "transfer",
+      "prompt": "A paper claims a yearly Sharpe ratio of 1.10. Your program is checked, the data is the right one including failed companies, and you find 0.35 with a standard error of 0.10. Use 1.96 standard errors.",
+      "fields": [
+        {
+          "name": "low",
+          "label": "Lower end of the range",
+          "type": "number",
+          "unit": "Sharpe"
+        },
+        {
+          "name": "high",
+          "label": "Upper end of the range",
+          "type": "number",
+          "unit": "Sharpe"
+        },
+        {
+          "name": "direction",
+          "label": "What does your result say about the direction?",
+          "type": "choice",
+          "options": [
+            "Positive",
+            "Not settled",
+            "Negative"
+          ]
+        },
+        {
+          "name": "size",
+          "label": "What does it say about the claimed size?",
+          "type": "choice",
+          "options": [
+            "The claimed 1.10 is excluded",
+            "The claimed 1.10 is still possible",
+            "Nothing, because the direction agrees"
+          ]
+        },
+        {
+          "name": "verdict",
+          "label": "Write the verdict in two or three sentences, and name one attack you would run next and what it could show.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Range = estimate ± 1.96 × standard error.",
+        "Ask first where zero lies, then where the claim lies."
+      ],
+      "rubric": [
+        "Gives both answers: positive direction, claimed size rejected.",
+        "Does not call the result simply \"replicated\" or \"failed\".",
+        "Names an attack and says what its outcome would mean."
+      ]
+    },
+    {
+      "id": "QT-T07.X2",
+      "title": "Eighty percent becomes thirty",
+      "kind": "transfer",
+      "prompt": "A model flags orders that will not be filled. The paper reports: of the flagged orders, 80% really stayed unfilled. In the paper's test data 50% of all orders stayed unfilled. In your data only 10% do. In both data sets the model flags 80% of the unfilled orders and 20% of the filled ones. In your 1,000 orders, 100 stay unfilled. You also notice that one input, \"final status code\", is written after the order has ended.",
+      "fields": [
+        {
+          "name": "flagged",
+          "label": "Orders flagged in your data",
+          "type": "integer",
+          "unit": "orders"
+        },
+        {
+          "name": "precision",
+          "label": "Share of flagged orders that really stay unfilled, in your data",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "naive",
+          "label": "Share of correct answers if a program never flags anything",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "reason",
+          "label": "Why is your share so much lower than 80%?",
+          "type": "choice",
+          "options": [
+            "The model got worse",
+            "The mix of orders is different",
+            "Your program must have an error"
+          ]
+        },
+        {
+          "name": "status",
+          "label": "What do you do about the input \"final status code\", and what does it mean for the paper's result?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Count: 80% of 100 orders plus 20% of 900 orders.",
+        "Then ask which of these really stayed unfilled."
+      ],
+      "rubric": [
+        "Removes the input and repeats training and testing.",
+        "Says why: it is known only after the outcome.",
+        "Says that both existing results are unusable until then, in either direction."
+      ]
+    }
+  ]
+}

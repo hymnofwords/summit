@@ -1,0 +1,45 @@
+{
+  "id": "G06",
+  "appId": "QT-G06",
+  "area": "G",
+  "title": "Order state machine",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 12,
+  "requires": [
+    "G04",
+    "G05"
+  ],
+  "summary": "Follow an order from idea to finish, through lost replies, late fills and repeated messages, without spending the same cash twice.",
+  "figures": [
+    {
+      "file": "figures/free-cash.svg",
+      "alt": "A bar of cash: 700 reserved for the first order, 800 free, and a new order for 1,000 that does not fit."
+    },
+    {
+      "file": "figures/silence.svg",
+      "alt": "Three stories behind one silence: the order was lost, the reply was lost, or the order already filled."
+    },
+    {
+      "file": "figures/three-counts.svg",
+      "alt": "Three blocks for filled, cancelled and working shares always adding to five."
+    },
+    {
+      "file": "figures/crossing.svg",
+      "alt": "Your cancel and the exchange's fill message cross between the two sides."
+    },
+    {
+      "file": "figures/three-ways.svg",
+      "alt": "A new ID is booked, a repeat is ignored, and a conflict stops the system."
+    }
+  ],
+  "exitCheck": "At most one economic booking per execution ID. A cancel request alone frees no reserved quantity.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

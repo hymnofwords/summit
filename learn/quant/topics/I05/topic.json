@@ -1,0 +1,31 @@
+{
+  "id": "I05",
+  "appId": "QT-I05",
+  "version": 1,
+  "title": "Conditional volatility",
+  "needs": [
+    "I04",
+    "E05"
+  ],
+  "skill": "Forecast tomorrow's variance from past information only, carry it to longer horizons, and judge forecasts when the truth is never observed.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

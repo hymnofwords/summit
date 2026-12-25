@@ -1,0 +1,23 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R04",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    { "code": "BK13", "sha256Match": true, "pagesRead": [338, 374], "note": "Ch 8 Tree-Based Methods (p338) and Ch 9 Support Vector Machines (p374) verified." },
+    { "code": "BK35", "sha256Match": true, "pagesRead": [], "note": "EPUB TOC verified: Ch 6 (6.4 Random Forest, 6.5 Boosting), Ch 9 (9.2 Grid Search CV, 9.3 Randomized Search CV)." }
+  ],
+  "claims": [
+    { "id": "R04-C1", "lesson": "QT-R04.01", "sourceType": "book", "sourceCode": "BK13.08", "disposition": "teach", "claim": "Decision tree splits, rank invariance to monotonic scaling, and pruning controls (BK13 p338)." },
+    { "id": "R04-C2", "lesson": "QT-R04.02", "sourceType": "book", "sourceCode": "BK13.08", "disposition": "teach", "claim": "Bagging and Random Forest variance reduction, and why random OOB is invalid on overlapping financial labels (BK13 p338)." },
+    { "id": "R04-C3", "lesson": "QT-R04.03", "sourceType": "book", "sourceCode": "BK35.06", "disposition": "teach", "claim": "Sequential boosting with shallow depth, low learning rate, and early stopping against noisy-label overfitting (BK35 Ch 6)." },
+    { "id": "R04-C4", "lesson": "QT-R04.04", "sourceType": "book", "sourceCode": "BK13.09", "disposition": "teach", "claim": "Maximum-margin SVMs, soft-margin C trade-off, and fold-local scaling for kernels (BK13 p374)." },
+    { "id": "R04-C5", "lesson": "QT-R04.05", "sourceType": "book", "sourceCode": "BK35.09", "disposition": "teach", "claim": "Probability calibration (Brier score, log-loss, reliability) and tight purged hyperparameter search budgets (BK35 Ch 9)." }
+  ],
+  "assumptions": [
+    "Synthetic threshold problem and overlapping 10-bar random walk demonstrate bagging variance cut, OOB overlap leakage, and Brier/log-loss penalties."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

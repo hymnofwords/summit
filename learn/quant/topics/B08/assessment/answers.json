@@ -1,0 +1,109 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B08",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-B08.X1": {
+      "explanation": "At 14:08 K's only published signal is 40, 8 minutes old. At 14:22 the correction 42 is out and 2 minutes old. At 14:15 K's 40 is 15 minutes old, over the 12-minute limit, and 42 is still five minutes away. M's 75 is only 9 minutes old, but it is about another stock. So K gets nothing. The bar is complete at 14:45, so it is stamped 45.",
+      "fields": {
+        "at1408": {
+          "value": 40,
+          "misconceptions": [
+            {
+              "value": 75,
+              "feedback": "That is the latest signal of any stock. Check whose it is."
+            },
+            {
+              "value": 42,
+              "feedback": "That number was not published yet."
+            }
+          ]
+        },
+        "age1408": {
+          "value": 8
+        },
+        "at1422": {
+          "value": 42,
+          "misconceptions": [
+            {
+              "value": 40,
+              "feedback": "Something newer has been published by then."
+            }
+          ]
+        },
+        "at1415": {
+          "value": "nothing",
+          "misconceptions": [
+            {
+              "value": "40",
+              "feedback": "Check its age against the limit."
+            },
+            {
+              "value": "75",
+              "feedback": "Check which stock it belongs to."
+            },
+            {
+              "value": "42",
+              "feedback": "Check when it was published."
+            }
+          ]
+        },
+        "barMinute": {
+          "value": 45,
+          "misconceptions": [
+            {
+              "value": 40,
+              "feedback": "At that minute the bar has only started."
+            },
+            {
+              "value": 44,
+              "feedback": "Trades can still arrive during that minute."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B08.X2": {
+      "explanation": "The first trade is at 01:50 + 4 hours = 05:50 UTC. The second is at 01:20 + 5 hours = 06:20 UTC. They are 30 minutes apart, although the clock readings suggest −30. Before day 5 opens, days 2, 3 and 4 are finished: (22 + 27 + 23) / 3 = 24. The colleague averaged days 3, 4 and 5: (27 + 23 + 28) / 3 = 26, which includes a close that has not happened. Move the average down one row. To expose it, change the close of day 5 to 1,000 and run again: a fair signal for day 5 does not move.",
+      "fields": {
+        "gap": {
+          "value": 30,
+          "misconceptions": [
+            {
+              "value": -30,
+              "feedback": "The later trade cannot come first. Use UTC."
+            },
+            {
+              "value": 90,
+              "feedback": "The clock went back once. Add the right offset to each time."
+            }
+          ]
+        },
+        "utcHour": {
+          "value": 6,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "The clocks have already changed, so the offset is different."
+            }
+          ]
+        },
+        "average": {
+          "value": 24,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 26,
+              "feedback": "That includes a day that has not finished."
+            },
+            {
+              "value": 23,
+              "feedback": "That uses the first three days, not the latest three."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-M02.X1": {
+      "answer": "Mean 55.26, median 51.01",
+      "working": "50e^0.10 and 50e^0.02.",
+      "needs": "Gains and losses compound unevenly; a few big winners lift the average.",
+      "fields": {
+        "mean": {
+          "value": 55.258546,
+          "tolerance": 0.05
+        },
+        "median": {
+          "value": 51.010067,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-M02.X2": {
+      "answer": "df = 2f dW + 2f dt; E = e^(2t)",
+      "working": "f'' = 4f, half is 2f; dE = 2E dt.",
+      "needs": "Both."
+    },
+    "QT-M02.X3": {
+      "answer": "Euler step on a multiplicative model",
+      "working": "Use the exact lognormal step.",
+      "needs": "Smaller steps make negatives rare but not impossible and keep a bias."
+    }
+  }
+}

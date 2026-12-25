@@ -1,0 +1,77 @@
+{
+  "topic": "O06",
+  "note": "Explanations, numbers, figures and tasks are original. Listed book pages were not re-read. Employee option features vary by plan and accounting rules.",
+  "claims": [
+    {
+      "id": "O06-C1",
+      "claim": "Path-dependent payoffs, in-out parity, monitoring bias, jump and stochastic volatility models, real options are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK21.26",
+      "disposition": "reference"
+    },
+    {
+      "id": "O06-C2",
+      "claim": "Mixture, barrier, Asian and digital values computed in Python and lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "O06-PBK21_16",
+      "lesson": "QT-O06.03",
+      "sourceType": "book",
+      "sourceCode": "BK21.16",
+      "disposition": "reference",
+      "claim": "QT-O06.03 (\"Stochastic volatility and jumps\", section \"One number is not enough\") maps to BK21.16 (Chapter 16.Employee stock options, PDF 377)."
+    },
+    {
+      "id": "O06-PBK21_35",
+      "lesson": "QT-O06.05",
+      "sourceType": "book",
+      "sourceCode": "BK21.35",
+      "disposition": "reference",
+      "claim": "QT-O06.05 (\"Real options and abandonment\", section \"The right to stop\") maps to BK21.35 (Chapter 35.Real options, PDF 815)."
+    },
+    {
+      "id": "O06-S_BK21_27",
+      "lesson": "QT-O06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.27",
+      "disposition": "link",
+      "destination": "QT-M04",
+      "claim": "Supporting unit BK21.27 (Chapter 27.More on models and numerical procedures, PDF 647) — \"Hull · PDF 647\". Primary teaching lives in QT-M04; O06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "O06-S_BK34_09",
+      "lesson": "QT-O06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.09",
+      "disposition": "link",
+      "destination": "QT-M03",
+      "claim": "Supporting unit BK34.09 (9 Derivative pricing models, PDF 355) — \"Campbell et al. · PDF 355\". Primary teaching lives in QT-M03; O06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.16: Spot-checked Ch 16 Employee Stock Options opening (PDF p377) in Wave 4.",
+      "pagesRead": [
+        377
+      ]
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.35: Verified Chapter 35.Real options opening (PDF p815) in quality pass.",
+      "pagesRead": [
+        815
+      ]
+    }
+  ]
+}

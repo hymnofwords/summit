@@ -1,0 +1,126 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S05",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-S05.X1": {
+      "explanation": "Average: (470 x 8 + 20 x 50 + 10 x 700) / 500 = 11,760 / 500 = 23.52. p95 is the 475th time. The first 470 are 8, so the 475th is 50. p99 is the 495th. The first 490 are 8 or 50, so it is 700. Do not use the new program. One message is gone, and on another day it could be a fill or a cancel. That the fills agree on this tape proves little: the lost message may have been an order that was cancelled later. Find the cause, make the number received equal to the number handled, and compare fills on many tapes. Only then do the times matter.",
+      "fields": {
+        "mean": {
+          "value": 23.52,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 252.67,
+              "feedback": "The three groups are not of equal size."
+            }
+          ]
+        },
+        "p95": {
+          "value": 50,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "Which place in the line is 95% of 500?"
+            },
+            {
+              "value": 700,
+              "feedback": "Count again how many times come before the slowest group."
+            },
+            {
+              "value": 665,
+              "feedback": "A percentile is a place in the line, not a share of the largest value."
+            }
+          ]
+        },
+        "p99": {
+          "value": 700,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 50,
+              "feedback": "How many times are in the two faster groups together?"
+            },
+            {
+              "value": 693,
+              "feedback": "A percentile is a place in the line, not a share of the largest value."
+            }
+          ]
+        }
+      }
+    },
+    "QT-S05.X2": {
+      "explanation": "The signal falls from 30 to 10 ms, so the total is 3 + 2 + 10 + 5 = 20 ms. The queue grows by 3,000 a second and holds 60,000 messages after 20 seconds. At 9,000 a second a new message waits 6.67 seconds. A price on a screen can be replaced by a newer one. Fills and cancels each count, and changes to a book build on each other. The colleague is only half right. No message was lost, so the books can be complete. But the decisions used prices that were up to 6.67 seconds old. Correct and late is still wrong for an order. Measure the age of the price and refuse to trade when it is too old.",
+      "fields": {
+        "total": {
+          "value": 20,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 13.33,
+              "feedback": "Only the signal became faster."
+            },
+            {
+              "value": 10,
+              "feedback": "That is the signal alone."
+            },
+            {
+              "value": 30,
+              "feedback": "Three times faster means a third of the time."
+            }
+          ]
+        },
+        "waiting": {
+          "value": 60000,
+          "misconceptions": [
+            {
+              "value": 240000,
+              "feedback": "Some of them were handled during the burst."
+            },
+            {
+              "value": 180000,
+              "feedback": "That is the number you handled."
+            },
+            {
+              "value": 3000,
+              "feedback": "That is the growth in one second."
+            }
+          ]
+        },
+        "wait": {
+          "value": 6.67,
+          "tolerance": 0.02,
+          "misconceptions": [
+            {
+              "value": 20,
+              "feedback": "That divides by the speed at which the queue grows. How fast do you handle messages?"
+            },
+            {
+              "value": 5,
+              "feedback": "That divides by the messages that arrive. How fast do you handle them?"
+            }
+          ]
+        },
+        "merge": {
+          "value": "last",
+          "misconceptions": [
+            {
+              "value": "fills",
+              "feedback": "Would your number of shares still be right?"
+            },
+            {
+              "value": "changes",
+              "feedback": "Can you skip one change and still know the book?"
+            },
+            {
+              "value": "cancels",
+              "feedback": "What happens to the order whose cancel was skipped?"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-M05.X1",
+      "prompt": "You may draw up to two numbers, each equally likely from 1 to 10, keeping one. Give the rule and the value. Then do three draws.",
+      "fields": [
+        {
+          "name": "k2",
+          "label": "Two draws: keep the first if it is at least",
+          "type": "integer"
+        },
+        {
+          "name": "v2",
+          "label": "Value with two draws",
+          "type": "number"
+        },
+        {
+          "name": "k3",
+          "label": "Three draws: keep the first if it is at least",
+          "type": "integer"
+        },
+        {
+          "name": "v3",
+          "label": "Value with three draws",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Start at the end: what is the last draw worth on average?",
+        "Keep a number only if it beats the value of going on."
+      ]
+    },
+    {
+      "id": "QT-M05.X2",
+      "prompt": "Sell 6 units in 2 periods with cost v^2, final penalty 100 q^2 and a charge of q^2 on units held after period one. Show the recursion and the plan. Give the answers to two decimals.",
+      "fields": [
+        {
+          "name": "v1",
+          "label": "Sale in the first period",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "v2",
+          "label": "Sale in the second period",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "cost",
+          "label": "Total cost",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "In the second period everything that is left must go. What does that cost, with the charge?",
+        "Write the whole cost with v for the first sale and find its lowest point."
+      ]
+    },
+    {
+      "id": "QT-M05.X3",
+      "prompt": "A derived optimal rate is negative near the end of the day. What has gone wrong, and what do you do?",
+      "hints": [
+        "What would a negative selling rate mean on the desk?",
+        "Was anything in the problem telling the formula that it may not buy?"
+      ]
+    }
+  ]
+}

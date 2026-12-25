@@ -1,0 +1,52 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K06.X1",
+      "prompt": "A bond yields 5%, cash pays 3%, roll-down is 0.4% and duration 7. Give the carry and the yield rise that would cancel it in one year.",
+      "fields": [
+        {
+          "name": "carry",
+          "label": "Carry",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "rise",
+          "label": "Yield rise that cancels it",
+          "type": "number",
+          "unit": "points"
+        }
+      ],
+      "hints": [
+        "Three parts: yield, less the cost of cash, plus the roll.",
+        "A rise in yield costs duration times the rise. When does that eat the carry?"
+      ]
+    },
+    {
+      "id": "QT-K06.X2",
+      "prompt": "A backtest uses today's download of past GDP figures. Explain the fault and describe the table you need.",
+      "hints": [
+        "GDP for one quarter is published more than once. Which figure did people see at the time?",
+        "Each row needs two dates: the quarter it describes, and the day it became public."
+      ]
+    },
+    {
+      "id": "QT-K06.X3",
+      "prompt": "A 60/40 portfolio: shares rise 10% and bonds fall 10%. Give the new share weight and one argument for and against rebalancing at once.",
+      "fields": [
+        {
+          "name": "weight",
+          "label": "New share weight",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Start with 60 and 40. What is each part worth after the move?",
+        "Divide the shares by the new total, not by 100."
+      ]
+    }
+  ]
+}

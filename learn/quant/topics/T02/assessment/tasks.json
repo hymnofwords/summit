@@ -1,0 +1,85 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-T02.X1",
+      "prompt": "Variances 1 and 4, uncorrelated. Derive the least-variance weights and variance, and give one check.",
+      "fields": [
+        {
+          "name": "w1",
+          "label": "Weight on the variance-1 asset",
+          "type": "number"
+        },
+        {
+          "name": "w2",
+          "label": "Weight on the variance-4 asset",
+          "type": "number"
+        },
+        {
+          "name": "var",
+          "label": "Smallest variance",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Write the variance with w and 1 − w and set its derivative to zero.",
+        "Check: move a little to either side. Does the variance go up?"
+      ]
+    },
+    {
+      "id": "QT-T02.X2",
+      "prompt": "A fraud flag catches 80% of bad orders and flags 2% of good ones; 0.5% of orders are bad. Given a flag, how likely is it bad?",
+      "fields": [
+        {
+          "name": "post",
+          "label": "Chance a flagged order is bad",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Take 10,000 orders. How many are bad, and how many of those are flagged?",
+        "Add the good orders that are flagged by mistake. What share of all flags is bad?"
+      ]
+    },
+    {
+      "id": "QT-T02.X3",
+      "prompt": "Expected tosses of a fair coin until three heads in a row. Show the states.",
+      "fields": [
+        {
+          "name": "tosses",
+          "label": "Expected tosses",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "What matters at each moment is only how many heads in a row you have now: 0, 1 or 2.",
+        "Write one equation for each state. A tail always sends you back to the start."
+      ]
+    },
+    {
+      "id": "QT-T02.X4",
+      "prompt": "A contract pays 1 divided by the price in one year. Price 10, rate 5%, volatility 20%, lognormal. Derive the value and check the zero-volatility limit.",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Value of the contract",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "You need the average of 1/S, which is not 1 divided by the average of S.",
+        "Then discount. With zero volatility, the price is known: what is the contract worth?"
+      ]
+    },
+    {
+      "id": "QT-T02.X5",
+      "prompt": "For that contract name one assumption, the consequence if false and a test.",
+      "hints": [
+        "What must the price never do for the formula to hold?",
+        "Say how much you would lose if it did, and how you would see it in data."
+      ]
+    }
+  ]
+}

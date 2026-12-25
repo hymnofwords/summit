@@ -1,0 +1,111 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S05",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-S05.X1",
+      "title": "Read the slow end",
+      "kind": "transfer",
+      "prompt": "You time 500 messages: 470 take 8 microseconds, 20 take 50 and 10 take 700. Give the average, p95 and p99. For p95, sort the times from fastest to slowest and take the one at place 95% of 500; do the same for p99. A colleague offers a new program for the same job: p50 is 4 microseconds, p99 is 60, the fills on the test tape are the same, and it dropped 1 of 500 messages. \"Twice as fast at p50 and the same fills. Let us use it.\" Decide, and give your reasons.",
+      "fields": [
+        {
+          "name": "mean",
+          "label": "Average",
+          "type": "number",
+          "unit": "microseconds"
+        },
+        {
+          "name": "p95",
+          "label": "p95",
+          "type": "number",
+          "unit": "microseconds"
+        },
+        {
+          "name": "p99",
+          "label": "p99",
+          "type": "number",
+          "unit": "microseconds"
+        },
+        {
+          "name": "decision",
+          "label": "Your decision and reasons",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out which place in the line each percentile means.",
+        "Count from the fastest group upwards until you reach that place."
+      ],
+      "rubric": [
+        "Do not use it: a dropped message may be a fill, an order or a cancel",
+        "Equal fills on one tape can be luck; the lost message may simply not have mattered there",
+        "Find out why it was dropped, then compare again on many tapes, with fills and counts first and times second"
+      ]
+    },
+    {
+      "id": "QT-S05.X2",
+      "title": "A budget, a burst and a claim",
+      "kind": "transfer",
+      "prompt": "From price to order your system needs: receive 3 ms, read 2 ms, signal 30 ms, send 5 ms. You make the signal three times faster. What is the new total? Next, a burst brings 12,000 messages a second for 20 seconds, and you handle 9,000 a second. How many messages are waiting at the end, and how many seconds does a message that arrives then have to wait? Choose the kind of message for which it is safe to keep only the newest one. Finally, a colleague says: \"During the burst we dropped nothing, so our decisions were based on correct prices.\" Judge this.",
+      "fields": [
+        {
+          "name": "total",
+          "label": "New total",
+          "type": "number",
+          "unit": "ms"
+        },
+        {
+          "name": "waiting",
+          "label": "Messages waiting",
+          "type": "integer",
+          "unit": "messages"
+        },
+        {
+          "name": "wait",
+          "label": "Wait of a new message",
+          "type": "number",
+          "unit": "seconds"
+        },
+        {
+          "name": "merge",
+          "label": "Only the newest is needed for",
+          "type": "choice",
+          "options": [
+            {
+              "value": "fills",
+              "label": "Fills"
+            },
+            {
+              "value": "changes",
+              "label": "Changes to an order book, such as \"add 200\""
+            },
+            {
+              "value": "last",
+              "label": "The current price shown on a screen"
+            },
+            {
+              "value": "cancels",
+              "label": "Requests to cancel"
+            }
+          ]
+        },
+        {
+          "name": "claim",
+          "label": "Is the colleague right?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Only one step of the four changes.",
+        "How fast does the queue grow, and how fast do you work through it?"
+      ],
+      "rubric": [
+        "Nothing was lost, but the messages were handled late, so the prices were old",
+        "At the end of the burst the program was almost 7 seconds behind",
+        "The system should measure the age of each price and stop new orders when it is too old"
+      ]
+    }
+  ]
+}

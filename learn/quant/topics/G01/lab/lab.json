@@ -1,0 +1,8 @@
+{
+  "id": "LAB-G01",
+  "topicId": "G01",
+  "title": "Permanent instrument master, ticker reuse, multi-venue closes & bitemporal revisions",
+  "prompt": "Run lab/instrument_master.py to verify ticker reuse resolution (SIMX moving from INS-0001 to INS-0002), distinct venue closes (XSIMA vs XSIMB), and append-only revision reconstruction via as_of queries.",
+  "script": "lab/instrument_master.py",
+  "checkScript": "lab/check.mjs"
+}

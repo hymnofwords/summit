@@ -1,0 +1,52 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N06.X1": {
+      "answer": "Delta -3000, gamma -360, vega +400, theta +40; total -2920; hedge buys 1000 shares",
+      "working": "Position is -2000 options-shares: -2000 x 0.5 x 3 = -3000; 0.5 x -2000 x 0.04 x 9 = -360; -2000 x 0.10 x -2 = 400; -2000 x -0.02 = 40. Delta -1000 shares.",
+      "needs": "Signs correct; hedge is buy 1000.",
+      "fields": {
+        "delta": {
+          "value": -3000,
+          "tolerance": 0.5
+        },
+        "gamma": {
+          "value": -360,
+          "tolerance": 0.5
+        },
+        "vega": {
+          "value": 400,
+          "tolerance": 0.5
+        },
+        "theta": {
+          "value": 40,
+          "tolerance": 0.5
+        },
+        "total": {
+          "value": -2920,
+          "tolerance": 0.5
+        },
+        "hedge": {
+          "value": 1000,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "QT-N06.X2": {
+      "answer": "0.75",
+      "working": "37.5 is per 1.00 of volatility; a point is 0.01.",
+      "needs": "Unit error named.",
+      "fields": {
+        "right": {
+          "value": 0.75,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N06.X3": {
+      "answer": "Higher order terms and volatility shape changes; or data faults",
+      "working": "Local slopes fail for large moves.",
+      "needs": "Full revaluation and checks of inputs."
+    }
+  }
+}

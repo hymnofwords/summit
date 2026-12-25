@@ -1,0 +1,72 @@
+{
+  "topic": "G03",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; pages were not re-read.",
+  "claims": [
+    {
+      "id": "G03-C1",
+      "claim": "Back-adjustment for splits and dividends and total return are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "G03-C2",
+      "claim": "The two dividend adjustment factors give different returns; checked in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "G03-R_BK26_01",
+      "lesson": "QT-G03.02",
+      "sourceType": "book",
+      "sourceCode": "BK26.01",
+      "disposition": "reference",
+      "claim": "QT-G03.02 (\"Split ratios and quantity\", opening section \"One ratio, two directions\") aligns with planned unit BK26.01 (CHAPTER 1 Backtesting and Automated Execution, PDF 19).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "G03-R_BK34_01",
+      "lesson": "QT-G03.04",
+      "sourceType": "book",
+      "sourceCode": "BK34.01",
+      "disposition": "reference",
+      "claim": "QT-G03.04 (\"Total return and FX translation\", opening section \"Total return\") aligns with planned unit BK34.01 (1 Introduction, PDF 19).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "G03-S_BK06_23",
+      "lesson": "QT-G03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.23",
+      "disposition": "link",
+      "destination": "QT-C09",
+      "claim": "Supporting unit BK06.23 (Index products, PDF 497) — \"Harris · PDF 497\". Primary teaching lives in QT-C09; G03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "G03-S_BK26_04",
+      "lesson": "QT-G03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK26.04",
+      "disposition": "link",
+      "destination": "QT-K03",
+      "claim": "Supporting unit BK26.04 (CHAPTER 4 Mean Reversion of Stocks and ETFs, PDF 105) — \"Chan 2013 · PDF 105\". Primary teaching lives in QT-K03; G03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "G03-S_BK33_01",
+      "lesson": "QT-G03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK33.01",
+      "disposition": "link",
+      "destination": "QT-F01",
+      "claim": "Supporting unit BK33.01 (1 Financial Time Series and Their Characteristics, PDF 21) — \"Tsay · PDF 21\". Primary teaching lives in QT-F01; G03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "The statement that splits tend to follow price rises is general knowledge, not tested here"
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 140">
+<title>Thinning a stream into two independent streams</title>
+<rect x="20" y="50" width="130" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="85" y="75" font-size="13" text-anchor="middle" fill="var(--dg-text)">all: 10 a minute</text>
+<line x1="150" y1="62" x2="280" y2="30" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="150" y1="78" x2="280" y2="110" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<rect x="280" y="10" width="160" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)"/>
+<text x="360" y="35" font-size="13" text-anchor="middle" fill="var(--dg-text)">large: 3 a minute</text>
+<rect x="280" y="90" width="160" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="360" y="115" font-size="13" text-anchor="middle" fill="var(--dg-text)">other: 7 a minute</text>
+<text x="205" y="34" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0.3</text>
+<text x="205" y="112" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0.7</text>
+</svg>

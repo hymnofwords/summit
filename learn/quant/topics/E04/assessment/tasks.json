@@ -1,0 +1,95 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E04.X1",
+      "prompt": "A value is uniform between 2.00 and 2.25. Give the density, the chance it exceeds 2.20 and the median. Explain why a density above 1 is allowed.",
+      "fields": [
+        {
+          "name": "density",
+          "label": "Density",
+          "type": "number"
+        },
+        {
+          "name": "above",
+          "label": "Chance it exceeds 2.20",
+          "type": "number"
+        },
+        {
+          "name": "median",
+          "label": "Median (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why may a density be above 1?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The area must be 1 and the width is 0.25. How high is the box?",
+        "A chance is an area: width times height."
+      ]
+    },
+    {
+      "id": "QT-E04.X2",
+      "prompt": "Gaps between messages are exponential with mean 5 seconds. Find the median gap and the chance of more than 10 seconds. Write the line of code that turns a uniform u into a gap.",
+      "fields": [
+        {
+          "name": "median",
+          "label": "Median gap in seconds (2 decimals)",
+          "type": "number",
+          "unit": "seconds"
+        },
+        {
+          "name": "long",
+          "label": "Chance of more than 10 seconds (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "The line of code that turns a uniform u into a gap",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Turn the mean of 5 seconds into a rate per second.",
+        "For the median, find the time at which half of the gaps are over."
+      ]
+    },
+    {
+      "id": "QT-E04.X3",
+      "prompt": "X is exponential with rate 1 and Y = 2X + 1. Derive the density of Y through its cumulative function, stating the support and the stretch factor.",
+      "hints": [
+        "Start with the chance that Y is at most y, and turn it into a statement about X.",
+        "After differentiating, check that the area under your density is 1."
+      ]
+    },
+    {
+      "id": "QT-E04.X4",
+      "prompt": "ln Y is normal with mean 0.1 and standard deviation 0.2. Give the median and mean of Y and say why they differ.",
+      "fields": [
+        {
+          "name": "median",
+          "label": "Median of Y (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "mean",
+          "label": "Mean of Y (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why do the median and the mean differ?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Half of all values lie on each side of the median. Does taking e to the power change the order?",
+        "The mean is pulled up by large values. By which term?"
+      ]
+    }
+  ]
+}

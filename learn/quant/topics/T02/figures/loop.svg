@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 126" role="img">
+<title>Answer loop</title>
+<rect x="10" y="30" width="96" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="58" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">restate</text>
+<line x1="108.0" y1="52.0" x2="126.0" y2="52.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="126.0,52.0 117.9,55.9 117.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="128" y="30" width="96" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="176" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">assume</text>
+<line x1="226.0" y1="52.0" x2="244.0" y2="52.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="244.0,52.0 235.9,55.9 235.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="246" y="30" width="96" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="294" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">derive</text>
+<line x1="344.0" y1="52.0" x2="362.0" y2="52.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="362.0,52.0 353.9,55.9 353.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="364" y="30" width="96" height="44" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="412" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">check</text>
+<line x1="462.0" y1="52.0" x2="480.0" y2="52.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="480.0,52.0 471.9,55.9 471.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="482" y="30" width="96" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="530" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">limits</text>
+<line x1="530.0" y1="76.0" x2="530.0" y2="100.0" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="530.0" y1="100.0" x2="294.0" y2="100.0" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="294.0" y1="100.0" x2="294.0" y2="78.0" stroke="var(--dg-muted)" stroke-width="2"/>
+<polygon points="294.0,78.0 297.9,86.1 290.1,86.1" fill="var(--dg-muted)"/>
+<text x="412" y="118" font-size="12" text-anchor="middle" fill="var(--dg-muted)">a failed check sends you back</text>
+</svg>

@@ -1,0 +1,170 @@
+{
+  "topic": "K08",
+  "note": "Explanations, examples, figures and tasks are original and all figures are invented. Listed book units are reading pointers; the pages were not read. No historical market returns are quoted.",
+  "claims": [
+    {
+      "id": "K08-C1",
+      "claim": "Backfill, survivorship and voluntary reporting bias, appraisal smoothing, unsmoothing, lagged betas and public market equivalent are established ideas.",
+      "sourceType": "book",
+      "sourceCode": "BK29.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "K08-C2",
+      "claim": "Asset, style and factor proxies need stated construction and timing.",
+      "sourceType": "book",
+      "sourceCode": "BK29.B1",
+      "disposition": "reference"
+    },
+    {
+      "id": "K08-C3",
+      "claim": "With a = 0.5 and unrelated true returns, reported volatility is about 58% of true and lag-1 autocorrelation about 0.5; monthly-average changes of a random walk have lag-1 autocorrelation about 0.25.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "K08-PBK29_A1",
+      "lesson": "QT-K08.01",
+      "sourceType": "book",
+      "sourceCode": "BK29.A1",
+      "disposition": "reference",
+      "claim": "QT-K08.01 (\"Samples and backfill\", section \"Decide what the number is made of\") maps to BK29.A1 (A.1 Global total, PDF 540)."
+    },
+    {
+      "id": "K08-PBK29_A2",
+      "lesson": "QT-K08.02",
+      "sourceType": "book",
+      "sourceCode": "BK29.A2",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K08: BK29.A2 (A.2 Asset class detail) supplements the topic's primary source."
+    },
+    {
+      "id": "K08-PBK29_A3",
+      "lesson": "QT-K08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.A3",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K08: BK29.A3 (A.3 Notes) supplements the topic's primary source."
+    },
+    {
+      "id": "K08-PBK29_B2",
+      "lesson": "QT-K08.02",
+      "sourceType": "book",
+      "sourceCode": "BK29.B2",
+      "disposition": "reference",
+      "claim": "BK29.B2 (B.2 Strategy style returns, PDF 545): documents historical real-estate return splices and the capex-overstatement caveat relevant to proxy construction in K08.02."
+    },
+    {
+      "id": "K08-PBK29_B3",
+      "lesson": "QT-K08.02",
+      "sourceType": "book",
+      "sourceCode": "BK29.B3",
+      "disposition": "reference",
+      "claim": "BK29.B3 (B.3 Factor proxies, PDF 546): documents G10 spot FX and 1-month rate currency-carry proxy construction and benchmark-comparison caveats relevant to K08.02."
+    },
+    {
+      "id": "K08-PBK29_B4",
+      "lesson": "QT-K08.05",
+      "sourceType": "book",
+      "sourceCode": "BK29.B4",
+      "disposition": "reference",
+      "claim": "BK29.B4 (B.4 Forward-looking yields and spreads, PDF 547): defines smoothed 10-year real earnings yield and monthly VIX change series used in K08.05 yield/timing checks."
+    },
+    {
+      "id": "K08-PBK29_B5",
+      "lesson": "QT-K08.05",
+      "sourceType": "book",
+      "sourceCode": "BK29.B5",
+      "disposition": "reference",
+      "claim": "QT-K08.05 (\"Yield, survey and publication timing\", section \"A yield is a starting point, not a history\") maps to BK29.B5 (B.5 Survey data and expected inflation, PDF 547)."
+    },
+    {
+      "id": "K08-PBK29_B6",
+      "lesson": "QT-K08.05",
+      "sourceType": "book",
+      "sourceCode": "BK29.B6",
+      "disposition": "reference",
+      "claim": "BK29.B6 (B.6 Miscellaneous other, PDF 548): documents the spliced long-term expected-inflation series and improving-source caveat relevant to K08.05 timing discipline."
+    },
+    {
+      "id": "K08-S_BK25_07",
+      "lesson": "QT-K08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.07",
+      "disposition": "link",
+      "destination": "QT-K03",
+      "claim": "Supporting unit BK25.07 (Chapter 7 Discretionary Equity Investing, EPUB 7 (18_chapter7.xhtml)) — \"Pedersen · EPUB 7\". Primary teaching lives in QT-K03; K08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.A1: Verified A.1 Global total opening (PDF p540) in quality pass.",
+      "pagesRead": [
+        540
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.A2: Verified A.2 Asset class detail opening (PDF p540) in quality pass.",
+      "pagesRead": [
+        540
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.A3: Verified A.3 Notes opening (PDF p542) in quality pass.",
+      "pagesRead": [
+        542
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.B2: Verified B.2 Strategy style returns opening (PDF p545) in quality pass.",
+      "pagesRead": [
+        545
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.B3: Verified B.3 Factor proxies opening (PDF p546) in quality pass.",
+      "pagesRead": [
+        546
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.B4: Verified B.4 Forward-looking yields and spreads opening (PDF p547) in quality pass.",
+      "pagesRead": [
+        547
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.B5: Verified B.5 Survey data and expected inflation opening (PDF p547) in quality pass.",
+      "pagesRead": [
+        547
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.B6: Verified B.6 Miscellaneous other opening (PDF p548) in quality pass.",
+      "pagesRead": [
+        548
+      ]
+    }
+  ]
+}

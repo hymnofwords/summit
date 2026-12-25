@@ -1,0 +1,110 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R02",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R02.X1": {
+      "explanation": "Concurrency on bars 10 to 15 is 1, 1, 2, 3, 2, 1, so bar 13 has 3. V gets the shares 1/2, 1/3, 1/2 and 1, with average 0.583. For d = 0.5, w1 = −0.5 and w2 = 0.5 × (0.5 − 1) ÷ 2 = −0.125. Entropy is −0.8 × log2(0.8) − 0.2 × log2(0.2) = 0.722 bits. To test a feature, calculate it, save the values, add invented rows at the end and calculate again. Every old value must stay the same. The settings of the feature, such as limits or the chosen d, must also come from training data only, because a setting chosen on the whole history passes the test and still contains the future.",
+      "fields": {
+        "conc": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "Check the first and last bar of each label. They count too."
+            }
+          ]
+        },
+        "uniq": {
+          "value": 0.5833,
+          "tolerance": 0.002,
+          "misconceptions": [
+            {
+              "value": 0.5,
+              "feedback": "Average the shares, 1 ÷ concurrency, on each bar. Averaging the concurrency first gives something else."
+            },
+            {
+              "value": 2.0,
+              "feedback": "That is the average concurrency. Uniqueness lies between 0 and 1."
+            }
+          ]
+        },
+        "w2": {
+          "value": -0.125,
+          "tolerance": 0.0005,
+          "misconceptions": [
+            {
+              "value": 0.125,
+              "feedback": "The size is right. Follow the two minus signs once more."
+            },
+            {
+              "value": -0.5,
+              "feedback": "That is w1. One more step is needed."
+            }
+          ]
+        },
+        "entropy": {
+          "value": 0.7219,
+          "tolerance": 0.002,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "That is the value for an even mix."
+            },
+            {
+              "value": 0.5004,
+              "feedback": "You used natural logarithms. Bits need base 2."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R02.X2": {
+      "explanation": "Next to J, the averages are: J 1/2, K (1/2 + 1) ÷ 2 = 0.75, L 1. They add up to 2.25. So L has 1 ÷ 2.25 = 44.4%, K 33.3% and J 22.2%. This shows only that the next row probably overlaps less with J. To judge the forest, train two forests with the same settings and the same training period, one with ordinary draws and one with sequential draws. On later data, compare the error, the gap between training and later error, and the correlation between the trees' predictions. Repeat with several random seeds, since one lucky draw proves little.",
+      "fields": {
+        "pL": {
+          "value": 0.4444,
+          "tolerance": 0.002,
+          "misconceptions": [
+            {
+              "value": 0.3333,
+              "feedback": "That is the chance on the first draw, before J was in the sample."
+            },
+            {
+              "value": 0.5714,
+              "feedback": "J can be drawn again, so it belongs in the total."
+            }
+          ]
+        },
+        "pJ": {
+          "value": 0.2222,
+          "tolerance": 0.002,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Rows are put back, so J can come again."
+            },
+            {
+              "value": 0.3333,
+              "feedback": "That ignores that J is already in the sample."
+            }
+          ]
+        },
+        "claim": {
+          "value": "It is possible but not shown",
+          "misconceptions": [
+            {
+              "value": "It follows from the chances",
+              "feedback": "The chances describe which rows are drawn. Has anyone measured the forest?"
+            },
+            {
+              "value": "It is impossible",
+              "feedback": "Less repeated rows can help. The question is whether that has been shown."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D08.X1": {
+      "answer": "(30, 20), value 2.3",
+      "working": "Corners (0,0) 0, (30,0) 1.5, (30,20) 2.3, (10,40) 2.1, (0,40) 1.6.",
+      "needs": "Corners and the best.",
+      "fields": {
+        "x": {
+          "value": 30,
+          "tolerance": 0.005
+        },
+        "y": {
+          "value": 20,
+          "tolerance": 0.005
+        },
+        "value": {
+          "value": 2.3,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D08.X2": {
+      "answer": "convex, not, not, convex",
+      "working": "Outside of an ellipsoid is dented; 50 is between 0 and 100; a norm ball is convex.",
+      "needs": "A reason or a counterexample for each."
+    },
+    "QT-D08.X3": {
+      "answer": "Contradictory limits or bad input data",
+      "working": "For example current holdings already outside the risk limit with too tight a turnover cap, or a broken price.",
+      "needs": "Send no new orders from the failed solve, alert, and follow a written fallback without silently dropping a limit."
+    }
+  }
+}

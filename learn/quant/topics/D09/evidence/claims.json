@@ -1,0 +1,57 @@
+{
+  "topic": "D09",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting.",
+  "claims": [
+    {
+      "id": "D09-C1",
+      "claim": "Lagrangian, dual function, weak and strong duality, Slater condition, KKT conditions and sensitivity.",
+      "sourceType": "book",
+      "sourceCode": "BK31.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "D09-C2",
+      "claim": "Strong convexity bound and Schur complement.",
+      "sourceType": "book",
+      "sourceCode": "BK31.B",
+      "disposition": "reference"
+    },
+    {
+      "id": "D09-C3",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "D09-PBK10_15",
+      "lesson": "QT-D09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK10.15",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to D09: BK10.15 (Multi-objective least squares) supplements the topic's primary source."
+    },
+    {
+      "id": "D09-PBK10_17",
+      "lesson": "QT-D09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK10.17",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to D09: BK10.17 (Constrained least squares applications) supplements the topic's primary source."
+    },
+    {
+      "id": "D09-S_BK10_16",
+      "lesson": "QT-D09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK10.16",
+      "disposition": "link",
+      "destination": "QT-D06",
+      "claim": "Supporting unit BK10.16 (Constrained least squares, PDF 349) — \"Applied linear algebra · PDF 349\". Primary teaching lives in QT-D06; D09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

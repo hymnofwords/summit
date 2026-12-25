@@ -1,0 +1,49 @@
+{
+  "id": "G04",
+  "appId": "QT-G04",
+  "area": "G",
+  "title": "Quotes, trades and bars",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 10,
+  "requires": [
+    "G01",
+    "C03"
+  ],
+  "summary": "Read a tape of quotes and trades, set aside the messages that mislead, and cut the rest into bars without losing a share.",
+  "figures": [
+    {
+      "file": "figures/sorting.svg",
+      "alt": "Messages sorted into three groups: used, set aside with a reason, and missing."
+    },
+    {
+      "file": "figures/lean.svg",
+      "alt": "A line from 50.00 to 50.04 with the mid in the centre and the microprice closer to the thin sell side."
+    },
+    {
+      "file": "figures/two-cuts.svg",
+      "alt": "The same five trades cut by minute and by shares."
+    },
+    {
+      "file": "figures/three-counts.svg",
+      "alt": "Two orders of the same five trades, with the net, larger side and longest streak for each."
+    },
+    {
+      "file": "figures/bounce.svg",
+      "alt": "Trade prices jumping between two levels while the mid stays flat."
+    },
+    {
+      "file": "figures/same-bar.svg",
+      "alt": "Two paths through the same bar: one reaches the high first and the other the low."
+    }
+  ],
+  "exitCheck": "Conserve eligible size and notional. Never infer event order from OHLC alone.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

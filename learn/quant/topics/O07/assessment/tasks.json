@@ -1,0 +1,87 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-O07.X1",
+      "prompt": "Spot 100, one-year futures 94, interest 4%, storage 2% a year, continuously compounded. Find the convenience yield and say what it suggests about stocks.",
+      "title": "Convenience yield from backwardation",
+      "fields": [
+        {
+          "name": "conveniencePct",
+          "label": "Annual convenience yield",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "meaning",
+          "label": "What does this suggest about physical inventories?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Use the continuous cost-of-carry link between futures, spot, interest, storage, and convenience yield.",
+        "Watch the sign of the log ratio when the futures price trades below spot."
+      ]
+    },
+    {
+      "id": "QT-O07.X2",
+      "prompt": "A producer sells 200,000 units forward at 50. At sale the benchmark is -3 and the local basis is -6. Give the local price, the hedge gain and the effective price. Why can no log return be used?",
+      "title": "Basis and negative commodity prices",
+      "fields": [
+        {
+          "name": "localPrice",
+          "label": "Local cash price",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "hedgeGain",
+          "label": "Hedge gain per unit",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "effectivePrice",
+          "label": "Effective price per unit",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "whyNoLog",
+          "label": "Why can no log return be computed here?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compute the realised local sale price from benchmark plus basis, then add the fixed-price hedge payoff.",
+        "Check what happens to a logarithm when the price reaches zero or turns negative."
+      ]
+    },
+    {
+      "id": "QT-O07.X3",
+      "prompt": "Write a short hedge mandate for an airline buying fuel, with separate tests for effectiveness and for liquidity.",
+      "title": "Airline fuel hedge mandate",
+      "fields": [
+        {
+          "name": "direction",
+          "label": "Correct hedge direction and liquidity stress for an airline buying fuel?",
+          "type": "choice",
+          "options": [
+            "Long fuel hedge, with cash stress for falling fuel prices",
+            "Short fuel hedge, with cash stress for rising fuel prices"
+          ]
+        },
+        {
+          "name": "mandate",
+          "label": "Write the brief mandate with separate effectiveness and liquidity tests.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "An airline wants protection against rising fuel prices, so decide which direction gains on a spike.",
+        "Stress the opposite price move for variation-margin cash needs on the hedge."
+      ]
+    }
+  ]
+}

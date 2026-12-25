@@ -1,0 +1,91 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-H07.X1",
+      "prompt": "Gross return 9% a year, turnover 60, estimated cost 8 bp per unit traded. Give net return, break-even cost and net at double cost. The written rule required at least 2% net at double cost: what is the verdict?",
+      "title": "Double-cost gate",
+      "fields": [
+        {
+          "name": "netPct",
+          "label": "Net return at 8 bp cost",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "breakEvenBp",
+          "label": "Break-even cost per unit traded",
+          "type": "number",
+          "unit": "bp"
+        },
+        {
+          "name": "doubleCostNetPct",
+          "label": "Net return at double cost (16 bp)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "verdict",
+          "label": "Verdict under the written rule?",
+          "type": "choice",
+          "options": [
+            "Reject",
+            "Pass",
+            "Retune to lower turnover"
+          ]
+        }
+      ],
+      "hints": [
+        "Convert turnover times cost per unit traded from basis points into annual percentage drag.",
+        "Apply the written double-cost gate strictly before considering any redesign."
+      ]
+    },
+    {
+      "id": "QT-H07.X2",
+      "prompt": "Impact follows a square-root model. Size rises from 1% to 9% of daily volume. By what factor does impact per unit change, and total impact cost in cash?",
+      "title": "Square-root impact scaling",
+      "fields": [
+        {
+          "name": "unitFactor",
+          "label": "Factor for impact per unit",
+          "type": "number"
+        },
+        {
+          "name": "cashFactor",
+          "label": "Factor for total impact cost in cash",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Under the square-root rule, impact rate per unit grows with the square root of the size ratio.",
+        "Total cash cost multiplies the new size ratio by the new per-unit rate factor."
+      ]
+    },
+    {
+      "id": "QT-H07.X3",
+      "prompt": "List one negative control, one positive control, one hand-built scenario and two stop rules for a strategy of your choice. Explain why a flat first year would not settle whether it works.",
+      "title": "Controls and a flat first year",
+      "fields": [
+        {
+          "name": "flatYear",
+          "label": "What does a flat first year settle?",
+          "type": "choice",
+          "options": [
+            "Does not settle it — one-year standard error usually exceeds the edge",
+            "Proves the strategy has no edge"
+          ]
+        },
+        {
+          "name": "controls",
+          "label": "List a negative control, positive control, scenario, and two stop rules.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Choose controls with known answers (pure noise and a planted signal) plus operational stop rules.",
+        "Compare one year of return noise against the size of a realistic annual edge."
+      ]
+    }
+  ]
+}

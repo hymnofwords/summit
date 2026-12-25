@@ -1,0 +1,86 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R01",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB anchors verified in OEBPS/text00000.html: #filepos0000165027 (2.3 Bars), #filepos0000230568 (3.2 Fixed-Time Horizon & Dynamic Thresholds), #filepos0000237025 (3.4 Triple-Barrier), #filepos0000250934 (3.6 Meta-Labeling)."
+    },
+    {
+      "code": "BK13",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "SHA-256 verified supporting ML framing reference (p12, p25)."
+    }
+  ],
+  "claims": [
+    {
+      "id": "R01-C1",
+      "lesson": "QT-R01.01",
+      "sourceType": "book",
+      "sourceCode": "BK35.01",
+      "disposition": "teach",
+      "claim": "Strict prediction contract with decision_time t0, observable features X(t0), target y, and outcome label_end t1 (BK35 Ch 1)."
+    },
+    {
+      "id": "R01-C2",
+      "lesson": "QT-R01.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.02",
+      "disposition": "teach",
+      "claim": "Activity-based sampling via volume bars, dollar bars, and CUSUM event filters (BK35 Ch 2)."
+    },
+    {
+      "id": "R01-C3",
+      "lesson": "QT-R01.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.03",
+      "disposition": "teach",
+      "claim": "Fixed-horizon labeling limitations under changing volatility and path stops (BK35 Ch 3)."
+    },
+    {
+      "id": "R01-C4",
+      "lesson": "QT-R01.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.03",
+      "disposition": "teach",
+      "claim": "Triple-barrier labeling scaled by causal volatility plus conservative/unknown same-bar OHLC ambiguity handling (BK35 Ch 3)."
+    },
+    {
+      "id": "R01-C5",
+      "lesson": "QT-R01.05",
+      "sourceType": "book",
+      "sourceCode": "BK35.03",
+      "disposition": "teach",
+      "claim": "Meta-labeling separating primary side prediction from secondary act/size probability model (BK35 Ch 3)."
+    },
+    {
+      "id": "R01-PBK13_01",
+      "lesson": "QT-R01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK13.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to R01: BK13.01 (1 Introduction) supplements the topic's primary source."
+    },
+    {
+      "id": "R01-S_BK13_02",
+      "lesson": "QT-R01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK13.02",
+      "disposition": "link",
+      "destination": "QT-F06",
+      "claim": "Supporting unit BK13.02 (2 Statistical Learning, PDF 25) — \"ISLP · PDF 25\". Primary teaching lives in QT-F06; R01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic trades, prices, and OHLC bars verify dollar-bar aggregation, CUSUM triggering, triple-barrier ambiguity guards, and outcome availability blocking."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

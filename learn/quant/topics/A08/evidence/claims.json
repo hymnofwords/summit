@@ -1,0 +1,77 @@
+{
+  "topic": "A08",
+  "note": "All explanations, examples, figures and tasks are original. The falling-share rule, its thresholds and costs are invented for teaching. Listed source units were not re-read while drafting.",
+  "claims": [
+    {
+      "id": "A08-C1",
+      "claim": "A strategy needs a reason and checks for look-ahead and survivorship bias.",
+      "sourceType": "book",
+      "sourceCode": "BK11.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "A08-C2",
+      "claim": "Compare results against a stated benchmark over a stated horizon.",
+      "sourceType": "book",
+      "sourceCode": "BK50.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "A08-C3",
+      "claim": "Chance of at least one lucky pass in 20 independent tries at 5% is about 64%.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "A08-PBK14_01",
+      "lesson": "QT-A08.04",
+      "sourceType": "book",
+      "sourceCode": "BK14.01",
+      "disposition": "reference",
+      "claim": "QT-A08.04 (\"The written falsifier\", section \"Decide what would make you stop\") maps to BK14.01 (Chapter One. The Flawed Human Brain, EPUB 1 (Autopilot_ebook-8.xhtml#_idParaDest-15))."
+    },
+    {
+      "id": "A08-PBK14_02",
+      "lesson": "QT-A08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.02",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to A08: BK14.02 (Chapter Two. Systematic Trading Rules) supplements the topic's primary source."
+    },
+    {
+      "id": "A08-R_BK25_03",
+      "lesson": "QT-A08.02",
+      "sourceType": "book",
+      "sourceCode": "BK25.03",
+      "disposition": "reference",
+      "claim": "QT-A08.02 (\"Observable information\", opening section \"Only what you had at the time\") aligns with planned unit BK25.03 (Chapter 3 Finding and Backtesting Strategies: Profiting in Efficiently Inefficient Markets, EPUB 3 (13_chapter3.xhtml)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "A08-R_BK23_10",
+      "lesson": "QT-A08.05",
+      "sourceType": "book",
+      "sourceCode": "BK23.10",
+      "disposition": "reference",
+      "claim": "QT-A08.05 (\"Hindsight\", opening section \"Afterwards, everything looks obvious\") aligns with planned unit BK23.10 (Decision biases, PDF 199).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.01: Verified EPUB Chapter One. The Flawed Human Brain (OEBPS/Autopilot_ebook-8.xhtml) in quality pass."
+    },
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.02: Verified EPUB Chapter Two. Systematic Trading Rules (OEBPS/Autopilot_ebook-9.xhtml) in quality pass."
+    }
+  ]
+}

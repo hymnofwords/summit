@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I05.X1": {
+      "answer": "1.70; 1.0; 0.9",
+      "working": "0.1 + 0.4 + 1.2; 0.1/0.1; 0.1 + 0.8.",
+      "needs": "All three.",
+      "fields": {
+        "next": {
+          "value": 1.7,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1.1,
+              "feedback": "Square the return before using it: (-2) squared is 4."
+            }
+          ]
+        },
+        "long": {
+          "value": 1,
+          "tolerance": 0.005
+        },
+        "persist": {
+          "value": 0.9,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-I05.X2": {
+      "answer": "1.567; 4.897 against 5.1",
+      "working": "1 + 0.81 x 0.7; 1.70 + 1.63 + 1.567.",
+      "needs": "Reversion towards the long-run level.",
+      "fields": {
+        "third": {
+          "value": 1.567,
+          "tolerance": 0.003
+        },
+        "total": {
+          "value": 4.897,
+          "tolerance": 0.004,
+          "misconceptions": [
+            {
+              "value": 5.1,
+              "feedback": "That keeps variance at tomorrow's level. Each later day moves back toward the long-run value."
+            }
+          ]
+        },
+        "flat": {
+          "value": 5.1,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-I05.X3": {
+      "answer": "The proxy is very noisy; QLIKE or squared error on variance",
+      "working": "Record each forecast before its return is read, and refit on past data only; perturbing a future return must leave earlier forecasts unchanged.",
+      "needs": "A concrete leak test."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "S01",
+  "appId": "QT-S01",
+  "area": "S",
+  "title": "Data contracts and storage",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 11,
+  "requires": [
+    "B05",
+    "G02"
+  ],
+  "summary": "Decide what must never be lost, store each fact once, pick a layout that fits the question, and change a record format without changing the money.",
+  "figures": [
+    {
+      "file": "figures/budget.svg",
+      "alt": "A bar of 39 minutes with three outages of 10, 6 and 12 minutes used and 11 minutes left."
+    },
+    {
+      "file": "figures/layouts.svg",
+      "alt": "The same small table written row by row and column by column, with the volume values scattered in one and together in the other."
+    },
+    {
+      "file": "figures/big-ids.svg",
+      "alt": "A number line around 9,007,199,254,740,992: every whole number below it exists, and only every second one above it."
+    },
+    {
+      "file": "figures/reader.svg",
+      "alt": "Three records reach the reader: version 1 is converted, version 2 passes, and one with an unknown field is set aside."
+    },
+    {
+      "file": "figures/rebuild.svg",
+      "alt": "Old file, new file and the comparison between them; the old file is never written to."
+    }
+  ],
+  "exitCheck": "Round-trip large IDs and integer ticks exactly. Unknown fields cannot silently change accounting.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

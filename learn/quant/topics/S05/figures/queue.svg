@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 250" role="img">
+<title>Messages waiting during and after a burst</title>
+<line x1="80.0" y1="200.0" x2="660.0" y2="200.0" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<line x1="80.0" y1="200.0" x2="80.0" y2="30.0" stroke="var(--dg-muted)" stroke-width="1.5"/>
+<rect x="80.0" y="30.0" width="228.0" height="170.0" rx="0" fill="var(--dg-node)" stroke="none" stroke-width="1.5"/>
+<text x="194" y="46" font-size="12" text-anchor="middle" fill="var(--dg-muted)">burst: 50,000 a second</text>
+<text x="475.2" y="60" font-size="12" text-anchor="middle" fill="var(--dg-muted)">calm: 10,000 a second</text>
+<polyline points="80.0,200.0 308.0,38.0 536.0,200.0 642.4,200.0" fill="none" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<circle cx="308.0" cy="38.0" r="6" fill="var(--dg-accent)"/>
+<text x="322" y="40" font-size="13" text-anchor="start" fill="var(--dg-accent)">600,000 waiting, 20 seconds behind</text>
+<text x="80" y="218" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0 s</text>
+<text x="308" y="218" font-size="12" text-anchor="middle" fill="var(--dg-muted)">30 s</text>
+<text x="536" y="218" font-size="12" text-anchor="middle" fill="var(--dg-muted)">60 s</text>
+<text x="72" y="42" font-size="12" text-anchor="end" fill="var(--dg-muted)">600,000</text>
+<text x="72" y="204" font-size="12" text-anchor="end" fill="var(--dg-muted)">0</text>
+<text x="80" y="242" font-size="12" text-anchor="start" fill="var(--dg-muted)">The program handles 30,000 messages a second.</text>
+</svg>

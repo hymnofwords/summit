@@ -1,0 +1,118 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "H02",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        71
+      ],
+      "note": "Ch 3 Backtesting verified at PDF p71."
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "pagesRead": [
+        455
+      ],
+      "note": "Ch 22 Performance Evaluation verified at PDF p455."
+    },
+    {
+      "code": "BK23",
+      "sha256Match": true,
+      "pagesRead": [
+        176
+      ],
+      "note": "Ch 9 Trade Evaluation verified at PDF p176."
+    },
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified."
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.22: Spot-checked Ch 22 Performance Evaluation and Prediction opening (PDF p455) in Wave 4.",
+      "pagesRead": [
+        455
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "H02-C1",
+      "lesson": "QT-H02.01",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "teach",
+      "claim": "Time-weighted and money-weighted returns answer different questions."
+    },
+    {
+      "id": "H02-C2",
+      "lesson": "QT-H02.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "teach",
+      "claim": "Compound growth and returns in excess of a chosen comparison."
+    },
+    {
+      "id": "H02-C3",
+      "lesson": "QT-H02.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "teach",
+      "claim": "Sharpe, Sortino and information ratios; undefined cases; the square-root rule needs unlinked periods."
+    },
+    {
+      "id": "H02-C4",
+      "lesson": "QT-H02.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "teach",
+      "claim": "Hit rate needs win and loss sizes; turnover and exposure conventions are stated."
+    },
+    {
+      "id": "H02-C5",
+      "lesson": "QT-H02.05",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "teach",
+      "claim": "Drawdown depth, length and open drawdowns."
+    },
+    {
+      "id": "H02-C6",
+      "lesson": "QT-H02.03",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Error of the square-root rule for first-order linked returns, 12 periods."
+    },
+    {
+      "id": "H02-PBK06_22",
+      "lesson": "QT-H02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.22",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to H02: BK06.22 (Performance inference) supplements the topic's primary source."
+    },
+    {
+      "id": "H02-PBK23_09",
+      "lesson": "QT-H02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK23.09",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to H02: BK23.09 (Trade evaluation) supplements the topic's primary source."
+    }
+  ],
+  "assumptions": [
+    "The link between months is modelled as first-order autocorrelation.",
+    "A one-year Sharpe ratio is uncertain by about 1 for unlinked, bell-shaped returns with a small daily ratio."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2."
+  ]
+}

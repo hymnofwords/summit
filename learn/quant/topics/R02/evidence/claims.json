@@ -1,0 +1,82 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R02",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB TOC sections verified in OEBPS/text00000.html: Ch 4 (4.2 Overlapping Outcomes, 4.3 Number of Concurrent Labels, 4.5 Bagging Classifiers and Uniqueness), Ch 5 (5.4/5.5 Fractional Differentiation), Ch 17 (17.2-17.4 Structural Breaks/CUSUM/Explosiveness), Ch 18 (18.2 Shannon's Entropy, 18.3 Plug-in Estimator), Ch 19 (19.3-19.4 Microstructure Features)."
+    }
+  ],
+  "claims": [
+    {
+      "id": "R02-C1",
+      "lesson": "QT-R02.01",
+      "sourceType": "book",
+      "sourceCode": "BK35.04",
+      "disposition": "teach",
+      "claim": "Counting concurrent active label spans c_t at each bar (BK35 Ch 4.2-4.3)."
+    },
+    {
+      "id": "R02-C2",
+      "lesson": "QT-R02.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.04",
+      "disposition": "teach",
+      "claim": "Average uniqueness u_bar_i from 1/c_t and sequential bootstrap reducing redundant tree draws (BK35 Ch 4.5)."
+    },
+    {
+      "id": "R02-C3",
+      "lesson": "QT-R02.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.04",
+      "disposition": "teach",
+      "claim": "Linear time decay along cumulative uniqueness and class balancing preserving effective regularization scale (BK35 Ch 4)."
+    },
+    {
+      "id": "R02-C4",
+      "lesson": "QT-R02.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.05",
+      "disposition": "teach",
+      "claim": "Fixed-width fractional differencing balancing stationarity against price-level memory, benchmarked against d=1 plain differences (BK35 Ch 5)."
+    },
+    {
+      "id": "R02-C5",
+      "lesson": "QT-R02.05",
+      "sourceType": "book",
+      "sourceCode": "BK35.18",
+      "disposition": "teach",
+      "claim": "Shannon entropy, structural-break/CUSUM tests, and microstructure book features with causal append-future invariance (BK35 Ch 17-19)."
+    },
+    {
+      "id": "R02-S_BK35_17",
+      "lesson": "QT-R02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.17",
+      "disposition": "link",
+      "destination": "QT-I09",
+      "claim": "Supporting unit BK35.17 (Chapter 17 Structural Breaks, EPUB 17 (text00003.html#filepos0000850574)) — \"López de Prado · EPUB 17\". Primary teaching lives in QT-I09; R02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R02-S_BK35_19",
+      "lesson": "QT-R02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.19",
+      "disposition": "link",
+      "destination": "QT-P08",
+      "claim": "Supporting unit BK35.19 (Chapter 19 Microstructural Features, EPUB 19 (text00003.html#filepos0000963505)) — \"López de Prado · EPUB 19\". Primary teaching lives in QT-P08; R02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic overlapping label intervals and log-price random walk demonstrate exact uniqueness conservation, FFD d=1 collapse, memory retention at d=0.4, and append-future invariance."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

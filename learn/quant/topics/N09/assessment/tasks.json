@@ -1,0 +1,49 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N09.X1",
+      "prompt": "You are long one hedged option with gamma 0.03 on a share at 50, implied 30%. The share moves 3% today. Estimate the gamma P&L after time decay. Use 252 trading days in a year.",
+      "fields": [
+        {
+          "name": "pnl",
+          "label": "Gamma profit after time decay",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Gamma earns half of gamma × price squared × the squared return.",
+        "Time takes the same expression with the implied daily variance."
+      ]
+    },
+    {
+      "id": "QT-N09.X2",
+      "prompt": "Realised volatility finished above the implied you paid, yet the hedged position lost. Give three possible causes and how to separate them.",
+      "hints": [
+        "Where was the share when it moved a lot: near the strike or far from it?",
+        "Split the result into parts: gamma, time, volatility marks, costs."
+      ]
+    },
+    {
+      "id": "QT-N09.X3",
+      "prompt": "Held short delta 0.40, target 0.30, band 0.04. State the trade if you return to the band edge, and one reason to prefer wider bands.",
+      "fields": [
+        {
+          "name": "buy",
+          "label": "Amount of delta to buy back",
+          "type": "number"
+        },
+        {
+          "name": "left",
+          "label": "Short delta left",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Where is the nearer edge of the band?",
+        "What do you save if you trade less often, and what do you accept?"
+      ]
+    }
+  ]
+}

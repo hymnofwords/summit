@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+<title>Error of a central difference against step size</title>
+<line x1="50" y1="20" x2="50" y2="190" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="50" y1="190" x2="450" y2="190" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<path d="M50 70 L57.1 76 L64.3 82 L71.4 88 L78.6 94 L85.7 100 L92.9 106 L100 112 L107.1 118 L114.3 124 L121.4 130 L128.6 136 L135.7 142 L142.9 148 L150 153.8 L157.1 160.2 L164.3 162.1 L171.4 166.9 L178.6 174.4 L185.7 156.5 L192.9 155.2 L200 158.9 L207.1 149.1 L214.3 145.5 L221.4 144.4 L228.6 146.4 L235.7 133.7 L242.9 132.9 L250 129.2 L257.1 131 L264.3 122.6 L271.4 119.6 L278.6 118 L285.7 118.8 L292.9 114.1 L300 113.7 L307.1 118 L314.3 118.8 L321.4 100.8 L328.6 104.7 L335.7 118 L342.9 90.7 L350 88.1 L357.1 89.5 L364.3 81.7 L371.4 88.5 L378.6 80.3 L385.7 73.1 L392.9 70.2 L400 69.2 L407.1 63.5 L414.3 68.6 L421.4 56.9 L428.6 59 L435.7 54.3 L442.9 68.6 L450 70.2" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<text x="62" y="30" font-size="13" text-anchor="start" fill="var(--dg-muted)">error (log scale)</text>
+<text x="115" y="110" font-size="13" text-anchor="start" fill="var(--dg-text)">step too big</text>
+<text x="380" y="160" font-size="13" text-anchor="middle" fill="var(--dg-text)">rounding noise</text>
+<text x="55" y="208" font-size="13" text-anchor="start" fill="var(--dg-muted)">large h</text>
+<text x="448" y="208" font-size="13" text-anchor="end" fill="var(--dg-muted)">tiny h</text>
+</svg>

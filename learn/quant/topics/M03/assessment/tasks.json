@@ -1,0 +1,64 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-M03.X1",
+      "prompt": "A share at 50 goes to 55 or 45. The rate is 2% for the period, simple interest. Price a call with strike 51 by replication and by q, giving the hedge.",
+      "fields": [
+        {
+          "name": "price",
+          "label": "Call price",
+          "type": "number"
+        },
+        {
+          "name": "shares",
+          "label": "Shares held",
+          "type": "number"
+        },
+        {
+          "name": "borrow",
+          "label": "Amount borrowed today",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Discount the weighted payoff by 1.02.",
+        "18 is what you repay later. Borrow its value today."
+      ]
+    },
+    {
+      "id": "QT-M03.X2",
+      "prompt": "Someone says option prices show a 40% chance the share rises. Explain what the 40% is and is not.",
+      "hints": [
+        "The 40% was calculated from prices. Was anybody's record of past years used?",
+        "Would people pay extra to be protected in the bad case? What does that do to the weight?"
+      ]
+    },
+    {
+      "id": "QT-M03.X3",
+      "prompt": "A share costs 100 today. After one period it is worth 120, 105 or 90, and money grows by 5%. A call with strike 100 is offered at 10. Find the cheapest holding of shares and borrowing that is never worth less than the call at the end. Use it to build a trade that cannot lose, and check all three states.",
+      "fields": [
+        {
+          "name": "shares",
+          "label": "Shares in the covering holding",
+          "type": "number"
+        },
+        {
+          "name": "borrow",
+          "label": "Amount borrowed today",
+          "type": "number"
+        },
+        {
+          "name": "keep",
+          "label": "Money you keep today",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "You need a mix that is worth at least 20, 5 and 0. Try to touch the call at the two ends.",
+        "Two ends fix the shares and the loan. Then check the middle state and compare the cost with 10."
+      ]
+    }
+  ]
+}

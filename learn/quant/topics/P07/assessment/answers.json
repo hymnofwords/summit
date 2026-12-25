@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P07.X1": {
+      "answer": "Bid 47, ask 53",
+      "working": "P(high|buy) = 0.65; 40 + 20 x 0.65 = 53.",
+      "needs": "Derives break-even bid and ask quotes by conditioning on buy and sell flow.",
+      "fields": {
+        "bid": {
+          "value": 47,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 53,
+              "feedback": "A seller hitting your bid makes low value more likely, not high value."
+            }
+          ]
+        },
+        "ask": {
+          "value": 53,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 47,
+              "feedback": "A buyer lifting your ask makes high value more likely."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P07.X2": {
+      "answer": "Bid 75.20, ask 75.40; it now wants its bid filled (to buy)",
+      "working": "Centre 75 + 0.30. Short, so it raises quotes to attract sellers.",
+      "needs": "Prices and side.",
+      "fields": {
+        "bid": {
+          "value": 75.2,
+          "tolerance": 0.01
+        },
+        "ask": {
+          "value": 75.4,
+          "tolerance": 0.01
+        },
+        "wants": {
+          "value": "Bid (to buy back the short)",
+          "misconceptions": [
+            {
+              "value": "Ask (to sell more)",
+              "feedback": "With inventory −150, moving quotes higher attracts sellers to hit the bid."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P07.X3": {
+      "answer": "The wide quote: 75 against 20",
+      "working": "180 - 160 = 20; 150 - 75 = 75.",
+      "needs": "Compares total net dealer profit across both quote widths rather than per fill.",
+      "fields": {
+        "narrowTotal": {
+          "value": 20,
+          "tolerance": 0.1
+        },
+        "wideTotal": {
+          "value": 75,
+          "tolerance": 0.1
+        },
+        "winner": {
+          "value": "Wide quote",
+          "misconceptions": [
+            {
+              "value": "Narrow quote",
+              "feedback": "Subtract informed losses from ordinary gains for both quotes."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P07.X4": {
+      "answer": "Captured 6.00, price move -2.00, fee -0.80, total 3.20",
+      "working": "200 x 0.03; 200 x -0.01; 200 x 0.004.",
+      "needs": "Reconciles spread capture, inventory price move, and fees to total currency profit.",
+      "fields": {
+        "captured": {
+          "value": 6,
+          "tolerance": 0.01
+        },
+        "priceMove": {
+          "value": -2,
+          "tolerance": 0.01
+        },
+        "fee": {
+          "value": -0.8,
+          "tolerance": 0.01
+        },
+        "total": {
+          "value": 3.2,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-P07.X5": {
+      "answer": "20 per unit; lambda 0.025 (lower)",
+      "working": "40 / 2 = 20; 2 / 80 = 0.025. With more noise, each unit of net demand says less about the value.",
+      "needs": "Both numbers and the reason.",
+      "fields": {
+        "beta": {
+          "value": 20,
+          "tolerance": 0.05
+        },
+        "lambda": {
+          "value": 0.025,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.05,
+              "feedback": "In Kyle’s model λ = σ_v / (2 σ_u)."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "topic": "O05",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "O05-C1",
+      "claim": "Fixed income relative value and leverage.",
+      "sourceType": "book",
+      "sourceCode": "BK25.14",
+      "disposition": "reference"
+    },
+    {
+      "id": "O05-C2",
+      "claim": "Convertible bond arbitrage.",
+      "sourceType": "book",
+      "sourceCode": "BK25.15",
+      "disposition": "reference"
+    },
+    {
+      "id": "O05-C3",
+      "claim": "Event-driven strategies.",
+      "sourceType": "book",
+      "sourceCode": "BK25.16",
+      "disposition": "reference"
+    },
+    {
+      "id": "O05-C4",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "O05-PBK29_09",
+      "lesson": "QT-O05.04",
+      "sourceType": "book",
+      "sourceCode": "BK29.09",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to O05: BK29.09 (Chapter 9: Bond risk premium) supplements the topic's primary source."
+    },
+    {
+      "id": "O05-S_BK29_10",
+      "lesson": "QT-O05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.10",
+      "disposition": "link",
+      "destination": "QT-O04",
+      "claim": "Supporting unit BK29.10 (Chapter 10: Credit risk premium, PDF 203) — \"Ilmanen · PDF 203\". Primary teaching lives in QT-O04; O05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "O05-S_BK21_24",
+      "lesson": "QT-O05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.24",
+      "disposition": "link",
+      "destination": "QT-E11",
+      "claim": "Supporting unit BK21.24 (Chapter 24.Credit risk, PDF 567) — \"Hull · PDF 567\". Primary teaching lives in QT-E11; O05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.09: Verified Chapter 9: Bond risk premium opening (PDF p177) in quality pass.",
+      "pagesRead": [
+        177
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B04",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-B04.X1",
+      "title": "Audit a messy export and a broken multi-page fetch",
+      "kind": "transfer",
+      "prompt": "A vendor CSV has 8 data rows. Your parser accepts 5 valid rows, rejects 1 row for BAD_TIMESTAMP, 1 row for MISSING_PRICE, and 1 row for INVALID_SIDE. Separately, a 3-page API reports total=9 rows: Page 1 returns 200 (3 rows), Page 2 returns 500, and Page 3 returns 200 (3 rows). Report the valid count, total reject count, accounted input total, and how many rows should be PUBLISHED from the failed 3-page fetch (0 if it must be withheld).",
+      "fields": [
+        {
+          "name": "validCount",
+          "label": "Valid rows from CSV",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "rejectCount",
+          "label": "Total rejected rows from CSV",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "accountedTotal",
+          "label": "Accounted total (valid + rejected)",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "publishedFromFailedFetch",
+          "label": "Rows to publish from the failed 3-page fetch",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "whyWithholdPageFetch",
+          "label": "In one sentence, why must we NOT publish the 6 rows from Page 1 and Page 3?",
+          "type": "text",
+          "placeholder": "Explain what breaks silently..."
+        }
+      ],
+      "hints": [
+        "Sum the three named reject reasons: 1 + 1 + 1.",
+        "Conservation rule: valid + rejected must equal 8.",
+        "For the 3-page fetch, Page 2 failed so the snapshot is INCOMPLETE—publish 0 rows from it."
+      ],
+      "rubric": [
+        "Says that the rows of page 2 are missing, so the history would have a hole in the middle.",
+        "Says that nothing later in the process would show it: the result would look like a complete, shorter history."
+      ]
+    },
+    {
+      "id": "QT-B04.X2",
+      "title": "Read a loading log",
+      "kind": "transfer",
+      "prompt": "A loader writes one line per day.\n\nMonday: input 412, valid 409, rejected 3\nTuesday: input 398, valid 391, rejected 5\nWednesday: input 405, valid 405, rejected 0\nThursday: input 417, valid 380, rejected 37\n\n(a) Which day breaks the accounting rule, and how many rows have no explanation?\n\n(b) What percentage of Thursday's input was rejected?\n\n(c) A colleague says: \"Thursday adds up, so we can publish it.\" Say what you would check first and why.",
+      "fields": [
+        {
+          "name": "badDay",
+          "label": "Day that breaks the accounting rule",
+          "type": "choice",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ]
+        },
+        {
+          "name": "unexplained",
+          "label": "Rows without an explanation on that day",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "thursdayRate",
+          "label": "Thursday reject rate",
+          "type": "number",
+          "unit": "percent"
+        },
+        {
+          "name": "claim",
+          "label": "Would you publish Thursday now? What do you check first?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For each day compare input with valid + rejected.",
+        "Reject rate = rejected ÷ input × 100.",
+        "Compare Thursday's rate with the other days. What could make many rows fail at once?"
+      ],
+      "rubric": [
+        "Does not publish yet, although 380 + 37 = 417.",
+        "Compares the rate with the other days: under 1.3 percent before, close to 9 percent on Thursday.",
+        "Looks at the reject codes first. Many rows with one code point to a change in the vendor's format.",
+        "Says what could be lost: if the rejected rows have something in common, such as one market or one hour, the data that remain are not a fair sample."
+      ]
+    }
+  ]
+}

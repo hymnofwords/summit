@@ -1,0 +1,128 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C02.X1",
+      "prompt": "Waiting sells: D 40 at 3.51, then E 70 at 3.51, F 100 at 3.53. A buy arrives for 130 with limit 3.53. Give each fill, the average price and the remaining queue.",
+      "fields": [
+        {
+          "name": "fFill",
+          "label": "Units filled from order F",
+          "type": "integer",
+          "unit": "units"
+        },
+        {
+          "name": "avg",
+          "label": "Average price of the buy (4 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "left",
+          "label": "Units still waiting after the buy",
+          "type": "integer",
+          "unit": "units"
+        },
+        {
+          "name": "why",
+          "label": "Each fill in order, and the remaining queue",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Take the lowest selling price first. At the same price, the earlier order goes first.",
+        "The average price is the money paid divided by the units bought."
+      ]
+    },
+    {
+      "id": "QT-C02.X2",
+      "prompt": "The same book; the buy is 130 with limit 3.51. What happens to every unit of the order?",
+      "fields": [
+        {
+          "name": "filled",
+          "label": "Units filled",
+          "type": "integer",
+          "unit": "units"
+        },
+        {
+          "name": "rest",
+          "label": "Units left waiting as your buy at 3.51",
+          "type": "integer",
+          "unit": "units"
+        },
+        {
+          "name": "why",
+          "label": "What happens to every unit of the order?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Which sellers accept 3.51 or less?",
+        "What does a limit order do with the part that finds no seller?"
+      ]
+    },
+    {
+      "id": "QT-C02.X3",
+      "prompt": "Auction. Buy orders: 50 at 41, 100 at 40, 200 at 39. Sell orders: 80 at 38, 70 at 40, 200 at 41. Find the price that trades the most and the volume.",
+      "fields": [
+        {
+          "name": "price",
+          "label": "Auction price",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "volume",
+          "label": "Volume traded",
+          "type": "integer",
+          "unit": "units"
+        },
+        {
+          "name": "why",
+          "label": "The volume that could trade at each price",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For each price from 38 to 41, add up everyone willing to buy and everyone willing to sell.",
+        "What trades is the smaller of the two sums."
+      ]
+    },
+    {
+      "id": "QT-C02.X4",
+      "prompt": "Tick 0.02, lot 25. You want to sell 140 and accept no less than 9.135. What do you send?",
+      "fields": [
+        {
+          "name": "size",
+          "label": "Size you send",
+          "type": "integer",
+          "unit": "units"
+        },
+        {
+          "name": "limit",
+          "label": "Limit price you send",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Which way did you round the size and the price, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "That sells more than you want to sell.",
+        "That would accept less than 9.135."
+      ]
+    },
+    {
+      "id": "QT-C02.X5",
+      "prompt": "You asked to cancel a buy of 60 and then a fill of 60 arrived. A colleague says the venue made an error. Explain what probably happened and what your records should show.",
+      "hints": [
+        "Put the messages in the order in which the exchange saw them, not the order in which you did.",
+        "Ordered must equal filled plus cancelled plus still working."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "topic": "B01",
+  "note": "All explanations, examples, figures and tasks are original. The listed Severance and McKinney units are pointers for further reading; their pages were not read while drafting, so no claim is certified against them.",
+  "claims": [
+    {
+      "id": "B01-C1",
+      "claim": "input returns text; + joins strings and * repeats them; int('12.50') raises ValueError.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "B01-C2",
+      "claim": "A name keeps its value until it is assigned again; dependent names are not recalculated.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "B01-C3",
+      "claim": "Error messages and debugger values shown match CPython 3.12.10 (paths and location lines edited).",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "B01-C4",
+      "claim": "On Windows the current python.org route is the Python install manager; the traditional installer is deprecated since 3.14.",
+      "sourceType": "web",
+      "url": "https://docs.python.org/3/using/windows.html",
+      "checked": "2026-12-24",
+      "disposition": "reference"
+    },
+    {
+      "id": "B01-C5",
+      "claim": "Notebook cells share one kernel and can be run out of order, leaving state that differs from the visible text.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "B01-PBK05_01",
+      "lesson": "QT-B01.01",
+      "sourceType": "book",
+      "sourceCode": "BK05.01",
+      "disposition": "reference",
+      "claim": "QT-B01.01 (\"Files and interpreter\", section \"A program is a text file\") maps to BK05.01 (Why should you learn to write programs?, PDF 13)."
+    },
+    {
+      "id": "B01-PBK05_02",
+      "lesson": "QT-B01.02",
+      "sourceType": "book",
+      "sourceCode": "BK05.02",
+      "disposition": "reference",
+      "claim": "QT-B01.02 (\"Values and names\", section \"Why give things names\") maps to BK05.02 (Variables, expressions, and statements, PDF 31)."
+    },
+    {
+      "id": "B01-PBK07_02",
+      "lesson": "QT-B01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK07.02",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to B01: BK07.02 (2 Python Language Basics, IPython, and Jupyter Notebooks) supplements the topic's primary source."
+    },
+    {
+      "id": "B01-PBK12_A",
+      "lesson": "QT-B01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK12.A",
+      "disposition": "exclude",
+      "claim": "BK12.A (Appendix: Using Python, HTML #c17): excluded from B01's core lesson sequence as supplementary background material. Recorded as optional reference beyond B01's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "B01-R_BK07_B",
+      "lesson": "QT-B01.05",
+      "sourceType": "book",
+      "sourceCode": "BK07.B",
+      "disposition": "reference",
+      "claim": "QT-B01.05 (\"Script, shell and notebook state\", opening section \"State is what the program currently remembers\") aligns with planned unit BK07.B (Appendix B — More on the IPython System, HTML #c16).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "B01-S_BK07_01",
+      "lesson": "QT-B01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK07.01",
+      "disposition": "link",
+      "destination": "QT-B10",
+      "claim": "Supporting unit BK07.01 (1 Preliminaries, HTML #c2) — \"McKinney · HTML #c2\". Primary teaching lives in QT-B10; B01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read",
+    "Python install steps not performed on a clean machine; Mac and Linux commands not run",
+    "Notebook behaviour described from knowledge, not run in Jupyter",
+    "Debugger arrow position on Python 3.13+ not run",
+    "In-app rendering not seen"
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170">
+<title>Cut point between two classes moves with the prior</title>
+<line x1="20" y1="140" x2="400" y2="140" stroke="var(--dg-node-line)"/>
+<path d="M40 140 C105 138 115 30 150 30 C185 30 195 138 260 140" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<path d="M160 140 C230 138 235 100 270 100 C305 100 310 138 380 140" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<line x1="210" y1="50" x2="210" y2="140" stroke="var(--dg-muted)" stroke-dasharray="4 3"/>
+<line x1="276" y1="50" x2="276" y2="140" stroke="var(--dg-edge-hi)" stroke-dasharray="4 3"/>
+<text x="210" y="42" font-size="12" text-anchor="middle" fill="var(--dg-muted)">equal priors: 1</text>
+<text x="326" y="62" font-size="12" text-anchor="middle" fill="var(--dg-text)">rare class: 2.1</text>
+<text x="150" y="160" font-size="13" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="270" y="160" font-size="13" text-anchor="middle" fill="var(--dg-muted)">2</text>
+</svg>

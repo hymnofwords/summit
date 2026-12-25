@@ -1,0 +1,44 @@
+{
+  "id": "G07",
+  "appId": "QT-G07",
+  "area": "G",
+  "title": "Transaction cost model",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 13,
+  "requires": [
+    "G06"
+  ],
+  "summary": "Measure the full cost of turning a decision into a position, count the spread once, and find how much money a strategy can carry.",
+  "figures": [
+    {
+      "file": "figures/fee-size.svg",
+      "alt": "Three orders with the same fee rule and very different cost in basis points."
+    },
+    {
+      "file": "figures/spread-once.svg",
+      "alt": "Buying at the ask already includes half the spread; adding it again counts it twice."
+    },
+    {
+      "file": "figures/impact-path.svg",
+      "alt": "The price climbs during a large purchase, then falls part of the way back."
+    },
+    {
+      "file": "figures/shortfall.svg",
+      "alt": "A bar chart building from delay to execution to fees to missed shares, ending at 260."
+    },
+    {
+      "file": "figures/capacity.svg",
+      "alt": "Profit rises with size, peaks near 178,000 and falls to zero at 400,000."
+    }
+  ],
+  "exitCheck": "Reconcile signed components to total opportunity cost. Do not deduct spread twice when using executable quotes.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

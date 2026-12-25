@@ -1,0 +1,112 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "G08",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-G08.X1",
+      "title": "Three days with a flip",
+      "kind": "transfer",
+      "prompt": "You start with 1,000 in cash and no shares. The fee is 2 per share traded. Closes on days 0, 1 and 2 are 200, 204 and 199. Opens on days 1 and 2 are 202 and 207. The wanted positions decided after each close are +1, −1 and 0. Orders fill at the next open. Give the shares traded on day 1 and on day 2, the total fees, and wealth at the close of day 2. Then explain why a rule such as \"get out if wealth falls below 990\" needs the event engine.",
+      "fields": [
+        {
+          "name": "tradeDay1",
+          "label": "Shares traded on day 1",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "tradeDay2",
+          "label": "Shares traded on day 2",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "totalFees",
+          "label": "Total fees",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "endingWealth",
+          "label": "Wealth at the close of day 2",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "whyEventEngine",
+          "label": "Why does the stop need the event engine?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write what you own overnight and what you own after each open.",
+        "Going from +1 to −1 is two trades of one share.",
+        "The order decided after day 2 has not filled yet."
+      ],
+      "rubric": [
+        "The stop depends on wealth, which depends on earlier fills and fees",
+        "The column engine fixes every holding before any wealth is known",
+        "Once the stop acts, every later order changes"
+      ]
+    },
+    {
+      "id": "QT-G08.X2",
+      "title": "Read two logs",
+      "kind": "transfer",
+      "prompt": "Two engines ran the same rule. The fee is 3 per share. Wealth by day: columns 500, 512, 509, 521, 530; events 500, 512, 506, 518. On day 2 the position went from +1 to −1. Days are numbered from 0. Give the first day that differs, and columns minus events on that day. Choose the most likely cause. Then say what else is wrong with these logs, and why the two engines agreeing on day 1 does not prove day 1 is right.",
+      "fields": [
+        {
+          "name": "firstDay",
+          "label": "First day that differs",
+          "type": "integer",
+          "unit": "day"
+        },
+        {
+          "name": "difference",
+          "label": "Columns minus events on that day",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "cause",
+          "label": "Most likely cause",
+          "type": "choice",
+          "options": [
+            {
+              "value": "fee-one",
+              "label": "Columns charged the flip as one share"
+            },
+            {
+              "value": "fee-sign",
+              "label": "Columns added the fee instead of taking it"
+            },
+            {
+              "value": "tie",
+              "label": "The engines treat an unchanged price differently"
+            },
+            {
+              "value": "split",
+              "label": "A share split was missed"
+            }
+          ]
+        },
+        {
+          "name": "rest",
+          "label": "What else is wrong, and why is agreement not proof?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare the size of the difference with the fee.",
+        "Count the rows in each log."
+      ],
+      "rubric": [
+        "The event log has no row for day 4, so one engine stopped early or a row was lost",
+        "Both engines may share the same wrong assumption, such as filling at the closing price the rule needed",
+        "Suggests checking a few days by hand"
+      ]
+    }
+  ]
+}

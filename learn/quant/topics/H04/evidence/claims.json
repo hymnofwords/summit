@@ -1,0 +1,119 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "H04",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK28",
+      "sha256Match": true,
+      "pagesRead": [
+        19,
+        42,
+        97
+      ],
+      "note": "Ch 2 Pre-optimization Issues (p19), Ch 3 Optimization Issues (p42), Ch 4 Post-optimization Issues (p97) verified."
+    },
+    {
+      "code": "BK13",
+      "sha256Match": true,
+      "pagesRead": [
+        563
+      ],
+      "note": "Ch 13 Multiple Testing verified at PDF p563."
+    },
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB Ch 11 (The Dangers of Backtesting) verified present."
+    },
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.03: Spot-checked EPUB Ch 3 Fitting (Autopilot_ebook-11.xhtml) in Wave 4."
+    }
+  ],
+  "claims": [
+    {
+      "id": "H04-C1",
+      "lesson": "QT-H04.01",
+      "sourceType": "book",
+      "sourceCode": "BK28.02",
+      "disposition": "teach",
+      "claim": "Inputs should behave alike over time; entropy measures variation, not usefulness."
+    },
+    {
+      "id": "H04-C2",
+      "lesson": "QT-H04.02",
+      "sourceType": "book",
+      "sourceCode": "BK28.03",
+      "disposition": "teach",
+      "claim": "Mixing, crossing and choosing in differential evolution; the search is logged in full."
+    },
+    {
+      "id": "H04-C3",
+      "lesson": "QT-H04.03",
+      "sourceType": "book",
+      "sourceCode": "BK28.04",
+      "disposition": "teach",
+      "claim": "Settings interact, so sensitivity is judged on the whole grid."
+    },
+    {
+      "id": "H04-C4",
+      "lesson": "QT-H04.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.11",
+      "disposition": "teach",
+      "claim": "A selected winner is compared with winners of the same search on data without an effect."
+    },
+    {
+      "id": "H04-C5",
+      "lesson": "QT-H04.05",
+      "sourceType": "book",
+      "sourceCode": "BK28.04",
+      "disposition": "teach",
+      "claim": "Neighbouring settings and an economic reason are supporting evidence, not proof."
+    },
+    {
+      "id": "H04-C6",
+      "lesson": "QT-H04.04",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Winners among 12, 200 and 500 noise rules, 400 searches each."
+    },
+    {
+      "id": "H04-C7",
+      "lesson": "QT-H04.05",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "300 noise histories: neighbouring lookbacks 20 and 21 have scores linked by 0.86, and plateaux are common."
+    },
+    {
+      "id": "H04-PBK14_03",
+      "lesson": "QT-H04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.03",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to H04: BK14.03 (Chapter Three. Fitting) supplements the topic's primary source."
+    },
+    {
+      "id": "H04-S_BK13_13",
+      "lesson": "QT-H04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK13.13",
+      "disposition": "link",
+      "destination": "QT-F03",
+      "claim": "Supporting unit BK13.13 (13 Multiple Testing, PDF 563) — \"ISLP · PDF 563\". Primary teaching lives in QT-F03; H04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Noise rules are independent and bell-shaped, with 252 days a year.",
+    "The scores in lesson 03 are invented to show an interaction."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "No correction for the effective number of independent tries is computed; H06 discusses the inputs."
+  ]
+}

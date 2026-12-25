@@ -1,0 +1,111 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "G01",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-G01.X1": {
+      "explanation": "On Dec 11 at 10:00Z only revision 1 is known: 8000 ticks. Dec 14 15:00Z is the first moment of revision 2 and no longer belongs to revision 1: 8120 ticks. Revisions are added, never written over the old row, so 2 rows are stored. The contracts earn 3 × 2.00 × 50 = 300.\n\nA ticker is a label. After a rename, one company would have two keys and its history would break in two. After a reuse, two companies would share one key and their prices would be joined, with a false jump between them. A permanent instrument ID avoids both, and a separate table says which ticker pointed to it on which exchange and on which dates.",
+      "fields": {
+        "closeDec11": {
+          "value": 8000,
+          "misconceptions": [
+            {
+              "value": 8120,
+              "feedback": "That value arrived later. What was stored at the time of the question?"
+            }
+          ]
+        },
+        "closeDec14": {
+          "value": 8120,
+          "misconceptions": [
+            {
+              "value": 8000,
+              "feedback": "Look at the end of the first interval. Does its last moment still belong to it?"
+            }
+          ]
+        },
+        "storedRows": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "A revision is added. The first row stays."
+            },
+            {
+              "value": 3,
+              "feedback": "One row for each version of this close."
+            }
+          ]
+        },
+        "multiplierPnl": {
+          "value": 300,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "The multiplier is missing."
+            },
+            {
+              "value": 100,
+              "feedback": "That is the result for one contract."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G01.X2": {
+      "explanation": "(a) Records a and c arrived before 14:00:00, at 13:41:05 and 13:59:50. Records b and d arrived after it. So 2 records are usable. Of those, c has the later event time, and its price is 52.30.\n\n(b) Record b arrived at 14:00:20, so the decision would have to wait 20 seconds. At exactly 14:00:20 it counts under the rule \"received at or before the decision\"; under the stricter rule it counts just after that.\n\n(c) The claim is wrong. Publication at 13:58 says what the vendor had sent, not what this system had. The feed was slow and the record arrived 20 seconds too late. A live system could not have used 52.60, so a backtest that uses it describes a different strategy. If you have no receipt times, use the publication time plus a delay that you write down, and test how the result changes when the delay is longer.",
+      "fields": {
+        "usable": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Check when each record was received, not when it was published."
+            },
+            {
+              "value": 4,
+              "feedback": "Two of the records arrived after the decision."
+            },
+            {
+              "value": 1,
+              "feedback": "Record c arrived ten seconds before the decision."
+            }
+          ]
+        },
+        "price": {
+          "value": 52.3,
+          "tolerance": 0.0005,
+          "misconceptions": [
+            {
+              "value": 52.6,
+              "feedback": "That record had not arrived yet."
+            },
+            {
+              "value": 52.55,
+              "feedback": "That event happened at the moment of the decision and arrived later."
+            },
+            {
+              "value": 52.1,
+              "feedback": "A newer record had also arrived in time."
+            }
+          ]
+        },
+        "wait": {
+          "value": 20,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "That is the delay of record d."
+            },
+            {
+              "value": 140,
+              "feedback": "Count from the decision, not from the publication."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

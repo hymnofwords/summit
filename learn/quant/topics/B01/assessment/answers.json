@@ -1,0 +1,95 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-B01.X1": {
+      "answer": "-210.00 then -315.00",
+      "working": "int(contracts) * float(move) * float(value); 6 x -1.75 x 20 = -210; 9 x -1.75 x 20 = -315.",
+      "needs": "All inputs converted, two-decimal output, both results, file unchanged between runs.",
+      "fields": {
+        "first": {
+          "value": -210,
+          "tolerance": 0.005
+        },
+        "second": {
+          "value": -315,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-B01.X2": {
+      "answer": "185, 23, 1818",
+      "working": "input returns text; + joins, int() converts first, text * 2 repeats.",
+      "needs": "All three lines and the role of type.",
+      "fields": {
+        "joined": {
+          "value": 185,
+          "misconceptions": [
+            {
+              "value": 23,
+              "feedback": "input() returns text, so + joins the two pieces of text."
+            }
+          ]
+        },
+        "added": {
+          "value": 23
+        },
+        "repeated": {
+          "value": 1818,
+          "misconceptions": [
+            {
+              "value": 36,
+              "feedback": "a is still text, so * 2 repeats it."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B01.X3": {
+      "answer": "171.0",
+      "working": "36 x 4.75 = 171.0 was computed before units changed. Move spend = units * cost below units = 50 (or repeat it) to get 237.5.",
+      "needs": "Says names do not recalculate; correct fix.",
+      "fields": {
+        "printed": {
+          "value": 171,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 237.5,
+              "feedback": "spend was worked out while units was still 36. Changing units later does not redo it."
+            }
+          ]
+        },
+        "fixed": {
+          "value": 237.5,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-B01.X4": {
+      "answer": "quantity is still text; fix line 4",
+      "working": "quantity = int(input(\"Quantity: \")). Line 7 is only where it failed.",
+      "needs": "Identifies quantity, line 4 and the int conversion."
+    },
+    "QT-B01.X5": {
+      "answer": "120, then 280",
+      "working": "charge was not recalculated because B did not run again; a clean run executes B with rate 7.",
+      "needs": "Both outputs and hidden or stale state.",
+      "fields": {
+        "first": {
+          "value": 120,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 280,
+              "feedback": "Cell B did not run again, so charge still holds its old value."
+            }
+          ]
+        },
+        "clean": {
+          "value": 280,
+          "tolerance": 0.005
+        }
+      }
+    }
+  }
+}

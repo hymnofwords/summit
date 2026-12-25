@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R08",
+  "topicId": "R08",
+  "title": "Probability bet sizing, portfolio caps, deterministic sharding & release gate",
+  "prompt": "Run lab/decision_lab.py to map calibrated probabilities to discretised bet sizes (checking turnover savings), enforce single-name and gross-leverage constraints, prove reversed-order parallel sharding preserves fold membership and matches serial execution within tolerance, and enforce a champion-vs-challenger release gate.",
+  "script": "lab/decision_lab.py",
+  "checkScript": "lab/check.mjs"
+}

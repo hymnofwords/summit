@@ -1,0 +1,69 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E08.X1",
+      "prompt": "Buys arrive at 4 a minute and sells at 6 a minute, independently and as Poisson streams. Give the chance the next order is a buy, the rate of buys larger than a size that 25% of buys exceed, and the chance that 3 orders known to have arrived in a 30 second window all fell in its first 10 seconds.",
+      "fields": [
+        {
+          "name": "buy",
+          "label": "Chance the next order is a buy",
+          "type": "number"
+        },
+        {
+          "name": "large",
+          "label": "Rate of large buys, per minute",
+          "type": "number"
+        },
+        {
+          "name": "first",
+          "label": "Chance all 3 orders fell in the first 10 seconds (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "How each figure follows from the Poisson model",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Put the two streams together. What share of all orders are buys?",
+        "If you know that three arrived, each one is equally likely at any moment of the 30 seconds."
+      ]
+    },
+    {
+      "id": "QT-E08.X2",
+      "prompt": "A simulation of 400 independent paths shows a fill share of 0.5. Give the standard error, say what happens to it with four times the paths, and name two things the error bar does not cover.",
+      "fields": [
+        {
+          "name": "se",
+          "label": "Standard error (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "se4",
+          "label": "Standard error with four times the paths (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Two things the error bar does not cover",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For a share, the deviation of one path is the root of p × (1 − p).",
+        "Four times the paths does not make the error four times smaller."
+      ]
+    },
+    {
+      "id": "QT-E08.X3",
+      "prompt": "You want to compare two quoting rules. Describe how to use common random numbers, what to compute the error from, and how you would detect clustering in real arrivals against a Poisson baseline.",
+      "hints": [
+        "If both rules see the same arrivals, what is left when you subtract their results?",
+        "In a Poisson stream, how does the variance of the counts compare with their mean?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "H04",
+  "appId": "QT-H04",
+  "area": "H",
+  "title": "Selection and overfitting",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 19,
+  "requires": [
+    "H03",
+    "F03"
+  ],
+  "summary": "See how searching makes noise look like skill, and test a chosen rule against the best that luck would have found.",
+  "figures": [
+    {
+      "file": "figures/rare-flag.svg",
+      "alt": "Two flags that are equally rare: one marks the large losses, the other random days."
+    },
+    {
+      "file": "figures/evolution.svg",
+      "alt": "Guess A moves to a better place using the difference between two other guesses."
+    },
+    {
+      "file": "figures/interaction.svg",
+      "alt": "A three by three grid of scores: the middle is better than its four neighbours, but two corners are better still."
+    },
+    {
+      "file": "figures/best-of-200.svg",
+      "alt": "Scores of 200 noise rules form a hill around zero; the winner sits far out on the right."
+    },
+    {
+      "file": "figures/noise-hill.svg",
+      "alt": "A broad hill of good scores around 19 days, found in pure noise."
+    }
+  ],
+  "exitCheck": "Record the complete search. Show how stability and a null winner distribution change the story.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

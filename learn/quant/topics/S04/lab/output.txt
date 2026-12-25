@@ -1,0 +1,23 @@
+part 1: the checks
+  1 buy 150 X: sent (gross 7,500, net 7,500)
+  2 sell 100 Y: sent (gross 15,500, net 7,500)
+  3 buy 100 Z, price 2 seconds old: refused, old price (gross 17,500, net 9,500)
+  4 buy 200 Z: refused, leverage (gross 19,500, net 11,500)
+  5 buy 500 Z: refused, order size + gross + net + leverage (gross 25,500, net 17,500)
+  cash 25,000, reserved 2,500, free 22,500
+part 2: the bad morning
+  6 buy 10 X: refused, halted (gross 8,000, net 8,000)
+  fill while the cancel is on its way: booked | reserved 1000.0
+  after the restart E2 comes again: seen before
+  cash 23,503.00, shares {'X': 130}, open {'1': 20}
+part 3: may we resume?
+  first try: ['cancel not answered']
+  cancel confirmed, nobody asked: ['nobody has agreed']
+  cancel confirmed, a person agrees: resumed
+part 4: a falling price
+  wealth 28,963.00, loss today 1,037.00
+  buy 10 X: ['day loss']
+  sell 200 X: ['day loss']
+  sell 130 X: sent
+  sell 130 X again: ['day loss']
+S04 paper_oms_lab.py PASS

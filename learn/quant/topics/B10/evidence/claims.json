@@ -1,0 +1,87 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B10",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML #c2 (preliminaries) and #c16 (ipython) verified present."
+    },
+    {
+      "code": "BK05",
+      "sha256Match": true,
+      "pagesRead": [
+        57,
+        93
+      ],
+      "note": "Ch 4 Functions p57, Ch 7 Files p93 verified."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB OEBPS/ch01.html and ch04.html verified present."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B10-C1",
+      "lesson": "QT-B10.01",
+      "sourceType": "book",
+      "sourceCode": "BK07.01",
+      "disposition": "teach",
+      "claim": "Project layout separating tracked code/configs/tiny fixtures from gitignored raw data, secrets, and outputs (BK07 #c2)."
+    },
+    {
+      "id": "B10-C2",
+      "lesson": "QT-B10.02",
+      "sourceType": "book",
+      "sourceCode": "BK07.B",
+      "disposition": "teach",
+      "claim": "Isolated environments, pinned versions, and exact vs float-tolerance comparisons (BK07 #c16)."
+    },
+    {
+      "id": "B10-C3",
+      "lesson": "QT-B10.03",
+      "sourceType": "book",
+      "sourceCode": "BK05.04",
+      "disposition": "teach",
+      "claim": "Load -> Pure Compute -> CLI split with __main__ guard enabling direct unit tests (BK05 p57)."
+    },
+    {
+      "id": "B10-C4",
+      "lesson": "QT-B10.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.01",
+      "disposition": "teach",
+      "claim": "Local PRNG instances random.Random(seed) and versioned one-change-at-a-time discipline (BK37 ch01)."
+    },
+    {
+      "id": "B10-C5",
+      "lesson": "QT-B10.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.04",
+      "disposition": "teach",
+      "claim": "Portable run_manifest.json with bare filenames, SHA-256 digests, and clean-cwd verification (BK37 ch04)."
+    },
+    {
+      "id": "B10-S_BK05_07",
+      "lesson": "QT-B10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK05.07",
+      "disposition": "link",
+      "destination": "QT-B04",
+      "claim": "Supporting unit BK05.07 (Files, PDF 93) — \"Severance · PDF 93\". Primary teaching lives in QT-B04; B10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Standard-library CLI used so the clean-cwd test runs identically with zero third-party dependency drift."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

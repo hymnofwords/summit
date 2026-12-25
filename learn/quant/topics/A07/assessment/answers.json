@@ -1,0 +1,66 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-A07.X1": {
+      "answer": "(cos(2 pi d/7), sin(2 pi d/7)); both gaps about 0.868",
+      "working": "Each neighbour is one seventh of a turn; straight-line gap 2 sin(pi/7) = 0.868.",
+      "needs": "Both features and the equal gaps.",
+      "fields": {
+        "gap": {
+          "value": 0.867767478235,
+          "tolerance": 0.0005,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "That is the gap between the day numbers. Use the two circle features."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A07.X2": {
+      "answer": "Amplitude 17; high 67, low 33; peak near 61.9 degrees",
+      "working": "sqrt(64+225) = 17; atan2(15, 8) = 1.081 radians.",
+      "needs": "All four values.",
+      "fields": {
+        "amp": {
+          "value": 17,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 23,
+              "feedback": "Square each weight, add, then take the square root."
+            }
+          ]
+        },
+        "high": {
+          "value": 67,
+          "tolerance": 0.005
+        },
+        "low": {
+          "value": 33,
+          "tolerance": 0.005
+        },
+        "angle": {
+          "value": 61.9275130641,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 28.0724869359,
+              "feedback": "The cosine weight 8 and the sine weight 15 are swapped."
+            },
+            {
+              "value": 1.08083900054,
+              "feedback": "That is in radians. The label asks for degrees."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A07.X3": {
+      "answer": "A repeating volume says when trading happens, not which way price moves.",
+      "working": "Needs a rule fixed on earlier data and tested on later unseen data, net of costs, against a no-pattern baseline.",
+      "needs": "Separates activity from direction and names an out-of-sample test."
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "DS00",
+  "version": 1,
+  "title": "Hand-written tickets, partial fill, cancel, and two-sided quote",
+  "licence": "Original Summit synthetic fixture",
+  "currency": "SIM (minor units: 100 = 1.00 SIM)",
+  "notes": "Prices are integer ticks where 100 ticks = 1.00 SIM. Quantities are integer shares. No real instrument or market data.",
+  "cases": {
+    "a01_partial_then_cancel": {
+      "description": "Buyer starts with 100.00 cash, seller has 2 shares, mark is 7.00, no fees. Limit buy 2 @ 7.00 fills 1 share, remainder is cancelled.",
+      "initial": { "buyerCash": 10000, "sellerUnits": 2, "markTicks": 700, "feeMinor": 0 },
+      "events": [
+        { "type": "submit_order", "orderId": "ORD-1", "side": "buy", "qty": 2, "limitTicks": 700, "label": "Submit limit buy 2 @ 7.00" },
+        { "type": "fill", "fillId": "FIL-1", "orderId": "ORD-1", "qty": 1, "priceTicks": 700, "label": "Partial fill: 1 @ 7.00" },
+        { "type": "cancel_request", "orderId": "ORD-1", "label": "Request cancel of remaining 1 share" },
+        { "type": "cancel_confirm", "orderId": "ORD-1", "label": "Confirm cancel of remaining 1 share" }
+      ],
+      "expected": {
+        "buyerCash": 9300,
+        "buyerReservedCash": 0,
+        "buyerUnits": 1,
+        "buyerEquity": 10000,
+        "sellerCash": 700,
+        "sellerUnits": 1,
+        "totalCash": 10000,
+        "totalUnits": 2
+      }
+    },
+    "a01_full_fill": {
+      "description": "Same starting state, but both shares fill at 7.00.",
+      "initial": { "buyerCash": 10000, "sellerUnits": 2, "markTicks": 700, "feeMinor": 0 },
+      "events": [
+        { "type": "submit_order", "orderId": "ORD-1", "side": "buy", "qty": 2, "limitTicks": 700 },
+        { "type": "fill", "fillId": "FIL-1", "orderId": "ORD-1", "qty": 1, "priceTicks": 700 },
+        { "type": "fill", "fillId": "FIL-2", "orderId": "ORD-1", "qty": 1, "priceTicks": 700 }
+      ],
+      "expected": {
+        "buyerCash": 8600,
+        "buyerReservedCash": 0,
+        "buyerUnits": 2,
+        "buyerEquity": 10000,
+        "sellerCash": 1400,
+        "sellerUnits": 0,
+        "totalCash": 10000,
+        "totalUnits": 2
+      }
+    },
+    "a01_later_sale_loss": {
+      "description": "Buyer fills 1 share at 7.00, cancels the other, then marks at 6.50 before selling it for 6.50.",
+      "initial": { "buyerCash": 10000, "sellerUnits": 2, "markTicks": 700, "feeMinor": 0 },
+      "salePriceTicks": 650,
+      "expectedCashAfterSale": 9950,
+      "expectedRealisedPnl": -50
+    },
+    "a01_duplicate_fill_fault": {
+      "description": "Replaying FIL-1 must be rejected so cash and units are never double-booked.",
+      "initial": { "buyerCash": 10000, "sellerUnits": 2, "markTicks": 700, "feeMinor": 0 },
+      "events": [
+        { "type": "submit_order", "orderId": "ORD-1", "side": "buy", "qty": 2, "limitTicks": 700 },
+        { "type": "fill", "fillId": "FIL-1", "orderId": "ORD-1", "qty": 1, "priceTicks": 700 },
+        { "type": "fill", "fillId": "FIL-1", "orderId": "ORD-1", "qty": 1, "priceTicks": 700 }
+      ],
+      "expectedRejectedCode": "DUP_FILL",
+      "expectedBuyerCash": 9300,
+      "expectedBuyerUnits": 1
+    },
+    "a01_limit_breach_fault": {
+      "description": "A buy order with limit 7.00 cannot fill at 7.10.",
+      "initial": { "buyerCash": 10000, "sellerUnits": 2, "markTicks": 700, "feeMinor": 0 },
+      "events": [
+        { "type": "submit_order", "orderId": "ORD-1", "side": "buy", "qty": 2, "limitTicks": 700 },
+        { "type": "fill", "fillId": "FIL-1", "orderId": "ORD-1", "qty": 1, "priceTicks": 710 }
+      ],
+      "expectedRejectedCode": "LIMIT_BREACH"
+    }
+  }
+}

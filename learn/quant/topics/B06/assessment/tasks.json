@@ -1,0 +1,96 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B06",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-B06.X1",
+      "title": "Audit array shapes, broadcasts, and MATLAB-to-Python slices",
+      "kind": "transfer",
+      "prompt": "You load a 1D array of 6 prices (dtype float64, 8 bytes per element). Compute: (1) how many aligned day-over-day returns p[1:] / p[:-1] - 1 produces, (2) how many elements an accidental broadcast of shapes (4, 1) and (4,) creates, (3) how many bytes a .copy() of a 10-element float64 array uses, and (4) the Python 0-based start index for MATLAB slice p(3:6). Then explain in one sentence why p / np.roll(p, 1) - 1 is wrong for returns.",
+      "fields": [
+        {
+          "name": "returnCount",
+          "label": "Number of returns from 6 prices",
+          "type": "number",
+          "unit": "returns"
+        },
+        {
+          "name": "broadcastElements",
+          "label": "Total elements in (4, 1) * (4,) broadcast",
+          "type": "number",
+          "unit": "elements"
+        },
+        {
+          "name": "copyBytes",
+          "label": "Bytes used by copying 10 float64 values",
+          "type": "number",
+          "unit": "bytes"
+        },
+        {
+          "name": "pythonStartIdx",
+          "label": "Python 0-based start index for MATLAB p(3:6)",
+          "type": "number",
+          "unit": "index"
+        },
+        {
+          "name": "whyNoRoll",
+          "label": "Why is p / np.roll(p, 1) - 1 wrong for time-series returns?",
+          "type": "text",
+          "placeholder": "Explain what happens at index 0..."
+        }
+      ],
+      "hints": [
+        "n prices give n - 1 consecutive returns.",
+        "(4, 1) broadcast against (4,) yields shape (4, 4).",
+        "float64 is 8 bytes per number; MATLAB 1-based index 3 maps to Python index 2."
+      ],
+      "rubric": [
+        "Says that np.roll moves the last price into the first position.",
+        "Says why that is wrong: the first return compares day 0 with the last day, a future price, so there is one invented return."
+      ]
+    },
+    {
+      "id": "QT-B06.X2",
+      "title": "Numbers that came back without an error",
+      "kind": "transfer",
+      "prompt": "(a) An order is 600,000 shares at a price of 4,200 cents. Both values are in int32 arrays, which can hold up to 2,147,483,647. What is the true order value in cents, and what value does the int32 product show?\n\n(b) You want a table of all pairwise results for 30,000 items, stored as float64. How many gigabytes does it need? Use 1 GB = 1,000,000,000 bytes.\n\n(c) A colleague says: \"The program finished without an error or a warning, so the numbers are right.\" Judge the claim, and name one check that would catch case (a).",
+      "fields": [
+        {
+          "name": "trueValue",
+          "label": "True order value",
+          "type": "number",
+          "unit": "cents"
+        },
+        {
+          "name": "wrappedValue",
+          "label": "Value shown by the int32 product (signed)",
+          "type": "number",
+          "unit": "cents"
+        },
+        {
+          "name": "gigabytes",
+          "label": "Memory for the 30,000 × 30,000 table",
+          "type": "number",
+          "unit": "GB"
+        },
+        {
+          "name": "claim",
+          "label": "Is the colleague right? Which check would catch case (a)?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply first with ordinary arithmetic, then compare with the int32 limit.",
+        "When a result passes the limit once, the stored value is the true value minus 2 to the power 32, which is 4,294,967,296.",
+        "float64 uses 8 bytes per value."
+      ],
+      "rubric": [
+        "Says the claim is wrong: integer arrays wrap around without an error.",
+        "Names a check that uses another route, for example recomputing one row with ordinary Python integers, testing that order values are positive, or comparing the largest possible product with the dtype limit.",
+        "Says the repair is to convert to int64 before multiplying."
+      ]
+    }
+  ]
+}

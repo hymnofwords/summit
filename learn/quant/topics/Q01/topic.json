@@ -1,0 +1,30 @@
+{
+  "id": "Q01",
+  "appId": "QT-Q01",
+  "version": 1,
+  "title": "Execution benchmarks",
+  "needs": [
+    "P05",
+    "J01"
+  ],
+  "skill": "Judge how well a large order was bought or sold, choose a schedule, and count what was never filled.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

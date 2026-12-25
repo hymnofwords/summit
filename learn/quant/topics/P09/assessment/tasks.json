@@ -1,0 +1,77 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P09.X1",
+      "prompt": "Successive price changes have covariance -0.0009. Estimate the spread. What do you report if the covariance is +0.0001?",
+      "title": "Roll spread estimator",
+      "fields": [
+        {
+          "name": "spread",
+          "label": "Estimated spread (cov = −0.0009)",
+          "type": "number"
+        },
+        {
+          "name": "posCov",
+          "label": "What to report if covariance is +0.0001?",
+          "type": "choice",
+          "options": [
+            "No estimate — do not invent a spread from positive covariance",
+            "Use 2 × √0.0001 = 0.02"
+          ]
+        }
+      ],
+      "hints": [
+        "Roll’s implied spread takes twice the square root of the negative lag-1 autocovariance.",
+        "If covariance is positive, check whether the square root is real or whether the model assumptions fail."
+      ]
+    },
+    {
+      "id": "QT-P09.X2",
+      "prompt": "An ACD model has omega 1, alpha 0.1, beta 0.8. The last gap was 6 and the last expected gap 5. Give the next expected gap and the long-run mean.",
+      "title": "ACD expected duration",
+      "fields": [
+        {
+          "name": "nextGap",
+          "label": "Next expected gap",
+          "type": "number"
+        },
+        {
+          "name": "longRun",
+          "label": "Long-run mean gap",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Substitute the prior duration and prior forecast into the ACD recursion.",
+        "Find the long-run mean by dividing the constant term by one minus the sum of persistence weights."
+      ]
+    },
+    {
+      "id": "QT-P09.X3",
+      "prompt": "A study finds that a large share's daily return predicts a small share's next-day return. Give two checks before calling it a signal.",
+      "title": "Lead-lag check",
+      "fields": [
+        {
+          "name": "checks",
+          "label": "Two required checks before calling it a signal",
+          "type": "choice",
+          "options": [
+            "Check stale close prices (matched-time midpoints) and tradability after delay, spread, and fees",
+            "Trade immediately if daily t-stat exceeds 2"
+          ]
+        },
+        {
+          "name": "details",
+          "label": "Explain each check.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Check whether both stocks actually traded at the same closing timestamp.",
+        "Verify the apparent lag still survives real execution delay, spreads, and fees."
+      ]
+    }
+  ]
+}

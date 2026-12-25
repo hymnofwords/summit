@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B07",
+  "topicId": "B07",
+  "title": "Merge cardinality guard, missing quote preservation & grouped returns",
+  "prompt": "Run lab/tables_lab.py to demonstrate how a duplicate reference key silently multiplies rows in an unguarded merge, prove validate='many_to_one' rejects it loudly, pivot long-to-wide without replacing NaN with zero, and compute grouped returns cleanly.",
+  "script": "lab/tables_lab.py",
+  "checkScript": "lab/check.mjs"
+}

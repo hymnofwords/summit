@@ -1,0 +1,73 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "G08",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK11",
+      "pagesRead": [],
+      "note": "Page numbers are the plan pointers; version 2 was written without rereading them."
+    },
+    {
+      "code": "BK26",
+      "pagesRead": [],
+      "note": "As above."
+    }
+  ],
+  "claims": [
+    {
+      "id": "G08-C1",
+      "lesson": "QT-G08.01",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "teach",
+      "claim": "Observation, order, fill and mark are separate times; the overnight move before the first fill is not earned."
+    },
+    {
+      "id": "G08-C2",
+      "lesson": "QT-G08.02",
+      "sourceType": "book",
+      "sourceCode": "BK26.01",
+      "disposition": "teach",
+      "claim": "A wanted position shifts by one bar to become the held position, with the overnight and day parts earned separately."
+    },
+    {
+      "id": "G08-C3",
+      "lesson": "QT-G08.03",
+      "sourceType": "book",
+      "sourceCode": "BK11.05",
+      "disposition": "teach",
+      "claim": "Event replay with a cash account is needed when orders depend on earlier fills or wealth."
+    },
+    {
+      "id": "G08-C4",
+      "lesson": "QT-G08.04",
+      "sourceType": "book",
+      "sourceCode": "BK11.05",
+      "disposition": "teach",
+      "claim": "Refuse, cap and borrow are explicit funding policies; partial fills leave a live position."
+    },
+    {
+      "id": "G08-C5",
+      "lesson": "QT-G08.05",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "First-difference comparison including missing rows, reaction checks, and a hand ledger against shared mistakes."
+    },
+    {
+      "id": "G08-PBK28_01",
+      "lesson": "QT-G08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK28.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to G08: BK28.01 (Chapter 1: Introduction) supplements the topic's primary source."
+    }
+  ],
+  "assumptions": [
+    "Orders fill in full at the next open unless a limit is stated. No interest on borrowed cash in the examples, and the text says so."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2."
+  ]
+}

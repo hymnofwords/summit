@@ -1,0 +1,132 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-G05.X1": {
+      "answer": "Realised 500, unrealised 150, cash 18,100, wealth 20,650",
+      "working": "Average 16. 250 x 2 = 500; 150 x 1 = 150. Cash 20000 - 4500 - 1900 + 4500 = 18100; plus 150 x 17 = 2550.",
+      "needs": "All four and they reconcile.",
+      "fields": {
+        "realised": {
+          "value": 500,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 750,
+              "feedback": "Recompute the weighted average cost across both buys."
+            }
+          ]
+        },
+        "unrealised": {
+          "value": 150,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": -150,
+              "feedback": "Compare the mark price of 17 with your average cost."
+            }
+          ]
+        },
+        "cash": {
+          "value": 18100,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 13600,
+              "feedback": "Remember to add back the cash from selling 250 shares."
+            }
+          ]
+        },
+        "wealth": {
+          "value": 20650,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 20500,
+              "feedback": "Check both realised and unrealised P&L on top of 20,000."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G05.X2": {
+      "answer": "Close 50 for +200 realised; open short 30 at 44",
+      "working": "50 x 4.",
+      "needs": "Separate cost basis for the short.",
+      "fields": {
+        "realised": {
+          "value": 200,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 320,
+              "feedback": "Only the shares that closed the existing long realise P&L."
+            }
+          ]
+        },
+        "newPos": {
+          "value": -30,
+          "misconceptions": [
+            {
+              "value": 30,
+              "feedback": "Include the sign for a short position."
+            }
+          ]
+        },
+        "shortBasis": {
+          "value": 44,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 40,
+              "feedback": "The new short opened at the trade price, not the old long cost."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G05.X3": {
+      "answer": "240,000",
+      "working": "3 x 20 x 4000.",
+      "needs": "Says the settled contract adds no value.",
+      "fields": {
+        "overstatement": {
+          "value": 240000,
+          "tolerance": 1,
+          "misconceptions": [
+            {
+              "value": 12000,
+              "feedback": "Include the contract multiplier when computing notional."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G05.X4": {
+      "answer": "No: expected 51,800, books are 500 higher",
+      "working": "50000 - 1000 + 2800. Check flows, unbooked costs and accruals, duplicated dividends.",
+      "needs": "Expected figure, gap and a sensible check.",
+      "fields": {
+        "expectedWealth": {
+          "value": 51800,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 53800,
+              "feedback": "A withdrawal reduces wealth rather than increasing it."
+            }
+          ]
+        },
+        "gap": {
+          "value": 500,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": -500,
+              "feedback": "Subtract expected wealth from reported books wealth."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

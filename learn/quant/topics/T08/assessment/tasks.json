@@ -1,0 +1,108 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "T08",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-T08.X1",
+      "title": "Good numbers, one missing file",
+      "kind": "transfer",
+      "prompt": "The registered rule: try on paper if the whole range (average ± 2 standard errors) lies above 0 and the average stays positive with doubled costs. The test gave 49 months, an average of 0.50% a month after costs, a standard deviation of 1.4% and costs of 0.35% a month. The second person could repeat the numbers only after asking for a holiday calendar that the packet does not mention.",
+      "fields": [
+        {
+          "name": "se",
+          "label": "Standard error",
+          "type": "number",
+          "unit": "% a month"
+        },
+        {
+          "name": "low",
+          "label": "Lower end of the range",
+          "type": "number",
+          "unit": "% a month"
+        },
+        {
+          "name": "double",
+          "label": "Average with doubled costs",
+          "type": "number",
+          "unit": "% a month"
+        },
+        {
+          "name": "status",
+          "label": "What is the right status today?",
+          "type": "choice",
+          "options": [
+            "Try on paper now",
+            "Not released: declare the file and repeat the run",
+            "Reject the idea"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "The author says: \"The numbers were the same in the end, so the calendar is a detail.\" Answer in two or three sentences.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Standard error = standard deviation ÷ √months.",
+        "Treat the numbers and the packet as two questions."
+      ],
+      "rubric": [
+        "Explains how the calendar can influence the result or why others cannot repeat the work.",
+        "Asks for the file with its version, and for a new run from an empty folder.",
+        "Does not confuse this with evidence against the idea."
+      ]
+    },
+    {
+      "id": "QT-T08.X2",
+      "title": "Find the first false entry",
+      "kind": "transfer",
+      "prompt": "The target is 30 shares. (1) Order B1: buy 30. (2) Report G1: bought 18 at 40.00. (3) The price rises, and the desk asks for the rest of B1 to be cancelled. (4) The program notes: \"12 cancelled, 12 still to buy\". (5) Order B2: buy 12. (6) Report G2 for B1: bought 5 at 40.20. (7) The exchange confirms: 7 shares of B1 cancelled. (8) Report G3 for B2: bought 12 at 40.50. (9) Risk control: position above target.",
+      "fields": [
+        {
+          "name": "first",
+          "label": "Number of the first false entry",
+          "type": "integer"
+        },
+        {
+          "name": "position",
+          "label": "Real position at the end",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "cash",
+          "label": "Money paid for all shares, without fees",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "rule",
+          "label": "Which rule would have prevented this?",
+          "type": "choice",
+          "options": [
+            "Cancel faster",
+            "Send a replacement only after the exchange has confirmed the cancelled amount",
+            "Raise the limit of risk control"
+          ]
+        },
+        {
+          "name": "next",
+          "label": "Do you stop or continue trading? Say what you do in the next minutes and what you check before the program may trade again.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Separate what was asked for from what was confirmed.",
+        "Add up only the reports of shares bought."
+      ],
+      "rubric": [
+        "Stops new orders until position and open orders are confirmed.",
+        "Keeps all three purchases in the ledger, because they are real.",
+        "Repairs the cause and tests a purchase between request and confirmation.",
+        "Treats the sale of the extra shares as a separate decision."
+      ]
+    }
+  ]
+}

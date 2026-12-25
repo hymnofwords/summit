@@ -1,0 +1,139 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B03",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-B03.X1": {
+      "explanation": "Only the exact resend of F10 is dropped, leaving 4 surviving fills in order: F10 (500), F11 (500), F12 (560), F13 (590). First 3-fill window sum is 500 + 500 + 560 = 1560 (mean 520). Sliding right by one drops F10 (500) and adds F13 (590), giving 1560 - 500 + 590 = 1650. Deduplicating by (price, qty) would wrongly delete F11 even though F11 is a separate real fill with a different ID.",
+      "fields": {
+        "survivingCount": {
+          "value": 4,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "You removed a fill with its own ID because its price matched another. Compare IDs first."
+            },
+            {
+              "value": 5,
+              "feedback": "One of the five rows is an exact repeat of an earlier ID."
+            },
+            {
+              "value": 2,
+              "feedback": "Only rows with the same ID can be repeats of each other."
+            }
+          ]
+        },
+        "firstWindowSum": {
+          "value": 1560,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1500,
+              "feedback": "The resent row is not a separate fill, so it is not in the window."
+            },
+            {
+              "value": 1650,
+              "feedback": "That is the second window."
+            }
+          ]
+        },
+        "firstWindowMean": {
+          "value": 520,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1560,
+              "feedback": "That is the sum. Divide by the number of fills in the window."
+            },
+            {
+              "value": 550,
+              "feedback": "That is the mean of the second window."
+            }
+          ]
+        },
+        "secondWindowSum": {
+          "value": 1650,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 2150,
+              "feedback": "You added the new price but did not take out the one that left the window."
+            },
+            {
+              "value": 1590,
+              "feedback": "Check which price leaves and which one enters."
+            },
+            {
+              "value": 550,
+              "feedback": "That is the mean. The question asks for the sum."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B03.X2": {
+      "explanation": "(a) The true sums are 40 + 42 + 47 = 129, 42 + 47 + 45 = 134, 47 + 45 + 44 = 136 and 45 + 44 + 50 = 139. The third reported sum is the first wrong one. The step should be 134 + 44 − 42 = 136. The report has 138, so the program subtracted 134 + 44 − 138 = 40, a price that had already left the window. The fourth sum, 138 + 50 − 47 = 141, takes out the right price but starts from the wrong total. A running sum carries every earlier mistake forward, which is why it should be compared with a full recomputation.\n\n(b) There are 20,000 − 250 + 1 = 19,751 full windows with 250 prices each: 4,937,750 values.\n\n(c) The claim is wrong. For each new price the running sum does one addition and at most one subtraction, for a window of 250 or 500. The time stays about the same; only the queue of stored prices gets longer. The slow method is the one that takes about twice as long.",
+      "fields": {
+        "firstWrong": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "The fourth sum is wrong too, but an earlier one already went wrong."
+            },
+            {
+              "value": 2,
+              "feedback": "Add 42, 47 and 45 again."
+            }
+          ]
+        },
+        "wronglyRemoved": {
+          "value": 40,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 42,
+              "feedback": "That is the price that should have left at this step."
+            },
+            {
+              "value": 47,
+              "feedback": "That price leaves one step later."
+            }
+          ]
+        },
+        "lastSum": {
+          "value": 139,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 141,
+              "feedback": "That is the reported sum, which still contains the mistake."
+            },
+            {
+              "value": 136,
+              "feedback": "That is the correct third sum. Slide the window once more."
+            }
+          ]
+        },
+        "slowReads": {
+          "value": 4937750,
+          "misconceptions": [
+            {
+              "value": 5000000,
+              "feedback": "The first 249 prices do not complete a window. Count the full windows only."
+            },
+            {
+              "value": 4937500,
+              "feedback": "You are one window short. Price number 250 already completes a window."
+            },
+            {
+              "value": 39750,
+              "feedback": "That is the work of the running-sum method."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

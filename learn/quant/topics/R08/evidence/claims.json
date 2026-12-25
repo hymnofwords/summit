@@ -1,0 +1,130 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R08",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB Ch 10 (Bet Sizing), Ch 13 (Multiple Testing), Ch 16 (Portfolio Allocation), Ch 20 (Multiprocessing) verified via SHA-256 & TOC."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        253
+      ],
+      "note": "Model governance & release criteria verified at PDF p253."
+    }
+  ],
+  "claims": [
+    {
+      "id": "R08-C1",
+      "lesson": "QT-R08.01",
+      "sourceType": "book",
+      "sourceCode": "BK35.10",
+      "disposition": "teach",
+      "claim": "Mapping calibrated probabilities to bet sizes with discretisation reducing turnover (BK35 Ch 10)."
+    },
+    {
+      "id": "R08-C2",
+      "lesson": "QT-R08.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.16",
+      "disposition": "teach",
+      "claim": "Correlation-aware hierarchical sizing paired with hard single-name, gross, and turnover constraints (BK35 Ch 16)."
+    },
+    {
+      "id": "R08-C3",
+      "lesson": "QT-R08.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.13",
+      "disposition": "teach",
+      "claim": "Cumulative trial accounting across iterative strategy releases preventing hidden selection bias (BK35 Ch 13)."
+    },
+    {
+      "id": "R08-C4",
+      "lesson": "QT-R08.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.20",
+      "disposition": "teach",
+      "claim": "Whole-fold sharding, deterministic per-task seeds, and canonical sorted reduction matching serial execution (BK35 Ch 20)."
+    },
+    {
+      "id": "R08-C5",
+      "lesson": "QT-R08.05",
+      "sourceType": "book",
+      "sourceCode": "BK50.12",
+      "disposition": "teach",
+      "claim": "Champion-vs-challenger release gates requiring net economic lift and SLA compliance, never offline score alone (BK50 p253)."
+    },
+    {
+      "id": "R08-S_BK35_11",
+      "lesson": "QT-R08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.11",
+      "disposition": "link",
+      "destination": "QT-H04",
+      "claim": "Supporting unit BK35.11 (Chapter 11 The Dangers of Backtesting, EPUB 11 (text00002.html#filepos0000536917)) — \"López de Prado · EPUB 11\". Primary teaching lives in QT-H04; R08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R08-S_BK35_12",
+      "lesson": "QT-R08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.12",
+      "disposition": "link",
+      "destination": "QT-H06",
+      "claim": "Supporting unit BK35.12 (Chapter 12 Backtesting through Cross-Validation, EPUB 12 (text00002.html#filepos0000576018)) — \"López de Prado · EPUB 12\". Primary teaching lives in QT-H06; R08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R08-S_BK35_14",
+      "lesson": "QT-R08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "link",
+      "destination": "QT-H02",
+      "claim": "Supporting unit BK35.14 (Chapter 14 Backtest Statistics, EPUB 14 (text00002.html#filepos0000682127)) — \"López de Prado · EPUB 14\". Primary teaching lives in QT-H02; R08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R08-S_BK35_15",
+      "lesson": "QT-R08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.15",
+      "disposition": "link",
+      "destination": "QT-H06",
+      "claim": "Supporting unit BK35.15 (Chapter 15 Understanding Strategy Risk, EPUB 15 (text00003.html#filepos0000741410)) — \"López de Prado · EPUB 15\". Primary teaching lives in QT-H06; R08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R08-S_BK35_21",
+      "lesson": "QT-R08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.21",
+      "disposition": "link",
+      "destination": "QT-R09",
+      "claim": "Supporting unit BK35.21 (Chapter 21 Brute Force and Quantum Computers, EPUB 21 (text00004.html#filepos0001074501)) — \"López de Prado · EPUB 21\". Primary teaching lives in QT-R09; R08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R08-S_BK35_22",
+      "lesson": "QT-R08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.22",
+      "disposition": "link",
+      "destination": "QT-R09",
+      "claim": "Supporting unit BK35.22 (Chapter 22 High-Performance Computational Intelligence and Forecasting Technologies, EPUB 22 (text00004.html#filepos0001099298)) — \"López de Prado · EPUB 22\". Primary teaching lives in QT-R09; R08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic offline tests verify probability bet sizing turnover savings, gross/single-name capping, reversed-order sharding parity, and challenger rejection gates."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

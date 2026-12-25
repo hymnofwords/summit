@@ -1,0 +1,70 @@
+{
+  "topic": "H07",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "H07-C1",
+      "claim": "Backtest pitfalls including look-ahead and fill assumptions.",
+      "sourceType": "book",
+      "sourceCode": "BK11.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "H07-C2",
+      "claim": "Speed of trading is limited by costs.",
+      "sourceType": "book",
+      "sourceCode": "BK14.12",
+      "disposition": "reference"
+    },
+    {
+      "id": "H07-C3",
+      "claim": "Risks of systematic strategies, including crowding.",
+      "sourceType": "book",
+      "sourceCode": "BK50.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "H07-C4",
+      "claim": "Square-root impact is an empirical approximation with a constant that must be estimated.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "H07-C5",
+      "claim": "Capacity and cost figures recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "H07-PBK11_07",
+      "lesson": "QT-H07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK11.07",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to H07: BK11.07 (Chapter 7 Special Topics in Quantitative Trading) supplements the topic's primary source."
+    },
+    {
+      "id": "H07-PBK23_14",
+      "lesson": "QT-H07.05",
+      "sourceType": "book",
+      "sourceCode": "BK23.14",
+      "disposition": "reference",
+      "claim": "QT-H07.05 (\"Decision memo and retirement rule\", section \"Write it on one page\") maps to BK23.14 (Trade lifecycle, PDF 250)."
+    },
+    {
+      "id": "H07-S_BK11_06",
+      "lesson": "QT-H07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK11.06",
+      "disposition": "link",
+      "destination": "QT-J01",
+      "claim": "Supporting unit BK11.06 (Chapter 6 Money and Risk Management, PDF 133) — \"Chan 2e · PDF 133\". Primary teaching lives in QT-J01; H07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

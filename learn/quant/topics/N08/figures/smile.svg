@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180">
+<title>Implied volatility falling with strike for two expiries</title>
+<line x1="40" y1="150" x2="420" y2="150" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="40" y1="15" x2="40" y2="150" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<path d="M60 30 C130 80 210 125 300 130 C340 131 380 124 400 118" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<path d="M60 70 C140 95 230 108 400 112" fill="none" stroke="var(--dg-muted)" stroke-width="2.2" stroke-dasharray="6 4"/>
+<g font-size="13" fill="var(--dg-text)"><text x="90" y="35">short expiry</text><text x="130" y="84">long expiry</text><text x="230" y="170" text-anchor="middle">strike</text></g>
+</svg>

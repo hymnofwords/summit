@@ -1,0 +1,74 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N02.X1": {
+      "answer": "Fair 253.61; 258 is too high: borrow, buy the share, sell forward",
+      "working": "(250 - 4) / 0.97 = 253.61. Profit at expiry 258 - 253.61 = 4.39 per share.",
+      "needs": "Dividend removed before growing, and the direction.",
+      "fields": {
+        "fair": {
+          "value": 253.608247,
+          "tolerance": 0.02,
+          "misconceptions": [
+            {
+              "value": 257.731959,
+              "feedback": "Take the dividend's value off before growing the price."
+            }
+          ]
+        }
+      }
+    },
+    "QT-N02.X2": {
+      "answer": "Call 8.50; at 9.00 it is dear: conversion (sell call, buy put, buy share, borrow 144)",
+      "working": "150 x 0.96 = 144; C = 11.50 + 141 - 144 = 8.50. Today 9.00 - 11.50 - 141 + 144 = 0.50.",
+      "needs": "Value and all four legs.",
+      "fields": {
+        "call": {
+          "value": 8.5,
+          "tolerance": 0.005
+        },
+        "borrow": {
+          "value": 144,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-N02.X3": {
+      "answer": "Synthetic 202.93 / 203.74; yes: buy the synthetic and sell the real forward at 204.20",
+      "working": "200 + (8.40 - 5.50)/0.99 = 202.93; 200 + (8.80 - 5.10)/0.99 = 203.74. 204.20 - 203.74 = 0.46 at expiry.",
+      "needs": "Correct sides and direction.",
+      "fields": {
+        "bid": {
+          "value": 202.929293,
+          "tolerance": 0.01
+        },
+        "ask": {
+          "value": 203.737374,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-N02.X4": {
+      "answer": "Yes, about 0.43 per middle call after fees",
+      "working": "Weight on 70 is (85 - 75)/(85 - 70) = 2/3. Cost of the blend 2/3 x 16 + 1/3 x 6 = 12.667; sell the middle at 13.20: 0.533 per middle call. Contracts per middle call: 2/3 + 1/3 + 1 = 2, fees 0.10, keep 0.433.",
+      "needs": "Weights, sides, fees.",
+      "fields": {
+        "keep": {
+          "value": 0.433333,
+          "tolerance": 0.006,
+          "misconceptions": [
+            {
+              "value": 0.533333,
+              "feedback": "That is before fees."
+            }
+          ]
+        }
+      }
+    },
+    "QT-N02.X5": {
+      "answer": "Do not exercise with put 0.55; exercise with put 0.20",
+      "working": "Interest 25 x 0.008 = 0.20. Given up 0.75 > 0.60, or 0.40 < 0.60.",
+      "needs": "Both decisions and an assumption such as one dividend and no fees."
+    }
+  }
+}

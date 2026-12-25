@@ -1,0 +1,76 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-Q02.X1": {
+      "answer": "7200 at once, 2400 in three; permanent cost unchanged",
+      "working": "k x q squared per slice.",
+      "needs": "Temporary and permanent separated.",
+      "fields": {
+        "atOnce": {
+          "value": 7200,
+          "tolerance": 1
+        },
+        "threeSlices": {
+          "value": 2400,
+          "tolerance": 1
+        },
+        "permanent": {
+          "value": "Unchanged",
+          "misconceptions": [
+            {
+              "value": "Cut by two thirds",
+              "feedback": "Temporary cost shrinks quadratically; permanent cost depends on total quantity."
+            },
+            {
+              "value": "Tripled",
+              "feedback": "Linear permanent impact scales with total shares sold, not slice count."
+            }
+          ]
+        }
+      }
+    },
+    "QT-Q02.X2": {
+      "answer": "75; 55",
+      "working": "100 x 3/4; 50 + 0.4/(4 x 0.02).",
+      "needs": "Solves both the varying-impact allocation and the price-drift front-loading shift.",
+      "fields": {
+        "nowVaryK": {
+          "value": 75,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 25,
+              "feedback": "Sell more in the cheaper (lower-k) period."
+            }
+          ]
+        },
+        "nowDrift": {
+          "value": 55,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 45,
+              "feedback": "An expected price drop pulls selling forward into the first period."
+            }
+          ]
+        }
+      }
+    },
+    "QT-Q02.X3": {
+      "answer": "It trades higher expected impact for lower risk",
+      "working": "Holdings fall faster so price variance is smaller. Hindsight: risk weight or inputs chosen after seeing the price path.",
+      "needs": "Preference fixed in advance.",
+      "fields": {
+        "reply": {
+          "value": "It trades higher expected impact for lower price-path risk",
+          "misconceptions": [
+            {
+              "value": "It is strictly suboptimal in every respect",
+              "feedback": "Compare how long inventory stays exposed to price variance under each schedule."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

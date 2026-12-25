@@ -1,0 +1,100 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K05.X1",
+      "prompt": "Close 80, open 76, usual daily swing 2%. Give the gap in percent and in usual swings, and say when a rule may act on it.",
+      "fields": [
+        {
+          "name": "gap",
+          "label": "Gap (with sign)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "swings",
+          "label": "Size of the gap in usual swings (no sign)",
+          "type": "number",
+          "unit": "swings"
+        }
+      ],
+      "hints": [
+        "Compare the open with yesterday's close.",
+        "Before the open, was the gap known?"
+      ]
+    },
+    {
+      "id": "QT-K05.X2",
+      "prompt": "A fund with money 300 and leverage 3 sees the index rise 2%. What must it trade, and in which direction?",
+      "fields": [
+        {
+          "name": "trade",
+          "label": "Amount to trade (plus to buy, minus to sell)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "After the rise, the fund's money and its position have both changed. Is the ratio still 3?",
+        "The trade is money × leverage × (leverage − 1) × the move."
+      ]
+    },
+    {
+      "id": "QT-K05.X3",
+      "prompt": "Cash offer 60, shares at 57, price if the deal fails 45. Give the gain, the loss and the break-even chance.",
+      "fields": [
+        {
+          "name": "gain",
+          "label": "Gain if the deal completes",
+          "type": "number"
+        },
+        {
+          "name": "loss",
+          "label": "Loss if it fails (as a positive number)",
+          "type": "number"
+        },
+        {
+          "name": "even",
+          "label": "Break-even chance",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "What do you win if the deal happens, and what do you lose if it does not?",
+        "At break-even the chance times the gain equals the other chance times the loss."
+      ]
+    },
+    {
+      "id": "QT-K05.X4",
+      "prompt": "Closing auction volume is 800,000 shares and your cap is 1.5%. How many shares may you assume?",
+      "fields": [
+        {
+          "name": "shares",
+          "label": "Shares you may assume",
+          "type": "integer",
+          "unit": "shares"
+        }
+      ],
+      "hints": [
+        "The cap is a share of the auction, not of the day.",
+        "Move the decimal point carefully for 1.5%."
+      ]
+    },
+    {
+      "id": "QT-K05.X5",
+      "prompt": "An index change is announced on the 3rd after the close and effective on the 10th. What is the earliest session a rule may trade it?",
+      "fields": [
+        {
+          "name": "day",
+          "label": "Day of the month you may first trade",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Was the market still open when the news came?",
+        "You need the announcement day, not the day on which the change takes effect."
+      ]
+    }
+  ]
+}

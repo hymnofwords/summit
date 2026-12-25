@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 214" role="img">
+<title>Exact total runtime split into work and overhead across serial, 4 coarse packages, and 100 tiny packages</title>
+<text x="30" y="26" font-size="13" font-weight="600" fill="var(--dg-text)">100 tasks (0.5 ms each, 5 ms package handover, 4 workers)</text>
+<line x1="185" y1="46" x2="185" y2="172" stroke="var(--dg-edge)" stroke-width="1.5"/>
+
+<text x="175" y="72" font-size="12" text-anchor="end" fill="var(--dg-text)">1 worker (no handover)</text>
+<rect x="185" y="54" width="155.0" height="26" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<text x="350.0" y="72" font-size="12" fill="var(--dg-text)">50.0 ms</text>
+
+<text x="175" y="114" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-ok)">4 coarse packages (25 ea)</text>
+<rect x="185" y="96" width="38.8" height="26" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<rect x="223.8" y="96" width="15.5" height="26" rx="3" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="1.5"/>
+<text x="249.3" y="114" font-size="12" font-weight="600" fill="var(--dg-ok)">17.5 ms (12.5 work + 5.0 overhead)</text>
+
+<text x="175" y="156" font-size="12" text-anchor="end" fill="var(--dg-bad)">100 tiny packages (1 ea)</text>
+<rect x="185" y="138" width="38.8" height="26" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<rect x="223.8" y="138" width="387.5" height="26" rx="3" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="1.5"/>
+<text x="621.3" y="156" font-size="12" font-weight="600" fill="var(--dg-bad)">137.5 ms</text>
+
+<!-- Legend -->
+<rect x="185" y="186" width="14" height="14" rx="3" fill="var(--dg-node-hi)" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<text x="206" y="198" font-size="11.5" fill="var(--dg-muted)">Useful compute</text>
+<rect x="330" y="186" width="14" height="14" rx="3" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="1.5"/>
+<text x="351" y="198" font-size="11.5" fill="var(--dg-muted)">Handover overhead (dominates tiny packages)</text>
+</svg>

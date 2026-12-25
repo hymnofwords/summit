@@ -1,0 +1,46 @@
+{
+  "topic": "I08",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; pages were not read.",
+  "claims": [
+    {
+      "id": "I08-C1",
+      "claim": "State space form, the Kalman filter recursions, the steady-state link to exponential smoothing and the Rauch-Tung-Striebel smoother are standard results.",
+      "sourceType": "book",
+      "sourceCode": "BK33.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "I08-C2",
+      "claim": "A hedge ratio can be treated as a drifting state and filtered.",
+      "sourceType": "book",
+      "sourceCode": "BK26.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "I08-C3",
+      "claim": "Hand examples: three-day filter and smoother, settled gain 0.39, two-day hedge ratio update.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "I08-C4",
+      "claim": "Lab results on simulated data, seeds 1 to 20.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "I08-S_BK12_08",
+      "lesson": "QT-I08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK12.08",
+      "disposition": "link",
+      "destination": "QT-I04",
+      "claim": "Supporting unit BK12.08 (8 Exponential smoothing, HTML #c9) — \"Forecasting · HTML #c9\". Primary teaching lives in QT-I04; I08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E03.X1": {
+      "answer": "(13-2k)/36 for k = 1..6; mean 91/36",
+      "working": "Smaller + larger = sum, so 7 - 161/36 = 91/36.",
+      "needs": "Masses sum to 1; both routes.",
+      "fields": {
+        "mean": {
+          "value": 2.52777777778,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 3.5,
+              "feedback": "That is the average of one die."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E03.X2": {
+      "answer": "Hypergeometric, about 0.213",
+      "working": "C(6,2) x C(24,3) / C(30,5) = 15 x 2024 / 142506.",
+      "needs": "Binomial if each check could repeat an order, with independent draws.",
+      "fields": {
+        "two": {
+          "value": 0.21304366132,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.2048,
+              "feedback": "That treats the draws as independent. You check without replacement."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E03.X3": {
+      "answer": "About 0.9975",
+      "working": "lambda = 6; 1 - e^-6.",
+      "needs": "A check such as variance against mean, or rate by time of day.",
+      "fields": {
+        "atLeast": {
+          "value": 0.997521247823,
+          "tolerance": 0.00006,
+          "misconceptions": [
+            {
+              "value": 0.864664716763,
+              "feedback": "Scale the rate to 30 seconds first."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E03.X4": {
+      "answer": "10 attempts; 0.349; still 10",
+      "working": "1/p; 0.9^10; memorylessness.",
+      "needs": "States the constant-p, independent assumption.",
+      "fields": {
+        "mean": {
+          "value": 10,
+          "tolerance": 0.005
+        },
+        "more": {
+          "value": 0.3486784401,
+          "tolerance": 0.001
+        },
+        "further": {
+          "value": 10,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Past failures do not bring a success closer."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

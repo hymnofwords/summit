@@ -1,0 +1,8 @@
+{
+  "id": "LAB-T04",
+  "topicId": "T04",
+  "title": "Effective bets, executable lots, collateral haircuts, FX & P&L attribution",
+  "prompt": "Run lab/multi_asset_lab.py to compute effective independent bets (N_eff) across correlated vs orthogonal sleeves, round target weights to executable whole lots tracking residual error, apply collateral haircuts and financing shocks, and reconcile net base-currency P&L into signal, financing, FX, and execution effects.",
+  "script": "lab/multi_asset_lab.py",
+  "checkScript": "lab/check.mjs"
+}

@@ -1,0 +1,49 @@
+{
+  "topic": "O03",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "O03-C1",
+      "claim": "Vasicek, CIR, Ho-Lee and Hull-White short-rate models and trees.",
+      "sourceType": "book",
+      "sourceCode": "BK21.31",
+      "disposition": "reference"
+    },
+    {
+      "id": "O03-C2",
+      "claim": "HJM drift condition, market models.",
+      "sourceType": "book",
+      "sourceCode": "BK21.32",
+      "disposition": "reference"
+    },
+    {
+      "id": "O03-C3",
+      "claim": "Tree calibration and callable bond values computed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "O03-PBK34_11",
+      "lesson": "QT-O03.05",
+      "sourceType": "book",
+      "sourceCode": "BK34.11",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to O03: BK34.11 (11 Term-structure models) supplements the topic's primary source."
+    },
+    {
+      "id": "O03-S_BK21_33",
+      "lesson": "QT-O03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.33",
+      "disposition": "link",
+      "destination": "QT-O01",
+      "claim": "Supporting unit BK21.33 (Chapter 33.Swaps Revisited, PDF 783) — \"Hull · PDF 783\". Primary teaching lives in QT-O01; O03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

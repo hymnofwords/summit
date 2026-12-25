@@ -1,0 +1,8 @@
+{
+  "id": "LAB-T05",
+  "topicId": "T05",
+  "title": "Defend the volatility book",
+  "prompt": "Run lab/vol_book_lab.py to reconcile an unhedged 1-day gap shock and margin hike, solve for whole-contract option hedges A and B with residual Greeks, and compare full Black-Scholes repricing against a skewed model under a vol twist.",
+  "script": "lab/vol_book_lab.py",
+  "checkScript": "lab/check.mjs"
+}

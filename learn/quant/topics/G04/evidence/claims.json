@@ -1,0 +1,97 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "G04",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "pagesRead": [
+        63
+      ],
+      "note": "Ch 3 Limit Order Books verified at PDF p63."
+    },
+    {
+      "code": "BK33",
+      "sha256Match": true,
+      "pagesRead": [
+        251
+      ],
+      "note": "Ch 5 High-Frequency Data Analysis and Market Microstructure verified at PDF p251."
+    },
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified."
+    }
+  ],
+  "claims": [
+    {
+      "id": "G04-C1",
+      "lesson": "QT-G04.01",
+      "sourceType": "book",
+      "sourceCode": "BK19.03",
+      "disposition": "teach",
+      "claim": "Messages are processed in sequence; crossed quotes, late reports, cancellations and gaps are handled explicitly."
+    },
+    {
+      "id": "G04-C2",
+      "lesson": "QT-G04.02",
+      "sourceType": "book",
+      "sourceCode": "BK19.03",
+      "disposition": "teach",
+      "claim": "Mid, size-weighted price and trade signs from the preceding quote."
+    },
+    {
+      "id": "G04-C3",
+      "lesson": "QT-G04.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.02",
+      "disposition": "teach",
+      "claim": "Time, tick, volume and dollar bars, with share and money totals preserved."
+    },
+    {
+      "id": "G04-C4",
+      "lesson": "QT-G04.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.02",
+      "disposition": "teach",
+      "claim": "Run bars use the larger of the accumulated buy and sell totals, across interruptions (section 2.3.2.3), not the longest streak."
+    },
+    {
+      "id": "G04-C5",
+      "lesson": "QT-G04.05",
+      "sourceType": "book",
+      "sourceCode": "BK33.05",
+      "disposition": "teach",
+      "claim": "Bid-ask bounce creates negative correlation in trade-price changes."
+    },
+    {
+      "id": "G04-C6",
+      "lesson": "QT-G04.05",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "20,000 simulated bounces give a lag-one correlation of -0.49."
+    },
+    {
+      "id": "G04-S_BK19_04",
+      "lesson": "QT-G04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.04",
+      "disposition": "link",
+      "destination": "QT-P02",
+      "claim": "Supporting unit BK19.04 (4 Empirical Properties of Limit Order Books, PDF 77) — \"Trades\". Primary teaching lives in QT-P02; G04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic tape. Trades are not split between volume bars.",
+    "Trade signs come from the last good quote and can be wrong when feeds are delayed."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "The adaptive expected limit for imbalance and run bars is described, not coded."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "O03",
+  "appId": "QT-O03",
+  "version": 1,
+  "title": "Models of the curve",
+  "needs": [
+    "O02",
+    "M04"
+  ],
+  "skill": "Say what a rate model adds beyond today's curve, fit a small tree to it, and see how the volatility choice changes the price of a choice.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

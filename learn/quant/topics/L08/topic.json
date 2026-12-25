@@ -1,0 +1,33 @@
+{
+  "id": "L08",
+  "appId": "QT-L08",
+  "area": "L",
+  "title": "Relative value 28–30",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 27,
+  "requires": [
+    "L07",
+    "K02"
+  ],
+  "summary": "Build two-leg and three-leg trades whose risks are matched in cash. Check what level, slope and correlation leave behind, count costs per contract, link forward prices to storage, and work out the exposure and the cash needed when one leg does not fill or margin offsets are withdrawn.",
+  "figures": [
+    {
+      "file": "figures/three-leg-fly.svg",
+      "alt": "Diagram comparing a two-leg cross-instrument spread (+1 / -1), a three-leg butterfly (+1 / -2 / +1), and a calendar spread (near vs far expiry), highlighting the residual delta and curvature exposure each carries."
+    },
+    {
+      "file": "figures/leg-risk-margin.svg",
+      "alt": "Cash and exposure timeline showing Leg A filling while Leg B misses (leaving unhedged residual risk) and contrasting optimistic offset margin against worst-case standalone margin demand."
+    }
+  ],
+  "exitCheck": "Calculate residual exposure and worst cash demand without assuming simultaneous execution or margin offsets.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

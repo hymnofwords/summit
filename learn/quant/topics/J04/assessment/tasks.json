@@ -1,0 +1,72 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J04.X1",
+      "prompt": "Assets with volatility 10% and 30% are uncorrelated. Give the minimum-variance weights and the volatility of that portfolio.",
+      "fields": [
+        {
+          "name": "w1",
+          "label": "Weight on the 10% asset",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "w2",
+          "label": "Weight on the 30% asset",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "vol",
+          "label": "Portfolio volatility",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Without correlation, the weights follow 1 divided by the variance, not by the volatility.",
+        "For the volatility, square weight times volatility, add, and take the root."
+      ]
+    },
+    {
+      "id": "QT-J04.X2",
+      "prompt": "With delta 5, volatility 20% and trading cost 0.3% over the decision horizon, give the no-trade band around a 30% target. What do you do from 22% and from 31%?",
+      "fields": [
+        {
+          "name": "half",
+          "label": "Band half-width",
+          "type": "number",
+          "unit": "points"
+        },
+        {
+          "name": "buyto",
+          "label": "Weight you buy to from 22%",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "The half width is the cost divided by delta times the variance.",
+        "From outside, go only to the edge of the band."
+      ]
+    },
+    {
+      "id": "QT-J04.X3",
+      "prompt": "A mandate requires full investment in three assets, at most 30% each. Explain the problem, and what you would log and ask for.",
+      "fields": [
+        {
+          "name": "most",
+          "label": "Most that can be invested",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "What is the most that three assets can hold together?",
+        "Should the program choose which rule to break?"
+      ]
+    }
+  ]
+}

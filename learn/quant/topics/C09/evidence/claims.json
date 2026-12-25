@@ -1,0 +1,70 @@
+{
+  "topic": "C09",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; pages were not re-read. Rates are invented.",
+  "claims": [
+    {
+      "id": "C09-C1",
+      "claim": "Corporate actions, fund creation and redemption, index changes, securities borrowing and FX quoting are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK06.23",
+      "disposition": "reference"
+    },
+    {
+      "id": "C09-C2",
+      "claim": "Under T+1 the ex-dividend date and record date usually coincide.",
+      "sourceType": "external",
+      "disposition": "teach"
+    },
+    {
+      "id": "C09-PBK25_06",
+      "lesson": "QT-C09.01",
+      "sourceType": "book",
+      "sourceCode": "BK25.06",
+      "disposition": "reference",
+      "claim": "QT-C09.01 (\"Stock splits and dividends\", section \"A split changes the count\") maps to BK25.06 (Chapter 6 Introduction to Equity Valuation and Investing, EPUB 6 (17_chapter6.xhtml))."
+    },
+    {
+      "id": "C09-R_BK25_05",
+      "lesson": "QT-C09.04",
+      "sourceType": "book",
+      "sourceCode": "BK25.05",
+      "disposition": "reference",
+      "claim": "QT-C09.04 (\"Locate, borrow and recalls\", opening section \"Selling what you do not have\") aligns with planned unit BK25.05 (Chapter 5 Trading and Financing a Strategy: Market and Funding Liquidity, EPUB 5 (15_chapter5.xhtml)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "C09-R_BK26_05",
+      "lesson": "QT-C09.05",
+      "sourceType": "book",
+      "sourceCode": "BK26.05",
+      "disposition": "reference",
+      "claim": "QT-C09.05 (\"FX conventions and cross rates\", opening section \"Reading a pair\") aligns with planned unit BK26.05 (CHAPTER 5 Mean Reversion of Currencies and Futures, PDF 125).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "C09-S_BK06_17",
+      "lesson": "QT-C09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.17",
+      "disposition": "link",
+      "destination": "QT-K07",
+      "claim": "Supporting unit BK06.17 (Arbitrage, PDF 360) — \"Harris · PDF 360\". Primary teaching lives in QT-K07; C09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "C09-S_BK26_04",
+      "lesson": "QT-C09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK26.04",
+      "disposition": "link",
+      "destination": "QT-K03",
+      "claim": "Supporting unit BK26.04 (CHAPTER 4 Mean Reversion of Stocks and ETFs, PDF 105) — \"Chan 2013 · PDF 105\". Primary teaching lives in QT-K03; C09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Ex-date rule not checked against an official page today",
+    "Source pages not re-read"
+  ]
+}

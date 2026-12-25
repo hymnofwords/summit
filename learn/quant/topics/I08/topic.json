@@ -1,0 +1,32 @@
+{
+  "id": "I08",
+  "appId": "QT-I08",
+  "version": 1,
+  "title": "Latent states",
+  "needs": [
+    "I04",
+    "D05",
+    "E05"
+  ],
+  "skill": "Estimate a hidden, moving quantity from noisy readings, say how sure you are, and never use readings you did not yet have.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

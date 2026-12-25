@@ -1,0 +1,86 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S02",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB, no page numbers. Passages read by search, not whole chapters: ch 5 replication lag, reading your own writes, monotonic reads; ch 6 hot spots; ch 7 lost updates, compare-and-set, write skew; ch 8 timeouts, monotonic clocks, fencing tokens; ch 9 epoch numbers and majorities."
+    }
+  ],
+  "claims": [
+    {
+      "id": "S02-C1",
+      "lesson": "QT-S02.01",
+      "sourceType": "book",
+      "sourceCode": "BK37.05",
+      "disposition": "teach",
+      "claim": "A copy that lags can hide your own last write; reading from two copies can make time seem to run backwards; unconfirmed changes can be lost at a takeover."
+    },
+    {
+      "id": "S02-C2",
+      "lesson": "QT-S02.02",
+      "sourceType": "book",
+      "sourceCode": "BK37.06",
+      "disposition": "teach",
+      "claim": "One key with far more load than the others overloads its machine; splitting such a key suits results that can be combined."
+    },
+    {
+      "id": "S02-C3",
+      "lesson": "QT-S02.03",
+      "sourceType": "book",
+      "sourceCode": "BK37.07",
+      "disposition": "teach",
+      "claim": "Lost updates are prevented by single-instruction updates, version checks or one writer; write skew over two rows needs serializable isolation or a shared row."
+    },
+    {
+      "id": "S02-C4",
+      "lesson": "QT-S02.03",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "The conditional update and the version check were run in SQLite: a refused change reports 0 rows."
+    },
+    {
+      "id": "S02-C5",
+      "lesson": "QT-S02.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.08",
+      "disposition": "teach",
+      "claim": "A timeout does not tell whether a request was carried out; monotonic clocks measure durations."
+    },
+    {
+      "id": "S02-C6",
+      "lesson": "QT-S02.04",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "A reply of \"unknown order\" does not prove that the order cannot arrive later; repeat only with the same ID and only where duplicates are refused."
+    },
+    {
+      "id": "S02-C7",
+      "lesson": "QT-S02.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.09",
+      "disposition": "teach",
+      "claim": "Leaders are numbered by epoch and chosen by majority. The fencing token itself is described in chapter 8, which was read for lesson 4."
+    },
+    {
+      "id": "S02-C8",
+      "lesson": "QT-S02.05",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "A new owner registers its number before reading the cash; the lab shows an error of 500 when the order is reversed."
+    }
+  ],
+  "assumptions": [
+    "All timings, loads and amounts are invented.",
+    "The ledger handles one message at a time."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "Two real processes were not run against each other; the interleavings are played step by step.",
+    "Whether a broker refuses repeated IDs, and for how long, must be checked with that broker."
+  ]
+}

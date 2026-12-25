@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 196">
+<title>A confounder</title>
+<rect x="210" y="10" width="180" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="300.0" y="34" font-size="14" text-anchor="middle" fill="var(--dg-text)">announcement</text>
+<text x="300.0" y="54" font-size="12" text-anchor="middle" fill="var(--dg-muted)">hidden cause</text>
+<rect x="40" y="110" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="120.0" y="143" font-size="14" text-anchor="middle" fill="var(--dg-text)">more news</text>
+<rect x="400" y="110" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="480.0" y="143" font-size="14" text-anchor="middle" fill="var(--dg-text)">bigger moves</text>
+<line x1="240" y1="68" x2="140" y2="108" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="140.0,108.0 146.1,101.4 149.0,108.6" fill="var(--dg-edge-hi)"/>
+<line x1="360" y1="68" x2="460" y2="108" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="460.0,108.0 451.0,108.6 453.9,101.4" fill="var(--dg-edge-hi)"/>
+<line x1="202" y1="138" x2="398" y2="138" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="300" y="188" font-size="12" text-anchor="middle" fill="var(--dg-muted)">linked, but neither need cause the other</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 186" role="img">
+<title>The first try stops at fill 26 and is rolled back, so nothing is stored. The second stores all 50. Sending the batch again leaves 50</title>
+<text x="16" y="40" font-size="13" text-anchor="start" fill="var(--dg-muted)">First try</text>
+<rect x="104" y="16" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="160.0" y="40" font-size="13" text-anchor="middle" fill="var(--dg-text)">BEGIN</text>
+<line x1="216.0" y1="35.0" x2="236.0" y2="35.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="236.0" y1="35.0" x2="227.9" y2="31.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="236.0" y1="35.0" x2="227.9" y2="38.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="240" y="16" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="296.0" y="40" font-size="13" text-anchor="middle" fill="var(--dg-text)">F1 to F25</text>
+<line x1="352.0" y1="35.0" x2="372.0" y2="35.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="372.0" y1="35.0" x2="363.9" y2="31.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="372.0" y1="35.0" x2="363.9" y2="38.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="376" y="16" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="432.0" y="40" font-size="13" text-anchor="middle" fill="var(--dg-bad)">stops at F26</text>
+<line x1="488.0" y1="35.0" x2="508.0" y2="35.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="35.0" x2="499.9" y2="31.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="35.0" x2="499.9" y2="38.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="512" y="16" width="182" height="38" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="603.0" y="40" font-size="13" text-anchor="middle" fill="var(--dg-accent)">ROLLBACK: 0 stored</text>
+<text x="16" y="98" font-size="13" text-anchor="start" fill="var(--dg-muted)">Second try</text>
+<rect x="104" y="74" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="160.0" y="98" font-size="13" text-anchor="middle" fill="var(--dg-text)">BEGIN</text>
+<line x1="216.0" y1="93.0" x2="236.0" y2="93.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="236.0" y1="93.0" x2="227.9" y2="89.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="236.0" y1="93.0" x2="227.9" y2="96.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="240" y="74" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="296.0" y="98" font-size="13" text-anchor="middle" fill="var(--dg-text)">F1 to F50</text>
+<line x1="352.0" y1="93.0" x2="372.0" y2="93.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="372.0" y1="93.0" x2="363.9" y2="89.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="372.0" y1="93.0" x2="363.9" y2="96.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="376" y="74" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="432.0" y="98" font-size="13" text-anchor="middle" fill="var(--dg-ok)">COMMIT</text>
+<line x1="488.0" y1="93.0" x2="508.0" y2="93.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="93.0" x2="499.9" y2="89.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="93.0" x2="499.9" y2="96.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="512" y="74" width="182" height="38" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="603.0" y="98" font-size="13" text-anchor="middle" fill="var(--dg-ok)">50 stored</text>
+<text x="16" y="156" font-size="13" text-anchor="start" fill="var(--dg-muted)">Sent again</text>
+<rect x="104" y="132" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="160.0" y="156" font-size="13" text-anchor="middle" fill="var(--dg-text)">BEGIN</text>
+<line x1="216.0" y1="151.0" x2="236.0" y2="151.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="236.0" y1="151.0" x2="227.9" y2="147.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="236.0" y1="151.0" x2="227.9" y2="154.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="240" y="132" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="296.0" y="156" font-size="13" text-anchor="middle" fill="var(--dg-muted)">all known</text>
+<line x1="352.0" y1="151.0" x2="372.0" y2="151.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="372.0" y1="151.0" x2="363.9" y2="147.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="372.0" y1="151.0" x2="363.9" y2="154.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="376" y="132" width="112" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="432.0" y="156" font-size="13" text-anchor="middle" fill="var(--dg-ok)">COMMIT</text>
+<line x1="488.0" y1="151.0" x2="508.0" y2="151.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="151.0" x2="499.9" y2="147.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="151.0" x2="499.9" y2="154.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="512" y="132" width="182" height="38" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="603.0" y="156" font-size="13" text-anchor="middle" fill="var(--dg-ok)">still 50</text>
+</svg>

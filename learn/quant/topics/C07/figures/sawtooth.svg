@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190">
+<title>Clean and dirty price over time</title>
+<line x1="60" y1="160" x2="540" y2="160" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="60" y1="100" x2="540" y2="100" stroke="var(--dg-muted)" stroke-width="3"/>
+<line x1="60" y1="100" x2="220" y2="50" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="220" y1="50" x2="220" y2="100" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="220" y1="100" x2="380" y2="50" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="380" y1="50" x2="380" y2="100" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="380" y1="100" x2="540" y2="50" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<text x="545" y="56" font-size="13" text-anchor="start" fill="var(--dg-accent)">dirty</text>
+<text x="545" y="104" font-size="13" text-anchor="start" fill="var(--dg-muted)">clean</text>
+<text x="220" y="180" font-size="12" text-anchor="middle" fill="var(--dg-muted)">coupon paid</text>
+<text x="380" y="180" font-size="12" text-anchor="middle" fill="var(--dg-muted)">coupon paid</text>
+<text x="540" y="180" font-size="12" text-anchor="middle" fill="var(--dg-muted)">coupon paid</text>
+</svg>

@@ -1,0 +1,45 @@
+{
+  "id": "S02",
+  "appId": "QT-S02",
+  "area": "S",
+  "title": "Retries and distributed state",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 13,
+  "requires": [
+    "S01",
+    "G06"
+  ],
+  "summary": "Act safely when a copy is old, two programs change one number, no reply comes, or a program does not know it was replaced.",
+  "figures": [
+    {
+      "file": "figures/lag.svg",
+      "alt": "Main and copy over time. The strategy reads the copy half a second after the first purchase and sees zero."
+    },
+    {
+      "file": "figures/hot-key.svg",
+      "alt": "Four bars against a limit of 1,000. Machine A stands at 2,000 and the other three at 400."
+    },
+    {
+      "file": "figures/version-check.svg",
+      "alt": "Two programs read the same cash. With a version number the second write is refused and tried again."
+    },
+    {
+      "file": "figures/three-silences.svg",
+      "alt": "Three timelines for the same silence: the order lost, the broker slow, and the reply lost."
+    },
+    {
+      "file": "figures/fence.svg",
+      "alt": "A holds number 7 and freezes, B takes over with number 8, and the late message from A is refused at the ledger."
+    }
+  ],
+  "exitCheck": "After an acknowledgement timeout, reconcile before resubmission. Trace a stale writer rejected after takeover.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

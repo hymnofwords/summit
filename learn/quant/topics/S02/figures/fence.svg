@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 214" role="img">
+<title>The ledger refuses the old owner</title>
+<text x="15" y="45" font-size="13" text-anchor="start" fill="var(--dg-text)">A, number 7</text>
+<line x1="120.0" y1="40.0" x2="665.0" y2="40.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="15" y="113" font-size="13" text-anchor="start" fill="var(--dg-text)">ledger</text>
+<line x1="120.0" y1="108.0" x2="665.0" y2="108.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="15" y="181" font-size="13" text-anchor="start" fill="var(--dg-text)">B, number 8</text>
+<line x1="120.0" y1="176.0" x2="665.0" y2="176.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<rect x="230.0" y="28.0" width="250.0" height="24.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="355" y="45" font-size="12" text-anchor="middle" fill="var(--dg-muted)">A is frozen</text>
+<line x1="165.0" y1="44.0" x2="185.0" y2="100.0" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="185.0" y1="100.0" x2="178.3" y2="94.0" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="185.0" y1="100.0" x2="186.3" y2="91.1" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="196" y="84" font-size="12" text-anchor="start" fill="var(--dg-muted)">order, 7</text>
+<circle cx="186.0" cy="108.0" r="6" fill="var(--dg-text)"/>
+<text x="186" y="132" font-size="12" text-anchor="middle" fill="var(--dg-text)">accepted</text>
+<line x1="300.0" y1="172.0" x2="322.0" y2="116.0" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="322.0" y1="116.0" x2="323.1" y2="124.9" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="322.0" y1="116.0" x2="315.1" y2="121.8" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="296" y="150" font-size="12" text-anchor="end" fill="var(--dg-muted)">&quot;owner is 8&quot;</text>
+<circle cx="323.0" cy="108.0" r="6" fill="var(--dg-text)"/>
+<text x="323" y="94" font-size="12" text-anchor="middle" fill="var(--dg-text)">highest: 8</text>
+<line x1="420.0" y1="172.0" x2="442.0" y2="116.0" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="442.0" y1="116.0" x2="443.1" y2="124.9" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="442.0" y1="116.0" x2="435.1" y2="121.8" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="446" y="150" font-size="12" text-anchor="start" fill="var(--dg-muted)">order, 8</text>
+<circle cx="443.0" cy="108.0" r="6" fill="var(--dg-text)"/>
+<text x="443" y="94" font-size="12" text-anchor="middle" fill="var(--dg-text)">accepted</text>
+<line x1="540.0" y1="44.0" x2="562.0" y2="100.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="562.0" y1="100.0" x2="555.1" y2="94.2" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="562.0" y1="100.0" x2="563.1" y2="91.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="566" y="74" font-size="12" text-anchor="start" fill="var(--dg-accent)">order, 7</text>
+<circle cx="563.0" cy="108.0" r="7" fill="var(--dg-accent)"/>
+<text x="563" y="136" font-size="13" text-anchor="middle" fill="var(--dg-accent)">refused: 7 is below 8</text>
+</svg>

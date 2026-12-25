@@ -1,0 +1,58 @@
+{
+  "topic": "E09",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "E09-C1",
+      "claim": "Bayesian updating, conjugate priors, Metropolis-Hastings, Gibbs sampling and convergence diagnostics.",
+      "sourceType": "book",
+      "sourceCode": "BK33.12",
+      "disposition": "reference"
+    },
+    {
+      "id": "E09-C2",
+      "claim": "Effective sample size formula assumes geometrically decaying autocorrelation.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "E09-C3",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "E09-PBK08_12",
+      "lesson": "QT-E09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK08.12",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to E09: BK08.12 (12: Markov chain Monte Carlo) supplements the topic's primary source."
+    },
+    {
+      "id": "E09-S_BK31_07",
+      "lesson": "QT-E09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK31.07",
+      "disposition": "link",
+      "destination": "QT-F02",
+      "claim": "Supporting unit BK31.07 (Statistical estimation, PDF 365) — \"Convex Optimization · PDF 365\". Primary teaching lives in QT-F02; E09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E09-S_BK08_02",
+      "lesson": "QT-E09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK08.02",
+      "disposition": "link",
+      "destination": "QT-E02",
+      "claim": "Supporting unit BK08.02 (2: Conditional probability, PDF 62) — \"Blitzstein & Hwang · PDF 62\". Primary teaching lives in QT-E02; E09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

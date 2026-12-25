@@ -1,0 +1,32 @@
+{
+  "id": "B09",
+  "appId": "QT-B09",
+  "area": "B",
+  "title": "A reproducible report",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 9,
+  "requires": [
+    "B08"
+  ],
+  "summary": "Build one command that turns a frozen dataset into an honest audit, summary table, and labelled chart—with units, as-of dates, visible missing gaps, saved parameters, and order-invariant reproducibility from a clean directory.",
+  "figures": [
+    {
+      "file": "figures/chart-honesty.svg",
+      "alt": "Side-by-side comparison of a misleading chart that bridges a missing holiday gap and omits units/dates against an honest chart displaying a broken line at the gap, explicit units, uncertainty band, and as-of date."
+    },
+    {
+      "file": "figures/reproducible-pipeline.svg",
+      "alt": "Pipeline diagram showing shuffled raw rows entering a stable sort keyed by (date, symbol) with pinned SHA-256 input hash and config parameters, producing byte-identical audit, table, and SVG chart outputs."
+    }
+  ],
+  "exitCheck": "Reordering raw rows before a documented stable sort leaves results unchanged. Every chart has a unit and as-of date.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

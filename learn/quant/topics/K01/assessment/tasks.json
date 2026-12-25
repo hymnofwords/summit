@@ -1,0 +1,54 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K01.X1",
+      "prompt": "A trend rule wins 40% of trades, averaging +3 on wins and -1 on losses. A rule flips position 60 times a year at 8 basis points per unit. Give the average per trade and the annual cost.",
+      "fields": [
+        {
+          "name": "avg",
+          "label": "Average per trade",
+          "type": "number"
+        },
+        {
+          "name": "cost",
+          "label": "Annual cost",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Weight average win and average loss by their probabilities for the expected trade outcome.",
+        "Remember that flipping from +1 to −1 (or −1 to +1) trades 2 units, not 1."
+      ],
+      "title": "Trade expectancy and flip turnover cost"
+    },
+    {
+      "id": "QT-K01.X2",
+      "prompt": "Each period a price gap changes by -0.1 times its current level, plus noise. Give the half-life in periods and propose an exit for a trade that does not revert.",
+      "fields": [
+        {
+          "name": "half",
+          "label": "Half-life",
+          "type": "number",
+          "unit": "periods"
+        }
+      ],
+      "hints": [
+        "Solve for the number of periods until the remaining fraction reaches 0.5.",
+        "Set an exit triggered by time, maximum loss, or broken assumption before entering."
+      ],
+      "title": "Mean-reversion half-life and stop rule"
+    },
+    {
+      "id": "QT-K01.X3",
+      "prompt": "A backtest of a momentum rule shows huge steady gains. List two timing or comparison faults you would test first.",
+      "hints": [
+        "Check when the signal information was actually known relative to the fill price.",
+        "Check whether performance was compared against a risk-matched baseline after costs."
+      ],
+      "title": "Auditing a suspiciously steady momentum backtest"
+    }
+  ]
+}

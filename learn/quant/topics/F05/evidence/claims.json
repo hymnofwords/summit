@@ -1,0 +1,52 @@
+{
+  "topic": "F05",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Local supplement: F05 references BK12.02 for time-series resampling context.",
+  "claims": [
+    {
+      "id": "F05-C1",
+      "claim": "Time series graphics (kept as secondary reference; F05.01 switched to BK34.02 for finance-specific autocorrelation & variance ratios).",
+      "sourceType": "book",
+      "sourceCode": "BK12.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "F05-C2",
+      "claim": "Overlapping multi-period returns, autocorrelation, and variance ratios (firstSource BK34.02 for F05.01).",
+      "sourceType": "book",
+      "sourceCode": "BK34.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "F05-C3",
+      "claim": "Time-series inference and block bootstrap (firstSource BK33.02 for F05.02).",
+      "sourceType": "book",
+      "sourceCode": "BK33.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "F05-C4",
+      "claim": "Rolling windows and nonstationary evaluation (firstSource BK28.06 for F05.05).",
+      "sourceType": "book",
+      "sourceCode": "BK28.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "F05-C5",
+      "claim": "Newey-West long-run variance.",
+      "sourceType": "book",
+      "sourceCode": "BK34.A",
+      "disposition": "reference"
+    },
+    {
+      "id": "F05-C6",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

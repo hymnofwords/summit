@@ -1,0 +1,105 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S03",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-S03.X1",
+      "title": "A crash after booking and before saving the place",
+      "kind": "transfer",
+      "prompt": "You start with 3,000 in cash and no shares. The log holds three fills: G1, buy 4 at 100; G2, buy 6 at 101; G3, sell 5 at 104. Each has a fee of 2. The live program books G2, sends a hedge order for it to the broker, and crashes before it saves its place in the log. The last saved place is after G1. It then restarts and reads on from there. Give the cash and the shares at the end if the program remembers fill IDs. Give the cash if it does not remember them. Then explain what has to happen with the hedge order for G2, and why the log cannot settle it.",
+      "fields": [
+        {
+          "name": "cash",
+          "label": "Cash, IDs remembered",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "shares",
+          "label": "Shares, IDs remembered",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "noMemory",
+          "label": "Cash, IDs not remembered",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "hedge",
+          "label": "What has to happen with the hedge order?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write down which events are read after the restart.",
+        "Work out the cash change of each fill once, with its fee."
+      ],
+      "rubric": [
+        "The order may or may not have reached the broker, and the log records only the wish to send it",
+        "Ask the broker about it by its ID before sending anything",
+        "Send again only with the same ID, if a repeat would be refused or the first can no longer arrive"
+      ]
+    },
+    {
+      "id": "QT-S03.X2",
+      "title": "Close a bar and choose a version",
+      "kind": "transfer",
+      "prompt": "You build the bar from 14:00:00 to 14:05:00. The watermark is the newest event time seen so far minus 8 seconds, and the bar closes when the watermark reaches 14:05:00. Trades arrive in this order, given by the time they happened: 14:04:40, 200 shares; 14:05:01, 90 shares; 14:04:55, 60 shares; 14:05:07, 30 shares; 14:04:58, 25 shares; 14:05:09, 10 shares; 14:04:59, 15 shares. How many shares does the first version of the bar hold, and how many come too late? A corrected bar follows. Choose which version a backtest should use for a decision made when the bar closed. Finally, a colleague says: \"Our live total equals the night total every day, and both use the same function. So our books are right.\" Judge this claim.",
+      "fields": [
+        {
+          "name": "first",
+          "label": "Shares in the first version",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "late",
+          "label": "Shares that come too late",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "version",
+          "label": "Version for the backtest decision",
+          "type": "choice",
+          "options": [
+            {
+              "value": "first",
+              "label": "The first version"
+            },
+            {
+              "value": "corrected",
+              "label": "The corrected version"
+            },
+            {
+              "value": "average",
+              "label": "The average of the two"
+            },
+            {
+              "value": "either",
+              "label": "It makes no difference"
+            }
+          ]
+        },
+        {
+          "name": "claim",
+          "label": "What does the agreement prove, and what is missing?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Keep a column with the newest event time so far.",
+        "For every trade ask two things: does it belong to this bar, and was the bar still open?"
+      ],
+      "rubric": [
+        "Agreement shows that no event was lost or counted twice on one side only",
+        "A mistake in the shared function or a missing event in the log appears on both sides",
+        "The books must also be compared with a separate source, such as the broker"
+      ]
+    }
+  ]
+}

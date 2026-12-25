@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200">
+<title>Holdings over time with and without a risk charge</title>
+<line x1="50" y1="170" x2="420" y2="170" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="50" y1="20" x2="50" y2="170" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="50" y1="30" x2="400" y2="170" stroke="var(--dg-muted)" stroke-width="2.2" stroke-dasharray="6 4"/>
+<path d="M50 30 Q170 160 400 170" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<g font-size="13" fill="var(--dg-text)"><text x="250" y="90">no risk charge</text><text x="120" y="158">with risk charge</text></g>
+<g font-size="12" fill="var(--dg-muted)"><text x="44" y="34" text-anchor="end">4</text><text x="400" y="188" text-anchor="middle">T</text></g>
+</svg>

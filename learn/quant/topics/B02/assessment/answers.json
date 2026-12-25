@@ -1,0 +1,148 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B02",
+  "contentVersion": 1,
+  "version": 3,
+  "answers": {
+    "QT-B02.X1": {
+      "explanation": "Record 1: cash 200 − 30 − 2 = 168, shares 3. Record 2: cash 168 + 14 − 1 = 181, shares 2, price 14. Record 3 has the side \"BYU\", so it is rejected and nothing changes. Wealth is 181 + 2 × 14 = 209, a change of +9 from the start. Check: 3 shares gained 4 each, which is 12, and the fees took 3.\n\nWith a bare else, \"BYU\" would be booked as a sale of 2 at 14. Cash would become 209, shares 0, and wealth would still be 209. The wealth figure would look right while the position is wrong, so nobody would notice until the price moved. Raising an error stops the run at the bad record and says what is wrong with it.",
+      "fields": {
+        "finalCash": {
+          "value": 181,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 184,
+              "feedback": "You left out the fees. Each accepted fill takes its fee from cash."
+            },
+            {
+              "value": 183,
+              "feedback": "The fee on the sale was added. A fee lowers cash on a sale too."
+            },
+            {
+              "value": 209,
+              "feedback": "You booked record 3 as a sale. Its side is not valid, so it must not change cash."
+            },
+            {
+              "value": 153,
+              "feedback": "You booked record 3 as a purchase. Its side is not valid, so it must not change cash."
+            }
+          ]
+        },
+        "finalShares": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "You booked record 3 as a sale. A rejected record leaves the position alone."
+            },
+            {
+              "value": 4,
+              "feedback": "You booked record 3 as a purchase. A rejected record leaves the position alone."
+            }
+          ]
+        },
+        "finalWealth": {
+          "value": 209,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 181,
+              "feedback": "That is cash only. Add the value of the shares you still hold."
+            },
+            {
+              "value": 201,
+              "feedback": "Mark the shares at the latest accepted price, not at the first one."
+            },
+            {
+              "value": 212,
+              "feedback": "You left out the fees."
+            }
+          ]
+        },
+        "netWealthChange": {
+          "value": 9,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 12,
+              "feedback": "That is the gain before fees."
+            },
+            {
+              "value": -19,
+              "feedback": "That is the change in cash. Shares you hold are also part of wealth."
+            },
+            {
+              "value": -9,
+              "feedback": "Check the order of the subtraction: end minus start."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B02.X2": {
+      "explanation": "Row 2 is the first wrong row. Before it, 4 shares were held and the price rose from 20 to 23, so wealth should change by 4 × 3 − 2 = +10. The report shows 511 − 497 = +14, which is 4 too much, twice the fee. The sale should give 417 + 23 − 2 = 438 cash; the program gave 417 + 23 + 2 = 442.\n\nRow 3 passes the test: 3 × (22 − 23) − 1 = −4, and the report shows 507 − 511 = −4. It is processed correctly but starts from a wrong total. Repaired: cash 438 − 44 − 1 = 393, shares 5, wealth 393 + 5 × 22 = 503.\n\nThe colleague's check cannot fail. Reported wealth was itself calculated as cash + shares × price, using the wrong cash. A useful check gets the change in wealth by a second route.",
+      "fields": {
+        "badRow": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Test row 3 on its own change. Its totals are wrong only because of what came before."
+            },
+            {
+              "value": 1,
+              "feedback": "Row 1 held no shares before the fill, so only the fee should change wealth. Does it?"
+            }
+          ]
+        },
+        "row2Change": {
+          "value": 10,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 14,
+              "feedback": "That is the change in the report. Work out what it should be."
+            },
+            {
+              "value": 12,
+              "feedback": "That is the gain on the shares before the fee."
+            },
+            {
+              "value": 7,
+              "feedback": "Use the shares held before the sale, not after it."
+            }
+          ]
+        },
+        "finalCash": {
+          "value": 393,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 397,
+              "feedback": "That is the reported figure, which still contains the mistake."
+            },
+            {
+              "value": 395,
+              "feedback": "You removed the fee once. The program added it when it should have taken it off, so the gap is larger."
+            }
+          ]
+        },
+        "finalWealth": {
+          "value": 503,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 507,
+              "feedback": "That is the reported figure, which still contains the mistake."
+            },
+            {
+              "value": 505,
+              "feedback": "You removed the fee once. The program added it when it should have taken it off, so the gap is larger."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

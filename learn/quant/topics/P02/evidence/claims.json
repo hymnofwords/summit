@@ -1,0 +1,74 @@
+{
+  "topic": "P02",
+  "note": "Explanations, figures, data and tasks are original. Listed book units are reading pointers; pages were not re-read. Intraday shapes are described as common tendencies, not measured here.",
+  "claims": [
+    {
+      "id": "P02-C1",
+      "claim": "Effective and realised spread definitions, classification rules and bid-ask bounce are standard microstructure.",
+      "sourceType": "book",
+      "sourceCode": "BK20.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "P02-C2",
+      "claim": "Flat-value bounce inflates realised variance; checked in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "P02-PBK19_02",
+      "lesson": "QT-P02.03",
+      "sourceType": "book",
+      "sourceCode": "BK19.02",
+      "disposition": "reference",
+      "claim": "QT-P02.03 (\"Tick regimes\", section \"When the grid binds\") maps to BK19.02 (2 The Statistics of Price Changes: An Informal Primer, PDF 41)."
+    },
+    {
+      "id": "P02-PBK19_04",
+      "lesson": "QT-P02.01",
+      "sourceType": "book",
+      "sourceCode": "BK19.04",
+      "disposition": "reference",
+      "claim": "QT-P02.01 (\"Trade time versus clock time\", section \"Three clocks\") maps to BK19.04 (4 Empirical Properties of Limit Order Books, PDF 77)."
+    },
+    {
+      "id": "P02-PBK20_03",
+      "lesson": "QT-P02.02",
+      "sourceType": "book",
+      "sourceCode": "BK20.03",
+      "disposition": "reference",
+      "claim": "QT-P02.02 (\"Activity curves and seasonality\", section \"The same shape most days\") maps to BK20.03 (3. Empirical and Statistical Evidence: Prices and Returns, PDF 56)."
+    },
+    {
+      "id": "P02-R_BK33_05",
+      "lesson": "QT-P02.05",
+      "sourceType": "book",
+      "sourceCode": "BK33.05",
+      "disposition": "reference",
+      "claim": "QT-P02.05 (\"Durations, jumps and noise\", opening section \"The gaps between events\") aligns with planned unit BK33.05 (5 High-Frequency Data Analysis and Market Microstructure, PDF 251).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "note": "BK19.04: Spot-checked Ch 4 Empirical Properties of Limit Order Books opening (PDF p77) in Wave 4.",
+      "pagesRead": [
+        77
+      ]
+    },
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "note": "BK19.02: Verified 2 The Statistics of Price Changes: An Informal Primer opening (PDF p41) in quality pass.",
+      "pagesRead": [
+        41
+      ]
+    }
+  ]
+}

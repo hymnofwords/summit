@@ -1,0 +1,106 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R04",
+  "contentVersion": 2,
+  "version": 3,
+  "tasks": [
+    {
+      "id": "QT-R04.X1",
+      "title": "A forest with a very good score",
+      "kind": "transfer",
+      "prompt": "A forest predicts the return over the next 10 days: row i covers days i + 1 to i + 10. Its out-of-bag accuracy is 84%. On later rows, with overlapping training rows removed, it is 51%. The later test starts with row 300. Separately, the forest gives a 90% chance to every trade in a group, and 70% of them win.",
+      "fields": [
+        {
+          "name": "evidence",
+          "label": "Which score tells you more about future use?",
+          "type": "choice",
+          "options": [
+            "84% out-of-bag",
+            "51% on later rows"
+          ]
+        },
+        {
+          "name": "lastRow",
+          "label": "Last training row that shares no label day with row 300",
+          "type": "integer",
+          "unit": "row"
+        },
+        {
+          "name": "brier",
+          "label": "Brier score of the 90% forecasts",
+          "type": "number",
+          "unit": "score"
+        },
+        {
+          "name": "base",
+          "label": "Brier score of a constant 70% for this group",
+          "type": "number",
+          "unit": "score"
+        },
+        {
+          "name": "why",
+          "label": "Why is the out-of-bag score so high?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write down the label days of row 300, then move back until nothing is shared.",
+        "Brier score: share of winners × (p − 1)² + share of losers × p²."
+      ],
+      "rubric": [
+        "Says that neighbouring rows share label days with the left-out row.",
+        "Says that training rows from a later time are used too, or that a real forecast has none.",
+        "Draws the conclusion that 84% is not evidence about future use."
+      ]
+    },
+    {
+      "id": "QT-R04.X2",
+      "title": "One boosting round and a bold claim",
+      "kind": "transfer",
+      "prompt": "Training rows: x = 1, 2, 3, 4 with y = 10, 6, −2, −6. A boosted model starts from the average. The first tree has one split, between x = 2 and x = 3, and the learning rate is 0.25. After 400 rounds the training error is almost zero. On a later validation period the error was lowest after 60 rounds. The author keeps 400 rounds, because \"the model is still improving\".",
+      "fields": [
+        {
+          "name": "start",
+          "label": "Starting forecast",
+          "type": "number",
+          "unit": "y"
+        },
+        {
+          "name": "left",
+          "label": "Forecast at x = 1 after round 1",
+          "type": "number",
+          "unit": "y"
+        },
+        {
+          "name": "sse",
+          "label": "Training sum of squared errors after round 1",
+          "type": "number"
+        },
+        {
+          "name": "rounds",
+          "label": "How many rounds would you take to the final test?",
+          "type": "choice",
+          "options": [
+            "60",
+            "400",
+            "Whichever is best on the final test"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "What is wrong with the author's reason?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The tree predicts the average residual on each side of the split.",
+        "New forecast = old forecast + 0.25 × tree."
+      ],
+      "rubric": [
+        "Says that training error falls almost by construction.",
+        "Uses the validation period to choose the number of rounds.",
+        "Keeps a separate final test and uses it once."
+      ]
+    }
+  ]
+}

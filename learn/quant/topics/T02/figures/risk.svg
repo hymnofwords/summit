@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 100" role="img">
+<title>Assumption, consequence, test</title>
+<rect x="20" y="30" width="160" height="44" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="100" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">assumption</text>
+<line x1="182.0" y1="52.0" x2="218.0" y2="52.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="218.0,52.0 209.9,55.9 209.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="220" y="30" width="160" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="300" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">what breaks</text>
+<line x1="382.0" y1="52.0" x2="418.0" y2="52.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="418.0,52.0 409.9,55.9 409.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="420" y="30" width="160" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="500" y="57" font-size="14" text-anchor="middle" fill="var(--dg-text)">how to test</text>
+</svg>

@@ -1,0 +1,76 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-K05.X1": {
+      "answer": "-5%, 2.5 usual swings; only after the opening price is known",
+      "working": "4/80 = 5%; 5/2.",
+      "needs": "All three.",
+      "fields": {
+        "gap": {
+          "value": -5,
+          "tolerance": 0.01
+        },
+        "swings": {
+          "value": 2.5,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": -2.5,
+              "feedback": "Give the size only, without a sign."
+            }
+          ]
+        }
+      }
+    },
+    "QT-K05.X2": {
+      "answer": "Buy 36",
+      "working": "300 x 3 x 2 x 0.02.",
+      "needs": "Size and direction.",
+      "fields": {
+        "trade": {
+          "value": 36,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-K05.X3": {
+      "answer": "Gain 3, loss 12, break-even 80%",
+      "working": "12 / (12 + 3).",
+      "needs": "All three.",
+      "fields": {
+        "gain": {
+          "value": 3,
+          "tolerance": 0.001
+        },
+        "loss": {
+          "value": 12,
+          "tolerance": 0.001
+        },
+        "even": {
+          "value": 80,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-K05.X4": {
+      "answer": "12,000 shares",
+      "working": "800,000 x 0.015.",
+      "needs": "Value.",
+      "fields": {
+        "shares": {
+          "value": 12000
+        }
+      }
+    },
+    "QT-K05.X5": {
+      "answer": "The next session after the announcement, the 4th if it is a trading day",
+      "working": "After-close news cannot be traded at that close.",
+      "needs": "Next session.",
+      "fields": {
+        "day": {
+          "value": 4
+        }
+      }
+    }
+  }
+}

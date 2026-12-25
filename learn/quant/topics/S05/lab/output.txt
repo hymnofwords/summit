@@ -1,0 +1,9 @@
+the lab tape: [('B1', 'S2', 4, 100), ('B1', 'S3', 3, 100), ('B2', 'S1', 5, 101), ('S4', 'B2', 2, 101), ('S5', 'B3', 5, 102), ('S5', 'B2', 1, 101)]
+  newest first at the same price: [('B1', 'S3', 6, 100), ('B1', 'S2', 1, 100)]
+  cancel lost: [('B2', 'S3', 3, 100), ('B2', 'S1', 5, 101)]
+random tapes of 2,000 messages with identical fills and waiting orders: 30 of 30
+  tape 0: 432 fills. Newest first: first difference at fill 11
+  three messages dropped on each tape: the fills are still identical on 16 of 30
+lab waits: mean 65.99 p50, p95, p99 [12, 90, 2000]
+lab burst: 180,000 waiting, the newest waits 7.2 s, clear after 12 s more
+S05 perf_matcher.py PASS

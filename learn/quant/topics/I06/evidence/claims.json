@@ -1,0 +1,64 @@
+{
+  "topic": "I06",
+  "note": "Explanations, figures, data and tasks are original. Listed book units are reading pointers; the pages were not read for this draft. Standard results are from general knowledge.",
+  "claims": [
+    {
+      "id": "I06-C1",
+      "claim": "Granger causality, VAR, impulse responses with Cholesky ordering, cointegration, error correction and Johansen rank testing are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK33.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "I06-C2",
+      "claim": "Hierarchical reconciliation by bottom-up, top-down, weighted least squares and MinT is standard.",
+      "sourceType": "book",
+      "sourceCode": "BK12.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "I06-C3",
+      "claim": "No-drift simulated 5% trace critical values about 17.8 and 8.1; Engle-Granger two-variable value about -3.34 (simulation with 500 changes gave -3.28).",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "I06-C4",
+      "claim": "Lab results for seed 7 and 200 seeds come from running the solution code.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "I06-C5",
+      "claim": "Critical values 15.4 and 3.8 for a constant with drifting data are quoted from standard tables recalled from memory.",
+      "sourceType": "book",
+      "sourceCode": "BK33.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "I06-S_BK26_02",
+      "lesson": "QT-I06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK26.02",
+      "disposition": "link",
+      "destination": "QT-I03",
+      "claim": "Supporting unit BK26.02 (CHAPTER 2 The Basics of Mean Reversion, PDF 57) — \"Chan 2013 · PDF 57\". Primary teaching lives in QT-I03; I06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "I06-S_BK26_03",
+      "lesson": "QT-I06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK26.03",
+      "disposition": "link",
+      "destination": "QT-I08",
+      "claim": "Supporting unit BK26.03 (CHAPTER 3 Implementing Mean Reversion Strategies, PDF 81) — \"Chan 2013 · PDF 81\". Primary teaching lives in QT-I08; I06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read",
+    "15.4 / 3.8 table values not checked against a printed table"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "topic": "N07",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "N07-C1",
+      "claim": "Volatility estimators.",
+      "sourceType": "book",
+      "sourceCode": "BK23.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "N07-C2",
+      "claim": "Overnight moves and events.",
+      "sourceType": "book",
+      "sourceCode": "BK23.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "N07-C3",
+      "claim": "Sampling error of historical volatility.",
+      "sourceType": "book",
+      "sourceCode": "BK22.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "N07-C4",
+      "claim": "Forecasting volatility and the implied premium.",
+      "sourceType": "book",
+      "sourceCode": "BK23.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "N07-PBK22_20",
+      "lesson": "QT-N07.04",
+      "sourceType": "book",
+      "sourceCode": "BK22.20",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N07: BK22.20 (20 Volatility Revisited) supplements the topic's primary source."
+    },
+    {
+      "id": "N07-S_BK21_23",
+      "lesson": "QT-N07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.23",
+      "disposition": "link",
+      "destination": "QT-I07",
+      "claim": "Supporting unit BK21.23 (Chapter 23.Estimating volatilities and correlations, PDF 544) — \"Hull · PDF 544\". Primary teaching lives in QT-I07; N07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.20: Verified 20 Volatility Revisited opening (PDF p398) in quality pass.",
+      "pagesRead": [
+        398
+      ]
+    }
+  ]
+}

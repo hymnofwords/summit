@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 112">
+<title>Two kinds of flow</title>
+<rect x="20" y="30" width="150" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="95" y="60" font-size="14" text-anchor="middle" fill="var(--dg-text)">ordinary traders</text>
+<rect x="225" y="30" width="150" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="300" y="60" font-size="14" text-anchor="middle" fill="var(--dg-text)">dealer</text>
+<rect x="430" y="30" width="150" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="505" y="60" font-size="14" text-anchor="middle" fill="var(--dg-text)">informed traders</text>
+<line x1="172" y1="55" x2="222" y2="55" stroke="var(--dg-accent)" stroke-width="2"/>
+<polygon points="222.0,55.0 213.9,58.9 213.9,51.1" fill="var(--dg-accent)"/>
+<line x1="378" y1="55" x2="428" y2="55" stroke="var(--dg-muted)" stroke-width="2"/>
+<polygon points="428.0,55.0 419.9,58.9 419.9,51.1" fill="var(--dg-muted)"/>
+<text x="198" y="100" font-size="12" text-anchor="middle" fill="var(--dg-accent)">pay the spread</text>
+<text x="402" y="100" font-size="12" text-anchor="middle" fill="var(--dg-muted)">take the edge</text>
+</svg>

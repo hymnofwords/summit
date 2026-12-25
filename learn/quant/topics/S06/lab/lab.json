@@ -1,0 +1,8 @@
+{
+  "id": "LAB-S06",
+  "topicId": "S06",
+  "title": "Twenty days and one bad one",
+  "prompt": "Find four problems in a month of paper trading, rebuild the worst day from logs and fingerprints, go back to the old release and check that it worked.",
+  "script": "lab/governance_lab.py",
+  "checkScript": "lab/check.mjs"
+}

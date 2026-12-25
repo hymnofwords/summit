@@ -1,0 +1,14 @@
+rule:       1     2     3     4     5     6     7     8     9    10    11    12
+year 1: -1.82  1.91  1.40  1.49 -1.77 -0.68  2.14  1.72  3.00 -0.77 -0.97  0.11
+year 2: -0.22 -1.18 -1.17 -0.40  0.99 -1.19 -0.48 -0.95 -0.30  0.61  0.99 -2.27
+best in year 1: rule 9, 3.00, then -0.30
+12 noise rules: winner averages 1.64, one winner in ten beats 2.36, next year -0.01
+200 noise rules: winner averages 2.80, one winner in ten beats 3.35, next year 0.02
+   share of noise winners at 2.40 or more: 85%
+500 noise rules: winner averages 3.08, one winner in ten beats 3.71, next year -0.05
+500 copies of one noise rule: the best is that rule, average 0.02
+noise, link between scores at 20 and 21 days 0.86, at 10 and 30 days 0.34
+noise, best score above 1 in 105 of 300; all neighbours still above 0.5 in 62% of those
+evolution step: ([6.0, 1.5], [1, 1.5], True) 13 4.25
+rare flag: total -5.5, skipping the five losses 9.5, skipping five random days -5.2 on average, entropy 0.29 bits
+H04 overfit_lab.py PASS

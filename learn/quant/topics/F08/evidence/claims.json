@@ -1,0 +1,107 @@
+{
+  "topic": "F08",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. The figure is schematic.",
+  "claims": [
+    {
+      "id": "F08-C1",
+      "claim": "Mean-variance frontier, CAPM and Roll's critique.",
+      "sourceType": "book",
+      "sourceCode": "BK34.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "F08-C2",
+      "claim": "Multifactor models and cross-sectional tests.",
+      "sourceType": "book",
+      "sourceCode": "BK34.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "F08-C3",
+      "claim": "Stochastic discount factor and Euler equations.",
+      "sourceType": "book",
+      "sourceCode": "BK34.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "F08-C4",
+      "claim": "Generalised method of moments and overidentification test.",
+      "sourceType": "book",
+      "sourceCode": "BK34.A",
+      "disposition": "reference"
+    },
+    {
+      "id": "F08-C5",
+      "claim": "Attenuation from estimated betas, simulated in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "F08-PBK03_15",
+      "lesson": "QT-F08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK03.15",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to F08: BK03.15 (Chapter 15 How to Think about Investing) supplements the topic's primary source."
+    },
+    {
+      "id": "F08-PBK29_06",
+      "lesson": "QT-F08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.06",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to F08: BK29.06 (Chapter 6: Behavioral finance) supplements the topic's primary source."
+    },
+    {
+      "id": "F08-PBK29_07",
+      "lesson": "QT-F08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.07",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to F08: BK29.07 (Chapter 7: Alternative interpretations for return predictability) supplements the topic's primary source."
+    },
+    {
+      "id": "F08-S_BK34_07",
+      "lesson": "QT-F08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.07",
+      "disposition": "link",
+      "destination": "QT-C06",
+      "claim": "Supporting unit BK34.07 (7 Present-value relations, PDF 269) — \"Campbell et al. · PDF 269\". Primary teaching lives in QT-C06; F08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "F08-S_BK29_05",
+      "lesson": "QT-F08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.05",
+      "disposition": "link",
+      "destination": "QT-K04",
+      "claim": "Supporting unit BK29.05 (Chapter 5: Rational theories on expected return determination, PDF 89) — \"Ilmanen · PDF 89\". Primary teaching lives in QT-K04; F08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.06: Verified Chapter 6: Behavioral finance opening (PDF p111) in quality pass.",
+      "pagesRead": [
+        111
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.07: Verified Chapter 7: Alternative interpretations for return predictability opening (PDF p135) in quality pass.",
+      "pagesRead": [
+        135
+      ]
+    }
+  ]
+}

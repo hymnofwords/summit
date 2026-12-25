@@ -1,0 +1,87 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B05",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK05",
+      "sha256Match": true,
+      "pagesRead": [
+        181,
+        185,
+        195,
+        198,
+        200,
+        205,
+        206
+      ],
+      "note": "Ch 14 OOP PDF 181, Ch 15 Using databases and SQL PDF 195-206 (foreign keys & joins PDF 206)."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified; OEBPS/ch02.html (Data Models), ch03.html (Storage/Indexes), ch07.html (Transactions) confirmed present."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B05-C1",
+      "lesson": "QT-B05.01",
+      "sourceType": "book",
+      "sourceCode": "BK05.14",
+      "disposition": "teach",
+      "claim": "Encapsulating immutable fill facts using frozen records rather than ad-hoc mutable dicts (PDF 181)."
+    },
+    {
+      "id": "B05-C2",
+      "lesson": "QT-B05.02",
+      "sourceType": "book",
+      "sourceCode": "BK05.15",
+      "disposition": "teach",
+      "claim": "Relational tables, primary keys, foreign keys (PRAGMA foreign_keys = ON), and CHECK constraints (BK05 PDF 195-205, BK37 ch02)."
+    },
+    {
+      "id": "B05-C3",
+      "lesson": "QT-B05.03",
+      "sourceType": "book",
+      "sourceCode": "BK05.15",
+      "disposition": "teach",
+      "claim": "LEFT JOIN + COALESCE aggregate pattern preserving unfilled orders (BK05 Ch 15 Using databases and SQL, foreign keys & joins PDF 206)."
+    },
+    {
+      "id": "B05-C4",
+      "lesson": "QT-B05.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.03",
+      "disposition": "teach",
+      "claim": "B-tree indexing of foreign keys and verifying index scans via EXPLAIN QUERY PLAN (BK37 ch03)."
+    },
+    {
+      "id": "B05-C5",
+      "lesson": "QT-B05.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.07",
+      "disposition": "teach",
+      "claim": "Atomic BEGIN/COMMIT/ROLLBACK transactions with parameterised SQL and payload-checked idempotent retries (BK37 ch07)."
+    },
+    {
+      "id": "B05-S_BK37_02",
+      "lesson": "QT-B05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK37.02",
+      "disposition": "link",
+      "destination": "QT-G01",
+      "claim": "Supporting unit BK37.02 (2. Data Models and Query Languages, EPUB 2 (ch02.html#ch_datamodels)) — \"Kleppmann · EPUB 2\". Primary teaching lives in QT-G01; B05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "SQLite in-memory database used for deterministic, zero-residue lab verification.",
+    "Single-writer local process assumed; distributed replication and WAL tuning come later in infrastructure topics."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

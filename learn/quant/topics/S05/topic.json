@@ -1,0 +1,41 @@
+{
+  "id": "S05",
+  "appId": "QT-S05",
+  "area": "S",
+  "title": "Performance engineering",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 16,
+  "requires": [
+    "S03",
+    "P01"
+  ],
+  "summary": "Find the slow step, do less work, and prove that a faster program gives the same fills, drops nothing and behaves in its slowest moments.",
+  "figures": [
+    {
+      "file": "figures/budget.svg",
+      "alt": "The five steps as one bar. Speeding up the small step changes nothing; halving the large one brings the total to 30."
+    },
+    {
+      "file": "figures/queues.svg",
+      "alt": "Waiting sell orders in queues by price. The next order to trade is at the front of the queue with the lowest price."
+    },
+    {
+      "file": "figures/queue.svg",
+      "alt": "The queue grows to 600,000 during a burst of 30 seconds and needs another 30 seconds to empty."
+    },
+    {
+      "file": "figures/sorted.svg",
+      "alt": "The sorted times: flat at 10, a step to 60, and a cliff to 900 for the last fifteen. The average of 25.6 lies between the steps."
+    }
+  ],
+  "exitCheck": "Require identical ordered fills, p50, p95, p99, memory and dropped-event counts. No performance gain excuses lost messages.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

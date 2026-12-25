@@ -1,0 +1,140 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D01.X1": {
+      "answer": "60.75; swapped 58.50; more than 20 units",
+      "working": "Gross 90. (90 - 9) x 0.75 = 60.75. 90 x 0.75 - 9 = 58.50. Logarithm needs 0.45q - 9 > 0, so q > 20.",
+      "needs": "Both amounts, the reason (the tax step also scales the commission when it comes second), and q strictly above 20.",
+      "fields": {
+        "net": {
+          "value": 60.75,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 58.5,
+              "feedback": "That takes the commission after keeping 75%. The commission comes off first."
+            }
+          ]
+        },
+        "swapped": {
+          "value": 58.5,
+          "tolerance": 0.005
+        },
+        "bound": {
+          "value": 20,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "The amount after commission must be above zero, not the size."
+            }
+          ]
+        }
+      }
+    },
+    "QT-D01.X2": {
+      "answer": "Left 30, right 24, value 24; no derivative at 20,000 after the repair",
+      "working": "Repair: 0.0015v up to 20,000, then 30 + 0.0012(v - 20,000). Left slope 0.0015, right slope 0.0012.",
+      "needs": "All three figures, a continuous formula, and the two different slopes.",
+      "fields": {
+        "left": {
+          "value": 30,
+          "tolerance": 0.005
+        },
+        "right": {
+          "value": 24,
+          "tolerance": 0.005
+        },
+        "at": {
+          "value": 24,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 30,
+              "feedback": "From 20,000 upwards the lower rate applies, and that includes 20,000."
+            }
+          ]
+        }
+      }
+    },
+    "QT-D01.X3": {
+      "answer": "Value 19,802.34; derivative -74,725.82; about -7.47 per basis point",
+      "working": "-4 x 25,000 / 1.06^5 = -74,725.82. Central difference with h = 0.001 agrees to within 0.5. With h = 10^-18, 0.06 + h is stored as 0.06, so the difference and the estimate are 0.",
+      "needs": "Sign, unit, a check, and the rounding explanation.",
+      "fields": {
+        "pv": {
+          "value": 19802.341581,
+          "tolerance": 0.005
+        },
+        "slope": {
+          "value": -74725.8172866,
+          "tolerance": 1
+        },
+        "perBp": {
+          "value": -7.47258172866,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D01.X4": {
+      "answer": "(a) price 50, next unit adds about 20. (b) 2,919.97",
+      "working": "R' = 80 - 0.04q = 20; the lower price applies to all 1,500 units, costing 30. 800 x 6 x (1.04)^5 x 0.5 = 2,919.97.",
+      "needs": "Both figures, the reason for the gap, and the inner factor of one half.",
+      "fields": {
+        "price": {
+          "value": 50,
+          "tolerance": 0.005
+        },
+        "marginal": {
+          "value": 20,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 50,
+              "feedback": "One more unit also lowers the price on all the other units."
+            }
+          ]
+        },
+        "slope": {
+          "value": 2919.96696576,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 5839.93393152,
+              "feedback": "Do not forget the inner derivative of r/2."
+            }
+          ]
+        }
+      }
+    },
+    "QT-D01.X5": {
+      "answer": "(a) 25 per share; 256.41. (b) at 90 and 110",
+      "working": "dy/dx = -y/x = -25. 4,000,000 / 390 - 10,000 = 256.41. At 90 slopes 0 then 1; at 110 slopes 1 then 0.",
+      "needs": "Price, exact cost, both corner points with one-sided slopes.",
+      "fields": {
+        "price": {
+          "value": 25,
+          "tolerance": 0.005
+        },
+        "cost": {
+          "value": 256.41025641,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 250,
+              "feedback": "That uses the starting price for all 10 shares. The price rises while you buy."
+            }
+          ]
+        },
+        "kinkLow": {
+          "value": 90,
+          "tolerance": 0.005
+        },
+        "kinkHigh": {
+          "value": 110,
+          "tolerance": 0.005
+        }
+      }
+    }
+  }
+}

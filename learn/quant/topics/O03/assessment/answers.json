@@ -1,0 +1,57 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-O03.X1": {
+      "answer": "About 0.942686; about 2.995%",
+      "working": "0.5 x (1/1.04 + 1/1.02) / 1.03.",
+      "needs": "Convexity.",
+      "fields": {
+        "zeroPrice": {
+          "value": 0.942686,
+          "tolerance": 0.0005
+        },
+        "yieldPct": {
+          "value": 2.995,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-O03.X2": {
+      "answer": "About 101.92 straight; about 100.97 callable",
+      "working": "Year-one values 104/1.04 = 100 and 104/1.02 = 101.96; call caps the second at 100. Add 4 and discount at 3%.",
+      "needs": "Call applied by node, after the coupon.",
+      "fields": {
+        "straight": {
+          "value": 101.92,
+          "tolerance": 0.05
+        },
+        "callable": {
+          "value": 100.97,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 101.92,
+              "feedback": "Cap each year-one continuation value at the call price of 100 before adding the coupon."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O03.X3": {
+      "answer": "Zero prices do not fix volatility",
+      "working": "Calibrate to caps or swaptions matching the call dates.",
+      "needs": "Volatility and possibly correlation named.",
+      "fields": {
+        "reason": {
+          "value": "Zero-coupon bond prices do not fix rate volatility",
+          "misconceptions": [
+            {
+              "value": "One model has a rounding bug",
+              "feedback": "A call right is an option, so its value depends on how wide future rates can spread."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

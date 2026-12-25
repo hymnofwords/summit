@@ -11,12 +11,21 @@
 /learn/books.json
 /learn/coverage/books.csv
 /scripts/build-book-registry.js
+/learn/quant/sources.private.json
+
+# Quant review logs and the authoring log stay local
+/learn/quant/REVIEW-*.md
+/learn/quant/progress.ndjson
 
 # Databases are built or supplied locally; only the source JSON is tracked
 /data/*
 !/data/Summit-Data.json
 !/data/ladder-2600.json
 !/data/project-euler.json
+!/data/leetcode-statements.json
+!/data/problem-set.json
+!/data/dsa.json
+/public/project-euler/
 
 # learn/work is authoring scratch, except the practice packs the app loads
 /learn/work/*

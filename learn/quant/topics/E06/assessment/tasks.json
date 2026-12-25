@@ -1,0 +1,69 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E06.X1",
+      "prompt": "Daily losses are recorded as non-negative numbers with mean 50. What can you promise about the share of days with a loss of 600 or more? Then say why the same argument fails for profit and loss.",
+      "fields": [
+        {
+          "name": "bound",
+          "label": "Largest possible share of days with a loss of 600 or more, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Why does the same argument fail for profit and loss?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "If one day in five had a loss of 600, what would the mean be at least?",
+        "Could a day with a large gain hide a large loss in the mean?"
+      ]
+    },
+    {
+      "id": "QT-E06.X2",
+      "prompt": "A trade has standard deviation 3 and you want a standard error of 0.02. How many independent trades? Name the assumption for this and for using a normal range.",
+      "fields": [
+        {
+          "name": "trades",
+          "label": "Independent trades needed",
+          "type": "integer",
+          "unit": "trades"
+        },
+        {
+          "name": "why",
+          "label": "The assumption for this, and for using a normal range",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The standard error is the deviation divided by the root of the number of trades.",
+        "Turn that round, and do not forget to square."
+      ]
+    },
+    {
+      "id": "QT-E06.X3",
+      "prompt": "You have 250 rows with a common pairwise correlation of 0.05. Find the effective number of rows and give a market example where adding rows barely adds information.",
+      "fields": [
+        {
+          "name": "effective",
+          "label": "Effective number of rows (1 decimal)",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "why",
+          "label": "A market example where more rows barely add information",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "With related rows, the number of rows is divided by 1 + (n − 1) × correlation.",
+        "What would happen to the answer with 2,500 rows?"
+      ]
+    }
+  ]
+}

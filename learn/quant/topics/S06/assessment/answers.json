@@ -1,0 +1,115 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S06",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-S06.X1": {
+      "explanation": "The gap is 15 - 6 = 9. The extra costs are 7 - 5 = 2. Explained: 2.5 + 2 + 3 = 7.5. Not explained: 1.5 bp a day. One step for the average of 400 values is 5 / 20 = 0.25, and 0.6 / 0.25 = 2.4. The first sentence hides the 1.5. If it is on the bad side every month, there is a mistake to find. The second sentence compares 0.6 with single values. For an average of 400 values it is an unusual distance. It does not prove a change either: with 50 inputs, some will be this far away on most days. Watch whether it stays there tomorrow.",
+      "fields": {
+        "rest": {
+          "value": 1.5,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -3.5,
+              "feedback": "The backtest had already subtracted part of the costs."
+            },
+            {
+              "value": 9,
+              "feedback": "That is the whole gap."
+            },
+            {
+              "value": 7.5,
+              "feedback": "That is the part you can explain."
+            },
+            {
+              "value": 3.5,
+              "feedback": "Did you include the extra costs?"
+            }
+          ]
+        },
+        "steps": {
+          "value": 2.4,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.12,
+              "feedback": "Compare with how much an average moves, not a single value."
+            },
+            {
+              "value": 48,
+              "feedback": "Divide the spread by the square root of the number of values."
+            }
+          ]
+        }
+      }
+    },
+    "QT-S06.X2": {
+      "explanation": "Old shares: 400 x -1.50 = -600. New shares: 150 x -2.50 = -375. Fees: -15. Together -990. Not explained: -1,250 + 990 = -260. The true time was 11:20:15, so the price was 7 seconds old, although it seemed to come from the future. First stop new orders. A restart can destroy evidence, and a search for the cause takes time while the program goes on trading. A program that starts is not a finished incident. The 150 shares are still in the account. Compare cash, shares and open orders with the broker. Play the day again and see that the old release refuses the order. Repair the clock. Look for the 260, perhaps a fill that is missing in the log. Then a named person agrees, and trading starts small.",
+      "fields": {
+        "rest": {
+          "value": -260,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 260,
+              "feedback": "Give a loss with a minus sign."
+            },
+            {
+              "value": -275,
+              "feedback": "There were fees as well."
+            },
+            {
+              "value": -635,
+              "feedback": "Did you include the shares bought in the morning?"
+            },
+            {
+              "value": -990,
+              "feedback": "That is the part you can explain."
+            }
+          ]
+        },
+        "age": {
+          "value": 7,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -5,
+              "feedback": "This is what our clock says. Was it right?"
+            },
+            {
+              "value": 5,
+              "feedback": "The clock was wrong. Work out the true time first."
+            },
+            {
+              "value": -17,
+              "feedback": "If a clock is behind, is the true time earlier or later?"
+            },
+            {
+              "value": 12,
+              "feedback": "That is the fault of the clock, not the age of the price."
+            }
+          ]
+        },
+        "first": {
+          "value": "stop",
+          "misconceptions": [
+            {
+              "value": "restart",
+              "feedback": "What could be lost, and what goes on happening?"
+            },
+            {
+              "value": "cause",
+              "feedback": "What does the program do while you read?"
+            },
+            {
+              "value": "repair",
+              "feedback": "This changes the evidence."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

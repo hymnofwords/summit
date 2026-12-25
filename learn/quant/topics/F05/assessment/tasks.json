@@ -1,0 +1,64 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F05.X1",
+      "prompt": "From 400 observations: autocovariances at lags 0, 1, 2 and 3 are 2.0, 0.6, 0.2 and 0. Compute the Newey-West long-run variance with L = 3 and the standard error of the mean. Compare with the naive one.",
+      "fields": [
+        {
+          "name": "lrv",
+          "label": "Newey-West long-run variance",
+          "type": "number"
+        },
+        {
+          "name": "se",
+          "label": "Standard error from it (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "naive",
+          "label": "Naive standard error (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Compare the two standard errors",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The weights for lags 1, 2 and 3 fall in equal steps: with L = 3 the first is 3/4.",
+        "Every lag counts twice, before and after. Divide by 400 and take the root at the end."
+      ]
+    },
+    {
+      "id": "QT-F05.X2",
+      "prompt": "You have three years of daily 10-day returns. About how many independent observations do you have, and how would you split training and test data?",
+      "fields": [
+        {
+          "name": "independent",
+          "label": "About how many independent observations (nearest whole number)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "How would you split training and test data?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Two results that start one day apart share nine of their ten days.",
+        "Around the split, which training results reach into the test period?"
+      ]
+    },
+    {
+      "id": "QT-F05.X3",
+      "prompt": "A 60-day correlation moved from 0.4 to 0.6. Describe two checks before calling it a change in behaviour.",
+      "hints": [
+        "How much would this number move by chance if nothing had changed? Use the 60 days.",
+        "Which old days left the window, and which new ones came in?"
+      ]
+    }
+  ]
+}

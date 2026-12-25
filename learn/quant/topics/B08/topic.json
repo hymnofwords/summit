@@ -1,0 +1,44 @@
+{
+  "id": "B08",
+  "appId": "QT-B08",
+  "area": "B",
+  "title": "Clocks in data",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 8,
+  "requires": [
+    "B07"
+  ],
+  "summary": "Keep apart when something happened, when it was published and when you could act, so that no decision uses a number from its own future.",
+  "figures": [
+    {
+      "file": "figures/three-times.svg",
+      "alt": "One profit figure on a timeline: the period it describes, the moment it was published, and the next open."
+    },
+    {
+      "file": "figures/repeated-hour.svg",
+      "alt": "Two rows: the New York clock runs through one o'clock twice while UTC moves steadily."
+    },
+    {
+      "file": "figures/bar-label.svg",
+      "alt": "A five-minute bar stamped at its start leaks its close; stamped at its end it does not."
+    },
+    {
+      "file": "figures/windows.svg",
+      "alt": "Three windows over six days. Only the one ending at day 5 is known before day 6."
+    },
+    {
+      "file": "figures/asof.svg",
+      "alt": "Signals for A and B on separate lines. The 09:35 decision takes A's signal; at 09:50 A's signal is too old and B's fresh one does not help."
+    }
+  ],
+  "exitCheck": "A late revision, repeated local hour and market holiday cannot create a future observation.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

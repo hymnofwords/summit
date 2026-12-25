@@ -1,0 +1,98 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-G03.X1",
+      "prompt": "Closes 120, then 62 after a two for one split, with a dividend of 1 per new share going ex the same day. Give the total return.",
+      "title": "Split and dividend together",
+      "fields": [
+        {
+          "name": "totalReturnPct",
+          "label": "Total return",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Convert one old share into its new share count before adding the cash dividend.",
+        "Compare total ending value (new shares plus cash dividend) with the old close."
+      ]
+    },
+    {
+      "id": "QT-G03.X2",
+      "prompt": "You hold 75 shares through a 3 for 2 split. The new price is 40. What do you hold, including cash in lieu?",
+      "title": "Fractional share after a split",
+      "fields": [
+        {
+          "name": "shares",
+          "label": "Whole shares held",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "cashInLieu",
+          "label": "Cash in lieu",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Multiply the old share count by the split ratio and separate the whole part from the fraction.",
+        "Value the leftover fractional share at the post-split price."
+      ]
+    },
+    {
+      "id": "QT-G03.X3",
+      "prompt": "A backtest uses dividend-adjusted prices and also adds dividend cash. Which way is the error, and how do you show it with one ex-date?",
+      "title": "Adjusted prices plus dividend cash",
+      "fields": [
+        {
+          "name": "direction",
+          "label": "Which way does this error push returns?",
+          "type": "choice",
+          "options": [
+            "Returns overstated by about the dividend yield",
+            "Returns understated by about the dividend yield",
+            "No bias"
+          ]
+        },
+        {
+          "name": "test",
+          "label": "How do you show it with one ex-date?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Trace one ex-date and ask how many times the dividend entered total wealth.",
+        "Check whether dividend-adjusted prices already reflect the payout."
+      ]
+    },
+    {
+      "id": "QT-G03.X4",
+      "prompt": "Name two calculations that change when a later split is applied to history and one that does not.",
+      "title": "Back-adjusted history",
+      "fields": [
+        {
+          "name": "unchanged",
+          "label": "Which calculation does NOT change when a later split is applied to history?",
+          "type": "choice",
+          "options": [
+            "Ratio of two prices before the split",
+            "Price filter threshold",
+            "Share count bought from fixed cash"
+          ]
+        },
+        {
+          "name": "changed",
+          "label": "Explain why the other two change.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Rescaling all past prices by a constant factor cancels out in ratios.",
+        "Check what happens to fixed dollar filters and fixed-cash share counts."
+      ]
+    }
+  ]
+}

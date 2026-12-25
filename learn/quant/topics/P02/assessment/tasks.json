@@ -1,0 +1,126 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P02.X1",
+      "prompt": "Bid 249.90, ask 250.10. A buy trades at 250.08. Ten seconds later the mid is 250.05. Give quoted, effective and realised spreads.",
+      "title": "Three spread measures",
+      "fields": [
+        {
+          "name": "quoted",
+          "label": "Quoted spread",
+          "type": "number"
+        },
+        {
+          "name": "effective",
+          "label": "Effective spread",
+          "type": "number"
+        },
+        {
+          "name": "realised",
+          "label": "Realised spread",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Start from the quote midpoint to measure effective and realised spreads.",
+        "Remember that effective and realised spreads double the signed distance from the midpoint."
+      ]
+    },
+    {
+      "id": "QT-P02.X2",
+      "prompt": "Express the quoted spread of the previous task in basis points.",
+      "title": "Quoted spread in basis points",
+      "fields": [
+        {
+          "name": "quotedBp",
+          "label": "Quoted spread",
+          "type": "number",
+          "unit": "bp"
+        }
+      ],
+      "hints": [
+        "Divide the full quoted spread by the midpoint, then convert to basis points.",
+        "One percent equals 100 basis points."
+      ]
+    },
+    {
+      "id": "QT-P02.X3",
+      "prompt": "Volume is 9,000 at 11:00 (usual 12,000) and 40,000 at 15:25 (usual 25,000). Which is unusually busy, and by what factor?",
+      "title": "Relative intraday activity",
+      "fields": [
+        {
+          "name": "busier",
+          "label": "Which time is unusually busy?",
+          "type": "choice",
+          "options": [
+            "15:25",
+            "11:00"
+          ]
+        },
+        {
+          "name": "factor1525",
+          "label": "Factor at 15:25",
+          "type": "number"
+        },
+        {
+          "name": "factor1100",
+          "label": "Factor at 11:00",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Divide each interval’s volume by its own usual volume for that time of day.",
+        "Compare the two relative ratios rather than raw share counts."
+      ]
+    },
+    {
+      "id": "QT-P02.X4",
+      "prompt": "A trade prints above the mid. Which sign does the quote rule give, and name one way this can be wrong.",
+      "title": "Trade sign from quote rule",
+      "fields": [
+        {
+          "name": "sign",
+          "label": "Signed trade direction (+1 or −1)",
+          "type": "integer"
+        },
+        {
+          "name": "failure",
+          "label": "Name one way the quote rule can misclassify a trade.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Trades above the midpoint are classified as buyer-initiated under the quote rule.",
+        "Consider hidden midpoint orders or rapid quote updates that lag behind trades."
+      ]
+    },
+    {
+      "id": "QT-P02.X5",
+      "prompt": "The value stays at 50.00. Each trade is at 49.99 or 50.01 with equal chance. The last price change was +0.02. What can the next change be, with what chances, and what is its average? What does this say about successive changes?",
+      "title": "Bid-ask bounce",
+      "fields": [
+        {
+          "name": "avgNext",
+          "label": "Average next price change",
+          "type": "number"
+        },
+        {
+          "name": "relation",
+          "label": "Relationship between successive changes",
+          "type": "choice",
+          "options": [
+            "Negatively related (bid-ask bounce)",
+            "Positively related (momentum)",
+            "Unrelated"
+          ]
+        }
+      ],
+      "hints": [
+        "After landing at the high price, list both possible next trade prices and their changes.",
+        "Average those two equally likely next changes to see the sign of serial dependence."
+      ]
+    }
+  ]
+}

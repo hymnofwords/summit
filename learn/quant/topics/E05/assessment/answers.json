@@ -1,0 +1,66 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E05.X1": {
+      "answer": "Mean 0.2, variance 9.76",
+      "working": "Within 0.6x4 + 0.4x16 = 8.8; between 0.6x0.64 + 0.4x1.44 = 0.96.",
+      "needs": "Both parts.",
+      "fields": {
+        "mean": {
+          "value": 0.2,
+          "tolerance": 0.005
+        },
+        "within": {
+          "value": 8.8,
+          "tolerance": 0.005
+        },
+        "between": {
+          "value": 0.96,
+          "tolerance": 0.005
+        },
+        "total": {
+          "value": 9.76,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 8.8,
+              "feedback": "That is only the within part. The two means also differ."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E05.X2": {
+      "answer": "13; not possible",
+      "working": "9 + 16 - 12. Determinant 1 - 1.458 - 2.43 < 0, so some combination has negative variance.",
+      "needs": "A reason beyond each entry being in range.",
+      "fields": {
+        "total": {
+          "value": 13,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 25,
+              "feedback": "Add the term 2 × correlation × the two standard deviations."
+            },
+            {
+              "value": 37,
+              "feedback": "The correlation is negative, so that term takes variance away."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E05.X3": {
+      "answer": "Covariance 0; dependent",
+      "working": "E[XY] = 0 by symmetry, E[X] = 0; but Y is fixed by X.",
+      "needs": "Zero covariance not taken as independence.",
+      "fields": {
+        "cov": {
+          "value": 0,
+          "tolerance": 0.005
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+<title>Profit against quantity, breaking even at 15 units</title>
+<line x1="60" y1="20" x2="60" y2="200" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="60" y1="130" x2="450" y2="130" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="60" y1="178" x2="420" y2="50" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<circle cx="195" cy="130" r="5" fill="var(--dg-accent)"/>
+<text x="45" y="183" font-size="14" text-anchor="end" fill="var(--dg-text)">−6</text>
+<text x="45" y="135" font-size="14" text-anchor="end" fill="var(--dg-text)">0</text>
+<text x="200" y="152" font-size="14" fill="var(--dg-text)">15 units</text>
+<text x="450" y="152" font-size="13" text-anchor="end" fill="var(--dg-muted)">quantity</text>
+<text x="72" y="30" font-size="13" fill="var(--dg-muted)">profit</text>
+</svg>

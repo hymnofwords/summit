@@ -1,0 +1,88 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B10",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-B10.X1": {
+      "explanation": "Store the code, the tests and the settings: src/metrics.py, tests/test_metrics.py and configs/v1.json. Keep out the licensed 4 GB data file, the .env file with the key, and the chart, which the script can make again. By convention a program returns exit code 0 on success and another number on failure. A shared manifest needs no personal paths: the file name and its SHA-256 are enough.\n\nA relative path such as open(\"data/prices.csv\") is looked up from the folder where you start the program. Inside the project folder it works by luck. Started from another folder, by a colleague or by a scheduled job, it fails or, worse, finds another file with the same name. A test run from another folder shows the problem at once.",
+      "fields": {
+        "trackedCount": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Check each item once more: is it small, free of secrets and licences, and not made by a script?"
+            },
+            {
+              "value": 6,
+              "feedback": "Three of these should not be shared or can be made again."
+            }
+          ]
+        },
+        "ignoredCount": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "Look for the licensed file, the secret and the file that a script can make again."
+            }
+          ]
+        },
+        "successExitCode": {
+          "value": 0,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "By convention that value reports a failure."
+            }
+          ]
+        },
+        "pathsInManifest": {
+          "value": 0,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "A full path shows your folder names and is wrong on every other computer."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B10.X2": {
+      "explanation": "(a) n_obs is equal. mean_ret differs by 0.000000000001 (1e-12), well inside the tolerance of 1e-9; such small differences can come from adding floats in another order. worst_day differs by 0.0310 − 0.0287 = 0.0023, far outside. So one metric breaks the rule.\n\n(b) The input hash and the seed are equal, and the script version is not. Look there first.\n\n(c) The claim does not follow. The same data and seed give the same result only if the code and its packages are the same too. Version v4 may, for example, treat a gap or the first day differently, which can change the worst day and leave the mean almost untouched. Run v3 and v4 on one computer. If they differ there, the code is the cause: read the changes, find the day that v3 reports as −0.0310, and check it by hand. If they agree, compare the package versions, and add them to the manifest because they were missing.",
+      "fields": {
+        "outside": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "Compare the difference in mean_ret with the written tolerance."
+            },
+            {
+              "value": 0,
+              "feedback": "One of the differences is much larger than the tolerance."
+            }
+          ]
+        },
+        "worstDiff": {
+          "value": 0.0023,
+          "tolerance": 1e-05,
+          "misconceptions": [
+            {
+              "value": 0.0597,
+              "feedback": "Both values are losses, so subtract the sizes."
+            },
+            {
+              "value": 0.23,
+              "feedback": "That is the difference in percent. The table uses fractions."
+            }
+          ]
+        },
+        "cause": {
+          "value": "script version"
+        }
+      }
+    }
+  }
+}

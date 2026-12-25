@@ -1,0 +1,52 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D08.X1",
+      "prompt": "Maximise 0.05x + 0.04y with x + y <= 50, x <= 30, y <= 40, both non-negative. List the corners and give the best.",
+      "fields": [
+        {
+          "name": "x",
+          "label": "Best x",
+          "type": "number"
+        },
+        {
+          "name": "y",
+          "label": "Best y",
+          "type": "number"
+        },
+        {
+          "name": "value",
+          "label": "Best value",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "List the corners and their values",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Draw the allowed area. The best point is at one of its corners.",
+        "Find where x + y = 50 meets each of the other two limits."
+      ]
+    },
+    {
+      "id": "QT-D08.X2",
+      "prompt": "Classify each rule as convex or not and justify: variance at most 0.1; variance at least 0.02; each holding is 0 or at least 100; sum of absolute trades at most 500.",
+      "hints": [
+        "Take two allowed points. Is every point between them allowed as well?",
+        "For the holdings rule, look halfway between 0 and 100."
+      ]
+    },
+    {
+      "id": "QT-D08.X3",
+      "prompt": "A solver returns 'infeasible' just before the open. Give two likely causes and say what the trading system should do.",
+      "hints": [
+        "The solver says that no portfolio obeys all rules at once. Which rules could be fighting each other?",
+        "Check whether yesterday's portfolio already breaks a limit."
+      ]
+    }
+  ]
+}

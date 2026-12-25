@@ -1,0 +1,30 @@
+{
+  "id": "P04",
+  "appId": "QT-P04",
+  "version": 1,
+  "title": "Clustered order flow",
+  "needs": [
+    "P03",
+    "I03"
+  ],
+  "skill": "Model events that arrive in bursts, check the model against the data, and keep daily patterns apart from true clustering.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "S04",
+  "appId": "QT-S04",
+  "area": "S",
+  "title": "Paper order management",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 23,
+  "requires": [
+    "S03",
+    "J07"
+  ],
+  "summary": "Check an order before it leaves, reserve the money while it waits, compare your books with the broker, and resume after a halt only when everything matches.",
+  "figures": [
+    {
+      "file": "figures/gross-limit.svg",
+      "alt": "A bar of 20,000, 12,000 and 10,000 already in place, and a new order of 9,000 that passes the limit of 50,000."
+    },
+    {
+      "file": "figures/reserve.svg",
+      "alt": "Cash split into reserved and free after each event; the reserve is released only when the broker confirms."
+    },
+    {
+      "file": "figures/two-books.svg",
+      "alt": "Your books and the broker's side by side; a gap of 100 shares and 2,010 in cash points to one missing fill."
+    },
+    {
+      "file": "figures/gate.svg",
+      "alt": "A gate with six checks; the system stays halted until all six are passed."
+    },
+    {
+      "file": "figures/repeats.svg",
+      "alt": "Repeated fills per day: two or three on most days, and thirty on the last."
+    }
+  ],
+  "exitCheck": "Inject a rejected hedge, stale book, duplicate report, halt and restart. Resume only after matching cash, position and outstanding orders.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

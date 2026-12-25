@@ -1,0 +1,13 @@
+sheet_split: best_after_row=3 sums=[76.0, 58.0, 10.0, 58.0, 62.8]
+sheet_no_split: train_sse=106 later_sse=111
+sheet_one_split: train_sse=10 later_sse=23
+sheet_six_leaves: train_sse=0 later_sse=59
+sheet_boost_round1: model=[1.0, -3.0] train_sse=34
+sheet_boost_round2: model=[2.0, -4.0] train_sse=16
+sheet_probs_model: brier=0.260 logloss=0.725
+sheet_probs_base_rate: brier=0.250 logloss=0.693
+sheet_probs_repaired: brier=0.240 logloss=0.673
+bagging_variance: single=0.2034 -> bagged=0.0096
+oob_leak_demo: random_oob_acc=0.800 vs chrono_holdout_acc=0.590
+calibration: honest(brier=0.250, ll=0.693) vs overconf_0.85(brier=0.372, ll=1.030)
+R04 ensembles_lab.py PASS

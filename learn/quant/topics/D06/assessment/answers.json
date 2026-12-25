@@ -1,0 +1,38 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D06.X1": {
+      "answer": "36/21 = 1.714; residuals 0.286, -0.429, 0.143",
+      "working": "x.y = 36, x.x = 21; x.r = 0.286 - 0.857 + 0.571 = 0.",
+      "needs": "Multiplier, residuals and check.",
+      "fields": {
+        "slope": {
+          "value": 1.71428571429,
+          "tolerance": 0.001
+        },
+        "r1": {
+          "value": 0.285714285714,
+          "tolerance": 0.002
+        },
+        "r2": {
+          "value": -0.428571428571,
+          "tolerance": 0.002
+        },
+        "r3": {
+          "value": 0.142857142857,
+          "tolerance": 0.002
+        }
+      }
+    },
+    "QT-D06.X2": {
+      "answer": "Only the sum, 1, and the fitted values are determined",
+      "working": "Any pair summing to 1 fits equally.",
+      "needs": "Remove or combine the copy; make no claim about separate effects."
+    },
+    "QT-D06.X3": {
+      "answer": "w = (1, -1) gives -1",
+      "working": "1 + 1 - 2 x 1.5 = -1. Entries probably from different samples or typed by hand.",
+      "needs": "Negative variance and a cause."
+    }
+  }
+}

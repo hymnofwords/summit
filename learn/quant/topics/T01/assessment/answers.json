@@ -1,0 +1,68 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-T01.X1": {
+      "answer": "4,964; 75; rule out two",
+      "working": "73 × 68 = 73 × 70 - 73 × 2 = 4964. 87 / 1.16 = 75. With one ruled out: 2/3 - 2/3 = 0; with two: 1 - 1/2 = 0.5.",
+      "needs": "All three, with a check; zero average is not positive.",
+      "fields": {
+        "prod": {
+          "value": 4964,
+          "tolerance": 0.001
+        },
+        "old": {
+          "value": 75,
+          "tolerance": 0.001
+        },
+        "rule": {
+          "value": 2
+        }
+      }
+    },
+    "QT-T01.X2": {
+      "answer": "10 no, 11 yes; 20",
+      "working": "Total 7w - 45: 10 needs w = 55/7; 11 gives w = 8. Four chains of 10 numbers, at most 5 each; 1-4, 9-12, 17-20, 25-28, 33-36 achieves 20.",
+      "needs": "Both an upper argument and an example.",
+      "fields": {
+        "most": {
+          "value": 20
+        }
+      }
+    },
+    "QT-T01.X3": {
+      "answer": "58/35, about 1.66",
+      "working": "Backward induction over chips left, taking the larger of 0 and the average of drawing.",
+      "needs": "State, stop option and value.",
+      "fields": {
+        "value": {
+          "value": 1.657143,
+          "tolerance": 0.006
+        }
+      }
+    },
+    "QT-T01.X4": {
+      "answer": "K = 0: 7; K = 4: 4; O(n) time and memory",
+      "working": "Count earlier running positions equal to current position minus K; start the dictionary with 0 seen once.",
+      "needs": "Correct code, both counts, costs and a test against a slow version or an edge case.",
+      "fields": {
+        "k0": {
+          "value": 7
+        },
+        "k4": {
+          "value": 4
+        }
+      }
+    },
+    "QT-T01.X5": {
+      "answer": "31/35",
+      "working": "A chance cannot exceed 1. The events overlap, so chances cannot be added. Product is odd only if all three are odd: C(4,3) = 4 of C(7,3) = 35.",
+      "needs": "Reason it fails, what survives, right value.",
+      "fields": {
+        "chance": {
+          "value": 0.885714,
+          "tolerance": 0.005
+        }
+      }
+    }
+  }
+}

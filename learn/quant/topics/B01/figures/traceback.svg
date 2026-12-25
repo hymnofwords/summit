@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 170">
+<title>Read a traceback from the last line upwards</title>
+<rect x="20" y="14" width="420" height="142" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="36" y="42" font-size="14" text-anchor="start" fill="var(--dg-text)">Traceback (most recent call last):</text>
+<text x="36" y="68" font-size="14" text-anchor="start" fill="var(--dg-text)">File "ticket.py", line 4</text>
+<text x="54" y="94" font-size="14" text-anchor="start" fill="var(--dg-text)">quantity = int(quantity_text)</text>
+<text x="36" y="138" font-size="14" text-anchor="start" fill="var(--dg-accent)">ValueError: invalid literal ... 'forty'</text>
+<text x="470" y="68" font-size="14" text-anchor="start" fill="var(--dg-text)">3. where</text>
+<text x="470" y="94" font-size="14" text-anchor="start" fill="var(--dg-text)">2. which line</text>
+<text x="470" y="138" font-size="14" text-anchor="start" fill="var(--dg-accent)">1. what (start here)</text>
+<line x1="464" y1="64" x2="330" y2="64" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="330,64 338.1,67.9 338.1,60.1" fill="var(--dg-edge)"/>
+<line x1="464" y1="90" x2="330" y2="90" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="330,90 338.1,93.9 338.1,86.1" fill="var(--dg-edge)"/>
+<line x1="464" y1="134" x2="360" y2="134" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="360,134 368.1,137.9 368.1,130.1" fill="var(--dg-edge)"/>
+</svg>

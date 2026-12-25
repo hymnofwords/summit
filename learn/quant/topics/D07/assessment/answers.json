@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D07.X1": {
+      "answer": "(8, 5); [[6,1],[1,2]]; 8.8",
+      "working": "(6x + y, x + 2y); 8 x 0.6 + 5 x 0.8.",
+      "needs": "All three.",
+      "fields": {
+        "gx": {
+          "value": 8,
+          "tolerance": 0.005
+        },
+        "gy": {
+          "value": 5,
+          "tolerance": 0.005
+        },
+        "rate": {
+          "value": 8.8,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 13,
+              "feedback": "Multiply each part of the gradient by the matching part of the direction."
+            }
+          ]
+        }
+      }
+    },
+    "QT-D07.X2": {
+      "answer": "No, a saddle",
+      "working": "f(t, t) = -2t^2 while f(t, 0) = t^2.",
+      "needs": "Two directions with opposite signs."
+    },
+    "QT-D07.X3": {
+      "answer": "0.1 and 0.9; 0.009",
+      "working": "0.09 w1 = 0.01 w2.",
+      "needs": "Multiplier read as the change in half-variance per extra unit of budget.",
+      "fields": {
+        "w1": {
+          "value": 0.1,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.9,
+              "feedback": "The riskier asset gets the smaller weight."
+            }
+          ]
+        },
+        "w2": {
+          "value": 0.9,
+          "tolerance": 0.005
+        },
+        "lambda": {
+          "value": 0.009,
+          "tolerance": 0.0005
+        }
+      }
+    }
+  }
+}

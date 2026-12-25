@@ -1,0 +1,104 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R07",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R07.X1",
+      "title": "Masks, padding and money",
+      "kind": "transfer",
+      "prompt": "(a) An attention layer reads 5 steps. Each step may use itself and earlier steps. (b) At the second step the scores for steps 1 and 2 are equal. Their values are 4 and 8, and the third value is 30. The mask is correct. (c) A causal convolution has a window of width 4. (d) A pretrained model earns 18,000 a year more than a linear model, before computing costs. It costs 23,000 a year to run, and the linear model costs 1,200.",
+      "fields": [
+        {
+          "name": "blocked",
+          "label": "Blocked pairs in the attention layer",
+          "type": "integer",
+          "unit": "pairs"
+        },
+        {
+          "name": "att",
+          "label": "Attention result at the second step",
+          "type": "number"
+        },
+        {
+          "name": "pad",
+          "label": "Extra values needed in front of the series",
+          "type": "integer",
+          "unit": "values"
+        },
+        {
+          "name": "net",
+          "label": "Yearly advantage of the pretrained model after costs",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "label",
+          "label": "Nobody can say until when the pretraining data ran. What do you write beside a good backtest of this model, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Row 1 may see one step, row 2 two steps, and so on.",
+        "With a correct mask, equal scores give equal weights to the steps that are allowed.",
+        "Advantage = extra gain − own cost + cost of the model it replaces."
+      ],
+      "rubric": [
+        "Uses a clear label such as exploratory.",
+        "Gives the reason: overlap between pretraining data and test period cannot be ruled out.",
+        "Says what would be better evidence, for example forecasts recorded from now on."
+      ]
+    },
+    {
+      "id": "QT-R07.X2",
+      "title": "Read a leak test",
+      "kind": "transfer",
+      "prompt": "You run a model on ten steps, then replace all inputs from step 7 on by nonsense and run it again. Outputs before: steps 1 to 5 as below, step 6 = 0.10, step 7 = 0.50, step 8 = 0.40. Outputs after: steps 1 to 5 exactly as before, step 6 = 0.14, step 7 = 0.90, step 8 = 0.10. Steps 9 and 10 change as well. The team writes: \"Test passed. Only 5 of 10 outputs moved, all near the change.\"",
+      "fields": [
+        {
+          "name": "first",
+          "label": "First output that must not have moved but did",
+          "type": "integer",
+          "unit": "step"
+        },
+        {
+          "name": "allowed",
+          "label": "How many outputs were allowed to change?",
+          "type": "integer",
+          "unit": "outputs"
+        },
+        {
+          "name": "ahead",
+          "label": "If the cause is a window, how many steps does it look ahead?",
+          "type": "integer",
+          "unit": "steps"
+        },
+        {
+          "name": "cause",
+          "label": "Which cause fits this pattern best?",
+          "type": "choice",
+          "options": [
+            "A centred window of width 3",
+            "Scaling with the average of the full series",
+            "A correct causal model"
+          ]
+        },
+        {
+          "name": "text",
+          "label": "Correct the team's sentence and say what to do with the old backtest results.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "An output at step t may use inputs up to step t.",
+        "Ask how far back from step 7 the change reaches."
+      ],
+      "rubric": [
+        "Says that the test failed, and names step 6.",
+        "Says that the old results are not valid, however small the change.",
+        "Fixes the window and repeats the test and the backtest."
+      ]
+    }
+  ]
+}

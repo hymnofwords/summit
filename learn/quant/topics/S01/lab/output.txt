@@ -1,0 +1,12 @@
+first three IDs read as ordinary numbers: [9007199254740992, 9007199254740992, 9007199254740996] | different IDs left: 2
+  9007199254740992: price 4130 -> 413000, money 4130.00
+  9007199254740993: price 4125 -> 412500, money 12375.00
+  9007199254740995: price 1999 -> 199900, money 799.60
+  9007199254740997: price 200550 -> 200550, money 200.55
+  9007199254740999: set aside, unknown field ['rebate_ticks']
+  9007199254741001: set aside, price_ticks is not a whole number
+kept: 4 records, 450 shares, money 17505.15
+a second conversion without a version check: 41250000 ticks, a price of 4,125.00
+rebate missed if the unknown field is ignored: 0.25
+instrument and quote records: good ones read, bad ones set aside
+S01 contracts_lab.py PASS

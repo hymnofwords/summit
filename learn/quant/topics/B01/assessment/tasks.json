@@ -1,0 +1,123 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-B01.X1",
+      "prompt": "Write a script that asks for a number of contracts (whole number), a price move in points and a cash value per point per contract, then prints the cash result with two decimals. Run it from a clean process with 6, -1.75 and 20. Then, without editing the file, run it with 9, -1.75 and 20. Give the code and both outputs.",
+      "fields": [
+        {
+          "name": "first",
+          "label": "Output for 6, -1.75 and 20",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "second",
+          "label": "Output for 9, -1.75 and 20",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Your code",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "input() gives you text. Which of the three values is a whole number, and which are decimals?",
+        "Multiply the first case by hand before you run the script."
+      ]
+    },
+    {
+      "id": "QT-B01.X2",
+      "prompt": "Without running it, say what this prints when the user types 18 and then 5, and why: a = input()   b = input()   print(a + b)   print(int(a) + int(b))   print(a * 2)",
+      "fields": [
+        {
+          "name": "joined",
+          "label": "What print(a + b) shows",
+          "type": "integer"
+        },
+        {
+          "name": "added",
+          "label": "What print(int(a) + int(b)) shows",
+          "type": "integer"
+        },
+        {
+          "name": "repeated",
+          "label": "What print(a * 2) shows",
+          "type": "integer"
+        },
+        {
+          "name": "why",
+          "label": "Why does each line print what it does?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "input() returns text, so + joins the two pieces of text.",
+        "a is still text, so * 2 repeats it."
+      ]
+    },
+    {
+      "id": "QT-B01.X3",
+      "prompt": "A script has these lines: units = 36 / cost = 4.75 / spend = units * cost / units = 50 / print(spend). State the output and explain it. Then give the change needed to print the spend for 50 units.",
+      "fields": [
+        {
+          "name": "printed",
+          "label": "What the script prints",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "fixed",
+          "label": "What it prints after your change, for 50 units",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Explain the output and give the change needed",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Python runs the lines from top to bottom. What was units when spend was calculated?",
+        "Changing units later does not change a result that has already been stored."
+      ]
+    },
+    {
+      "id": "QT-B01.X4",
+      "prompt": "A run ends with: File \"ticket.py\", line 7, in <module> / total = quantity * price / TypeError: can't multiply sequence by non-int of type 'float'. Line 4 is quantity = input(\"Quantity: \") and line 5 is price = float(input(\"Price: \")). Say which value is wrong, which line to fix, and how.",
+      "hints": [
+        "The last line of the message names a type. Which of the two values still has that type?",
+        "The line that fails is not always the line that is wrong. Where was that value made?"
+      ]
+    },
+    {
+      "id": "QT-B01.X5",
+      "prompt": "In a notebook, cell A is rate = 3, cell B is charge = 40 * rate, cell C is print(charge). You run A, B, C. You then edit A to rate = 7, run A, and run only C. What prints? What prints after Restart and run all? Explain the difference.",
+      "fields": [
+        {
+          "name": "first",
+          "label": "What prints after editing A, running A, then only C",
+          "type": "number"
+        },
+        {
+          "name": "clean",
+          "label": "What prints after Restart and run all",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Explain the difference between the two runs",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Which cell would have to run for charge to change?",
+        "\"Restart and run all\" forgets everything and starts at the top."
+      ]
+    }
+  ]
+}

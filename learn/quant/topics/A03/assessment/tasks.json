@@ -1,0 +1,198 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A03.X1",
+      "prompt": "A price goes from 80 up 15% and then down 15%. Give the price after each step, the total return, and say what each percentage was a percentage of. Then state the rise that would take the final price back to 80.",
+      "fields": [
+        {
+          "name": "afterUp",
+          "label": "Price after the 15% rise",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "afterDown",
+          "label": "Price after the 15% fall",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "total",
+          "label": "Total return, in percent (2 decimals, a loss is negative)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "riseBack",
+          "label": "Rise needed from the final price back to 80, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "What was each percentage a percentage of?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The second 15% is taken of a different number from the first.",
+        "For the way back, start from the lower price and ask what share of it is missing."
+      ]
+    },
+    {
+      "id": "QT-A03.X2",
+      "prompt": "A rate moves from 2.4% to 3.0%. Give the change in percentage points, in basis points, and as a percentage change. Explain why 'the rate rose 0.6%' is a risky sentence.",
+      "fields": [
+        {
+          "name": "points",
+          "label": "Change in percentage points",
+          "type": "number",
+          "unit": "points"
+        },
+        {
+          "name": "bp",
+          "label": "Change in basis points",
+          "type": "number",
+          "unit": "bp"
+        },
+        {
+          "name": "relative",
+          "label": "Change as a percentage of the old rate, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Why is 'the rate rose 0.6%' a risky sentence?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Subtract the two rates for one answer. Compare with the old rate for the other.",
+        "One percentage point is 100 basis points."
+      ]
+    },
+    {
+      "id": "QT-A03.X3",
+      "prompt": "Your account holds 40,000. The fee is 8 basis points of traded value. You buy 250 shares at 36 and later sell all of them at 35. Give each fee and the net cash result with its sign.",
+      "fields": [
+        {
+          "name": "buyFee",
+          "label": "Fee on the purchase",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "sellFee",
+          "label": "Fee on the sale",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "net",
+          "label": "Net cash result (a loss is negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Show how you got the net result.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The fee is charged on what you trade, not on the account. Work out the value of each trade.",
+        "Add both fees, then combine them with what the price did to your 250 shares."
+      ]
+    },
+    {
+      "id": "QT-A03.X4",
+      "prompt": "An account falls 36%. What gain is needed to recover? If it then earns a steady 2% per month with no costs, after how many whole months is it back?",
+      "fields": [
+        {
+          "name": "gain",
+          "label": "Gain needed to recover, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "months",
+          "label": "Whole months until the account is back",
+          "type": "integer",
+          "unit": "months"
+        },
+        {
+          "name": "why",
+          "label": "Show the check for the month before the one you chose, and for that month.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "A 36% gain on the smaller amount does not win back a 36% loss.",
+        "Avoid adding 2% of the same amount each month. The gain compounds."
+      ]
+    },
+    {
+      "id": "QT-A03.X5",
+      "prompt": "You start with 500 and it grows to 550. You deposit 450. The 1,000 then falls to 950. Give the chained return of the holding and your profit or loss in cash. Explain why they tell different stories.",
+      "fields": [
+        {
+          "name": "chained",
+          "label": "Chained return of the holding, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "profit",
+          "label": "Your profit or loss in cash (a loss is negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Why do the two figures tell different stories?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply 1.10 by 0.95. Do not subtract the percentages.",
+        "The 450 you deposited is your own money, not profit."
+      ]
+    },
+    {
+      "id": "QT-A03.X6",
+      "prompt": "In 15 minutes you traded 4,500 shares while the market traded 90,000. In the next period you traded 1,500 while the market traded 10,000. Give your rate in shares per minute for the first period, your participation in the first period, and your participation over both periods together.",
+      "fields": [
+        {
+          "name": "rate",
+          "label": "Your rate in the first period",
+          "type": "number",
+          "unit": "shares per minute"
+        },
+        {
+          "name": "first",
+          "label": "Your participation in the first period, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "both",
+          "label": "Your participation over both periods, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Why is the combined figure not the average of the two periods?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Participation is your shares divided by everybody's shares in the same time.",
+        "For both periods together, add the shares first and divide once."
+      ]
+    }
+  ]
+}

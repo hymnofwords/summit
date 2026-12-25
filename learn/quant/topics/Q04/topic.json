@@ -1,0 +1,30 @@
+{
+  "id": "Q04",
+  "appId": "QT-Q04",
+  "version": 1,
+  "title": "Inventory-aware quoting",
+  "needs": [
+    "Q03",
+    "P07"
+  ],
+  "skill": "Set two-sided quotes that lean against the position already held, respect hard limits, and account for informed traders and the cost of closing out.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

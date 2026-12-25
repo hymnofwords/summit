@@ -1,0 +1,53 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-M06.X1",
+      "prompt": "Volatility quotes at m = -0.2, 0, 0.2 are 30%, 24%, 22%. Fit a + b m + c m^2 and give the value at m = 0.4, with a comment on how much to trust it.",
+      "fields": [
+        {
+          "name": "a",
+          "label": "a (decimal volatility)",
+          "type": "number"
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "type": "number"
+        },
+        {
+          "name": "c",
+          "label": "c",
+          "type": "number"
+        },
+        {
+          "name": "v",
+          "label": "Fitted volatility at m = 0.4",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "At m = 0 the formula gives a directly.",
+        "Add the two outer equations for c, subtract them for b. Is 0.4 inside the range of the quotes?"
+      ]
+    },
+    {
+      "id": "QT-M06.X2",
+      "prompt": "A model fits 20 quotes almost exactly but its parameters jump daily. Give two tests and two remedies.",
+      "hints": [
+        "If you move one parameter and let the others adjust, does the fit get worse?",
+        "Leave some quotes out, fit, and price the ones you left out."
+      ]
+    },
+    {
+      "id": "QT-M06.X3",
+      "prompt": "An early-exercise value was computed by choosing on each path the best date to stop. Explain the error and the direction of the bias.",
+      "hints": [
+        "When the holder decides on day 5, do they know the rest of the path?",
+        "A holder with a crystal ball: do they get more or less than a real one?"
+      ]
+    }
+  ]
+}

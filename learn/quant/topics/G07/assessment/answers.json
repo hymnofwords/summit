@@ -1,0 +1,100 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "G07",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-G07.X1": {
+      "explanation": "Perfect: 50 x (205 - 200) = 250. Real: 30 x (205 - 203) - 10 = 50. The shortfall is 200. The parts: delay 30 x 1 = 30, execution 30 x 2 = 60, fees 10, missed 20 x 5 = 100, which add to 200. Do not subtract half the spread. The fills are at the sellers' prices, which are already above the middle, so the spread is inside the 203. You would add it only if the backtest had filled at the middle price.",
+      "fields": {
+        "paperPnl": {
+          "value": 250,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 150,
+              "feedback": "The perfect version owns every share you wanted."
+            }
+          ]
+        },
+        "delayCost": {
+          "value": 30,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 50,
+              "feedback": "Shares that never filled belong to the missed part."
+            }
+          ]
+        },
+        "oppCost": {
+          "value": 100,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 40,
+              "feedback": "Measure from the price when you decided, not from your fills."
+            },
+            {
+              "value": 80,
+              "feedback": "Measure from the price when you decided, not from the arrival."
+            }
+          ]
+        },
+        "totalShortfall": {
+          "value": 200,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 100,
+              "feedback": "One part is missing. Which shares did you want and not get?"
+            }
+          ]
+        }
+      }
+    },
+    "QT-G07.X2": {
+      "explanation": "The fee is 1.20, below the minimum, so 2.00. On 3,000 that is 6.67 bp. The share of volume grows 9 times, so the rate grows by the square root, 3 times. It is paid on 9 times as many shares, so the money grows 27 times. The colleague counts only fills. A waiting order fills when the price comes to it and is left behind when the price runs away, so the expensive cases are missing. Measure the shortfall from the decision price on every share wanted, with unfilled shares valued at the time of cancelling. Then compare the two methods on similar orders, with enough of them for the average to mean something.",
+      "fields": {
+        "feeBp": {
+          "value": 6.67,
+          "tolerance": 0.02,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Check the minimum charge."
+            },
+            {
+              "value": 0.0667,
+              "feedback": "That is a percentage. One percent is 100 bp."
+            }
+          ]
+        },
+        "rate": {
+          "value": 3,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "The rate grows with the square root."
+            }
+          ]
+        },
+        "money": {
+          "value": 27,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "That is the rate. It is now paid on a larger order."
+            },
+            {
+              "value": 9,
+              "feedback": "That is the growth of the order. The rate has grown too."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

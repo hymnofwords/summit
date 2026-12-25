@@ -1,0 +1,55 @@
+{
+  "topic": "F06",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "F06-C1",
+      "claim": "Categorical predictors and regression.",
+      "sourceType": "book",
+      "sourceCode": "BK09.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "F06-C2",
+      "claim": "Logistic regression, discriminant analysis, nearest neighbours, confusion matrix and ROC.",
+      "sourceType": "book",
+      "sourceCode": "BK13.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "F06-C3",
+      "claim": "Proper scores, calibration and decision thresholds.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "F06-C4",
+      "claim": "Simulated fill study and figures recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "F06-PBK13_02",
+      "lesson": "QT-F06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK13.02",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to F06: BK13.02 (2 Statistical Learning) supplements the topic's primary source."
+    },
+    {
+      "id": "F06-S_BK10_14",
+      "lesson": "QT-F06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK10.14",
+      "disposition": "link",
+      "destination": "QT-D06",
+      "claim": "Supporting unit BK10.14 (Least squares classification, PDF 295) — \"Applied linear algebra · PDF 295\". Primary teaching lives in QT-D06; F06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

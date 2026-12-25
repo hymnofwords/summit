@@ -1,0 +1,74 @@
+{
+  "topic": "E11",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. The figure is a schematic, not plotted data.",
+  "claims": [
+    {
+      "id": "E11-C1",
+      "claim": "Moment and cumulant generating functions.",
+      "sourceType": "book",
+      "sourceCode": "BK08.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "E11-C2",
+      "claim": "Change of variables in two dimensions and Box-Muller.",
+      "sourceType": "book",
+      "sourceCode": "BK08.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "E11-C3",
+      "claim": "Copulas and tail dependence.",
+      "sourceType": "book",
+      "sourceCode": "BK21.24",
+      "disposition": "reference"
+    },
+    {
+      "id": "E11-C4",
+      "claim": "Likelihood under misspecification.",
+      "sourceType": "book",
+      "sourceCode": "BK33.07",
+      "disposition": "reference"
+    },
+    {
+      "id": "E11-C5",
+      "claim": "Simulated Gaussian and t(4) joint tail frequencies recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "E11-PBK19_A",
+      "lesson": "QT-E11.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.A",
+      "disposition": "exclude",
+      "claim": "BK19.A (Appendix, PDF 441): excluded from E11's core lesson sequence as supplementary background material. Recorded as optional reference beyond E11's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E11-S_BK08_07",
+      "lesson": "QT-E11.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK08.07",
+      "disposition": "link",
+      "destination": "QT-E05",
+      "claim": "Supporting unit BK08.07 (7: Joint distributions, PDF 320) — \"Blitzstein & Hwang · PDF 320\". Primary teaching lives in QT-E05; E11 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "note": "BK19.A: Verified Appendix opening (PDF p441) in quality pass.",
+      "pagesRead": [
+        441
+      ]
+    }
+  ]
+}

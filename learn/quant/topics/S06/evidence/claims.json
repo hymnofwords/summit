@@ -1,0 +1,152 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S06",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB, no page numbers. Passages of ch 12 read by search, not the whole chapter: old and new versions side by side, reversible migration, auditing, purging data."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        253
+      ],
+      "note": "First page of the chapter on evaluating quants and strategies. It does not cover drift."
+    },
+    {
+      "code": "BK23",
+      "sha256Match": true,
+      "pagesRead": [
+        250,
+        251
+      ],
+      "note": "Chapter 14: the life of one option trade, from idea to result. It does not define implementation shortfall."
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "pagesRead": [
+        829,
+        830,
+        831,
+        832,
+        833,
+        834
+      ],
+      "note": "Chapter 36, sections 36.1 and 36.2: losses and what firms can learn from them; do not trust models blindly, separate duties."
+    }
+  ],
+  "claims": [
+    {
+      "id": "S06-C1",
+      "lesson": "QT-S06.01",
+      "sourceType": "book",
+      "sourceCode": "BK37.12",
+      "disposition": "teach",
+      "claim": "Old and new versions can run side by side, so that every stage of a change can be reversed."
+    },
+    {
+      "id": "S06-C2",
+      "lesson": "QT-S06.01",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "A release holds program, settings, data and a tried way back; differences in a shadow run are sorted into explained and unexplained."
+    },
+    {
+      "id": "S06-C3",
+      "lesson": "QT-S06.02",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Drift checks use the standard error of an average. The first source is about evaluating strategies and does not cover drift."
+    },
+    {
+      "id": "S06-C4",
+      "lesson": "QT-S06.03",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "The gap is split one difference at a time, and only the costs above the assumed ones count. The first source follows a single trade and does not cover shortfall."
+    },
+    {
+      "id": "S06-C5",
+      "lesson": "QT-S06.04",
+      "sourceType": "book",
+      "sourceCode": "BK21.36",
+      "disposition": "teach",
+      "claim": "Firms should know their limits, separate trading from checking, and not trust models blindly. Section 36 describes real losses."
+    },
+    {
+      "id": "S06-C6",
+      "lesson": "QT-S06.04",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "The order of steps in an incident, and the clock example."
+    },
+    {
+      "id": "S06-C7",
+      "lesson": "QT-S06.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.12",
+      "disposition": "teach",
+      "claim": "Data should not be kept for ever but purged when it is no longer needed; this conflicts with keeping every event."
+    },
+    {
+      "id": "S06-C8",
+      "lesson": "QT-S06.05",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Lab: a four-digit number is found again from its fingerprint by trying all 10,000."
+    },
+    {
+      "id": "S06-R_BK50_12",
+      "lesson": "QT-S06.02",
+      "sourceType": "book",
+      "sourceCode": "BK50.12",
+      "disposition": "teach",
+      "claim": "QT-S06.02 (\"Data and model drift\", opening section \"No error message\") aligns with planned unit BK50.12 (Chapter 12 Evaluating Quants and Quant Strategies, PDF 253).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S06-R_BK23_14",
+      "lesson": "QT-S06.03",
+      "sourceType": "book",
+      "sourceCode": "BK23.14",
+      "disposition": "teach",
+      "claim": "QT-S06.03 (\"Attribution of implementation shortfall\", opening section \"Where did 11 basis points go?\") aligns with planned unit BK23.14 (Trade lifecycle, PDF 250).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S06-S_BK50_10",
+      "lesson": "QT-S06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.10",
+      "disposition": "link",
+      "destination": "QT-H07",
+      "claim": "Supporting unit BK50.10 (Chapter 10 Risks Inherent to Quant Strategies, PDF 211) — \"Narang · PDF 211\". Primary teaching lives in QT-H07; S06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S06-S_BK50_11",
+      "lesson": "QT-S06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.11",
+      "disposition": "link",
+      "destination": "QT-T08",
+      "claim": "Supporting unit BK50.11 (Chapter 11 Criticisms of Quant Trading, PDF 233) — \"Narang · PDF 233\". Primary teaching lives in QT-T08; S06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "All accounts, months and releases are invented.",
+    "Steps of luck use independent values. Real inputs often move together, and lesson 2 says so.",
+    "Facts on Knight Capital: the loss and the 45 minutes come from SEC press release 2013-222. The forgotten server and the old code come from a published summary that quotes the SEC order of 2013. Both were read online on 2026-12-24. The full order was not opened."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "No law or contract on keeping or deleting records was checked; the lesson tells the reader to ask."
+  ]
+}

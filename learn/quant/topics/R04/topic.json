@@ -1,0 +1,32 @@
+{
+  "id": "R04",
+  "appId": "QT-R04",
+  "area": "R",
+  "title": "Trees, margins and ensembles",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 24,
+  "requires": [
+    "R03"
+  ],
+  "summary": "Use trees and margin classifiers without being fooled by them. Build and prune one split by hand, see how far averaging trees can help, follow two rounds of boosting, understand what a margin charges for, check whether stated chances come true, and see why out-of-bag scores mislead when labels overlap.",
+  "figures": [
+    {
+      "file": "figures/bagging-vs-boosting.svg",
+      "alt": "Side-by-side comparison of parallel bagging trees averaging independent noisy fits to cut variance versus sequential boosting trees correcting prior residuals to cut bias."
+    },
+    {
+      "file": "figures/svm-margin-oob.svg",
+      "alt": "Linear SVM maximum-margin hyperplane flanked by support vectors showing how wide margins resist noise, alongside a reminder that random OOB scores leak time-series overlap and cannot replace purged chronological CV."
+    }
+  ],
+  "exitCheck": "Compare error bars and calibration. Do not use random out-of-bag estimates as chronological evidence.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

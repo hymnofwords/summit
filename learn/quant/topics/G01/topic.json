@@ -1,0 +1,33 @@
+{
+  "id": "G01",
+  "appId": "QT-G01",
+  "area": "G",
+  "title": "Instrument master and event clock",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 9,
+  "requires": [
+    "B08",
+    "C09"
+  ],
+  "summary": "Build the foundation every serious market database stands on: permanent instrument IDs that survive ticker reuse, contract specs (tick, lot, multiplier, currency), venue session calendars, four distinct clocks, and bitemporal revision intervals so delayed corrections never rewrite history.",
+  "figures": [
+    {
+      "file": "figures/ticker-reuse.svg",
+      "alt": "Timeline comparing keying by mutable ticker SIMX (which wrongly stitches delisted Company Alpha to newly listed Company Beta) against permanent IDs INS-0001 and INS-0002 with effective intervals."
+    },
+    {
+      "file": "figures/bitemporal-intervals.svg",
+      "alt": "Bitemporal lookup diagram showing original venue close 100.00 recorded on Dec 18 and late correction 100.50 recorded on Dec 23, illustrating how as_of queries reconstruct each historical view cleanly."
+    }
+  ],
+  "exitCheck": "As-of queries reconstruct the earlier view. A delayed correction cannot alter a historical decision.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E11.X1": {
+      "answer": "Spearman 0.8; tau 0.667",
+      "working": "y ranks 1,3,2,4. The value 90 pulls the straight-line measure; ranks ignore its size.",
+      "needs": "Both rank figures and the reason.",
+      "fields": {
+        "spearman": {
+          "value": 0.8,
+          "tolerance": 0.001
+        },
+        "tau": {
+          "value": 0.666666666667,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-E11.X2": {
+      "answer": "Rank to common margins, count joint tail events, attach sampling error",
+      "working": "Many joint laws share one correlation.",
+      "needs": "Counts, uncertainty and the statement that covariance does not fix the joint law."
+    },
+    "QT-E11.X3": {
+      "answer": "A: 106, B: 108, so A",
+      "working": "2k - 2 lnL.",
+      "needs": "For example later-period scoring and a tail check.",
+      "fields": {
+        "aicA": {
+          "value": 106,
+          "tolerance": 0.005
+        },
+        "aicB": {
+          "value": 108,
+          "tolerance": 0.005
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-C04.X1": {
+      "answer": "A cancel rate alone proves nothing",
+      "working": "Quoting strategies cancel constantly. Look at whether large orders on one side coincide with fills on the other, timing, size relative to normal, and any honest explanation.",
+      "needs": "Rejects the inference and names a pattern to examine.",
+      "fields": {
+        "proves": {
+          "value": "No — quoting strategies cancel constantly",
+          "misconceptions": [
+            {
+              "value": "Yes — high cancels prove spoofing",
+              "feedback": "Consider how market-making quotes behave when prices tick."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C04.X2": {
+      "answer": "A halt, a feed failure, or genuinely no activity",
+      "working": "Check venue halt notices, heartbeats and sequence gaps, other instruments on the same feed, and a second source.",
+      "needs": "Three causes with a test for each.",
+      "fields": {
+        "check": {
+          "value": "Check halt notices, heartbeats, sequence gaps, and a second feed",
+          "misconceptions": [
+            {
+              "value": "Assume the share simply did not trade",
+              "feedback": "Silence can come from the venue, the wire, or the stock itself."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C04.X3": {
+      "answer": "Do not trade or pass it on; seek advice and report as required",
+      "working": "It is important unpublished information from a position of trust.",
+      "needs": "No trading, including selling to avoid a loss, and no tipping.",
+      "fields": {
+        "sell": {
+          "value": "No — do not trade or pass the information on",
+          "misconceptions": [
+            {
+              "value": "Yes — selling only avoids a loss",
+              "feedback": "Trading rules treat avoiding a loss with inside information the same as making a gain."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C04.X4": {
+      "answer": "The two periods are different markets",
+      "working": "Fill chances and order sizes change, so report and model each period separately with its own rule version.",
+      "needs": "Links the rule to fill behaviour.",
+      "fields": {
+        "report": {
+          "value": "Report each rule period separately with its own matching-rule version",
+          "misconceptions": [
+            {
+              "value": "Combine both periods into one longer backtest",
+              "feedback": "Ask whether fill chances and optimal order sizes mean the same thing under both rules."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

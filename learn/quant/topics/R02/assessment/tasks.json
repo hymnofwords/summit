@@ -1,0 +1,99 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R02",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R02.X1",
+      "title": "Overlap, one differencing weight and one entropy",
+      "kind": "transfer",
+      "prompt": "Three labels cover these bars: U on 10 to 13, V on 12 to 15, W on 13 to 14. Find the concurrency on bar 13 and the average uniqueness of V. Then find the fractional differencing weight w2 for d = 0.5, starting from w0 = 1. Last, 80 of 100 bars were up: give the entropy in bits, using only the share of ups.",
+      "fields": [
+        {
+          "name": "conc",
+          "label": "Concurrency on bar 13",
+          "type": "integer",
+          "unit": "labels"
+        },
+        {
+          "name": "uniq",
+          "label": "Average uniqueness of V",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "w2",
+          "label": "Weight w2 for d = 0.5",
+          "type": "number",
+          "unit": "weight"
+        },
+        {
+          "name": "entropy",
+          "label": "Entropy from the share of ups",
+          "type": "number",
+          "unit": "bits"
+        },
+        {
+          "name": "future",
+          "label": "How do you test that a feature does not use the future?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write the concurrency under each bar from 10 to 15 first.",
+        "For V, take 1 ÷ concurrency on bars 12, 13, 14 and 15, then average.",
+        "w1 = −d. Then w2 = −w1 × (d − 1) ÷ 2."
+      ],
+      "rubric": [
+        "Adds rows at the end and recalculates.",
+        "Says every earlier value must be unchanged.",
+        "Also mentions settings (limits, averages, d) chosen on past or training data."
+      ]
+    },
+    {
+      "id": "QT-R02.X2",
+      "title": "What does the sequential draw prove?",
+      "kind": "transfer",
+      "prompt": "Labels: J on bars 0 to 1, K on bars 1 to 2, L on bars 5 to 6. Rows are put back after each draw. J was drawn first. Calculate the chances for the second draw. A colleague then writes: \"L is now the most likely row, so our forest will overfit less.\"",
+      "fields": [
+        {
+          "name": "pL",
+          "label": "Chance of L on the second draw",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "pJ",
+          "label": "Chance of drawing J again",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "claim",
+          "label": "How strong is the colleague's conclusion?",
+          "type": "choice",
+          "options": [
+            "It follows from the chances",
+            "It is possible but not shown",
+            "It is impossible"
+          ]
+        },
+        {
+          "name": "test",
+          "label": "Which comparison would settle it?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Give each candidate its average share next to J: a bar already used by J counts 1/2.",
+        "Add the averages of all three candidates, J included, and divide."
+      ],
+      "rubric": [
+        "Compares two forests that differ only in how rows are drawn.",
+        "Uses later, untouched data and compares the error or the gap to the training error.",
+        "Mentions the similarity of the trees, or repeating with several seeds."
+      ]
+    }
+  ]
+}

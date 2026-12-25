@@ -1,0 +1,88 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B04",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK05",
+      "sha256Match": true,
+      "pagesRead": [
+        93,
+        145,
+        159,
+        173
+      ],
+      "note": "Ch 7 Files p93, Ch 11 Regex p145, Ch 12 Networked programs p159, Ch 13 Web Services p173."
+    },
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML chapter #c7 (accessing-data) verified present at index 1494132."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified; Ch 4 Encoding and Evolution confirmed present (ch04-map-ebook.png)."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B04-C1",
+      "lesson": "QT-B04.01",
+      "sourceType": "book",
+      "sourceCode": "BK05.07",
+      "disposition": "teach",
+      "claim": "File reading with explicit UTF-8 encoding and standard-library csv handling for quoted delimiters (PDF 93)."
+    },
+    {
+      "id": "B04-C2",
+      "lesson": "QT-B04.02",
+      "sourceType": "book",
+      "sourceCode": "BK05.11",
+      "disposition": "teach",
+      "claim": "Anchored regex pattern validation paired with real datetime parsing (PDF 145)."
+    },
+    {
+      "id": "B04-C3",
+      "lesson": "QT-B04.03",
+      "sourceType": "book",
+      "sourceCode": "BK07.06",
+      "disposition": "teach",
+      "claim": "CSV/JSON schema alias resolution and ambiguity guards at the boundary (HTML #c7)."
+    },
+    {
+      "id": "B04-C4",
+      "lesson": "QT-B04.04",
+      "sourceType": "book",
+      "sourceCode": "BK05.13",
+      "disposition": "teach",
+      "claim": "Atomic paginated fetch tested against recorded offline fixtures with cursor-loop and total-count checks (PDF 159, 173)."
+    },
+    {
+      "id": "B04-C5",
+      "lesson": "QT-B04.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.04",
+      "disposition": "teach",
+      "claim": "Versioned parsing, immutable raw inputs, and full reject accounting valid + rejects == raw total (EPUB Ch 4)."
+    },
+    {
+      "id": "B04-PBK05_12",
+      "lesson": "QT-B04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK05.12",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to B04: BK05.12 (Networked programs) supplements the topic's primary source."
+    }
+  ],
+  "assumptions": [
+    "Offline mock vendor bytes and recorded JSON page replies replace live network calls.",
+    "UTF-8-SIG is used to tolerate optional spreadsheet BOMs safely."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

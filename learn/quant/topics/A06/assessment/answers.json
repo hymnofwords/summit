@@ -1,0 +1,84 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-A06.X1": {
+      "answer": "623.09 at 6%; 650 at 0%",
+      "working": "Discount each by 1.06^(d/365), or roll back over gaps of 180, 90 and 30 days.",
+      "needs": "Two methods on the same day basis.",
+      "fields": {
+        "value": {
+          "value": 623.092451858,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 622.938848786,
+              "feedback": "That discounts with simple interest. The rate is effective, so use 1.06 to the power days/365."
+            }
+          ]
+        },
+        "zero": {
+          "value": 650,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-A06.X2": {
+      "answer": "9% monthly (9.38%) beats 9.3% yearly",
+      "working": "1.0075^12 - 1 = 9.381%.",
+      "needs": "Both on an effective annual basis.",
+      "fields": {
+        "monthly": {
+          "value": 9.3806897671,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "9% is the quoted rate. Work out what 12 monthly steps of 0.75% add up to."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A06.X3": {
+      "answer": "0.1823, -0.2877, 0.0953; sum -0.01005 = ln 0.99",
+      "working": "Ratios 1.2, 0.75, 1.1 multiply to 0.99.",
+      "needs": "Reject the non-positive price with a clear error.",
+      "fields": {
+        "r1": {
+          "value": 0.182321556794,
+          "tolerance": 0.00006,
+          "misconceptions": [
+            {
+              "value": 0.2,
+              "feedback": "That is the simple return. The log return is the natural log of the price ratio."
+            }
+          ]
+        },
+        "r2": {
+          "value": -0.287682072452,
+          "tolerance": 0.00006,
+          "misconceptions": [
+            {
+              "value": -0.25,
+              "feedback": "That is the simple return."
+            }
+          ]
+        },
+        "r3": {
+          "value": 0.0953101798043,
+          "tolerance": 0.00006,
+          "misconceptions": [
+            {
+              "value": 0.1,
+              "feedback": "That is the simple return."
+            }
+          ]
+        },
+        "total": {
+          "value": -0.0100503358535,
+          "tolerance": 0.00006
+        }
+      }
+    }
+  }
+}

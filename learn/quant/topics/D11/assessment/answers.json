@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D11.X1": {
+      "answer": "0.835 linear; 0.8332 log-linear; forward 6.60%",
+      "working": "(0.89+0.78)/2; sqrt(0.89 x 0.78); ln(0.89/0.78)/2.",
+      "needs": "Names both rules.",
+      "fields": {
+        "linear": {
+          "value": 0.835,
+          "tolerance": 0.00006
+        },
+        "loglinear": {
+          "value": 0.833186653758,
+          "tolerance": 0.00006
+        },
+        "fwd": {
+          "value": 6.59637715213,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 6.81880176381,
+              "feedback": "That is the yearly compounded rate. The question asks for continuous compounding."
+            }
+          ]
+        }
+      }
+    },
+    "QT-D11.X2": {
+      "answer": "Ill-conditioned: a short gap multiplies quote noise by about 52",
+      "working": "Nudge each discount factor by 0.0001.",
+      "needs": "Longer interval or a fitted curve, with the assumption stated."
+    },
+    "QT-D11.X3": {
+      "answer": "The bump is below the solver tolerance",
+      "working": "Both solves stop at the same value.",
+      "needs": "Implicit differentiation, or a much tighter tolerance with several bump sizes."
+    }
+  }
+}

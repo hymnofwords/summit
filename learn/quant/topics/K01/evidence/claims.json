@@ -1,0 +1,76 @@
+{
+  "topic": "K01",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "K01-C1",
+      "claim": "Stationarity, half-life and mean reversion.",
+      "sourceType": "book",
+      "sourceCode": "BK26.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "K01-C2",
+      "claim": "Band and scaling rules.",
+      "sourceType": "book",
+      "sourceCode": "BK26.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "K01-C3",
+      "claim": "Time-series and cross-sectional momentum.",
+      "sourceType": "book",
+      "sourceCode": "BK26.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "K01-C4",
+      "claim": "Backtest comparison and costs.",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "K01-S_BK14_B",
+      "lesson": "QT-K01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.B",
+      "disposition": "link",
+      "destination": "QT-J02",
+      "claim": "Supporting unit BK14.B (Appendix B. Trading Rules, EPUB B (Autopilot_ebook-30.xhtml#_idParaDest-125)) — \"Systematic Trading · EPUB B\". Primary teaching lives in QT-J02; K01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K01-S_BK11_07",
+      "lesson": "QT-K01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK11.07",
+      "disposition": "link",
+      "destination": "QT-H07",
+      "claim": "Supporting unit BK11.07 (Chapter 7 Special Topics in Quantitative Trading, PDF 157) — \"Chan 2e · PDF 157\". Primary teaching lives in QT-H07; K01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Source pages not re-read in full beyond chapter openings",
+    "Human learner trial pending"
+  ],
+  "reviewHistory": [
+    {
+      "date": "2026-12-24",
+      "reviewer": "Antigravity (Gemini)",
+      "scope": "Blind teaching review of frame, 01–05, SVGs (dark & light), lab, and assessment; verified BK26.02 and BK26.06 chapter openings."
+    }
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK26",
+      "sha256Match": true,
+      "pagesRead": [
+        57,
+        151
+      ],
+      "note": "BK26.02/BK26.06: Verified Ch 2 Mean Reversion (PDF p57) and Ch 6 Interday Momentum (PDF p151) openings during independent review."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I08.X1",
+      "prompt": "A warehouse stock level is pulled 40% of the way back to zero surplus each week, plus new shocks of variance 6. A weekly count of the surplus is wrong by a random error of variance 2. Write the state and observation equations and give F, H, Q and R.",
+      "fields": [
+        {
+          "name": "F",
+          "label": "F",
+          "type": "number"
+        },
+        {
+          "name": "H",
+          "label": "H",
+          "type": "number"
+        },
+        {
+          "name": "Q",
+          "label": "Q",
+          "type": "number"
+        },
+        {
+          "name": "R",
+          "label": "R",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "If 40% is pulled back, how much of the surplus is left a week later?",
+        "One variance belongs to the stock itself, the other to the counting."
+      ]
+    },
+    {
+      "id": "QT-I08.X2",
+      "prompt": "F = 0.5, Q = 1, current P = 8. No readings arrive for two periods. Give P after each, and the level P approaches if the silence continues.",
+      "fields": [
+        {
+          "name": "p1",
+          "label": "P after one period",
+          "type": "number"
+        },
+        {
+          "name": "p2",
+          "label": "P after two periods",
+          "type": "number"
+        },
+        {
+          "name": "limit",
+          "label": "Level P approaches",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Without a reading, P becomes F squared times P, plus Q.",
+        "In the end P no longer changes. Set the old and the new equal."
+      ]
+    },
+    {
+      "id": "QT-I08.X3",
+      "prompt": "Local level. Estimate 50, P = 5, Q = 2, R = 9. The new reading is 58. Give the predicted variance, S, K, the new estimate and the new P.",
+      "fields": [
+        {
+          "name": "pred",
+          "label": "Predicted variance",
+          "type": "number"
+        },
+        {
+          "name": "s",
+          "label": "S",
+          "type": "number"
+        },
+        {
+          "name": "k",
+          "label": "K",
+          "type": "number"
+        },
+        {
+          "name": "est",
+          "label": "New estimate",
+          "type": "number"
+        },
+        {
+          "name": "p",
+          "label": "New P",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "First let time pass: the variance grows by Q.",
+        "K is the predicted variance divided by the predicted variance plus R. The surprise is 58 less 50."
+      ]
+    },
+    {
+      "id": "QT-I08.X4",
+      "prompt": "F = 1. Today: filtered value 20, P = 3, Q = 1. After all data, tomorrow's smoothed value is 22. What is today's smoothed value, and may a trading rule use it today?",
+      "fields": [
+        {
+          "name": "smooth",
+          "label": "Today's smoothed value",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "What did you expect for tomorrow, and how far off was that?",
+        "C is P divided by the predicted variance. Which part of the correction uses data from after today?"
+      ]
+    },
+    {
+      "id": "QT-I08.X5",
+      "prompt": "Beta is 0.7 with P = 0.09, Q = 0.01, R = 2. Today x = -3 and y = -1.2. Find the surprise, the updated beta and P. Which beta should measure today's spread, and which should set tonight's hedge?",
+      "fields": [
+        {
+          "name": "surprise",
+          "label": "Surprise",
+          "type": "number"
+        },
+        {
+          "name": "beta",
+          "label": "Updated beta",
+          "type": "number"
+        },
+        {
+          "name": "p",
+          "label": "Updated P",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "What should y have been with the old beta? The gap is the surprise.",
+        "x plays the part of H here, so S contains x squared. Which beta did you know before today's prices?"
+      ]
+    },
+    {
+      "id": "QT-I08.X6",
+      "prompt": "A colleague's filter passes the change-tomorrow test, yet Q and R were chosen to give the best profit on the whole ten-year sample. Scaled surprises in the last year have variance 3. Explain both problems and what you would do. Then say in three sentences when you would not use this filter at all.",
+      "hints": [
+        "Changing tomorrow's price tests the filter. Does it test how Q and R were chosen?",
+        "If the model were honest about its doubt, what would the variance of the scaled surprises be?"
+      ]
+    }
+  ]
+}

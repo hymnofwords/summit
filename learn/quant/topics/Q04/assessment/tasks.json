@@ -1,0 +1,77 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-Q04.X1",
+      "prompt": "Middle 100, position +2, gamma 0.1, sigma 2, time left 1. Give the reservation price and say which side you make more attractive.",
+      "title": "Inventory reservation price",
+      "fields": [
+        {
+          "name": "reservation",
+          "label": "Reservation price",
+          "type": "number"
+        },
+        {
+          "name": "side",
+          "label": "Which quote side becomes more attractive?",
+          "type": "choice",
+          "options": [
+            "Ask (to sell down long inventory)",
+            "Bid (to buy more)"
+          ]
+        }
+      ],
+      "hints": [
+        "Shift the reservation price down when holding long inventory and up when short.",
+        "Lower quotes make selling more attractive than buying."
+      ]
+    },
+    {
+      "id": "QT-Q04.X2",
+      "prompt": "Half-spread 0.04, informed chance 0.15, adverse move 0.40. Give the expected result per fill and the break-even half-spread.",
+      "title": "Adverse selection break-even spread",
+      "fields": [
+        {
+          "name": "expectedResult",
+          "label": "Expected result per fill",
+          "type": "number"
+        },
+        {
+          "name": "breakEvenHalfSpread",
+          "label": "Break-even half-spread",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Subtract expected adverse-selection loss (informed chance times adverse move) from the half-spread.",
+        "Set the expected result to zero to find the break-even half-spread."
+      ]
+    },
+    {
+      "id": "QT-Q04.X3",
+      "prompt": "A dealer strategy shows a higher mean than yours. List three further figures you require before preferring it.",
+      "title": "Beyond mean dealer P&L",
+      "fields": [
+        {
+          "name": "need",
+          "label": "What else is required before preferring a dealer strategy?",
+          "type": "choice",
+          "options": [
+            "Worst inventory, drawdown, terminal liquidation cost, markouts, and result spread",
+            "Mean return alone is sufficient"
+          ]
+        },
+        {
+          "name": "threeFigures",
+          "label": "Name three further figures you require.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask what worst-case inventory and end-of-day flattening costs hide behind a higher average.",
+        "Include drawdown, markouts, and return variability across sessions."
+      ]
+    }
+  ]
+}

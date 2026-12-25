@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R01",
+  "topicId": "R01",
+  "title": "Dollar bars, CUSUM events, triple-barrier OHLC ambiguity & meta-labels",
+  "prompt": "Run lab/labels_lab.py to verify activity-based dollar bars, symmetric CUSUM event filtering, causal volatility-scaled triple-barrier labeling with conservative same-bar OHLC ambiguity handling, label_end availability guards, and meta-label generation for long and short primary sides.",
+  "script": "lab/labels_lab.py",
+  "checkScript": "lab/check.mjs"
+}

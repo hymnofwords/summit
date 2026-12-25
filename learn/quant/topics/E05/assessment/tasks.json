@@ -1,0 +1,81 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E05.X1",
+      "prompt": "Regime A happens 60% of the time with mean 1 and standard deviation 2; regime B 40% with mean -1 and standard deviation 4. Find the overall mean and variance, showing the within and between parts.",
+      "fields": [
+        {
+          "name": "mean",
+          "label": "Overall mean",
+          "type": "number"
+        },
+        {
+          "name": "within",
+          "label": "Within part of the variance",
+          "type": "number"
+        },
+        {
+          "name": "between",
+          "label": "Between part of the variance (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "total",
+          "label": "Overall variance (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Show the within and between parts",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Average the two means with their weights first.",
+        "Within: the average of the two variances, not of the deviations. Between: how far each mean is from the overall mean, squared."
+      ]
+    },
+    {
+      "id": "QT-E05.X2",
+      "prompt": "Two positions have standard deviations 3 and 4 and correlation -0.5. Find the variance of the total. Then decide whether correlations 0.9, 0.9 and -0.9 among three assets are possible, and justify it.",
+      "fields": [
+        {
+          "name": "total",
+          "label": "Variance of the total",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Are the three correlations possible? Justify it.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Add the term 2 × correlation × the two standard deviations.",
+        "The correlation is negative, so that term takes variance away."
+      ]
+    },
+    {
+      "id": "QT-E05.X3",
+      "prompt": "X is -2, -1, 1 or 2 with equal chance and Y is the size of X ignoring sign. Find the covariance and say whether they are independent.",
+      "fields": [
+        {
+          "name": "cov",
+          "label": "Covariance of X and Y",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Are X and Y independent? Say why.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "List the four values of X, Y and X times Y.",
+        "If I tell you X, how much do you still not know about Y?"
+      ]
+    }
+  ]
+}

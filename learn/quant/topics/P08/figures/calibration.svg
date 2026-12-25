@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250">
+<title>Reliability chart</title>
+<line x1="80" y1="220" x2="480" y2="220" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="80" y1="220" x2="80" y2="20" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="80" y1="220" x2="480" y2="20" stroke="var(--dg-muted)" stroke-width="1"/>
+<line x1="200.0" y1="140.0" x2="280.0" y2="120.0" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="280.0" y1="120.0" x2="360.0" y2="100.0" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<circle cx="200.0" cy="140.0" r="5" fill="var(--dg-accent)"/>
+<circle cx="280.0" cy="120.0" r="5" fill="var(--dg-accent)"/>
+<circle cx="360.0" cy="100.0" r="5" fill="var(--dg-accent)"/>
+<text x="486" y="26" font-size="12" text-anchor="start" fill="var(--dg-muted)">perfect</text>
+<text x="486" y="100" font-size="12" text-anchor="start" fill="var(--dg-accent)">later period</text>
+<text x="280" y="240" font-size="12" text-anchor="middle" fill="var(--dg-muted)">model said</text>
+<text x="86" y="30" font-size="12" text-anchor="start" fill="var(--dg-muted)">happened</text>
+</svg>

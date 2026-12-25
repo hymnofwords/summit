@@ -1,0 +1,52 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J09.X1",
+      "prompt": "A past return of -4% happened when volatility was 2%. Today's forecast is 1.2%. Give the filtered scenario and name one thing this method cannot capture.",
+      "fields": [
+        {
+          "name": "scen",
+          "label": "Filtered scenario",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "How many usual moves was the −4% at that time?",
+        "Use the same number of usual moves with today's volatility."
+      ]
+    },
+    {
+      "id": "QT-J09.X2",
+      "prompt": "Over 250 days a 99% model had 4 exceptions, 3 of them in one week, with losses averaging twice the predicted shortfall. Write the verdict.",
+      "hints": [
+        "How many exceptions should a 99% model have in 250 days?",
+        "After the count, look at two more things: when they came, and how large they were."
+      ]
+    },
+    {
+      "id": "QT-J09.X3",
+      "prompt": "Two positions each have a daily standard deviation of 2 million. Compare 99% normal VaR at correlations 0 and 0.8, and say what else you would stress.",
+      "fields": [
+        {
+          "name": "c0",
+          "label": "99% VaR at correlation 0",
+          "type": "number",
+          "unit": "million"
+        },
+        {
+          "name": "c8",
+          "label": "99% VaR at correlation 0.8",
+          "type": "number",
+          "unit": "million"
+        }
+      ],
+      "hints": [
+        "With correlation 0, add the variances. With 0.8, add twice the shared part too.",
+        "The normal 99% figure is about 2.33 deviations."
+      ]
+    }
+  ]
+}

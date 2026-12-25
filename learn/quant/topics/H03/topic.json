@@ -1,0 +1,45 @@
+{
+  "id": "H03",
+  "appId": "QT-H03",
+  "area": "H",
+  "title": "Chronological evaluation",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 18,
+  "requires": [
+    "H02",
+    "F05"
+  ],
+  "summary": "Test a model the way it would have lived: trained only on finished outcomes, chosen on one stretch of data and judged on another.",
+  "figures": [
+    {
+      "file": "figures/shared-moves.svg",
+      "alt": "Wednesday's and Thursday's five-day outcomes drawn as bars sharing four days."
+    },
+    {
+      "file": "figures/two-windows.svg",
+      "alt": "Two folds. The expanding window always starts at row 0; the rolling window moves its start forward."
+    },
+    {
+      "file": "figures/known-or-shared.svg",
+      "alt": "Rows 14, 15 and 16 against the close of day 20: finished a day before, finishing exactly then, and still open."
+    },
+    {
+      "file": "figures/nested.svg",
+      "alt": "The past is split again to choose a setting; the chosen setting is scored once on the next stretch."
+    },
+    {
+      "file": "figures/refit-calendar.svg",
+      "alt": "A calendar with refits on fixed dates; a loss between two dates does not trigger one."
+    }
+  ],
+  "exitCheck": "No future-fitted preprocessing. Require training labels to be observable at each fit. Reject shuffled evaluation.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

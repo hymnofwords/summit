@@ -1,0 +1,42 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N10.X1": {
+      "answer": "About 93.3",
+      "working": "100 x 0.7 x (1 + 3 x 0.11111).",
+      "needs": "Compounds daily.",
+      "fields": {
+        "value": {
+          "value": 93.333333,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 100,
+              "feedback": "The fund triples each day's move: -30%, then +33.3% of what is left."
+            }
+          ]
+        }
+      }
+    },
+    "QT-N10.X2": {
+      "answer": "-0.2975 against a maximum gain of 0.0625",
+      "working": "0.0625 - 0.36.",
+      "needs": "Both.",
+      "fields": {
+        "result": {
+          "value": -0.2975,
+          "tolerance": 0.003
+        },
+        "best": {
+          "value": 0.0625,
+          "tolerance": 0.003
+        }
+      }
+    },
+    "QT-N10.X3": {
+      "answer": "The index cannot be traded",
+      "working": "Use futures prices with roll and costs.",
+      "needs": "Mentions roll."
+    }
+  }
+}

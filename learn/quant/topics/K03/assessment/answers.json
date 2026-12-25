@@ -1,0 +1,74 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-K03.X1": {
+      "answer": "From 20 September, in the next session after release",
+      "working": "Publication, not period end.",
+      "needs": "Date."
+    },
+    "QT-K03.X2": {
+      "answer": "-200, -100, 0, +100, +200",
+      "working": "Centred -2 to 2; positive sum 3; 300/3 = 100.",
+      "needs": "All five.",
+      "fields": {
+        "r1": {
+          "value": -200,
+          "tolerance": 0.01
+        },
+        "r2": {
+          "value": -100,
+          "tolerance": 0.01
+        },
+        "r3": {
+          "value": 0,
+          "tolerance": 0.01
+        },
+        "r4": {
+          "value": 100,
+          "tolerance": 0.01
+        },
+        "r5": {
+          "value": 200,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-K03.X3": {
+      "answer": "+160; a loss of about 8",
+      "working": "500 - 340; 160 x 0.05.",
+      "needs": "Exposure and sign.",
+      "fields": {
+        "expo": {
+          "value": 160,
+          "tolerance": 0.5
+        },
+        "pnl": {
+          "value": -8,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-K03.X4": {
+      "answer": "200",
+      "working": "0 + 50 + 0 + 50 + 50 + 50.",
+      "needs": "Value.",
+      "fields": {
+        "turn": {
+          "value": 200,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 100,
+              "feedback": "Count every name whose weight changed, on both sides."
+            }
+          ]
+        }
+      }
+    },
+    "QT-K03.X5": {
+      "answer": "Name, date, intended size, reason and the action taken",
+      "working": "So the backtest and live book can be compared.",
+      "needs": "Name and action."
+    }
+  }
+}

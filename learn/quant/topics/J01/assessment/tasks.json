@@ -1,0 +1,146 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J01.X1",
+      "prompt": "Account in pounds, capital 2,000,000, yearly volatility target 20% (divide by 16 for daily). A contract is priced in another currency: price 75, daily volatility 2%, multiplier 1,000, and one unit of that currency is worth 0.90 pounds. Forecast +5, where +10 is normal. How many whole contracts, rounding toward zero? Show each step with units.",
+      "fields": [
+        {
+          "name": "contracts",
+          "label": "Whole contracts",
+          "type": "integer",
+          "unit": "contracts"
+        }
+      ],
+      "hints": [
+        "Scale by forecast / 10: a forecast of +5 is half size.",
+        "Convert the contract's risk into pounds first."
+      ]
+    },
+    {
+      "id": "QT-J01.X2",
+      "prompt": "In QT-J01.X1 the same market also lists a contract with multiplier 100. How many of those would you hold, and how does the daily risk actually taken compare between the two choices?",
+      "fields": [
+        {
+          "name": "small",
+          "label": "Contracts with multiplier 100",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "risk_small",
+          "label": "Daily risk taken with the small contract",
+          "type": "number",
+          "unit": "pounds"
+        },
+        {
+          "name": "risk_big",
+          "label": "Daily risk taken with the large contract",
+          "type": "number",
+          "unit": "pounds"
+        }
+      ],
+      "hints": [
+        "What is the daily risk of the small contract, compared with the large one?",
+        "Round down in both cases, and compare each with the target."
+      ]
+    },
+    {
+      "id": "QT-J01.X3",
+      "prompt": "A short position: the risk rule asks for -7.8 contracts, the leverage cap allows 9 and the margin limit allows 12. What do you hold? A colleague's code uses floor. What does it hold and why is that wrong?",
+      "fields": [
+        {
+          "name": "hold",
+          "label": "Contracts you hold (minus for short)",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "floor",
+          "label": "What floor gives",
+          "type": "integer",
+          "unit": "contracts"
+        }
+      ],
+      "hints": [
+        "Which of the three limits allows the least?",
+        "For a negative number, does floor go towards zero or away from it?"
+      ]
+    },
+    {
+      "id": "QT-J01.X4",
+      "prompt": "Three rows arrive: (a) estimated daily volatility is exactly 0; (b) the exchange rate is 6 days old and your limit is 1 day; (c) the ideal size is 0.3 contracts. For each, say what the table should show and what should happen next.",
+      "hints": [
+        "For each row ask: do we know the answer and it is small, or do we not know the answer?",
+        "A blank and a zero do not mean the same thing."
+      ]
+    },
+    {
+      "id": "QT-J01.X5",
+      "prompt": "Capital 175,000. Long 3 contracts of notional 50,000 each with margin 4,000 each; short 5 contracts of notional 40,000 each with margin 2,500 each. Give gross exposure, net exposure, both as multiples of capital, and margin used as a share of capital. Why is net not a measure of risk here?",
+      "fields": [
+        {
+          "name": "gross",
+          "label": "Gross exposure",
+          "type": "number"
+        },
+        {
+          "name": "net",
+          "label": "Net exposure (with sign)",
+          "type": "number"
+        },
+        {
+          "name": "gx",
+          "label": "Gross as a multiple of capital",
+          "type": "number",
+          "unit": "x"
+        },
+        {
+          "name": "nx",
+          "label": "Net as a multiple of capital",
+          "type": "number",
+          "unit": "x"
+        },
+        {
+          "name": "margin",
+          "label": "Margin as a share of capital",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Add all sizes for gross. Give the short side a minus for net.",
+        "Margin is counted for each contract, long or short."
+      ]
+    },
+    {
+      "id": "QT-J01.X6",
+      "prompt": "Volatility target 20% a year, market daily volatility 0.5%, forecast +10. What leverage does the rule give? If the market gaps 4% against you, what share of capital is lost, and how does that compare with the daily target?",
+      "fields": [
+        {
+          "name": "lev",
+          "label": "Leverage",
+          "type": "number",
+          "unit": "x"
+        },
+        {
+          "name": "loss",
+          "label": "Capital lost in the gap",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "times",
+          "label": "Loss as a multiple of the daily target",
+          "type": "number",
+          "unit": "x"
+        }
+      ],
+      "hints": [
+        "Turn the daily volatility into a yearly one with the factor 16.",
+        "A gap hits the whole position. Multiply the leverage by the move."
+      ]
+    }
+  ]
+}

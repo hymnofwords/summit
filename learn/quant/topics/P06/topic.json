@@ -1,0 +1,30 @@
+{
+  "id": "P06",
+  "appId": "QT-P06",
+  "version": 1,
+  "title": "Persistent impact models",
+  "needs": [
+    "P04",
+    "P05"
+  ],
+  "skill": "Model how each trade's price effect fades, and explain how predictable order flow can live with barely predictable prices.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N09.X1": {
+      "answer": "About +0.020",
+      "working": "0.5 x 0.03 x 2500 x (0.0009 - 0.09/252).",
+      "needs": "Uses the implied daily variance.",
+      "fields": {
+        "pnl": {
+          "value": 0.020357,
+          "tolerance": 0.0006,
+          "misconceptions": [
+            {
+              "value": 0.03375,
+              "feedback": "That is before time decay."
+            },
+            {
+              "value": 0.024503,
+              "feedback": "Use 252 trading days."
+            }
+          ]
+        }
+      }
+    },
+    "QT-N09.X2": {
+      "answer": "Path weighting, costs, surface marks or forced exit, gaps",
+      "working": "Attribute from the ledger.",
+      "needs": "Three causes and an attribution method."
+    },
+    "QT-N09.X3": {
+      "answer": "Buy back 0.06, leaving 0.34 short",
+      "working": "Edge is 0.30 + 0.04.",
+      "needs": "Mentions cost.",
+      "fields": {
+        "buy": {
+          "value": 0.06,
+          "tolerance": 0.001
+        },
+        "left": {
+          "value": 0.34,
+          "tolerance": 0.001
+        }
+      }
+    }
+  }
+}

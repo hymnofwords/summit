@@ -1,0 +1,84 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-L02.X1": {
+      "answer": "5,400; 4.00 exact, 4 whole; 24% risk",
+      "working": "20 x 1,500 x 0.18; 21,600 / cash swing.",
+      "needs": "All four.",
+      "fields": {
+        "swing": {
+          "value": 5400,
+          "tolerance": 0.5
+        },
+        "exact": {
+          "value": 4,
+          "tolerance": 0.005
+        },
+        "whole": {
+          "value": 4
+        },
+        "risk": {
+          "value": 24,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-L02.X2": {
+      "answer": "Volatility used 27%; position falls to 7.41, rounds to 7",
+      "working": "10 x 20/27.",
+      "needs": "New size.",
+      "fields": {
+        "vol": {
+          "value": 27,
+          "tolerance": 0.01
+        },
+        "exact": {
+          "value": 7.407407,
+          "tolerance": 0.006
+        },
+        "whole": {
+          "value": 7
+        }
+      }
+    },
+    "QT-L02.X3": {
+      "answer": "1.155",
+      "working": "w'Rw = 0.25 + 0.25 + 2 x 0.25 x 0.5 = 0.75.",
+      "needs": "Value.",
+      "fields": {
+        "mult": {
+          "value": 1.154701,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-L02.X4": {
+      "answer": "Leverage +300, scaling -20, breadth +220, rounding -60",
+      "working": "Successive differences.",
+      "needs": "Four signed parts.",
+      "fields": {
+        "lev": {
+          "value": 300,
+          "tolerance": 0.5
+        },
+        "scal": {
+          "value": -20,
+          "tolerance": 0.5
+        },
+        "breadth": {
+          "value": 220,
+          "tolerance": 0.5
+        },
+        "round": {
+          "value": -60,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "QT-L02.X5": {
+      "answer": "The position is zero and the intended exposure is not held",
+      "working": "Nearest whole number is 0.",
+      "needs": "Explicit statement."
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-J02.X1": {
+      "answer": "Scalar 6.67; today -18; tomorrow +20",
+      "working": "Average absolute 7.5/5 = 1.5; 10/1.5 = 6.667; -2.7 x 6.667 = -18; 4.2 x 6.667 = 28, capped to 20.",
+      "needs": "Absolute values used and the cap applied.",
+      "fields": {
+        "scalar": {
+          "value": 6.666667,
+          "tolerance": 0.01
+        },
+        "today": {
+          "value": -18,
+          "tolerance": 0.05
+        },
+        "tomorrow": {
+          "value": 20,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 28,
+              "feedback": "Cap the scaled value at 20."
+            }
+          ]
+        }
+      }
+    },
+    "QT-J02.X2": {
+      "answer": "The cap limits size but not wrongness: a likely bad price would still give a maximum buy. Check the input first, then scale, then cap.",
+      "working": "A tenfold jump looks like a decimal error and should be held for a second source.",
+      "needs": "Data check before scaling."
+    },
+    "QT-J02.X3": {
+      "answer": "About 0.45; four days is far too few",
+      "working": "Means 0. Products sum 16; squares 80 and 16; 16 / sqrt(1280) = 0.447.",
+      "needs": "Value and a reason about sample size.",
+      "fields": {
+        "corr": {
+          "value": 0.447214,
+          "tolerance": 0.006
+        }
+      }
+    },
+    "QT-J02.X4": {
+      "answer": "Raw 7; multiplier 1.23; combined +8.6",
+      "working": "9 - 2 = 7; 0.36 + 0.16 + 2 x 0.6 x 0.4 x 0.3 = 0.664; 1/sqrt(0.664) = 1.227; 7 x 1.227 = 8.59.",
+      "needs": "All three numbers.",
+      "fields": {
+        "raw": {
+          "value": 7,
+          "tolerance": 0.005
+        },
+        "mult": {
+          "value": 1.227202,
+          "tolerance": 0.006
+        },
+        "combined": {
+          "value": 8.590412,
+          "tolerance": 0.06,
+          "misconceptions": [
+            {
+              "value": 7,
+              "feedback": "Multiply the raw mix by the diversification multiplier."
+            }
+          ]
+        }
+      }
+    },
+    "QT-J02.X5": {
+      "answer": "Uses 1.41, should use 1.22; positions about 15% too large",
+      "working": "Code: 1/sqrt(0.5) = 1.414. True weights 2/3 and 1/3: 4/9 + 1/9 + 2 x 2/9 x 0.25 = 0.667, so 1.225. Ratio 1.155.",
+      "needs": "Both multipliers and the direction of the error.",
+      "fields": {
+        "used": {
+          "value": 1.414214,
+          "tolerance": 0.006
+        },
+        "right": {
+          "value": 1.224745,
+          "tolerance": 0.006
+        },
+        "toobig": {
+          "value": 15.470054,
+          "tolerance": 1
+        }
+      }
+    },
+    "QT-J02.X6": {
+      "answer": "25, 25, 25, 29, 29, 29, 12, 0; traded 33 with the band and 37 without; late on days 1 to 3 (or 5 and 6)",
+      "working": "Trade only when the gap exceeds 10% of the target.",
+      "needs": "Holdings, both totals and a late day.",
+      "fields": {
+        "band": {
+          "value": 33
+        },
+        "noband": {
+          "value": 37
+        }
+      }
+    }
+  }
+}

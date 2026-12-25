@@ -1,0 +1,31 @@
+{
+  "id": "K07",
+  "appId": "QT-K07",
+  "version": 1,
+  "title": "Arbitrage limits",
+  "needs": [
+    "K03",
+    "J07"
+  ],
+  "skill": "Check whether two prices that should match can really be traded against each other, and whether you can survive the wait.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

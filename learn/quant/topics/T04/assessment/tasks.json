@@ -1,0 +1,110 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "T04",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-T04.X1",
+      "title": "A short target and a bridge",
+      "kind": "transfer",
+      "prompt": "(a) A target of −110,000 must be traded in contracts worth 30,000 each. The size of the target is a strict limit. (b) You pledge bonds worth 80,000 with a haircut of 15%. (c) A year's result has these pieces, in percent: signal +6.5, financing −1.1, currency −2.4, trading costs −0.7.",
+      "fields": [
+        {
+          "name": "lots",
+          "label": "Contracts, with sign",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "left",
+          "label": "Amount left over (target minus position)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "cover",
+          "label": "Margin that the bonds can cover",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "net",
+          "label": "Net result",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "exfx",
+          "label": "Result without the currency piece",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Six strategies have an average correlation of 0.7. Why is \"we have six independent sources of return\" wrong?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Divide first, then look at the whole numbers on both sides and check their size against the limit.",
+        "Taking away a negative piece makes the rest larger."
+      ],
+      "rubric": [
+        "Says that the strategies share a common cause and lose together.",
+        "Gives or describes the effective number, about 1.3.",
+        "Mentions that correlations may rise in bad times, or that this must be checked."
+      ]
+    },
+    {
+      "id": "QT-T04.X2",
+      "title": "Ten points ahead of cash?",
+      "kind": "transfer",
+      "prompt": "A fund reports: \"We returned 12.0% and cash returned 2.0%, so we added 10 points.\" The fund usually holds 70% in a world share index and 30% in cash. The index, hedged into the fund's currency, returned 13.0%. The fund does not hedge, and its foreign currencies added 2.1 points to its 12.0%.",
+      "fields": [
+        {
+          "name": "bench",
+          "label": "Return of a fair mix of index and cash",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "excess",
+          "label": "Fund minus fair mix",
+          "type": "number",
+          "unit": "points"
+        },
+        {
+          "name": "rest",
+          "label": "What remains of this difference without the currency gain",
+          "type": "number",
+          "unit": "points"
+        },
+        {
+          "name": "judge",
+          "label": "Which sentence is best supported?",
+          "type": "choice",
+          "options": [
+            "The managers added 10 points",
+            "Nearly all of the difference to the fair mix came from currencies",
+            "The managers have no skill"
+          ]
+        },
+        {
+          "name": "rewrite",
+          "label": "Rewrite the fund's sentence so that a client is not misled.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Fair mix = 0.7 × index + 0.3 × cash.",
+        "Compare the fund with the mix first. Then take the currency gain out."
+      ],
+      "rubric": [
+        "Compares with the mix, not with cash.",
+        "Names the currency part separately.",
+        "Says that one year does not prove skill."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 5,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-T03.X1",
+      "prompt": "Write the pass rule and data split for a study of one rule of your choice, so that the study can clearly fail.",
+      "hints": [
+        "Which number, written today, would make you give up the idea?",
+        "Name the dates. Which part will you open only once?"
+      ]
+    },
+    {
+      "id": "QT-T03.X2",
+      "prompt": "The sealed 3-year window gives a Sharpe ratio of 0.9 after 25 trials. Say what this does and does not establish, and what you decide.",
+      "hints": [
+        "With three years of data, how uncertain is a yearly ratio? One divided by the root of three is a good start.",
+        "The best of 25 tries is not the same as one try."
+      ]
+    },
+    {
+      "id": "QT-T03.X3",
+      "prompt": "Overnight a 7% gap hits your positions at twice capital and the data feed changes units. Give the automatic actions, your actions in order, the loss and the restart conditions.",
+      "fields": [
+        {
+          "name": "loss",
+          "label": "Loss on the gap as a share of capital",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "A gap hits the position, and the position is twice the capital.",
+        "What must happen without you, before you are at the desk? Then: what must be proved before you start again?"
+      ]
+    }
+  ]
+}

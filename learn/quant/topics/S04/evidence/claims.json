@@ -1,0 +1,160 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S04",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        117,
+        122,
+        123,
+        124,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "note": "Chapter 5: what an automated trading system does, checking orders before they go out, paper trading. PDF 122 mentions the Knight loss of 1 August 2012."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        147
+      ],
+      "note": "First page of the chapter on execution. It does not discuss reconciliation."
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "pagesRead": [
+        829,
+        830,
+        831,
+        832,
+        833,
+        834
+      ],
+      "note": "Chapter 36, sections 36.1 and 36.2: define limits, take them seriously even after a profit, separate trading from record keeping."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB, no page numbers. First part of the section \"Tactic four: Risk management\": measure, level, action, when to reverse; margin usage 60% and 50%."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.07: Verified Chapter 7 Execution opening (PDF p147) in quality pass.",
+      "pagesRead": [
+        147
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "S04-C1",
+      "lesson": "QT-S04.01",
+      "sourceType": "book",
+      "sourceCode": "BK11.05",
+      "disposition": "teach",
+      "claim": "Orders are checked before they go to the broker; an automated system needs the same sanity check."
+    },
+    {
+      "id": "S04-C2",
+      "lesson": "QT-S04.01",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Checks for one order, gross, net, leverage, cash, price age and daily loss, all with waiting orders counted in the worst way for buys and sells separately."
+    },
+    {
+      "id": "S04-C3",
+      "lesson": "QT-S04.01",
+      "sourceType": "book",
+      "sourceCode": "BK21.36",
+      "disposition": "teach",
+      "claim": "Breaking a limit is treated as seriously after a profit as after a loss."
+    },
+    {
+      "id": "S04-C4",
+      "lesson": "QT-S04.02",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "The reserve is released on confirmation only. The first source describes automated order systems and does not cover reserves."
+    },
+    {
+      "id": "S04-C5",
+      "lesson": "QT-S04.03",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Reading the cause of a difference from cash and shares. The first source introduces execution and does not cover reconciliation."
+    },
+    {
+      "id": "S04-C6",
+      "lesson": "QT-S04.04",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Halt, cancel and a gate with six checks. The first source supports limits and separation of duties, not this sequence."
+    },
+    {
+      "id": "S04-C7",
+      "lesson": "QT-S04.05",
+      "sourceType": "book",
+      "sourceCode": "BK27.T4",
+      "disposition": "teach",
+      "claim": "A rule for trouble has a measure, a level, an action and a condition for going back; the 60% and 50% example is the one in the book."
+    },
+    {
+      "id": "S04-PBK50_07",
+      "lesson": "QT-S04.03",
+      "sourceType": "book",
+      "sourceCode": "BK50.07",
+      "disposition": "teach",
+      "claim": "QT-S04.03 (\"Post-trade reconciliation\", section \"Two lists that should agree\") maps to BK50.07 (Chapter 7 Execution, PDF 147)."
+    },
+    {
+      "id": "S04-S_BK11_04",
+      "lesson": "QT-S04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK11.04",
+      "disposition": "link",
+      "destination": "QT-C01",
+      "claim": "Supporting unit BK11.04 (Chapter 4 Setting Up Your Business, PDF 105) — \"Chan 2e · PDF 105\". Primary teaching lives in QT-C01; S04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S04-S_BK50_05",
+      "lesson": "QT-S04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.05",
+      "disposition": "link",
+      "destination": "QT-G07",
+      "claim": "Supporting unit BK50.05 (Chapter 5 Transaction Cost Models, PDF 105) — \"Narang · PDF 105\". Primary teaching lives in QT-G07; S04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S04-S_BK50_06",
+      "lesson": "QT-S04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.06",
+      "disposition": "link",
+      "destination": "QT-J04",
+      "claim": "Supporting unit BK50.06 (Chapter 6 Portfolio Construction Models, PDF 119) — \"Narang · PDF 119\". Primary teaching lives in QT-J04; S04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "All accounts, prices and limits are invented. No fees, borrowing costs or margin rules.",
+    "Leverage is gross exposure divided by current wealth.",
+    "Facts on Knight Capital (1 August 2012, 45 minutes, more than 4 million orders for 212 customer orders, a loss of more than 460 million dollars, 97 emails) come from SEC press release 2013-222, read online on 2026-12-24."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "The simulator does not model partial cancels, order changes, or cash from short sales being blocked."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "topic": "T05",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "T05-C1",
+      "claim": "Volatility surface fitting and arbitrage constraints.",
+      "sourceType": "book",
+      "sourceCode": "BK22.24",
+      "disposition": "reference"
+    },
+    {
+      "id": "T05-C2",
+      "claim": "Position risk and hedging an options book.",
+      "sourceType": "book",
+      "sourceCode": "BK22.21",
+      "disposition": "reference"
+    },
+    {
+      "id": "T05-C3",
+      "claim": "Derivatives mishaps and controls.",
+      "sourceType": "book",
+      "sourceCode": "BK21.36",
+      "disposition": "reference"
+    },
+    {
+      "id": "T05-C4",
+      "claim": "Hedge solution and scenario figures verified in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "T05-R_BK23_14",
+      "lesson": "QT-T05.03",
+      "sourceType": "book",
+      "sourceCode": "BK23.14",
+      "disposition": "reference",
+      "claim": "QT-T05.03 (\"Greeks and scenarios\", opening section \"The small-move estimate\") aligns with planned unit BK23.14 (Trade lifecycle, PDF 250).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T05-S_BK22_22",
+      "lesson": "QT-T05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.22",
+      "disposition": "link",
+      "destination": "QT-N10",
+      "claim": "Supporting unit BK22.22 (22 Stock Index Futures and Options, PDF 459) — \"Natenberg · PDF 459\". Primary teaching lives in QT-N10; T05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T05-S_BK22_23",
+      "lesson": "QT-T05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.23",
+      "disposition": "link",
+      "destination": "QT-N08",
+      "claim": "Supporting unit BK22.23 (23 Models and the Real World, PDF 481) — \"Natenberg · PDF 481\". Primary teaching lives in QT-N08; T05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T05-S_BK22_25",
+      "lesson": "QT-T05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.25",
+      "disposition": "link",
+      "destination": "QT-N10",
+      "claim": "Supporting unit BK22.25 (25 Volatility Contracts, PDF 529) — \"Natenberg · PDF 529\". Primary teaching lives in QT-N10; T05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

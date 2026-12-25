@@ -1,0 +1,73 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P06.X1",
+      "prompt": "With G(1..4) = 1.0, 0.7, 0.5, 0.4, there are buys at steps 0 and 2. Give the price change at step 3 from the start.",
+      "title": "Propagator sum",
+      "fields": [
+        {
+          "name": "change",
+          "label": "Price change at step 3 from start",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Compute the lag between step 3 and each earlier buy order.",
+        "Add the propagator kernel value for each active lag."
+      ]
+    },
+    {
+      "id": "QT-P06.X2",
+      "prompt": "The expected sign is 0.4 and lambda is 3. Give the moves for a buy and a sell and show the expected move.",
+      "title": "Surprise order flow",
+      "fields": [
+        {
+          "name": "buyMove",
+          "label": "Price move for a buy",
+          "type": "number"
+        },
+        {
+          "name": "sellMove",
+          "label": "Price move for a sell",
+          "type": "number"
+        },
+        {
+          "name": "expectedMove",
+          "label": "Expected move",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Subtract the expected sign from +1 (buy) and −1 (sell) before multiplying by the impact slope.",
+        "Weight both moves by their probabilities to check the average expected move."
+      ]
+    },
+    {
+      "id": "QT-P06.X3",
+      "prompt": "Explain to a colleague why very predictable buying does not imply a predictable rise, and name one test your impact model must pass.",
+      "title": "Predictable flow vs price",
+      "fields": [
+        {
+          "name": "why",
+          "label": "Why does predictable buying not imply a predictable price rise?",
+          "type": "choice",
+          "options": [
+            "Impact responds to surprise order flow, or earlier impact decays",
+            "Predictable buying always causes a predictable rise"
+          ]
+        },
+        {
+          "name": "test",
+          "label": "Name one test the impact model must pass.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Prices already adjust for predictable demand or earlier impact decays over time.",
+        "Demand an out-of-sample error check or verify no free round-trip profit remains."
+      ]
+    }
+  ]
+}

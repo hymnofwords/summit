@@ -1,0 +1,55 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F07.X1",
+      "prompt": "A profit warning is published Wednesday at 18:30. Sessions run 09:30 to 16:00. Name day 0, the first tradable price, and why Wednesday's close must not be used.",
+      "hints": [
+        "Was the market open at 18:30?",
+        "Which price could somebody still get after reading the news?"
+      ]
+    },
+    {
+      "id": "QT-F07.X2",
+      "prompt": "Alpha is 0.1% and beta 1.5. On day 0 the share returns -2% and the market +1%. Compute the abnormal return and say what else you need before calling it significant.",
+      "fields": [
+        {
+          "name": "abnormal",
+          "label": "Abnormal return, in percent (1 decimal)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "What else do you need before calling it significant?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What would the share have done on a normal day with this market?",
+        "Is 3.6 points a lot for this share? What do you need to know to say so?"
+      ]
+    },
+    {
+      "id": "QT-F07.X3",
+      "prompt": "You find that 25 banks fall after one regulatory announcement. Say how many events you have, how you would test it, and two reasons the fall is not proof the announcement caused it.",
+      "fields": [
+        {
+          "name": "events",
+          "label": "Number of events",
+          "type": "integer"
+        },
+        {
+          "name": "why",
+          "label": "How would you test it, and why is the fall not proof?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Did 25 separate things happen, or one thing that 25 banks share?",
+        "What else happened on that day, and what do banks do on other days?"
+      ]
+    }
+  ]
+}

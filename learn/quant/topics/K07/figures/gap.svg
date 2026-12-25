@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180">
+<title>A gap widens past the funding limit before closing</title>
+<line x1="30" y1="150" x2="420" y2="150" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="30" y1="55" x2="420" y2="55" stroke="var(--dg-muted)" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M30 120 C90 115 120 100 170 60 C200 25 230 20 270 70 C320 120 370 142 420 148" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.6"/>
+<circle cx="174" cy="55" r="6" fill="var(--dg-accent)"/>
+<g font-size="13" fill="var(--dg-text)"><text x="300" y="48">funding limit</text><text x="40" y="45">forced out here</text><text x="300" y="170">converges, too late</text></g>
+</svg>

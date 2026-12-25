@@ -1,0 +1,31 @@
+{
+  "id": "O02",
+  "appId": "QT-O02",
+  "version": 1,
+  "title": "Rate options and measure choice",
+  "needs": [
+    "O01",
+    "M03",
+    "N05"
+  ],
+  "skill": "Price caps, floors and swaptions by choosing a convenient numeraire, read volatility quotes in the right convention, and know when a forward needs adjusting.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

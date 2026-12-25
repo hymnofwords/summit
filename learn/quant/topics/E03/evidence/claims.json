@@ -1,0 +1,56 @@
+{
+  "topic": "E03",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "E03-C1",
+      "claim": "PMF, CDF, Bernoulli, binomial, geometric and negative binomial.",
+      "sourceType": "book",
+      "sourceCode": "BK08.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "E03-C2",
+      "claim": "Linearity of expectation and indicator variables; geometric convention counting failures.",
+      "sourceType": "book",
+      "sourceCode": "BK08.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "E03-C3",
+      "claim": "Hypergeometric and Poisson.",
+      "sourceType": "book",
+      "sourceCode": "BK09.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "E03-C4",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "E03-PBK15_03",
+      "lesson": "QT-E03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.03",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to E03: BK15.03 (Problems 21–30) supplements the topic's primary source."
+    },
+    {
+      "id": "E03-S_BK08_C",
+      "lesson": "QT-E03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK08.C",
+      "disposition": "link",
+      "destination": "QT-E04",
+      "claim": "Supporting unit BK08.C (C: Table of distributions, PDF 622) — \"Blitzstein & Hwang · PDF 622\". Primary teaching lives in QT-E04; E03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

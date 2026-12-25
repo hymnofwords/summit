@@ -1,0 +1,88 @@
+{
+  "topic": "L03",
+  "note": "Rules are simplified teaching versions; speeds, scalar, cap and paths are our own choices, not those of any book. Listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "L03-C1",
+      "claim": "Moving-average crossovers, volatility-scaled forecasts, caps and blending speeds are used in systematic trend following.",
+      "sourceType": "book",
+      "sourceCode": "BK27.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "L03-C2",
+      "claim": "Lab results come from lab/check.mjs with a fixed seed.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "L03-PBK27_05",
+      "lesson": "QT-L03.01",
+      "sourceType": "book",
+      "sourceCode": "BK27.05",
+      "disposition": "reference",
+      "claim": "QT-L03.01 (\"Slow long-only\", section \"The signal\") maps to BK27.05 (Strategy five: Slow trend following, long only, EPUB 5 (AdvancedFutures_ebook_060423-13.xhtml#_idParaDest-10))."
+    },
+    {
+      "id": "L03-PBK27_06",
+      "lesson": "QT-L03.02",
+      "sourceType": "book",
+      "sourceCode": "BK27.06",
+      "disposition": "reference",
+      "claim": "QT-L03.02 (\"Slow symmetric\", section \"Rule 06\") maps to BK27.06 (Strategy six: Slow trend following, long and short, EPUB 6 (AdvancedFutures_ebook_060423-14.xhtml#_idParaDest-11))."
+    },
+    {
+      "id": "L03-PBK27_07",
+      "lesson": "QT-L03.03",
+      "sourceType": "book",
+      "sourceCode": "BK27.07",
+      "disposition": "reference",
+      "claim": "QT-L03.03 (\"Continuous strength\", section \"Rule 07\") maps to BK27.07 (Strategy seven: Slow trend following with trend strength, EPUB 7 (AdvancedFutures_ebook_060423-15.xhtml#_idParaDest-12))."
+    },
+    {
+      "id": "L03-PBK27_08",
+      "lesson": "QT-L03.04",
+      "sourceType": "book",
+      "sourceCode": "BK27.08",
+      "disposition": "reference",
+      "claim": "QT-L03.04 (\"Fast response\", section \"Rule 08\") maps to BK27.08 (Strategy eight: Fast trend following, long and short with trend strength, EPUB 8 (AdvancedFutures_ebook_060423-16.xhtml#_idParaDest-13))."
+    },
+    {
+      "id": "L03-S_BK25_12",
+      "lesson": "QT-L03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.12",
+      "disposition": "link",
+      "destination": "QT-K06",
+      "claim": "Supporting unit BK25.12 (Chapter 12 Managed Futures: Trend-Following Investing, EPUB 12 (24_chapter12.xhtml)) — \"Pedersen · EPUB 12\". Primary teaching lives in QT-K06; L03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Costs doubled not tabulated in solution"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.06: Spot-checked EPUB Strategy 6 Slow trend L/S (AdvancedFutures_ebook_060423-14.xhtml) in Wave 4."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.05: Verified EPUB Strategy five: Slow trend following, long only (OEBPS/AdvancedFutures_ebook_060423-13.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.07: Verified EPUB Strategy seven: Slow trend following with trend strength (OEBPS/AdvancedFutures_ebook_060423-15.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.08: Verified EPUB Strategy eight: Fast trend following, long and short with trend strength (OEBPS/AdvancedFutures_ebook_060423-16.xhtml) in quality pass."
+    }
+  ]
+}

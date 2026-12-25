@@ -1,0 +1,101 @@
+{
+  "topic": "K03",
+  "note": "Data, figures and tasks are invented. Listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "K03-C1",
+      "claim": "Cross-sectional ranking, winsorising, long-short weighting and neutralisation are standard factor construction.",
+      "sourceType": "book",
+      "sourceCode": "BK25.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "K03-PBK25_07",
+      "lesson": "QT-K03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.07",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K03: BK25.07 (Chapter 7 Discretionary Equity Investing) supplements the topic's primary source."
+    },
+    {
+      "id": "K03-PBK29_12",
+      "lesson": "QT-K03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.12",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K03: BK29.12 (Chapter 12: Value-oriented equity selection) supplements the topic's primary source."
+    },
+    {
+      "id": "K03-R_BK26_04",
+      "lesson": "QT-K03.01",
+      "sourceType": "book",
+      "sourceCode": "BK26.04",
+      "disposition": "reference",
+      "claim": "QT-K03.01 (\"Universe and signal lag\", opening section \"Who was in the list?\") aligns with planned unit BK26.04 (CHAPTER 4 Mean Reversion of Stocks and ETFs, PDF 105).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K03-R_BK26_01",
+      "lesson": "QT-K03.05",
+      "sourceType": "book",
+      "sourceCode": "BK26.01",
+      "disposition": "reference",
+      "claim": "QT-K03.05 (\"Borrow and rebalance turnover\", opening section \"The short you cannot have\") aligns with planned unit BK26.01 (CHAPTER 1 Backtesting and Automated Execution, PDF 19).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K03-S_BK25_06",
+      "lesson": "QT-K03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.06",
+      "disposition": "link",
+      "destination": "QT-C09",
+      "claim": "Supporting unit BK25.06 (Chapter 6 Introduction to Equity Valuation and Investing, EPUB 6 (17_chapter6.xhtml)) — \"Pedersen · EPUB 6\". Primary teaching lives in QT-C09; K03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K03-S_BK25_08",
+      "lesson": "QT-K03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.08",
+      "disposition": "link",
+      "destination": "QT-K07",
+      "claim": "Supporting unit BK25.08 (Chapter 8 Dedicated Short Bias, EPUB 8 (19_chapter8.xhtml)) — \"Pedersen · EPUB 8\". Primary teaching lives in QT-K07; K03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K03-S_BK26_06",
+      "lesson": "QT-K03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK26.06",
+      "disposition": "link",
+      "destination": "QT-K01",
+      "claim": "Supporting unit BK26.06 (CHAPTER 6 Interday Momentum Strategies, PDF 151) — \"Chan 2013 · PDF 151\". Primary teaching lives in QT-K01; K03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K03-S_BK50_03",
+      "lesson": "QT-K03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.03",
+      "disposition": "link",
+      "destination": "QT-H01",
+      "claim": "Supporting unit BK50.03 (Chapter 3 Alpha Models: How Quants Make Money, PDF 43) — \"Narang · PDF 43\". Primary teaching lives in QT-H01; K03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.12: Verified Chapter 12: Value-oriented equity selection opening (PDF p273) in quality pass.",
+      "pagesRead": [
+        273
+      ]
+    }
+  ]
+}

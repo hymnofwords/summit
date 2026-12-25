@@ -1,0 +1,79 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-O03.X1",
+      "prompt": "The one-year rate is 3% and next year it is 4% or 2% with pricing probability one half each. Price the two-year zero and give its yield. Explain the gap from 3%.",
+      "title": "Two-year zero on a short-rate tree",
+      "fields": [
+        {
+          "name": "zeroPrice",
+          "label": "Two-year zero-coupon price",
+          "type": "number"
+        },
+        {
+          "name": "yieldPct",
+          "label": "Two-year annual yield",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Why is the yield slightly below 3.00%?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Discount backwards one step at a time, averaging the two year-one bond values.",
+        "Check Jensen’s inequality: discounting is a curved (convex) function of the rate."
+      ]
+    },
+    {
+      "id": "QT-O03.X2",
+      "prompt": "In that tree a bond pays 4 at year one and 104 at year two, callable at 100 after the first coupon. Value it straight and callable.",
+      "title": "Straight vs callable bond",
+      "fields": [
+        {
+          "name": "straight",
+          "label": "Straight bond price",
+          "type": "number"
+        },
+        {
+          "name": "callable",
+          "label": "Callable bond price",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Apply the call cap separately at each year-one node before adding the year-one coupon.",
+        "Discount both year-one node values back to today and compare with the straight bond."
+      ]
+    },
+    {
+      "id": "QT-O03.X3",
+      "prompt": "Two calibrated models agree on every zero-coupon bond but disagree on a callable bond. Explain why, and what further market data you would use.",
+      "title": "Matching zeros but not options",
+      "fields": [
+        {
+          "name": "reason",
+          "label": "Why can two models match all zero bonds yet disagree on a callable bond?",
+          "type": "choice",
+          "options": [
+            "Zero-coupon bond prices do not fix rate volatility",
+            "One model has a rounding bug"
+          ]
+        },
+        {
+          "name": "dataNeeded",
+          "label": "What market data would you calibrate to?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Zero-coupon prices fix the average path of rates, not how widely rates spread.",
+        "Ask which traded instruments directly reveal rate volatility."
+      ]
+    }
+  ]
+}

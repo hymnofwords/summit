@@ -1,0 +1,108 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B04",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-B04.X1": {
+      "explanation": "The file: 5 valid rows plus 3 rejects with a reason (one bad timestamp, one missing price, one invalid side) make 8, the number of input rows.\n\nThe download: page 2 failed, so only 6 of the 9 promised rows arrived. Publish 0 of them. Pages 1 and 3 joined together would look like one continuous history, but the middle part is missing. Any return calculated across the hole would be wrong, and no later step could tell. Mark the download incomplete, keep the previous complete version, and fetch all pages again.",
+      "fields": {
+        "validCount": {
+          "value": 5,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "That is every row in the file. Take off the rejected ones."
+            },
+            {
+              "value": 3,
+              "feedback": "That is the number of rejected rows."
+            }
+          ]
+        },
+        "rejectCount": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "That is the number of valid rows."
+            },
+            {
+              "value": 2,
+              "feedback": "Count each reason once more. There is one row for each."
+            }
+          ]
+        },
+        "accountedTotal": {
+          "value": 8,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "A rejected row still counts as an input row."
+            },
+            {
+              "value": 9,
+              "feedback": "That is the total of the page download, a different file."
+            }
+          ]
+        },
+        "publishedFromFailedFetch": {
+          "value": 0,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "Those six rows arrived safely, but they are not the complete set the vendor promised."
+            },
+            {
+              "value": 9,
+              "feedback": "Three of those rows never arrived."
+            },
+            {
+              "value": 3,
+              "feedback": "Page 1 alone is an even shorter history."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B04.X2": {
+      "explanation": "(a) Tuesday: 391 + 5 = 396, but 398 rows came in. Two rows disappeared without a reason. The other days add up: 409 + 3 = 412, 405 + 0 = 405, 380 + 37 = 417.\n\n(b) 37 ÷ 417 = 0.0887, so about 8.87 percent.\n\n(c) Adding up only shows that no row vanished. It does not show that the rejects were right. Monday rejected 0.7 percent, Tuesday reported 1.3 percent and Wednesday none, then Thursday jumped to almost 9 percent. Group the 37 rejects by reason code and look at a few raw rows. If most have the same code, the vendor probably changed a format, such as the way times are written, and good rows are being thrown away. Fix the parser, raise its version and run it again on the untouched raw file. Until then keep the last good version.",
+      "fields": {
+        "badDay": {
+          "value": "Tuesday"
+        },
+        "unexplained": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 7,
+              "feedback": "Take the rejected rows off too. They do have an explanation."
+            },
+            {
+              "value": 5,
+              "feedback": "Those rows were rejected with a reason."
+            }
+          ]
+        },
+        "thursdayRate": {
+          "value": 8.873,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 9.737,
+              "feedback": "You divided by the valid rows. Divide by all input rows."
+            },
+            {
+              "value": 0.08873,
+              "feedback": "That is the fraction. The question asks for a percentage."
+            },
+            {
+              "value": 91.127,
+              "feedback": "That is the share that was accepted."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

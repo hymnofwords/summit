@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-M01.X1": {
+      "answer": "2% and 0.0004; 8% and 0.0064",
+      "working": "0.32/16 = 0.02; times sqrt(16) = 0.08.",
+      "needs": "Variance scales with time, standard deviation with its root.",
+      "fields": {
+        "sd1": {
+          "value": 2,
+          "tolerance": 0.001
+        },
+        "v1": {
+          "value": 0.0004,
+          "tolerance": 0.00001
+        },
+        "sd16": {
+          "value": 8,
+          "tolerance": 0.001
+        },
+        "v16": {
+          "value": 0.0064,
+          "tolerance": 0.00001
+        }
+      }
+    },
+    "QT-M01.X2": {
+      "answer": "Look-ahead: position is not decided before the move",
+      "working": "The position from close t must earn the change from t to t+1, or a later fill.",
+      "needs": "Corrected indices."
+    },
+    "QT-M01.X3": {
+      "answer": "0.5; increments scaled by dt instead of sqrt(dt)",
+      "working": "sigma^2 t = 0.25 x 2.",
+      "needs": "Expected variance and the bug.",
+      "fields": {
+        "var": {
+          "value": 0.5,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.25,
+              "feedback": "Multiply sigma squared by the time, t = 2."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

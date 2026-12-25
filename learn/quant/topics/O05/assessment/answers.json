@@ -1,0 +1,65 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-O05.X1": {
+      "answer": "About 13.3%; 250,000 extra",
+      "working": "20,000 / 150,000; 400,000 - 150,000.",
+      "needs": "Computes return on posted equity (haircut) and the extra cash required when the haircut jumps.",
+      "fields": {
+        "roePct": {
+          "value": 13.33,
+          "tolerance": 0.1
+        },
+        "extraCash": {
+          "value": 250000,
+          "tolerance": 10,
+          "misconceptions": [
+            {
+              "value": 400000,
+              "feedback": "Subtract the 150,000 already posted."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O05.X2": {
+      "answer": "Default jump, volatility, borrow, liquidity (or call terms, spread)",
+      "working": "Each with a concrete shock.",
+      "needs": "Four distinct risks.",
+      "fields": {
+        "hedgedEnough": {
+          "value": "No — default jump, volatility, borrow, and liquidity risks remain",
+          "misconceptions": [
+            {
+              "value": "Yes — delta and DV01 cover all material risks",
+              "feedback": "A convertible carries equity optionality, credit jump risk, and financing frictions."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O05.X3": {
+      "answer": "About 78%; gain 4, loss 14; with 70 the probability is 60%",
+      "working": "14/18; 6/10.",
+      "needs": "Sensitivity to the failure price.",
+      "fields": {
+        "probPct": {
+          "value": 77.78,
+          "tolerance": 0.3
+        },
+        "gain": {
+          "value": 4,
+          "tolerance": 0.01
+        },
+        "loss": {
+          "value": 14,
+          "tolerance": 0.01
+        },
+        "probAt70Pct": {
+          "value": 60,
+          "tolerance": 0.2
+        }
+      }
+    }
+  }
+}

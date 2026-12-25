@@ -1,0 +1,64 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-T06.X1",
+      "prompt": "You join behind 800 shares with a 200-share buy. Trades take 500 and then 100 shares at your price are cancelled while 300 sit behind you. A sale of 300 follows. Give your fill under pessimistic, proportional and optimistic cancel rules.",
+      "fields": [
+        {
+          "name": "pess",
+          "label": "Fill, pessimistic rule",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "prop",
+          "label": "Fill, proportional rule",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "opt",
+          "label": "Fill, optimistic rule",
+          "type": "number",
+          "unit": "shares"
+        }
+      ],
+      "hints": [
+        "First the trades: how many of the 800 are still ahead of you?",
+        "Who cancelled the 100: people ahead of you, people behind you, or some of each?"
+      ]
+    },
+    {
+      "id": "QT-T06.X2",
+      "prompt": "Capacity is 20,000 messages per second. Using the simple queue model, give the average time a message spends in the system, waiting plus service, at 10,000 and at 19,000 a second. Say what your system should do when data is stale.",
+      "fields": [
+        {
+          "name": "d10",
+          "label": "Average delay at 10,000 a second",
+          "type": "number",
+          "unit": "ms"
+        },
+        {
+          "name": "d19",
+          "label": "Average delay at 19,000 a second",
+          "type": "number",
+          "unit": "ms"
+        }
+      ],
+      "hints": [
+        "The time in the system is 1 divided by capacity less arrivals.",
+        "Work out both. The load does not double, but what happens to the time?"
+      ]
+    },
+    {
+      "id": "QT-T06.X3",
+      "prompt": "Describe an acceptance test for an unseen latency profile, including fills, inventory limit, queue uncertainty and conduct checks.",
+      "hints": [
+        "Which things must stay the same so that only the delay is new?",
+        "State what counts as a fail for each part: fills, the position limit, the unknown place in the queue, and behaviour."
+      ]
+    }
+  ]
+}

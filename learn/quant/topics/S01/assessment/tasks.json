@@ -1,0 +1,111 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S01",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-S01.X1",
+      "title": "One fill, converted twice",
+      "kind": "transfer",
+      "prompt": "A version 1 fill says: 250 shares, price 18,240 in steps of 0.01. Version 2 uses steps of 0.0001. Give the version 2 price in steps, and the money traded (shares times price). A careless job converts the same record twice, because it never looks at the version number. What money would the books show then? Next, a version 2 fill arrives with a field your program has never seen, \"tax_ticks\". Choose what the reader should do, and explain why the usual habit of skipping unknown fields is wrong here.",
+      "fields": [
+        {
+          "name": "newTicks",
+          "label": "Version 2 price",
+          "type": "integer",
+          "unit": "steps of 0.0001"
+        },
+        {
+          "name": "money",
+          "label": "Money traded",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "twice",
+          "label": "Money shown after two conversions",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "action",
+          "label": "What should the reader do?",
+          "type": "choice",
+          "options": [
+            {
+              "value": "skip",
+              "label": "Book the fill and skip the field"
+            },
+            {
+              "value": "delete",
+              "label": "Throw the fill away"
+            },
+            {
+              "value": "aside",
+              "label": "Do not book it, keep it and tell a person"
+            },
+            {
+              "value": "zero",
+              "label": "Book the fill with a tax of zero"
+            }
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Why is skipping wrong here?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "How many small steps fit into one large step?",
+        "Work out the price in ordinary money before you multiply by the shares."
+      ],
+      "rubric": [
+        "The field may change the cash, so the books would be wrong",
+        "No error would appear, so nobody would look",
+        "The trade did happen, so the record has to be kept until a person has settled it"
+      ]
+    },
+    {
+      "id": "QT-S01.X2",
+      "title": "Reading less, missing less, and a claim",
+      "kind": "transfer",
+      "prompt": "A table has 4 million rows and 25 columns, and every value takes 8 bytes. You want the average of 2 columns. How many million bytes (MB) does a column-by-column file read, and how many does a row-by-row file read? Next, a price screen must be up to date in 99.8% of the minutes. A day has 480 trading minutes and a month 25 trading days. How many minutes may it fail in a month? Finally, after converting a file of fills a colleague says: \"The number of records and the total shares are the same as before, so the conversion is correct.\" Say what could still be wrong and what you would check.",
+      "fields": [
+        {
+          "name": "columnMb",
+          "label": "Read by the column file",
+          "type": "number",
+          "unit": "MB"
+        },
+        {
+          "name": "rowMb",
+          "label": "Read by the row file",
+          "type": "number",
+          "unit": "MB"
+        },
+        {
+          "name": "budget",
+          "label": "Minutes it may fail",
+          "type": "number",
+          "unit": "minutes"
+        },
+        {
+          "name": "claim",
+          "label": "What could still be wrong, and what would you check?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Count the values that have to be read, then multiply by their size.",
+        "Find the minutes in a whole month first."
+      ],
+      "rubric": [
+        "Errors that cancel keep the totals equal, such as two swapped quantities",
+        "Prices, fees or IDs may be wrong although shares and record count agree",
+        "Compare every record with the original, matched by ID, and compare the money in ordinary currency"
+      ]
+    }
+  ]
+}

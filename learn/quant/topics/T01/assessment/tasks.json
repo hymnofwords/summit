@@ -1,0 +1,96 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-T01.X1",
+      "prompt": "Without a calculator: find 73 × 68 and check it. A price rose 16% and is now 87; what was it before? A right answer scores 2, a wrong one scores -1, and there are four choices: how many must you rule out before a guess has a positive average score?",
+      "fields": [
+        {
+          "name": "prod",
+          "label": "73 x 68",
+          "type": "number"
+        },
+        {
+          "name": "old",
+          "label": "Price before the rise",
+          "type": "number"
+        },
+        {
+          "name": "rule",
+          "label": "Choices you must rule out",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "73 × 70 is easy. How much is too much? For the old price, 87 is 116% of something.",
+        "With k choices left, you win 2 with chance 1/k and lose 1 otherwise."
+      ]
+    },
+    {
+      "id": "QT-T01.X2",
+      "prompt": "(a) You make 15 trades, each gaining 4 or losing 3. Can you finish exactly 10 up? 11 up? (b) What is the most numbers you can pick from 1 to 40 with no two differing by exactly 4? Prove it is the most and show a set that does it.",
+      "fields": [
+        {
+          "name": "most",
+          "label": "(b) Most numbers you can pick",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "(a) Write the total with w wins and 15 − w losses. (b) Split the numbers into chains that go up in steps of 4.",
+        "(a) Is w a whole number? (b) In a chain, can you pick two neighbours?"
+      ]
+    },
+    {
+      "id": "QT-T01.X3",
+      "prompt": "A bag holds 4 green and 3 black chips, drawn without replacement. Green pays 1, black costs 1, you may stop before any draw. What is the game worth? Explain how you got it.",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Value of the game",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Work backwards: what is the game worth with one chip left, or two?",
+        "At every point compare stopping, which is worth 0, with the average of drawing."
+      ]
+    },
+    {
+      "id": "QT-T01.X4",
+      "prompt": "Position changes are [4, -4, 1, 2, -3, 4, -4]. Write an efficient function that counts the unbroken stretches whose net change equals K. Give the answers for K = 0 and K = 4, the time and memory cost, and one test.",
+      "fields": [
+        {
+          "name": "k0",
+          "label": "Stretches for K = 0",
+          "type": "integer"
+        },
+        {
+          "name": "k4",
+          "label": "Stretches for K = 4",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Keep a running total. The change over a stretch is the difference between two totals.",
+        "For each total, how many earlier ones equal it less K? Do not forget the start."
+      ]
+    },
+    {
+      "id": "QT-T01.X5",
+      "prompt": "A candidate says: 'Three different cards from 1 to 7; each is even with chance 3/7, so the chance the product is even is 9/7.' Repair this as you would aloud: why it cannot be right, the first wrong step, what survives, and the correct chance.",
+      "fields": [
+        {
+          "name": "chance",
+          "label": "Correct chance (decimal)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Look at the size of the answer first. What does it break?",
+        "Count the opposite: when is the product odd?"
+      ]
+    }
+  ]
+}

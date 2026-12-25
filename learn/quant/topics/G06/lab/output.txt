@@ -1,0 +1,16 @@
+start                                            cash  2000  reserved     0  free  2000  shares 0
+send P: buy 12 at 60                             cash  2000  reserved   720  free  1280  shares 0
+send Q: buy 20 at 55                             cash  2000  reserved  1820  free   180  shares 0
+R: buy 5 at 40, refused by our own checks        cash  2000  reserved  1820  free   180  shares 0
+P accepted; Q silent                             cash  2000  reserved  1820  free   180  shares 0
+x1: P fills 5 at 59                              cash  1705  reserved  1520  free   185  shares 5
+ask to cancel P                                  cash  1705  reserved  1520  free   185  shares 5
+R again, refused by our own checks               cash  1705  reserved  1520  free   185  shares 5
+x1 again, repeat, ignored                        cash  1705  reserved  1520  free   185  shares 5
+x2: P fills 3 at 60                              cash  1525  reserved  1340  free   185  shares 8
+exchange cancels 4 of P                          cash  1525  reserved  1100  free   425  shares 8
+R again, sent                                    cash  1525  reserved  1300  free   225  shares 8
+STOP: x2 came back with different details        cash  1525  reserved  1300  free   225  shares 8
+Q was rejected, we asked                         cash  1525  reserved   200  free  1325  shares 8
+late fill after a cancel confirmation: booked, nothing left over
+G06 order_fsm.py PASS

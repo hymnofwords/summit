@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160">
+<title>Inventory over time for equal and front loaded schedules</title>
+<line x1="40" y1="130" x2="370" y2="130" stroke="var(--dg-node-line)"/>
+<line x1="40" y1="15" x2="40" y2="130" stroke="var(--dg-node-line)"/>
+<path d="M40 30 L360 130" fill="none" stroke="var(--dg-muted)" stroke-width="2.4"/>
+<path d="M40 30 L120 81 L200 106 L280 121 L360 130" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<g font-size="12" fill="var(--dg-text)"><text x="210" y="70">equal slices</text><text x="80" y="118">front loaded</text></g>
+<g font-size="12" fill="var(--dg-muted)"><text x="48" y="22">shares held</text><text x="360" y="148" text-anchor="end">time</text></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210">
+<title>A wave with midline, amplitude and period</title>
+<line x1="50" y1="105" x2="450" y2="105" stroke="var(--dg-muted)" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M50 45 C114 45 186 165 250 165 C314 165 386 45 450 45" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<text x="40" y="49" font-size="13" text-anchor="end" fill="var(--dg-text)">120</text>
+<text x="40" y="109" font-size="13" text-anchor="end" fill="var(--dg-text)">100</text>
+<text x="40" y="169" font-size="13" text-anchor="end" fill="var(--dg-text)">80</text>
+<line x1="50" y1="105" x2="50" y2="45" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="60" y="85" font-size="13" fill="var(--dg-text)">amplitude 20</text>
+<line x1="50" y1="188" x2="450" y2="188" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="250" y="206" font-size="13" text-anchor="middle" fill="var(--dg-muted)">one period: 390 minutes</text>
+</svg>

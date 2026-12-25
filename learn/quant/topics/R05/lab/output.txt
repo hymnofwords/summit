@@ -1,0 +1,10 @@
+sheet_model_1: A=5 B=5 group=20 group_two_orders=8
+sheet_model_2: A=20 B=0 group=20 group_two_orders=20
+sheet_dot [-0.6, -0.8]: -0.96 -> [0.6, 0.8]
+sheet_dot [0.6, -0.8]: 0.00 -> [0.6, -0.8]
+sheet_gaps: corr_seen_days=1.000 corr_zero_filled=0.849
+perm_imp: single=(1.866, 0.508) noise=0.000 vs grouped_01=5.145
+pca_dot: before=-1.000 -> aligned=1.000
+cluster_align: [0, 0, 1, 1] -> [1, 1, 0, 0]
+missing_corr: pairwise=0.891 vs zero_filled=0.759
+R05 explain_lab.py PASS

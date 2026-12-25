@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 196" role="img">
+<title>Waiting sell orders by price</title>
+<text x="20" y="20" font-size="12" text-anchor="start" fill="var(--dg-muted)">price</text>
+<text x="110" y="20" font-size="12" text-anchor="start" fill="var(--dg-muted)">front of the queue: the oldest</text>
+<text x="28" y="56" font-size="15" text-anchor="start" fill="var(--dg-accent)">100</text>
+<rect x="110.0" y="32.0" width="102.0" height="36.0" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="161" y="55" font-size="13" text-anchor="middle" fill="var(--dg-accent)">S2: 4</text>
+<rect x="220.0" y="32.0" width="102.0" height="36.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="271" y="55" font-size="13" text-anchor="middle" fill="var(--dg-text)">S3: 6</text>
+<text x="28" y="104" font-size="15" text-anchor="start" fill="var(--dg-text)">101</text>
+<rect x="110.0" y="80.0" width="102.0" height="36.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="161" y="103" font-size="13" text-anchor="middle" fill="var(--dg-text)">S1: 5</text>
+<rect x="220.0" y="80.0" width="102.0" height="36.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="271" y="103" font-size="13" text-anchor="middle" fill="var(--dg-text)">S7: 2</text>
+<rect x="330.0" y="80.0" width="102.0" height="36.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="381" y="103" font-size="13" text-anchor="middle" fill="var(--dg-text)">S9: 9</text>
+<text x="28" y="152" font-size="15" text-anchor="start" fill="var(--dg-text)">103</text>
+<rect x="110.0" y="128.0" width="102.0" height="36.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="161" y="151" font-size="13" text-anchor="middle" fill="var(--dg-text)">S4: 8</text>
+<line x1="500.0" y1="50.0" x2="328.0" y2="50.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="328.0" y1="50.0" x2="335.9" y2="45.8" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="328.0" y1="50.0" x2="335.9" y2="54.2" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="508" y="55" font-size="13" text-anchor="start" fill="var(--dg-accent)">a buyer looks only here</text>
+<text x="20" y="188" font-size="12" text-anchor="start" fill="var(--dg-muted)">A new order goes to the end of its own queue.</text>
+</svg>

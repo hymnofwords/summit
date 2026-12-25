@@ -1,0 +1,166 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N03.X1",
+      "prompt": "A share is 40. You sell a 42 call for 1.90 and buy a 46 call for 0.60, same expiry, multiplier 100. Give the best and worst result per contract pair and the break-even. Then, ignoring interest and dividends, say what the put spread with the same profit line is and what it should cost.",
+      "fields": [
+        {
+          "name": "best",
+          "label": "Best result per contract pair",
+          "type": "number"
+        },
+        {
+          "name": "worst",
+          "label": "Worst result (minus for a loss)",
+          "type": "number"
+        },
+        {
+          "name": "be",
+          "label": "Break-even share price",
+          "type": "number"
+        },
+        {
+          "name": "put",
+          "label": "Fair cost of the put spread per share",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "First find what you receive at the start.",
+        "Above 46 the two calls cancel except for the width. What is that width?"
+      ]
+    },
+    {
+      "id": "QT-N03.X2",
+      "prompt": "Share 40. The 40 call and 40 put cost 2.30 each. The 36 put costs 0.80 and the 44 call 0.95. Compare buying the straddle with buying the strangle: break-evens, result at 47, and the finishing prices at which the two give the same result.",
+      "fields": [
+        {
+          "name": "sdlo",
+          "label": "Straddle lower break-even",
+          "type": "number"
+        },
+        {
+          "name": "sdhi",
+          "label": "Straddle upper break-even",
+          "type": "number"
+        },
+        {
+          "name": "sglo",
+          "label": "Strangle lower break-even",
+          "type": "number"
+        },
+        {
+          "name": "sghi",
+          "label": "Strangle upper break-even",
+          "type": "number"
+        },
+        {
+          "name": "sd47",
+          "label": "Straddle result at 47",
+          "type": "number"
+        },
+        {
+          "name": "sg47",
+          "label": "Strangle result at 47",
+          "type": "number"
+        },
+        {
+          "name": "xlo",
+          "label": "Lower price where the two give the same result",
+          "type": "number"
+        },
+        {
+          "name": "xhi",
+          "label": "Upper price where the two give the same result",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Each break-even is a strike plus or minus what you paid.",
+        "Between 36 and 44 the strangle's result is flat. Where does the straddle have that same result?"
+      ]
+    },
+    {
+      "id": "QT-N03.X3",
+      "prompt": "Buy a 32 put at 0.25, sell a 36 put at 0.80, sell a 44 call at 0.95, buy a 48 call at 0.20. Name the position, find both break-evens, the best and worst result, and the profit at 33.",
+      "fields": [
+        {
+          "name": "lo",
+          "label": "Lower break-even",
+          "type": "number"
+        },
+        {
+          "name": "hi",
+          "label": "Upper break-even",
+          "type": "number"
+        },
+        {
+          "name": "best",
+          "label": "Best result per share",
+          "type": "number"
+        },
+        {
+          "name": "worst",
+          "label": "Worst result per share (minus for a loss)",
+          "type": "number"
+        },
+        {
+          "name": "at33",
+          "label": "Result at 33 (minus for a loss)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Add what you receive and take off what you pay.",
+        "At 33, which of the four options is worth something at the end?"
+      ]
+    },
+    {
+      "id": "QT-N03.X4",
+      "prompt": "Sell a 1-month 40 call at 1.40 and buy a 3-month 40 call at 2.40. A model gives the longer call these values when the shorter one expires: 0.15 at price 34, 1.95 at 40, 6.40 at 46. Find the profit at each. A colleague says the result at 40 is a loss of the whole cost. What is wrong, and what must be stated with your figures?",
+      "fields": [
+        {
+          "name": "p34",
+          "label": "Profit at 34",
+          "type": "number"
+        },
+        {
+          "name": "p40",
+          "label": "Profit at 40",
+          "type": "number"
+        },
+        {
+          "name": "p46",
+          "label": "Profit at 46",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "At the end of the first month, the short call is worth only what is above 40.",
+        "Add the model value of the longer call and take off the cost. Is a call with two months left worth nothing at 40?"
+      ]
+    },
+    {
+      "id": "QT-N03.X5",
+      "prompt": "You sold a 42 put and bought a 38 put, American, physically settled, multiplier 100, receiving 1.90. At Friday's close on expiry day the share is 39.50. On Monday you sell any shares at 36. Describe what you hold after Friday, your result, how it compares with the planned maximum loss, and one action that would have prevented it.",
+      "fields": [
+        {
+          "name": "result",
+          "label": "Your result (minus for a loss)",
+          "type": "number"
+        },
+        {
+          "name": "planned",
+          "label": "Planned maximum loss (as a positive number)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "On Friday at 39.50: which of the two puts would be used?",
+        "After that you own shares. Who protects you over the weekend?"
+      ]
+    }
+  ]
+}

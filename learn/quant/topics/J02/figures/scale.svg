@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200">
+<title>Two raw ranges mapped onto one scale</title>
+<line x1="140.0" y1="30.0" x2="580.0" y2="30.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="8" y="34" font-size="12" text-anchor="start" fill="var(--dg-text)">trend, raw</text>
+<line x1="140.0" y1="25.0" x2="140.0" y2="35.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="140.0" y="50" font-size="12" text-anchor="middle" fill="var(--dg-muted)">−1</text>
+<line x1="250.0" y1="25.0" x2="250.0" y2="35.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="250.0" y="50" font-size="12" text-anchor="middle" fill="var(--dg-muted)">−0.5</text>
+<line x1="360.0" y1="25.0" x2="360.0" y2="35.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="360.0" y="50" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="470.0" y1="25.0" x2="470.0" y2="35.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="470.0" y="50" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0.5</text>
+<line x1="580.0" y1="25.0" x2="580.0" y2="35.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="580.0" y="50" font-size="12" text-anchor="middle" fill="var(--dg-muted)">1</text>
+<circle cx="503.0" cy="30.0" r="4" fill="var(--dg-accent)"/>
+<line x1="140.0" y1="90.0" x2="580.0" y2="90.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="8" y="94" font-size="12" text-anchor="start" fill="var(--dg-text)">carry, raw</text>
+<line x1="140.0" y1="85.0" x2="140.0" y2="95.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="140.0" y="110" font-size="12" text-anchor="middle" fill="var(--dg-muted)">−5</text>
+<line x1="250.0" y1="85.0" x2="250.0" y2="95.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="250.0" y="110" font-size="12" text-anchor="middle" fill="var(--dg-muted)">−2.5</text>
+<line x1="360.0" y1="85.0" x2="360.0" y2="95.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="360.0" y="110" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="470.0" y1="85.0" x2="470.0" y2="95.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="470.0" y="110" font-size="12" text-anchor="middle" fill="var(--dg-muted)">2.5</text>
+<line x1="580.0" y1="85.0" x2="580.0" y2="95.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="580.0" y="110" font-size="12" text-anchor="middle" fill="var(--dg-muted)">5</text>
+<circle cx="228.0" cy="90.0" r="4" fill="var(--dg-muted)"/>
+<line x1="140.0" y1="170.0" x2="580.0" y2="170.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="8" y="174" font-size="12" text-anchor="start" fill="var(--dg-text)">common scale</text>
+<line x1="140.0" y1="165.0" x2="140.0" y2="175.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="140.0" y="190" font-size="12" text-anchor="middle" fill="var(--dg-muted)">−20</text>
+<line x1="250.0" y1="165.0" x2="250.0" y2="175.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="250.0" y="190" font-size="12" text-anchor="middle" fill="var(--dg-muted)">−10</text>
+<line x1="360.0" y1="165.0" x2="360.0" y2="175.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="360.0" y="190" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<line x1="470.0" y1="165.0" x2="470.0" y2="175.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="470.0" y="190" font-size="12" text-anchor="middle" fill="var(--dg-muted)">10</text>
+<line x1="580.0" y1="165.0" x2="580.0" y2="175.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="580.0" y="190" font-size="12" text-anchor="middle" fill="var(--dg-muted)">20</text>
+<circle cx="503.0" cy="170.0" r="4" fill="var(--dg-accent)"/>
+<circle cx="228.0" cy="170.0" r="4" fill="var(--dg-muted)"/>
+<text x="503.0" y="157" font-size="12" text-anchor="middle" fill="var(--dg-text)">trend +13</text>
+<text x="228.0" y="157" font-size="12" text-anchor="middle" fill="var(--dg-text)">carry −12</text>
+</svg>

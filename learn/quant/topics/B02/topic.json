@@ -1,0 +1,33 @@
+{
+  "id": "B02",
+  "appId": "QT-B02",
+  "area": "B",
+  "title": "Functions and decisions",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 4,
+  "requires": [
+    "B01",
+    "A03"
+  ],
+  "summary": "Turn the paper trade rules from A01 and the compounding maths from A03 into clean, guarded Python functions. Learn branches, returns, loops with invariants, honest error handling, and small independent tests that catch broken fills before they corrupt a backtest.",
+  "figures": [
+    {
+      "file": "figures/branch-guard-flow.svg",
+      "alt": "Decision flowchart showing a fill record checked for missing values, positive quantity and price, and valid side BUY or SELL before computing signed cash change and position change."
+    },
+    {
+      "file": "figures/loop-invariant-wealth.svg",
+      "alt": "Step-by-step bar and counter diagram showing cash, shares, mark price, and running wealth across three fills with the loop invariant cash plus shares times mark equals wealth verified at every step."
+    }
+  ],
+  "exitCheck": "Pass empty input, zero quantity, an invalid side and repeated prices. No silent division by zero.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

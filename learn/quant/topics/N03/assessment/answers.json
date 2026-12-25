@@ -1,0 +1,128 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N03.X1": {
+      "answer": "Best +130, worst -270, break-even 43.30; buy the 46 put and sell the 42 put, paying 2.70",
+      "working": "Credit 1.90 - 0.60 = 1.30. Loss 4 - 1.30 = 2.70. Put debit equals width minus call credit: 4 - 1.30 = 2.70.",
+      "needs": "Cash values per contract and correct put legs.",
+      "fields": {
+        "best": {
+          "value": 130,
+          "tolerance": 0.01
+        },
+        "worst": {
+          "value": -270,
+          "tolerance": 0.01
+        },
+        "be": {
+          "value": 43.3,
+          "tolerance": 0.001
+        },
+        "put": {
+          "value": 2.7,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N03.X2": {
+      "answer": "Straddle 35.40 / 44.60; strangle 34.25 / 45.75; at 47 +2.40 and +1.25; equal at 37.15 and 42.85",
+      "working": "Costs 4.60 and 1.75. Between 36 and 44 the strangle shows -1.75, so |S - 40| - 4.60 = -1.75 gives distance 2.85. Outside the strangle strikes the straddle stays ahead by 4 - 2.85 = 1.15.",
+      "needs": "Both pairs of break-evens and both crossover prices.",
+      "fields": {
+        "sdlo": {
+          "value": 35.4,
+          "tolerance": 0.001
+        },
+        "sdhi": {
+          "value": 44.6,
+          "tolerance": 0.001
+        },
+        "sglo": {
+          "value": 34.25,
+          "tolerance": 0.001
+        },
+        "sghi": {
+          "value": 45.75,
+          "tolerance": 0.001
+        },
+        "sd47": {
+          "value": 2.4,
+          "tolerance": 0.001
+        },
+        "sg47": {
+          "value": 1.25,
+          "tolerance": 0.001
+        },
+        "xlo": {
+          "value": 37.15,
+          "tolerance": 0.001
+        },
+        "xhi": {
+          "value": 42.85,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N03.X3": {
+      "answer": "Iron condor; break-evens 34.70 and 45.30; best +1.30, worst -2.70; at 33 -1.70",
+      "working": "Credit 0.80 + 0.95 - 0.25 - 0.20 = 1.30. At 33: sold 36 put costs 3, bought 32 put 0: 1.30 - 3 = -1.70.",
+      "needs": "All figures with sides correct.",
+      "fields": {
+        "lo": {
+          "value": 34.7,
+          "tolerance": 0.001
+        },
+        "hi": {
+          "value": 45.3,
+          "tolerance": 0.001
+        },
+        "best": {
+          "value": 1.3,
+          "tolerance": 0.001
+        },
+        "worst": {
+          "value": -2.7,
+          "tolerance": 0.001
+        },
+        "at33": {
+          "value": -1.7,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N03.X4": {
+      "answer": "-0.85 at 34, +0.95 at 40, -0.60 at 46; the long call still has time value; state the volatility and model assumptions",
+      "working": "Cost 1.00. 0.15 - 0 - 1 = -0.85; 1.95 - 0 - 1 = 0.95; 6.40 - 6 - 1 = -0.60.",
+      "needs": "Three figures, the reason, and the assumption.",
+      "fields": {
+        "p34": {
+          "value": -0.85,
+          "tolerance": 0.001
+        },
+        "p40": {
+          "value": 0.95,
+          "tolerance": 0.001
+        },
+        "p46": {
+          "value": -0.6,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N03.X5": {
+      "answer": "100 shares bought at 42 with no protection; loss 410 against a planned maximum of 210; close the spread before expiry",
+      "working": "(36 - 42 + 1.90) x 100 = -410. Planned (4 - 1.90) x 100 = 210. The 38 put expired worthless at 39.50.",
+      "needs": "Holding, figure, comparison and a preventing action.",
+      "fields": {
+        "result": {
+          "value": -410,
+          "tolerance": 0.01
+        },
+        "planned": {
+          "value": 210,
+          "tolerance": 0.01
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "H02",
+  "appId": "QT-H02",
+  "area": "H",
+  "title": "Measure performance",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 17,
+  "requires": [
+    "H01",
+    "F02"
+  ],
+  "summary": "Judge a record with numbers that check each other: deposits removed, growth compared, risk measured and falls reported honestly.",
+  "figures": [
+    {
+      "file": "figures/two-halves.svg",
+      "alt": "Two halves of the year with equal percentages, on very different amounts of money."
+    },
+    {
+      "file": "figures/average-lies.svg",
+      "alt": "Two years of +50% and −40%: the average says up, the money says down."
+    },
+    {
+      "file": "figures/root-rule.svg",
+      "alt": "The square-root rule overstates the yearly Sharpe when months are linked positively."
+    },
+    {
+      "file": "figures/hit-size.svg",
+      "alt": "Ninety small wins and ten large losses, next to forty large wins and sixty small losses."
+    },
+    {
+      "file": "figures/two-paths.svg",
+      "alt": "Path A climbs steadily and path B rises, falls by 40 percent and climbs back."
+    }
+  ],
+  "exitCheck": "Explain undefined ratios, unrecovered drawdowns and when square-root annualisation fails.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

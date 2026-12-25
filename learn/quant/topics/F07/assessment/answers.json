@@ -1,0 +1,43 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F07.X1": {
+      "answer": "Thursday; the Thursday open or later",
+      "working": "Published after Wednesday's close.",
+      "needs": "Look-ahead named."
+    },
+    "QT-F07.X2": {
+      "answer": "-3.6%",
+      "working": "-2 - (0.1 + 1.5 x 1).",
+      "needs": "Residual standard deviation or a placebo distribution.",
+      "fields": {
+        "abnormal": {
+          "value": -3.6,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": -3.5,
+              "feedback": "Include alpha in the expected return."
+            }
+          ]
+        }
+      }
+    },
+    "QT-F07.X3": {
+      "answer": "One event",
+      "working": "Form a bank portfolio or cluster by date; compare with non-event days.",
+      "needs": "For example other news that day and anticipation or timing.",
+      "fields": {
+        "events": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": 25,
+              "feedback": "There are 25 shares and one announcement."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

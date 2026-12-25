@@ -1,0 +1,112 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-C05.X1": {
+      "answer": "The manager prefers Q (bonus 39 against 24). Owners get -4 instead of 36, a cost of 40.",
+      "working": "60 - 24 = 36; 35 - 39 = -4.",
+      "needs": "Both bonuses, the 40, a reward or check tied to owners' outcome (profit over several years, shares held, board approval) and a real weakness of it.",
+      "fields": {
+        "bonusQ": {
+          "value": 39,
+          "tolerance": 0.005
+        },
+        "cost": {
+          "value": 40,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 25,
+              "feedback": "The owners get the profit after the bonus. Subtract each bonus first."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C05.X2": {
+      "answer": "It sold less: real change about -2.78%.",
+      "working": "Nominal 2520 / 2400 = 1.05; 1.05 / 1.08 - 1 = -0.0278.",
+      "needs": "Sign and size, and that revised figures were not known when the decision would have been made.",
+      "fields": {
+        "real": {
+          "value": -2.77777777778,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -3,
+              "feedback": "Divide the two growth factors. Do not subtract the percentages."
+            },
+            {
+              "value": 5,
+              "feedback": "That is the change in money, not in quantity."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C05.X3": {
+      "answer": "Profit 675, cash -500.",
+      "working": "Revenue 1800, cost 1125. Cash -1500 + 1000. Receivable 800 and inventory 375: -500 + 800 + 375 = 675.",
+      "needs": "Both figures and both balance sheet items.",
+      "fields": {
+        "profit": {
+          "value": 675,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -500,
+              "feedback": "That is the cash change. Profit counts only the 45 chairs delivered and their cost."
+            }
+          ]
+        },
+        "cash": {
+          "value": -500,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1000,
+              "feedback": "The shop also paid 1,500 for the chairs."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C05.X4": {
+      "answer": "Operating 80, investing -70, financing 35, closing cash 125.",
+      "working": "90 + 35 - 50 + 20 - 15 = 80; 40 + 25 - 30 = 35; 80 + 80 - 70 + 35 = 125.",
+      "needs": "All four with correct signs.",
+      "fields": {
+        "op": {
+          "value": 80,
+          "tolerance": 0.005
+        },
+        "inv": {
+          "value": -70,
+          "tolerance": 0.005
+        },
+        "fin": {
+          "value": 35,
+          "tolerance": 0.005
+        },
+        "close": {
+          "value": 125,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C05.X5": {
+      "answer": "R 30%, S 27%. R relies on turnover and more borrowing; S on margin. Return on assets is 12% for R and 21.6% for S. No: on 1 August the figures are not yet published.",
+      "working": "0.04 x 3 x 2.5 = 0.30; 0.18 x 1.2 x 1.25 = 0.27.",
+      "needs": "Both returns, the drivers, the leverage caution and the publication date.",
+      "fields": {
+        "roeR": {
+          "value": 30,
+          "tolerance": 0.005
+        },
+        "roeS": {
+          "value": 27,
+          "tolerance": 0.005
+        }
+      }
+    }
+  }
+}

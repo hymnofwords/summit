@@ -1,0 +1,34 @@
+{
+  "id": "T06",
+  "appId": "QT-T06",
+  "version": 1,
+  "title": "Electronic trading desk",
+  "needs": [
+    "T03",
+    "Q05",
+    "S05",
+    "R06",
+    "P09"
+  ],
+  "skill": "Rebuild a market from messages, estimate honestly what would have filled, quote with limits, survive load and failure, and keep the behaviour fair.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

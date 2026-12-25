@@ -1,0 +1,49 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N10.X1",
+      "prompt": "An index falls 10% and then rises back to its start. What is a 3x daily fund worth, from 100?",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Value of the 3x fund",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "After the fall, by how much must the index rise to get back? It is more than 10%.",
+        "Use three times each daily move, one after the other."
+      ]
+    },
+    {
+      "id": "QT-N10.X2",
+      "prompt": "A variance seller sold at 25% and the market realised 60%. Give the result per unit variance notional and compare with the best possible gain.",
+      "fields": [
+        {
+          "name": "result",
+          "label": "Result per unit variance notional (minus for a loss)",
+          "type": "number"
+        },
+        {
+          "name": "best",
+          "label": "Best possible gain",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The seller receives the agreed variance and pays the realised one.",
+        "What is the best case: how low can the realised variance be?"
+      ]
+    },
+    {
+      "id": "QT-N10.X3",
+      "prompt": "A backtest shows large profits from buying a volatility index when it is low. Explain the fault and what data to use.",
+      "hints": [
+        "How would you buy the index itself?",
+        "What can you buy, and what happens to its price as time passes?"
+      ]
+    }
+  ]
+}

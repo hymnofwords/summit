@@ -1,0 +1,124 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R03",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK13",
+      "sha256Match": true,
+      "pagesRead": [
+        78,
+        209,
+        237,
+        297
+      ],
+      "note": "Ch 3 Linear Regression (p78), Ch 5 Resampling (p209), Ch 6 Model Selection & Regularization (p237), Ch 7 Moving Beyond Linearity (p297) verified."
+    },
+    {
+      "code": "BK28",
+      "sha256Match": true,
+      "pagesRead": [
+        19
+      ],
+      "note": "Pre-optimization Issues verified at PDF p19."
+    },
+    {
+      "code": "BK31",
+      "sha256Match": true,
+      "pagesRead": [
+        305,
+        365
+      ],
+      "note": "Ch 6 Approximation and fitting (p305), Ch 7 Statistical estimation (p365) verified."
+    }
+  ],
+  "claims": [
+    {
+      "id": "R03-C1",
+      "lesson": "QT-R03.01",
+      "sourceType": "book",
+      "sourceCode": "BK13.03",
+      "disposition": "teach",
+      "claim": "Bias-variance decomposition and why low-variance models dominate noisy financial data (BK13 p78)."
+    },
+    {
+      "id": "R03-C2",
+      "lesson": "QT-R03.02",
+      "sourceType": "book",
+      "sourceCode": "BK13.06",
+      "disposition": "teach",
+      "claim": "Ridge (L2), Lasso (L1), and Elastic Net geometry requiring fold-local standardization (BK13 p237, BK31 p305)."
+    },
+    {
+      "id": "R03-C3",
+      "lesson": "QT-R03.03",
+      "sourceType": "book",
+      "sourceCode": "BK13.06",
+      "disposition": "teach",
+      "claim": "Subset selection vs unsupervised PCR and supervised PLS dimensionality reduction (BK13 p237)."
+    },
+    {
+      "id": "R03-C4",
+      "lesson": "QT-R03.04",
+      "sourceType": "book",
+      "sourceCode": "BK13.07",
+      "disposition": "teach",
+      "claim": "Natural cubic splines and GAMs avoiding edge blow-ups with fold-local quantile knots (BK13 p297)."
+    },
+    {
+      "id": "R03-C5",
+      "lesson": "QT-R03.05",
+      "sourceType": "book",
+      "sourceCode": "BK13.05",
+      "disposition": "teach",
+      "claim": "Nested fold-local comparison refitting preprocessing/selection/knots inside each fold and judging by after-cost economic value (BK13 p209)."
+    },
+    {
+      "id": "R03-S_BK13_04",
+      "lesson": "QT-R03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK13.04",
+      "disposition": "link",
+      "destination": "QT-F06",
+      "claim": "Supporting unit BK13.04 (4 Classification, PDF 144) — \"ISLP · PDF 144\". Primary teaching lives in QT-F06; R03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R03-S_BK31_06",
+      "lesson": "QT-R03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK31.06",
+      "disposition": "link",
+      "destination": "QT-D10",
+      "claim": "Supporting unit BK31.06 (Approximation and fitting, PDF 305) — \"Convex Optimization · PDF 305\". Primary teaching lives in QT-D10; R03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R03-S_BK31_07",
+      "lesson": "QT-R03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK31.07",
+      "disposition": "link",
+      "destination": "QT-F02",
+      "claim": "Supporting unit BK31.07 (Statistical estimation, PDF 365) — \"Convex Optimization · PDF 365\". Primary teaching lives in QT-F02; R03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R03-S_BK28_02",
+      "lesson": "QT-R03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK28.02",
+      "disposition": "link",
+      "destination": "QT-H04",
+      "claim": "Supporting unit BK28.02 (Chapter 2: Pre-optimization Issues, PDF 19) — \"Masters · PDF 19\". Primary teaching lives in QT-H04; R03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic correlated features and high-noise daily target demonstrate OLS vs Ridge vs Lasso MSE/sparsity, fold-local knot isolation, and after-cost ranking reversal."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "topic": "L05",
+  "note": "Rules 17 to 20 are simplified teaching versions with our own data; listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "L05-C1",
+      "claim": "Volatility-normalised prices, class aggregates, relative momentum and relative carry are used in systematic futures design.",
+      "sourceType": "book",
+      "sourceCode": "BK27.17",
+      "disposition": "reference"
+    },
+    {
+      "id": "L05-PBK27_18",
+      "lesson": "QT-L05.02",
+      "sourceType": "book",
+      "sourceCode": "BK27.18",
+      "disposition": "reference",
+      "claim": "QT-L05.02 (\"Aggregate by class\", section \"The group's own trend\") maps to BK27.18 (Strategy eighteen: Trend following asset classes, EPUB 18 (AdvancedFutures_ebook_060423-28.xhtml#_idParaDest-24))."
+    },
+    {
+      "id": "L05-PBK27_19",
+      "lesson": "QT-L05.04",
+      "sourceType": "book",
+      "sourceCode": "BK27.19",
+      "disposition": "reference",
+      "claim": "QT-L05.04 (\"Rank momentum\", section \"Rule 19\") maps to BK27.19 (Strategy nineteen: Cross-sectional momentum, EPUB 19 (AdvancedFutures_ebook_060423-29.xhtml#_idParaDest-25))."
+    },
+    {
+      "id": "L05-PBK27_20",
+      "lesson": "QT-L05.05",
+      "sourceType": "book",
+      "sourceCode": "BK27.20",
+      "disposition": "reference",
+      "claim": "QT-L05.05 (\"Rank carry\", section \"Rule 20\") maps to BK27.20 (Strategy twenty: Cross-sectional carry, EPUB 20 (AdvancedFutures_ebook_060423-30.xhtml#_idParaDest-26))."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Lab uses a six-day sum, not a full trend rule"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.18: Verified EPUB Strategy eighteen: Trend following asset classes (OEBPS/AdvancedFutures_ebook_060423-28.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.19: Verified EPUB Strategy nineteen: Cross-sectional momentum (OEBPS/AdvancedFutures_ebook_060423-29.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.20: Verified EPUB Strategy twenty: Cross-sectional carry (OEBPS/AdvancedFutures_ebook_060423-30.xhtml) in quality pass."
+    }
+  ]
+}

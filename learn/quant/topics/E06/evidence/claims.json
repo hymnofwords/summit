@@ -1,0 +1,48 @@
+{
+  "topic": "E06",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "E06-C1",
+      "claim": "Markov and Chebyshev inequalities, law of large numbers, central limit theorem, Cauchy average.",
+      "sourceType": "book",
+      "sourceCode": "BK08.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "E06-C2",
+      "claim": "Effective sample size under equal and decaying correlation.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "E06-C3",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "E06-PBK15_05",
+      "lesson": "QT-E06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.05",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to E06: BK15.05 (Problems 41–50) supplements the topic's primary source."
+    },
+    {
+      "id": "E06-S_BK09_05",
+      "lesson": "QT-E06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK09.05",
+      "disposition": "link",
+      "destination": "QT-F02",
+      "claim": "Supporting unit BK09.05 (Foundations for inference, PDF 188) — \"OpenIntro · PDF 188\". Primary teaching lives in QT-F02; E06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-T05.X1",
+      "prompt": "Gamma -30, vega -2,000 per point, theta +500 per day, delta 0. One day passes, the price falls 6 points and volatility rises 4 points. Estimate the profit or loss and say why repricing is still needed.",
+      "fields": [
+        {
+          "name": "pnl",
+          "label": "Estimated profit (minus for a loss)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Gamma: half of −30 times the move squared. The direction of the move does not matter.",
+        "Add vega times the points and theta times the days. Are 6 points a small move for these slopes?"
+      ]
+    },
+    {
+      "id": "QT-T05.X2",
+      "prompt": "Calls at strikes 45, 50, 55 are quoted 7.0, 4.4, 1.6. Test the butterfly and say what you do with this surface.",
+      "fields": [
+        {
+          "name": "fly",
+          "label": "Price of the butterfly 45 / 50 / 55",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Buy the two outer calls and sell two middle ones. Work out the price of that package.",
+        "Can it ever pay less than zero? What does that say about the quotes?"
+      ]
+    },
+    {
+      "id": "QT-T05.X3",
+      "prompt": "Describe the desk's response to a halted underlying during a gap: quoting, hedging, cash and records.",
+      "hints": [
+        "Go through four headings: quotes, hedges, cash, records. What must stop at once, and what must go on?",
+        "What can still be traded, and who decides that you may start again?"
+      ]
+    }
+  ]
+}

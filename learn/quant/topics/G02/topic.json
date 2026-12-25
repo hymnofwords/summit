@@ -1,0 +1,33 @@
+{
+  "id": "G02",
+  "appId": "QT-G02",
+  "area": "G",
+  "title": "Point-in-time panels",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 10,
+  "requires": [
+    "G01",
+    "B05"
+  ],
+  "summary": "Keep universe history honest across time. Preserve raw immutable snapshots, track point-in-time index membership and bankruptcies to eliminate survivorship bias, separate reporting lags and vintages, handle staleness cleanly, and quarantine bad rows with data-rights tracking.",
+  "figures": [
+    {
+      "file": "figures/survivorship-bias.svg",
+      "alt": "Comparison showing a current-constituent list omitting bankrupted stock INS-BANKR and reporting a fake +10.0% average return versus a point-in-time universe including INS-BANKR for an honest -20.0% average."
+    },
+    {
+      "file": "figures/vintage-exclusion-audit.svg",
+      "alt": "Audit diagram showing every trading session accounting for all instruments across eligible, DELISTED, NOT_IN_INDEX, STALE, and QUARANTINED buckets under vintage_v1 and vintage_v2."
+    }
+  ],
+  "exitCheck": "A current constituent list fails the audit. Produce exclusion counts and reasons for every session.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

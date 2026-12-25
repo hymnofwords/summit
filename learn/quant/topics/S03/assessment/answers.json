@@ -1,0 +1,118 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S03",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-S03.X1": {
+      "explanation": "G1 changes the cash by -402, G2 by -608 and G3 by +518. Booked once each: 3,000 - 402 - 608 + 518 = 2,508, with 4 + 6 - 5 = 5 shares. After the restart G2 and G3 are read. With remembered IDs, G2 is skipped. Without them, G2 is booked a second time: 2,508 - 608 = 1,900 and 11 shares. The hedge order had already left the machine. The log says that G2 happened and that a hedge was wanted. It cannot say whether the broker received it. Ask the broker by the ID of the hedge order. If it is known, use the broker state and send nothing. If not, send again only with the same ID and only where a repeat is refused or the first can no longer arrive.",
+      "fields": {
+        "cash": {
+          "value": 2508,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 2514,
+              "feedback": "Do not forget the fees."
+            },
+            {
+              "value": 1900,
+              "feedback": "Which fill is read a second time, and does the program know it?"
+            },
+            {
+              "value": 3116,
+              "feedback": "One fill is missing. Was it really never booked?"
+            }
+          ]
+        },
+        "shares": {
+          "value": 5,
+          "misconceptions": [
+            {
+              "value": 11,
+              "feedback": "One fill is read twice. How often should it count?"
+            },
+            {
+              "value": -1,
+              "feedback": "One fill is missing."
+            }
+          ]
+        },
+        "noMemory": {
+          "value": 1900,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 2508,
+              "feedback": "Without a list of IDs, how does the program treat a fill it reads again?"
+            },
+            {
+              "value": 1498,
+              "feedback": "The saved place is after G1, so where does reading start?"
+            },
+            {
+              "value": 2418,
+              "feedback": "Only the events after the saved place are read again. Was G3 booked before the crash?"
+            }
+          ]
+        }
+      }
+    },
+    "QT-S03.X2": {
+      "explanation": "The newest event times are 14:04:40, 14:05:01, 14:05:01, 14:05:07, 14:05:07 and 14:05:09. Minus 8 seconds, the watermark reaches 14:05:01 only with the sixth message, and the bar closes. Until then the trades of 200, 60 and 25 shares belong to it: 285. The last trade, 15 shares, is too late. The complete number is 300. A backtest of that decision must use the first version, because nobody knew the other one yet. The claim goes too far. Equal totals show that the live run did not skip or repeat an event that the night run handled once. If the shared function forgets a fee, or a fill never reached the log, both totals are wrong in the same way. Compare cash, shares and open orders with the broker.",
+      "fields": {
+        "first": {
+          "value": 285,
+          "misconceptions": [
+            {
+              "value": 200,
+              "feedback": "Trades that arrive after 14:05:00 may still belong to the bar."
+            },
+            {
+              "value": 260,
+              "feedback": "One more trade arrives while the bar is still open."
+            },
+            {
+              "value": 300,
+              "feedback": "When did the bar close?"
+            },
+            {
+              "value": 415,
+              "feedback": "Some of these trades happened after the end of the bar."
+            }
+          ]
+        },
+        "late": {
+          "value": 15,
+          "misconceptions": [
+            {
+              "value": 40,
+              "feedback": "Was the bar already closed for both of these trades?"
+            },
+            {
+              "value": 100,
+              "feedback": "Coming after the end of the bar is not the same as coming after it closed."
+            }
+          ]
+        },
+        "version": {
+          "value": "first",
+          "misconceptions": [
+            {
+              "value": "corrected",
+              "feedback": "When did this version become known?"
+            },
+            {
+              "value": "average",
+              "feedback": "Was this number ever shown to anyone?"
+            },
+            {
+              "value": "either",
+              "feedback": "Think about what the program could see at that moment."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

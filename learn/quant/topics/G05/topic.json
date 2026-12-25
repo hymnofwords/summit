@@ -1,0 +1,30 @@
+{
+  "id": "G05",
+  "appId": "QT-G05",
+  "version": 1,
+  "title": "Cash and positions",
+  "needs": [
+    "G03",
+    "C08"
+  ],
+  "skill": "Keep books for shares, shorts and futures so that wealth always reconciles to starting money, profit and money put in or taken out.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

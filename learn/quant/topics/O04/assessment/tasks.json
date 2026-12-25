@@ -1,0 +1,181 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-O04.X1",
+      "prompt": "A one year bond promising 100 trades at 90.50. The riskless rate is 3% and you assume 30% recovery. Find the implied default chance. History suggests 4%. Explain the difference and say which number you would use to forecast losses.",
+      "title": "Risk-neutral vs physical default chance",
+      "fields": [
+        {
+          "name": "impliedPdPct",
+          "label": "Implied risk-neutral default chance",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "forecastMeasure",
+          "label": "Which figure is appropriate for forecasting real-world losses?",
+          "type": "choice",
+          "options": [
+            "4% historical (physical) rate",
+            "9.69% implied (risk-neutral) rate"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Explain why the two numbers differ.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Equate the market price to the discounted expected payoff with recovery on default.",
+        "Historical default rates forecast real losses; market-implied rates also carry risk premia."
+      ]
+    },
+    {
+      "id": "QT-O04.X2",
+      "prompt": "Hazard is 2% in year 1 and 6% in year 2. Give two year survival, the chance seen from today of default in year 2, and the same chance for a firm alive after year 1.",
+      "title": "Survival and conditional default",
+      "fields": [
+        {
+          "name": "surv2Pct",
+          "label": "Two-year survival probability",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "uncondYr2Pct",
+          "label": "Unconditional default chance in year 2",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "condYr2Pct",
+          "label": "Conditional default chance in year 2 (alive after year 1)",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Multiply annual survival probabilities to get two-year survival.",
+        "Separate unconditional year-two default (seen today) from conditional default given survival past year one."
+      ]
+    },
+    {
+      "id": "QT-O04.X3",
+      "prompt": "Two year CDS, notional 1,000,000. Yearly risk-neutral default chance for a survivor 5%, recovery 25%, discount rate 2%. Fees at year end if alive, default settled at year end with no part fee. Find the par fee, and the value to a protection buyer who is committed to paying 5% a year.",
+      "title": "Two-year CDS valuation",
+      "fields": [
+        {
+          "name": "parPct",
+          "label": "Par CDS spread",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "buyerValue",
+          "label": "Value to protection buyer paying 5%",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Compute the survival probability and default probability for each year separately.",
+        "Balance discounted protection payments against discounted premium payments to find the par spread."
+      ]
+    },
+    {
+      "id": "QT-O04.X4",
+      "prompt": "A pool of 150 has tranches 0 to 8, 8 to 25 and 25 to 150. The pool loses 31. Give each tranche loss and one check on your answer. Then name one thing about real deals this simple rule leaves out.",
+      "title": "Waterfall tranche losses",
+      "fields": [
+        {
+          "name": "equity",
+          "label": "Equity tranche loss (0–8)",
+          "type": "number"
+        },
+        {
+          "name": "mezz",
+          "label": "Mezzanine tranche loss (8–25)",
+          "type": "number"
+        },
+        {
+          "name": "senior",
+          "label": "Senior tranche loss (25–150)",
+          "type": "number"
+        },
+        {
+          "name": "checkAndOmission",
+          "label": "Give one reconciliation check and one real-deal feature left out.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Fill tranches strictly from bottom (first loss) to top until the pool loss runs out.",
+        "Confirm the three tranche losses sum exactly to the total pool loss."
+      ]
+    },
+    {
+      "id": "QT-O04.X5",
+      "prompt": "Two loans of 50 each, no recovery, each with a 20% default chance. A first-loss slice covers 0 to 50 and a second slice 50 to 100. Compare the chance each slice is hit when defaults are unrelated and when perfectly linked.",
+      "title": "Correlation and tranche hits",
+      "fields": [
+        {
+          "name": "indepFirstPct",
+          "label": "Unrelated: chance first-loss slice is hit",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "indepSecondPct",
+          "label": "Unrelated: chance second slice is hit",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "linkedFirstPct",
+          "label": "Perfectly linked: chance first-loss slice is hit",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "linkedSecondPct",
+          "label": "Perfectly linked: chance second slice is hit",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Under independence, count outcomes with at least one default versus both defaulting.",
+        "Under perfect correlation, both loans survive or default together."
+      ]
+    },
+    {
+      "id": "QT-O04.X6",
+      "prompt": "You hold 200 of a tranche, financed with a 4% haircut. The price falls to 97 per 100 and the haircut becomes 10%. How much cash is needed, what is the loss, and why do they differ?",
+      "title": "Margin call vs economic loss",
+      "fields": [
+        {
+          "name": "cashNeeded",
+          "label": "Cash needed after price fall and haircut jump",
+          "type": "number"
+        },
+        {
+          "name": "loss",
+          "label": "Economic mark-to-market loss",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why are the two numbers different?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Economic loss depends only on the drop in asset value.",
+        "Cash needed combines the price loss with the larger equity buffer required by the higher haircut."
+      ]
+    }
+  ]
+}

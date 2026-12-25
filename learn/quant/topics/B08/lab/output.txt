@@ -1,0 +1,21 @@
+rule: latest period
+  A 10:05: 5, age 3 min
+  A 10:12: 5, age 10 min
+  A 10:15: 6, age 3 min
+  A 10:21: 6, age 9 min
+  A 10:23: 3, age 1 min
+  B 10:24: nothing
+rule: last published
+  A 10:05: 5, age 3 min
+  A 10:12: 5, age 10 min
+  A 10:15: 4, age 1 min
+  A 10:21: 4, age 7 min
+  A 10:23: 3, age 1 min
+  B 10:24: nothing
+A at 10:05 without matching names gets B 8
+holiday weekend: nothing
+New York clock: ['01:40 EDT', '01:10 EST'] real gap 30 min
+bars stamped left: {'10:00': 51, '10:05': 58}
+bars stamped right: {'10:05': 51, '10:10': 58}
+3-day average usable before day 6: 35.0 | including day 6 itself: 37.0
+B08 clocks_lab.py PASS

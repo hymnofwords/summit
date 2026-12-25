@@ -1,0 +1,98 @@
+{
+  "topic": "C08",
+  "note": "Explanations, examples, figures and tasks are original; contracts are invented. Listed book units are reading pointers; pages were not re-read.",
+  "claims": [
+    {
+      "id": "C08-C1",
+      "claim": "Forward payoff, cost of carry, margining, basis and minimum variance hedge ratio are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK21.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "C08-C2",
+      "claim": "Margin paths and hedge arithmetic asserted in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "C08-PBK21_01",
+      "lesson": "QT-C08.01",
+      "sourceType": "book",
+      "sourceCode": "BK21.01",
+      "disposition": "reference",
+      "claim": "QT-C08.01 (\"Long and short obligations\", section \"A promise both ways\") maps to BK21.01 (Chapter 1.Introduction, PDF 24)."
+    },
+    {
+      "id": "C08-PBK21_02",
+      "lesson": "QT-C08.03",
+      "sourceType": "book",
+      "sourceCode": "BK21.02",
+      "disposition": "reference",
+      "claim": "QT-C08.03 (\"Variation margin and delivery\", section \"Settled every day\") maps to BK21.02 (Chapter 2.Mechanics of futures markets, PDF 47)."
+    },
+    {
+      "id": "C08-PBK21_03",
+      "lesson": "QT-C08.04",
+      "sourceType": "book",
+      "sourceCode": "BK21.03",
+      "disposition": "reference",
+      "claim": "QT-C08.04 (\"Basis and convergence\", section \"Basis\") maps to BK21.03 (Chapter 3.Hedging strategies using futures, PDF 72)."
+    },
+    {
+      "id": "C08-PBK21_06",
+      "lesson": "QT-C08.05",
+      "sourceType": "book",
+      "sourceCode": "BK21.06",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C08: BK21.06 (Chapter 6.Interest rate futures) supplements the topic's primary source."
+    },
+    {
+      "id": "C08-R_BK27_T1",
+      "lesson": "QT-C08.05",
+      "sourceType": "book",
+      "sourceCode": "BK27.T1",
+      "disposition": "reference",
+      "claim": "QT-C08.05 (\"Hedge ratios, rate futures and roll choice\", opening section \"How many contracts?\") aligns with planned unit BK27.T1 (Tactic one: Contract selection and rolling, EPUB T1 (AdvancedFutures_ebook_060423-49.xhtml#_idParaDest-41)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.01: Verified Chapter 1.Introduction opening (PDF p24) in quality pass.",
+      "pagesRead": [
+        24
+      ]
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.02: Verified Chapter 2.Mechanics of futures markets opening (PDF p47) in quality pass.",
+      "pagesRead": [
+        47
+      ]
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.03: Verified Chapter 3.Hedging strategies using futures opening (PDF p72) in quality pass.",
+      "pagesRead": [
+        72
+      ]
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.06: Verified Chapter 6.Interest rate futures opening (PDF p155) in quality pass.",
+      "pagesRead": [
+        155
+      ]
+    }
+  ]
+}

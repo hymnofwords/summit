@@ -1,0 +1,90 @@
+{
+  "topic": "J01",
+  "note": "Explanations, figures, numbers and tasks are original. Listed book units are reading pointers; pages were not read. Arithmetic checked by lab/check.mjs.",
+  "claims": [
+    {
+      "id": "J01-C1",
+      "claim": "Position size as a risk budget divided by the cash volatility of one contract, scaled by a forecast with average size 10 and capped at 20, is a volatility-targeting approach of the kind Carver's Systematic Trading covers.",
+      "sourceType": "book",
+      "sourceCode": "BK14.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "J01-C2",
+      "claim": "Daily volatility is taken as yearly volatility divided by 16, assuming uncorrelated days.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J01-C3",
+      "claim": "About 1 day in 6 and 1 in 44 for one-sided losses beyond one and two standard deviations under a normal distribution.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J01-PBK11_06",
+      "lesson": "QT-J01.05",
+      "sourceType": "book",
+      "sourceCode": "BK11.06",
+      "disposition": "reference",
+      "claim": "QT-J01.05 (\"Gross, net and margin exposure\", section \"Three meanings of \"how big\"\") maps to BK11.06 (Chapter 6 Money and Risk Management, PDF 133)."
+    },
+    {
+      "id": "J01-PBK14_05",
+      "lesson": "QT-J01.01",
+      "sourceType": "book",
+      "sourceCode": "BK14.05",
+      "disposition": "reference",
+      "claim": "QT-J01.01 (\"Forecast versus position\", section \"Two different questions\") maps to BK14.05 (Chapter Five. Framework Overview, EPUB 5 (Autopilot_ebook-14.xhtml#_idParaDest-42))."
+    },
+    {
+      "id": "J01-PBK14_09",
+      "lesson": "QT-J01.03",
+      "sourceType": "book",
+      "sourceCode": "BK14.09",
+      "disposition": "reference",
+      "claim": "QT-J01.03 (\"Volatility target and leverage\", section \"Where the risk budget comes from\") maps to BK14.09 (Chapter Nine. Volatility targeting, EPUB 9 (Autopilot_ebook-18.xhtml#_idParaDest-69))."
+    },
+    {
+      "id": "J01-PBK14_D",
+      "lesson": "QT-J01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.D",
+      "disposition": "exclude",
+      "claim": "BK14.D (Appendix D. Framework Details, EPUB D (Autopilot_ebook-32.xhtml#_idParaDest-132)): excluded from J01's core lesson sequence as supplementary background material. Recorded as optional reference beyond J01's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J01-S_BK14_06",
+      "lesson": "QT-J01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.06",
+      "disposition": "link",
+      "destination": "QT-G05",
+      "claim": "Supporting unit BK14.06 (Chapter Six. Instruments, EPUB 6 (Autopilot_ebook-15.xhtml#_idParaDest-47)) — \"Systematic Trading · EPUB 6\". Primary teaching lives in QT-G05; J01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read",
+    "Margin figures are invented, not exchange rates of any real contract"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.05: Verified EPUB Chapter Five. Framework Overview (OEBPS/Autopilot_ebook-14.xhtml) in quality pass."
+    },
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.09: Verified EPUB Chapter Nine. Volatility targeting (OEBPS/Autopilot_ebook-18.xhtml) in quality pass."
+    },
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.D: Verified EPUB Appendix D. Framework Details (OEBPS/Autopilot_ebook-32.xhtml) in quality pass."
+    }
+  ]
+}

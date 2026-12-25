@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 212" role="img">
+<title>Aligning PCA eigenvector signs and cluster labels across rolling folds</title>
+<rect x="20" y="20" width="305" height="148" rx="10" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="1.5"/>
+<text x="172" y="44" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-bad)">Before alignment (raw refit)</text>
+<text x="38" y="74" font-size="12" fill="var(--dg-text)">Fold 1: vector (+0.6, +0.8)</text>
+<text x="38" y="94" font-size="11.5" fill="var(--dg-muted)">Group 0 = quiet (0.5%) · Group 1 = noisy (2.5%)</text>
+<line x1="38" y1="108" x2="308" y2="108" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="38" y="130" font-size="12" fill="var(--dg-bad)">Fold 2: vector (−0.6, −0.8)  ← sign flipped</text>
+<text x="38" y="150" font-size="11.5" fill="var(--dg-bad)">Group 0 = noisy (2.4%) · Group 1 = quiet ← swapped</text>
+
+<line x1="328" y1="94" x2="366" y2="94" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="358,88 368,94 358,100" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="374" y="20" width="306" height="148" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<text x="527" y="44" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">After deterministic alignment</text>
+<text x="392" y="74" font-size="12" fill="var(--dg-text)">Dot product &lt; 0 → multiply vector by −1</text>
+<text x="392" y="96" font-size="12" fill="var(--dg-ok)">Fold 2 vector becomes (+0.6, +0.8)</text>
+<line x1="392" y1="108" x2="662" y2="108" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="392" y="130" font-size="12" fill="var(--dg-text)">Match groups by volatility, not ID number</text>
+<text x="392" y="150" font-size="12" fill="var(--dg-ok)">Both folds: 0 = quiet, 1 = noisy</text>
+
+<text x="350" y="194" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">If the dot product is near 0, the direction truly changed — flipping the sign cannot repair that.</text>
+</svg>

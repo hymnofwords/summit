@@ -1,0 +1,2765 @@
+{
+  "schema": "summit.quant.concepts.1",
+  "concepts": [
+    {
+      "id": "cash-vs-ownership",
+      "title": "Cash vs ownership",
+      "summary": "Double-entry cash reservation separates buying power from actual share ownership.",
+      "owner": "QT-A01.01",
+      "aliases": [
+        "buying power",
+        "reservation",
+        "double-entry"
+      ],
+      "consumers": [
+        "QT-A01.04",
+        "QT-G05.01",
+        "QT-A02"
+      ]
+    },
+    {
+      "id": "asset-vs-contract",
+      "title": "Asset vs contract",
+      "summary": "An asset is a claim on cash flows; a derivative is a contract between two sides.",
+      "owner": "QT-A01.02",
+      "aliases": [
+        "claim",
+        "obligation",
+        "promise",
+        "derivative"
+      ],
+      "consumers": [
+        "QT-C08.01",
+        "QT-N01.01"
+      ]
+    },
+    {
+      "id": "buyer-seller-dealer",
+      "title": "Buyer, seller, and dealer",
+      "summary": "Brokers route as agents; dealers trade as principals against their own balance sheet.",
+      "owner": "QT-A01.03",
+      "aliases": [
+        "broker",
+        "principal",
+        "agent",
+        "intermediary"
+      ],
+      "consumers": [
+        "QT-C01.02",
+        "QT-A04.01"
+      ]
+    },
+    {
+      "id": "order-lifecycle",
+      "title": "Order lifecycle",
+      "summary": "Orders move from intent to working, partial fill, cancel, and settled position.",
+      "owner": "QT-A01.04",
+      "aliases": [
+        "intent",
+        "order",
+        "fill",
+        "partial fill",
+        "cancel",
+        "position"
+      ],
+      "consumers": [
+        "QT-C02.05",
+        "QT-G06.01"
+      ]
+    },
+    {
+      "id": "desk-roles",
+      "title": "Desk roles",
+      "summary": "Researchers, traders, and engineers split hypothesis, risk, and execution responsibilities.",
+      "owner": "QT-A01.05",
+      "aliases": [
+        "trader",
+        "researcher",
+        "engineer",
+        "systematic",
+        "discretionary"
+      ],
+      "consumers": [
+        "QT-A08.01",
+        "QT-S04.05"
+      ]
+    },
+    {
+      "id": "return-arithmetic",
+      "title": "Return arithmetic",
+      "summary": "Simple returns compound multiplicatively; basis points scale small percentages.",
+      "owner": "QT-A03",
+      "aliases": [
+        "simple return",
+        "compounding",
+        "basis points",
+        "bp"
+      ],
+      "consumers": [
+        "QT-A06",
+        "QT-G03",
+        "QT-H02",
+        "QT-L01",
+        "QT-A05"
+      ]
+    },
+    {
+      "id": "adverse-selection",
+      "title": "Adverse selection",
+      "summary": "A fill is news: customers trade when your price is wrong against what they know.",
+      "owner": "QT-A04.05",
+      "aliases": [
+        "winner's curse",
+        "informed trader",
+        "picked off",
+        "toxic flow"
+      ],
+      "consumers": [
+        "QT-E05",
+        "QT-E10",
+        "QT-P07",
+        "QT-P08",
+        "QT-Q04"
+      ]
+    },
+    {
+      "id": "sample-and-timestamp",
+      "title": "Sample and timestamp",
+      "summary": "Separate event time, publication time, and receipt time so no future row leaks.",
+      "owner": "QT-B08",
+      "aliases": [
+        "as-of",
+        "event time",
+        "receipt time",
+        "publication time",
+        "point-in-time"
+      ],
+      "consumers": [
+        "QT-G01",
+        "QT-G02",
+        "QT-F07",
+        "QT-L01",
+        "QT-R01",
+        "QT-B09"
+      ]
+    },
+    {
+      "id": "order-book-matching",
+      "title": "Order book matching",
+      "summary": "Price-time priority decides which resting limit orders fill first at a venue.",
+      "owner": "QT-C02.03",
+      "aliases": [
+        "limit order book",
+        "FIFO",
+        "pro-rata",
+        "matching engine",
+        "priority"
+      ],
+      "consumers": [
+        "QT-G06",
+        "QT-P01",
+        "QT-P08",
+        "QT-T06",
+        "QT-C03"
+      ]
+    },
+    {
+      "id": "linear-fit",
+      "title": "Linear fit and projection",
+      "summary": "Ordinary least squares projects outcomes onto the span of training predictors.",
+      "owner": "QT-D06",
+      "aliases": [
+        "least squares",
+        "projection",
+        "OLS",
+        "regression"
+      ],
+      "consumers": [
+        "QT-F04",
+        "QT-I08",
+        "QT-R03"
+      ]
+    },
+    {
+      "id": "conditional-expectation",
+      "title": "Conditional expectation",
+      "summary": "Update fair value using Bayes' rule given the event or fill you actually observed.",
+      "owner": "QT-E02",
+      "aliases": [
+        "posterior",
+        "Bayes",
+        "conditional quote"
+      ],
+      "consumers": [
+        "QT-E05",
+        "QT-P07",
+        "QT-M03",
+        "QT-N09"
+      ]
+    },
+    {
+      "id": "standard-errors-hac",
+      "title": "Autocorrelation-robust standard errors",
+      "summary": "Overlapping or serial returns understate plain standard errors without HAC adjustment.",
+      "owner": "QT-F05.03",
+      "aliases": [
+        "Newey-West",
+        "HAC",
+        "autocorrelation",
+        "standard error"
+      ],
+      "consumers": [
+        "QT-H02",
+        "QT-H04",
+        "QT-T03",
+        "QT-T07",
+        "QT-H05"
+      ]
+    },
+    {
+      "id": "corporate-actions",
+      "title": "Corporate actions",
+      "summary": "Splits and dividends change share count and receivables without creating free wealth.",
+      "owner": "QT-G03.01",
+      "aliases": [
+        "split",
+        "dividend",
+        "ex-date",
+        "delisting",
+        "adjustment factor"
+      ],
+      "consumers": [
+        "QT-C09",
+        "QT-G05",
+        "QT-G08",
+        "QT-T03"
+      ]
+    },
+    {
+      "id": "cash-and-execution",
+      "title": "Cash ledger and execution",
+      "summary": "Every balance change ties to a dated trade, fee, dividend, financing, or settlement row.",
+      "owner": "QT-G05",
+      "aliases": [
+        "ledger",
+        "settlement",
+        "cost model",
+        "reconciliation"
+      ],
+      "consumers": [
+        "QT-G06",
+        "QT-G07",
+        "QT-Q01",
+        "QT-S02"
+      ]
+    },
+    {
+      "id": "implementation-shortfall",
+      "title": "Implementation shortfall",
+      "summary": "Measure execution cost from the decision price across delay, spread, fees, and missed shares.",
+      "owner": "QT-G07.04",
+      "aliases": [
+        "delay cost",
+        "opportunity cost",
+        "missed fills",
+        "market impact",
+        "arrival price"
+      ],
+      "consumers": [
+        "QT-Q01",
+        "QT-Q02",
+        "QT-T03",
+        "QT-T06"
+      ]
+    },
+    {
+      "id": "event-clock-replay",
+      "title": "Event-clock replay",
+      "summary": "Decide strictly after the close and execute at the next open so future bars stay invisible.",
+      "owner": "QT-G08.02",
+      "aliases": [
+        "lookahead",
+        "trading clock",
+        "next open",
+        "replay engine"
+      ],
+      "consumers": [
+        "QT-G09",
+        "QT-H03",
+        "QT-K01",
+        "QT-T03",
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "time-respecting-validation",
+      "title": "Time-respecting validation",
+      "summary": "Split strictly forward in time and reserve a final holdout block for a single evaluation.",
+      "owner": "QT-H03",
+      "aliases": [
+        "walk-forward",
+        "holdout",
+        "time-series split"
+      ],
+      "consumers": [
+        "QT-H06",
+        "QT-R04",
+        "QT-T03",
+        "QT-T07",
+        "QT-H05"
+      ]
+    },
+    {
+      "id": "multiple-testing",
+      "title": "Multiple testing and search bias",
+      "summary": "Trying many parameter sets inflates the best backtest even when every rule is pure noise.",
+      "owner": "QT-H04.02",
+      "aliases": [
+        "overfitting",
+        "trials log",
+        "data snooping",
+        "selection bias",
+        "false positive"
+      ],
+      "consumers": [
+        "QT-H07",
+        "QT-T03",
+        "QT-T04",
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "purged-cv",
+      "title": "Purged and embargoed cross-validation",
+      "summary": "Drop training labels whose time intervals overlap the test window to block label leakage.",
+      "owner": "QT-H06.01",
+      "aliases": [
+        "purging",
+        "embargo",
+        "overlapping labels",
+        "CPCV"
+      ],
+      "consumers": [
+        "QT-R02",
+        "QT-R04",
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "variance-estimation",
+      "title": "Variance estimation (EWMA & GARCH)",
+      "summary": "Volatility clusters, so exponentially weighted and GARCH filters beat slow rolling windows.",
+      "owner": "QT-I05",
+      "aliases": [
+        "EWMA",
+        "GARCH",
+        "GJR",
+        "realised volatility",
+        "QLIKE"
+      ],
+      "consumers": [
+        "QT-N07",
+        "QT-J09",
+        "QT-I07",
+        "QT-L02"
+      ]
+    },
+    {
+      "id": "exposure-and-tail-loss",
+      "title": "Exposure and tail loss",
+      "summary": "Gross, net, drawdown, and tail-loss limits bound damage when correlations jump.",
+      "owner": "QT-J01",
+      "aliases": [
+        "VaR",
+        "drawdown",
+        "gross exposure",
+        "leverage"
+      ],
+      "consumers": [
+        "QT-J06",
+        "QT-J07",
+        "QT-O04",
+        "QT-N11",
+        "QT-T04",
+        "QT-J02"
+      ]
+    },
+    {
+      "id": "expected-shortfall",
+      "title": "Expected shortfall (ES)",
+      "summary": "Average loss across the worst tail fraction of probability, splitting threshold lumps cleanly.",
+      "owner": "QT-J06.02",
+      "aliases": [
+        "CVaR",
+        "tail risk",
+        "subadditive",
+        "expected tail loss"
+      ],
+      "consumers": [
+        "QT-J09",
+        "QT-O04",
+        "QT-T04",
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "reversion-momentum-carry",
+      "title": "Momentum, reversal, and carry",
+      "summary": "Three classic return drivers that react differently to autocorrelation, regimes, and costs.",
+      "owner": "QT-K01",
+      "aliases": [
+        "trend",
+        "mean reversion",
+        "carry",
+        "autocorrelation"
+      ],
+      "consumers": [
+        "QT-K02",
+        "QT-K03",
+        "QT-L04",
+        "QT-T03"
+      ]
+    },
+    {
+      "id": "cointegration-pairs",
+      "title": "Cointegration and pairs spreads",
+      "summary": "Test the spread level for stationarity and stress-test hedge ratios when relationships drift.",
+      "owner": "QT-K02.01",
+      "aliases": [
+        "pairs trading",
+        "Dickey-Fuller",
+        "Engle-Granger",
+        "hedge ratio",
+        "stationarity"
+      ],
+      "consumers": [
+        "QT-T03",
+        "QT-T04",
+        "QT-Q05"
+      ]
+    },
+    {
+      "id": "futures-carry-roll",
+      "title": "Futures carry and roll",
+      "summary": "Separate true roll yield and contract-switch discontinuities from directional price moves.",
+      "owner": "QT-L01.02",
+      "aliases": [
+        "contango",
+        "backwardation",
+        "roll yield",
+        "curve"
+      ],
+      "consumers": [
+        "QT-L02",
+        "QT-L04",
+        "QT-L08",
+        "QT-T04",
+        "QT-N10",
+        "QT-O07"
+      ]
+    },
+    {
+      "id": "ito-lemma",
+      "title": "Itô's lemma and quadratic variation",
+      "summary": "Curvature creates a non-zero drift term because squared random increments do not vanish.",
+      "owner": "QT-M02.03",
+      "aliases": [
+        "stochastic calculus",
+        "quadratic variation",
+        "diffusion",
+        "Brownian motion"
+      ],
+      "consumers": [
+        "QT-N02",
+        "QT-N09",
+        "QT-M04"
+      ]
+    },
+    {
+      "id": "gamma-theta-rent",
+      "title": "Gamma-theta trade-off",
+      "summary": "Short gamma earns steady daily theta rent until a large spot or volatility move hits.",
+      "owner": "QT-N09.02",
+      "aliases": [
+        "gamma",
+        "theta",
+        "vega",
+        "delta hedge",
+        "convexity"
+      ],
+      "consumers": [
+        "QT-T05",
+        "QT-J09",
+        "QT-N10"
+      ]
+    },
+    {
+      "id": "curve-bootstrap",
+      "title": "Yield curve bootstrapping",
+      "summary": "Separate par coupon quotes from zero rates and discount factors using a dated curve.",
+      "owner": "QT-O01.02",
+      "aliases": [
+        "par swap",
+        "discount factor",
+        "zero rate",
+        "dual curve"
+      ],
+      "consumers": [
+        "QT-O02",
+        "QT-O03",
+        "QT-O05",
+        "QT-O07"
+      ]
+    },
+    {
+      "id": "credit-tranches",
+      "title": "Credit tranches and loss waterfall",
+      "summary": "Tranche losses conserve total pool loss across attachment and detachment boundaries.",
+      "owner": "QT-O04.04",
+      "aliases": [
+        "attachment",
+        "detachment",
+        "waterfall",
+        "CDO",
+        "subordination"
+      ],
+      "consumers": [
+        "QT-J06",
+        "QT-O05"
+      ]
+    },
+    {
+      "id": "queue-position",
+      "title": "Queue position and fill probability",
+      "summary": "Waiting limit orders fill more often when price runs against you than when it moves away.",
+      "owner": "QT-P08.04",
+      "aliases": [
+        "passive fill",
+        "queue priority",
+        "markout",
+        "cancels"
+      ],
+      "consumers": [
+        "QT-Q04",
+        "QT-T06"
+      ]
+    },
+    {
+      "id": "reservation-price",
+      "title": "Reservation price and tick rounding",
+      "summary": "Inventory skew shifts your indifferent price before rounding quotes outward to valid ticks.",
+      "owner": "QT-Q04.01",
+      "aliases": [
+        "Avellaneda-Stoikov",
+        "inventory skew",
+        "tick size",
+        "quoting"
+      ],
+      "consumers": [
+        "QT-T06",
+        "QT-E10",
+        "QT-Q05"
+      ]
+    },
+    {
+      "id": "regularisation-ridge-lasso",
+      "title": "Regularisation (ridge and lasso)",
+      "summary": "Penalising coefficient size shrinks noisy weights; scaling must fit on training data only.",
+      "owner": "QT-R03.02",
+      "aliases": [
+        "ridge",
+        "lasso",
+        "L1",
+        "L2",
+        "shrinkage",
+        "bias-variance"
+      ],
+      "consumers": [
+        "QT-R04",
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "reliability-recovery",
+      "title": "Reliability and idempotent recovery",
+      "summary": "Use unique event IDs, reconciliation, and kill switches so restarts never double-book fills.",
+      "owner": "QT-S01",
+      "aliases": [
+        "idempotence",
+        "replay",
+        "kill switch",
+        "outage"
+      ],
+      "consumers": [
+        "QT-S02",
+        "QT-S03",
+        "QT-S04",
+        "QT-S05",
+        "QT-S06",
+        "QT-T06"
+      ]
+    },
+    {
+      "id": "restart-reconciliation",
+      "title": "Restart reconciliation sequence",
+      "summary": "Handle fills during pending cancels and replay duplicates before re-enabling order entry.",
+      "owner": "QT-S04.04",
+      "aliases": [
+        "cancel race",
+        "late fill",
+        "duplicate fill",
+        "state recovery"
+      ],
+      "consumers": [
+        "QT-T06",
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "pre-registered-study",
+      "title": "Pre-registered research charter",
+      "summary": "Lock rules, baselines, cost shocks, and kill limits before opening the final test window.",
+      "owner": "QT-T03.01",
+      "aliases": [
+        "charter",
+        "kill test",
+        "sealed holdout",
+        "benchmark"
+      ],
+      "consumers": [
+        "QT-T04",
+        "QT-T07",
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "volatility-book-hedging",
+      "title": "Volatility book hedging",
+      "summary": "Neutralise gamma and vega with options, hedge residual delta with shares, and fund margin hikes.",
+      "owner": "QT-T05.02",
+      "aliases": [
+        "option hedge",
+        "residual Greeks",
+        "margin call",
+        "vol twist"
+      ],
+      "consumers": [
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "replication-magnitude",
+      "title": "Replication: sign vs magnitude",
+      "summary": "A positive interval can still reject a claimed magnitude; keep direction and size verdicts separate.",
+      "owner": "QT-T07.04",
+      "aliases": [
+        "replication",
+        "confidence interval",
+        "effect size",
+        "crowding"
+      ],
+      "consumers": [
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "defence-governance",
+      "title": "Independent defence and governance",
+      "summary": "A clean packet checks paperwork only; a second reviewer must rebuild orders, fills, and risk.",
+      "owner": "QT-T08.03",
+      "aliases": [
+        "audit packet",
+        "dissent log",
+        "independent review",
+        "sign-off"
+      ],
+      "consumers": [
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "units-and-signs",
+      "title": "Units, rounding, and signed amounts",
+      "summary": "Keep currency units explicit and separate cash outflows from inflows before arithmetic.",
+      "owner": "QT-A02.02",
+      "aliases": [
+        "signed amount",
+        "units",
+        "rounding",
+        "cash sign"
+      ],
+      "consumers": [
+        "QT-A03",
+        "QT-B01"
+      ]
+    },
+    {
+      "id": "algebra-constraints",
+      "title": "Inequalities and linear slopes",
+      "summary": "Model break-even points, budget constraints, and sensitivities with linear equations.",
+      "owner": "QT-A05.01",
+      "aliases": [
+        "inequality",
+        "slope",
+        "break-even",
+        "linear relation"
+      ],
+      "consumers": [
+        "QT-A06",
+        "QT-A07",
+        "QT-A09",
+        "QT-D01",
+        "QT-E01"
+      ]
+    },
+    {
+      "id": "discounting-and-logs",
+      "title": "Discounting, compounding, and logarithms",
+      "summary": "Compound growth and present value are inverses; log returns turn products into sums.",
+      "owner": "QT-A06.01",
+      "aliases": [
+        "present value",
+        "discounting",
+        "logarithm",
+        "compounding"
+      ],
+      "consumers": [
+        "QT-A08",
+        "QT-B06",
+        "QT-C05",
+        "QT-C07",
+        "QT-D02",
+        "QT-N01"
+      ]
+    },
+    {
+      "id": "periodic-signals",
+      "title": "Periodic coordinates and phase",
+      "summary": "Sinusoids and phase shifts capture recurring intraday and calendar cycles cleanly.",
+      "owner": "QT-A07.02",
+      "aliases": [
+        "sinusoid",
+        "phase",
+        "periodic",
+        "harmonic"
+      ],
+      "consumers": [
+        "QT-I02",
+        "QT-I10"
+      ]
+    },
+    {
+      "id": "research-question-design",
+      "title": "Observable information and hypotheses",
+      "summary": "State the economic mechanism and exact observable inputs before looking at test results.",
+      "owner": "QT-A08.02",
+      "aliases": [
+        "hypothesis",
+        "mechanism",
+        "observable inputs"
+      ],
+      "consumers": [
+        "QT-G08",
+        "QT-H01"
+      ]
+    },
+    {
+      "id": "time-indexed-notation",
+      "title": "Time-indexed model notation",
+      "summary": "Subscripts separate known state at t from future outcomes at t+1.",
+      "owner": "QT-A09.02",
+      "aliases": [
+        "subscript",
+        "time index",
+        "notation",
+        "equation"
+      ],
+      "consumers": [
+        "QT-D04",
+        "QT-I01"
+      ]
+    },
+    {
+      "id": "values-types-parsing",
+      "title": "Values, types, and explicit conversion",
+      "summary": "Convert raw text inputs to numeric types explicitly so arithmetic cannot silently concatenate.",
+      "owner": "QT-B01.02",
+      "aliases": [
+        "int",
+        "float",
+        "string conversion",
+        "type error"
+      ],
+      "consumers": [
+        "QT-B02"
+      ]
+    },
+    {
+      "id": "guarded-functions",
+      "title": "Guarded functions and explicit returns",
+      "summary": "Validate inputs at function boundaries and return structured values rather than mutating globals.",
+      "owner": "QT-B02.02",
+      "aliases": [
+        "guard clause",
+        "return value",
+        "boolean branch"
+      ],
+      "consumers": [
+        "QT-B03",
+        "QT-E03"
+      ]
+    },
+    {
+      "id": "collections-and-complexity",
+      "title": "Collections and algorithmic lookup",
+      "summary": "Choose lists, dicts, and sets by lookup cost so pipelines stay deterministic and fast.",
+      "owner": "QT-B03.02",
+      "aliases": [
+        "hash map",
+        "list slice",
+        "complexity",
+        "lookup"
+      ],
+      "consumers": [
+        "QT-B04",
+        "QT-B06",
+        "QT-T01"
+      ]
+    },
+    {
+      "id": "messy-file-parsing",
+      "title": "Delimited text and schema parsing",
+      "summary": "Handle encodings, missing fields, and malformed rows loudly when ingesting raw files.",
+      "owner": "QT-B04.01",
+      "aliases": [
+        "CSV",
+        "delimiter",
+        "encoding",
+        "parser"
+      ],
+      "consumers": [
+        "QT-B05",
+        "QT-B07"
+      ]
+    },
+    {
+      "id": "relational-ledger-schema",
+      "title": "Immutable records and relational keys",
+      "summary": "Enforce primary/foreign keys and atomic transactions so ledger rows stay consistent.",
+      "owner": "QT-B05.02",
+      "aliases": [
+        "foreign key",
+        "SQLite",
+        "transaction",
+        "immutable record"
+      ],
+      "consumers": [
+        "QT-B10",
+        "QT-G02",
+        "QT-S01"
+      ]
+    },
+    {
+      "id": "array-views-and-stability",
+      "title": "Array dtypes, views, and numerical stability",
+      "summary": "Lock raw arrays against accidental view writes and guard against broadcasting or cancellation.",
+      "owner": "QT-B06.03",
+      "aliases": [
+        "view vs copy",
+        "broadcasting",
+        "float64",
+        "cancellation"
+      ],
+      "consumers": [
+        "QT-B07",
+        "QT-D04",
+        "QT-E08"
+      ]
+    },
+    {
+      "id": "table-alignment",
+      "title": "Index alignment and missingness",
+      "summary": "Align dates and symbols explicitly before joins so NaN propagation never hides gaps.",
+      "owner": "QT-B07.01",
+      "aliases": [
+        "index alignment",
+        "join",
+        "missing values",
+        "NaN"
+      ],
+      "consumers": [
+        "QT-B08",
+        "QT-F01"
+      ]
+    },
+    {
+      "id": "reproducible-reporting",
+      "title": "Reproducible charts and uncertainty reporting",
+      "summary": "Label axes, gaps, and uncertainty bars honestly so reports match the underlying code.",
+      "owner": "QT-B09.02",
+      "aliases": [
+        "report",
+        "uncertainty",
+        "reproducibility"
+      ],
+      "consumers": [
+        "QT-B10",
+        "QT-G08"
+      ]
+    },
+    {
+      "id": "pinned-research-env",
+      "title": "Pinned environments and project hygiene",
+      "summary": "Pin versions, separate code from data, and make scripts runnable from a clean folder.",
+      "owner": "QT-B10.02",
+      "aliases": [
+        "environment",
+        "reproducible run",
+        "clean folder"
+      ],
+      "consumers": [
+        "QT-G09"
+      ]
+    },
+    {
+      "id": "market-participants-fees",
+      "title": "Participants, venues, and fee splits",
+      "summary": "Distinguish investors, hedgers, brokers, and dealers to see who bears risk and pays fees.",
+      "owner": "QT-C01.02",
+      "aliases": [
+        "venue",
+        "hedger",
+        "fee",
+        "market participant"
+      ],
+      "consumers": [
+        "QT-C02",
+        "QT-C05",
+        "QT-C07"
+      ]
+    },
+    {
+      "id": "liquidity-and-inventory",
+      "title": "Private information and dealer inventory",
+      "summary": "Spreads compensate dealers for adverse selection and inventory risk across holding horizons.",
+      "owner": "QT-C03.02",
+      "aliases": [
+        "inventory risk",
+        "bid-ask spread",
+        "price discovery"
+      ],
+      "consumers": [
+        "QT-C04",
+        "QT-E10",
+        "QT-G04"
+      ]
+    },
+    {
+      "id": "market-fragmentation",
+      "title": "Market fragmentation and venue integrity",
+      "summary": "Order routing across lit and dark venues changes fill quality and reporting lags.",
+      "owner": "QT-C04.02",
+      "aliases": [
+        "fragmentation",
+        "internalisation",
+        "market integrity"
+      ],
+      "consumers": [
+        "QT-G09"
+      ]
+    },
+    {
+      "id": "corporate-and-macro-info",
+      "title": "Corporate governance and macro releases",
+      "summary": "Earnings, guidance, and macro prints arrive on scheduled calendars with revision trails.",
+      "owner": "QT-C05.02",
+      "aliases": [
+        "macro release",
+        "governance",
+        "inflation",
+        "policy"
+      ],
+      "consumers": [
+        "QT-C06",
+        "QT-C09",
+        "QT-F07"
+      ]
+    },
+    {
+      "id": "cashflow-valuation",
+      "title": "Discounted cash flows and NPV",
+      "summary": "Discounting promised or expected cash flows links valuation directly to cost of capital.",
+      "owner": "QT-C06.02",
+      "aliases": [
+        "NPV",
+        "IRR",
+        "cash-flow valuation"
+      ],
+      "consumers": [
+        "QT-K08"
+      ]
+    },
+    {
+      "id": "bond-duration-convexity",
+      "title": "Bond pricing, duration, and convexity",
+      "summary": "Clean vs dirty prices, modified duration, and convexity explain rate sensitivity.",
+      "owner": "QT-C07.02",
+      "aliases": [
+        "duration",
+        "convexity",
+        "clean price",
+        "dirty price",
+        "yield"
+      ],
+      "consumers": [
+        "QT-C08",
+        "QT-D11",
+        "QT-J07",
+        "QT-K06",
+        "QT-M03",
+        "QT-N04",
+        "QT-O01"
+      ]
+    },
+    {
+      "id": "forward-carry-pricing",
+      "title": "Forward pricing and cost of carry",
+      "summary": "No-arbitrage links spot and forward prices through financing, income, and storage.",
+      "owner": "QT-C08.02",
+      "aliases": [
+        "forward price",
+        "cost of carry",
+        "convenience yield"
+      ],
+      "consumers": [
+        "QT-G05",
+        "QT-L01",
+        "QT-N01",
+        "QT-O01"
+      ]
+    },
+    {
+      "id": "equity-fund-mechanics",
+      "title": "Splits, dividends, and fund NAV",
+      "summary": "Track corporate actions and ETF creation/redemption so return series stay economic.",
+      "owner": "QT-C09.02",
+      "aliases": [
+        "ETF NAV",
+        "creation redemption",
+        "share split"
+      ],
+      "consumers": [
+        "QT-G01",
+        "QT-N01"
+      ]
+    },
+    {
+      "id": "limits-and-local-rate",
+      "title": "Limits, continuity, and local derivatives",
+      "summary": "Local linearisation measures first-order sensitivity whenever functions vary smoothly.",
+      "owner": "QT-D01.02",
+      "aliases": [
+        "derivative",
+        "continuity",
+        "local slope"
+      ],
+      "consumers": [
+        "QT-D02",
+        "QT-D03"
+      ]
+    },
+    {
+      "id": "taylor-and-roots",
+      "title": "Curvature, Taylor expansion, and roots",
+      "summary": "Second-order curvature explains linear approximation error and drives root-finding.",
+      "owner": "QT-D02.01",
+      "aliases": [
+        "Taylor",
+        "curvature",
+        "root finding",
+        "extrema"
+      ],
+      "consumers": [
+        "QT-D07",
+        "QT-M04"
+      ]
+    },
+    {
+      "id": "integration-and-area",
+      "title": "Accumulation and definite integration",
+      "summary": "Integrals accumulate densities into probabilities and continuous flows into totals.",
+      "owner": "QT-D03.02",
+      "aliases": [
+        "integral",
+        "Riemann sum",
+        "area"
+      ],
+      "consumers": [
+        "QT-D11",
+        "QT-E04",
+        "QT-E11"
+      ]
+    },
+    {
+      "id": "vectors-and-inner-products",
+      "title": "Vectors, norms, and linear combinations",
+      "summary": "Portfolio weights and returns combine through inner products with explicit units.",
+      "owner": "QT-D04.02",
+      "aliases": [
+        "vector",
+        "dot product",
+        "norm",
+        "linear combination"
+      ],
+      "consumers": [
+        "QT-D05",
+        "QT-E05"
+      ]
+    },
+    {
+      "id": "matrices-and-rank",
+      "title": "Matrices, rank, and state transitions",
+      "summary": "Matrix multiplication updates multi-asset states and exposes collinearity via rank.",
+      "owner": "QT-D05.02",
+      "aliases": [
+        "matrix",
+        "rank",
+        "transpose",
+        "linear system"
+      ],
+      "consumers": [
+        "QT-D06",
+        "QT-D07",
+        "QT-E07",
+        "QT-I08"
+      ]
+    },
+    {
+      "id": "gradients-and-hessians",
+      "title": "Gradients, Jacobians, and multi-factor sensitivity",
+      "summary": "Partial derivatives map multi-variable sensitivities across risk factors and parameters.",
+      "owner": "QT-D07.02",
+      "aliases": [
+        "gradient",
+        "Jacobian",
+        "Hessian",
+        "partial derivative"
+      ],
+      "consumers": [
+        "QT-D08",
+        "QT-D11",
+        "QT-F02",
+        "QT-M01",
+        "QT-N06"
+      ]
+    },
+    {
+      "id": "convex-sets-and-objectives",
+      "title": "Convex sets and global optima",
+      "summary": "Convex objectives guarantee that any local minimum is globally optimal.",
+      "owner": "QT-D08.01",
+      "aliases": [
+        "convexity",
+        "convex combination",
+        "epigraph"
+      ],
+      "consumers": [
+        "QT-D09"
+      ]
+    },
+    {
+      "id": "lagrange-duality",
+      "title": "Lagrange multipliers and constrained optimality",
+      "summary": "Dual multipliers price active budget, leverage, and risk constraints at the optimum.",
+      "owner": "QT-D09.01",
+      "aliases": [
+        "Lagrange multiplier",
+        "KKT",
+        "shadow price",
+        "duality"
+      ],
+      "consumers": [
+        "QT-D10",
+        "QT-F08",
+        "QT-M05"
+      ]
+    },
+    {
+      "id": "numerical-optimisation",
+      "title": "Gradient steps and regularised losses",
+      "summary": "Iterative solvers balance step size, conditioning, and constraints when fitting models.",
+      "owner": "QT-D10.02",
+      "aliases": [
+        "gradient descent",
+        "Newton step",
+        "loss function"
+      ],
+      "consumers": [
+        "QT-J04",
+        "QT-R03",
+        "QT-T02"
+      ]
+    },
+    {
+      "id": "numerical-error-bounds",
+      "title": "Discretisation and interpolation error",
+      "summary": "Control truncation, rounding, and extrapolation error before trusting numerical outputs.",
+      "owner": "QT-D11.01",
+      "aliases": [
+        "truncation error",
+        "interpolation",
+        "quadrature"
+      ],
+      "consumers": [
+        "QT-M06"
+      ]
+    },
+    {
+      "id": "sample-space-counting",
+      "title": "Outcomes, events, and counting rules",
+      "summary": "Define the exact probability space before computing frequencies or conditional odds.",
+      "owner": "QT-E01.01",
+      "aliases": [
+        "sample space",
+        "event",
+        "combinatorics"
+      ],
+      "consumers": [
+        "QT-E02"
+      ]
+    },
+    {
+      "id": "discrete-random-variables",
+      "title": "Discrete mass functions and expectation",
+      "summary": "Linearity of expectation holds even when discrete outcomes are dependent.",
+      "owner": "QT-E03.02",
+      "aliases": [
+        "PMF",
+        "expectation",
+        "indicator variable"
+      ],
+      "consumers": [
+        "QT-E04",
+        "QT-E07",
+        "QT-F01",
+        "QT-N04"
+      ]
+    },
+    {
+      "id": "continuous-densities",
+      "title": "Densities, CDFs, and quantiles",
+      "summary": "Continuous distributions integrate density over intervals and invert CDFs for quantiles.",
+      "owner": "QT-E04.01",
+      "aliases": [
+        "PDF",
+        "CDF",
+        "quantile",
+        "exponential"
+      ],
+      "consumers": [
+        "QT-E05",
+        "QT-E08"
+      ]
+    },
+    {
+      "id": "covariance-and-dependence",
+      "title": "Variance, covariance, and higher moments",
+      "summary": "Portfolio risk depends on covariances and tail asymmetry, not just marginal variances.",
+      "owner": "QT-E05.02",
+      "aliases": [
+        "covariance",
+        "correlation",
+        "skewness",
+        "kurtosis"
+      ],
+      "consumers": [
+        "QT-E06",
+        "QT-E09",
+        "QT-E10",
+        "QT-E11",
+        "QT-I05",
+        "QT-I08",
+        "QT-J01"
+      ]
+    },
+    {
+      "id": "limit-theorems",
+      "title": "Concentration bounds and law of large numbers",
+      "summary": "Sample averages converge at 1/sqrt(N) only when moments exist and dependence decays.",
+      "owner": "QT-E06.02",
+      "aliases": [
+        "LLN",
+        "CLT",
+        "Chebyshev",
+        "convergence"
+      ],
+      "consumers": [
+        "QT-E11",
+        "QT-F02",
+        "QT-J05"
+      ]
+    },
+    {
+      "id": "markov-chains",
+      "title": "Markov states and transition matrices",
+      "summary": "Transition matrices propagate discrete regimes and queue states forward in time.",
+      "owner": "QT-E07.02",
+      "aliases": [
+        "Markov chain",
+        "transition matrix",
+        "stationary distribution"
+      ],
+      "consumers": [
+        "QT-E08",
+        "QT-E09",
+        "QT-I09",
+        "QT-M01",
+        "QT-M05",
+        "QT-P03"
+      ]
+    },
+    {
+      "id": "poisson-and-monte-carlo",
+      "title": "Poisson arrivals and Monte Carlo simulation",
+      "summary": "Simulate interarrival times and random paths with tracked standard errors.",
+      "owner": "QT-E08.02",
+      "aliases": [
+        "Poisson process",
+        "Monte Carlo",
+        "interarrival"
+      ],
+      "consumers": [
+        "QT-M01",
+        "QT-P03"
+      ]
+    },
+    {
+      "id": "bayesian-updating",
+      "title": "Priors, likelihoods, and posterior shrinkage",
+      "summary": "Bayesian updating shrinks noisy small-sample estimates toward explicit priors.",
+      "owner": "QT-E09.02",
+      "aliases": [
+        "prior",
+        "posterior",
+        "conjugate",
+        "shrinkage"
+      ],
+      "consumers": [
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "quoting-under-asymmetry",
+      "title": "Fair quotes and adverse-selection bounds",
+      "summary": "Quote widths widen whenever counterparties may hold private information.",
+      "owner": "QT-E10.02",
+      "aliases": [
+        "bid-ask width",
+        "private info",
+        "utility quote"
+      ],
+      "consumers": [
+        "QT-P07",
+        "QT-T01"
+      ]
+    },
+    {
+      "id": "tail-dependence-copulas",
+      "title": "Transforms, joint densities, and tail dependence",
+      "summary": "Linear correlation misses joint tail crashes; inspect joint densities and copulas.",
+      "owner": "QT-E11.02",
+      "aliases": [
+        "copula",
+        "tail dependence",
+        "Jacobian transform"
+      ],
+      "consumers": [
+        "QT-J09"
+      ]
+    },
+    {
+      "id": "sampling-design",
+      "title": "Population, sample, and selection bias",
+      "summary": "Missing survivors and non-random samples bias every downstream estimate.",
+      "owner": "QT-F01.01",
+      "aliases": [
+        "sampling bias",
+        "survivorship",
+        "population"
+      ],
+      "consumers": [
+        "QT-F02",
+        "QT-H01"
+      ]
+    },
+    {
+      "id": "estimators-and-se",
+      "title": "Bias, variance, and standard errors",
+      "summary": "Every point estimate needs an uncertainty band grounded in its sampling distribution.",
+      "owner": "QT-F02.02",
+      "aliases": [
+        "estimand",
+        "standard error",
+        "consistency"
+      ],
+      "consumers": [
+        "QT-F03",
+        "QT-F04",
+        "QT-H02"
+      ]
+    },
+    {
+      "id": "hypothesis-testing-power",
+      "title": "Nulls, error costs, and statistical power",
+      "summary": "Low power and asymmetric error costs make p-values meaningless without effect sizes.",
+      "owner": "QT-F03.02",
+      "aliases": [
+        "Type I error",
+        "Type II error",
+        "power",
+        "p-value"
+      ],
+      "consumers": [
+        "QT-F06",
+        "QT-H04"
+      ]
+    },
+    {
+      "id": "regression-risk-factors",
+      "title": "Multiple regression and factor exposures",
+      "summary": "Decompose returns into benchmark exposures and residual alpha with diagnostic checks.",
+      "owner": "QT-F04.02",
+      "aliases": [
+        "beta",
+        "alpha",
+        "factor regression",
+        "residuals"
+      ],
+      "consumers": [
+        "QT-F05",
+        "QT-F06",
+        "QT-K03"
+      ]
+    },
+    {
+      "id": "classification-calibration",
+      "title": "Logistic odds and probability calibration",
+      "summary": "Predicted probabilities must be calibrated against realised base rates before sizing bets.",
+      "owner": "QT-F06.02",
+      "aliases": [
+        "logistic regression",
+        "calibration",
+        "Brier score",
+        "base rate"
+      ],
+      "consumers": [
+        "QT-P09",
+        "QT-R01"
+      ]
+    },
+    {
+      "id": "event-study-windows",
+      "title": "Estimation windows and publication timestamps",
+      "summary": "Measure abnormal event returns strictly after public release using clean pre-event baselines.",
+      "owner": "QT-F07.02",
+      "aliases": [
+        "abnormal return",
+        "event window",
+        "CAR"
+      ],
+      "consumers": [
+        "QT-K05"
+      ]
+    },
+    {
+      "id": "asset-pricing-tests",
+      "title": "Mean-variance frontier and factor restrictions",
+      "summary": "Test whether candidate premia survive transaction costs and cross-sectional factor controls.",
+      "owner": "QT-F08.02",
+      "aliases": [
+        "CAPM",
+        "Fama-MacBeth",
+        "factor test"
+      ],
+      "consumers": [
+        "QT-J08",
+        "QT-K04"
+      ]
+    },
+    {
+      "id": "instrument-master-ids",
+      "title": "Permanent instrument IDs and contract specs",
+      "summary": "Key all market data by permanent ID rather than recycled ticker symbols.",
+      "owner": "QT-G01.01",
+      "aliases": [
+        "permno",
+        "instrument master",
+        "tick size",
+        "multiplier"
+      ],
+      "consumers": [
+        "QT-G02",
+        "QT-G03",
+        "QT-G04"
+      ]
+    },
+    {
+      "id": "point-in-time-eligibility",
+      "title": "Point-in-time panels and delisting returns",
+      "summary": "Freeze eligibility and include delisting payouts so universes never look ahead.",
+      "owner": "QT-G02.02",
+      "aliases": [
+        "point-in-time",
+        "delisting",
+        "restatement"
+      ],
+      "consumers": [
+        "QT-S01"
+      ]
+    },
+    {
+      "id": "quotes-trades-microprice",
+      "title": "Quotes, trade signs, and microprice",
+      "summary": "Clean message sequences before computing mid, microprice, and volume bars.",
+      "owner": "QT-G04.02",
+      "aliases": [
+        "microprice",
+        "mid price",
+        "trade sign",
+        "quote bar"
+      ],
+      "consumers": [
+        "QT-G06",
+        "QT-P01",
+        "QT-R01"
+      ]
+    },
+    {
+      "id": "order-state-machine",
+      "title": "Order state transitions and acknowledgements",
+      "summary": "Track pending, working, partial, cancelled, and rejected states without silent drops.",
+      "owner": "QT-G06.02",
+      "aliases": [
+        "order state",
+        "ack",
+        "reject",
+        "cancel"
+      ],
+      "consumers": [
+        "QT-G07",
+        "QT-P01",
+        "QT-S02"
+      ]
+    },
+    {
+      "id": "vendor-data-audit",
+      "title": "Vendor data licences and coverage audits",
+      "summary": "Verify rights, restatement trails, and symbology gaps before running any backtest.",
+      "owner": "QT-G09.02",
+      "aliases": [
+        "data audit",
+        "coverage",
+        "licence",
+        "vendor"
+      ],
+      "consumers": [
+        "QT-H01"
+      ]
+    },
+    {
+      "id": "preregistered-idea-charter",
+      "title": "Counterparty mechanism and preregistration",
+      "summary": "Write down who takes the other side and lock eligibility rules before touching data.",
+      "owner": "QT-H01.01",
+      "aliases": [
+        "preregister",
+        "counterparty",
+        "charter"
+      ],
+      "consumers": [
+        "QT-H02"
+      ]
+    },
+    {
+      "id": "performance-and-drawdowns",
+      "title": "TWR, IRR, Sharpe, and open drawdowns",
+      "summary": "Separate strategy return from cash-flow timing and report autocorrelation and unrecovered drawdowns.",
+      "owner": "QT-H02.03",
+      "aliases": [
+        "Sharpe",
+        "Sortino",
+        "TWR",
+        "drawdown"
+      ],
+      "consumers": [
+        "QT-H03",
+        "QT-J01"
+      ]
+    },
+    {
+      "id": "paired-bootstrap",
+      "title": "Paired and block bootstrap uncertainty",
+      "summary": "Resample correlated return blocks to preserve serial dependence in confidence bounds.",
+      "owner": "QT-H05.02",
+      "aliases": [
+        "bootstrap",
+        "block bootstrap",
+        "paired test"
+      ],
+      "consumers": [
+        "QT-H06",
+        "QT-H07"
+      ]
+    },
+    {
+      "id": "falsification-and-capacity",
+      "title": "Negative controls and break-even capacity",
+      "summary": "Run shifted-signal placebo tests and cost/latency sweeps to find where edge vanishes.",
+      "owner": "QT-H07.02",
+      "aliases": [
+        "negative control",
+        "break-even cost",
+        "capacity"
+      ],
+      "consumers": [
+        "QT-J08",
+        "QT-N09",
+        "QT-R08",
+        "QT-S06",
+        "QT-T03"
+      ]
+    },
+    {
+      "id": "forecast-baselines",
+      "title": "Naive, drift, and seasonal benchmarks",
+      "summary": "Beat simple seasonal-naive baselines out-of-sample before trusting a complex model.",
+      "owner": "QT-I01.02",
+      "aliases": [
+        "seasonal naive",
+        "benchmark forecast",
+        "drift baseline"
+      ],
+      "consumers": [
+        "QT-I02",
+        "QT-I03"
+      ]
+    },
+    {
+      "id": "calendar-decomposition",
+      "title": "Calendar effects and variance-stabilising transforms",
+      "summary": "Strip holidays and log-transform skewed volumes, then smear residuals back to mean scale.",
+      "owner": "QT-I02.02",
+      "aliases": [
+        "decomposition",
+        "smearing",
+        "holiday calendar"
+      ],
+      "consumers": [
+        "QT-I10"
+      ]
+    },
+    {
+      "id": "stationarity-and-random-walks",
+      "title": "Stationarity and unit-root tests",
+      "summary": "Non-stationary levels create spurious regressions; test differences and spreads carefully.",
+      "owner": "QT-I03.02",
+      "aliases": [
+        "stationarity",
+        "random walk",
+        "unit root"
+      ],
+      "consumers": [
+        "QT-I04",
+        "QT-K01",
+        "QT-P04",
+        "QT-R02"
+      ]
+    },
+    {
+      "id": "linear-arma-dynamics",
+      "title": "Autocovariance and ARMA lag structure",
+      "summary": "ACF and PACF patterns separate short-memory shocks from persistent autoregressive drift.",
+      "owner": "QT-I04.02",
+      "aliases": [
+        "AR",
+        "MA",
+        "ARMA",
+        "ACF",
+        "PACF"
+      ],
+      "consumers": [
+        "QT-I05",
+        "QT-I06",
+        "QT-I08",
+        "QT-I09",
+        "QT-I10",
+        "QT-R07"
+      ]
+    },
+    {
+      "id": "multivariate-var",
+      "title": "VAR systems and lead-lag causality",
+      "summary": "Joint lag models track cross-asset spillovers and impulse responses over time.",
+      "owner": "QT-I06.02",
+      "aliases": [
+        "VAR",
+        "Granger causality",
+        "impulse response"
+      ],
+      "consumers": [
+        "QT-I07",
+        "QT-I10",
+        "QT-K02"
+      ]
+    },
+    {
+      "id": "pca-and-dynamic-factors",
+      "title": "Principal components and covariance shrinkage",
+      "summary": "Compress correlated asset panels into leading statistical and economic factors.",
+      "owner": "QT-I07.01",
+      "aliases": [
+        "PCA",
+        "factor covariance",
+        "eigenvalue"
+      ],
+      "consumers": [
+        "QT-R05"
+      ]
+    },
+    {
+      "id": "kalman-latent-states",
+      "title": "State-space models and Kalman filtering",
+      "summary": "Update hidden parameters sequentially from noisy observations while tracking state variance.",
+      "owner": "QT-I08.01",
+      "aliases": [
+        "Kalman filter",
+        "state space",
+        "latent state"
+      ],
+      "consumers": [
+        "QT-K02"
+      ]
+    },
+    {
+      "id": "regime-switching",
+      "title": "Structural breaks and regime switches",
+      "summary": "Parameters drift or jump across regimes; test stability rather than assuming constant dynamics.",
+      "owner": "QT-I09.02",
+      "aliases": [
+        "regime shift",
+        "structural break",
+        "threshold"
+      ],
+      "consumers": [
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "hierarchical-reconciliation",
+      "title": "Hierarchical forecast reconciliation",
+      "summary": "Reconcile bottom-level and aggregate forecasts so totals match parts without violating non-negativity.",
+      "owner": "QT-I10.04",
+      "aliases": [
+        "reconciliation",
+        "Croston",
+        "harmonic forecast"
+      ],
+      "consumers": [
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "forecast-scaling-blending",
+      "title": "Forecast scaling, clipping, and diversification",
+      "summary": "Standardise signals to common risk units and cap extremes before blending weights.",
+      "owner": "QT-J02.01",
+      "aliases": [
+        "forecast scaling",
+        "clipping",
+        "signal blend"
+      ],
+      "consumers": [
+        "QT-J03",
+        "QT-L03"
+      ]
+    },
+    {
+      "id": "risk-budgeting",
+      "title": "Marginal risk and equal-risk budgets",
+      "summary": "Equal capital concentrates risk in volatile assets; allocate by marginal risk contribution.",
+      "owner": "QT-J03.02",
+      "aliases": [
+        "risk parity",
+        "marginal risk",
+        "component risk"
+      ],
+      "consumers": [
+        "QT-J04",
+        "QT-J06",
+        "QT-K03",
+        "QT-L02"
+      ]
+    },
+    {
+      "id": "portfolio-optimisation",
+      "title": "Constrained optimisation and turnover penalties",
+      "summary": "Penalise turnover and bound weights so mean-variance solutions do not amplify estimation error.",
+      "owner": "QT-J04.02",
+      "aliases": [
+        "mean-variance",
+        "turnover penalty",
+        "position bound"
+      ],
+      "consumers": [
+        "QT-J08",
+        "QT-L07",
+        "QT-R08",
+        "QT-R09"
+      ]
+    },
+    {
+      "id": "kelly-and-sizing",
+      "title": "Fractional Kelly and sizing under uncertainty",
+      "summary": "Over-betting past the log-growth peak lowers long-run wealth while multiplying drawdowns.",
+      "owner": "QT-J05.02",
+      "aliases": [
+        "Kelly criterion",
+        "log growth",
+        "fractional sizing"
+      ],
+      "consumers": [
+        "QT-N09"
+      ]
+    },
+    {
+      "id": "account-stress-testing",
+      "title": "Joint stress tests and wrong-way risk",
+      "summary": "Stress rates, spreads, liquidity, and correlations simultaneously to find hidden margin breaks.",
+      "owner": "QT-J07.02",
+      "aliases": [
+        "stress test",
+        "wrong-way risk",
+        "concentration"
+      ],
+      "consumers": [
+        "QT-K07",
+        "QT-S04",
+        "QT-T03"
+      ]
+    },
+    {
+      "id": "performance-attribution",
+      "title": "Benchmark mandates and return attribution",
+      "summary": "Split active return into allocation, selection, and interaction against the stated benchmark.",
+      "owner": "QT-J08.02",
+      "aliases": [
+        "Brinson attribution",
+        "policy benchmark",
+        "tracking error"
+      ],
+      "consumers": [
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "risk-model-validation",
+      "title": "Backtesting risk models and full repricing",
+      "summary": "Check VaR/ES exceedance counts and full nonlinear repricing rather than trusting linear Greeks.",
+      "owner": "QT-J09.02",
+      "aliases": [
+        "filtered historical simulation",
+        "full repricing",
+        "exceedance"
+      ],
+      "consumers": [
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "cross-sectional-ranking",
+      "title": "Cross-sectional ranking and winsorisation",
+      "summary": "Lag signals cleanly and clip extreme outliers before forming long-short cross-sectional baskets.",
+      "owner": "QT-K03.02",
+      "aliases": [
+        "cross-sectional",
+        "winsorisation",
+        "long-short"
+      ],
+      "consumers": [
+        "QT-K04",
+        "QT-K07",
+        "QT-L05"
+      ]
+    },
+    {
+      "id": "risk-premia-vs-skill",
+      "title": "Separating risk premia from alpha",
+      "summary": "Verify whether excess returns compensate for tail risk or crowding before calling them skill.",
+      "owner": "QT-K04.02",
+      "aliases": [
+        "risk premium",
+        "crowding",
+        "factor alpha"
+      ],
+      "consumers": [
+        "QT-K06",
+        "QT-K08"
+      ]
+    },
+    {
+      "id": "intraday-event-rules",
+      "title": "Opening gaps and news reaction windows",
+      "summary": "Measure intraday slippage and reaction latency on event-driven entry rules.",
+      "owner": "QT-K05.02",
+      "aliases": [
+        "opening gap",
+        "news reaction",
+        "intraday event"
+      ],
+      "consumers": [
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "macro-carry-valuation",
+      "title": "Macro carry and valuation anchors",
+      "summary": "Combine rate differentials, curve slopes, and valuation metrics across macro asset classes.",
+      "owner": "QT-K06.01",
+      "aliases": [
+        "macro carry",
+        "macro allocation",
+        "valuation"
+      ],
+      "consumers": [
+        "QT-K08"
+      ]
+    },
+    {
+      "id": "limits-to-arbitrage",
+      "title": "Funding constraints and limits to arbitrage",
+      "summary": "Mispricings can widen before converging, forcing leveraged arbitrageurs out at the worst point.",
+      "owner": "QT-K07.01",
+      "aliases": [
+        "arbitrage limit",
+        "law of one price",
+        "funding risk"
+      ],
+      "consumers": [
+        "QT-O05",
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "illiquidity-smoothing",
+      "title": "Return smoothing and backfill bias",
+      "summary": "Stale appraisals hide true drawdowns and inflate apparent Sharpe ratios in illiquid assets.",
+      "owner": "QT-K08.01",
+      "aliases": [
+        "return smoothing",
+        "backfill bias",
+        "illiquidity"
+      ],
+      "consumers": [
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "volatility-target-benchmarks",
+      "title": "Constant volatility scaling benchmarks",
+      "summary": "Scale futures contracts by inverse volatility with explicit floors before judging active rules.",
+      "owner": "QT-L02.02",
+      "aliases": [
+        "vol targeting",
+        "constant risk",
+        "futures benchmark"
+      ],
+      "consumers": [
+        "QT-L03"
+      ]
+    },
+    {
+      "id": "trend-following-rules",
+      "title": "Slow and symmetric trend filters",
+      "summary": "Moving-average trend filters trade off whipsaw cost against regime capture.",
+      "owner": "QT-L03.02",
+      "aliases": [
+        "EWMAC",
+        "trend filter",
+        "symmetric trend"
+      ],
+      "consumers": [
+        "QT-L04"
+      ]
+    },
+    {
+      "id": "carry-trend-blends",
+      "title": "Blending carry with volatility-conditioned trend",
+      "summary": "Combine curve carry with trend signals and explicit volatility floors to stabilise turnover.",
+      "owner": "QT-L04.02",
+      "aliases": [
+        "carry blend",
+        "tenor effect",
+        "vol rank"
+      ],
+      "consumers": [
+        "QT-L05"
+      ]
+    },
+    {
+      "id": "relative-cross-class-signals",
+      "title": "Normalised relative signals across asset classes",
+      "summary": "Compare each instrument against its asset-class average to remove shared market beta.",
+      "owner": "QT-L05.02",
+      "aliases": [
+        "relative trend",
+        "asset class neutral"
+      ],
+      "consumers": [
+        "QT-L06"
+      ]
+    },
+    {
+      "id": "breakout-and-value-rules",
+      "title": "Breakout channels and long-horizon value anchors",
+      "summary": "Channel breakouts and mean-reverting value signals diversify pure moving-average trend.",
+      "owner": "QT-L06.01",
+      "aliases": [
+        "breakout",
+        "value anchor",
+        "Donchian"
+      ],
+      "consumers": [
+        "QT-L07"
+      ]
+    },
+    {
+      "id": "discrete-contract-buffering",
+      "title": "Contract rounding and no-trade buffers",
+      "summary": "Buffer tiny position changes so whole-contract rounding and commissions do not bleed returns.",
+      "owner": "QT-L07.02",
+      "aliases": [
+        "buffering",
+        "discrete lot",
+        "tracking error"
+      ],
+      "consumers": [
+        "QT-L08"
+      ]
+    },
+    {
+      "id": "futures-relative-value",
+      "title": "Cross-instrument spreads and butterflies",
+      "summary": "Match volatility weights across two- and three-leg futures spreads to isolate relative moves.",
+      "owner": "QT-L08.02",
+      "aliases": [
+        "butterfly spread",
+        "curve trade",
+        "three-leg"
+      ],
+      "consumers": [
+        "QT-T04"
+      ]
+    },
+    {
+      "id": "adapted-random-walks",
+      "title": "Filtrations and scaled random walks",
+      "summary": "Trading strategies must be adapted to past information; scaled walks converge to Brownian motion.",
+      "owner": "QT-M01.02",
+      "aliases": [
+        "filtration",
+        "adapted process",
+        "Brownian limit"
+      ],
+      "consumers": [
+        "QT-M02"
+      ]
+    },
+    {
+      "id": "risk-neutral-martingales",
+      "title": "Martingale pricing and change of numeraire",
+      "summary": "Under the pricing measure, discounted tradeable claims are martingales with zero excess drift.",
+      "owner": "QT-M03.02",
+      "aliases": [
+        "martingale",
+        "numeraire",
+        "risk-neutral measure"
+      ],
+      "consumers": [
+        "QT-M04",
+        "QT-N05",
+        "QT-O02"
+      ]
+    },
+    {
+      "id": "numerical-pricing-convergence",
+      "title": "Lattice convergence and Monte Carlo error",
+      "summary": "Verify pricing engines by halving step sizes and tracking 1/sqrt(N) simulation error.",
+      "owner": "QT-M04.02",
+      "aliases": [
+        "binomial convergence",
+        "MC standard error",
+        "finite difference"
+      ],
+      "consumers": [
+        "QT-M06",
+        "QT-O03",
+        "QT-O06"
+      ]
+    },
+    {
+      "id": "bellman-optimal-control",
+      "title": "Bellman recursion and optimal stopping",
+      "summary": "Solve dynamic execution and early-exercise choices backward from terminal conditions.",
+      "owner": "QT-M05.02",
+      "aliases": [
+        "Bellman equation",
+        "optimal stopping",
+        "dynamic programming"
+      ],
+      "consumers": [
+        "QT-M06",
+        "QT-Q02",
+        "QT-T02"
+      ]
+    },
+    {
+      "id": "calibration-diagnostics",
+      "title": "Model calibration and quote-uncertainty weighting",
+      "summary": "Weight calibration fits by bid-ask width and test parameter stability out-of-sample.",
+      "owner": "QT-M06.02",
+      "aliases": [
+        "calibration",
+        "bid-ask weight",
+        "identifiability"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "option-payoffs-and-parity",
+      "title": "Option rights, obligations, and put-call parity",
+      "summary": "Put-call parity links calls, puts, forwards, and cash regardless of volatility assumptions.",
+      "owner": "QT-N02.02",
+      "aliases": [
+        "put-call parity",
+        "synthetic forward",
+        "call payoff"
+      ],
+      "consumers": [
+        "QT-N03",
+        "QT-N04"
+      ]
+    },
+    {
+      "id": "option-spread-structures",
+      "title": "Vertical spreads, straddles, and wings",
+      "summary": "Combine strikes to cap tail exposure and isolate directional or volatility views.",
+      "owner": "QT-N03.02",
+      "aliases": [
+        "vertical spread",
+        "straddle",
+        "strangle",
+        "iron condor"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "binomial-replication",
+      "title": "One-step replication and early exercise",
+      "summary": "Replicating an option with stock and cash fixes its unique no-arbitrage price.",
+      "owner": "QT-N04.01",
+      "aliases": [
+        "binomial tree",
+        "delta replication",
+        "early exercise"
+      ],
+      "consumers": [
+        "QT-N05"
+      ]
+    },
+    {
+      "id": "black-scholes-pde",
+      "title": "Continuous self-financing replication and PDE",
+      "summary": "Continuous delta hedging cancels spot noise and yields the Black-Scholes pricing PDE.",
+      "owner": "QT-N05.02",
+      "aliases": [
+        "Black-Scholes",
+        "pricing PDE",
+        "self-financing"
+      ],
+      "consumers": [
+        "QT-N06",
+        "QT-O02"
+      ]
+    },
+    {
+      "id": "greeks-pnl-explain",
+      "title": "Greeks as a daily P&L attribution ladder",
+      "summary": "Decompose option P&L into delta, gamma, vega, theta, and unexplained cross-terms.",
+      "owner": "QT-N06.02",
+      "aliases": [
+        "delta",
+        "gamma",
+        "vega",
+        "theta",
+        "P&L explain"
+      ],
+      "consumers": [
+        "QT-N07",
+        "QT-O05",
+        "QT-O06",
+        "QT-T02"
+      ]
+    },
+    {
+      "id": "realised-vs-implied-vol",
+      "title": "Realised volatility estimators and jump gaps",
+      "summary": "Compare close-to-close, range, and overnight jump variance against implied volatility.",
+      "owner": "QT-N07.02",
+      "aliases": [
+        "implied vol",
+        "realised vol",
+        "overnight jump"
+      ],
+      "consumers": [
+        "QT-N08"
+      ]
+    },
+    {
+      "id": "vol-surface-no-arb",
+      "title": "Volatility surface skew and butterfly bounds",
+      "summary": "Interpolate total variance across maturities and check butterflies to rule out static arbitrage.",
+      "owner": "QT-N08.02",
+      "aliases": [
+        "vol smile",
+        "skew",
+        "total variance",
+        "butterfly arbitrage"
+      ],
+      "consumers": [
+        "QT-N09"
+      ]
+    },
+    {
+      "id": "index-variance-swaps",
+      "title": "Variance swaps and futures-option conventions",
+      "summary": "Variance swaps isolate realised variance cleanly across strikes without path-dependent delta drift.",
+      "owner": "QT-N10.02",
+      "aliases": [
+        "variance swap",
+        "index option",
+        "VIX"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "short-variance-margin-ruin",
+      "title": "Short-variance tail economics and margin calls",
+      "summary": "Short volatility earns steady carry until rare jumps exhaust liquid margin before equity hits zero.",
+      "owner": "QT-N11.02",
+      "aliases": [
+        "short variance",
+        "margin ruin",
+        "variance cap"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "forward-measure-caps",
+      "title": "Forward measures, caps, and swaptions",
+      "summary": "Choosing the maturity bond as numeraire simplifies pricing caps, floors, and swaptions.",
+      "owner": "QT-O02.01",
+      "aliases": [
+        "forward measure",
+        "caplet",
+        "swaption"
+      ],
+      "consumers": [
+        "QT-O03"
+      ]
+    },
+    {
+      "id": "short-rate-term-models",
+      "title": "Short-rate dynamics and curve calibration",
+      "summary": "Mean-reverting short-rate models allow negative rates while fitting the initial yield curve.",
+      "owner": "QT-O03.02",
+      "aliases": [
+        "Vasicek",
+        "Hull-White",
+        "short rate"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "fixed-income-rv",
+      "title": "Curve trades, swap spreads, and financing",
+      "summary": "Match DV01 and convexity across legs while accounting for repo financing and roll-down.",
+      "owner": "QT-O05.02",
+      "aliases": [
+        "DV01",
+        "swap spread",
+        "repo financing"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "path-dependent-exotics",
+      "title": "Barrier monitoring grids and Asian averages",
+      "summary": "Discrete monitoring raises knock-out prices; geometric averages bound arithmetic Asian calls.",
+      "owner": "QT-O06.01",
+      "aliases": [
+        "barrier option",
+        "Asian option",
+        "monitoring grid"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "commodity-storage-seasonality",
+      "title": "Storage, convenience yield, and energy seasonality",
+      "summary": "Physical storage constraints create non-linear backwardation and seasonal curve kinks.",
+      "owner": "QT-O07.01",
+      "aliases": [
+        "convenience yield",
+        "storage",
+        "commodity curve"
+      ],
+      "consumers": [
+        "QT-T05"
+      ]
+    },
+    {
+      "id": "order-book-reconstruction",
+      "title": "Message reconstruction and book depth",
+      "summary": "Rebuild top-of-book depth deterministically from add, modify, cancel, and execute messages.",
+      "owner": "QT-P01.02",
+      "aliases": [
+        "book reconstruction",
+        "depth",
+        "itch"
+      ],
+      "consumers": [
+        "QT-P02",
+        "QT-S05"
+      ]
+    },
+    {
+      "id": "intraday-activity-curves",
+      "title": "Trade time versus clock time seasonality",
+      "summary": "Intraday U-shaped volume and spread curves distort raw clock-time averages.",
+      "owner": "QT-P02.02",
+      "aliases": [
+        "trade time",
+        "U-shape volume",
+        "intraday seasonality"
+      ],
+      "consumers": [
+        "QT-P03",
+        "QT-P05"
+      ]
+    },
+    {
+      "id": "queue-depletion-chains",
+      "title": "Birth-death queues and depletion timing",
+      "summary": "Queue arrivals and cancellations behave as a birth-death chain governing fill hazard.",
+      "owner": "QT-P03.02",
+      "aliases": [
+        "birth-death",
+        "queue depletion",
+        "large-tick"
+      ],
+      "consumers": [
+        "QT-P04",
+        "QT-P08",
+        "QT-R06"
+      ]
+    },
+    {
+      "id": "hawkes-order-flow",
+      "title": "Self-exciting and cross-exciting order flow",
+      "summary": "Clustered trades and cancels trigger cascades captured by Hawkes conditional intensity.",
+      "owner": "QT-P04.02",
+      "aliases": [
+        "Hawkes process",
+        "order flow clustering",
+        "intensity"
+      ],
+      "consumers": [
+        "QT-P06"
+      ]
+    },
+    {
+      "id": "direct-market-impact",
+      "title": "Book walking and aggregate price impact",
+      "summary": "Parent orders move prices nonlinearly as liquidity replenishes slowly across child fills.",
+      "owner": "QT-P05.02",
+      "aliases": [
+        "market impact",
+        "book walking",
+        "square-root law"
+      ],
+      "consumers": [
+        "QT-P06",
+        "QT-P07",
+        "QT-Q01"
+      ]
+    },
+    {
+      "id": "propagator-impact-decay",
+      "title": "Propagator kernels and impact decay",
+      "summary": "Transient impact decays over time so trade autocorrelation must balance kernel decay.",
+      "owner": "QT-P06.01",
+      "aliases": [
+        "propagator",
+        "impact decay",
+        "transient impact"
+      ],
+      "consumers": [
+        "QT-P09"
+      ]
+    },
+    {
+      "id": "kyle-informed-flow",
+      "title": "Kyle lambda and informed order flow",
+      "summary": "Price impact scales with the ratio of informed variance to noise-trader volume.",
+      "owner": "QT-P07.01",
+      "aliases": [
+        "Kyle lambda",
+        "informed flow",
+        "dealer beliefs"
+      ],
+      "consumers": [
+        "QT-P08",
+        "QT-Q04"
+      ]
+    },
+    {
+      "id": "high-frequency-econometrics",
+      "title": "Microstructure noise and Epps effect",
+      "summary": "Bid-ask bounce and non-synchronous ticks bias high-frequency variance and correlation.",
+      "owner": "QT-P09.02",
+      "aliases": [
+        "bid-ask bounce",
+        "Epps effect",
+        "realised kernel"
+      ],
+      "consumers": [
+        "QT-T06"
+      ]
+    },
+    {
+      "id": "execution-benchmarks",
+      "title": "Arrival price, TWAP, and VWAP benchmarks",
+      "summary": "Benchmark choice changes optimal trading speed and hides or exposes delay cost.",
+      "owner": "QT-Q01.02",
+      "aliases": [
+        "TWAP",
+        "VWAP",
+        "arrival benchmark"
+      ],
+      "consumers": [
+        "QT-Q02"
+      ]
+    },
+    {
+      "id": "almgren-chriss-liquidation",
+      "title": "Optimal liquidation trade-off",
+      "summary": "Trading too fast pays temporary impact; trading too slow takes variance risk.",
+      "owner": "QT-Q02.01",
+      "aliases": [
+        "Almgren-Chriss",
+        "temporary impact",
+        "permanent impact"
+      ],
+      "consumers": [
+        "QT-Q03"
+      ]
+    },
+    {
+      "id": "limit-market-order-mix",
+      "title": "Fill intensity and passive-aggressive trade-off",
+      "summary": "Mix limit and market orders using fill hazard, spread savings, and terminal urgency.",
+      "owner": "QT-Q03.01",
+      "aliases": [
+        "fill intensity",
+        "limit vs market",
+        "queue risk"
+      ],
+      "consumers": [
+        "QT-Q04"
+      ]
+    },
+    {
+      "id": "multi-leg-execution",
+      "title": "Correlated multi-leg execution and imbalance",
+      "summary": "Legging risk and cross-asset imbalance dictate hedge timing and exposure caps.",
+      "owner": "QT-Q05.01",
+      "aliases": [
+        "legging risk",
+        "multi-leg",
+        "imbalance execution"
+      ],
+      "consumers": [
+        "QT-T06"
+      ]
+    },
+    {
+      "id": "prediction-contract-labels",
+      "title": "Prediction contracts and event-bar sampling",
+      "summary": "Fix the horizon, label timing, and activity bars before engineering any ML feature.",
+      "owner": "QT-R01.01",
+      "aliases": [
+        "triple barrier",
+        "volume bar",
+        "prediction contract"
+      ],
+      "consumers": [
+        "QT-R02"
+      ]
+    },
+    {
+      "id": "concurrency-and-uniqueness",
+      "title": "Label concurrency and sequential bootstrap",
+      "summary": "Overlapping labels reduce effective sample size; weight examples by average uniqueness.",
+      "owner": "QT-R02.02",
+      "aliases": [
+        "uniqueness",
+        "concurrency",
+        "sequential bootstrap"
+      ],
+      "consumers": [
+        "QT-R03"
+      ]
+    },
+    {
+      "id": "trees-and-ensembles",
+      "title": "Decision trees, pruning, and bagged forests",
+      "summary": "Control tree depth and aggregate decorrelated learners to curb variance.",
+      "owner": "QT-R04.02",
+      "aliases": [
+        "random forest",
+        "bagging",
+        "tree pruning",
+        "ensemble"
+      ],
+      "consumers": [
+        "QT-R05",
+        "QT-R07"
+      ]
+    },
+    {
+      "id": "feature-importance-collinearity",
+      "title": "Permutation importance under collinearity",
+      "summary": "Correlated features dilute split counts; test out-of-sample permutation drops by cluster.",
+      "owner": "QT-R05.02",
+      "aliases": [
+        "permutation importance",
+        "collinearity",
+        "cluster"
+      ],
+      "consumers": [
+        "QT-R08"
+      ]
+    },
+    {
+      "id": "survival-and-censoring",
+      "title": "Censored durations and competing outcomes",
+      "summary": "Account for right-censored cancels and fills with Kaplan-Meier and hazard curves.",
+      "owner": "QT-R06.01",
+      "aliases": [
+        "survival analysis",
+        "censoring",
+        "Kaplan-Meier",
+        "hazard"
+      ],
+      "consumers": [
+        "QT-T06"
+      ]
+    },
+    {
+      "id": "sequence-model-mechanics",
+      "title": "Sequence architectures and temporal leakage",
+      "summary": "Causal convolutions and recurrent states must respect strict left-to-right timestamps.",
+      "owner": "QT-R07.02",
+      "aliases": [
+        "sequence model",
+        "convolution",
+        "recurrence",
+        "backprop"
+      ],
+      "consumers": [
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "decision-sizing-calibration",
+      "title": "Mapping calibrated scores to constrained positions",
+      "summary": "Translate calibrated probabilities into dollar sizes under turnover and risk caps.",
+      "owner": "QT-R08.01",
+      "aliases": [
+        "meta-labelling",
+        "bet sizing",
+        "decision layer"
+      ],
+      "consumers": [
+        "QT-R09"
+      ]
+    },
+    {
+      "id": "compute-budgets-discrete-search",
+      "title": "Vectorised parity, discrete gaps, and work chunking",
+      "summary": "Verify vectorised outputs against scalar checks and batch parallel work past IPC overhead.",
+      "owner": "QT-R09.02",
+      "aliases": [
+        "work partitioning",
+        "optimality gap",
+        "IPC overhead"
+      ],
+      "consumers": [
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "distributed-retries-state",
+      "title": "Replication lag and partitioned state",
+      "summary": "Design retry keys and partition boundaries so partial failures never corrupt positions.",
+      "owner": "QT-S02.01",
+      "aliases": [
+        "replication lag",
+        "hot key",
+        "idempotent retry"
+      ],
+      "consumers": [
+        "QT-S03"
+      ]
+    },
+    {
+      "id": "batch-stream-parity",
+      "title": "Event-time watermarks and batch-stream parity",
+      "summary": "Drive live streams and historical backfills from identical event-time window logic.",
+      "owner": "QT-S03.02",
+      "aliases": [
+        "watermark",
+        "batch-stream parity",
+        "event log"
+      ],
+      "consumers": [
+        "QT-S04",
+        "QT-S05"
+      ]
+    },
+    {
+      "id": "latency-budgets-layout",
+      "title": "Tail latency budgets and memory layout",
+      "summary": "Measure p99 jitter and eliminate hot-path allocations before chasing micro-optimisations.",
+      "owner": "QT-S05.01",
+      "aliases": [
+        "p99 latency",
+        "allocation",
+        "cache layout"
+      ],
+      "consumers": [
+        "QT-T06"
+      ]
+    },
+    {
+      "id": "model-change-governance",
+      "title": "Change control and live drift monitoring",
+      "summary": "Gate every model update through shadow paper runs, rollback plans, and drift alerts.",
+      "owner": "QT-S06.01",
+      "aliases": [
+        "change control",
+        "model drift",
+        "shadow run"
+      ],
+      "consumers": [
+        "QT-T07"
+      ]
+    },
+    {
+      "id": "trading-interview-bounds",
+      "title": "Mental bounds and fast sanity invariants",
+      "summary": "Bracket answers using symmetry, parity, and limiting cases under time pressure.",
+      "owner": "QT-T01.02",
+      "aliases": [
+        "sanity bound",
+        "mental math",
+        "invariants"
+      ],
+      "consumers": [
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "quant-interview-derivations",
+      "title": "Structured derivations and edge-case checks",
+      "summary": "Check dimensions, boundary cases, and sign consistency at every derivation step.",
+      "owner": "QT-T02.02",
+      "aliases": [
+        "derivation",
+        "edge case",
+        "dimensional check"
+      ],
+      "consumers": [
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "multi-asset-desk-integration",
+      "title": "Cross-asset risk budgeting and independent return sources",
+      "summary": "Combine uncorrelated asset classes under a unified benchmark, stress grid, and cost budget.",
+      "owner": "QT-T04.02",
+      "aliases": [
+        "multi-asset",
+        "independent return",
+        "desk integration"
+      ],
+      "consumers": [
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "electronic-desk-validation",
+      "title": "Order-book replay and queue fill validation",
+      "summary": "Validate execution simulators against reconstructed messages, risk limits, and queue priority.",
+      "owner": "QT-T06.02",
+      "aliases": [
+        "queue validation",
+        "matching simulator",
+        "risk gate"
+      ],
+      "consumers": [
+        "QT-T08"
+      ]
+    },
+    {
+      "id": "option-rights-obligations",
+      "title": "Option rights, obligations, and exercise styles",
+      "summary": "Option holders buy an asymmetric right while writers take on an obligation bounded by expiry and style.",
+      "owner": "QT-N01.01",
+      "aliases": [
+        "option payoff",
+        "European",
+        "American",
+        "strike",
+        "premium"
+      ],
+      "consumers": [
+        "QT-N02"
+      ]
+    }
+  ]
+}

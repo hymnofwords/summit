@@ -1,0 +1,99 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "G09",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        163,
+        178
+      ],
+      "note": "Data chapter verified at PDF p163 and p178."
+    },
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        64,
+        68
+      ],
+      "note": "Ch 3 Backtesting and survivorship-bias checks verified."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB OEBPS/ch04.html verified present."
+    }
+  ],
+  "claims": [
+    {
+      "id": "G09-C1",
+      "lesson": "QT-G09.01",
+      "sourceType": "book",
+      "sourceCode": "BK50.08",
+      "disposition": "teach",
+      "claim": "Permission to use, store and share data is settled before import."
+    },
+    {
+      "id": "G09-C2",
+      "lesson": "QT-G09.02",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "teach",
+      "claim": "Compare coverage, identifiers and revisions between deliveries."
+    },
+    {
+      "id": "G09-C3",
+      "lesson": "QT-G09.03",
+      "sourceType": "book",
+      "sourceCode": "BK50.08",
+      "disposition": "teach",
+      "claim": "Targeted and random checks against an original source."
+    },
+    {
+      "id": "G09-C4",
+      "lesson": "QT-G09.04",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "teach",
+      "claim": "Count sequence gaps and compare send and receive clocks."
+    },
+    {
+      "id": "G09-C5",
+      "lesson": "QT-G09.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.04",
+      "disposition": "teach",
+      "claim": "Versioned release decisions, with links from data to results."
+    },
+    {
+      "id": "G09-C6",
+      "lesson": "QT-G09.03",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Chance of finding a bad row in 50 or 300 random checks, simulated 4,000 times."
+    },
+    {
+      "id": "G09-S_BK35_02",
+      "lesson": "QT-G09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.02",
+      "disposition": "link",
+      "destination": "QT-G04",
+      "claim": "Supporting unit BK35.02 (Chapter 2 Financial Data Structures, EPUB 2 (text00000.html#filepos0000153985)) — \"López de Prado · EPUB 2\". Primary teaching lives in QT-G04; G09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Stocks, IDs and dividends are invented.",
+    "Random checks are treated as independent."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "Licence advice is general and not legal advice."
+  ]
+}

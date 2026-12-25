@@ -1,0 +1,94 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "G01",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        163
+      ],
+      "note": "Data chapter intro verified at PDF p163."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB OEBPS/ch02.html verified present."
+    },
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML #c12-tseries_python_builtin verified present."
+    },
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        64
+      ],
+      "note": "PDF p64 mentions QuantConnect historical data platforms in Ch 3; bitemporal interval code is original."
+    }
+  ],
+  "claims": [
+    {
+      "id": "G01-C1",
+      "lesson": "QT-G01.01",
+      "sourceType": "book",
+      "sourceCode": "BK50.08",
+      "disposition": "teach",
+      "claim": "Permanent surrogate instrument IDs surviving ticker renames and reuse via half-open intervals (BK50 p163)."
+    },
+    {
+      "id": "G01-C2",
+      "lesson": "QT-G01.02",
+      "sourceType": "book",
+      "sourceCode": "BK37.02",
+      "disposition": "teach",
+      "claim": "Contract specification fields (tick_size, lot_size, multiplier, currency) in the instrument master (BK37 ch02)."
+    },
+    {
+      "id": "G01-C3",
+      "lesson": "QT-G01.03",
+      "sourceType": "original",
+      "sourceCode": null,
+      "disposition": "original",
+      "claim": "Venue-scoped bar keys and explicit UTC open/close session calendars preventing cross-venue close leaks."
+    },
+    {
+      "id": "G01-C4",
+      "lesson": "QT-G01.04",
+      "sourceType": "book",
+      "sourceCode": "BK07.11",
+      "disposition": "teach",
+      "claim": "Four-clock separation (event, published, receipt, decision) filtering by receipt_time <= decision_time (BK07 #c12)."
+    },
+    {
+      "id": "G01-C5",
+      "lesson": "QT-G01.05",
+      "sourceType": "original",
+      "sourceCode": null,
+      "disposition": "original",
+      "claim": "Append-only [known_from, known_to) revision intervals reconstructing historical as_of views."
+    },
+    {
+      "id": "G01-R_BK11_03",
+      "lesson": "QT-G01.05",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "teach",
+      "claim": "QT-G01.05 (\"Effective intervals and revisions\", opening section \"Append-only revision chain\") aligns with planned unit BK11.03 (Chapter 3 Backtesting, PDF 57).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Half-open UTC ISO-8601 strings compare lexicographically in exact chronological order.",
+    "Synthetic venues XSIMA and XSIMB demonstrate distinct session closes."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

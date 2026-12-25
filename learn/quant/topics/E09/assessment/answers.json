@@ -1,0 +1,58 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E09.X1": {
+      "answer": "Beta(4, 10); mean 0.286; next fill 0.286",
+      "working": "Add counts to the prior.",
+      "needs": "States prior sensitivity and independence assumption.",
+      "fields": {
+        "alpha": {
+          "value": 4,
+          "tolerance": 0.005
+        },
+        "beta": {
+          "value": 10,
+          "tolerance": 0.005
+        },
+        "next": {
+          "value": 0.285714285714,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.25,
+              "feedback": "That is the share in the data alone. The prior adds one fill and one miss."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E09.X2": {
+      "answer": "About 0.986; record 0.3 again",
+      "working": "(0.2^3 x 0.8^9) / (0.3^3 x 0.7^9).",
+      "needs": "Ratio of prior times likelihood; repeats kept.",
+      "fields": {
+        "accept": {
+          "value": 0.985493457963,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-E09.X3": {
+      "answer": "About 526",
+      "working": "10000 x 0.1 / 1.9, assuming geometric decay.",
+      "needs": "For example several dispersed starts and a posterior predictive check.",
+      "fields": {
+        "ess": {
+          "value": 526.315789474,
+          "tolerance": 1,
+          "misconceptions": [
+            {
+              "value": 1000,
+              "feedback": "Divide by (1 + 0.9) as well."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

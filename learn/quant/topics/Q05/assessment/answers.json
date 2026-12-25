@@ -1,0 +1,61 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-Q05.X1": {
+      "answer": "Y at 20.011 against 20.014",
+      "working": "Add fee, subtract rebate.",
+      "needs": "Mentions size, delay or fill chance.",
+      "fields": {
+        "cheaper": {
+          "value": "Venue Y",
+          "misconceptions": [
+            {
+              "value": "Venue X",
+              "feedback": "Add fees and subtract rebates before comparing quotes."
+            }
+          ]
+        },
+        "effX": {
+          "value": 20.014,
+          "tolerance": 0.0005
+        },
+        "effY": {
+          "value": 20.011,
+          "tolerance": 0.0005
+        }
+      }
+    },
+    "QT-Q05.X2": {
+      "answer": "600 shares",
+      "working": "1.5 x 1000 = 1500 needed, 1.5 x 600 = 900 done.",
+      "needs": "Stops the first leg, uses a pre-agreed alternative hedge or limits exposure, escalates.",
+      "fields": {
+        "neededLeg2": {
+          "value": 600,
+          "misconceptions": [
+            {
+              "value": 900,
+              "feedback": "900 is already hedged; subtract from the 1,500 total needed."
+            }
+          ]
+        }
+      }
+    },
+    "QT-Q05.X3": {
+      "answer": "Timestamps, delay, size and leg risk",
+      "working": "Also fees and halts.",
+      "needs": "Names three real-world execution checks before acting on apparent crossed quotes.",
+      "fields": {
+        "checks": {
+          "value": "Timestamps, latency/delay, displayed size, leg risk, fees, and halts",
+          "misconceptions": [
+            {
+              "value": "Backtest Sharpe ratio alone",
+              "feedback": "Crossed quotes across feeds often disappear once real clocks and travel delays are included."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

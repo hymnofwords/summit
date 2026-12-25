@@ -1,0 +1,110 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D02.X1": {
+      "answer": "(a) 250 units, profit 175. (b) highest 64 at x = 6, lowest -17 at x = 3",
+      "working": "(a) Unlimited top is 300 (profit 180), beyond the limit; derivative at 250 is 0.20, so more would still add profit. (b) g' = 3(x - 3)(x + 1). Candidates: g(-2) = 8, g(-1) = 15, g(3) = -17, g(6) = 64.",
+      "needs": "Limit respected; all four candidates compared.",
+      "fields": {
+        "size": {
+          "value": 250,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 300,
+              "feedback": "300 is above the limit of 250."
+            }
+          ]
+        },
+        "profit": {
+          "value": 175,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 180,
+              "feedback": "That is the profit at 300 units, which the limit does not allow."
+            }
+          ]
+        },
+        "max": {
+          "value": 64,
+          "tolerance": 0.005
+        },
+        "min": {
+          "value": -17,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D02.X2": {
+      "answer": "Average slope about -494.27; change at most 515.69 x 0.01 = 5.16; price only falls as y rises",
+      "working": "Values 67.684 and 62.741. Slope -800/(1 + y)^9 is -515.69 at 5% and -473.52 at 6%.",
+      "needs": "Bound uses the largest slope size; negative derivative everywhere gives one yield per price.",
+      "fields": {
+        "avg": {
+          "value": -494.269906869,
+          "tolerance": 0.5
+        },
+        "bound": {
+          "value": 5.15687132974,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-D02.X3": {
+      "answer": "Line 65.106, with curvature 65.161, exact 65.160. No for 8 points: reprice exactly",
+      "working": "f = 67.684, f' = -515.69, f'' = 7200/1.05^10 = 4420.2, h = 0.005.",
+      "needs": "Both estimates, the comparison and a reason about large moves.",
+      "fields": {
+        "line": {
+          "value": 65.105500538,
+          "tolerance": 0.01
+        },
+        "curve": {
+          "value": 65.1607527308,
+          "tolerance": 0.01
+        },
+        "exact": {
+          "value": 65.1598870667,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-D02.X4": {
+      "answer": "Three tries at 5%, 2.5% and 3.75% leave 3.75% to 5%; Newton gives about 4.8789%",
+      "working": "k(0) = 9.5, k(10%) = -8.649. Tries: 5% (-0.219), 2.5% (+4.464), 3.75% (+2.080), so the root lies between 3.75% and 5%. Newton: 0.05 - (-0.21882)/(-180.67) = 0.048789. True yield 4.8791%.",
+      "needs": "Signs shown, the final bracket 3.75% to 5%, Newton value, and a residual check.",
+      "fields": {
+        "low": {
+          "value": 3.75,
+          "tolerance": 0.005
+        },
+        "high": {
+          "value": 5,
+          "tolerance": 0.005
+        },
+        "newton": {
+          "value": 4.87888477169,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-D02.X5": {
+      "answer": "Stops at about 0.0139 after 32 steps, while the root is 0; return a no-bracket failure",
+      "working": "Each step is x/8, so a step below 0.002 still leaves x about seven times the step. Without a sign change nothing proves a root in the range; an end value would look like an answer and be used.",
+      "needs": "Step is not error; a failure status with no number.",
+      "fields": {
+        "stop": {
+          "value": 0.0139398370377,
+          "tolerance": 0.0006,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "0 is the true root. The solver stops long before it gets there."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

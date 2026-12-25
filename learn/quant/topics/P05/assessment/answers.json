@@ -1,0 +1,58 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P05.X1": {
+      "answer": "20.015; 0.02 above the middle 19.995",
+      "working": "(1000 + 3003)/200.",
+      "needs": "Snapshot cost says nothing about replenishment or a longer programme.",
+      "fields": {
+        "avgPrice": {
+          "value": 20.015,
+          "tolerance": 0.001
+        },
+        "costVsMid": {
+          "value": 0.02,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.015,
+              "feedback": "Compute the midpoint between bid 19.99 and best ask 20.00."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P05.X2": {
+      "answer": "Outside the fitted range; no reliable figure",
+      "working": "The formula gives a number, but liquidity may behave differently.",
+      "needs": "Refuses false precision and proposes staged trading or a wide scenario range.",
+      "fields": {
+        "reply": {
+          "value": "40% is far outside the 3% fitted range — refuse false precision",
+          "misconceptions": [
+            {
+              "value": "Plug 0.40 into the square-root formula and quote the exact number",
+              "feedback": "Check how far 40% lies beyond the data the curve was fitted on."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P05.X3": {
+      "answer": "Completion depends on the price path",
+      "working": "Cancellations after adverse moves remove the worst cases.",
+      "needs": "Include all parents with unfilled cost, or randomise.",
+      "fields": {
+        "bias": {
+          "value": "Completion depends on the price path (adverse cancels drop worst cases)",
+          "misconceptions": [
+            {
+              "value": "Completed orders always have higher impact than cancelled ones",
+              "feedback": "Think about what happens to orders that are cancelled after the price runs away."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

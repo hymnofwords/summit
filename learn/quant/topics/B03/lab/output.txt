@@ -1,0 +1,9 @@
+B03 collections_lab.py PASS · dedup, sorting, rolling mean & drift check verified
+dedup_ids: ['F1', 'F2', 'F3'] window3: [12.0, 14.0, 15.0, 16.6667, 15.6667]
+
+worksheet batch
+  by fill_id: ['K2', 'K4', 'K5', 'K7', 'K8', 'K9'] position 4
+    sums [2411, 2422, 2432, 2457] means [803.667, 807.333, 810.667, 819.0]
+  with row 8: conflicting duplicate for K9: had ('SELL', 2, 830, 10), got ('SELL', 3, 830, 10)
+  by (side, qty, price): ['K2', 'K4', 'K7', 'K8', 'K9'] position 3
+    sums [2418, 2432, 2457] means [806.0, 810.667, 819.0]

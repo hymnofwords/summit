@@ -1,0 +1,128 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P08.X1",
+      "prompt": "Bid 49.98 with 300 shares, ask 50.02 with 700. Give the imbalance and the weighted price.",
+      "title": "Imbalance and microprice",
+      "fields": [
+        {
+          "name": "imbalance",
+          "label": "Order-book imbalance",
+          "type": "number"
+        },
+        {
+          "name": "weightedPrice",
+          "label": "Weighted (micro) price",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Imbalance is bid size minus ask size divided by total displayed size.",
+        "Microprice cross-weights each price by the size on the opposite side of the book."
+      ]
+    },
+    {
+      "id": "QT-P08.X2",
+      "prompt": "You buy half a tick under mid. Next move is one tick, up with probability 0.7. Fill chance 0.8 if down, 0.2 if up. Give the value ignoring fills and given a fill.",
+      "title": "Conditional value given a fill",
+      "fields": [
+        {
+          "name": "uncond",
+          "label": "Value ignoring fills",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "givenFill",
+          "label": "Value given a fill",
+          "type": "number",
+          "unit": "ticks"
+        }
+      ],
+      "hints": [
+        "First compute the unconditional expected value ignoring whether you fill.",
+        "Then re-weight up and down states by the probability of actually receiving a fill in each state."
+      ]
+    },
+    {
+      "id": "QT-P08.X3",
+      "prompt": "A feature uses the book 5 ms after your decision time and accuracy jumps. What has happened and what do you do?",
+      "title": "Feature from 5 ms in the future",
+      "fields": [
+        {
+          "name": "cause",
+          "label": "Diagnosis and required action",
+          "type": "choice",
+          "options": [
+            "Look-ahead leak — rebuild features strictly from arrival times and re-test",
+            "Keep the feature because it boosts accuracy"
+          ]
+        },
+        {
+          "name": "details",
+          "label": "Explain what happened.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Check the exact timestamp of the feature relative to the order decision clock.",
+        "Strip any post-decision information and re-run the test from scratch."
+      ]
+    },
+    {
+      "id": "QT-P08.X4",
+      "prompt": "Three predictions 0.9, 0.2, 0.6 with outcomes up, down, down. Give the Brier score.",
+      "title": "Brier score of three calls",
+      "fields": [
+        {
+          "name": "brier",
+          "label": "Brier score",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Code outcomes as 1 for up and 0 for down.",
+        "Square each forecast error and average across the three calls."
+      ]
+    },
+    {
+      "id": "QT-P08.X5",
+      "prompt": "On the same later period, plain quoting got 1,000 fills averaging +0.05 ticks after fees. Quoting with the imbalance model got 300 fills averaging +0.12. Which earned more, and why is profit per fill the wrong score?",
+      "title": "Total profit vs profit per fill",
+      "fields": [
+        {
+          "name": "plainTotal",
+          "label": "Plain quoting total",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "modelTotal",
+          "label": "Imbalance model total",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "winner",
+          "label": "Which earned more total profit?",
+          "type": "choice",
+          "options": [
+            "Plain quoting",
+            "Imbalance model"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Why is profit per fill the wrong score alone?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply fills by net profit per fill for both quoting strategies.",
+        "A filter that raises average quality can still earn less overall if it drops too many fills."
+      ]
+    }
+  ]
+}

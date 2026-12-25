@@ -1,0 +1,103 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J05.X1",
+      "prompt": "Under log utility, what sure wealth equals a fair coin between 40 and 90, and how does it compare with the average?",
+      "fields": [
+        {
+          "name": "sure",
+          "label": "Sure wealth with the same log utility",
+          "type": "number"
+        },
+        {
+          "name": "avg",
+          "label": "Average wealth of the coin",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Log utility multiplies: look for the number whose square is 40 × 90.",
+        "Would you give up a little on average to avoid the worse half?"
+      ]
+    },
+    {
+      "id": "QT-J05.X2",
+      "prompt": "A bet wins 2 per 1 risked with probability 0.4. Give the Kelly fraction and half of it.",
+      "fields": [
+        {
+          "name": "full",
+          "label": "Kelly fraction (decimal)",
+          "type": "number"
+        },
+        {
+          "name": "half",
+          "label": "Half Kelly (decimal)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Kelly: the chance to win, less the chance to lose divided by the payoff.",
+        "What growth and what risk do you give up with half of it?"
+      ]
+    },
+    {
+      "id": "QT-J05.X3",
+      "prompt": "You buy 200 shares at 80 with a stop at 76. The next trade is 70. Give the planned and actual loss.",
+      "fields": [
+        {
+          "name": "planned",
+          "label": "Planned loss",
+          "type": "number"
+        },
+        {
+          "name": "actual",
+          "label": "Actual loss",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The plan uses the stop price. Did anybody trade there?",
+        "Multiply the shares by the distance to the price you really get."
+      ]
+    },
+    {
+      "id": "QT-J05.X4",
+      "prompt": "Wealth 200, floor 170, multiplier 3. Give the risky holding and the sudden fall that reaches the floor.",
+      "fields": [
+        {
+          "name": "risky",
+          "label": "Risky holding",
+          "type": "number"
+        },
+        {
+          "name": "fall",
+          "label": "Sudden fall that reaches the floor",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "The cushion is the wealth above the floor.",
+        "What fall of the risky part eats the whole cushion?"
+      ]
+    },
+    {
+      "id": "QT-J05.X5",
+      "prompt": "A bet loses the whole stake with chance 0.02. You stake everything for 30 rounds. What share of simulated runs show no loss, and what is the true expected log growth per round?",
+      "fields": [
+        {
+          "name": "noloss",
+          "label": "Share of runs showing no loss",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "A run shows no loss only if all 30 rounds go well.",
+        "What is the logarithm of nothing? One such round is part of the average."
+      ]
+    }
+  ]
+}

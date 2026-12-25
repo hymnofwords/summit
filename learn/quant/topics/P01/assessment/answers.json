@@ -1,0 +1,102 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P01.X1": {
+      "answer": "m 40 and n 70 at 55, p 20 at 56; p has 80 left",
+      "working": "Better price first, then time.",
+      "needs": "Order and remainder.",
+      "fields": {
+        "at55": {
+          "value": 110,
+          "misconceptions": [
+            {
+              "value": 100,
+              "feedback": "Add both resting sells at the better price of 55."
+            }
+          ]
+        },
+        "at56": {
+          "value": 20,
+          "misconceptions": [
+            {
+              "value": 30,
+              "feedback": "Subtract the fills at 55 from the incoming buy of 130."
+            }
+          ]
+        },
+        "remP": {
+          "value": 80,
+          "misconceptions": [
+            {
+              "value": 20,
+              "feedback": "Remaining size is starting size minus filled size."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P01.X2": {
+      "answer": "x 200, then z 120",
+      "working": "Cancel keeps place; replace goes to the back.",
+      "needs": "Both sizes and order.",
+      "fields": {
+        "sizeX": {
+          "value": 200
+        },
+        "sizeZ": {
+          "value": 120
+        },
+        "order": {
+          "value": "x first, then z",
+          "misconceptions": [
+            {
+              "value": "z first, then x",
+              "feedback": "A partial cancel keeps queue place; increasing size moves an order to the back."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P01.X3": {
+      "answer": "Ignore the duplicate; the jump to 7,403 is a gap: buffer, snapshot, replay, mark",
+      "working": "7,401 and 7,402 are missing.",
+      "needs": "Both actions.",
+      "fields": {
+        "missingCount": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Count the integers strictly between 7,400 and 7,403."
+            }
+          ]
+        },
+        "action": {
+          "value": "Ignore duplicate 7,400; buffer 7,403, request snapshot/replay, and mark the gap",
+          "misconceptions": [
+            {
+              "value": "Apply 7,400 again and continue at 7,403",
+              "feedback": "A gap means missing book events; continuing blindly leaves a corrupted book."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P01.X4": {
+      "answer": "Pessimistic: size leaves from behind you. Optimistic: size leaves from ahead of you.",
+      "working": "The true answer is unknown, so the range shows how much the result depends on it.",
+      "needs": "Both and the reason.",
+      "fields": {
+        "pessimistic": {
+          "value": "Cancellations leave from behind you in the queue",
+          "misconceptions": [
+            {
+              "value": "Cancellations leave from ahead of you in the queue",
+              "feedback": "Think about which case leaves the most shares still standing in front of you."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

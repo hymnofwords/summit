@@ -1,0 +1,8 @@
+{
+  "id": "LAB-G08",
+  "topicId": "G08",
+  "title": "Six days, two engines",
+  "prompt": "Run one rule through a column engine and an event engine, then break the timing and find the first day that differs.",
+  "script": "lab/dual_backtest.py",
+  "checkScript": "lab/check.mjs"
+}

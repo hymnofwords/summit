@@ -1,0 +1,59 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I04.X1",
+      "prompt": "An AR(1) has mean 20 and coefficient 0.5. The last value is 26. Give the forecasts one and two steps ahead and say what happens far ahead.",
+      "fields": [
+        {
+          "name": "one",
+          "label": "Forecast one step ahead",
+          "type": "number"
+        },
+        {
+          "name": "two",
+          "label": "Forecast two steps ahead",
+          "type": "number"
+        },
+        {
+          "name": "far",
+          "label": "Value the forecast tends to",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "How far is the last value above the mean? Each step keeps half of that distance.",
+        "What is left of the distance after very many steps?"
+      ]
+    },
+    {
+      "id": "QT-I04.X2",
+      "prompt": "An MA(1) has theta = -0.4. Give its lag-1 and lag-2 autocorrelations.",
+      "fields": [
+        {
+          "name": "r1",
+          "label": "Lag-1 autocorrelation",
+          "type": "number"
+        },
+        {
+          "name": "r2",
+          "label": "Lag-2 autocorrelation",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "For an MA(1), today and yesterday share one shock. Today and two days ago share none.",
+        "Lag 1 is theta divided by 1 + theta squared. Mind the sign."
+      ]
+    },
+    {
+      "id": "QT-I04.X3",
+      "prompt": "A report picks an ARIMA with d = 1 over one with d = 0 because its AIC is lower, and uses tomorrow's published index close as a regressor. Find both faults.",
+      "hints": [
+        "After differencing, do both models still explain the same numbers?",
+        "At what time is tomorrow's close known?"
+      ]
+    }
+  ]
+}

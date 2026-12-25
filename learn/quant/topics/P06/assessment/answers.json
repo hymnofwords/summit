@@ -1,0 +1,57 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P06.X1": {
+      "answer": "1.5",
+      "working": "G(3) from the first and G(1) from the second.",
+      "needs": "Uses lags correctly.",
+      "fields": {
+        "change": {
+          "value": 1.5,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 1.7,
+              "feedback": "Check the lag from step 0 to step 3 (lag 3) and from step 2 to step 3 (lag 1)."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P06.X2": {
+      "answer": "+1.8 and -4.2; expected 0",
+      "working": "Buy chance 0.7: 0.7 x 1.8 + 0.3 x -4.2 = 0.",
+      "needs": "Both moves and the average.",
+      "fields": {
+        "buyMove": {
+          "value": 1.8,
+          "tolerance": 0.01
+        },
+        "sellMove": {
+          "value": -4.2,
+          "tolerance": 0.01
+        },
+        "expectedMove": {
+          "value": 0,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-P06.X3": {
+      "answer": "Expected trades move price little or old effects fade",
+      "working": "Impact acts on surprise.",
+      "needs": "Names out-of-sample error or no profitable round trip.",
+      "fields": {
+        "why": {
+          "value": "Impact responds to surprise order flow, or earlier impact decays",
+          "misconceptions": [
+            {
+              "value": "Predictable buying always causes a predictable rise",
+              "feedback": "Ask what happens if every trader already knows the buy order is coming."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

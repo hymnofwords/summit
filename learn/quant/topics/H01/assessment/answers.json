@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-H01.X1": {
+      "answer": "For example: funds that track the index must buy on the set date to match it, so they accept a higher price. Wrong if the same rise appears in similar shares that are not being added, or if the rise does not grow with the amount trackers must buy.",
+      "working": "Any defensible payer with a checkable prediction.",
+      "needs": "Payer, reason and a result that would disprove it.",
+      "fields": {
+        "falsifier": {
+          "value": "Similar shares not joining the index rise by the same amount",
+          "misconceptions": [
+            {
+              "value": "Trading volume increases on the addition date",
+              "feedback": "Volume spikes match forced buying; look for what breaks the story."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H01.X2": {
+      "answer": "L only",
+      "working": "K's price of 9.80 is below 10 on day d - 1; the later 14 is not known yet. L passes both tests; the later delisting does not count.",
+      "needs": "Both shares, using only past data.",
+      "fields": {
+        "eligible": {
+          "value": "L only",
+          "misconceptions": [
+            {
+              "value": "K and L",
+              "feedback": "Check K’s price on day d − 1 rather than a month later."
+            },
+            {
+              "value": "K only",
+              "feedback": "A delisting a year later is not known on day d."
+            },
+            {
+              "value": "Neither",
+              "feedback": "L meets both past-only thresholds on day d − 1."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H01.X3": {
+      "answer": "D = 1.25 points",
+      "working": "Changes: 3. Rule: 2.0 + 1.0 - 0.6 = 2.4. Fund total 2.5, w = 0.5, benchmark 1.25 - 0.10 = 1.15. D = 1.25.",
+      "needs": "Three changes and the matched benchmark.",
+      "fields": {
+        "d": {
+          "value": 1.25,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 1.35,
+              "feedback": "Charge the benchmark its single entry cost scaled by average position."
+            },
+            {
+              "value": 1.85,
+              "feedback": "Count each position change cost for the rule (entering, exiting, re-entering)."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H01.X4": {
+      "answer": "24 trials; about 71%",
+      "working": "4 x 3 x 2 = 24; 1 - 0.95^24 = 0.708.",
+      "needs": "Computes total combinations and the probability of at least one false pass under independence.",
+      "fields": {
+        "trials": {
+          "value": 24,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "Every combination multiplies the choices rather than adding them."
+            }
+          ]
+        },
+        "chancePct": {
+          "value": 70.8,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 120,
+              "feedback": "Probabilities combine via 1 − (1 − p)^n, not n × p."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H01.X5": {
+      "answer": "Inconclusive under the original plan",
+      "working": "D is above 0 and at least 3%, but the fall of 26% breaks the 20% limit. Add a change entry with old limit, new limit, reason and that it came after the result; the old verdict stands and the new limit needs new data.",
+      "needs": "Verdict and an added, labelled entry.",
+      "fields": {
+        "verdict": {
+          "value": "Inconclusive under the original plan",
+          "misconceptions": [
+            {
+              "value": "Pass after raising the limit to 30%",
+              "feedback": "Changing a threshold after seeing the outcome breaks the pre-registered test."
+            },
+            {
+              "value": "Reject",
+              "feedback": "Check the original rejection rule: D ≤ 0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

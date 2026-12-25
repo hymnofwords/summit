@@ -1,0 +1,126 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C09.X1",
+      "prompt": "You hold 60 shares at 150. Dividend 3 per share, ex-date today, then a three for one split. With no other news give shares, price, receivable and total.",
+      "fields": [
+        {
+          "name": "shares",
+          "label": "Shares held",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "price",
+          "label": "Price per share",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "receivable",
+          "label": "Dividend receivable",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "total",
+          "label": "Total",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Order of the dividend and the split",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Take the dividend off the price before you divide by three.",
+        "Add the dividend you are owed."
+      ]
+    },
+    {
+      "id": "QT-C09.X2",
+      "prompt": "A fund has assets 8,300,000, liabilities 100,000 and 400,000 units. Its market price is 20.35. Find NAV, the premium in percent and what a participant might do.",
+      "fields": [
+        {
+          "name": "nav",
+          "label": "NAV per unit (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "premium",
+          "label": "Premium (positive) or discount (negative), in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "What a participant might do",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Take the debts off the assets first, then divide by the units.",
+        "Is the market price above or below that value? What could you buy cheaply and hand in?"
+      ]
+    },
+    {
+      "id": "QT-C09.X3",
+      "prompt": "AUD/USD is 0.6500 / 0.6503. Give USD/AUD bid and ask to five decimals.",
+      "fields": [
+        {
+          "name": "bid",
+          "label": "USD/AUD bid (5 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "ask",
+          "label": "USD/AUD ask (5 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "How the two quotes swap places",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The new bid is 1 divided by the old ask.",
+        "The new ask is 1 divided by the old bid."
+      ]
+    },
+    {
+      "id": "QT-C09.X4",
+      "prompt": "An asset rises 8% in its own currency, which falls 10% against yours. What is your return?",
+      "fields": [
+        {
+          "name": "ret",
+          "label": "Your return, in percent (1 decimal, a loss is negative)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "How the two moves combine",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Turn both changes into factors.",
+        "Both act on the same money, so do they add or multiply?"
+      ]
+    },
+    {
+      "id": "QT-C09.X5",
+      "prompt": "A short-selling backtest ignores borrow. Name three things it leaves out.",
+      "hints": [
+        "Before you can sell a share you do not own, you need to get it from somebody.",
+        "What does the lender charge, and what can the lender demand at any time?"
+      ]
+    }
+  ]
+}

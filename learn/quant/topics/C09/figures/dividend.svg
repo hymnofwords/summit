@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 96">
+<title>Price drop and receivable on the ex-date</title>
+<rect x="30" y="20" width="180" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="120.0" y="44" font-size="14" text-anchor="middle" fill="var(--dg-text)">share 60.00</text>
+<text x="120.0" y="64" font-size="12" text-anchor="middle" fill="var(--dg-muted)">day before</text>
+<line x1="212" y1="48" x2="298" y2="48" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="298.0,48.0 289.9,51.9 289.9,44.1" fill="var(--dg-edge-hi)"/>
+<rect x="300" y="20" width="130" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="365.0" y="44" font-size="14" text-anchor="middle" fill="var(--dg-text)">share 58.50</text>
+<text x="365.0" y="64" font-size="12" text-anchor="middle" fill="var(--dg-muted)">ex-date</text>
+<text x="450" y="54" font-size="24" text-anchor="middle" fill="var(--dg-accent)">+</text>
+<rect x="470" y="20" width="130" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="535.0" y="44" font-size="14" text-anchor="middle" fill="var(--dg-text)">owed 1.50</text>
+<text x="535.0" y="64" font-size="12" text-anchor="middle" fill="var(--dg-muted)">paid later</text>
+</svg>

@@ -1,0 +1,127 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I10.X1": {
+      "answer": "7 columns; periods 13 and 65 bars; at most 6 pairs",
+      "working": "1 + 4 + 2 = 7. 13 x 5 = 65. 13 is odd, so 6 full pairs (12 columns plus the constant) is everything.",
+      "needs": "Count, both periods and the limit.",
+      "fields": {
+        "cols": {
+          "value": 7,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Each wave pair is two columns, a sine and a cosine."
+            }
+          ]
+        },
+        "day": {
+          "value": 13
+        },
+        "week": {
+          "value": 65
+        },
+        "pairs": {
+          "value": 6
+        }
+      }
+    },
+    "QT-I10.X2": {
+      "answer": "240 and 220; the changepoint used data from after the forecast date",
+      "working": "200 + 90 - 50 = 240; 200 + 120 - 100 = 220. At day 25 only data to day 25 may locate the bend.",
+      "needs": "Both values and the look-ahead.",
+      "fields": {
+        "d30": {
+          "value": 240,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 290,
+              "feedback": "After day 20 the slope is 3 - 5 = -2 per day."
+            }
+          ]
+        },
+        "d40": {
+          "value": 220,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-I10.X3": {
+      "answer": "Croston about 5.36; TSB about 6.21",
+      "working": "Size 0.1 x 40 + 0.9 x 20 = 22. Gap 0.1 x 3 + 0.9 x 4 = 3.9; 0.95 x 22 / 3.9 = 5.36. Probability 0.25 x 0.9 x 0.9 = 0.2025, then 0.1 + 0.9 x 0.2025 = 0.28225; x 22 = 6.21.",
+      "needs": "Both forecasts with the zero periods handled correctly.",
+      "fields": {
+        "croston": {
+          "value": 5.358974,
+          "tolerance": 0.02,
+          "misconceptions": [
+            {
+              "value": 5.641026,
+              "feedback": "Apply the Syntetos-Boylan factor, 1 - alpha / 2."
+            }
+          ]
+        },
+        "tsb": {
+          "value": 6.2095,
+          "tolerance": 0.02
+        }
+      }
+    },
+    "QT-I10.X4": {
+      "answer": "Equal average 8.72, worse than 8. Best weight about 0.857, error about 7.86. The inputs are estimates, so the weight may not hold later.",
+      "working": "(64 + 144 + 96) / 4 = 76. Weight (144 - 48) / (64 + 144 - 96) = 0.857.",
+      "needs": "Both errors, the weight and the caution.",
+      "fields": {
+        "equal": {
+          "value": 8.717798,
+          "tolerance": 0.01
+        },
+        "weight": {
+          "value": 0.857143,
+          "tolerance": 0.004
+        },
+        "best": {
+          "value": 7.855844,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-I10.X5": {
+      "answer": "ADI 3.33, CV squared 0.79: lumpy. Compare the shortlist on rolling-origin error against a naive benchmark, using past data only.",
+      "working": "10 periods / 3 trades. Sizes 5, 45, 10: mean 20, variance 316.7, divided by 400 = 0.79.",
+      "needs": "Both features, the box and an honest test.",
+      "fields": {
+        "adi": {
+          "value": 3.333333,
+          "tolerance": 0.01
+        },
+        "cv": {
+          "value": 0.791667,
+          "tolerance": 0.006
+        }
+      }
+    },
+    "QT-I10.X6": {
+      "answer": "Cells 40, 0, 70 and total 110. Totals beat the benchmark; cell forecasts are worse than it, so use the total and venue forecasts and do not trust cell detail (or use the benchmark for cells).",
+      "working": "Clip the negative cell, then rebuild the total from the cells: 40 + 0 + 70 = 110, not 104.",
+      "needs": "Rebuilt total and the weak level stated plainly.",
+      "fields": {
+        "cell": {
+          "value": 0,
+          "tolerance": 0.001
+        },
+        "total": {
+          "value": 110,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 104,
+              "feedback": "A total of 104 no longer equals the sum of the repaired cells."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

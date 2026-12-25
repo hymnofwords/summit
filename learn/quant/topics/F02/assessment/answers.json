@@ -1,0 +1,86 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F02.X1": {
+      "answer": "SE 0.4; about -0.18 to 1.38",
+      "working": "6/15 = 0.4; 0.6 +/- 0.784.",
+      "needs": "Both.",
+      "fields": {
+        "se": {
+          "value": 0.4,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "That is the standard deviation of single results. Divide by √225."
+            }
+          ]
+        },
+        "low": {
+          "value": -0.184,
+          "tolerance": 0.03
+        },
+        "high": {
+          "value": 1.384,
+          "tolerance": 0.03
+        }
+      }
+    },
+    "QT-F02.X2": {
+      "answer": "About -11.19 to 12.39",
+      "working": "0.6 +/- 1.96 x 6 x sqrt(1 + 1/225) = 0.6 +/- 11.79. Assumes roughly normal, stable results.",
+      "needs": "Range and assumption.",
+      "fields": {
+        "low": {
+          "value": -11.1861043606,
+          "tolerance": 0.25,
+          "misconceptions": [
+            {
+              "value": -0.184,
+              "feedback": "That is the interval for the mean. One new result varies much more."
+            }
+          ]
+        },
+        "high": {
+          "value": 12.3861043606,
+          "tolerance": 0.25
+        }
+      }
+    },
+    "QT-F02.X3": {
+      "answer": "About 95% of intervals built this way, over repeated samples, contain the true mean",
+      "working": "The statement is about the method.",
+      "needs": "Method, not this interval."
+    },
+    "QT-F02.X4": {
+      "answer": "Mean 0.75, SE about 0.144",
+      "working": "Differences 1, 1, 0.5, 0.5; sd 0.2887; /2 = 0.1443.",
+      "needs": "Uses differences.",
+      "fields": {
+        "mean": {
+          "value": 0.75,
+          "tolerance": 0.005
+        },
+        "se": {
+          "value": 0.144337567297,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.125,
+              "feedback": "Use the sample standard deviation, dividing by n − 1."
+            },
+            {
+              "value": 0.288675134595,
+              "feedback": "That is the standard deviation of the differences. Divide by √4."
+            }
+          ]
+        }
+      }
+    },
+    "QT-F02.X5": {
+      "answer": "Too small; coverage falls below 95%",
+      "working": "Less independent information than the count suggests.",
+      "needs": "Both directions."
+    }
+  }
+}

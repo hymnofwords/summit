@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R03",
+  "topicId": "R03",
+  "title": "Ridge, Lasso, fold-local scaling/knots & after-cost comparison",
+  "prompt": "Run lab/reg_lab.py to benchmark OLS vs Ridge (L2) vs coordinate-descent Lasso (L1) on correlated noisy features, verify fold-local scaling and spline-knot placement against a global-leak check, and show a lower-RMSE higher-turnover model losing to a steadier baseline after transaction costs.",
+  "script": "lab/reg_lab.py",
+  "checkScript": "lab/check.mjs"
+}

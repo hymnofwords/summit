@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210">
+<title>Tranches: cash paid from the top, losses taken from the bottom</title>
+<rect x="180" y="20" width="180" height="90" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="270" y="62" font-size="14" text-anchor="middle" fill="var(--dg-text)">senior</text>
+<text x="270" y="82" font-size="12" text-anchor="middle" fill="var(--dg-muted)">160</text>
+<rect x="180" y="114" width="180" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="270" y="134" font-size="14" text-anchor="middle" fill="var(--dg-text)">mezzanine</text>
+<text x="270" y="150" font-size="12" text-anchor="middle" fill="var(--dg-muted)">30</text>
+<rect x="180" y="162" width="180" height="32" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="270" y="183" font-size="13" text-anchor="middle" fill="var(--dg-text)">equity  10</text>
+<line x1="130" y1="25" x2="130" y2="190" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="130.0,190.0 126.1,181.9 133.9,181.9" fill="var(--dg-edge-hi)"/>
+<text x="115" y="100" font-size="12" text-anchor="end" fill="var(--dg-muted)">cash is</text>
+<text x="115" y="116" font-size="12" text-anchor="end" fill="var(--dg-muted)">paid in</text>
+<text x="115" y="132" font-size="12" text-anchor="end" fill="var(--dg-muted)">this order</text>
+<line x1="410" y1="190" x2="410" y2="25" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="410.0,25.0 413.9,33.1 406.1,33.1" fill="var(--dg-edge-hi)"/>
+<text x="425" y="100" font-size="12" text-anchor="start" fill="var(--dg-muted)">losses</text>
+<text x="425" y="116" font-size="12" text-anchor="start" fill="var(--dg-muted)">climb in</text>
+<text x="425" y="132" font-size="12" text-anchor="start" fill="var(--dg-muted)">this order</text>
+</svg>

@@ -1,0 +1,120 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R01",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R01.X1": {
+      "explanation": "A short earns when the price falls. Profit barrier: 80 × (1 − 2 × 0.025) = 76. Stop: 80 × (1 + 1 × 0.025) = 82. The time limit is bar 14 + 6 = 20. The profit barrier was touched during bar 17, so the label is known from bar 17. The proposed trade won, so the meta-label is 1. If bar 17 had touched both 76 and 82, the bar would not show which came first. The row should be marked unknown and left out, or recorded as a stop under a cautious policy that was chosen beforehand. Calling it a profit would be a guess that always flatters the strategy.",
+      "fields": {
+        "profit": {
+          "value": 76,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 84,
+              "feedback": "That is where a long trade would take profit."
+            },
+            {
+              "value": 78,
+              "feedback": "That uses the stop multiplier for the profit side."
+            }
+          ]
+        },
+        "stop": {
+          "value": 82,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 78,
+              "feedback": "That is the stop of a long trade."
+            },
+            {
+              "value": 84,
+              "feedback": "That uses the profit multiplier for the stop."
+            }
+          ]
+        },
+        "limit": {
+          "value": 20,
+          "misconceptions": [
+            {
+              "value": 17,
+              "feedback": "That is when the trade ended. The question asks for the latest it could have ended."
+            }
+          ]
+        },
+        "labelEnd": {
+          "value": 17,
+          "misconceptions": [
+            {
+              "value": 20,
+              "feedback": "The outcome was already settled before the time limit."
+            },
+            {
+              "value": 14,
+              "feedback": "At that bar the trade had only just started."
+            }
+          ]
+        },
+        "meta": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Ask whether taking the proposed trade made money, not whether the price went up."
+            },
+            {
+              "value": -1,
+              "feedback": "A meta-label is only 0 or 1. The side is stored separately."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R01.X2": {
+      "explanation": "Q is wrong. Its second bar has a high of 52.4 and a low of 47.6, so it touches both barriers, and the bar does not show the order. The record should be unknown. P touches only 52. R is a short and touches only 48, which is its profit barrier. S touches nothing. At the close of bar 2 the usable rows are P and R. Q is unclear, and S is only known at bar 3. S did not reach its profit barrier, so its meta-label is 0. To measure the problem, count the bars where the high is at or above the upper barrier and the low is at or below the lower barrier, and report that count as a share of all rows. If it is large, use finer data or wider barriers.",
+      "fields": {
+        "wrong": {
+          "value": "Q",
+          "misconceptions": [
+            {
+              "value": "P",
+              "feedback": "Check bar 2 of this trade: does it reach both barriers, or only one?"
+            },
+            {
+              "value": "R",
+              "feedback": "This trade is short. A fall to the lower barrier is a win."
+            },
+            {
+              "value": "S",
+              "feedback": "Neither barrier was touched in three bars, so the time limit decides."
+            }
+          ]
+        },
+        "usable": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Check when each remaining answer became known."
+            },
+            {
+              "value": 4,
+              "feedback": "One row is unclear, and one is not finished at bar 2."
+            }
+          ]
+        },
+        "metaS": {
+          "value": 0,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "Which barrier ended this trade?"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

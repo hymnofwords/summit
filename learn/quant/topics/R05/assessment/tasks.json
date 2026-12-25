@@ -1,0 +1,99 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R05",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R05.X1",
+      "title": "Two twins and a turned vector",
+      "kind": "transfer",
+      "prompt": "Columns A and B are identical: 1, 2, 3. The target is y = 3, 6, 9, and the model forecasts 1.5 × A + 1.5 × B. The shuffled order of a column is 3, 1, 2. Separately, a component was (0.6, 0.8) last month and is (−0.8, −0.6) this month.",
+      "fields": [
+        {
+          "name": "single",
+          "label": "Mean squared error after shuffling only A",
+          "type": "number"
+        },
+        {
+          "name": "group",
+          "label": "Mean squared error after shuffling A and B together",
+          "type": "number"
+        },
+        {
+          "name": "dot",
+          "label": "Dot product of the two component vectors",
+          "type": "number"
+        },
+        {
+          "name": "first",
+          "label": "First entry of this month's vector after alignment",
+          "type": "number"
+        },
+        {
+          "name": "cause",
+          "label": "The pair {A, B} has by far the largest importance. A manager says: \"So A drives the market.\" Give two reasons why that does not follow.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "After shuffling A, row 1 gets 1.5 × 3 + 1.5 × 1.",
+        "Dot product: multiply the first entries, multiply the second entries, add."
+      ],
+      "rubric": [
+        "Says that the importance cannot be split between A and B.",
+        "Says that importance is about the model's forecast and not about a cause.",
+        "Gives an example: a common driver, or influence in the other direction."
+      ]
+    },
+    {
+      "id": "QT-R05.X2",
+      "title": "Did the factor turn around?",
+      "kind": "transfer",
+      "prompt": "A dashboard follows a factor made of two shares. The factor's daily value is the vector times the two returns. January vector: (0.6, 0.8). February vector: (−0.6, −0.8). March vector: (0.8, −0.6). On one day in February the shares return 1% and 2%. The dashboard uses each month's vector as it comes and reports: \"Factor reversed in February, normal again in March.\"",
+      "fields": [
+        {
+          "name": "raw",
+          "label": "Factor value on that February day, as the dashboard shows it",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "aligned",
+          "label": "Factor value after aligning February with January",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "march",
+          "label": "Dot product of March with January",
+          "type": "number"
+        },
+        {
+          "name": "verdict",
+          "label": "What happened in March?",
+          "type": "choice",
+          "options": [
+            "Same factor, same sign",
+            "Same factor, sign turned",
+            "A different direction"
+          ]
+        },
+        {
+          "name": "text",
+          "label": "Rewrite the dashboard's sentence, and add one check that would prevent such a report.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Factor value: first entry × first return + second entry × second return.",
+        "Look at the size of the dot product as well as its sign."
+      ],
+      "rubric": [
+        "Says that nothing reversed in February.",
+        "Says that March is a different direction and cannot be joined to the series.",
+        "Gives a check that uses both the sign and the size of the dot product."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "topic": "J02",
+  "note": "Explanations, examples, figures, lab and tasks are original. Chapter eight of Systematic Trading was read in full from the local EPUB; chapter seven and the position inertia passages of chapter ten were checked by search and excerpts only. Narang, Chan 2013 and Appendix B pages listed by the plan were not read.",
+  "claims": [
+    {
+      "id": "J02-C1",
+      "claim": "Forecasts are scaled to an average absolute value of 10 and capped at plus or minus 20.",
+      "sourceType": "book",
+      "sourceCode": "BK14.07",
+      "disposition": "teach"
+    },
+    {
+      "id": "J02-C2",
+      "claim": "Weighted forecasts, handcrafted weights, diversification multiplier, negative correlations floored at zero, maximum multiplier 2.5, combined cap of 20, and rough typical correlations 0.7, 0.5 and 0.25.",
+      "sourceType": "book",
+      "sourceCode": "BK14.08",
+      "disposition": "teach"
+    },
+    {
+      "id": "J02-C3",
+      "claim": "Position inertia: do not trade when the holding is within 10% of the rounded target. Confirmed correction (2026-12-24): updated J02.05 firstSource from BK14.10 to BK14.11 (Portfolios, Autopilot_ebook-20.xhtml ¶173, ¶201–205). Plan baseline was BK14.08.",
+      "sourceType": "book",
+      "sourceCode": "BK14.11",
+      "disposition": "teach"
+    },
+    {
+      "id": "J02-C4",
+      "claim": "All worked numbers, including the lesson, lab and assessment values, were computed by lab/check.mjs or by hand from the stated inputs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J02-PBK14_B",
+      "lesson": "QT-J02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.B",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to J02: BK14.B (Appendix B. Trading Rules) supplements the topic's primary source."
+    },
+    {
+      "id": "J02-S_BK50_03",
+      "lesson": "QT-J02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.03",
+      "disposition": "link",
+      "destination": "QT-H01",
+      "claim": "Supporting unit BK50.03 (Chapter 3 Alpha Models: How Quants Make Money, PDF 43) — \"Narang · PDF 43\". Primary teaching lives in QT-H01; J02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J02-S_BK26_08",
+      "lesson": "QT-J02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK26.08",
+      "disposition": "link",
+      "destination": "QT-J05",
+      "claim": "Supporting unit BK26.08 (CHAPTER 8 Risk Management, PDF 187) — \"Chan 2013 · PDF 187\". Primary teaching lives in QT-J05; J02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Narang, Chan 2013 and Appendix B not read",
+    "Correlation sampling wobble at 25 points is a rule of thumb, not simulated here"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.B: Verified EPUB Appendix B. Trading Rules (OEBPS/Autopilot_ebook-30.xhtml) in quality pass. BK14.11: Verified 10% position-inertia rule in Portfolios (OEBPS/Autopilot_ebook-20.xhtml ¶173, ¶201–205)."
+    }
+  ]
+}

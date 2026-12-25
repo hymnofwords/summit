@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B10",
+  "topicId": "B10",
+  "title": "Portable offline research CLI runner with manifest & clean-cwd verification",
+  "prompt": "Run lab/research_runner.py directly (or from another working directory) with sample inputs to produce a portable run_manifest.json with pinned seed, versions, and SHA-256 checksums—no personal paths leaked.",
+  "script": "lab/research_runner.py",
+  "checkScript": "lab/check.mjs"
+}

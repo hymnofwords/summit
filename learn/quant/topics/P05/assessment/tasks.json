@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P05.X1",
+      "prompt": "Offers are 50 at 20.00 and 150 at 20.02, bid 19.99. Give the average price for 200 and the cost per share against the middle. Say what this does not tell you about buying 2,000.",
+      "title": "Walking the book",
+      "fields": [
+        {
+          "name": "avgPrice",
+          "label": "Average fill price for 200 shares",
+          "type": "number"
+        },
+        {
+          "name": "costVsMid",
+          "label": "Cost per share above midpoint",
+          "type": "number"
+        },
+        {
+          "name": "missing",
+          "label": "What does this snapshot not tell you about buying 2,000 shares?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compute the quantity-weighted average fill price across both offered price levels.",
+        "Compare that average against the bid-ask midpoint, and note what a static snapshot misses."
+      ]
+    },
+    {
+      "id": "QT-P05.X2",
+      "prompt": "A fit I = sigma x sqrt(Q/V) was made on parents up to 3% of daily volume. A manager asks the cost of 40%. Reply.",
+      "title": "Extrapolating impact",
+      "fields": [
+        {
+          "name": "reply",
+          "label": "How do you respond to a 40% cost quote from a 3% fit?",
+          "type": "choice",
+          "options": [
+            "40% is far outside the 3% fitted range — refuse false precision",
+            "Plug 0.40 into the square-root formula and quote the exact number"
+          ]
+        },
+        {
+          "name": "proposal",
+          "label": "What would you propose instead?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Check how far the requested order size sits beyond the range used to fit the curve.",
+        "Propose staged execution or wide scenarios instead of a single extrapolated digit."
+      ]
+    },
+    {
+      "id": "QT-P05.X3",
+      "prompt": "A report computes impact from completed orders only. Give a mechanism that biases it and one way to reduce the bias.",
+      "title": "Completed-orders impact bias",
+      "fields": [
+        {
+          "name": "bias",
+          "label": "Why does measuring completed orders alone bias impact?",
+          "type": "choice",
+          "options": [
+            "Completion depends on the price path (adverse cancels drop worst cases)",
+            "Completed orders always have higher impact than cancelled ones"
+          ]
+        },
+        {
+          "name": "fix",
+          "label": "Give one way to reduce this bias.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask which parent orders fail to finish when the price runs rapidly away from them.",
+        "Include unfilled opportunity cost across all parent orders rather than dropping incomplete ones."
+      ]
+    }
+  ]
+}

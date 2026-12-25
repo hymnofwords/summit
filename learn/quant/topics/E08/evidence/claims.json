@@ -1,0 +1,58 @@
+{
+  "topic": "E08",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "E08-C1",
+      "claim": "Poisson process: exponential gaps, Poisson counts, superposition, thinning and conditional uniformity.",
+      "sourceType": "book",
+      "sourceCode": "BK08.13",
+      "disposition": "reference"
+    },
+    {
+      "id": "E08-C2",
+      "claim": "Seeded simulation and sampling error.",
+      "sourceType": "book",
+      "sourceCode": "BK08.B",
+      "disposition": "reference"
+    },
+    {
+      "id": "E08-C3",
+      "claim": "Antithetic variables and control variates.",
+      "sourceType": "book",
+      "sourceCode": "BK21.21",
+      "disposition": "reference"
+    },
+    {
+      "id": "E08-C4",
+      "claim": "Variance figures for the e^U example computed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "E08-S_BK33_05",
+      "lesson": "QT-E08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK33.05",
+      "disposition": "link",
+      "destination": "QT-G04",
+      "claim": "Supporting unit BK33.05 (5 High-Frequency Data Analysis and Market Microstructure, PDF 251) — \"Tsay · PDF 251\". Primary teaching lives in QT-G04; E08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E08-S_BK19_09",
+      "lesson": "QT-E08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.09",
+      "disposition": "link",
+      "destination": "QT-P04",
+      "claim": "Supporting unit BK19.09 (9 Time Clustering and Hawkes Processes, PDF 182) — \"Trades\". Primary teaching lives in QT-P04; E08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

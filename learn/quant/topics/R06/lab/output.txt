@@ -1,0 +1,7 @@
+km_curve={2: 0.8333, 3: 0.8333, 5: 0.625, 7: 0.625, 9: 0.3125, 12: 0.0} log_rank_Z=2.70 log_rank_Z_sheet=0.90
+mean_wait_constant: base=3.33s ratio_0.5=6.67s factor=2.00
+mean_wait_jump_after_2s: base=1.69s ratio_0.5=2.22s factor=1.32
+filled_share_with_cancel_rate_0.1: base=0.75 ratio_0.5=0.60
+competing_risks: cif_fill=0.400 cif_cancel=0.500 sum=0.900 (<=1.0)
+naive_biased_km: 1-KM_fill=0.714 1-KM_cancel=0.650 sum=1.364 (>1.0)
+R06 survival_lab.py PASS

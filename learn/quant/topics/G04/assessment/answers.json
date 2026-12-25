@@ -1,0 +1,95 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "G04",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-G04.X1": {
+      "explanation": "The mid is (500 + 510) / 2 = 505. The microprice is (500 x 100 + 510 x 300) / 400 = 507.5, closer to the thin sell side. The late report is left out of this bar, so there are 250 shares and 50,000 + 51,000 + 25,200 = 126,200 of money. The other bar shows that both 95 and 105 were reached, but not which came first, so the trade may have won or lost. Look at finer data. If there is none, mark it as unclear, run the test with such trades all lost and all won, and report both.",
+      "fields": {
+        "midTicks": {
+          "value": 505,
+          "tolerance": 0.001
+        },
+        "microTicks": {
+          "value": 507.5,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 502.5,
+              "feedback": "Each price takes the size from the other side of the book."
+            },
+            {
+              "value": 505,
+              "feedback": "That is the mid. Bring in the sizes."
+            }
+          ]
+        },
+        "barVolume": {
+          "value": 250,
+          "misconceptions": [
+            {
+              "value": 290,
+              "feedback": "One of these trades did not happen in this bar."
+            }
+          ]
+        },
+        "barNotional": {
+          "value": 126200,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 145400,
+              "feedback": "One of these trades did not happen in this bar."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G04.X2": {
+      "explanation": "There are 6 buys and 3 sells: net 3, larger side 6. The longest streak is 2. A run bar uses the larger side, and a trade on the other side does not reset it. For the volume bars, 60 + 30 + 50 = 140 closes the first and 20 + 100 = 120 the second. 10 + 40 = 50 shares are left. The colleague has probably found the bid-ask bounce: trades alternate between the buy price and the sell price, so falls are followed by rises. The backtest buys at the low side and sells at the high side. Someone trading on demand gets the opposite prices. Run it again with buys at the sell price and sells at the buy price.",
+      "fields": {
+        "net": {
+          "value": 3
+        },
+        "larger": {
+          "value": 6
+        },
+        "streak": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "That counts all the buys. A streak ends when a sell arrives."
+            }
+          ]
+        },
+        "runBar": {
+          "value": "larger",
+          "misconceptions": [
+            {
+              "value": "streak",
+              "feedback": "The name is misleading. A trade on the other side does not reset the count."
+            },
+            {
+              "value": "net",
+              "feedback": "That is the imbalance bar."
+            }
+          ]
+        },
+        "bars": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "The last few trades did not reach the target."
+            }
+          ]
+        },
+        "left": {
+          "value": 50
+        }
+      }
+    }
+  }
+}

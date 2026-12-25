@@ -1,0 +1,84 @@
+{
+  "topic": "I05",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "I05-C1",
+      "claim": "Range-based and realised volatility estimators.",
+      "sourceType": "book",
+      "sourceCode": "BK23.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "I05-C2",
+      "claim": "ARCH, GARCH and asymmetric volatility models.",
+      "sourceType": "book",
+      "sourceCode": "BK33.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "I05-C3",
+      "claim": "Volatility forecasting and evaluation.",
+      "sourceType": "book",
+      "sourceCode": "BK23.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "I05-C4",
+      "claim": "Robustness of squared-error and QLIKE losses to an unbiased noisy proxy.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "I05-C5",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "I05-S_BK21_23",
+      "lesson": "QT-I05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.23",
+      "disposition": "link",
+      "destination": "QT-I07",
+      "claim": "Supporting unit BK21.23 (Chapter 23.Estimating volatilities and correlations, PDF 544) — \"Hull · PDF 544\". Primary teaching lives in QT-I07; I05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "I05-S_BK23_03",
+      "lesson": "QT-I05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK23.03",
+      "disposition": "link",
+      "destination": "QT-N07",
+      "claim": "Supporting unit BK23.03 (Empirical regularities, PDF 53) — \"Sinclair · PDF 53\". Primary teaching lives in QT-N07; I05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "I05-S_BK19_02",
+      "lesson": "QT-I05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.02",
+      "disposition": "link",
+      "destination": "QT-P02",
+      "claim": "Supporting unit BK19.02 (2 The Statistics of Price Changes: An Informal Primer, PDF 41) — \"Trades\". Primary teaching lives in QT-P02; I05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "I05-S_BK33_07",
+      "lesson": "QT-I05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK33.07",
+      "disposition": "link",
+      "destination": "QT-E11",
+      "claim": "Supporting unit BK33.07 (7 Extreme Values, Quantiles, and Value at Risk, PDF 345) — \"Tsay · PDF 345\". Primary teaching lives in QT-E11; I05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

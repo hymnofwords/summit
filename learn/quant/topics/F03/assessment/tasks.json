@@ -1,0 +1,100 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F03.X1",
+      "prompt": "66 wins out of 121 trades. Null: 50%. Give z (no continuity correction) and say what p = 0.32 means in one sentence.",
+      "fields": [
+        {
+          "name": "z",
+          "label": "z (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What does p = 0.32 mean?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Find the share of wins first. The error of a share under a 50% chance is 0.5 divided by the root of the number of trades.",
+        "Start your sentence with \"If there were no edge, ...\"."
+      ]
+    },
+    {
+      "id": "QT-F03.X2",
+      "prompt": "A rule earns 0.002% per trade with p below 0.001. Costs are 0.010% per trade. What do you conclude?",
+      "fields": [
+        {
+          "name": "net",
+          "label": "Result per trade after costs, in percent (3 decimals, a loss is negative)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "What do you conclude?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "A small p-value says that the effect is probably not zero. Does it say that it is large?",
+        "Take the cost of one trade off the gain of one trade."
+      ]
+    },
+    {
+      "id": "QT-F03.X3",
+      "prompt": "Five p-values: 0.008, 0.012, 0.028, 0.2, 0.7. How many pass Bonferroni and how many pass Benjamini-Hochberg at 5%?",
+      "fields": [
+        {
+          "name": "bonf",
+          "label": "Number passing Bonferroni",
+          "type": "integer"
+        },
+        {
+          "name": "bh",
+          "label": "Number passing Benjamini-Hochberg",
+          "type": "integer"
+        },
+        {
+          "name": "why",
+          "label": "Show the lines each p-value is compared with",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Bonferroni uses one bar for all: 5% divided by the number of tests.",
+        "For the other method, compare the smallest with 1/5 of 5%, the next with 2/5, and so on. Look for the last one that passes."
+      ]
+    },
+    {
+      "id": "QT-F03.X4",
+      "prompt": "You tested 200 rules, all worthless, at 5%. How many false finds do you expect, and will you see exactly that many?",
+      "fields": [
+        {
+          "name": "expected",
+          "label": "Expected number of false finds",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Will you see exactly that many?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Each worthless rule has the same small chance to pass.",
+        "If you toss 200 coins, do you get the average number every time?"
+      ]
+    },
+    {
+      "id": "QT-F03.X5",
+      "prompt": "For a new rule, describe one Type I and one Type II error and which you would rather make.",
+      "hints": [
+        "One mistake is to act on something that is not there. The other is to miss something that is.",
+        "Put a cost on each one: money lost, or a chance missed."
+      ]
+    }
+  ]
+}

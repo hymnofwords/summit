@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D05.X1": {
+      "answer": "(-20, -10), residual zero; with (4,2) no solution",
+      "working": "(4,2) is twice (2,1), so only multiples of (2,1) are reachable and (-50,-30) is not one.",
+      "needs": "Solution, residual and the dependent case.",
+      "fields": {
+        "q1": {
+          "value": -20,
+          "tolerance": 0.005
+        },
+        "q2": {
+          "value": -10,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D05.X2": {
+      "answer": "Rows (3,0) and (1,1); (120, 50)",
+      "working": "3 x 40 = 120; 40 + 10 = 50.",
+      "needs": "Matrix and order.",
+      "fields": {
+        "a": {
+          "value": 120,
+          "tolerance": 0.005
+        },
+        "b": {
+          "value": 50,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D05.X3": {
+      "answer": "Ill-conditioned: nearly duplicate instruments",
+      "working": "Perturb exposures by their error and check the condition number; offsetting size carries cost and model risk.",
+      "needs": "Residual is not reliability."
+    }
+  }
+}

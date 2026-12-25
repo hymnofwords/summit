@@ -1,0 +1,93 @@
+{
+  "topic": "L01",
+  "note": "Explanations, examples, figures and tasks are original; contracts and prices are invented. Listed book units are reading pointers; pages were not read.",
+  "claims": [
+    {
+      "id": "L01-C1",
+      "claim": "Choosing a contract by liquidity and rolling before notice or expiry is standard practice.",
+      "sourceType": "book",
+      "sourceCode": "BK27.T1",
+      "disposition": "reference"
+    },
+    {
+      "id": "L01-C2",
+      "claim": "Futures returns separate from interest earned on collateral.",
+      "sourceType": "book",
+      "sourceCode": "BK27.T3",
+      "disposition": "reference"
+    },
+    {
+      "id": "L01-C3",
+      "claim": "Series, ledger, currency and date arithmetic asserted in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "L01-PBK27_01",
+      "lesson": "QT-L01.03",
+      "sourceType": "book",
+      "sourceCode": "BK27.01",
+      "disposition": "reference",
+      "claim": "QT-L01.03 (\"Backward, ratio and unadjusted series\", section \"The question\") maps to BK27.01 (Strategy one: Buy and hold, single contract, EPUB 1 (AdvancedFutures_ebook_060423-9.xhtml#_idParaDest-6))."
+    },
+    {
+      "id": "L01-PBK27_A",
+      "lesson": "QT-L01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.A",
+      "disposition": "exclude",
+      "claim": "BK27.A (Appendix A: Resources, EPUB A (AdvancedFutures_ebook_060423-55.xhtml#_idParaDest-47)): excluded from L01's core lesson sequence as supplementary background material. Recorded as optional reference beyond L01's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "L01-PBK27_B",
+      "lesson": "QT-L01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.B",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to L01: BK27.B (Appendix B: Calculations) supplements the topic's primary source."
+    },
+    {
+      "id": "L01-S_BK14_06",
+      "lesson": "QT-L01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.06",
+      "disposition": "link",
+      "destination": "QT-G05",
+      "claim": "Supporting unit BK14.06 (Chapter Six. Instruments, EPUB 6 (Autopilot_ebook-15.xhtml#_idParaDest-47)) — \"Systematic Trading · EPUB 6\". Primary teaching lives in QT-G05; L01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "L01-S_BK21_02",
+      "lesson": "QT-L01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.02",
+      "disposition": "link",
+      "destination": "QT-C08",
+      "claim": "Supporting unit BK21.02 (Chapter 2.Mechanics of futures markets, PDF 47) — \"Hull · PDF 47\". Primary teaching lives in QT-C08; L01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read",
+    "Month letters and notice-day behaviour are general market convention from background knowledge, not checked against a current exchange rulebook (written 2026-12-24)"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.01: Spot-checked EPUB Strategy 1 Buy and hold (AdvancedFutures_ebook_060423-9.xhtml) in Wave 4."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.A: Verified EPUB Appendix A: Resources (OEBPS/AdvancedFutures_ebook_060423-55.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.B: Verified EPUB Appendix B: Calculations (OEBPS/AdvancedFutures_ebook_060423-56.xhtml) in quality pass."
+    }
+  ]
+}

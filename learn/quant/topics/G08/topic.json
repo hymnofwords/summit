@@ -1,0 +1,50 @@
+{
+  "id": "G08",
+  "appId": "QT-G08",
+  "area": "G",
+  "title": "Two backtest engines",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 14,
+  "requires": [
+    "G07",
+    "B09",
+    "A08"
+  ],
+  "summary": "Backtest one rule in two different ways, with orders that fill only after the decision, and find the first day the two disagree.",
+  "figures": [
+    {
+      "file": "figures/three-witnesses.svg",
+      "alt": "Two engines and a hand ledger each produce wealth by day, and the first row that differs is found."
+    },
+    {
+      "file": "figures/overnight.svg",
+      "alt": "A price line from 100 at the close to 110 at the open and 111 later. The overnight jump is marked as not yours."
+    },
+    {
+      "file": "figures/shift.svg",
+      "alt": "Each wanted position moves one row down to become the held position."
+    },
+    {
+      "file": "figures/loop.svg",
+      "alt": "A loop from open to close to decide, passing yesterday's order to the next open."
+    },
+    {
+      "file": "figures/gate.svg",
+      "alt": "The wanted order passes through a cash check and a fill, and only the filled amount changes the position."
+    },
+    {
+      "file": "figures/shared-mistake.svg",
+      "alt": "Two engines sharing one wrong assumption agree with each other and differ from the hand ledger."
+    }
+  ],
+  "exitCheck": "Trace the first divergent event. Explain why path-dependent orders require the event engine.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

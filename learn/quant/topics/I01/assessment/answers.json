@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I01.X1": {
+      "answer": "Naive MAE 3; MASE 0.67",
+      "working": "Changes 4, -2, 3 average 3 in size; model MAE 2.",
+      "needs": "Better than naive training error, on a very small sample.",
+      "fields": {
+        "naive": {
+          "value": 3,
+          "tolerance": 0.001
+        },
+        "mase": {
+          "value": 0.666667,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1.5,
+              "feedback": "You divided the naive error by the model error. MASE is the model's error over the naive error."
+            }
+          ]
+        }
+      }
+    },
+    "QT-I01.X2": {
+      "answer": "Naive forecast on the same days; direction or profit after costs",
+      "working": "Levels are persistent.",
+      "needs": "Both requests."
+    },
+    "QT-I01.X3": {
+      "answer": "Time, model value, new value, named reason; compare both errors grouped by reason",
+      "working": "Entered before the outcome.",
+      "needs": "Advance entry and an average comparison."
+    }
+  }
+}

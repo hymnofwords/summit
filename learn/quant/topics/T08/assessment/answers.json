@@ -1,0 +1,138 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "T08",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-T08.X1": {
+      "explanation": "Standard error: 1.4 ÷ √49 = 0.20%. Range: 0.10% to 0.90%. With doubled costs: 0.50 − 0.35 = 0.15%. The numbers meet the registered rule. The packet does not pass, because a source was not declared. An answer to the author: \"The calendar decides on which days we trade, so another version of it can change the result. A person without access to you could not have repeated the work. Add the file with its version and origin, search for other undeclared files, and let the second person repeat the run from an empty folder.\" After that the paper trial can start. The idea has not been rejected.",
+      "fields": {
+        "se": {
+          "value": 0.2,
+          "tolerance": 0.002,
+          "misconceptions": [
+            {
+              "value": 1.4,
+              "feedback": "That is the spread of single months."
+            },
+            {
+              "value": 0.0286,
+              "feedback": "Divide by the square root of the number of months."
+            }
+          ]
+        },
+        "low": {
+          "value": 0.1,
+          "tolerance": 0.004,
+          "misconceptions": [
+            {
+              "value": 0.3,
+              "feedback": "That is one standard error. The rule uses two."
+            },
+            {
+              "value": 0.9,
+              "feedback": "That is the upper end."
+            }
+          ]
+        },
+        "double": {
+          "value": 0.15,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.5,
+              "feedback": "This still contains the costs only once."
+            },
+            {
+              "value": -0.2,
+              "feedback": "The costs have been taken off once already."
+            }
+          ]
+        },
+        "status": {
+          "value": "Not released: declare the file and repeat the run",
+          "misconceptions": [
+            {
+              "value": "Try on paper now",
+              "feedback": "Look at what the second person needed."
+            },
+            {
+              "value": "Reject the idea",
+              "feedback": "Is there evidence against the idea, or something wrong with the packet?"
+            }
+          ]
+        }
+      }
+    },
+    "QT-T08.X2": {
+      "explanation": "Entry 4 is the first false one. A cancel request had been sent, and the program treated it as if it had been carried out in full. In fact 5 more shares were bought and only 7 cancelled. Position: 18 + 5 + 12 = 35, which is 5 above the target. Paid: 18 × 40.00 + 5 × 40.20 + 12 × 40.50 = 720 + 201 + 486 = 1,407. Next minutes: stop new orders from this program, ask the exchange or broker for all open orders and the position, and compare with the ledger. Here all reports are real, so 35 is right and nothing is to be reversed. Whether the 5 extra shares are sold is a decision for the person in charge, under the mandate. Before trading again: keep the state \"cancel requested\" apart from \"cancelled\", count the open amount of the old order when a new one is sent, and test the case in which a purchase arrives between request and confirmation.",
+      "fields": {
+        "first": {
+          "value": 4,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "A request to cancel is allowed. What was assumed about its result?"
+            },
+            {
+              "value": 6,
+              "feedback": "The report is true. Why does it come as a surprise?"
+            },
+            {
+              "value": 5,
+              "feedback": "This order follows from an earlier entry."
+            },
+            {
+              "value": 9,
+              "feedback": "This is where it becomes visible."
+            }
+          ]
+        },
+        "position": {
+          "value": 35,
+          "misconceptions": [
+            {
+              "value": 30,
+              "feedback": "That is the target."
+            },
+            {
+              "value": 47,
+              "feedback": "The rest of B1 was not bought in full."
+            },
+            {
+              "value": 42,
+              "feedback": "Seven shares were cancelled, not bought."
+            }
+          ]
+        },
+        "cash": {
+          "value": 1407,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 1206,
+              "feedback": "One purchase is missing."
+            },
+            {
+              "value": 1400,
+              "feedback": "Use the price of each report."
+            }
+          ]
+        },
+        "rule": {
+          "value": "Send a replacement only after the exchange has confirmed the cancelled amount",
+          "misconceptions": [
+            {
+              "value": "Cancel faster",
+              "feedback": "A trade can still happen in the time between."
+            },
+            {
+              "value": "Raise the limit of risk control",
+              "feedback": "Then nobody would have seen it."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

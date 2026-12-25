@@ -1,0 +1,66 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F08.X1",
+      "prompt": "A fund earned 9% over cash. Its exposures are 1.2 to the market (price 5%) and 0.4 to value (price 4%). Give the unexplained return and list two reasons it might not be skill.",
+      "fields": [
+        {
+          "name": "alpha",
+          "label": "Unexplained return, in percent (1 decimal)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Two reasons it might not be skill",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply each exposure by its price and add.",
+        "What remains could be skill. What else could it be?"
+      ]
+    },
+    {
+      "id": "QT-F08.X2",
+      "prompt": "Two states with chance one half each have discount factor 0.9 (good) and 1.0 (bad). Price an asset paying 120 or 90 and find its expected gross return. Compare with the risk-free asset.",
+      "fields": [
+        {
+          "name": "price",
+          "label": "Price of the asset",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "gross",
+          "label": "Its expected gross return (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "free",
+          "label": "Risk-free gross return (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Compare the asset with the risk-free one",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "In each state multiply the payment by the discount factor. Then average.",
+        "The expected gross return is the average payment divided by the price."
+      ]
+    },
+    {
+      "id": "QT-F08.X3",
+      "prompt": "A two-pass test uses 10 portfolios and estimated betas. Name the identification condition, the effect of beta error, and what a rejected J-test could mean.",
+      "hints": [
+        "If all portfolios had the same beta, could you draw a line through the points?",
+        "Betas that are measured with error are spread too widely. What does that do to the slope?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "topic": "D11",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "D11-C1",
+      "claim": "Taylor theorem with remainder.",
+      "sourceType": "book",
+      "sourceCode": "BK16.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "D11-C2",
+      "claim": "Numerical methods including interpolation.",
+      "sourceType": "book",
+      "sourceCode": "BK16.07",
+      "disposition": "reference"
+    },
+    {
+      "id": "D11-C3",
+      "claim": "Conditioning and stability.",
+      "sourceType": "book",
+      "sourceCode": "BK31.C",
+      "disposition": "reference"
+    },
+    {
+      "id": "D11-C4",
+      "claim": "Implicit differentiation and iterative solvers.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "D11-R_BK10_18",
+      "lesson": "QT-D11.05",
+      "sourceType": "book",
+      "sourceCode": "BK10.18",
+      "disposition": "reference",
+      "claim": "QT-D11.05 (\"Differentiating an iterative algorithm\", opening section \"A number with no formula\") aligns with planned unit BK10.18 (Nonlinear least squares, PDF 391).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "D11-S_BK08_A",
+      "lesson": "QT-D11.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK08.A",
+      "disposition": "link",
+      "destination": "QT-D03",
+      "claim": "Supporting unit BK08.A (A: Math, PDF 598) — \"Blitzstein & Hwang · PDF 598\". Primary teaching lives in QT-D03; D11 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK16",
+      "sha256Match": true,
+      "pagesRead": [
+        17
+      ],
+      "note": "BK16 PDF 17 visually inspected (417 KB scan, 3,785 text chars, Ch 3 Calculus and Linear Algebra, §3.1 Limits and Derivatives legible)."
+    }
+  ]
+}

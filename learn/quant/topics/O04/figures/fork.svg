@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160">
+<title>Two ways a loan can end</title>
+<rect x="20" y="55" width="130" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="85" y="85" font-size="13" text-anchor="middle" fill="var(--dg-text)">lend today</text>
+<line x1="150" y1="68" x2="318" y2="37" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="318.0,37.0 310.7,42.3 309.3,34.6" fill="var(--dg-edge-hi)"/>
+<line x1="150" y1="92" x2="318" y2="123" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="318.0,123.0 309.3,125.4 310.7,117.7" fill="var(--dg-edge-hi)"/>
+<rect x="320" y="12" width="180" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="410" y="34" font-size="13" text-anchor="middle" fill="var(--dg-text)">repaid</text>
+<text x="410" y="52" font-size="12" text-anchor="middle" fill="var(--dg-muted)">all of it</text>
+<rect x="320" y="98" width="180" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="410" y="120" font-size="13" text-anchor="middle" fill="var(--dg-text)">default</text>
+<text x="410" y="138" font-size="12" text-anchor="middle" fill="var(--dg-muted)">only the recovery</text>
+<text x="222" y="36" font-size="12" text-anchor="middle" fill="var(--dg-muted)">chance 1 − q</text>
+<text x="222" y="134" font-size="12" text-anchor="middle" fill="var(--dg-muted)">chance q</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120">
+<title>Gambler's ruin chain with states 0 to 4</title>
+<circle cx="50" cy="60" r="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<circle cx="150" cy="60" r="22" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<circle cx="250" cy="60" r="22" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<circle cx="350" cy="60" r="22" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<circle cx="450" cy="60" r="22" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="50" y="65" font-size="15" text-anchor="middle" fill="var(--dg-text)">0</text>
+<text x="150" y="65" font-size="15" text-anchor="middle" fill="var(--dg-text)">1</text>
+<text x="250" y="65" font-size="15" text-anchor="middle" fill="var(--dg-text)">2</text>
+<text x="350" y="65" font-size="15" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="450" y="65" font-size="15" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="200" y="28" font-size="13" text-anchor="middle" fill="var(--dg-muted)">p →</text>
+<text x="300" y="28" font-size="13" text-anchor="middle" fill="var(--dg-muted)">p →</text>
+<text x="200" y="102" font-size="13" text-anchor="middle" fill="var(--dg-muted)">← 1−p</text>
+<text x="300" y="102" font-size="13" text-anchor="middle" fill="var(--dg-muted)">← 1−p</text>
+<line x1="173" y1="52" x2="227" y2="52" stroke="var(--dg-node-line)"/>
+<line x1="273" y1="52" x2="327" y2="52" stroke="var(--dg-node-line)"/>
+<line x1="373" y1="60" x2="427" y2="60" stroke="var(--dg-node-line)"/>
+<line x1="73" y1="60" x2="127" y2="60" stroke="var(--dg-node-line)"/>
+<line x1="173" y1="68" x2="227" y2="68" stroke="var(--dg-node-line)"/>
+<line x1="273" y1="68" x2="327" y2="68" stroke="var(--dg-node-line)"/>
+</svg>

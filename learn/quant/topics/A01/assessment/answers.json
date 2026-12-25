@@ -1,0 +1,72 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "A01",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-A01.X1": {
+      "explanation": "Right after submitting the sell order, you still own all 5 shares (4 are only reserved against double-selling). Fill 1 moves 2 shares out for +24 cash minus the 1 fee = +23 net (cash 43, shares 3, working 2). While the cancel request is travelling, Fill 2 executes 1 share at 13 (price improvement over your 12 minimum is allowed) adding +13 cash (cash 56, shares 2, working 1). Finally, the cancel confirmation removes the last 1 working share (order check: 3 filled + 1 cancelled + 0 working = 4).",
+      "fields": {
+        "sharesAfterSubmit": { "value": 5 },
+        "finalShares": { "value": 2 },
+        "finalCash": { "value": 56 },
+        "cancelledQty": { "value": 1 },
+        "whyNoOwnershipOnOrder": {
+          "minLength": 15,
+          "mustInclude": ["fill"]
+        }
+      }
+    },
+    "QT-A01.X2": {
+      "explanation": "The buyer buys 2 shares at 8.50 (17 paid to the seller) plus a 1-unit fee paid to the venue, so buyer cash moves from 70 to 52, seller cash moves from 0 to 17, and venue cash moves from 0 to 1. Total cash stays 52 + 17 + 1 = 70. The remaining 2 shares are cancelled and release their reserved cash. At the mark of 9, the buyer's 2 shares are worth 18, so marked wealth is 52 + 18 = 70: buying 0.50 below the mark on 2 shares (+1.00) exactly offsets the 1-unit fee.",
+      "needs": "Reconciles buyer (2 shares, 52 cash, 70 wealth), seller (17 cash), venue (1 cash), total cash 70, and notes that price improvement below 9 offsets the 1-unit fee.",
+      "fields": {
+        "buyerShares": { "value": 2 },
+        "buyerCash": {
+          "value": 52,
+          "misconceptions": [
+            { "value": 53, "feedback": "Subtract the 1-unit venue fee from the buyer's cash." },
+            { "value": 51, "feedback": "The 1-unit fee applies once on the fill, not twice." },
+            { "value": 35, "feedback": "Only the 2 filled shares are paid for; cancelled shares release their reserved cash." }
+          ]
+        },
+        "buyerWealth": {
+          "value": 70,
+          "misconceptions": [
+            { "value": 69, "feedback": "Mark the 2 filled shares at 9 (18) rather than the 8.50 fill price (17)." }
+          ]
+        },
+        "sellerCash": { "value": 17 },
+        "totalCash": { "value": 70 },
+        "whyWealthUnchanged": {
+          "minLength": 12,
+          "mustInclude": ["fee"]
+        }
+      }
+    },
+    "QT-A01.X3": {
+      "explanation": "Two shares fill at 10 (+20 cash) minus the 1-unit fee (+19 net), bringing cash from 15 to 34 and shares from 6 to 4. The remaining 3 shares are confirmed cancelled before any late fill can occur, so cancelled quantity is 3 and working shares drop to 0 (2 filled + 3 cancelled = 5). At mark 11, the 4 remaining shares are worth 44, so marked wealth is 34 + 44 = 78. Once the venue confirms the cancel, the order is removed from the book and no further match is possible.",
+      "needs": "Shows 4 shares, 34 cash, 3 cancelled, 78 wealth, and explains that a confirmed cancel removes the resting shares from the book.",
+      "fields": {
+        "finalShares": { "value": 4 },
+        "finalCash": {
+          "value": 34,
+          "misconceptions": [
+            { "value": 35, "feedback": "Subtract the 1-unit fee from the sale proceeds." }
+          ]
+        },
+        "cancelledQty": { "value": 3 },
+        "finalWealth": {
+          "value": 78,
+          "misconceptions": [
+            { "value": 74, "feedback": "Mark the remaining 4 shares at the current mark of 11, not the fill price of 10." }
+          ]
+        },
+        "whyNoLateFill": {
+          "minLength": 12,
+          "mustInclude": ["cancel"]
+        }
+      }
+    }
+  }
+}

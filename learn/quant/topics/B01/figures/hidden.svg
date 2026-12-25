@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 180">
+<title>The page shows one price while the memory holds another</title>
+<text x="150" y="20" font-size="14" text-anchor="middle" fill="var(--dg-accent)">what the page shows</text>
+<text x="470" y="20" font-size="14" text-anchor="middle" fill="var(--dg-accent)">what the memory holds</text>
+<rect x="20" y="32" width="260" height="36" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="150" y="55" font-size="14" text-anchor="middle" fill="var(--dg-text)">price = 20.00   (edited, not run)</text>
+<rect x="20" y="78" width="260" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="150" y="101" font-size="15" text-anchor="middle" fill="var(--dg-text)">quantity = 40</text>
+<rect x="20" y="124" width="260" height="36" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="150" y="147" font-size="15" text-anchor="middle" fill="var(--dg-text)">print(quantity * price)</text>
+<rect x="340" y="32" width="260" height="128" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="470" y="66" font-size="15" text-anchor="middle" fill="var(--dg-text)">price: 12.5</text>
+<text x="470" y="101" font-size="15" text-anchor="middle" fill="var(--dg-text)">quantity: 40</text>
+<line x1="280" y1="142" x2="338" y2="142" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="338,142 329.9,138.1 329.9,145.9" fill="var(--dg-edge)"/>
+<text x="470" y="147" font-size="15" text-anchor="middle" fill="var(--dg-accent)">prints 500.0</text>
+</svg>

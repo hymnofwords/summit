@@ -1,0 +1,82 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "G09",
+  "contentVersion": 2,
+  "version": 3,
+  "tasks": [
+    {
+      "id": "QT-G09.X1",
+      "title": "Four stocks and four reports",
+      "kind": "transfer",
+      "prompt": "Two vendors deliver stocks A, B, C and D. A and D agree. For B the dividends are 1.00 and 1.20. For C the two vendors use different company IDs. You hold back every stock with an open question. Four reports exist: R1 used A and D, R2 used A and B, R3 used C and D, and R4 used only the results of R2. Give the number of stocks released, the number held back, and the number of reports that are out of date. Then explain why you should not use 1.10 for B, and what you do instead.",
+      "fields": [
+        {
+          "name": "acceptedCount",
+          "label": "Stocks released",
+          "type": "integer",
+          "unit": "stocks"
+        },
+        {
+          "name": "withheldCount",
+          "label": "Stocks held back",
+          "type": "integer",
+          "unit": "stocks"
+        },
+        {
+          "name": "staleReports",
+          "label": "Reports out of date",
+          "type": "integer",
+          "unit": "reports"
+        },
+        {
+          "name": "average",
+          "label": "Why not 1.10, and what instead?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "One report rests on another report. Follow the link.",
+        "One of them uses only released stocks."
+      ],
+      "rubric": [
+        "1.10 was never paid, so it is certain to be wrong",
+        "Holds B back and says so",
+        "Settles it with the company's or the exchange's own notice, and records the source"
+      ]
+    },
+    {
+      "id": "QT-G09.X2",
+      "title": "Lines, gaps and a clean sample",
+      "kind": "transfer",
+      "prompt": "An exchange numbers its messages from 1 to 5,000. Your file has 4,996 lines, and 6 of them are repeats. How many messages are missing? Next, suppose 2% of the rows in a price file are wrong. You check 40 random rows. What is the chance, in percent, of finding at least one bad row? In fact all 40 were fine, and a colleague writes: \"Sample clean, file accepted.\" Also, both vendors agree on every dividend. Judge this decision. Say what the checks do and do not show, and name two things to check on purpose.",
+      "fields": [
+        {
+          "name": "missing",
+          "label": "Missing messages",
+          "type": "integer",
+          "unit": "messages"
+        },
+        {
+          "name": "chance",
+          "label": "Chance of finding a bad row",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "judge",
+          "label": "Is the decision sound? What would you check?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Count different numbers, not lines.",
+        "Work out the chance that all 40 are fine first."
+      ],
+      "rubric": [
+        "A clean sample of 40 is common even when 2% of the rows are bad",
+        "Agreement proves little if both vendors use the same origin",
+        "Names targeted checks: largest moves, splits and dividends, first and last days, reused names"
+      ]
+    }
+  ]
+}

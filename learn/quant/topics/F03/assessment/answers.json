@@ -1,0 +1,68 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F03.X1": {
+      "answer": "z = 1.0; with no edge, a gap at least this large would occur about 32% of the time",
+      "working": "SE = 0.5/11 = 0.04545; (66/121 - 0.5) / 0.04545 = 1.0.",
+      "needs": "Correct conditional reading.",
+      "fields": {
+        "z": {
+          "value": 1,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.909090909091,
+              "feedback": "That applies a continuity correction. The question asks for z without it."
+            }
+          ]
+        }
+      }
+    },
+    "QT-F03.X2": {
+      "answer": "Real but not worth trading: net negative",
+      "working": "0.002 - 0.010 = -0.008 per trade.",
+      "needs": "Separates statistical from economic size.",
+      "fields": {
+        "net": {
+          "value": -0.008,
+          "tolerance": 0.0005
+        }
+      }
+    },
+    "QT-F03.X3": {
+      "answer": "Bonferroni 1, Benjamini-Hochberg 3",
+      "working": "Bar 0.01; lines 0.01, 0.02, 0.03, 0.04, 0.05.",
+      "needs": "Both counts.",
+      "fields": {
+        "bonf": {
+          "value": 1
+        },
+        "bh": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "Find the largest p-value under its line. All smaller ones pass too."
+            }
+          ]
+        }
+      }
+    },
+    "QT-F03.X4": {
+      "answer": "10 expected; the actual count varies",
+      "working": "Typical spread about 3.",
+      "needs": "Expectation and variation.",
+      "fields": {
+        "expected": {
+          "value": 10,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-F03.X5": {
+      "answer": "Type I: trade a worthless rule; Type II: discard a good one; choice depends on costs",
+      "working": "Any defensible reasoning.",
+      "needs": "Both errors and a reason."
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B05",
+  "contentVersion": 1,
+  "version": 3,
+  "answers": {
+    "QT-B05.X1": {
+      "explanation": "Batch 1 is committed, so ORD-A has 4 + 3 = 7 filled shares and the table holds 2 rows. Batch 2 crashes before it commits, so F3 disappears with the rest of that batch. The table still holds 2 rows and all 6 shares of ORD-B are open. The first clean retry stores F3 and F4. The second finds the same IDs with the same values and adds nothing, so there are 4 rows: F1, F2, F3 and F4.\n\nAfter the crash ORD-B has no matching row in fills. An INNER JOIN keeps only orders with at least one match, so ORD-B would vanish from the open-order report although it is still live. LEFT JOIN keeps every order, and COALESCE turns the missing total into 0 filled.",
+      "fields": {
+        "ordAFilled": {
+          "value": 7,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "That is what is still open on ORD-A."
+            },
+            {
+              "value": 10,
+              "feedback": "That is the order quantity, not the filled quantity."
+            },
+            {
+              "value": 4,
+              "feedback": "ORD-A has two fills in batch 1."
+            }
+          ]
+        },
+        "ordBOpenAfterCrash": {
+          "value": 6,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "You counted F3. What does a rollback do to it?"
+            },
+            {
+              "value": 3,
+              "feedback": "You counted F3 and F4. Neither is stored after the crash."
+            },
+            {
+              "value": 0,
+              "feedback": "COALESCE turns missing fills into 0 filled. That is not the same as 0 open."
+            }
+          ]
+        },
+        "fillsAfterCrash": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "F3 was written inside the transaction that failed."
+            },
+            {
+              "value": 0,
+              "feedback": "Batch 1 was already committed before batch 2 began."
+            }
+          ]
+        },
+        "fillsAfterDoubleRetry": {
+          "value": 4,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "The second retry finds the same IDs with the same values. What should happen to them?"
+            },
+            {
+              "value": 5,
+              "feedback": "Check F3: was it still stored when the first retry began?"
+            },
+            {
+              "value": 2,
+              "feedback": "A clean retry does commit its two fills once."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B05.X2": {
+      "explanation": "(a) Each of the 3 fills is paired with each of the 4 messages: 3 × 4 = 12 rows.\n\n(b) Every fill is counted four times, so the query reports 4 × (6 + 4 + 5) = 60 filled and an open quantity of 20 − 60 = −40. The true filled quantity is 15 and 20 − 15 = 5 shares are open. A negative open quantity is a clear sign that a join multiplied rows, but with fewer messages the wrong number could have looked reasonable.\n\n(c) SUM(DISTINCT f.qty) gives 6 + 4 + 5 = 15 here, but only by luck. If the fills had been 5, 5 and 5, it would give 5 instead of 15, because DISTINCT compares the quantities and not the fill IDs. Add up the fills per order in a subquery first, so there is one row per order, and join that total to orders. Messages can be counted in their own subquery in the same way.",
+      "fields": {
+        "joinedRows": {
+          "value": 12,
+          "misconceptions": [
+            {
+              "value": 7,
+              "feedback": "Rows are paired, not added. Each fill meets each message."
+            },
+            {
+              "value": 3,
+              "feedback": "That would be right without the messages table."
+            },
+            {
+              "value": 4,
+              "feedback": "That is the number of messages."
+            }
+          ]
+        },
+        "reportedFilled": {
+          "value": 60,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 15,
+              "feedback": "That is the true filled quantity. The query counts each fill several times."
+            },
+            {
+              "value": 45,
+              "feedback": "Each fill repeats once per message, not once per fill."
+            }
+          ]
+        },
+        "trueOpen": {
+          "value": 5,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -40,
+              "feedback": "That is what the query reports."
+            },
+            {
+              "value": 15,
+              "feedback": "That is the filled quantity."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I05.X1",
+      "prompt": "GARCH with omega 0.1, alpha 0.1, beta 0.8 (percent squared). Today's variance is 1.5 and the return is -2%. Give tomorrow's variance, the long-run variance and the persistence.",
+      "fields": [
+        {
+          "name": "next",
+          "label": "Tomorrow's variance",
+          "type": "number",
+          "unit": "percent squared"
+        },
+        {
+          "name": "long",
+          "label": "Long-run variance",
+          "type": "number",
+          "unit": "percent squared"
+        },
+        {
+          "name": "persist",
+          "label": "Persistence",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Square the return first.",
+        "The long-run level is omega divided by what is missing from alpha + beta up to 1."
+      ]
+    },
+    {
+      "id": "QT-I05.X2",
+      "prompt": "From that forecast, give the expected variance three days ahead and the total variance of the next three days. Compare with three times tomorrow's.",
+      "fields": [
+        {
+          "name": "third",
+          "label": "Expected variance three days ahead",
+          "type": "number",
+          "unit": "percent squared"
+        },
+        {
+          "name": "total",
+          "label": "Total variance of the next three days",
+          "type": "number",
+          "unit": "percent squared"
+        },
+        {
+          "name": "flat",
+          "label": "Three times tomorrow's variance",
+          "type": "number",
+          "unit": "percent squared"
+        }
+      ],
+      "hints": [
+        "Each day the distance to the long-run level shrinks by the same factor.",
+        "Add three different daily variances, not one variance three times."
+      ]
+    },
+    {
+      "id": "QT-I05.X3",
+      "prompt": "Two models are compared with squared daily returns. Explain why the daily winner changes so often, name a suitable loss, and say how you would prove that neither used future data.",
+      "hints": [
+        "A squared daily return is one noisy look at that day's variance.",
+        "Change a return in the future. Which earlier forecasts are allowed to move?"
+      ]
+    }
+  ]
+}

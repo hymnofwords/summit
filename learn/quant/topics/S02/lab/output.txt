@@ -1,0 +1,19 @@
+old copy: main record at change 81, copy at 78
+  a decision that needs change 80 may use the copy: False
+  changes lost if the main machine dies now: 3
+lost update
+  both read first, last writer wins: {'take 150': 650, 'add 60': 860} | right answer 710
+  one instruction each: 710
+  taking 900 changes 0 rows
+  version check: second write changes 0 rows, after reading again the cash is 710
+two owners
+  order 4 K1 1200: accepted
+  order 4 K2 500: accepted
+  register 5: owner 5, cash 3300
+  order 5 K3 900: accepted
+  order 4 K4 300: refused, old owner
+  order 5 K3 900: seen before, nothing changes
+  cash 2400, orders ['K1', 'K2', 'K3']
+busy key: 1,300 a second arrive, 800 are handled, for 20 seconds, then 300 a second arrive
+  waiting at the end of the burst and seconds to clear: (10000, 20)
+S02 distributed_lab.py PASS

@@ -1,0 +1,33 @@
+{
+  "id": "R02",
+  "appId": "QT-R02",
+  "area": "R",
+  "title": "Weights and transformations",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 22,
+  "requires": [
+    "R01",
+    "I03"
+  ],
+  "summary": "Handle rows that overlap and inputs that drift. Count how many labels share each bar, turn that into weights and a fairer way of drawing rows, treat old rows and rare classes with care, compare fractional differencing with plain returns, and test every feature by adding future rows.",
+  "figures": [
+    {
+      "file": "figures/concurrency-uniqueness.svg",
+      "alt": "Timeline of three overlapping trade labels A, B, and C with bar-by-bar concurrency counts c_t and resulting average uniqueness weights."
+    },
+    {
+      "file": "figures/fracdiff-tradeoff.svg",
+      "alt": "Two-panel conceptual chart comparing differencing order d from 0 to 1: stationarity passes sharply around moderate d while correlation with the original price series stays high compared to plain differencing d=1."
+    }
+  ],
+  "exitCheck": "Adding held-out observations cannot change past fitted settings. Compare to plain differences.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

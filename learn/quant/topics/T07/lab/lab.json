@@ -1,0 +1,8 @@
+{
+  "id": "LAB-T07",
+  "topicId": "T07",
+  "title": "Four-verdict replication classifier & adversarial red-team stress tests",
+  "prompt": "Run lab/replication_lab.py to classify four distinct replication outcomes (implementation error, unavailable sample, underpowered result, evidence against claim) and execute adversarial stress tests (+1 bar lag, 2x cost shock, removing best days, and challenger beta check).",
+  "script": "lab/replication_lab.py",
+  "checkScript": "lab/check.mjs"
+}

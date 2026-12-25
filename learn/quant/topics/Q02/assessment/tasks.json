@@ -1,0 +1,87 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-Q02.X1",
+      "prompt": "Impact per share is k times the slice size with k = 0.000002. Compare the cost of selling 60,000 shares at once and in three equal slices. What happens to a linear permanent impact cost?",
+      "title": "Slicing cuts temporary impact",
+      "fields": [
+        {
+          "name": "atOnce",
+          "label": "Temporary cost selling all at once",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "threeSlices",
+          "label": "Temporary cost in three equal slices",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "permanent",
+          "label": "Effect on linear permanent impact cost",
+          "type": "choice",
+          "options": [
+            "Unchanged",
+            "Cut by two thirds",
+            "Tripled"
+          ]
+        }
+      ],
+      "hints": [
+        "Multiply slice size by its temporary impact per share and by the number of slices.",
+        "Compare how quadratic temporary cost responds to splitting versus linear permanent impact."
+      ]
+    },
+    {
+      "id": "QT-Q02.X2",
+      "prompt": "Two periods, 100 units, k = 1 now and expected 3 later. How much is sold now? Then, with constant k = 0.02 and an expected fall of 0.4, how much?",
+      "title": "Two-period optimal selling",
+      "fields": [
+        {
+          "name": "nowVaryK",
+          "label": "Amount sold now (k = 1 now, 3 later)",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "nowDrift",
+          "label": "Amount sold now (constant k = 0.02, drop 0.4)",
+          "type": "number",
+          "unit": "units"
+        }
+      ],
+      "hints": [
+        "With varying temporary impact, split inversely to the cost parameter so marginal costs match.",
+        "With an expected price drop, pull extra volume forward to balance impact savings against drift loss."
+      ]
+    },
+    {
+      "id": "QT-Q02.X3",
+      "prompt": "A seller's plan is 50, 26, 14, 10. A colleague says it is inefficient because equal slices cost less. Give the reply and say what would show the plan was chosen with hindsight.",
+      "title": "Front-loading vs risk",
+      "fields": [
+        {
+          "name": "reply",
+          "label": "Best reply to the colleague",
+          "type": "choice",
+          "options": [
+            "It trades higher expected impact for lower price-path risk",
+            "It is strictly suboptimal in every respect"
+          ]
+        },
+        {
+          "name": "hindsight",
+          "label": "What would show the plan was chosen with hindsight?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare total expected impact against how long inventory remains exposed to price swings.",
+        "Ask whether the risk aversion parameter was chosen before seeing the outcome."
+      ]
+    }
+  ]
+}

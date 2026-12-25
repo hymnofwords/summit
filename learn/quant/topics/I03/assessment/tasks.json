@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I03.X1",
+      "prompt": "A spread follows x(t) = 0.8 x(t-1) + noise with standard deviation 1. Give its long-run variance and half-life.",
+      "fields": [
+        {
+          "name": "var",
+          "label": "Long-run variance",
+          "type": "number"
+        },
+        {
+          "name": "half",
+          "label": "Half-life",
+          "type": "number",
+          "unit": "steps"
+        }
+      ],
+      "hints": [
+        "In the long run the variance stays the same: V = 0.64 V + 1.",
+        "After how many steps is 0.8 to that power equal to one half?"
+      ]
+    },
+    {
+      "id": "QT-I03.X2",
+      "prompt": "An ADF test on 60 daily points does not reject. A colleague says the series is therefore a random walk. Answer.",
+      "hints": [
+        "What does a test tell you when it does not reject?",
+        "Could a series that returns very slowly look like a random walk over 60 days?"
+      ]
+    },
+    {
+      "id": "QT-I03.X3",
+      "prompt": "A study regresses 12-month returns, sampled monthly over 20 years, on a ratio and reports t = 5. What do you question? How many non-overlapping observations does the sample really hold?",
+      "fields": [
+        {
+          "name": "independent",
+          "label": "Non-overlapping 12-month observations",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Two results that start a month apart share eleven of their twelve months.",
+        "How many separate years fit into 20 years?"
+      ]
+    }
+  ]
+}

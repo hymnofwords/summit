@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N05.X1": {
+      "answer": "d1 about -0.249, d2 about -0.461; call about 2.71, put about 6.62",
+      "working": "P = C - 50 + 55 e^(-0.02) = C + 3.911.",
+      "needs": "Both prices consistent with parity.",
+      "fields": {
+        "d1": {
+          "value": -0.24895,
+          "tolerance": 0.002
+        },
+        "d2": {
+          "value": -0.461082,
+          "tolerance": 0.002
+        },
+        "call": {
+          "value": 2.705728,
+          "tolerance": 0.02
+        },
+        "put": {
+          "value": 6.616655,
+          "tolerance": 0.02
+        }
+      }
+    },
+    "QT-N05.X2": {
+      "answer": "No",
+      "working": "Lower bound 100 - 90 e^(-0.05) = 14.39 exceeds 13.",
+      "needs": "States the bound and suspects data.",
+      "fields": {
+        "floor": {
+          "value": 14.389352,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 10,
+              "feedback": "Discount the strike before subtracting it."
+            }
+          ]
+        }
+      }
+    },
+    "QT-N05.X3": {
+      "answer": "Dividend or borrow cost, and the rate (the forward)",
+      "working": "Parity links them, so the gap signals a wrong forward, a stale quote or early exercise.",
+      "needs": "Forward explanation."
+    }
+  }
+}

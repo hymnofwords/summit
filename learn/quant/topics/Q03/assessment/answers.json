@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-Q03.X1": {
+      "answer": "+0.014; break-even 0.5",
+      "working": "-0.004 + 0.018; -0.01q + 0.03(1-q) = 0.01.",
+      "needs": "Both.",
+      "fields": {
+        "expectedCost": {
+          "value": 0.014,
+          "tolerance": 0.001
+        },
+        "breakEven": {
+          "value": 0.5,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-Q03.X2": {
+      "answer": "Queue ahead ignored; remainder is free",
+      "working": "Require volume beyond the queue and force the rest at a realistic price.",
+      "needs": "Both repairs.",
+      "fields": {
+        "errors": {
+          "value": "Ignores queue ahead of you and treats unfilled remainder at close as free",
+          "misconceptions": [
+            {
+              "value": "Overestimates fees",
+              "feedback": "Touching a limit price does not guarantee you reached the front of the queue."
+            }
+          ]
+        }
+      }
+    },
+    "QT-Q03.X3": {
+      "answer": "5,000",
+      "working": "q = 0.1 (45,000 + q).",
+      "needs": "Includes own volume.",
+      "fields": {
+        "shares": {
+          "value": 5000,
+          "misconceptions": [
+            {
+              "value": 4500,
+              "feedback": "Include your own order in total market volume before taking the participation share."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

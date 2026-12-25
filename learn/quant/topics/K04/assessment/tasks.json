@@ -1,0 +1,44 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K04.X1",
+      "prompt": "A fund returns 9% above cash. Market beta 0.8 with premium 5%, value beta 0.5 with premium 4%. Residual volatility 12% over 9 years. Give alpha, its standard error and a view.",
+      "fields": [
+        {
+          "name": "alpha",
+          "label": "Alpha",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "se",
+          "label": "Standard error",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Take off what the two exposures explain.",
+        "The error shrinks with the root of the number of years. How many errors is the alpha away from zero?"
+      ]
+    },
+    {
+      "id": "QT-K04.X2",
+      "prompt": "Give a risk explanation and a behaviour explanation for high returns to shares with low recent volatility or any other pattern you choose, and one test that separates them.",
+      "hints": [
+        "One story needs investors to be paid for something unpleasant. The other needs them to make the same mistake again and again.",
+        "Find a period in which the two stories expect different results."
+      ]
+    },
+    {
+      "id": "QT-K04.X3",
+      "prompt": "A database average of hedge fund returns is used as the expected return. Name two biases.",
+      "hints": [
+        "Which funds are no longer in the database?",
+        "A fund joins after some good years. Which years does it bring along?"
+      ]
+    }
+  ]
+}

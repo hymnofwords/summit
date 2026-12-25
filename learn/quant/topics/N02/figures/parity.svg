@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210">
+<title>Long call plus short put equals price minus strike</title>
+<line x1="30" y1="100" x2="170" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="30" y1="100" x2="100.0" y2="100" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="100.0" y1="100" x2="170" y2="51.0" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="100.0" y1="96" x2="100.0" y2="104" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="100.0" y="118" font-size="12" text-anchor="middle" fill="var(--dg-muted)">K</text>
+<text x="100.0" y="192" font-size="13" text-anchor="middle" fill="var(--dg-text)">long call</text>
+<text x="200" y="105" font-size="24" text-anchor="middle" fill="var(--dg-text)">+</text>
+<line x1="230" y1="100" x2="370" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="230" y1="149.0" x2="300.0" y2="100" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="300.0" y1="100" x2="370" y2="100" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="300.0" y1="96" x2="300.0" y2="104" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="300.0" y="118" font-size="12" text-anchor="middle" fill="var(--dg-muted)">K</text>
+<text x="300.0" y="192" font-size="13" text-anchor="middle" fill="var(--dg-text)">short put</text>
+<text x="400" y="105" font-size="24" text-anchor="middle" fill="var(--dg-text)">=</text>
+<line x1="430" y1="100" x2="570" y2="100" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="430" y1="149.0" x2="570" y2="51.0" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="500.0" y1="96" x2="500.0" y2="104" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="500.0" y="118" font-size="12" text-anchor="middle" fill="var(--dg-muted)">K</text>
+<text x="500.0" y="192" font-size="13" text-anchor="middle" fill="var(--dg-text)">price − strike</text>
+</svg>

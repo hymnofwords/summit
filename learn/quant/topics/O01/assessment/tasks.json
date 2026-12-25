@@ -1,0 +1,107 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-O01.X1",
+      "prompt": "Discount rates 4.00% (1y) and 4.50% (2y), first floating rate 4.40%, two year par rate 5.00%. You pay fixed 4.70% on 2,000,000. Find the second forward rate and the value.",
+      "title": "Two-year swap valuation",
+      "fields": [
+        {
+          "name": "forwardPct",
+          "label": "Second-year forward rate",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "value",
+          "label": "Swap value to pay-fixed party",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Build the two discount factors from the annual zero rates, then solve the par swap equation using the first floating rate.",
+        "For a pay-fixed party, compare the market par rate with your fixed rate and discount the annuity."
+      ]
+    },
+    {
+      "id": "QT-O01.X2",
+      "prompt": "Interest on 5,000,000 at 6% for a 92 day period under actual/360 and 30/360 (90 days). Why does it matter?",
+      "title": "Day-count convention",
+      "fields": [
+        {
+          "name": "act360",
+          "label": "Interest under Actual/360",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "thirty360",
+          "label": "Interest under 30/360 (90 days)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Why does the day-count convention matter?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply notional by annual rate and the exact day-count fraction for each convention.",
+        "Check how a different denominator shifts accrued cash on a large balance."
+      ]
+    },
+    {
+      "id": "QT-O01.X3",
+      "prompt": "A desk reports total DV01 of zero and says it has no rate risk. Give a scenario that disproves this.",
+      "title": "Zero DV01 is not zero risk",
+      "fields": [
+        {
+          "name": "scenario",
+          "label": "Which curve move disproves zero rate risk?",
+          "type": "choice",
+          "options": [
+            "Short rates and long rates move in opposite directions",
+            "All rates rise by 1 bp together"
+          ]
+        },
+        {
+          "name": "details",
+          "label": "Describe a concrete offsetting-bucket loss.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Total DV01 measures only an equal shift across every maturity at once.",
+        "Consider a curve twist or steepener where short and long rates move opposite ways."
+      ]
+    },
+    {
+      "id": "QT-O01.X4",
+      "prompt": "Separate the discount risk and the reset risk of a new pay-fixed swap the day before its first floating rate is set.",
+      "title": "Reset risk vs discount risk",
+      "fields": [
+        {
+          "name": "largerAtStart",
+          "label": "Which risk is larger right before the first reset on a new par swap?",
+          "type": "choice",
+          "options": [
+            "Reset risk",
+            "Discount risk"
+          ]
+        },
+        {
+          "name": "separation",
+          "label": "Explain the difference between the two risks.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "A newly struck par swap starts close to zero net present value.",
+        "Compare the sensitivity of discounting fixed cash flows against the upcoming floating reset."
+      ]
+    }
+  ]
+}

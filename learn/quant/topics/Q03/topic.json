@@ -1,0 +1,30 @@
+{
+  "id": "Q03",
+  "appId": "QT-Q03",
+  "version": 1,
+  "title": "Mixing limit and market orders",
+  "needs": [
+    "Q02",
+    "P08"
+  ],
+  "skill": "Decide between waiting and crossing by counting fills, missed trades, bad fills and the forced finish, with nothing left out.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S05",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB, no page numbers. Passages read by search, not whole chapters: ch 1 percentiles, queueing delays, load tests that keep sending, why percentiles must not be averaged; ch 11 dropping, buffering and backpressure."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287
+      ],
+      "note": "Chapter 14: price and time priority, order book examples. Section 14.2 on sources of latency and bursts of messages was read by search. It does not cover program data structures."
+    },
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB, no page numbers. Start of chapter 20: vectorisation, single thread against multiprocessing, splitting work into parts. It does not cover queues or event loops."
+    }
+  ],
+  "claims": [
+    {
+      "id": "S05-C1",
+      "lesson": "QT-S05.01",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "A step can save at most its own share of the total; delay in a backtest is an added number and not a measurement."
+    },
+    {
+      "id": "S05-C2",
+      "lesson": "QT-S05.02",
+      "sourceType": "book",
+      "sourceCode": "BK50.14",
+      "disposition": "teach",
+      "claim": "Waiting orders are ranked by price and then by time."
+    },
+    {
+      "id": "S05-C3",
+      "lesson": "QT-S05.02",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Python 3.12, 64-bit: a list of one million floats takes 32.4 MB, a NumPy array 8 MB."
+    },
+    {
+      "id": "S05-C4",
+      "lesson": "QT-S05.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.20",
+      "disposition": "teach",
+      "claim": "Vectorised code replaces slow loops; independent parts of a job can run on several processors."
+    },
+    {
+      "id": "S05-C5",
+      "lesson": "QT-S05.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.11",
+      "disposition": "teach",
+      "claim": "A full queue means buffering, dropping or backpressure. The first source of this lesson does not cover this."
+    },
+    {
+      "id": "S05-C6",
+      "lesson": "QT-S05.04",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "A queue of 600,000 at 30,000 a second makes prices 20 seconds old although nothing is lost."
+    },
+    {
+      "id": "S05-C7",
+      "lesson": "QT-S05.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.01",
+      "disposition": "teach",
+      "claim": "Percentiles describe slow responses better than the average; averaging percentiles is meaningless; waiting requests must be counted."
+    },
+    {
+      "id": "S05-C8",
+      "lesson": "QT-S05.05",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Dropping three messages from each of 30 random tapes left the fills unchanged on 16 of them."
+    },
+    {
+      "id": "S05-S_BK50_13",
+      "lesson": "QT-S05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.13",
+      "disposition": "link",
+      "destination": "QT-Q05",
+      "claim": "Supporting unit BK50.13 (Chapter 13 An Introduction to High-Speed and High-Frequency Trading, PDF 275) — \"Narang · PDF 275\". Primary teaching lives in QT-Q05; S05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S05-S_BK50_15",
+      "lesson": "QT-S05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.15",
+      "disposition": "link",
+      "destination": "QT-Q05",
+      "claim": "Supporting unit BK50.15 (Chapter 15 High-Frequency Trading, PDF 303) — \"Narang · PDF 303\". Primary teaching lives in QT-Q05; S05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S05-S_BK20_01",
+      "lesson": "QT-S05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK20.01",
+      "disposition": "link",
+      "destination": "QT-C02",
+      "claim": "Supporting unit BK20.01 (1. Electronic Markets and the Limit Order Book, PDF 21) — \"Cartea et al. · PDF 21\". Primary teaching lives in QT-C02; S05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S05-S_BK20_03",
+      "lesson": "QT-S05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK20.03",
+      "disposition": "link",
+      "destination": "QT-P02",
+      "claim": "Supporting unit BK20.03 (3. Empirical and Statistical Evidence: Prices and Returns, PDF 56) — \"Cartea et al. · PDF 56\". Primary teaching lives in QT-P02; S05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S05-S_BK35_21",
+      "lesson": "QT-S05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.21",
+      "disposition": "link",
+      "destination": "QT-R09",
+      "claim": "Supporting unit BK35.21 (Chapter 21 Brute Force and Quantum Computers, EPUB 21 (text00004.html#filepos0001074501)) — \"López de Prado · EPUB 21\". Primary teaching lives in QT-R09; S05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S05-S_BK35_22",
+      "lesson": "QT-S05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.22",
+      "disposition": "link",
+      "destination": "QT-R09",
+      "claim": "Supporting unit BK35.22 (Chapter 22 High-Performance Computational Intelligence and Forecasting Technologies, EPUB 22 (text00004.html#filepos0001099298)) — \"López de Prado · EPUB 22\". Primary teaching lives in QT-R09; S05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "All times in the lessons are invented except the measured ones named in the lab solution.",
+    "The percentile used is the value at place ceil(p x n / 100) in the sorted list.",
+    "The random tapes are synthetic and gentler than a real market."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "Times were measured on one computer, in two runs.",
+    "The matcher has no order changes, hidden orders or auctions."
+  ],
+  "note": " Local supplement: S05 references BK37.11 for operational/system context."
+}

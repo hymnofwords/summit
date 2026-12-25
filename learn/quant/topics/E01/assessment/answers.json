@@ -1,0 +1,82 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E01.X1": {
+      "answer": "13/18",
+      "working": "Ordered: 9 x 8 = 72 draws, same colour 12 + 6 + 2 = 20, different 52/72. Unordered: 36 pairs, same colour 6 + 3 + 1 = 10, different 26/36. Tempting space: the six colour pairs treated as equal, giving 3/6 = 1/2.",
+      "needs": "Both routes agree at 13/18 and a named nonuniform space with its wrong answer.",
+      "fields": {
+        "differ": {
+          "value": 0.722222222222,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.5,
+              "feedback": "The six colour pairs are not equally likely."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E01.X2": {
+      "answer": "12000; 2000",
+      "working": "6 x 5 x 4 x 10 x 10 = 12000. If letter order is irrelevant, 6 choose 3 = 20, times 100 = 2000.",
+      "needs": "Both counts with the product rule, and division by 3! for the second.",
+      "fields": {
+        "ordered": {
+          "value": 12000,
+          "misconceptions": [
+            {
+              "value": 21600,
+              "feedback": "The three letters must be different."
+            }
+          ]
+        },
+        "unordered": {
+          "value": 2000
+        }
+      }
+    },
+    "QT-E01.X3": {
+      "answer": "37/42",
+      "working": "9 choose 4 = 126 groups; no engineer 6 choose 4 = 15; 111/126 = 37/42. The colleague gets 3 x 56 = 168, more than the total, because a group with two engineers is counted twice and one with three is counted three times.",
+      "needs": "Complement used and the repeated counting explained.",
+      "fields": {
+        "atLeast": {
+          "value": 0.880952380952,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 1.33333333333,
+              "feedback": "A chance cannot be above 1. Some groups are counted more than once."
+            },
+            {
+              "value": 0.119047619048,
+              "feedback": "That is the chance of no engineer."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E01.X4": {
+      "answer": "74",
+      "working": "Singles 50 + 33 + 20 = 103; pairs by 12, 20, 30: 16 + 10 + 6 = 32; triple by 60: 3. 103 - 32 + 3 = 74.",
+      "needs": "Least common multiples used for overlaps and the triple added back.",
+      "fields": {
+        "count": {
+          "value": 74,
+          "misconceptions": [
+            {
+              "value": 103,
+              "feedback": "Take off the numbers counted twice."
+            },
+            {
+              "value": 71,
+              "feedback": "Numbers in all three sets were taken off once too often. Add them back."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

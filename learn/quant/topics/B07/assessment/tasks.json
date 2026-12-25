@@ -1,0 +1,96 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B07",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-B07.X1",
+      "title": "Spot silent row multiplication and cross-symbol return bleed",
+      "kind": "transfer",
+      "prompt": "A daily prices table has 3 rows for AAPL and 2 rows for MSFT (5 rows total). A reference table accidentally has 2 rows for AAPL and 1 row for MSFT. Calculate: (1) how many total rows an unguarded left merge produces, (2) how many extra duplicate rows were silently invented, (3) how many rows a valid many_to_one merge must produce after fixing the reference table, and (4) how many NaN return entries appear when you run groupby('symbol')['close'].pct_change(fill_method=None) on the sorted 5-row price table (no missing quotes). Explain in one sentence why absent quotes must NOT be replaced with 0.",
+      "fields": [
+        {
+          "name": "unguardedRows",
+          "label": "Total rows from unguarded left merge",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "extraRows",
+          "label": "Extra rows invented by duplicate AAPL key",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "validRows",
+          "label": "Expected rows after fixing ref table (many_to_one)",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "nanReturnCount",
+          "label": "NaN returns from grouped pct_change (2 symbols)",
+          "type": "number",
+          "unit": "entries"
+        },
+        {
+          "name": "whyNoFillZero",
+          "label": "Why must we NOT replace a missing quote with 0?",
+          "type": "text",
+          "placeholder": "Describe the fake return..."
+        }
+      ],
+      "hints": [
+        "AAPL matches 3 * 2 = 6 rows; MSFT matches 2 * 1 = 2 rows.",
+        "Extra invented rows = unguarded total - original 5 rows.",
+        "Each symbol starts fresh in groupby, so 1 NaN per symbol."
+      ],
+      "rubric": [
+        "Says that 0 is a real price value, while a missing quote means that no price is known.",
+        "Says what it would do to returns: a false loss of 100 percent on the gap, and a division by zero on the next day."
+      ]
+    },
+    {
+      "id": "QT-B07.X2",
+      "title": "A profit report that grew after a join",
+      "kind": "transfer",
+      "prompt": "A long table holds daily profit and loss.\n\nSymbol A: +120, −40, +30\nSymbol B: +60, +10\nSymbol C: −25\n\nYou join sector names to it with a left join on symbol and no validation. In the sector table, A appears twice (Energy and Transport), and B and C appear once.\n\n(a) What is the true total profit, how many rows does the joined table have, and what total does it show?\n\n(b) A colleague says: \"Just call drop_duplicates() on the joined table and the total is right again.\" Judge that repair and give a better one.",
+      "fields": [
+        {
+          "name": "trueTotal",
+          "label": "True total profit (signed)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "joinedRows",
+          "label": "Rows after the join",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "joinedTotal",
+          "label": "Total profit in the joined table (signed)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "repair",
+          "label": "Does drop_duplicates() repair it? What would you do?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Add the six values first.",
+        "Each row of A meets both sector rows.",
+        "Look at two joined rows that come from the same row of A. Are they equal in every column?"
+      ],
+      "rubric": [
+        "Says that drop_duplicates() does not help here, because the repeated rows have different sectors and are not equal.",
+        "Notes that dropping duplicates can also delete two real rows that happen to be equal.",
+        "Gives a repair before the join: decide on one sector per symbol, then join with validate=\"many_to_one\" and compare the total before and after."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F01.X1",
+      "prompt": "Returns 1, 2, -1, 0, 2, -16. Give mean, median and the mean without the worst value. What would you do before removing it?",
+      "fields": [
+        {
+          "name": "mean",
+          "label": "Mean (a loss is negative)",
+          "type": "number"
+        },
+        {
+          "name": "median",
+          "label": "Median (1 decimal)",
+          "type": "number"
+        },
+        {
+          "name": "trimmed",
+          "label": "Mean without the worst value (1 decimal)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What would you do before removing the worst value?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Add all six for the mean. Put them in order for the median.",
+        "Which single day carries the result, and what happened on it?"
+      ]
+    },
+    {
+      "id": "QT-F01.X2",
+      "prompt": "Your data holds 20 years of monthly returns for 50 currencies. What is one row, and why is the evidence less than 12,000 independent observations?",
+      "hints": [
+        "Name the two things you need to know to find one number in the table.",
+        "On a day when the dollar jumps, how many of the 50 currencies tell you something new?"
+      ]
+    },
+    {
+      "id": "QT-F01.X3",
+      "prompt": "A study finds that companies with more board members earn more. Give a confounder and say what would be needed to show cause.",
+      "hints": [
+        "What else is different about firms that have large boards?",
+        "What would you have to do with the boards to be sure of the cause?"
+      ]
+    },
+    {
+      "id": "QT-F01.X4",
+      "prompt": "A crypto backtest uses the 30 largest coins as of today over five past years. Name the bias, its likely direction and the fix.",
+      "hints": [
+        "Which coins from five years ago are missing from today's list?",
+        "Who could have known today's list five years ago?"
+      ]
+    }
+  ]
+}

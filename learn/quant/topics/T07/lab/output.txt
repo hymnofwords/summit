@@ -1,0 +1,11 @@
+sheet_a: range=(0.18, 0.42) SUPPORTS_POSITIVE_EDGE CLAIM_ABOVE_RANGE
+sheet_b: range=(-0.28, 1.28) UNDERPOWERED_RESULT CLAIM_INSIDE_RANGE
+sheet_c: range=(-0.34, 0.44) EVIDENCE_AGAINST_CLAIM CLAIM_ABOVE_RANGE
+sheet_d: range=(0.31, 1.09) SUPPORTS_POSITIVE_EDGE CLAIM_INSIDE_RANGE
+dated_as_claimed: mean=1.208 se=0.424 range=(0.28, 2.14) units=15 net_mean=1.083 without_best_two=0.900
+dated_one_month_later: mean=0.625 se=0.526 range=(-0.53, 1.78) units=15 net_mean=0.500 without_best_two=0.200
+dated_always_long: mean=0.292 se=0.552 range=(-0.92, 1.51) units=1 net_mean=0.283 without_best_two=-0.200
+verdicts: bug=IMPLEMENTATION_ERROR sample=UNAVAILABLE_SAMPLE power=UNDERPOWERED_RESULT against=EVIDENCE_AGAINST_CLAIM
+red_team: full_sr=1.65 drop_best3_sr=-1.83 net_1x=0.86 net_2x=0.07
+challenger_incremental_alpha=0.002
+T07 replication_lab.py PASS

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 178">
+<title>Growing and discounting at 10 per cent over two years</title>
+<line x1="60" y1="85" x2="440" y2="85" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<circle cx="60" cy="85" r="5" fill="var(--dg-accent)"/>
+<circle cx="440" cy="85" r="5" fill="var(--dg-accent)"/>
+<text x="60" y="104" font-size="13" text-anchor="middle" fill="var(--dg-muted)">today</text>
+<text x="440" y="104" font-size="13" text-anchor="middle" fill="var(--dg-muted)">2 years</text>
+<text x="250" y="40" font-size="14" text-anchor="middle" fill="var(--dg-text)">grow: 100 becomes 121</text>
+<path d="M80 62 Q250 40 420 62" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="412" y="66" font-size="16" fill="var(--dg-accent)">→</text>
+<path d="M80 128 Q250 150 420 128" fill="none" stroke="var(--dg-muted)" stroke-width="1.6"/>
+<text x="72" y="132" font-size="16" fill="var(--dg-accent)">←</text>
+<text x="250" y="166" font-size="14" text-anchor="middle" fill="var(--dg-text)">discount: 100 then is 82.64 now</text>
+</svg>

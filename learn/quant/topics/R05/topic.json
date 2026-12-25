@@ -1,0 +1,33 @@
+{
+  "id": "R05",
+  "appId": "QT-R05",
+  "area": "R",
+  "title": "Explanations and unsupervised structure",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 25,
+  "requires": [
+    "R04",
+    "I07"
+  ],
+  "summary": "Read what a model relies on without mistaking it for a cause. Measure importance by shuffling columns, see how twin columns hide each other and shuffle them as a group, treat missing values and units with care before clustering or PCA, and align signs and group numbers before comparing two periods.",
+  "figures": [
+    {
+      "file": "figures/correlated-importance.svg",
+      "alt": "Bar chart contrasting single-feature permutation importance diluted across two cloned correlated signals versus grouped clustered importance revealing the true combined predictive power."
+    },
+    {
+      "file": "figures/pca-sign-align.svg",
+      "alt": "Two side-by-side PCA loading plots from Fold 1 and Fold 2 showing arbitrary eigenvector sign flips (+v vs -v) and how aligning signs and matching cluster IDs prevents fake factor reversals."
+    }
+  ],
+  "exitCheck": "Distinguish predictive reliance from causal explanation. Align cluster labels and factor signs across re-fits.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

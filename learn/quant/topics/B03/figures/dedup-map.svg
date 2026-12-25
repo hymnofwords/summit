@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 236" role="img">
+<title>Four rows. F1 is new and kept. F1 again with the same contents is skipped. F2 at the same price is new and kept. F1 with another quantity stops the program</title>
+<text x="130" y="24" font-size="13" text-anchor="middle" fill="var(--dg-muted)">Row that arrives</text>
+<text x="372" y="24" font-size="13" text-anchor="middle" fill="var(--dg-muted)">What the table of IDs says</text>
+<text x="610" y="24" font-size="13" text-anchor="middle" fill="var(--dg-muted)">Decision</text>
+<rect x="20" y="38" width="220" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="48" y="62" font-size="14" text-anchor="middle" fill="var(--dg-accent)">F1</text>
+<text x="150" y="62" font-size="13" text-anchor="middle" fill="var(--dg-text)">buy 1 at 7.00</text>
+<line x1="240.0" y1="57.0" x2="282.0" y2="57.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="57.0" x2="273.9" y2="53.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="57.0" x2="273.9" y2="60.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="286" y="38" width="172" height="38" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="372" y="62" font-size="13" text-anchor="middle" fill="var(--dg-text)">new ID</text>
+<line x1="458.0" y1="57.0" x2="540.0" y2="57.0" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="540.0" y1="57.0" x2="531.9" y2="53.1" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="540.0" y1="57.0" x2="531.9" y2="60.9" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="610" y="63" font-size="16" text-anchor="middle" fill="var(--dg-ok)">keep</text>
+<rect x="20" y="86" width="220" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="48" y="110" font-size="14" text-anchor="middle" fill="var(--dg-accent)">F1</text>
+<text x="150" y="110" font-size="13" text-anchor="middle" fill="var(--dg-text)">buy 1 at 7.00</text>
+<line x1="240.0" y1="105.0" x2="282.0" y2="105.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="105.0" x2="273.9" y2="101.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="105.0" x2="273.9" y2="108.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="286" y="86" width="172" height="38" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="372" y="110" font-size="13" text-anchor="middle" fill="var(--dg-text)">F1 said the same</text>
+<line x1="458.0" y1="105.0" x2="540.0" y2="105.0" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="540.0" y1="105.0" x2="531.9" y2="101.1" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="540.0" y1="105.0" x2="531.9" y2="108.9" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="610" y="111" font-size="16" text-anchor="middle" fill="var(--dg-muted)">skip</text>
+<rect x="20" y="134" width="220" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="48" y="158" font-size="14" text-anchor="middle" fill="var(--dg-accent)">F2</text>
+<text x="150" y="158" font-size="13" text-anchor="middle" fill="var(--dg-text)">buy 1 at 7.00</text>
+<line x1="240.0" y1="153.0" x2="282.0" y2="153.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="153.0" x2="273.9" y2="149.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="153.0" x2="273.9" y2="156.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="286" y="134" width="172" height="38" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="372" y="158" font-size="13" text-anchor="middle" fill="var(--dg-text)">new ID</text>
+<line x1="458.0" y1="153.0" x2="540.0" y2="153.0" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="540.0" y1="153.0" x2="531.9" y2="149.1" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="540.0" y1="153.0" x2="531.9" y2="156.9" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="610" y="159" font-size="16" text-anchor="middle" fill="var(--dg-ok)">keep</text>
+<rect x="20" y="182" width="220" height="38" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="48" y="206" font-size="14" text-anchor="middle" fill="var(--dg-accent)">F1</text>
+<text x="150" y="206" font-size="13" text-anchor="middle" fill="var(--dg-text)">buy 2 at 7.00</text>
+<line x1="240.0" y1="201.0" x2="282.0" y2="201.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="201.0" x2="273.9" y2="197.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="282.0" y1="201.0" x2="273.9" y2="204.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="286" y="182" width="172" height="38" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="372" y="206" font-size="13" text-anchor="middle" fill="var(--dg-text)">F1 said buy 1</text>
+<line x1="458.0" y1="201.0" x2="540.0" y2="201.0" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="540.0" y1="201.0" x2="531.9" y2="197.1" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="540.0" y1="201.0" x2="531.9" y2="204.9" stroke="var(--dg-bad)" stroke-width="2"/>
+<text x="610" y="207" font-size="16" text-anchor="middle" fill="var(--dg-bad)">stop</text>
+</svg>

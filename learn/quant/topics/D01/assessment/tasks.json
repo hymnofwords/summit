@@ -1,0 +1,173 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D01.X1",
+      "prompt": "Each unit makes 0.45. A commission of 9 is taken, then you keep 75% of the positive result. For 200 units, give the net amount. Then give the amount if the two deductions are swapped, and say why they differ. A later step takes the logarithm of the amount after commission: which sizes can it accept?",
+      "fields": [
+        {
+          "name": "net",
+          "label": "Net amount for 200 units (2 decimals)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "swapped",
+          "label": "Amount with the two deductions swapped (2 decimals)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "bound",
+          "label": "The logarithm accepts sizes above this number",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "why",
+          "label": "Why do the two orders differ?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "That takes the commission after keeping 75%. The commission comes off first.",
+        "The amount after commission must be above zero, not the size."
+      ]
+    },
+    {
+      "id": "QT-D01.X2",
+      "prompt": "A fee is 0.15% of the whole order below 20,000 and 0.12% of the whole order from 20,000 upwards. Give the left limit, the right limit and the value at 20,000. Rewrite the schedule so it has no jump, keeping both rates, and say whether your version has a derivative at 20,000.",
+      "fields": [
+        {
+          "name": "left",
+          "label": "Left limit of the fee at 20,000",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "right",
+          "label": "Right limit of the fee at 20,000",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "at",
+          "label": "Fee at exactly 20,000",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "The rewritten schedule, and whether it has a derivative at 20,000",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Come up to 20,000 from below with one rate and from above with the other.",
+        "To remove the jump, let the lower rate apply only to the part above 20,000."
+      ]
+    },
+    {
+      "id": "QT-D01.X3",
+      "prompt": "25,000 is paid in 4 years and the rate is 6%. Find the value today, its derivative with respect to the rate by hand, and a central difference check with h = 0.001. State the change per basis point in words. What would go wrong with h = 10^-18, and why?",
+      "fields": [
+        {
+          "name": "pv",
+          "label": "Value today (2 decimals)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "slope",
+          "label": "Derivative with respect to the rate (nearest whole number)",
+          "type": "number"
+        },
+        {
+          "name": "perBp",
+          "label": "Change in value per basis point (2 decimals, a fall is negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "The central difference check, and what goes wrong with h = 10^-18",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write the value as 25,000 × (1 + r) to the power −4 and differentiate.",
+        "How many digits does a computer keep? Is 0.06 plus something that tiny still a different number?"
+      ]
+    },
+    {
+      "id": "QT-D01.X4",
+      "prompt": "(a) The price for selling q units is 80 - 0.02q. At q = 1,500, what is the price and what does one more unit add to revenue? Explain the gap. (b) Differentiate 800(1 + r/2)^6 with respect to r and evaluate at r = 0.08.",
+      "fields": [
+        {
+          "name": "price",
+          "label": "Price at q = 1,500",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "marginal",
+          "label": "What one more unit adds to revenue, from the derivative",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "slope",
+          "label": "Derivative in part (b) (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Explain the gap between the price and the extra revenue",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "One more unit also lowers the price on all the other units.",
+        "Do not forget the inner derivative of r/2."
+      ]
+    },
+    {
+      "id": "QT-D01.X5",
+      "prompt": "(a) A pool holds 400 shares and 10,000 cash and keeps their product fixed. Use implicit differentiation to find the current price per share, then find the exact cost of taking 10 shares. (b) A payoff is min(max(S - 90, 0), 20). Where does it have no derivative? Give the slope on each side of those points.",
+      "fields": [
+        {
+          "name": "price",
+          "label": "Current price per share",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "cost",
+          "label": "Exact cost of taking 10 shares (2 decimals)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "kinkLow",
+          "label": "Lower value of S with no derivative",
+          "type": "number"
+        },
+        {
+          "name": "kinkHigh",
+          "label": "Higher value of S with no derivative",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "The implicit differentiation, and the slope on each side of the kinks",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "(a) If x times y never changes, what does a small rise in x do to y? (b) Draw the payoff and look for corners.",
+        "(a) For ten shares, work out how much cash the pool must hold afterwards. (b) Read the slope just left and just right of each corner."
+      ]
+    }
+  ]
+}

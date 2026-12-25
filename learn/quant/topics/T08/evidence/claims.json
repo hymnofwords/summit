@@ -1,0 +1,90 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "T08",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        211,
+        233,
+        253
+      ],
+      "note": "Research design, pitfalls, and governance verified at PDF p211, p233, p253."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB OEBPS/ch12.html verified present for end-to-end lineage and systems defence."
+    },
+    {
+      "code": "BK23",
+      "sha256Match": true,
+      "pagesRead": [
+        259
+      ],
+      "note": "Ch 15 Conclusion verified at PDF p259."
+    }
+  ],
+  "claims": [
+    {
+      "id": "T08-C1",
+      "lesson": "QT-T08.01",
+      "sourceType": "book",
+      "sourceCode": "BK50.12",
+      "disposition": "teach",
+      "claim": "Framing an unfamiliar mandate charter with hard limits and investable benchmark (BK50 p253)."
+    },
+    {
+      "id": "T08-C2",
+      "lesson": "QT-T08.02",
+      "sourceType": "book",
+      "sourceCode": "BK50.10",
+      "disposition": "teach",
+      "claim": "Pre-registering hypotheses, data hashes, search budgets, holdouts, and kill criteria before testing (BK50 p211)."
+    },
+    {
+      "id": "T08-C3",
+      "lesson": "QT-T08.03",
+      "sourceType": "book",
+      "sourceCode": "BK50.11",
+      "disposition": "teach",
+      "claim": "Integrating research and execution/risk/OMS desks in one reproducible end-to-end pipeline (BK50 p233)."
+    },
+    {
+      "id": "T08-C4",
+      "lesson": "QT-T08.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.12",
+      "disposition": "teach",
+      "claim": "Zero unresolved critical errors, zero hidden data dependencies, and zero misleading live-performance claims (BK37 ch12)."
+    },
+    {
+      "id": "T08-C5",
+      "lesson": "QT-T08.05",
+      "sourceType": "book",
+      "sourceCode": "BK23.15",
+      "disposition": "teach",
+      "claim": "Publishing honest positive or negative results with preserved dissent, explicit limits, and prioritized next tests (BK23 p259)."
+    },
+    {
+      "id": "T08-S_BK14_15",
+      "lesson": "QT-T08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.15",
+      "disposition": "link",
+      "destination": "QT-J08",
+      "claim": "Supporting unit BK14.15 (Chapter Fifteen. Staunch Systems Trader, EPUB 15 (Autopilot_ebook-25.xhtml#_idParaDest-111)) — \"Systematic Trading · EPUB 15\". Primary teaching lives in QT-J08; T08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic defence packets verify zero-tolerance blocker enforcement, honest negative-result acceptance, and preserved dissent logging."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

@@ -1,0 +1,12 @@
+B09 repro_report.py PASS · shuffled rows produce byte-identical audit, table & gapped chart
+summary_sha256: b747397a95e6abea
+
+worksheet summary.csv
+symbol,n_obs,n_missing,mean,median,std,min,max,unit,as_of_date
+LUMO,5,1,29.76,29.4,1.4859,28.2,31.6,SIM,2026-11-16
+NOVA,2,0,7.35,7.35,0.2121,7.2,7.5,SIM,2026-11-16
+rows 8 | blank prices 1 | pieces of line for LUMO 2
+LUMO open days without a price: ['2026-11-11']
+NOVA open days without a price: ['2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13']
+same result with the rows reversed: True
+with a second NOVA row: DUPLICATE_KEY: ('2026-11-16', 'NOVA')

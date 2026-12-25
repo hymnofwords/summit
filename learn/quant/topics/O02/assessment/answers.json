@@ -1,0 +1,65 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-O02.X1": {
+      "answer": "About 2,865; about 75 bp",
+      "working": "d = +-0.125, N difference 0.0995; 0.96 x 2,000,000 x 0.5 x 0.03 x 0.0995.",
+      "needs": "Fixing time for volatility, payment date for discounting.",
+      "fields": {
+        "value": {
+          "value": 2865,
+          "tolerance": 10,
+          "misconceptions": [
+            {
+              "value": 2985,
+              "feedback": "Remember to discount by the 0.96 discount factor to the payment date."
+            }
+          ]
+        },
+        "normalBp": {
+          "value": 75,
+          "tolerance": 2,
+          "misconceptions": [
+            {
+              "value": 25,
+              "feedback": "At the money, approximate normal vol is Black vol × forward rate."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O02.X2": {
+      "answer": "Refuse the input; use a normal or shifted lognormal model",
+      "working": "ln of a non-positive number is undefined.",
+      "needs": "Model, unit and shift stated.",
+      "fields": {
+        "action": {
+          "value": "Refuse the input and use a normal or shifted lognormal model",
+          "misconceptions": [
+            {
+              "value": "Replace -0.1% with 0.01% inside Black",
+              "feedback": "The natural log of a non-positive number is undefined; clamping silently invents a price."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O02.X3": {
+      "answer": "About 50.91, higher than 50",
+      "working": "50 x exp(0.018).",
+      "needs": "Negative covariance raises the quanto forward under this quotation.",
+      "fields": {
+        "quantoForward": {
+          "value": 50.91,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 49.11,
+              "feedback": "Check the sign of −ρ inside exp(−ρ σ_S σ_X T) when ρ = −0.5."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F06.X1": {
+      "answer": "91%, 60%, 30%; model 600 against 800",
+      "working": "Never flag: accuracy 90%, cost 100 x 8. Model: 70 x 8 + 20 x 2 = 600.",
+      "needs": "Baseline comparison and costs.",
+      "fields": {
+        "acc": {
+          "value": 91,
+          "tolerance": 0.005
+        },
+        "precision": {
+          "value": 60,
+          "tolerance": 0.005
+        },
+        "recall": {
+          "value": 30,
+          "tolerance": 0.005
+        },
+        "model": {
+          "value": 600,
+          "tolerance": 0.005
+        },
+        "never": {
+          "value": 800,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-F06.X2": {
+      "answer": "0.025",
+      "working": "(0.01 + 0.04)/2.",
+      "needs": "Bucket by forecast and compare with observed frequency, on unseen data with counts shown.",
+      "fields": {
+        "brier": {
+          "value": 0.025,
+          "tolerance": 0.0005
+        }
+      }
+    },
+    "QT-F06.X3": {
+      "answer": "0.75; +0.6",
+      "working": "3 x 0.8 - 9 x 0.2.",
+      "needs": "Asymmetric payoffs make the two errors unequal.",
+      "fields": {
+        "threshold": {
+          "value": 0.75,
+          "tolerance": 0.005
+        },
+        "value": {
+          "value": 0.6,
+          "tolerance": 0.05
+        }
+      }
+    }
+  }
+}

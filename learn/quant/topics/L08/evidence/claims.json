@@ -1,0 +1,24 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "L08",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    { "code": "BK27", "sha256Match": true, "pagesRead": [], "note": "EPUB SHA-256 verified for Strategies 28-30 multi-leg relative-value framing." },
+    { "code": "BK21", "sha256Match": true, "pagesRead": [798], "note": "Energy and Commodity Derivatives verified at PDF p798." },
+    { "code": "BK26", "sha256Match": true, "pagesRead": [125], "note": "Ch 5 Mean Reversion of Currencies and Futures verified at PDF p125." }
+  ],
+  "claims": [
+    { "id": "L08-C1", "lesson": "QT-L08.01", "sourceType": "book", "sourceCode": "BK27.28", "disposition": "teach", "claim": "Dollar-volatility hedge sizing and integer-rounding residual exposure for cross-instrument spreads (BK27 ch28)." },
+    { "id": "L08-C2", "lesson": "QT-L08.02", "sourceType": "book", "sourceCode": "BK27.29", "disposition": "teach", "claim": "Three-leg butterfly curvature construction with unequal spacing, 4 contracts to open (8 contract-sides round trip), and shift neutrality (BK27 ch29)." },
+    { "id": "L08-C3", "lesson": "QT-L08.03", "sourceType": "book", "sourceCode": "BK27.30", "disposition": "teach", "claim": "Calendar spread roll mechanics and front-month squeeze/volatility asymmetry (BK27 ch30)." },
+    { "id": "L08-C4", "lesson": "QT-L08.04", "sourceType": "book", "sourceCode": "BK21.34", "disposition": "teach", "claim": "Commodity cost-of-carry linking storage cost and convenience yield to contango/backwardation (BK21 p798)." },
+    { "id": "L08-C5", "lesson": "QT-L08.05", "sourceType": "book", "sourceCode": "BK26.05", "disposition": "teach", "claim": "Worst-case leg-risk residual exposure and un-offset standalone cash demand without assuming simultaneous fills or margin relief (BK26 p125)." }
+  ],
+  "assumptions": [
+    "Synthetic multi-leg futures spreads demonstrate integer rounding residual, missed-leg naked exposure, standalone margin demand, butterfly shift neutrality, and commodity carry."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

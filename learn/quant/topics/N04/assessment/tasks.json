@@ -1,0 +1,146 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N04.X1",
+      "prompt": "A share is 120 and will be 150 or 100 after one step. Cash grows by 1.04. A call with strike 126 is quoted at 14.00 with no spread or fees. Find the shares and cash that copy it, its value, and the trade if there is one.",
+      "fields": [
+        {
+          "name": "shares",
+          "label": "Shares in the copy",
+          "type": "number"
+        },
+        {
+          "name": "borrow",
+          "label": "Amount borrowed",
+          "type": "number"
+        },
+        {
+          "name": "value",
+          "label": "Value of the call",
+          "type": "number"
+        },
+        {
+          "name": "keep",
+          "label": "Money kept today from the trade",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The call pays 24 or 0. How many shares make the same difference?",
+        "Then find the loan that makes the lower state fit. Compare the cost of the copy with 14.00."
+      ]
+    },
+    {
+      "id": "QT-N04.X2",
+      "prompt": "A share is 30 and will be 33 or 31.20 after one step. Cash grows by 1.03. What is wrong, what is q, and what would you do?",
+      "fields": [
+        {
+          "name": "q",
+          "label": "q",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Compare both possible end prices with what 30 grows to in the bank.",
+        "Work out q in the usual way and ask whether it can be a chance."
+      ]
+    },
+    {
+      "id": "QT-N04.X3",
+      "prompt": "A share is 90. Each step it is multiplied by 1.2 or 0.9, and cash grows by 1.05. Price a two-step European put with strike 99. Give the shares and cash at all three nodes before expiry.",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Put value today",
+          "type": "number"
+        },
+        {
+          "name": "d0",
+          "label": "Shares today (minus for short)",
+          "type": "number"
+        },
+        {
+          "name": "b0",
+          "label": "Cash today (money lent is positive)",
+          "type": "number"
+        },
+        {
+          "name": "du",
+          "label": "Shares after an up move",
+          "type": "number"
+        },
+        {
+          "name": "bu",
+          "label": "Cash after an up move",
+          "type": "number"
+        },
+        {
+          "name": "dd",
+          "label": "Shares after a down move",
+          "type": "number"
+        },
+        {
+          "name": "bd",
+          "label": "Cash after a down move",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Find q from the three factors, then go backwards one step at a time.",
+        "At each node the shares are the difference in value divided by the difference in price."
+      ]
+    },
+    {
+      "id": "QT-N04.X4",
+      "prompt": "A share is 25, up factor 1.3, down factor 0.7, cash growth 1.04, two steps. Price an American put with strike 27. Show wait and exercise values at every node before expiry, and say what the early-exercise right is worth.",
+      "fields": [
+        {
+          "name": "american",
+          "label": "American put value",
+          "type": "number"
+        },
+        {
+          "name": "european",
+          "label": "European put value",
+          "type": "number"
+        },
+        {
+          "name": "premium",
+          "label": "Value of the early-exercise right",
+          "type": "number"
+        },
+        {
+          "name": "node",
+          "label": "Share price at the node where you exercise",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "At every node compare two numbers: waiting, and using the put now.",
+        "The right to use it early is worth the difference to the price without that right."
+      ]
+    },
+    {
+      "id": "QT-N04.X5",
+      "prompt": "A share is 70, up factor 1.2, down factor 0.8, cash growth 1.01, two steps. A dividend of 8% of the price goes ex just after step 1. Price an American call with strike 66 and say where to exercise. Then explain out loud, in under a minute, one reason your tree price could be wrong in a real market even with correct arithmetic.",
+      "fields": [
+        {
+          "name": "value",
+          "label": "American call value",
+          "type": "number"
+        },
+        {
+          "name": "node",
+          "label": "Share price at which you exercise, before the dividend",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The dividend lowers the price after step 1. Work with the lower price in the second step.",
+        "Just before the dividend, compare using the call with holding it."
+      ]
+    }
+  ]
+}

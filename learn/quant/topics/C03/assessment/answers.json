@@ -1,0 +1,55 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-C03.X1": {
+      "answer": "Spread +15, price move -36, result -21",
+      "working": "300 x 0.05 = 15; 300 x (-0.12) = -36.",
+      "needs": "All three with signs.",
+      "fields": {
+        "spread": {
+          "value": 15,
+          "tolerance": 0.005
+        },
+        "move": {
+          "value": -36,
+          "tolerance": 0.005
+        },
+        "result": {
+          "value": -21,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C03.X2": {
+      "answer": "G 9,656; H 9,624",
+      "working": "200 x 12.01 + 600 x 12.09 = 9656; 800 x 12.03 = 9624.",
+      "needs": "The tighter best price is dearer for this size because of depth.",
+      "fields": {
+        "g": {
+          "value": 9656,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 9608,
+              "feedback": "Only 200 are offered at 12.01. The other 600 cost 12.09."
+            }
+          ]
+        },
+        "h": {
+          "value": 9624,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C03.X3": {
+      "answer": "For example 6.37 bid, 6.43 ask",
+      "working": "Lower both to deter sellers and attract buyers.",
+      "needs": "Both quotes down, width 0.06."
+    },
+    "QT-C03.X4": {
+      "answer": "For example adverse selection, or higher costs and smaller edge per fill in changed conditions",
+      "working": "Markouts per fill at fixed horizons, split into spread earned and price move, before and after the change, with fees.",
+      "needs": "Two explanations and a measurement that can tell them apart."
+    }
+  }
+}

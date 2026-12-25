@@ -1,0 +1,129 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-L05.X1",
+      "prompt": "Price changes +9, -3, +6 with a usual swing of 6. Give the normalised moves and their sum.",
+      "fields": [
+        {
+          "name": "m1",
+          "label": "First normalised move",
+          "type": "number"
+        },
+        {
+          "name": "m2",
+          "label": "Second normalised move",
+          "type": "number"
+        },
+        {
+          "name": "m3",
+          "label": "Third normalised move",
+          "type": "number"
+        },
+        {
+          "name": "sum",
+          "label": "Sum",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Divide each change by the usual swing and keep the sign.",
+        "Add the three at the end."
+      ]
+    },
+    {
+      "id": "QT-L05.X2",
+      "prompt": "Normalised moves today: -0.4, +0.2, +1.1. Give the class move and each relative move.",
+      "fields": [
+        {
+          "name": "cls",
+          "label": "Class move",
+          "type": "number"
+        },
+        {
+          "name": "r1",
+          "label": "First relative move",
+          "type": "number"
+        },
+        {
+          "name": "r2",
+          "label": "Second relative move",
+          "type": "number"
+        },
+        {
+          "name": "r3",
+          "label": "Third relative move",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The class move is the average of the three.",
+        "Take that average off each one. What must the three results add up to?"
+      ]
+    },
+    {
+      "id": "QT-L05.X3",
+      "prompt": "Carry ratios 0.7, -0.2, 0.1, -0.5, 0.3. Rank them and give positions proportional to rank minus the average, 1 unit per side.",
+      "fields": [
+        {
+          "name": "p1",
+          "label": "Position for the market with carry ratio 0.7",
+          "type": "number"
+        },
+        {
+          "name": "p2",
+          "label": "Position for the market with carry ratio -0.2",
+          "type": "number"
+        },
+        {
+          "name": "p3",
+          "label": "Position for the market with carry ratio 0.1",
+          "type": "number"
+        },
+        {
+          "name": "p4",
+          "label": "Position for the market with carry ratio -0.5",
+          "type": "number"
+        },
+        {
+          "name": "p5",
+          "label": "Position for the market with carry ratio 0.3",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Give the lowest ratio rank 1. Take the average rank off each.",
+        "The positive ones must add up to 1."
+      ]
+    },
+    {
+      "id": "QT-L05.X4",
+      "prompt": "Positions +0.5, +0.5, -0.5, -0.5 with sensitivities 0.9, 1.1, 1.3, 1.5. Give net and exposure.",
+      "fields": [
+        {
+          "name": "net",
+          "label": "Net position",
+          "type": "number"
+        },
+        {
+          "name": "expo",
+          "label": "Exposure (with sign)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Net: add the positions as they are.",
+        "Exposure: multiply each position by its sensitivity before you add."
+      ]
+    },
+    {
+      "id": "QT-L05.X5",
+      "prompt": "You reverse all scores and the positions do not exactly flip. Name two possible causes.",
+      "hints": [
+        "What happens to two shares with the same score when you turn the order round?",
+        "Is there a rule that treats short positions differently from long ones?"
+      ]
+    }
+  ]
+}

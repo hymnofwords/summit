@@ -1,0 +1,116 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-L02.X1",
+      "prompt": "Multiplier 20, price 1,500, volatility 18%. Capital 90,000, target 24%. Give the cash swing of one contract, exact and whole contracts and the resulting risk.",
+      "fields": [
+        {
+          "name": "swing",
+          "label": "Cash swing of one contract",
+          "type": "number"
+        },
+        {
+          "name": "exact",
+          "label": "Exact contracts",
+          "type": "number"
+        },
+        {
+          "name": "whole",
+          "label": "Whole contracts",
+          "type": "integer"
+        },
+        {
+          "name": "risk",
+          "label": "Resulting risk",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "One contract moves by its money value times its volatility.",
+        "What risk in money do you want in a year? How many contracts give that?"
+      ]
+    },
+    {
+      "id": "QT-L02.X2",
+      "prompt": "Blend 70% recent with 30% long-run: recent 30%, long-run 20%. With cash swing proportional to volatility, what happens to a position of 10 sized at 20%?",
+      "fields": [
+        {
+          "name": "vol",
+          "label": "Blended volatility",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "exact",
+          "label": "New position before rounding",
+          "type": "number"
+        },
+        {
+          "name": "whole",
+          "label": "Rounded position",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Mix the two volatilities with their weights.",
+        "If the market is wilder than the size assumed, should the position be larger or smaller?"
+      ]
+    },
+    {
+      "id": "QT-L02.X3",
+      "prompt": "Two markets, half the budget each, correlation 0.5. Give the diversification multiplier.",
+      "fields": [
+        {
+          "name": "mult",
+          "label": "Diversification multiplier",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Find the variance of the mix: each half on its own, plus the part they share.",
+        "If the mix is calmer than one market, how much larger may you make it to get back to the target?"
+      ]
+    },
+    {
+      "id": "QT-L02.X4",
+      "prompt": "Profits: 01 = 100, 02 = 400, 03 = 380, 04 exact = 600, 04 whole = 540. Attribute each step.",
+      "fields": [
+        {
+          "name": "lev",
+          "label": "Leverage step",
+          "type": "number"
+        },
+        {
+          "name": "scal",
+          "label": "Scaling step",
+          "type": "number"
+        },
+        {
+          "name": "breadth",
+          "label": "Breadth step",
+          "type": "number"
+        },
+        {
+          "name": "round",
+          "label": "Rounding step",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Each step changes one thing. Compare it with the step before.",
+        "Do your four steps add up to the way from 100 to 540?"
+      ]
+    },
+    {
+      "id": "QT-L02.X5",
+      "prompt": "Exact position 0.4 contracts. What must the report say?",
+      "hints": [
+        "Can you hold 0.4 of a contract?",
+        "The reader should see both the position you wanted and the one you have."
+      ]
+    }
+  ]
+}

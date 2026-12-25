@@ -1,0 +1,72 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-K02.X1": {
+      "answer": "Spread 2, ratio 3.06; then spread 1, ratio 3.06",
+      "working": "110 - 108; 55 - 54.",
+      "needs": "Computes both price spread and ratio before and after halving both prices.",
+      "fields": {
+        "spread1": {
+          "value": 2,
+          "tolerance": 0.001
+        },
+        "ratio1": {
+          "value": 3.055556,
+          "tolerance": 0.006
+        },
+        "spread2": {
+          "value": 1,
+          "tolerance": 0.001
+        },
+        "ratio2": {
+          "value": 3.055556,
+          "tolerance": 0.006
+        }
+      }
+    },
+    "QT-K02.X2": {
+      "answer": "3.5 days; 1.26",
+      "working": "ln2/0.2; 0.8/sqrt(0.4).",
+      "needs": "Computes both mean-reversion half-life and stationary standard deviation.",
+      "fields": {
+        "half": {
+          "value": 3.465736,
+          "tolerance": 0.05
+        },
+        "dist": {
+          "value": 1.264911,
+          "tolerance": 0.006
+        }
+      }
+    },
+    "QT-K02.X3": {
+      "answer": "780 pairs; about 39",
+      "working": "40 x 39/2; 5% of 780.",
+      "needs": "Counts total candidate pairs and expected 5% false positives by chance.",
+      "fields": {
+        "pairs": {
+          "value": 780
+        },
+        "luck": {
+          "value": 39
+        }
+      }
+    },
+    "QT-K02.X4": {
+      "answer": "1.125 francs",
+      "working": "1.25 x 0.90.",
+      "needs": "Chains the two exchange rates with consistent units.",
+      "fields": {
+        "francs": {
+          "value": 1.125,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-K02.X5": {
+      "answer": "Any three: later-period behaviour, costs, borrow, half-life, leg fills, economic reason",
+      "working": "Stationarity alone is not enough.",
+      "needs": "Lists three out-of-sample, cost, or execution checks before trading the spread."
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "G02",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        178
+      ],
+      "note": "Data chapter verified at PDF p178."
+    },
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        68
+      ],
+      "note": "Survivorship-Bias Free section verified at PDF p68."
+    },
+    {
+      "code": "BK26",
+      "sha256Match": true,
+      "pagesRead": [
+        22
+      ],
+      "note": "Look-ahead Bias section verified at PDF p22."
+    },
+    {
+      "code": "BK25",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified."
+    },
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified."
+    }
+  ],
+  "claims": [
+    {
+      "id": "G02-C1",
+      "lesson": "QT-G02.01",
+      "sourceType": "book",
+      "sourceCode": "BK50.08",
+      "disposition": "teach",
+      "claim": "Immutable checksummed raw data snapshots preserving vintage provenance (BK50 p178)."
+    },
+    {
+      "id": "G02-C2",
+      "lesson": "QT-G02.02",
+      "sourceType": "book",
+      "sourceCode": "BK11.03",
+      "disposition": "teach",
+      "claim": "Point-in-time index membership intervals and explicit delisting losses preventing survivorship bias (BK11 p68)."
+    },
+    {
+      "id": "G02-C3",
+      "lesson": "QT-G02.03",
+      "sourceType": "book",
+      "sourceCode": "BK26.01",
+      "disposition": "teach",
+      "claim": "Separating fiscal period end from filing/restatement known_from timestamps (BK26 p22)."
+    },
+    {
+      "id": "G02-C4",
+      "lesson": "QT-G02.04",
+      "sourceType": "original",
+      "sourceCode": null,
+      "disposition": "original",
+      "claim": "Per-session exclusion accounting across ELIGIBLE, NOT_IN_INDEX, DELISTED, STALE_DATA, and QUARANTINED."
+    },
+    {
+      "id": "G02-C5",
+      "lesson": "QT-G02.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.12",
+      "disposition": "teach",
+      "claim": "Quarantine-not-delete policy and dataset usage-rights tracking (BK37 ch12)."
+    },
+    {
+      "id": "G02-PBK37_10",
+      "lesson": "QT-G02.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.10",
+      "disposition": "teach",
+      "claim": "QT-G02.04 (\"Backward joins and staleness\", section \"Quick self-check\") maps to BK37.10 (10. Batch Processing, EPUB 10 (ch10.html#ch_batch))."
+    },
+    {
+      "id": "G02-S_BK25_03",
+      "lesson": "QT-G02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.03",
+      "disposition": "link",
+      "destination": "QT-A08",
+      "claim": "Supporting unit BK25.03 (Chapter 3 Finding and Backtesting Strategies: Profiting in Efficiently Inefficient Markets, EPUB 3 (13_chapter3.xhtml)) — \"Pedersen · EPUB 3\". Primary teaching lives in QT-A08; G02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic 4-instrument universe models restatement, index change, and bankruptcy deterministically."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

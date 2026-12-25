@@ -1,0 +1,11 @@
+{
+  "topic": "O02",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Adjustment formulas are standard constant-parameter approximations and need reviewer confirmation.",
+  "claims": [
+    { "id": "O02-C1", "claim": "Change of numeraire and forward measures.", "sourceType": "book", "sourceCode": "BK21.28", "disposition": "reference" },
+    { "id": "O02-C2", "claim": "Black pricing of caps, floors and swaptions.", "sourceType": "book", "sourceCode": "BK21.29", "disposition": "reference" },
+    { "id": "O02-C3", "claim": "Convexity, timing and quanto adjustments.", "sourceType": "book", "sourceCode": "BK21.30", "disposition": "reference" },
+    { "id": "O02-C4", "claim": "Numerical examples recomputed in lab/check.mjs.", "sourceType": "run", "disposition": "original" }
+  ],
+  "open": ["Independent teaching review not done", "Source pages not re-read", "In-app rendering not seen", "Quant reviewer should check the adjustment signs and approximations"]
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "T07",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-T07.X1": {
+      "explanation": "The range is 0.35 ± 0.196, so 0.154 to 0.546. Zero lies below it: the result is positive. The claimed 1.10 lies above it: the claimed size is excluded. A verdict: \"We find a positive result of about 0.35. The published size of 1.10 does not fit our data. The study therefore supports the direction and rejects the size.\" A useful next attack is trading one bar later, which shows whether the profit depends on a price that could not be reached. Doubling the costs shows how thin a Sharpe ratio of 0.35 is. Removing the best few days shows whether a handful of events carries the result, compared with a benchmark that is treated in the same way.",
+      "fields": {
+        "low": {
+          "value": 0.154,
+          "tolerance": 0.006,
+          "misconceptions": [
+            {
+              "value": 0.25,
+              "feedback": "That is one standard error. Use 1.96 of them."
+            },
+            {
+              "value": 0.904,
+              "feedback": "Build the range around your own estimate."
+            }
+          ]
+        },
+        "high": {
+          "value": 0.546,
+          "tolerance": 0.006,
+          "misconceptions": [
+            {
+              "value": 0.45,
+              "feedback": "That is one standard error. Use 1.96 of them."
+            },
+            {
+              "value": 1.296,
+              "feedback": "Build the range around your own estimate."
+            }
+          ]
+        },
+        "direction": {
+          "value": "Positive",
+          "misconceptions": [
+            {
+              "value": "Not settled",
+              "feedback": "Look whether zero lies inside the range."
+            },
+            {
+              "value": "Negative",
+              "feedback": "Look at the sign of both ends."
+            }
+          ]
+        },
+        "size": {
+          "value": "The claimed 1.10 is excluded",
+          "misconceptions": [
+            {
+              "value": "The claimed 1.10 is still possible",
+              "feedback": "Compare 1.10 with the upper end."
+            },
+            {
+              "value": "Nothing, because the direction agrees",
+              "feedback": "Direction and size are two questions."
+            }
+          ]
+        }
+      }
+    },
+    "QT-T07.X2": {
+      "explanation": "Flagged: 80 of the 100 unfilled orders and 180 of the 900 filled ones, 260 together. Really unfilled: 80 ÷ 260 = 30.8%. The model flags both kinds as often as before. The share fell because unfilled orders are rarer in your data. A program that never flags anything is right in 90% of cases, while the model is right in (80 + 720) ÷ 1,000 = 80%, so \"share of correct answers\" is a poor yardstick here. The final status code is written after the order has ended. At decision time it does not exist, so it leaks the answer. Remove it, train and test again, and report the new numbers. Until then neither the paper's result nor your rerun shows that the model works. This is an implementation error in the study and not evidence that such orders cannot be predicted.",
+      "fields": {
+        "flagged": {
+          "value": 260,
+          "misconceptions": [
+            {
+              "value": 80,
+              "feedback": "That counts only the unfilled orders among them."
+            },
+            {
+              "value": 500,
+              "feedback": "That is the paper's mix. Use 100 unfilled and 900 filled."
+            }
+          ]
+        },
+        "precision": {
+          "value": 30.77,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 80,
+              "feedback": "That is the share of unfilled orders that are flagged, or the paper's figure."
+            },
+            {
+              "value": 8,
+              "feedback": "Divide by the flagged orders, not by all orders."
+            }
+          ]
+        },
+        "naive": {
+          "value": 90,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 80,
+              "feedback": "That is the model's own share of correct answers."
+            },
+            {
+              "value": 10,
+              "feedback": "Those are its mistakes."
+            }
+          ]
+        },
+        "reason": {
+          "value": "The mix of orders is different",
+          "misconceptions": [
+            {
+              "value": "The model got worse",
+              "feedback": "Compare how often it flags unfilled and filled orders in both data sets."
+            },
+            {
+              "value": "Your program must have an error",
+              "feedback": "The two flag rates agree with the paper. Which number differs?"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

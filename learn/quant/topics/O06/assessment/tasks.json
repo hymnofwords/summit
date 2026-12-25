@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-O06.X1",
+      "prompt": "Path 50, 44, 58, 52 with strike 50. Give the payoffs of the ordinary call, the average-price call, the fixed-strike lookback call and a down-and-out call with barrier 45.",
+      "title": "Four path-dependent payoffs",
+      "fields": [
+        {
+          "name": "ordinary",
+          "label": "Ordinary call payoff",
+          "type": "number"
+        },
+        {
+          "name": "average",
+          "label": "Average-price call payoff",
+          "type": "number"
+        },
+        {
+          "name": "lookback",
+          "label": "Fixed-strike lookback call payoff",
+          "type": "number"
+        },
+        {
+          "name": "downAndOut",
+          "label": "Down-and-out call (barrier 45) payoff",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Evaluate each payoff rule on the full price path: terminal price, arithmetic mean, maximum, and barrier touch.",
+        "Check whether any price along the path reached or fell below the knock-out barrier."
+      ]
+    },
+    {
+      "id": "QT-O06.X2",
+      "prompt": "A knock-in is worth 2.3 and the ordinary option 9.1. Value the knock-out and state the condition you assumed.",
+      "title": "In-out barrier parity",
+      "fields": [
+        {
+          "name": "knockOut",
+          "label": "Knock-out option value",
+          "type": "number"
+        },
+        {
+          "name": "condition",
+          "label": "State the condition required for this identity to hold.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Combine a knock-in and a knock-out option with matching strike, expiry, and barrier.",
+        "State the monitoring and rebate assumption needed for exact parity."
+      ]
+    },
+    {
+      "id": "QT-O06.X3",
+      "prompt": "Your daily simulation prices a continuously monitored knock-IN option. Which way is it biased and why?",
+      "title": "Discrete monitoring bias",
+      "fields": [
+        {
+          "name": "bias",
+          "label": "How is a daily simulation biased for a continuously monitored knock-IN option?",
+          "type": "choice",
+          "options": [
+            "Too low — barrier crossings between daily steps are missed",
+            "Too high — daily monitoring overstates knock-ins"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Explain the mechanism.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask what a daily sample misses between consecutive closing prices.",
+        "For a knock-in option, missed intraday crossings lower the measured chance of activating."
+      ]
+    },
+    {
+      "id": "QT-O06.X4",
+      "prompt": "A project worth 200 becomes 260 or 150 in a year; salvage 180; no interest. Value the right to abandon.",
+      "title": "Abandonment option",
+      "fields": [
+        {
+          "name": "abandonValue",
+          "label": "Value of the right to abandon",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Use risk-neutral equal probabilities because interest is zero and the starting value matches the average outcome.",
+        "Value the project with the salvage floor and subtract its value without the option."
+      ]
+    },
+    {
+      "id": "QT-O06.X5",
+      "prompt": "Name two ways an employee option differs from a traded call and the direction of each effect.",
+      "title": "Employee options vs traded calls",
+      "fields": [
+        {
+          "name": "direction",
+          "label": "Typical direction of vesting, forfeiture, and early exercise on value?",
+          "type": "choice",
+          "options": [
+            "Vesting, forfeiture, and early exercise lower value relative to a traded call",
+            "Employee restrictions raise option value"
+          ]
+        },
+        {
+          "name": "twoWays",
+          "label": "Name two differences and explain each direction.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare flexibility: can an employee freely sell or hedge an unvested grant?",
+        "Restrictions that remove flexibility reduce value relative to an unrestricted traded option."
+      ]
+    }
+  ]
+}

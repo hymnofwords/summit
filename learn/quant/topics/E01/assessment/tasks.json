@@ -1,0 +1,91 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E01.X1",
+      "prompt": "A shuffled pack has 4 green, 3 white and 2 black cards. Two are drawn without replacement. Find the chance that they differ in colour, once by ordered draws and once by unordered pairs. Then describe one tempting sample space whose entries are not equally likely, and the wrong answer it would give.",
+      "fields": [
+        {
+          "name": "differ",
+          "label": "Chance the two cards differ in colour, as a decimal (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Both methods, and the tempting sample space with its wrong answer",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "It is easier to count the pairs with the same colour.",
+        "Whichever way you count, use it for both the top and the bottom of the fraction."
+      ]
+    },
+    {
+      "id": "QT-E01.X2",
+      "prompt": "An identifier is 3 different letters chosen from A to F, followed by 2 digits from 0 to 9 which may repeat. How many identifiers are there? How many if the order of the letters carried no meaning? State which rule you used at each step.",
+      "fields": [
+        {
+          "name": "ordered",
+          "label": "Identifiers when letter order matters",
+          "type": "integer"
+        },
+        {
+          "name": "unordered",
+          "label": "Identifiers when letter order carries no meaning",
+          "type": "integer"
+        },
+        {
+          "name": "why",
+          "label": "Which rule did you use at each step?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Fill the places one by one. How many letters are left for the second place?",
+        "If order does not matter, how many times did you count each set of three letters?"
+      ]
+    },
+    {
+      "id": "QT-E01.X3",
+      "prompt": "A group of 4 is picked at random from 6 researchers and 3 engineers. Find the chance of at least one engineer. A colleague counts: choose one engineer, then any 3 of the other 8 people. Explain exactly what is wrong with that count.",
+      "fields": [
+        {
+          "name": "atLeast",
+          "label": "Chance of at least one engineer, as a decimal (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What exactly is wrong with the colleague's count?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Count the groups with no engineer at all.",
+        "Take a group with two engineers. How many times does the colleague count it?"
+      ]
+    },
+    {
+      "id": "QT-E01.X4",
+      "prompt": "How many whole numbers from 1 to 200 are divisible by at least one of 4, 6 and 10? Show every overlap you use.",
+      "fields": [
+        {
+          "name": "count",
+          "label": "How many numbers from 1 to 200",
+          "type": "integer"
+        },
+        {
+          "name": "why",
+          "label": "Show every overlap you used",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Take off the numbers counted twice.",
+        "Numbers in all three sets were taken off once too often. Add them back."
+      ]
+    }
+  ]
+}

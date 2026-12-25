@@ -1,0 +1,115 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "G02",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-G02.X1": {
+      "explanation": "The stocks eligible in S1 are A, B and C: (14 + 4 − 54) / 3 = −36 / 3 = −12%. Without C the mean is (14 + 4) / 2 = +9%. The gap is 9 − (−12) = 21 percentage points, and it comes only from a list that nobody had in S1. D and E are excluded, which makes 2, and 3 + 2 = 5 accounts for the whole master table.\n\nA drop of 54% may be a typing error, a split that was not recorded, or a real collapse. If you delete it, you cannot tell any more, and in the last case you have removed a real loss and made the strategy look safer than it was. In quarantine the row stays, with the reason and the time, until a second source settles the question.",
+      "fields": {
+        "honestMeanPct": {
+          "value": -12,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "That leaves C out. It was eligible in this session."
+            },
+            {
+              "value": -7.2,
+              "feedback": "Divide by the eligible stocks only, not by all five."
+            }
+          ]
+        },
+        "fakeMeanPct": {
+          "value": 9,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -12,
+              "feedback": "That is the mean with C."
+            },
+            {
+              "value": 6,
+              "feedback": "Two stocks are left, so divide by two."
+            }
+          ]
+        },
+        "excludedCount": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "C was eligible in this session. It failed only later."
+            },
+            {
+              "value": 1,
+              "feedback": "There are two stocks with an exclusion reason."
+            }
+          ]
+        },
+        "biasGapPctPts": {
+          "value": 21,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -21,
+              "feedback": "The question asks for the false mean minus the honest one."
+            },
+            {
+              "value": 3,
+              "feedback": "Watch the sign: the honest mean is negative."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G02.X2": {
+      "explanation": "(a) 30 days after 31 March is 30 April, and 15 more days is 15 May.\n\n(b) P filed on 28 April and Q on 12 May, both before 15 May, so the backtest uses them late but honestly. R filed on 29 May. The backtest uses its earnings from 15 May, 14 days before anyone could read them.\n\n(c) On 20 May two figures were public, P and Q. The backtest uses all three.\n\n(d) The claim is wrong. A fixed lag is conservative for companies that file faster and too short for those that file later. The late ones are often companies with bad news, so the early knowledge falls exactly where it changes the result most. Real filing dates are the best repair. Without them, use a longer lag, say so in the study, and repeat the test with several lags. If the profit shrinks quickly as the lag grows, it probably came from knowing the numbers too early.",
+      "fields": {
+        "ruleDay": {
+          "value": 15,
+          "misconceptions": [
+            {
+              "value": 14,
+              "feedback": "Count again: 30 days bring you to 30 April."
+            },
+            {
+              "value": 16,
+              "feedback": "April has 30 days, not 29."
+            }
+          ]
+        },
+        "leakFirm": {
+          "value": "R"
+        },
+        "leakDays": {
+          "value": 14,
+          "misconceptions": [
+            {
+              "value": 59,
+              "feedback": "That is the time from the end of the quarter to the filing."
+            },
+            {
+              "value": 9,
+              "feedback": "Count from the day the backtest starts to use the figure, not from the decision."
+            }
+          ]
+        },
+        "publicOn20May": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "One company had not filed yet."
+            },
+            {
+              "value": 1,
+              "feedback": "Two filing dates lie before 20 May."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

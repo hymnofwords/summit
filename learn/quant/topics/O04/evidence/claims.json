@@ -1,0 +1,70 @@
+{
+  "topic": "O04",
+  "note": "Explanations, figures, examples and tasks are original. Listed book units are reading pointers; pages were not read.",
+  "claims": [
+    {
+      "id": "O04-C1",
+      "claim": "Expected loss, cumulative and conditional default probability, price-implied risk-neutral default probability.",
+      "sourceType": "book",
+      "sourceCode": "BK21.24",
+      "disposition": "reference"
+    },
+    {
+      "id": "O04-C2",
+      "claim": "Survival under a piecewise hazard and the spread / (1 - R) approximation for average hazard.",
+      "sourceType": "book",
+      "sourceCode": "BK21.24",
+      "disposition": "reference"
+    },
+    {
+      "id": "O04-C3",
+      "claim": "CDS premium and protection legs, exposure, CVA under independence. Timing is a stated simplification; market conventions were not checked and can change.",
+      "sourceType": "book",
+      "sourceCode": "BK21.25",
+      "disposition": "reference"
+    },
+    {
+      "id": "O04-C4",
+      "claim": "Tranche loss rule, cash waterfall, resecuritisation in the 2007 crisis (general knowledge).",
+      "sourceType": "book",
+      "sourceCode": "BK21.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "O04-C5",
+      "claim": "Funding cost in derivative valuation is debated.",
+      "sourceType": "book",
+      "sourceCode": "BK21.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "O04-C6",
+      "claim": "All worked numbers, one-factor results and tranche expected losses are reproduced by lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "O04-PBK29_10",
+      "lesson": "QT-O04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.10",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to O04: BK29.10 (Chapter 10: Credit risk premium) supplements the topic's primary source."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read",
+    "CDS market conventions not checked against a current source (written 2026-12-24)"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.10: Verified Chapter 10: Credit risk premium opening (PDF p203) in quality pass.",
+      "pagesRead": [
+        203
+      ]
+    }
+  ]
+}

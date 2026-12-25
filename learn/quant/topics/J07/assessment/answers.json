@@ -1,0 +1,44 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-J07.X1": {
+      "answer": "68,000; 192,000; short 180,000; own money 300,000",
+      "working": "Value 1,920,000. Call 1,700,000 - 1,632,000 = 68,000, cash 12,000. Then 1,632,000 - 1,440,000 = 192,000, short 180,000. Own money 1,920,000 - 1,700,000 + 80,000 = 300,000.",
+      "needs": "Solvent but unable to pay.",
+      "fields": {
+        "call1": {
+          "value": 68000,
+          "tolerance": 0.5
+        },
+        "call2": {
+          "value": 192000,
+          "tolerance": 0.5
+        },
+        "short": {
+          "value": 180000,
+          "tolerance": 0.5
+        },
+        "own": {
+          "value": 300000,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "QT-J07.X2": {
+      "answer": "About 4.7%",
+      "working": "80,000 / (0.85 x 2,000,000).",
+      "needs": "Method shown.",
+      "fields": {
+        "fall": {
+          "value": 4.705882,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-J07.X3": {
+      "answer": "Open",
+      "working": "Immediate notice, risk reduction without approval, independent approval to resume, reconciliation and a tested fix.",
+      "needs": "Named roles and a time limit."
+    }
+  }
+}

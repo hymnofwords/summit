@@ -1,0 +1,96 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R09",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB TOC verified: Ch 20.3 (Single-Thread vs Multiprocess), Ch 21.3-21.4 (Combinatorial Objectives), Ch 22.3-22.4 (HPC Hardware)."
+    },
+    {
+      "code": "BK31",
+      "sha256Match": true,
+      "pagesRead": [
+        141
+      ],
+      "note": "Ch 4 Convex optimization problems verified at PDF p141."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified for discrete contract sizing/integer lots context."
+    }
+  ],
+  "claims": [
+    {
+      "id": "R09-C1",
+      "lesson": "QT-R09.01",
+      "sourceType": "book",
+      "sourceCode": "BK35.20",
+      "disposition": "teach",
+      "claim": "Vectorised NumPy evaluation checked against scalar reference for parity and peak memory (BK35 Ch 20)."
+    },
+    {
+      "id": "R09-C2",
+      "lesson": "QT-R09.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.22",
+      "disposition": "teach",
+      "claim": "Work partitioning balancing compute time against IPC/serialization overhead (BK35 Ch 22)."
+    },
+    {
+      "id": "R09-C3",
+      "lesson": "QT-R09.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.21",
+      "disposition": "teach",
+      "claim": "Combinatorial portfolio objectives including integer lot sizes, cardinality caps, and minimum trade bands (BK35 Ch 21)."
+    },
+    {
+      "id": "R09-C4",
+      "lesson": "QT-R09.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.22",
+      "disposition": "teach",
+      "claim": "Exact small-case enumeration vs continuous relaxation and greedy heuristic with explicit optimality gap (BK35 Ch 22, BK31 p141)."
+    },
+    {
+      "id": "R09-C5",
+      "lesson": "QT-R09.05",
+      "sourceType": "book",
+      "sourceCode": "BK35.21",
+      "disposition": "teach",
+      "claim": "Measuring elapsed wall time, peak memory, coordination cost, and gap across sizes instead of trusting hardware labels (BK35 Ch 21)."
+    },
+    {
+      "id": "R09-S_BK31_04",
+      "lesson": "QT-R09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK31.04",
+      "disposition": "link",
+      "destination": "QT-D08",
+      "claim": "Supporting unit BK31.04 (Convex optimization problems, PDF 141) — \"Convex Optimization · PDF 141\". Primary teaching lives in QT-D08; R09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "R09-S_BK27_25",
+      "lesson": "QT-R09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.25",
+      "disposition": "link",
+      "destination": "QT-L07",
+      "claim": "Supporting unit BK27.25 (Strategy twenty-five: Dynamic optimisation (for when you can’t trade the Jumbo portfolio), EPUB 25 (AdvancedFutures_ebook_060423-37.xhtml#_idParaDest-32)) — \"Advanced Futures · EPUB 25\". Primary teaching lives in QT-L07; R09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic offline benchmark measures scalar vs NumPy dot time/memory, exact-vs-greedy optimality gap on N=10 discrete portfolio, and fine vs coarse partitioning overhead."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

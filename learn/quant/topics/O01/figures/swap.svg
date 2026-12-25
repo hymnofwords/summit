@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 114">
+<title>An interest rate swap</title>
+<rect x="40" y="20" width="160" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="120.0" y="53" font-size="14" text-anchor="middle" fill="var(--dg-text)">You</text>
+<rect x="380" y="20" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="460.0" y="53" font-size="14" text-anchor="middle" fill="var(--dg-text)">Other side</text>
+<line x1="202" y1="36" x2="378" y2="36" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="378.0,36.0 369.9,39.9 369.9,32.1" fill="var(--dg-edge-hi)"/>
+<text x="290" y="28" font-size="12" text-anchor="middle" fill="var(--dg-muted)">fixed rate</text>
+<line x1="378" y1="62" x2="202" y2="62" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="202.0,62.0 210.1,58.1 210.1,65.9" fill="var(--dg-edge-hi)"/>
+<text x="290" y="80" font-size="12" text-anchor="middle" fill="var(--dg-muted)">floating rate</text>
+<text x="290" y="104" font-size="13" text-anchor="middle" fill="var(--dg-accent)">on a notional that is not exchanged</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "id": "Q05",
+  "appId": "QT-Q05",
+  "version": 1,
+  "title": "Joint execution and structure",
+  "needs": [
+    "Q04",
+    "K02"
+  ],
+  "skill": "Execute linked orders across venues while bounding the exposure left by one-sided fills, stale data and delay.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

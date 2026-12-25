@@ -1,0 +1,123 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S02",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-S02.X1": {
+      "explanation": "P1 is accepted: 2,000 - 450 = 1,550. Owner 12 announces itself, so the highest number is 12. P2 is accepted: 1,550 - 600 = 950. P3 carries 11, which is below 12, so it is refused. The second P2 has an ID the ledger already knows, so nothing changes. The cash is 950, with two orders booked. After the missing reply, owner 12 should mark P2 as unknown, keep 600 reserved and ask for P2 by its ID. If P2 is known, there is nothing to send. If it is not known, the message may still be on its way. Sending again is safe only with the same ID, and only if a second order with that ID is refused or the first can no longer arrive.",
+      "fields": {
+        "cash": {
+          "value": 950,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 750,
+              "feedback": "Compare the owner number of every order with the highest number seen."
+            },
+            {
+              "value": 350,
+              "feedback": "Look at the order IDs again."
+            },
+            {
+              "value": 150,
+              "feedback": "Check both the owner numbers and the order IDs."
+            }
+          ]
+        },
+        "orders": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "One of your three should not have been booked. Check numbers and IDs."
+            },
+            {
+              "value": 4,
+              "feedback": "Four orders were sent. Not all of them were booked."
+            }
+          ]
+        },
+        "p3": {
+          "value": "old",
+          "misconceptions": [
+            {
+              "value": "enough",
+              "feedback": "Cash is not the first thing the ledger checks."
+            },
+            {
+              "value": "new",
+              "feedback": "A new order can still come from the wrong sender."
+            },
+            {
+              "value": "dup",
+              "feedback": "Has P3 been seen before?"
+            }
+          ]
+        }
+      }
+    },
+    "QT-S02.X2": {
+      "explanation": "The copy has not reached change 339, so it does not know your last fill. Only the main machine will do. The queue grows by 900 - 600 = 300 a second, so 13,500 messages wait after 45 seconds. Then it shrinks by 600 - 200 = 400 a second and is empty after 33.75 seconds. The position should be 300 + 120 - 50 = 370. The claim is false. A version number notices when the same row is written twice. Two programs can both read the total, both find room, and then change two different accounts. Neither check fails and the total passes the limit. Keep the total in one row that every order must change, or use the setting in which the result is as if the programs had run one after the other.",
+      "fields": {
+        "read": {
+          "value": "main",
+          "misconceptions": [
+            {
+              "value": "copy",
+              "feedback": "Has the copy seen your last fill?"
+            },
+            {
+              "value": "both",
+              "feedback": "Compare the number of your last fill with how far each one has got."
+            }
+          ]
+        },
+        "waiting": {
+          "value": 13500,
+          "misconceptions": [
+            {
+              "value": 40500,
+              "feedback": "Some of the messages were handled while others arrived."
+            },
+            {
+              "value": 300,
+              "feedback": "That is the growth in one second."
+            }
+          ]
+        },
+        "clear": {
+          "value": 33.75,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 22.5,
+              "feedback": "New messages still arrive while the machine catches up."
+            },
+            {
+              "value": 67.5,
+              "feedback": "That divides by the messages that arrive. How fast does the queue shrink?"
+            },
+            {
+              "value": 45,
+              "feedback": "The queue does not shrink at the speed at which it grew."
+            }
+          ]
+        },
+        "right": {
+          "value": 370,
+          "misconceptions": [
+            {
+              "value": 420,
+              "feedback": "That ending loses the change of the other program."
+            },
+            {
+              "value": 250,
+              "feedback": "That ending loses the change of the other program."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

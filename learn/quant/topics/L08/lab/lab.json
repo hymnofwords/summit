@@ -1,0 +1,8 @@
+{
+  "id": "LAB-L08",
+  "topicId": "L08",
+  "title": "Multi-leg RV spreads, storage carry, leg-risk residual & worst-case cash",
+  "prompt": "Run lab/rv_spread_lab.py to size cross-instrument spreads by dollar volatility, evaluate a 3-leg butterfly with total contract costs, compare commodity contango vs backwardation under storage cost and convenience yield, and compute residual exposure plus standalone worst-case cash demand without assuming simultaneous fills or margin offsets.",
+  "script": "lab/rv_spread_lab.py",
+  "checkScript": "lab/check.mjs"
+}

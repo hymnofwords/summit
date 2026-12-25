@@ -1,0 +1,32 @@
+{
+  "id": "I10",
+  "appId": "QT-I10",
+  "version": 1,
+  "title": "Operational forecasting",
+  "needs": [
+    "I04",
+    "I02",
+    "I06"
+  ],
+  "skill": "Forecast everyday operating quantities with several calendars, bends in trend, many zeros and parts that must add up, and report where the forecasts are weak.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

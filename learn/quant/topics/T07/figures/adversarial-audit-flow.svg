@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 174" role="img">
+<title>Five replication stages from claim contract to adversarial stress tests</title>
+<rect x="14" y="38" width="122" height="96" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="75" y="64" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1. Contract</text>
+<text x="75" y="92" font-size="11" text-anchor="middle" fill="var(--dg-muted)">What exactly</text>
+<text x="75" y="110" font-size="11" text-anchor="middle" fill="var(--dg-muted)">is claimed?</text>
+<line x1="136" y1="86" x2="148" y2="86" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="150" y="38" width="122" height="96" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="211" y="64" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2. Repeat</text>
+<text x="211" y="92" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Can clean code</text>
+<text x="211" y="110" font-size="11" text-anchor="middle" fill="var(--dg-muted)">match it?</text>
+<line x1="272" y1="86" x2="284" y2="86" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="286" y="38" width="122" height="96" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="347" y="64" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3. Compare</text>
+<text x="347" y="92" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Does it beat</text>
+<text x="347" y="110" font-size="11" text-anchor="middle" fill="var(--dg-muted)">simple betas?</text>
+<line x1="408" y1="86" x2="420" y2="86" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="422" y="38" width="122" height="96" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="483" y="64" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">4. Drift</text>
+<text x="483" y="92" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Did it hold</text>
+<text x="483" y="110" font-size="11" text-anchor="middle" fill="var(--dg-muted)">post-pub?</text>
+<line x1="544" y1="86" x2="556" y2="86" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="558" y="38" width="122" height="96" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-accent)" stroke-width="1.5"/>
+<text x="619" y="64" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-accent)">5. Stress</text>
+<text x="619" y="92" font-size="11" text-anchor="middle" fill="var(--dg-muted)">Survives +1 lag</text>
+<text x="619" y="110" font-size="11" text-anchor="middle" fill="var(--dg-muted)">and 2× costs?</text>
+
+<text x="350" y="160" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">A claim only passes when every stage clears on fresh data — not just the first replay.</text>
+</svg>

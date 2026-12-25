@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" role="img">
+<title>Two price rows and two rows for the same company give four rows, so every profit counts twice. With validate many_to_one pandas stops</title>
+<text x="100" y="22" font-size="13" text-anchor="middle" fill="var(--dg-muted)">Prices</text>
+<text x="100" y="140" font-size="13" text-anchor="middle" fill="var(--dg-muted)">Companies</text>
+<rect x="16" y="32" width="168" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="100" y="54" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAPL  Monday</text>
+<rect x="16" y="74" width="168" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="100" y="96" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAPL  Tuesday</text>
+<rect x="16" y="150" width="168" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="100" y="172" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAPL  Tech</text>
+<rect x="16" y="192" width="168" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="100" y="214" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAPL  Hardware</text>
+<line x1="190.0" y1="90.0" x2="262.0" y2="66.0" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="262.0" y1="66.0" x2="253.1" y2="64.8" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="262.0" y1="66.0" x2="255.5" y2="72.3" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="190.0" y1="170.0" x2="262.0" y2="196.0" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="262.0" y1="196.0" x2="255.7" y2="189.6" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="262.0" y1="196.0" x2="253.0" y2="196.9" stroke="var(--dg-ok)" stroke-width="2"/>
+<text x="400" y="22" font-size="13" text-anchor="middle" fill="var(--dg-bad)">Joined without a check: 4 rows</text>
+<rect x="268" y="32" width="130" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="333" y="54" font-size="12" text-anchor="middle" fill="var(--dg-text)">Monday, Tech</text>
+<rect x="404" y="32" width="130" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="469" y="54" font-size="12" text-anchor="middle" fill="var(--dg-text)">Monday, Hardware</text>
+<rect x="268" y="74" width="130" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="333" y="96" font-size="12" text-anchor="middle" fill="var(--dg-text)">Tuesday, Tech</text>
+<rect x="404" y="74" width="130" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="469" y="96" font-size="12" text-anchor="middle" fill="var(--dg-text)">Tuesday, Hardware</text>
+<text x="620" y="66" font-size="13" text-anchor="middle" fill="var(--dg-bad)">every profit</text>
+<text x="620" y="84" font-size="13" text-anchor="middle" fill="var(--dg-bad)">counts twice</text>
+<rect x="268" y="166" width="266" height="58" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="401" y="190" font-size="14" text-anchor="middle" fill="var(--dg-text)">validate="many_to_one"</text>
+<text x="401" y="210" font-size="13" text-anchor="middle" fill="var(--dg-ok)">stops: AAPL is there twice</text>
+<text x="620" y="190" font-size="13" text-anchor="middle" fill="var(--dg-ok)">you repair</text>
+<text x="620" y="208" font-size="13" text-anchor="middle" fill="var(--dg-ok)">the list first</text>
+</svg>

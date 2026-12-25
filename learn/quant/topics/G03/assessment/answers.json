@@ -1,0 +1,92 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-G03.X1": {
+      "answer": "+5%",
+      "working": "Per old share: 2 x (62 + 1) = 126; 126 / 120 - 1 = 0.05.",
+      "needs": "Dividend counted per new share.",
+      "fields": {
+        "totalReturnPct": {
+          "value": 5,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": -48.33,
+              "feedback": "Check how many new shares one old share became before comparing with 120."
+            },
+            {
+              "value": 4.17,
+              "feedback": "The dividend is per new share, not per old share."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G03.X2": {
+      "answer": "112 shares and 20 in cash",
+      "working": "75 x 1.5 = 112.5; half a share at 40 = 20.",
+      "needs": "Cash in lieu.",
+      "fields": {
+        "shares": {
+          "value": 112,
+          "misconceptions": [
+            {
+              "value": 113,
+              "feedback": "Brokers do not round up a half share for free."
+            }
+          ]
+        },
+        "cashInLieu": {
+          "value": 20,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Value the leftover half share at the new price."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G03.X3": {
+      "answer": "Returns overstated by about the dividend yield",
+      "working": "On one ex-date compare wealth change with (P1 + D)/P0 - 1.",
+      "needs": "Direction and a single-day test.",
+      "fields": {
+        "direction": {
+          "value": "Returns overstated by about the dividend yield",
+          "misconceptions": [
+            {
+              "value": "Returns understated by about the dividend yield",
+              "feedback": "Check whether the dividend was added or removed."
+            },
+            {
+              "value": "No bias",
+              "feedback": "Ask how many times the dividend entered wealth."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G03.X4": {
+      "answer": "Change: price filter, share count from cash. No change: ratio of two prices before the split.",
+      "working": "Levels change, ratios do not.",
+      "needs": "Identifies the measure unchanged by back-adjustment and explains two calculations that change.",
+      "fields": {
+        "unchanged": {
+          "value": "Ratio of two prices before the split",
+          "misconceptions": [
+            {
+              "value": "Price filter threshold",
+              "feedback": "Scaling past prices changes whether they pass a fixed dollar level."
+            },
+            {
+              "value": "Share count bought from fixed cash",
+              "feedback": "Fixed cash divided by a halved past price doubles the shares."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

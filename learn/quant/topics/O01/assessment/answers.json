@@ -1,0 +1,79 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-O01.X1": {
+      "answer": "Forward about 5.630%; value about +11,264",
+      "working": "d1 = 0.961538, d2 = 0.915730.",
+      "needs": "Both, with positive sign for pay fixed.",
+      "fields": {
+        "forwardPct": {
+          "value": 5.63,
+          "tolerance": 0.02,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "That is the single-curve forward rate from discounting alone. Under dual-curve pricing, solve the two-year par swap equation using both discount factors and the first floating rate."
+            }
+          ]
+        },
+        "value": {
+          "value": 11263.6,
+          "tolerance": 5,
+          "misconceptions": [
+            {
+              "value": -11263.6,
+              "feedback": "A pay-fixed swap gains when market par rate is above your fixed rate."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O01.X2": {
+      "answer": "76,666.67 and 75,000.00",
+      "working": "The contract's day count changes the cash paid.",
+      "needs": "Both amounts.",
+      "fields": {
+        "act360": {
+          "value": 76666.67,
+          "tolerance": 0.5
+        },
+        "thirty360": {
+          "value": 75000,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "QT-O01.X3": {
+      "answer": "Short rates and long rates moving in opposite directions",
+      "working": "Offsetting buckets then both lose.",
+      "needs": "A concrete shape change.",
+      "fields": {
+        "scenario": {
+          "value": "Short rates and long rates move in opposite directions",
+          "misconceptions": [
+            {
+              "value": "All rates rise by 1 bp together",
+              "feedback": "Total DV01 measures only a parallel shift across maturities."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O01.X4": {
+      "answer": "Reset risk: the first floating payment is not yet fixed. Discount risk: the rate used to value all the cash flows.",
+      "working": "The new swap is near zero in value so discount risk is small at first.",
+      "needs": "Names both and which is larger here.",
+      "fields": {
+        "largerAtStart": {
+          "value": "Reset risk",
+          "misconceptions": [
+            {
+              "value": "Discount risk",
+              "feedback": "A new par swap starts near zero market value, so discounting changes little initially."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

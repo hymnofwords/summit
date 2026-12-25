@@ -1,0 +1,105 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S04",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-S04.X1",
+      "title": "The worst case before you send",
+      "kind": "transfer",
+      "prompt": "Prices: P 60, R 50, S 25. You own 200 P and are short 100 R. An order to buy 100 more P is waiting. The strategy now wants to buy 160 S at 25. If this order is sent, what are gross (long plus short) and net (long minus short) in the worst case, with every waiting buy filled? Later, the waiting order for P has filled 40 shares at 59.50; it may pay 60 at most. You have asked to cancel the rest, and no answer has come. How much cash must stay reserved for it? Explain what can go wrong if the program frees that money when it asks for the cancel, and when it may free it.",
+      "fields": [
+        {
+          "name": "gross",
+          "label": "Gross in the worst case",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "net",
+          "label": "Net in the worst case",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "reserved",
+          "label": "Cash still reserved for P",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "why",
+          "label": "What can go wrong, and when may it be freed?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "List the shares of each stock after every waiting buy has filled.",
+        "For the reserve, use the highest price the order may still pay."
+      ],
+      "rubric": [
+        "The order can still fill while the request to cancel is on its way",
+        "If the money was spent elsewhere, the late fill takes the cash below zero",
+        "It is freed when the broker confirms the end: filled, cancelled or rejected"
+      ]
+    },
+    {
+      "id": "QT-S04.X2",
+      "title": "A gap in the books and a loss limit",
+      "kind": "transfer",
+      "prompt": "After a restart your books show 18,250 in cash, 300 shares and no open orders. The broker shows 16,700 in cash and 350 shares. You suspect one purchase that you did not book. At what price per share was it? In another account the day began with a wealth of 50,000. It now holds 31,000 in cash and 400 shares of one stock worth 17,900 together. What is the loss of the day? The limit is 1,000. No orders are waiting. Choose the order that may still go out. Finally, a colleague says: \"Cash and shares match the broker again. It shows one open order we do not know. We can start now and look at it later.\" Answer the colleague and say what must be done first.",
+      "fields": [
+        {
+          "name": "price",
+          "label": "Price of the missing purchase",
+          "type": "number",
+          "unit": "money per share"
+        },
+        {
+          "name": "loss",
+          "label": "Loss of the day",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "allowed",
+          "label": "Which order may go out?",
+          "type": "choice",
+          "options": [
+            {
+              "value": "buy",
+              "label": "Buy 10 shares"
+            },
+            {
+              "value": "sell",
+              "label": "Sell 100 shares"
+            },
+            {
+              "value": "flip",
+              "label": "Sell 500 shares"
+            },
+            {
+              "value": "none",
+              "label": "None of them"
+            }
+          ]
+        },
+        {
+          "name": "resume",
+          "label": "Your answer to the colleague",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare the difference in cash with the difference in shares.",
+        "Ask where the position would end after each order."
+      ],
+      "rubric": [
+        "No: the unknown order can fill at any moment and change cash and shares",
+        "Stay halted, find out where the order came from, and cancel it or add it to the books with its reserve",
+        "Resume only when open orders match too, prices are fresh, the cause is known and a named person agrees"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F02.X1",
+      "prompt": "225 independent results have mean 0.6 and standard deviation 6. Give the standard error and a rough 95% interval for the mean.",
+      "fields": [
+        {
+          "name": "se",
+          "label": "Standard error",
+          "type": "number"
+        },
+        {
+          "name": "low",
+          "label": "Lower end of the rough 95% interval (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "high",
+          "label": "Upper end (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What does the interval describe?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Divide the deviation by the root of 225.",
+        "About 1.96 standard errors to each side of the mean."
+      ]
+    },
+    {
+      "id": "QT-F02.X2",
+      "prompt": "For the same data give a rough 95% prediction interval for the next result, and state the assumption.",
+      "fields": [
+        {
+          "name": "low",
+          "label": "Lower end of the rough 95% prediction interval (1 decimal)",
+          "type": "number"
+        },
+        {
+          "name": "high",
+          "label": "Upper end (1 decimal)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "State the assumption",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The next single result varies much more than the mean does.",
+        "Use the deviation of one result, plus a very small part for not knowing the mean."
+      ]
+    },
+    {
+      "id": "QT-F02.X3",
+      "prompt": "A colleague says: there is a 95% chance the true mean is inside the interval I computed. Correct the sentence.",
+      "hints": [
+        "Is the true mean moving, or is the interval?",
+        "Imagine a hundred researchers who each take their own sample."
+      ]
+    },
+    {
+      "id": "QT-F02.X4",
+      "prompt": "Method A and B on the same four days: A = 3, -4, 2, 1 and B = 2, -5, 1.5, 0.5. Give the mean difference (A − B) and its standard error, using the sample standard deviation (divide by n − 1).",
+      "fields": [
+        {
+          "name": "mean",
+          "label": "Mean difference A − B (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "se",
+          "label": "Standard error of the mean difference (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why work with the daily differences?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Both methods ran on the same days. Take the difference for each day first.",
+        "Then treat the four differences as one small sample."
+      ]
+    },
+    {
+      "id": "QT-F02.X5",
+      "prompt": "Daily results are positively related from day to day. Is the usual standard error too large or too small, and what happens to coverage?",
+      "hints": [
+        "If today looks like yesterday, does the second day count as a full new observation?",
+        "An interval that is too narrow misses the truth more often or less often?"
+      ]
+    }
+  ]
+}

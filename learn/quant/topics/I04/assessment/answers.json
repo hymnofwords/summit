@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I04.X1": {
+      "answer": "23; 21.5; tends to 20",
+      "working": "20 + 0.5^h x 6.",
+      "needs": "All three.",
+      "fields": {
+        "one": {
+          "value": 23,
+          "tolerance": 0.005
+        },
+        "two": {
+          "value": 21.5,
+          "tolerance": 0.005
+        },
+        "far": {
+          "value": 20,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-I04.X2": {
+      "answer": "about -0.345; 0",
+      "working": "-0.4 / (1 + 0.16).",
+      "needs": "Both.",
+      "fields": {
+        "r1": {
+          "value": -0.344828,
+          "tolerance": 0.006,
+          "misconceptions": [
+            {
+              "value": -0.4,
+              "feedback": "For an MA(1) the lag-1 autocorrelation is theta / (1 + theta squared), not theta."
+            }
+          ]
+        },
+        "r2": {
+          "value": 0,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-I04.X3": {
+      "answer": "AIC not comparable across differencing; the regressor is not available",
+      "working": "Different data sets; future information.",
+      "needs": "Compare by forecast error and use lagged or forecast predictors."
+    }
+  }
+}

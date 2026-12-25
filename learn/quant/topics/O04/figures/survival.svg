@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 188">
+<title>Survival curve with a rising hazard</title>
+<line x1="70" y1="160" x2="500" y2="160" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<line x1="70" y1="30" x2="70" y2="160" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<text x="62" y="34" font-size="12" text-anchor="end" fill="var(--dg-muted)">100%</text>
+<text x="62" y="164" font-size="12" text-anchor="end" fill="var(--dg-muted)">90%</text>
+<text x="70" y="18" font-size="12" text-anchor="middle" fill="var(--dg-muted)">survival</text>
+<polyline points="70.0,30.0 77.0,30.6 84.0,31.3 91.0,31.9 98.0,32.6 105.0,33.2 112.0,33.9 119.0,34.5 126.0,35.2 133.0,35.8 140.0,36.5 147.0,37.1 154.0,37.8 161.0,38.4 168.0,39.1 175.0,39.7 182.0,40.4 189.0,41.0 196.0,41.6 203.0,42.3 210.0,42.9 217.0,44.9 224.0,46.8 231.0,48.7 238.0,50.6 245.0,52.6 252.0,54.5 259.0,56.4 266.0,58.3 273.0,60.2 280.0,62.1 287.0,64.0 294.0,65.9 301.0,67.8 308.0,69.7 315.0,71.6 322.0,73.5 329.0,75.3 336.0,77.2 343.0,79.1 350.0,81.0 357.0,84.1 364.0,87.2 371.0,90.3 378.0,93.4 385.0,96.5 392.0,99.6 399.0,102.6 406.0,105.7 413.0,108.8 420.0,111.8 427.0,114.9 434.0,117.9 441.0,120.9 448.0,123.9 455.0,126.9 462.0,129.9 469.0,132.9 476.0,135.9 483.0,138.9 490.0,141.9" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<circle cx="210" cy="42.9" r="4" fill="var(--dg-edge-hi)"/>
+<text x="210" y="33.9" font-size="12" text-anchor="middle" fill="var(--dg-text)">99.0%</text>
+<text x="210" y="178" font-size="12" text-anchor="middle" fill="var(--dg-muted)">year 1</text>
+<text x="140" y="150" font-size="12" text-anchor="middle" fill="var(--dg-muted)">hazard 1%</text>
+<circle cx="350" cy="81.0" r="4" fill="var(--dg-edge-hi)"/>
+<text x="350" y="72.0" font-size="12" text-anchor="middle" fill="var(--dg-text)">96.1%</text>
+<text x="350" y="178" font-size="12" text-anchor="middle" fill="var(--dg-muted)">year 2</text>
+<text x="280" y="150" font-size="12" text-anchor="middle" fill="var(--dg-muted)">hazard 3%</text>
+<circle cx="490" cy="141.9" r="4" fill="var(--dg-edge-hi)"/>
+<text x="490" y="132.9" font-size="12" text-anchor="middle" fill="var(--dg-text)">91.4%</text>
+<text x="490" y="178" font-size="12" text-anchor="middle" fill="var(--dg-muted)">year 3</text>
+<text x="420" y="150" font-size="12" text-anchor="middle" fill="var(--dg-muted)">hazard 5%</text>
+</svg>

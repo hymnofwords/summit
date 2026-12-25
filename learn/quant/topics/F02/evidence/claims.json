@@ -1,0 +1,39 @@
+{
+  "topic": "F02",
+  "note": "Explanations, figures and tasks are original. Listed book units are reading pointers; pages were not re-read.",
+  "claims": [
+    {
+      "id": "F02-C1",
+      "claim": "Bias, standard errors, likelihood, intervals and paired comparisons are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK09.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "F02-C2",
+      "claim": "Coverage 0.942, 0.722, 0.458 for phi 0, 0.5, 0.8 (Python, seed 1, 20000 trials).",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "F02-PBK09_07",
+      "lesson": "QT-F02.05",
+      "sourceType": "book",
+      "sourceCode": "BK09.07",
+      "disposition": "reference",
+      "claim": "QT-F02.05 (\"Paired differences\", section \"Compare on the same days\") maps to BK09.07 (Inference for numerical data, PDF 280)."
+    },
+    {
+      "id": "F02-PBK31_07",
+      "lesson": "QT-F02.03",
+      "sourceType": "book",
+      "sourceCode": "BK31.07",
+      "disposition": "reference",
+      "claim": "QT-F02.03 (\"Likelihood and score\", section \"Which value explains the data best?\") maps to BK31.07 (Statistical estimation, PDF 365)."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ]
+}

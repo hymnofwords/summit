@@ -1,0 +1,48 @@
+{
+  "topic": "E02",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "E02-C1",
+      "claim": "Conditional probability, product rule, total probability, Bayes rule, independence and conditional independence.",
+      "sourceType": "book",
+      "sourceCode": "BK08.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "E02-C2",
+      "claim": "The answer to the three-door problem depends on the host's rule.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "E02-C3",
+      "claim": "Customer and storm examples are invented and recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "E02-PBK15_02",
+      "lesson": "QT-E02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.02",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to E02: BK15.02 (Problems 11–20) supplements the topic's primary source."
+    },
+    {
+      "id": "E02-S_BK16_04",
+      "lesson": "QT-E02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK16.04",
+      "disposition": "link",
+      "destination": "QT-E10",
+      "claim": "Supporting unit BK16.04 (Probability questions, PDF 30) — \"Zhou · PDF 30\". Primary teaching lives in QT-E10; E02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

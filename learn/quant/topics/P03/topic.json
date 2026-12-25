@@ -1,0 +1,31 @@
+{
+  "id": "P03",
+  "appId": "QT-P03",
+  "version": 1,
+  "title": "Queues and depletion",
+  "needs": [
+    "P02",
+    "E07",
+    "E08"
+  ],
+  "skill": "Model the queue at a price as a random process, compute which side runs out first and whether your order fills, and state the assumptions.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

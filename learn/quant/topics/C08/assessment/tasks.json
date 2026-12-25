@@ -1,0 +1,128 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C08.X1",
+      "prompt": "Short 3 contracts of 10 units at 1,200. Initial margin 900 in total, maintenance 700. Settlements 1,215 then 1,190. Give daily results, any call, total deposited, final balance and profit.",
+      "fields": [
+        {
+          "name": "day1",
+          "label": "Result on day 1 (a loss is negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "call",
+          "label": "Margin call after day 1",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "deposited",
+          "label": "Total deposited",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "balance",
+          "label": "Final balance",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "profit",
+          "label": "Profit",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "The daily results, step by step",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "A short gains when the price falls. Work out one day at a time for 30 units.",
+        "After day 1, is the balance below the maintenance level? If so, it goes back up to the first level."
+      ]
+    },
+    {
+      "id": "QT-C08.X2",
+      "prompt": "Spot 60, rate 6% a year, storage 1.5 paid at the end. What one year forward leaves no free profit? If the market quotes 67, describe the trade.",
+      "fields": [
+        {
+          "name": "fair",
+          "label": "One year forward that leaves no free profit (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "gain",
+          "label": "Profit per unit at a forward of 67 (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Describe the trade when the market quotes 67",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What does it cost to buy today with borrowed money and store it for a year?",
+        "If the market pays more than that cost, which side of the forward do you want?"
+      ]
+    },
+    {
+      "id": "QT-C08.X3",
+      "prompt": "A grain seller shorts futures at 540. At sale time spot is 505 and the future 512. What is received per unit, and why is it not 540?",
+      "fields": [
+        {
+          "name": "received",
+          "label": "What is received per unit",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Why is it not 540?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "540 was the futures price at the start. Add the spot sale to the gain on the futures.",
+        "Add the gain on the futures."
+      ]
+    },
+    {
+      "id": "QT-C08.X4",
+      "prompt": "Correlation 0.8, your typical move 5, the future's 4, exposure 15,000 units, 500 per contract. How many contracts?",
+      "fields": [
+        {
+          "name": "contracts",
+          "label": "Number of contracts",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "why",
+          "label": "Show the hedge ratio",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The hedge ratio is the correlation times your move, divided by the future's move.",
+        "Then turn units into contracts."
+      ]
+    },
+    {
+      "id": "QT-C08.X5",
+      "prompt": "A report shows a gain of 3 per unit on roll day because the new contract is priced 3 higher than the old. Correct it.",
+      "hints": [
+        "Follow the cash on roll day: what was sold, what was bought, and at which prices?",
+        "Would you be richer if you swapped one thing for another at its fair price?"
+      ]
+    }
+  ]
+}

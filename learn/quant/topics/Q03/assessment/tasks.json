@@ -1,0 +1,69 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-Q03.X1",
+      "prompt": "Filled cost is -0.01, unfilled cost +0.03, fill chance 0.4, crossing costs +0.01. Give the expected cost of posting and the break-even fill chance.",
+      "title": "Posting vs crossing",
+      "fields": [
+        {
+          "name": "expectedCost",
+          "label": "Expected cost of posting",
+          "type": "number"
+        },
+        {
+          "name": "breakEven",
+          "label": "Break-even fill probability",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Weight the filled cost and unfilled cost by the fill probability and its complement.",
+        "Set that weighted average equal to the crossing cost to find the break-even probability."
+      ]
+    },
+    {
+      "id": "QT-Q03.X2",
+      "prompt": "A backtest counts a fill whenever the price touches the limit, and ignores what is left at the close. Explain both errors.",
+      "title": "Touch-fill backtest errors",
+      "fields": [
+        {
+          "name": "errors",
+          "label": "What two errors does this backtest make?",
+          "type": "choice",
+          "options": [
+            "Ignores queue ahead of you and treats unfilled remainder at close as free",
+            "Overestimates fees"
+          ]
+        },
+        {
+          "name": "repairs",
+          "label": "How do you fix both?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Check both optimistic biases: reaching the limit price without waiting in line, and ignoring leftover shares.",
+        "Value any unfilled remainder honestly at the end-of-window price."
+      ]
+    },
+    {
+      "id": "QT-Q03.X3",
+      "prompt": "You target 10% of total volume including your own. Others have traded 45,000. How much should you have traded?",
+      "title": "Self-inclusive participation target",
+      "fields": [
+        {
+          "name": "shares",
+          "label": "Shares you should have traded",
+          "type": "integer",
+          "unit": "shares"
+        }
+      ],
+      "hints": [
+        "Include your own traded shares in the denominator of total market volume.",
+        "Solve so your volume equals the target share of the combined total."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S06",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-S06.X1",
+      "title": "Two checks at the end of the month",
+      "kind": "transfer",
+      "prompt": "On the same days the backtest earned 15 basis points a day, after subtracting assumed costs of 5. Paper earned 6. The delay cost 2.5, real costs were 7, and missed trades cost 3. How much of the gap is not explained? Also, an input of the model had the average 20 and a spread of 5 for single values in training. Today 400 independent values have the average 20.6. How many steps of luck is that? A colleague writes in the monthly report: \"The gap is fully explained by delay, costs and missed trades. The input has moved by only 0.6, which is nothing.\" Judge both sentences.",
+      "fields": [
+        {
+          "name": "rest",
+          "label": "Not explained",
+          "type": "number",
+          "unit": "bp a day"
+        },
+        {
+          "name": "steps",
+          "label": "Distance of the input",
+          "type": "number",
+          "unit": "steps"
+        },
+        {
+          "name": "report",
+          "label": "Your judgement of the report",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "How much of the real costs did the backtest already know about?",
+        "An average of many values moves less than a single value. By how much less?"
+      ],
+      "rubric": [
+        "The first sentence is wrong: 1.5 bp a day have no explanation and belong in the report as such",
+        "The second compares with the wrong size: for an average of 400 values one step is 0.25",
+        "2.4 steps are worth a look but are no proof, above all if many inputs are watched"
+      ]
+    },
+    {
+      "id": "QT-S06.X2",
+      "title": "The first hour after a bad morning",
+      "kind": "transfer",
+      "prompt": "The account has lost 1,250 since yesterday. You owned 400 shares, and the price fell from 25.00 to 23.50. In the morning the program bought 150 more at 26.00. Fees were 15. How much of the 1,250 is not explained? Give it as a loss, with a minus sign. The purchase used a price stamped 11:20:08. Our clock said 11:20:03, and it was later found to be 12 seconds behind. How old was the price in truth? The program is still running. Choose the first thing to do. Finally, a colleague says: \"I have put the old release back. It started without an error. The incident is closed.\" Say what is still missing.",
+      "fields": [
+        {
+          "name": "rest",
+          "label": "Not explained",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "age",
+          "label": "True age of the price",
+          "type": "number",
+          "unit": "seconds"
+        },
+        {
+          "name": "first",
+          "label": "What do you do first?",
+          "type": "choice",
+          "options": [
+            {
+              "value": "stop",
+              "label": "Stop new orders and ask to cancel the waiting ones"
+            },
+            {
+              "value": "restart",
+              "label": "Restart the program to see whether the problem goes away"
+            },
+            {
+              "value": "cause",
+              "label": "Read the code until the cause is found"
+            },
+            {
+              "value": "repair",
+              "label": "Correct the price file and run the day again"
+            }
+          ]
+        },
+        {
+          "name": "closed",
+          "label": "What is still missing?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out the loss of the old shares and of the new ones separately.",
+        "Work out the true time first."
+      ],
+      "rubric": [
+        "The 150 shares are still there; going back does not sell them, so cash, shares and open orders must match and someone must decide",
+        "The old release must refuse this order when the day is played again, and the clock must be repaired and watched",
+        "The unexplained loss needs a line with a name, and a named person has to agree before trading resumes"
+      ]
+    }
+  ]
+}

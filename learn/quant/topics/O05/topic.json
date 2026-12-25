@@ -1,0 +1,31 @@
+{
+  "id": "O05",
+  "appId": "QT-O05",
+  "version": 1,
+  "title": "Relative value and financing",
+  "needs": [
+    "O04",
+    "N06",
+    "K07"
+  ],
+  "skill": "Take apart a hedged trade, say which risks were removed and which remain, and test whether its financing can survive.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

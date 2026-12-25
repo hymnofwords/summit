@@ -1,0 +1,128 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-O04.X1": {
+      "answer": "9.69% (risk-neutral); use the 4% history figure (physical) for forecasting",
+      "working": "q = (100 - 90.5 x 1.03) / (100 - 30) = 6.785 / 70. The gap can reflect risk, liquidity and other premia.",
+      "needs": "Number, both measures named, correct use.",
+      "fields": {
+        "impliedPdPct": {
+          "value": 9.69,
+          "tolerance": 0.05
+        },
+        "forecastMeasure": {
+          "value": "4% historical (physical) rate",
+          "misconceptions": [
+            {
+              "value": "9.69% implied (risk-neutral) rate",
+              "feedback": "Market spreads also include risk aversion and liquidity premia."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O04.X2": {
+      "answer": "92.31%; 5.71%; 5.82%",
+      "working": "S2 = exp(-0.08); exp(-0.02) - exp(-0.08); 1 - exp(-0.06).",
+      "needs": "All three, unconditional and conditional kept apart.",
+      "fields": {
+        "surv2Pct": {
+          "value": 92.31,
+          "tolerance": 0.05
+        },
+        "uncondYr2Pct": {
+          "value": 5.71,
+          "tolerance": 0.05
+        },
+        "condYr2Pct": {
+          "value": 5.82,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-O04.X3": {
+      "answer": "Par about 3.947%; value about -18,935",
+      "working": "Annuity = 0.95/1.02 + 0.9025/1.0404 = 1.798827; protection = 0.75 x (0.05/1.02 + 0.0475/1.0404) = 0.071006; (protection - 0.05 x annuity) x 1,000,000.",
+      "needs": "Both numbers with the sign explained.",
+      "fields": {
+        "parPct": {
+          "value": 3.947,
+          "tolerance": 0.02
+        },
+        "buyerValue": {
+          "value": -18935,
+          "tolerance": 25,
+          "misconceptions": [
+            {
+              "value": 18935,
+              "feedback": "Paying 5% when fair protection costs 3.947% is a liability to the buyer."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O04.X4": {
+      "answer": "8, 17, 6",
+      "working": "They add to 31. Left out: fees, reserves, coverage tests, timing of losses.",
+      "needs": "Three losses, the reconciliation and one omission.",
+      "fields": {
+        "equity": {
+          "value": 8,
+          "tolerance": 0.01
+        },
+        "mezz": {
+          "value": 17,
+          "tolerance": 0.01
+        },
+        "senior": {
+          "value": 6,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-O04.X5": {
+      "answer": "Unrelated: first 36%, second 4%. Linked: first 20%, second 20%",
+      "working": "First is hit if at least one defaults: 1 - 0.8^2. Second needs both: 0.2^2. Linked: both happen together with 20%. Expected pool loss is 20 in both.",
+      "needs": "Four chances and who gains from linking.",
+      "fields": {
+        "indepFirstPct": {
+          "value": 36,
+          "tolerance": 0.1
+        },
+        "indepSecondPct": {
+          "value": 4,
+          "tolerance": 0.1
+        },
+        "linkedFirstPct": {
+          "value": 20,
+          "tolerance": 0.1
+        },
+        "linkedSecondPct": {
+          "value": 20,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-O04.X6": {
+      "answer": "Cash 17.4; loss 6",
+      "working": "Borrowed 192; new value 194; new loan 174.6; 192 - 174.6 = 17.4. The extra comes from the higher haircut.",
+      "needs": "Both numbers and the reason.",
+      "fields": {
+        "cashNeeded": {
+          "value": 17.4,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "Also include the drop in what you can borrow under the 10% haircut."
+            }
+          ]
+        },
+        "loss": {
+          "value": 6,
+          "tolerance": 0.05
+        }
+      }
+    }
+  }
+}

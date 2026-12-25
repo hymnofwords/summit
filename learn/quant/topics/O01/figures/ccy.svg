@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 96">
+<title>Flows of a currency swap</title>
+<rect x="20" y="20" width="160" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="100.0" y="44" font-size="14" text-anchor="middle" fill="var(--dg-text)">Start</text>
+<text x="100.0" y="64" font-size="12" text-anchor="middle" fill="var(--dg-muted)">swap principals</text>
+<line x1="182" y1="48" x2="218" y2="48" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="218.0,48.0 209.9,51.9 209.9,44.1" fill="var(--dg-edge-hi)"/>
+<rect x="220" y="20" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="300.0" y="44" font-size="14" text-anchor="middle" fill="var(--dg-text)">Each period</text>
+<text x="300.0" y="64" font-size="12" text-anchor="middle" fill="var(--dg-muted)">swap interest</text>
+<line x1="382" y1="48" x2="418" y2="48" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="418.0,48.0 409.9,51.9 409.9,44.1" fill="var(--dg-edge-hi)"/>
+<rect x="420" y="20" width="160" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="500.0" y="44" font-size="14" text-anchor="middle" fill="var(--dg-text)">End</text>
+<text x="500.0" y="64" font-size="12" text-anchor="middle" fill="var(--dg-muted)">swap principals back</text>
+</svg>

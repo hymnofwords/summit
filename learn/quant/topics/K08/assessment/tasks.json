@@ -1,0 +1,102 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K08.X1",
+      "prompt": "A fund joins a database after two years returning 9% and 13%, then reports 2%, 4% and 0% live. Give the simple average of all five years and of the live years, and say which you would show an investor and why.",
+      "fields": [
+        {
+          "name": "all",
+          "label": "Average of all five years",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "live",
+          "label": "Average of the live years",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Which years did the fund report before anybody could see them?",
+        "Take two averages: with those years, and without them."
+      ]
+    },
+    {
+      "id": "QT-K08.X2",
+      "prompt": "A bond index shows a 9% total return in a year when cash paid 4%. Holding it through a fund costs 1% a year. A long-short style series shows 3% before costs. Give the fund investor's return above cash and explain why 9 against 3 is not a fair comparison.",
+      "fields": [
+        {
+          "name": "excess",
+          "label": "Fund investor's return above cash",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Take the cash return off the 9 first. Then take off what the fund costs.",
+        "Is the 3 a gain on money you put in, or a gap between two portfolios?"
+      ]
+    },
+    {
+      "id": "QT-K08.X3",
+      "prompt": "Use reported = 0.25 x true + 0.75 x previous reported. The reported return was 3% last quarter and -1% this quarter. Find this quarter's true return. Then, for a smoothing weight of 0.6 and reported volatility of 5%, find the true volatility implied by the model for unrelated true returns.",
+      "fields": [
+        {
+          "name": "true",
+          "label": "This quarter's true return",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "vol",
+          "label": "Implied true volatility",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Turn the formula round: the reported figure is known, the true one is not.",
+        "Smoothing lowers the volatility by the root of (1 − weight) / (1 + weight)."
+      ]
+    },
+    {
+      "id": "QT-K08.X4",
+      "prompt": "A private fund takes 200 now and returns 260 after four years. Over those years an index rose 40%. Give the multiple and the PME, and say what the PME result means.",
+      "fields": [
+        {
+          "name": "multiple",
+          "label": "Multiple",
+          "type": "number",
+          "unit": "x"
+        },
+        {
+          "name": "pme",
+          "label": "PME",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "What would the 200 have become in the index?",
+        "Compare what the fund paid with that amount."
+      ]
+    },
+    {
+      "id": "QT-K08.X5",
+      "prompt": "A warehouse is appraised once a quarter for 3 years and the values are spread into monthly rows. How many observations are there? Name two ways stale marks can mislead a risk report, and give the date rule for using each appraisal.",
+      "fields": [
+        {
+          "name": "obs",
+          "label": "Number of observations",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Do more rows bring more information, if they repeat the same value?",
+        "When did the first reader see the appraisal?"
+      ]
+    }
+  ]
+}

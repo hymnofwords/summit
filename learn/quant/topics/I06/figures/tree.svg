@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 195">
+<title>Forecasts before and after reconciliation</title>
+<text x="150.0" y="16.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">own forecasts</text>
+<line x1="150.0" y1="76.0" x2="90.0" y2="110.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="150.0" y1="76.0" x2="210.0" y2="110.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="102" y="30" width="96" height="46" rx="6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="150.0" y="49.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">total</text>
+<text x="150.0" y="67.0" font-size="15" text-anchor="middle" fill="var(--dg-muted)">100</text>
+<rect x="42" y="110" width="96" height="46" rx="6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="90.0" y="129.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">A</text>
+<text x="90.0" y="147.0" font-size="15" text-anchor="middle" fill="var(--dg-muted)">55</text>
+<rect x="162" y="110" width="96" height="46" rx="6" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="210.0" y="129.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">B</text>
+<text x="210.0" y="147.0" font-size="15" text-anchor="middle" fill="var(--dg-muted)">39</text>
+<text x="150.0" y="182.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">55 + 39 = 94, not 100</text>
+<text x="450.0" y="16.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">reconciled</text>
+<line x1="450.0" y1="76.0" x2="390.0" y2="110.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="450.0" y1="76.0" x2="510.0" y2="110.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="402" y="30" width="96" height="46" rx="6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="450.0" y="49.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">total</text>
+<text x="450.0" y="67.0" font-size="15" text-anchor="middle" fill="var(--dg-accent)">96</text>
+<rect x="342" y="110" width="96" height="46" rx="6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="390.0" y="129.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">A</text>
+<text x="390.0" y="147.0" font-size="15" text-anchor="middle" fill="var(--dg-accent)">56</text>
+<rect x="462" y="110" width="96" height="46" rx="6" fill="none" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="510.0" y="129.0" font-size="13" text-anchor="middle" fill="var(--dg-muted)">B</text>
+<text x="510.0" y="147.0" font-size="15" text-anchor="middle" fill="var(--dg-accent)">40</text>
+<text x="450.0" y="182.0" font-size="13" text-anchor="middle" fill="var(--dg-accent)">56 + 40 = 96</text>
+</svg>

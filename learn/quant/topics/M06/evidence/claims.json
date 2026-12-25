@@ -1,0 +1,61 @@
+{
+  "topic": "M06",
+  "note": "All explanations, examples, figures and tasks are original; the quotes are invented. Listed source units were not re-read while drafting. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "M06-C1",
+      "claim": "Fitting and estimation objectives.",
+      "sourceType": "book",
+      "sourceCode": "BK31.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "M06-C2",
+      "claim": "Nonlinear least squares.",
+      "sourceType": "book",
+      "sourceCode": "BK10.18",
+      "disposition": "reference"
+    },
+    {
+      "id": "M06-C3",
+      "claim": "Calibration and least-squares Monte Carlo for early exercise.",
+      "sourceType": "book",
+      "sourceCode": "BK21.27",
+      "disposition": "reference"
+    },
+    {
+      "id": "M06-R_BK31_07",
+      "lesson": "QT-M06.03",
+      "sourceType": "book",
+      "sourceCode": "BK31.07",
+      "disposition": "reference",
+      "claim": "QT-M06.03 (\"Constraints and identifiability\", opening section \"Two fits, both acceptable\") aligns with planned unit BK31.07 (Statistical estimation, PDF 365).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "M06-S_BK21_21",
+      "lesson": "QT-M06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.21",
+      "disposition": "link",
+      "destination": "QT-E08",
+      "claim": "Supporting unit BK21.21 (Chapter 21.Basic numerical procedures, PDF 473) — \"Hull · PDF 473\". Primary teaching lives in QT-E08; M06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "M06-S_BK10_19",
+      "lesson": "QT-M06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK10.19",
+      "disposition": "link",
+      "destination": "QT-D07",
+      "claim": "Supporting unit BK10.19 (Constrained nonlinear least squares, PDF 429) — \"Applied linear algebra · PDF 429\". Primary teaching lives in QT-D07; M06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

@@ -1,0 +1,5 @@
+spread_stress: residual_dvol=-150 missed_leg_dvol=1650 standalone_margin=$12000
+spread_vol: corr_0.8=1006.2 corr_0.5_exact_match=1500.0
+butterfly: parallel_pnl=0.0 curve_gross=1.20 round_trip_sides=8 net=0.40
+commodity_fwd: y_1pct=104.08 y_5pct=102.02 y_20pct=94.65
+L08 rv_spread_lab.py PASS

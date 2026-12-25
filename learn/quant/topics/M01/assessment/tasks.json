@@ -1,0 +1,61 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-M01.X1",
+      "prompt": "Annual volatility is 32% and there are 256 trading days. Give the standard deviation and variance for 1 day and 16 days, and say which of the two scales with time.",
+      "fields": [
+        {
+          "name": "sd1",
+          "label": "1-day standard deviation",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "v1",
+          "label": "1-day variance (decimal)",
+          "type": "number"
+        },
+        {
+          "name": "sd16",
+          "label": "16-day standard deviation",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "v16",
+          "label": "16-day variance (decimal)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The root of 256 is a whole number.",
+        "After 16 days, which one is 16 times larger, and which one only 4 times?"
+      ]
+    },
+    {
+      "id": "QT-M01.X2",
+      "prompt": "A backtest sets today's position from today's close and earns today's close-to-close change. Name the fault in terms of information sets and fix the indexing.",
+      "hints": [
+        "When is the position known, and when does the move that it earns begin?",
+        "Shift one of the two by a day. Which one?"
+      ]
+    },
+    {
+      "id": "QT-M01.X3",
+      "prompt": "A simulation with sigma = 0.5 over t = 2 gives an end-value variance of 0.02. State the expected value and the likely bug.",
+      "fields": [
+        {
+          "name": "var",
+          "label": "Expected variance",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The variance should be sigma squared times t.",
+        "Compare 0.02 with what you expect. What happens if each step is scaled with dt instead of its root?"
+      ]
+    }
+  ]
+}

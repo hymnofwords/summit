@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D10.X1": {
+      "answer": "1.5, 1.875; minimum 2; any start above 4",
+      "working": "Step is x_new = 2x - x^2/2, negative when x > 4.",
+      "needs": "Iterates, minimum and a failing start.",
+      "fields": {
+        "x1": {
+          "value": 1.5,
+          "tolerance": 0.0005
+        },
+        "x2": {
+          "value": 1.875,
+          "tolerance": 0.0006
+        },
+        "min": {
+          "value": 2,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D10.X2": {
+      "answer": "3.01, gap 0.01",
+      "working": "x = 3 + 1/t.",
+      "needs": "Both.",
+      "fields": {
+        "x": {
+          "value": 3.01,
+          "tolerance": 0.0005,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "With a barrier the solution stays a little inside the limit."
+            }
+          ]
+        },
+        "gap": {
+          "value": 0.01,
+          "tolerance": 0.0005
+        }
+      }
+    },
+    "QT-D10.X3": {
+      "answer": "Start points, tolerances, scaling, status, residuals",
+      "working": "A nonconvex loss can have several local minima.",
+      "needs": "Distinguishes local convergence from a global certificate."
+    }
+  }
+}

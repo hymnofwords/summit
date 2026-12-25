@@ -1,0 +1,56 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-T06.X1": {
+      "answer": "0; 50; 100",
+      "working": "300 ahead before the cancel. Pessimistic 300; proportional 300 - 100 x 300/600 = 250; optimistic 200. Sale of 300 minus ahead, capped at 200.",
+      "needs": "All three.",
+      "fields": {
+        "pess": {
+          "value": 0,
+          "tolerance": 0.001
+        },
+        "prop": {
+          "value": 50,
+          "tolerance": 0.001
+        },
+        "opt": {
+          "value": 100,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-T06.X2": {
+      "answer": "0.1 ms; 1 ms; pull quotes",
+      "working": "1/(20000 - arrivals).",
+      "needs": "Action on stale data.",
+      "fields": {
+        "d10": {
+          "value": 0.1,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.05,
+              "feedback": "Include the service time of the message itself."
+            }
+          ]
+        },
+        "d19": {
+          "value": 1,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.95,
+              "feedback": "Include the service time of the message itself."
+            }
+          ]
+        }
+      }
+    },
+    "QT-T06.X3": {
+      "answer": "Open",
+      "working": "Frozen generator, unchanged strategy, identical rerun, inventory bound including in-flight orders, range over queue rules, cancel-pattern review.",
+      "needs": "Stated failure conditions."
+    }
+  }
+}

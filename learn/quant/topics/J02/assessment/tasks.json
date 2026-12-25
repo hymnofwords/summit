@@ -1,0 +1,127 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J02.X1",
+      "prompt": "A rule's past raw values are 1.5, -0.5, 2.0, -3.0 and 0.5. Find the forecast scalar. Today's raw value is -2.7 and tomorrow's is 4.2. Give both forecasts after scaling and capping at 20.",
+      "fields": [
+        {
+          "name": "scalar",
+          "label": "Forecast scalar",
+          "type": "number"
+        },
+        {
+          "name": "today",
+          "label": "Today's forecast",
+          "type": "number"
+        },
+        {
+          "name": "tomorrow",
+          "label": "Tomorrow's forecast",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Take the average size of the past values, ignoring the sign. It should become 10.",
+        "Scale first, then cap."
+      ]
+    },
+    {
+      "id": "QT-J02.X2",
+      "prompt": "A colleague's trend rule shows +20 on a market today. The latest price is ten times the one before it. The colleague says the cap already makes this safe. Reply, and give the order of steps you would use.",
+      "hints": [
+        "A cap makes the position smaller. Does it make a wrong price right?",
+        "What should happen first: scaling the number, or asking whether you believe it?"
+      ]
+    },
+    {
+      "id": "QT-J02.X3",
+      "prompt": "Four days of forecasts. A: 6, -2, 2, -6. B: 2, 2, -2, -2. Compute the correlation and say why you would not rely on it.",
+      "fields": [
+        {
+          "name": "corr",
+          "label": "Correlation",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Check that both rows average zero. Then multiply day by day and add.",
+        "How many days would you need before one more could not change the answer much?"
+      ]
+    },
+    {
+      "id": "QT-J02.X4",
+      "prompt": "Rule P has weight 60% and forecasts +15. Rule Q has weight 40% and forecasts -5. Their correlation is 0.3. Give the raw mix, the diversification multiplier and the combined forecast.",
+      "fields": [
+        {
+          "name": "raw",
+          "label": "Raw mix",
+          "type": "number"
+        },
+        {
+          "name": "mult",
+          "label": "Diversification multiplier",
+          "type": "number"
+        },
+        {
+          "name": "combined",
+          "label": "Combined forecast",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Mix the two forecasts with their weights and signs.",
+        "The multiplier is 1 divided by the root of the variance of the mix."
+      ]
+    },
+    {
+      "id": "QT-J02.X5",
+      "prompt": "A system lists three rules at one third each. The first two are exact copies, and each has correlation 0.25 with the third. The code assumes every pair has correlation 0.25. What multiplier does it use, what should it use, and what does this do to positions?",
+      "fields": [
+        {
+          "name": "used",
+          "label": "Multiplier the code uses",
+          "type": "number"
+        },
+        {
+          "name": "right",
+          "label": "Multiplier it should use",
+          "type": "number"
+        },
+        {
+          "name": "toobig",
+          "label": "How much too large positions are",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "How many different rules are there really, and what weights do they have?",
+        "Work out the multiplier twice: with three separate rules, and with two."
+      ]
+    },
+    {
+      "id": "QT-J02.X6",
+      "prompt": "You hold 25 contracts. Daily targets are 26, 27, 27, 29, 31, 30, 12, 0. Use a 10% band: trade only when the gap between your holding and that day's target is more than 10% of the target, and then trade all the way to the target. List the holding each day. Compare total contracts traded with and without the band, and point to one day where the band made you late.",
+      "fields": [
+        {
+          "name": "band",
+          "label": "Contracts traded with the band",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "noband",
+          "label": "Contracts traded without it",
+          "type": "integer",
+          "unit": "contracts"
+        }
+      ],
+      "hints": [
+        "Go day by day and always compare with what you hold, not with yesterday's target.",
+        "A gap of exactly 10% is not more than 10%. Then add up the sizes of all trades."
+      ]
+    }
+  ]
+}

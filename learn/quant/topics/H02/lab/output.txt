@@ -1,0 +1,10 @@
+strategy 14.35% over 4 periods, 3.41% per period; investor gained 310, 2.41% per period
+path A: yearly growth over 4 years 5.95%, average return 5.95%, deepest fall 0.0%, longest below the peak 0, now 0.0%, recovered True
+path B: yearly growth over 4 years 5.95%, average return 11.12%, deepest fall -40.0%, longest below the peak 3, now -3.1%, recovered False
+path C: yearly growth over 4 years -1.02%, average return 0.95%, deepest fall -30.0%, longest below the peak 3, now -20.0%, recovered False
+six months: mean 1.00%, deviation 2.37%, yearly Sharpe 1.46, yearly Sortino 3.79
+link -0.2: the square-root rule shows 0.83 times the true yearly Sharpe
+link +0.0: the square-root rule shows 1.00 times the true yearly Sharpe
+link +0.3: the square-root rule shows 1.32 times the true yearly Sharpe
+link +0.5: the square-root rule shows 1.63 times the true yearly Sharpe
+H02 performance_lab.py PASS

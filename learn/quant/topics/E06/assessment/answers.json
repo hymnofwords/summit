@@ -1,0 +1,43 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E06.X1": {
+      "answer": "At most 1 in 12",
+      "working": "50/600.",
+      "needs": "Markov needs a non-negative quantity; gains and losses can cancel.",
+      "fields": {
+        "bound": {
+          "value": 8.33333333333,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-E06.X2": {
+      "answer": "22,500",
+      "working": "(3/0.02)^2.",
+      "needs": "Independent, same law, finite variance; normality of the average is an approximation for large n.",
+      "fields": {
+        "trades": {
+          "value": 22500,
+          "misconceptions": [
+            {
+              "value": 150,
+              "feedback": "The standard error falls with the square root of the count, so square this."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E06.X3": {
+      "answer": "About 18.6",
+      "working": "250 / (1 + 249 x 0.05).",
+      "needs": "A shared cause such as one market day or overlapping outcomes.",
+      "fields": {
+        "effective": {
+          "value": 18.5873605948,
+          "tolerance": 0.05
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-K04.X1": {
+      "answer": "Alpha 3%; standard error 4%; cannot distinguish from zero",
+      "working": "9 - 4 - 2; 12/3.",
+      "needs": "Uncertainty stated.",
+      "fields": {
+        "alpha": {
+          "value": 3,
+          "tolerance": 0.01
+        },
+        "se": {
+          "value": 4,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-K04.X2": {
+      "answer": "Any coherent pair with differing predictions",
+      "working": "Test in the periods where the predictions diverge.",
+      "needs": "A checkable difference."
+    },
+    "QT-K04.X3": {
+      "answer": "Survivorship and backfill",
+      "working": "Also smoothing and self-reporting.",
+      "needs": "Any two."
+    }
+  }
+}

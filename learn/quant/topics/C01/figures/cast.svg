@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 104">
+<title>Who is involved in a trade</title>
+<rect x="10" y="20" width="135" height="64" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="77" y="48" font-size="14" text-anchor="middle" fill="var(--dg-text)">Owner</text>
+<text x="77" y="69" font-size="12" text-anchor="middle" fill="var(--dg-muted)">wants to trade</text>
+<line x1="147" y1="52" x2="173" y2="52" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="173.0,52.0 164.9,55.9 164.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="175" y="20" width="135" height="64" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="242" y="48" font-size="14" text-anchor="middle" fill="var(--dg-text)">Broker or dealer</text>
+<text x="242" y="69" font-size="12" text-anchor="middle" fill="var(--dg-muted)">handles the order</text>
+<line x1="312" y1="52" x2="338" y2="52" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="338.0,52.0 329.9,55.9 329.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="340" y="20" width="135" height="64" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="407" y="48" font-size="14" text-anchor="middle" fill="var(--dg-text)">Venue</text>
+<text x="407" y="69" font-size="12" text-anchor="middle" fill="var(--dg-muted)">matches orders</text>
+<line x1="477" y1="52" x2="503" y2="52" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="503.0,52.0 494.9,55.9 494.9,48.1" fill="var(--dg-edge-hi)"/>
+<rect x="505" y="20" width="135" height="64" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="572" y="48" font-size="14" text-anchor="middle" fill="var(--dg-text)">Clearing house</text>
+<text x="572" y="69" font-size="12" text-anchor="middle" fill="var(--dg-muted)">guarantees the swap</text>
+</svg>

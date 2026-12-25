@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 206" role="img">
+<title>Two orders of 5 shares, one with a fill of 2 and one without fills. An inner join shows only the first with 3 open. A left join shows both, with 3 and 5 open</title>
+<text x="100" y="24" font-size="13" text-anchor="middle" fill="var(--dg-muted)">Orders and fills</text>
+<rect x="16" y="36" width="168" height="56" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="100" y="58" font-size="14" text-anchor="middle" fill="var(--dg-text)">ORD-1: 5 shares</text>
+<text x="100" y="78" font-size="12" text-anchor="middle" fill="var(--dg-muted)">one fill of 2</text>
+<rect x="16" y="108" width="168" height="56" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="100" y="130" font-size="14" text-anchor="middle" fill="var(--dg-text)">ORD-2: 5 shares</text>
+<text x="100" y="150" font-size="12" text-anchor="middle" fill="var(--dg-muted)">no fill yet</text>
+<text x="332" y="24" font-size="13" text-anchor="middle" fill="var(--dg-bad)">INNER JOIN</text>
+<rect x="240" y="36" width="184" height="56" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="332" y="69" font-size="14" text-anchor="middle" fill="var(--dg-text)">ORD-1: 3 open</text>
+<rect x="240" y="108" width="184" height="56" rx="9" fill="none" stroke="var(--dg-bad)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="332" y="141" font-size="14" text-anchor="middle" fill="var(--dg-bad)">ORD-2 is gone</text>
+<text x="332" y="190" font-size="13" text-anchor="middle" fill="var(--dg-bad)">Total open: 3, wrong</text>
+<text x="580" y="24" font-size="13" text-anchor="middle" fill="var(--dg-ok)">LEFT JOIN</text>
+<rect x="488" y="36" width="184" height="56" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="580" y="69" font-size="14" text-anchor="middle" fill="var(--dg-text)">ORD-1: 3 open</text>
+<rect x="488" y="108" width="184" height="56" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="580" y="141" font-size="14" text-anchor="middle" fill="var(--dg-text)">ORD-2: 5 open</text>
+<text x="580" y="190" font-size="13" text-anchor="middle" fill="var(--dg-ok)">Total open: 8, right</text>
+</svg>

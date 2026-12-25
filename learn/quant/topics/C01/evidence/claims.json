@@ -1,0 +1,89 @@
+{
+  "topic": "C01",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; their pages were not re-read while drafting.",
+  "claims": [
+    {
+      "id": "C01-C1",
+      "claim": "Trader purposes, broker and dealer roles, clearing and market quality are standard market-structure ideas.",
+      "sourceType": "book",
+      "sourceCode": "BK06.07",
+      "disposition": "reference"
+    },
+    {
+      "id": "C01-C2",
+      "claim": "US equity settlement has been T+1 since May 2024.",
+      "sourceType": "external",
+      "disposition": "teach"
+    },
+    {
+      "id": "C01-C3",
+      "claim": "All prices, fees and funds in the examples are invented.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "C01-PBK06_08",
+      "lesson": "QT-C01.01",
+      "sourceType": "book",
+      "sourceCode": "BK06.08",
+      "disposition": "reference",
+      "claim": "QT-C01.01 (\"Investors and hedgers\", section \"Why would anyone trade?\") maps to BK06.08 (Motives, PDF 189)."
+    },
+    {
+      "id": "C01-PBK06_09",
+      "lesson": "QT-C01.05",
+      "sourceType": "book",
+      "sourceCode": "BK06.09",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C01: BK06.09 (Market quality) supplements the topic's primary source."
+    },
+    {
+      "id": "C01-PBK11_04",
+      "lesson": "QT-C01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK11.04",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C01: BK11.04 (Chapter 4 Setting Up Your Business) supplements the topic's primary source."
+    },
+    {
+      "id": "C01-PBK25_01",
+      "lesson": "QT-C01.03",
+      "sourceType": "book",
+      "sourceCode": "BK25.01",
+      "disposition": "reference",
+      "claim": "QT-C01.03 (\"Funds, mandates and financing\", section \"Trading with other people's money\") maps to BK25.01 (Chapter 1 Understanding Hedge Funds and Other Smart Money, EPUB 1 (11_chapter1.xhtml))."
+    },
+    {
+      "id": "C01-R_BK06_03",
+      "lesson": "QT-C01.04",
+      "sourceType": "book",
+      "sourceCode": "BK06.03",
+      "disposition": "reference",
+      "claim": "QT-C01.04 (\"Clearing, settlement and custody\", opening section \"\"Filled\" is not finished\") aligns with planned unit BK06.03 (Industry participants, PDF 45).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Settlement fact is from model knowledge, not checked against an official page today"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.08: Verified Motives opening (PDF p189) in quality pass.",
+      "pagesRead": [
+        189
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.09: Verified Market quality opening (PDF p215) in quality pass.",
+      "pagesRead": [
+        215
+      ]
+    }
+  ]
+}

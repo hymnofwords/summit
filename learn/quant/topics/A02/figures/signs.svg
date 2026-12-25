@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 185">
+<title>Position times price change</title>
+<text x="230" y="24" font-size="14" text-anchor="middle" fill="var(--dg-muted)">Price rose (+)</text>
+<text x="440" y="24" font-size="14" text-anchor="middle" fill="var(--dg-muted)">Price fell (−)</text>
+<text x="62" y="76" font-size="14" text-anchor="middle" fill="var(--dg-muted)">Long (+)</text>
+<text x="62" y="146" font-size="14" text-anchor="middle" fill="var(--dg-muted)">Short (−)</text>
+<rect x="130" y="40" width="200" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="230" y="66" font-size="16" text-anchor="middle" fill="var(--dg-text)">GAIN</text>
+<text x="230" y="87" font-size="13" text-anchor="middle" fill="var(--dg-muted)">(+) × (+) = +</text>
+<rect x="340" y="40" width="200" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="440" y="66" font-size="16" text-anchor="middle" fill="var(--dg-text)">LOSS</text>
+<text x="440" y="87" font-size="13" text-anchor="middle" fill="var(--dg-muted)">(+) × (−) = −</text>
+<rect x="130" y="110" width="200" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="230" y="136" font-size="16" text-anchor="middle" fill="var(--dg-text)">LOSS</text>
+<text x="230" y="157" font-size="13" text-anchor="middle" fill="var(--dg-muted)">(−) × (+) = −</text>
+<rect x="340" y="110" width="200" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="440" y="136" font-size="16" text-anchor="middle" fill="var(--dg-text)">GAIN</text>
+<text x="440" y="157" font-size="13" text-anchor="middle" fill="var(--dg-muted)">(−) × (−) = +</text>
+</svg>

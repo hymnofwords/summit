@@ -1,0 +1,18 @@
+Part 1: Queue rules on frozen tape (snapshot: ORD-1 Buy 100 @ 99.95 resting, ahead=200, behind=400, cancels=150, sell=180)
+  pessimistic : fill=    0, markout_at_99.90= +0.00
+  proportional: fill=   30, markout_at_99.90= -1.50
+  optimistic  : fill=  100, markout_at_99.90= -5.00
+
+Part 2: Failure injection & reconciliation
+  dropped seq 1005 -> detected missing=[1005] (action: halt quoting & snapshot resync)
+  Case A (deliberate cap breach): prop 30 filled + 70 working + 100 new = 200 > 120 -> BLOCKED
+  Case B (valid tape, ORD-2 Buy 80 after ORD-1 cancel confirm): potential=110 <= 120 -> ALLOWED
+  ORD-2 replay: filled=40, cancelled=40, working=0, ignored_dups=['FILL-7']
+  proportional total inventory: dedup=70 vs buggy_double_book=110
+
+Part 3: Fixed quote policy, varying M/M/1 latency (mu=10,000 msg/s, service 1/mu=0.1 ms)
+  policy: bid = mid - 0.05 - 0.01*inv, ask = mid + 0.05 - 0.01*inv, inv_limit = 120 (incl. in-flight)
+  arrival=5000/s -> total_system= 0.2 ms | queue_wait= 0.1 ms | sample_cancel_to_fill=1.2
+  arrival=9500/s -> total_system= 2.0 ms | queue_wait= 1.9 ms | sample_cancel_to_fill=3.5
+  arrival=9900/s -> total_system=10.0 ms | queue_wait= 9.9 ms | sample_cancel_to_fill=9.0
+T06 desk_lab.py PASS

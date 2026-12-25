@@ -1,0 +1,96 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "H03",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK12",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML #c6-sec-accuracy and #c6-sec-tscv verified present."
+    },
+    {
+      "code": "BK13",
+      "sha256Match": true,
+      "pagesRead": [
+        209
+      ],
+      "note": "Ch 5 Resampling Methods verified at PDF p209."
+    },
+    {
+      "code": "BK28",
+      "sha256Match": true,
+      "pagesRead": [
+        140,
+        178
+      ],
+      "note": "Nested Walkforward Analysis verified at PDF p178; OOS variance p140."
+    }
+  ],
+  "claims": [
+    {
+      "id": "H03-C1",
+      "lesson": "QT-H03.01",
+      "sourceType": "book",
+      "sourceCode": "BK12.05",
+      "disposition": "teach",
+      "claim": "Training, validation and holdout have separate jobs; preprocessing is fitted on training rows only."
+    },
+    {
+      "id": "H03-C2",
+      "lesson": "QT-H03.02",
+      "sourceType": "book",
+      "sourceCode": "BK12.05",
+      "disposition": "teach",
+      "claim": "Expanding and rolling origins for time-series evaluation."
+    },
+    {
+      "id": "H03-C3",
+      "lesson": "QT-H03.03",
+      "sourceType": "book",
+      "sourceCode": "BK12.05",
+      "disposition": "teach",
+      "claim": "Outcomes must be complete before the fit; sharing an endpoint with the test is a separate question."
+    },
+    {
+      "id": "H03-C4",
+      "lesson": "QT-H03.04",
+      "sourceType": "book",
+      "sourceCode": "BK28.05",
+      "disposition": "teach",
+      "claim": "The score of a selected winner is biased upward; an outer stretch measures the whole procedure."
+    },
+    {
+      "id": "H03-C5",
+      "lesson": "QT-H03.05",
+      "sourceType": "book",
+      "sourceCode": "BK28.05",
+      "disposition": "teach",
+      "claim": "Refit dates and frozen choices are fixed before the test."
+    },
+    {
+      "id": "H03-C6",
+      "lesson": "QT-H03.01",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "On 40 runs of 400 days of noise, a nearest-date copier scores 0.79 shuffled and -0.04 walking forward."
+    },
+    {
+      "id": "H03-S_BK13_05",
+      "lesson": "QT-H03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK13.05",
+      "disposition": "link",
+      "destination": "QT-R03",
+      "claim": "Supporting unit BK13.05 (5 Resampling Methods, PDF 209) — \"ISLP · PDF 209\". Primary teaching lives in QT-R03; H03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Outcomes run from one close to a later close. The nested-tuning scores in lesson 04 are invented to show the arithmetic."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2."
+  ]
+}

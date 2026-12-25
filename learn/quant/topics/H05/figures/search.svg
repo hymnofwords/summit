@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150">
+<title>Fixed rule null against best of search null</title>
+<line x1="20" y1="120" x2="420" y2="120" stroke="var(--dg-node-line)"/>
+<path d="M30 120 C85 118 100 40 135 40 C170 40 185 118 240 120" fill="none" stroke="var(--dg-muted)" stroke-width="2"/>
+<path d="M200 120 C255 118 270 40 305 40 C340 40 355 118 410 120" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<line x1="320" y1="20" x2="320" y2="120" stroke="var(--dg-text)" stroke-dasharray="4 3"/>
+<text x="326" y="24" font-size="12" fill="var(--dg-text)">yours</text>
+<text x="135" y="30" font-size="12" text-anchor="middle" fill="var(--dg-muted)">one fixed rule</text>
+<text x="300" y="142" font-size="12" text-anchor="middle" fill="var(--dg-text)">best of 100 rules</text>
+</svg>

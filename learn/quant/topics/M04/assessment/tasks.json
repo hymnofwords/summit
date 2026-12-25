@@ -1,0 +1,51 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-M04.X1",
+      "prompt": "A simulation reports 6.214 from 2,500 paths with sample standard deviation 10. State the result properly and the paths needed for a 95% half-width of 0.05.",
+      "fields": [
+        {
+          "name": "se",
+          "label": "Standard error",
+          "type": "number"
+        },
+        {
+          "name": "paths",
+          "label": "Paths needed",
+          "type": "number",
+          "unit": "paths"
+        }
+      ],
+      "hints": [
+        "Divide the deviation by the root of the number of paths.",
+        "Half the width is about 1.96 errors. Solve for the number of paths."
+      ]
+    },
+    {
+      "id": "QT-M04.X2",
+      "prompt": "An explicit grid works, then produces huge oscillating values after the price spacing is halved. Explain with a number and give two fixes. By what factor does the stability ratio change?",
+      "fields": [
+        {
+          "name": "factor",
+          "label": "Factor by which the stability ratio rises",
+          "type": "number",
+          "unit": "x"
+        }
+      ],
+      "hints": [
+        "The ratio contains the time step divided by the price step squared.",
+        "What happens to a square in the denominator when you halve it? Which of the two steps can you change?"
+      ]
+    },
+    {
+      "id": "QT-M04.X3",
+      "prompt": "Your tree and simulation differ by 0.3. Give three checks in order.",
+      "hints": [
+        "Start with an option whose exact price you know. Which of the two is wrong there?",
+        "Is 0.3 large or small compared with the simulation's own error?"
+      ]
+    }
+  ]
+}

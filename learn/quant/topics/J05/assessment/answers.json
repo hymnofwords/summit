@@ -1,0 +1,76 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-J05.X1": {
+      "answer": "60, below the average of 65",
+      "working": "sqrt(40 x 90) = 60.",
+      "needs": "Both values.",
+      "fields": {
+        "sure": {
+          "value": 60,
+          "tolerance": 0.01
+        },
+        "avg": {
+          "value": 65,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-J05.X2": {
+      "answer": "0.10; half is 0.05",
+      "working": "0.4 - 0.6/2.",
+      "needs": "Both.",
+      "fields": {
+        "full": {
+          "value": 0.1,
+          "tolerance": 0.001
+        },
+        "half": {
+          "value": 0.05,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-J05.X3": {
+      "answer": "Planned 800, actual 2,000",
+      "working": "200 x 4; 200 x 10.",
+      "needs": "Both.",
+      "fields": {
+        "planned": {
+          "value": 800,
+          "tolerance": 0.5
+        },
+        "actual": {
+          "value": 2000,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "QT-J05.X4": {
+      "answer": "90; a fall of one third",
+      "working": "3 x 30; a loss of 30 on 90.",
+      "needs": "Both.",
+      "fields": {
+        "risky": {
+          "value": 90,
+          "tolerance": 0.01
+        },
+        "fall": {
+          "value": 33.333333,
+          "tolerance": 0.4
+        }
+      }
+    },
+    "QT-J05.X5": {
+      "answer": "About 55% show no loss; expected log growth is minus infinity",
+      "working": "0.98^30 = 0.545. One loss leaves ln(0), so the runs that look good say nothing about it.",
+      "needs": "Both and the ruin state.",
+      "fields": {
+        "noloss": {
+          "value": 54.548432,
+          "tolerance": 1
+        }
+      }
+    }
+  }
+}

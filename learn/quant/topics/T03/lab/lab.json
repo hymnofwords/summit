@@ -1,0 +1,8 @@
+{
+  "id": "LAB-T03",
+  "topicId": "T03",
+  "title": "Independent trader study on KITE and LARK",
+  "prompt": "Run lab/study_lab.py to evaluate slow momentum, fast reversal, passive hold, and cash on the sealed final block of the shared 1,250-session KITE history, verify future-price invariance, and check restart fill deduplication.",
+  "script": "lab/study_lab.py",
+  "checkScript": "lab/check.mjs"
+}

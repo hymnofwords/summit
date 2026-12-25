@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-M05.X1": {
+      "answer": "Two draws: keep 6 or more, value 6.75. Three: keep 7 or more first, value 7.45",
+      "working": "One draw 5.5; keep 6-10: 4 + 0.5 x 5.5 = 6.75. Keep 7-10: 3.4 + 0.6 x 6.75 = 7.45.",
+      "needs": "Thresholds from continuation values.",
+      "fields": {
+        "k2": {
+          "value": 6
+        },
+        "v2": {
+          "value": 6.75,
+          "tolerance": 0.005
+        },
+        "k3": {
+          "value": 7
+        },
+        "v3": {
+          "value": 7.45,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-M05.X2": {
+      "answer": "4 then 2, cost 24",
+      "working": "v^2 + 2(6-v)^2 minimised at v = 4.",
+      "needs": "Backward step shown.",
+      "fields": {
+        "v1": {
+          "value": 3.993377,
+          "tolerance": 0.05
+        },
+        "v2": {
+          "value": 1.986755,
+          "tolerance": 0.05
+        },
+        "cost": {
+          "value": 23.960265,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-M05.X3": {
+      "answer": "The formula ignores the no-buying limit, or the problem is mis-specified",
+      "working": "A constraint was not imposed.",
+      "needs": "Solve with the limit, and compare with a grid."
+    }
+  }
+}

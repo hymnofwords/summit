@@ -1,0 +1,30 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I09.X1": {
+      "answer": "0.5; 25",
+      "working": "0.016 / (0.016 + 0.016); 1/0.04.",
+      "needs": "Both.",
+      "fields": {
+        "calm": {
+          "value": 0.5,
+          "tolerance": 0.001
+        },
+        "spell": {
+          "value": 25,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-I09.X2": {
+      "answer": "Future data in parameters and in smoothed labels",
+      "working": "Refit on past data only and use filtered probabilities.",
+      "needs": "Both leaks, with costs of switching."
+    },
+    "QT-I09.X3": {
+      "answer": "Volatility raises large values; standardise by current volatility",
+      "working": "Simulate delay and false alarms.",
+      "needs": "Both measures."
+    }
+  }
+}

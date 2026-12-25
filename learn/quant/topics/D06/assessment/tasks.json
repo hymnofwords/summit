@@ -1,0 +1,57 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D06.X1",
+      "prompt": "Fit y = (2, 3, 7) as a multiple of x = (1, 2, 4) with no intercept. Give the multiplier and residuals and show the right-angle check.",
+      "fields": [
+        {
+          "name": "slope",
+          "label": "Multiplier (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "r1",
+          "label": "First residual (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "r2",
+          "label": "Second residual (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "r3",
+          "label": "Third residual (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Show the right-angle check",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The multiplier is x·y divided by x·x.",
+        "Multiply the residuals by x and add. What should come out if the fit is right?"
+      ]
+    },
+    {
+      "id": "QT-D06.X2",
+      "prompt": "A colleague's model uses a factor and an exact copy of it, and reports slopes +12 and -11. Say what the data does determine, what it does not, and what you would do.",
+      "hints": [
+        "If two columns are the same, what happens when you move 1 from one slope to the other?",
+        "Which combination of the two slopes stays the same?"
+      ]
+    },
+    {
+      "id": "QT-D06.X3",
+      "prompt": "A 2 x 2 covariance table has variances 1 and 1 and covariance 1.5. Find a weight vector that exposes the problem and name a likely cause.",
+      "hints": [
+        "Try one long and one short position of equal size. Can a variance come out like that?",
+        "Where might the 1.5 have come from, if not from the same days as the two variances?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-M06.X1": {
+      "answer": "a 0.24, b -0.2, c 0.5; 24% at 0.4",
+      "working": "0.24 - 0.08 + 0.08.",
+      "needs": "Marked as extrapolation, not market information.",
+      "fields": {
+        "a": {
+          "value": 0.24,
+          "tolerance": 0.001
+        },
+        "b": {
+          "value": -0.2,
+          "tolerance": 0.001
+        },
+        "c": {
+          "value": 0.5,
+          "tolerance": 0.005
+        },
+        "v": {
+          "value": 24,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-M06.X2": {
+      "answer": "Profile and hold-out tests; fix or penalise weak parameters",
+      "working": "Jumping parameters indicate poor identification.",
+      "needs": "Two tests and two remedies."
+    },
+    "QT-M06.X3": {
+      "answer": "Look-ahead; biased high",
+      "working": "Each decision used that path's future.",
+      "needs": "Use an estimated continuation rule fitted on other paths."
+    }
+  }
+}

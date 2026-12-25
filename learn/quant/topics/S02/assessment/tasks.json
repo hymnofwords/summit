@@ -1,0 +1,124 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S02",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-S02.X1",
+      "title": "Trace the ledger after a takeover",
+      "kind": "transfer",
+      "prompt": "A ledger holds 2,000 in cash, and the highest owner number it has seen is 11. These messages arrive in order. Owner 11 sends order P1 for 450. Owner 12 announces itself. Owner 12 sends order P2 for 600. Owner 11, which had been frozen, sends order P3 for 200. Owner 12 got no reply for P2 and sends P2 for 600 again. Give the cash at the end, the number of orders booked, and choose the answer the ledger gives to P3. Then explain what owner 12 should have done after the missing reply, and what it may do if the ledger or broker says it has never heard of P2.",
+      "fields": [
+        {
+          "name": "cash",
+          "label": "Cash at the end",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "orders",
+          "label": "Orders booked",
+          "type": "integer",
+          "unit": "orders"
+        },
+        {
+          "name": "p3",
+          "label": "Answer to P3",
+          "type": "choice",
+          "options": [
+            {
+              "value": "enough",
+              "label": "Accepted, there is enough cash"
+            },
+            {
+              "value": "new",
+              "label": "Accepted, because it is a new order"
+            },
+            {
+              "value": "old",
+              "label": "Refused, the owner number is too low"
+            },
+            {
+              "value": "dup",
+              "label": "Refused, it is a repeat"
+            }
+          ]
+        },
+        {
+          "name": "silence",
+          "label": "What to do after the missing reply?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For each message, first compare the owner number with the highest one seen so far.",
+        "Then check whether the order ID is already in the list."
+      ],
+      "rubric": [
+        "Treats P2 as unknown, not as failed, and keeps its money reserved",
+        "Asks for P2 by its ID before sending anything",
+        "If it is not known, repeats only with the same ID, and only where repeats are refused or the first can no longer arrive"
+      ]
+    },
+    {
+      "id": "QT-S02.X2",
+      "title": "A copy, a burst and a limit",
+      "kind": "transfer",
+      "prompt": "Your last fill was change 339. The main machine has reached change 340 and the copy 337. Choose where the cash check may read. Next, a stock sends 900 messages a second to a machine that handles 600. This lasts 45 seconds, and then only 200 a second arrive. How many messages are waiting at the end of the burst, and how many seconds pass until none are waiting? Next, a position is 300. Two programs read it at the same time; one adds 120 and the other takes away 50. What should the position be when both are done? Finally, a colleague says: \"Every account row has a version number, so our limit on the total of all accounts is safe.\" Explain whether this is true.",
+      "fields": [
+        {
+          "name": "read",
+          "label": "The cash check may read",
+          "type": "choice",
+          "options": [
+            {
+              "value": "main",
+              "label": "Only the main machine"
+            },
+            {
+              "value": "copy",
+              "label": "Only the copy"
+            },
+            {
+              "value": "both",
+              "label": "Either one"
+            }
+          ]
+        },
+        {
+          "name": "waiting",
+          "label": "Waiting at the end of the burst",
+          "type": "integer",
+          "unit": "messages"
+        },
+        {
+          "name": "clear",
+          "label": "Time until none are waiting",
+          "type": "number",
+          "unit": "seconds"
+        },
+        {
+          "name": "right",
+          "label": "Correct position",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "limit",
+          "label": "Is the limit on the total safe?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out how fast the queue grows, and later how fast it shrinks.",
+        "For the last part, imagine two programs that change different accounts."
+      ],
+      "rubric": [
+        "No: two programs can read the same total and then change different rows",
+        "Each row is written once, so no version check fails, and the total can still pass the limit",
+        "Both must change one shared row, or the database must run them as if one after the other"
+      ]
+    }
+  ]
+}

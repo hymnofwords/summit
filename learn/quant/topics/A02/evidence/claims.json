@@ -1,0 +1,83 @@
+{
+  "topic": "A02",
+  "note": "All explanations, examples, figures and tasks are original. The listed Prealgebra units are pointers for further reading; their page text was not re-read while drafting, so no claim is certified against them.",
+  "claims": [
+    {
+      "id": "A02-C1",
+      "claim": "Place value, rounding to nearest, and order of operations are standard arithmetic.",
+      "sourceType": "book",
+      "sourceCode": "BK01.01",
+      "disposition": "reference"
+    },
+    {
+      "id": "A02-C2",
+      "claim": "Signed-number arithmetic.",
+      "sourceType": "book",
+      "sourceCode": "BK01.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "A02-C3",
+      "claim": "Buy limits round down and sell limits round up to a tick (project convention).",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "A02-C4",
+      "claim": "Average price is total cash divided by total units.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "A02-C5",
+      "claim": "Binary floating point cannot represent 0.1 exactly; 0.1 + 0.2 prints 0.30000000000000004 in IEEE 754 double precision.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "A02-PBK01_02",
+      "lesson": "QT-A02.05",
+      "sourceType": "book",
+      "sourceCode": "BK01.02",
+      "disposition": "reference",
+      "claim": "QT-A02.05 (\"Order of operations and checks\", section \"The order matters\") maps to BK01.02 (Chapter 2 The Language of Algebra, PDF 105)."
+    },
+    {
+      "id": "A02-PBK01_04",
+      "lesson": "QT-A02.03",
+      "sourceType": "book",
+      "sourceCode": "BK01.04",
+      "disposition": "reference",
+      "claim": "QT-A02.03 (\"Fractions and reciprocals\", section \"A fraction is a division you have not done yet\") maps to BK01.04 (Chapter 4 Fractions, PDF 263)."
+    },
+    {
+      "id": "A02-PBK01_05",
+      "lesson": "QT-A02.04",
+      "sourceType": "book",
+      "sourceCode": "BK01.05",
+      "disposition": "reference",
+      "claim": "QT-A02.04 (\"Decimal precision\", section \"Computers cannot write 0.1 exactly\") maps to BK01.05 (Chapter 5 Decimals, PDF 377)."
+    },
+    {
+      "id": "A02-PBK01_07",
+      "lesson": "QT-A02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK01.07",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to A02: BK01.07 (Chapter 7 The Properties of Real Numbers) supplements the topic's primary source."
+    },
+    {
+      "id": "A02-PBK01_B",
+      "lesson": "QT-A02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK01.B",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to A02: BK01.B (Appendix B Powers and Roots Tables) supplements the topic's primary source."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen: Quant UI not built yet"
+  ]
+}

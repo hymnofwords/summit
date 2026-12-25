@@ -1,0 +1,30 @@
+{
+  "id": "P08",
+  "appId": "QT-P08",
+  "version": 1,
+  "title": "Imbalance and fill models",
+  "needs": [
+    "P07",
+    "P03"
+  ],
+  "skill": "Predict the next price move from the book, and then ask the harder question: what is it worth if you actually get filled?",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

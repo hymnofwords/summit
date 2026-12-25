@@ -1,0 +1,70 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N01.X1": {
+      "answer": "Loss of 1,140; break-even 77.20",
+      "working": "(6 - 2.20) x 100 x 3 = 1140.",
+      "needs": "Sign, amount and break-even.",
+      "fields": {
+        "pnl": {
+          "value": -1140,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": -1800,
+              "feedback": "Subtract the premium you received from the payout."
+            }
+          ]
+        },
+        "be": {
+          "value": 77.2,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N01.X2": {
+      "answer": "+135 at 100, -65 at 125, maximum loss 65",
+      "working": "(20 - 6.5) x 10 = 135; premium 6.5 x 10 = 65.",
+      "needs": "All three.",
+      "fields": {
+        "at100": {
+          "value": 135,
+          "tolerance": 0.001
+        },
+        "at125": {
+          "value": -65,
+          "tolerance": 0.001
+        },
+        "maxloss": {
+          "value": 65,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N01.X3": {
+      "answer": "Intrinsic 2.25, time value 0.85; selling is better",
+      "working": "Exercise captures only 2.25.",
+      "needs": "Both parts and the choice.",
+      "fields": {
+        "intr": {
+          "value": 2.25,
+          "tolerance": 0.001
+        },
+        "time": {
+          "value": 0.85,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N01.X4": {
+      "answer": "Deliver shares at the strike: buy them at the market price and hand them over",
+      "working": "Cash flow: receive strike, pay market price; keep the premium.",
+      "needs": "Obligation and the loss from buying high."
+    },
+    "QT-N01.X5": {
+      "answer": "Margin is collateral, not a loss limit",
+      "working": "A short call has no maximum loss, and margin can be raised.",
+      "needs": "Distinguishes margin from maximum loss."
+    }
+  }
+}

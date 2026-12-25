@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N11.X1": {
+      "answer": "0.1875; 37.5 points",
+      "working": "0.25 - 0.0625; divide by 0.5.",
+      "needs": "Both, as losses.",
+      "fields": {
+        "loss": {
+          "value": 0.1875,
+          "tolerance": 0.003
+        },
+        "points": {
+          "value": 37.5,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-N11.X2": {
+      "answer": "Stress loss, sizing, margin needs, performance in crash periods",
+      "working": "A clean record is likely without skill.",
+      "needs": "At least a stress loss and a crash scenario."
+    },
+    "QT-N11.X3": {
+      "answer": "200",
+      "working": "30 / 0.15.",
+      "needs": "Names margin timing, counterparty, correlation with other holdings or repeated losses.",
+      "fields": {
+        "notional": {
+          "value": 200,
+          "tolerance": 0.01
+        }
+      }
+    }
+  }
+}

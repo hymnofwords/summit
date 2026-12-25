@@ -1,0 +1,47 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-L07.X1",
+      "prompt": "Ideal 0.5 and 0.5 contracts, each 1,000 risk, correlation 0.8. Compare the tracking error of (0,0), (1,0) and (1,1) and choose.",
+      "fields": [
+        {
+          "name": "te00",
+          "label": "Tracking error of (0,0)",
+          "type": "number"
+        },
+        {
+          "name": "te10",
+          "label": "Tracking error of (1,0)",
+          "type": "number"
+        },
+        {
+          "name": "te11",
+          "label": "Tracking error of (1,1)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "For each choice, take the ideal positions off. What gap is left in each market?",
+        "Two gaps in opposite directions partly cancel if the markets move together."
+      ]
+    },
+    {
+      "id": "QT-L07.X2",
+      "prompt": "A fast reversal backtest assumes a fill whenever the daily low touches the buy level. List two faults and a better assumption.",
+      "hints": [
+        "If the low only touches your price, who was in the line before you?",
+        "The daily bar does not say what came first. What would you need to see the order?"
+      ]
+    },
+    {
+      "id": "QT-L07.X3",
+      "prompt": "A guard removes the strategy's three worst days and two of its best weeks. How do you report it and how do you decide?",
+      "hints": [
+        "A report that shows only the avoided losses is half a report.",
+        "Did you choose the guard after looking at those days?"
+      ]
+    }
+  ]
+}

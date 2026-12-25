@@ -1,0 +1,84 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-J03.X1": {
+      "answer": "15.81%; shares 90% and 10%",
+      "working": "variance = 0.5625 x 0.04 + 0.0625 x 0.04.",
+      "needs": "Volatility and shares.",
+      "fields": {
+        "vol": {
+          "value": 15.811388,
+          "tolerance": 0.02
+        },
+        "s1": {
+          "value": 90,
+          "tolerance": 0.1
+        },
+        "s2": {
+          "value": 10,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-J03.X2": {
+      "answer": "75% and 25%",
+      "working": "Proportional to 1/8 and 1/24.",
+      "needs": "Both.",
+      "fields": {
+        "w1": {
+          "value": 75,
+          "tolerance": 0.1
+        },
+        "w2": {
+          "value": 25,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-J03.X3": {
+      "answer": "75% by name; 50% by group",
+      "working": "Three of four names.",
+      "needs": "Both.",
+      "fields": {
+        "byname": {
+          "value": 75,
+          "tolerance": 0.1
+        },
+        "bygroup": {
+          "value": 50,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-J03.X4": {
+      "answer": "Net +100, gross 380",
+      "working": "240 - 140; 240 + 140.",
+      "needs": "Both.",
+      "fields": {
+        "net": {
+          "value": 100,
+          "tolerance": 0.5
+        },
+        "gross": {
+          "value": 380,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "QT-J03.X5": {
+      "answer": "About 10.6% and 15%; in a crisis correlations often rise, so the calm figure understates the risk",
+      "working": "sqrt(7.5^2 + 7.5^2) = 10.6; 7.5 + 7.5 = 15.",
+      "needs": "Both numbers and the reason.",
+      "fields": {
+        "v0": {
+          "value": 10.606602,
+          "tolerance": 0.05
+        },
+        "v1": {
+          "value": 15,
+          "tolerance": 0.05
+        }
+      }
+    }
+  }
+}

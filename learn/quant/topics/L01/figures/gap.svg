@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262">
+<title>Two contracts with a price gap between them on the roll day</title>
+<line x1="50" y1="230" x2="590" y2="230" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="80" y="250" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Mon</text>
+<text x="200" y="250" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Tue</text>
+<text x="320" y="250" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Wed</text>
+<text x="440" y="250" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Thu</text>
+<text x="560" y="250" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Fri</text>
+<polyline points="80,202 200,174 320,146" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<polyline points="320,90 440,104 560,62" fill="none" stroke="var(--dg-accent)" stroke-width="2.4"/>
+<circle cx="80" cy="202" r="5" fill="var(--dg-edge-hi)"/>
+<circle cx="200" cy="174" r="5" fill="var(--dg-edge-hi)"/>
+<circle cx="320" cy="146" r="5" fill="var(--dg-edge-hi)"/>
+<circle cx="320" cy="90" r="5" fill="var(--dg-accent)"/>
+<circle cx="440" cy="104" r="5" fill="var(--dg-accent)"/>
+<circle cx="560" cy="62" r="5" fill="var(--dg-accent)"/>
+<text x="80" y="224" font-size="12" text-anchor="middle" fill="var(--dg-text)">96</text>
+<text x="200" y="196" font-size="12" text-anchor="middle" fill="var(--dg-text)">98</text>
+<text x="320" y="168" font-size="12" text-anchor="middle" fill="var(--dg-text)">100</text>
+<text x="320" y="78" font-size="12" text-anchor="middle" fill="var(--dg-text)">104</text>
+<text x="440" y="92" font-size="12" text-anchor="middle" fill="var(--dg-text)">103</text>
+<text x="560" y="50" font-size="12" text-anchor="middle" fill="var(--dg-text)">106</text>
+<line x1="320" y1="138" x2="320" y2="98" stroke="var(--dg-muted)" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="308" y="122" font-size="12" text-anchor="end" fill="var(--dg-muted)">gap of 4</text>
+<text x="130" y="146" font-size="13" text-anchor="middle" fill="var(--dg-muted)">old contract</text>
+<text x="500" y="40" font-size="13" text-anchor="middle" fill="var(--dg-muted)">new contract</text>
+</svg>

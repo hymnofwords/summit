@@ -1,0 +1,124 @@
+{
+  "topic": "T06",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Legal status of conduct varies by jurisdiction. Figures are schematic.",
+  "claims": [
+    {
+      "id": "T06-C1",
+      "claim": "Order book data, execution and market making.",
+      "sourceType": "book",
+      "sourceCode": "BK20.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "T06-C2",
+      "claim": "Unreliable networks, clocks and partial failure.",
+      "sourceType": "book",
+      "sourceCode": "BK37.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "T06-C3",
+      "claim": "Queue delay formula is the standard M/M/1 mean time in system, used as an illustration.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "T06-C4",
+      "claim": "Queue-rule, gap and quote figures verified in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "T06-R_BK20_12",
+      "lesson": "QT-T06.01",
+      "sourceType": "book",
+      "sourceCode": "BK20.12",
+      "disposition": "reference",
+      "claim": "QT-T06.01 (\"Message reconstruction\", opening section \"The feed is a list of changes\") aligns with planned unit BK20.12 (12. Order Imbalance, PDF 312).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-R_BK20_11",
+      "lesson": "QT-T06.03",
+      "sourceType": "book",
+      "sourceCode": "BK20.11",
+      "disposition": "reference",
+      "claim": "QT-T06.03 (\"Quoting and execution\", opening section \"Skew with inventory\") aligns with planned unit BK20.11 (11. Pairs Trading and Statistical Arbitrage Strategies, PDF 290).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-R_BK37_10",
+      "lesson": "QT-T06.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.10",
+      "disposition": "reference",
+      "claim": "QT-T06.05 (\"Fairness review\", opening section \"Fair conduct\") aligns with planned unit BK37.10 (10. Batch Processing, EPUB 10 (ch10.html#ch_batch)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-S_BK20_09",
+      "lesson": "QT-T06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK20.09",
+      "disposition": "link",
+      "destination": "QT-Q01",
+      "claim": "Supporting unit BK20.09 (9. Targeting Volume, PDF 229) — \"Cartea et al. · PDF 229\". Primary teaching lives in QT-Q01; T06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-S_BK20_10",
+      "lesson": "QT-T06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK20.10",
+      "disposition": "link",
+      "destination": "QT-Q04",
+      "claim": "Supporting unit BK20.10 (10. Market Making, PDF 263) — \"Cartea et al. · PDF 263\". Primary teaching lives in QT-Q04; T06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-S_BK19_21",
+      "lesson": "QT-T06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.21",
+      "disposition": "link",
+      "destination": "QT-Q01",
+      "claim": "Supporting unit BK19.21 (21 Optimal Execution, PDF 403) — \"Trades\". Primary teaching lives in QT-Q01; T06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-S_BK19_22",
+      "lesson": "QT-T06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.22",
+      "disposition": "link",
+      "destination": "QT-C04",
+      "claim": "Supporting unit BK19.22 (22 Market Fairness and Stability, PDF 425) — \"Trades\". Primary teaching lives in QT-C04; T06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-S_BK37_09",
+      "lesson": "QT-T06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK37.09",
+      "disposition": "link",
+      "destination": "QT-S02",
+      "claim": "Supporting unit BK37.09 (9. Consistency and Consensus, EPUB 9 (ch09.html#ch_consistency)) — \"Kleppmann · EPUB 9\". Primary teaching lives in QT-S02; T06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T06-S_BK37_11",
+      "lesson": "QT-T06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK37.11",
+      "disposition": "link",
+      "destination": "QT-S03",
+      "claim": "Supporting unit BK37.11 (11. Stream Processing, EPUB 11 (ch11.html#ch_stream)) — \"Kleppmann · EPUB 11\". Primary teaching lives in QT-S03; T06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-G05.X1",
+      "prompt": "Start 20,000. Buy 300 at 15, buy 100 at 19, sell 250 at 18. Mark 17. Use average cost. Give realised, unrealised, cash and wealth.",
+      "title": "Average-cost ledger",
+      "fields": [
+        {
+          "name": "realised",
+          "label": "Realised P&L",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "unrealised",
+          "label": "Unrealised P&L",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "cash",
+          "label": "Ending cash",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "wealth",
+          "label": "Ending wealth",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Compute the weighted average cost across both buys before booking the sale.",
+        "Track cash inflows/outflows separately, then confirm cash plus marked shares equals total wealth."
+      ]
+    },
+    {
+      "id": "QT-G05.X2",
+      "prompt": "You hold +50 at average cost 40 and sell 80 at 44. Describe the two parts and the new position.",
+      "title": "Crossing through zero",
+      "fields": [
+        {
+          "name": "realised",
+          "label": "Realised P&L on closing the long",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "newPos",
+          "label": "New signed position",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "shortBasis",
+          "label": "Cost basis of the new short",
+          "type": "number",
+          "unit": "price"
+        }
+      ],
+      "hints": [
+        "Split the sale into the part that closes the existing long and the part that opens a new short.",
+        "The new short position takes the trade price as its own cost basis."
+      ]
+    },
+    {
+      "id": "QT-G05.X3",
+      "prompt": "A system adds quantity × price of an open future to account wealth. With 3 contracts, multiplier 20, price 4,000, by how much is wealth overstated just after settlement?",
+      "title": "Futures notional mistake",
+      "fields": [
+        {
+          "name": "overstatement",
+          "label": "Amount wealth is overstated",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Ask what a settled futures contract is worth immediately after variation margin is paid.",
+        "Remember to include the contract multiplier when checking how much notional was double-counted."
+      ]
+    },
+    {
+      "id": "QT-G05.X4",
+      "prompt": "Books say wealth 52,300. Start was 50,000, a withdrawal of 1,000 was made and profit reports 2,800. Do they reconcile? If not, what would you check first?",
+      "title": "Reconcile wealth and profit",
+      "fields": [
+        {
+          "name": "expectedWealth",
+          "label": "Expected wealth from flows and profit",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "gap",
+          "label": "Books minus expected wealth",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "checks",
+          "label": "What would you check first?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Start from opening wealth, subtract the withdrawal, and add reported profit.",
+        "Compare that expected wealth against the books figure and check cash flows and marks first."
+      ]
+    }
+  ]
+}

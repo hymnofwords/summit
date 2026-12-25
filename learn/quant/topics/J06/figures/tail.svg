@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<title>Loss distribution with threshold and tail average</title>
+<line x1="20" y1="120" x2="400" y2="120" stroke="var(--dg-node-line)"/>
+<path d="M30 118 C80 110 100 30 140 30 C180 30 200 100 260 108 C310 115 360 115 400 118" fill="none" stroke="var(--dg-muted)" stroke-width="2.4"/>
+<line x1="250" y1="50" x2="250" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<line x1="320" y1="70" x2="320" y2="120" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="5 4"/>
+<g font-size="12" text-anchor="middle" fill="var(--dg-text)"><text x="250" y="44">VaR</text><text x="320" y="64">ES</text><text x="360" y="140">bigger loss</text></g>
+</svg>

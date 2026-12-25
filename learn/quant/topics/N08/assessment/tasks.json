@@ -1,0 +1,51 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N08.X1",
+      "prompt": "Volatility is 12% at 0.5 years and 20% at 1 year. Interpolate to 0.75 years in total variance and give the forward volatility between 0.5 and 1.",
+      "fields": [
+        {
+          "name": "interp",
+          "label": "Volatility at 0.75 years",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "fwd",
+          "label": "Forward volatility from 0.5 to 1 year",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Square each volatility and multiply by its time.",
+        "Halfway in time, take the middle of the two. The forward part is their difference over half a year."
+      ]
+    },
+    {
+      "id": "QT-N08.X2",
+      "prompt": "Calls at strikes 95, 100 and 105 are quoted 9.0, 6.5 and 3.0. Test convexity and say what you check before trading it.",
+      "fields": [
+        {
+          "name": "fly",
+          "label": "Price of the butterfly 95 / 100 / 105",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Buy one of each outer call and sell two of the middle one. What do you pay?",
+        "Can something that never pays less than zero have that price? Then ask whether you could trade at these quotes."
+      ]
+    },
+    {
+      "id": "QT-N08.X3",
+      "prompt": "A risk report shows one number for a 10% fall in an index option book. What must it state about the surface, and why show a second scenario?",
+      "hints": [
+        "If the index falls 10%, does every option keep its volatility? The report must say.",
+        "If you changed that one assumption, how far would the number move?"
+      ]
+    }
+  ]
+}

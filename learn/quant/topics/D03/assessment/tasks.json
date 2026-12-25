@@ -1,0 +1,78 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D03.X1",
+      "prompt": "A flow runs at 5 + 2t units per hour from hour 0 to hour 6. Find the total by an antiderivative and by three midpoint slices, and explain why they agree exactly.",
+      "fields": [
+        {
+          "name": "total",
+          "label": "Total from hour 0 to hour 6",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "why",
+          "label": "The antiderivative, the three slices, and why they agree exactly",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Which function has the derivative 5 + 2t?",
+        "Three slices are two hours wide each. Take the rate in the middle of each one."
+      ]
+    },
+    {
+      "id": "QT-D03.X2",
+      "prompt": "A rate is 3% a year for year 1 and 7% for years 2 and 3. Find the integral, the average rate and today's value of 1 due in three years with continuous compounding.",
+      "fields": [
+        {
+          "name": "integral",
+          "label": "Integral of the rate over three years",
+          "type": "number"
+        },
+        {
+          "name": "average",
+          "label": "Average rate, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "value",
+          "label": "Value today of 1 due in three years (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Set out the integral",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Add rate times time for each piece.",
+        "The average rate is that sum divided by three years. The value today uses the sum itself."
+      ]
+    },
+    {
+      "id": "QT-D03.X3",
+      "prompt": "A program integrates a yearly rate of 0.05 over 'time from 0 to 180' and returns 9. Name the fault, give the correct figure with actual/365, and say what test would have caught it.",
+      "fields": [
+        {
+          "name": "correct",
+          "label": "Correct figure (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Name the fault and the test that would have caught it",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The rate is for a year. In which unit is the 180?",
+        "Which simple case, such as exactly one year, could you have checked first?"
+      ]
+    }
+  ]
+}

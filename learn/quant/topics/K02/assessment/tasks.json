@@ -1,0 +1,106 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K02.X1",
+      "prompt": "A = 110, B = 36, h = 3. Give the price spread and ratio. Then both prices fall by half: give both again.",
+      "fields": [
+        {
+          "name": "spread1",
+          "label": "Price spread",
+          "type": "number"
+        },
+        {
+          "name": "ratio1",
+          "label": "Ratio",
+          "type": "number"
+        },
+        {
+          "name": "spread2",
+          "label": "Price spread after the fall",
+          "type": "number"
+        },
+        {
+          "name": "ratio2",
+          "label": "Ratio after the fall",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Compute both A − h×B and A / B at the original prices.",
+        "Repeat both after halving A and B to see which measure stays scale-free."
+      ],
+      "title": "Price spread versus ratio under rescaling"
+    },
+    {
+      "id": "QT-K02.X2",
+      "prompt": "k = 0.2 per day, sigma = 0.8. Give the half-life and usual distance from the mean.",
+      "fields": [
+        {
+          "name": "half",
+          "label": "Half-life",
+          "type": "number",
+          "unit": "days"
+        },
+        {
+          "name": "dist",
+          "label": "Usual distance from the mean",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Half-life for continuous mean reversion rate k is ln(2) divided by k.",
+        "Stationary standard deviation scales noise sigma by the square root of 1 / (2k)."
+      ],
+      "title": "Ornstein-Uhlenbeck half-life and dispersion"
+    },
+    {
+      "id": "QT-K02.X3",
+      "prompt": "How many pairs can be formed from 40 shares, and about how many pass a 5% test by luck?",
+      "fields": [
+        {
+          "name": "pairs",
+          "label": "Number of pairs",
+          "type": "integer"
+        },
+        {
+          "name": "luck",
+          "label": "About how many pass by luck",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Count unordered pairs chosen from 40 stocks: n × (n − 1) / 2.",
+        "Multiply that total count by the 5% false-positive rate."
+      ],
+      "title": "Pair count and false positives"
+    },
+    {
+      "id": "QT-K02.X4",
+      "prompt": "1 pound = 1.25 dollars and 1 dollar = 0.90 francs. What should 1 pound cost in francs, before costs?",
+      "fields": [
+        {
+          "name": "francs",
+          "label": "Francs for 1 pound",
+          "type": "number",
+          "unit": "francs"
+        }
+      ],
+      "hints": [
+        "Chain the two exchange rates so the intermediate currency (dollars) cancels out.",
+        "Verify the result gives francs per one pound."
+      ],
+      "title": "Triangular currency consistency"
+    },
+    {
+      "id": "QT-K02.X5",
+      "prompt": "Your spread is stationary in training. Name three things you check before trading it.",
+      "hints": [
+        "Think about statistical stability beyond the training window, trading frictions, and execution.",
+        "Include borrow/financing, partial fills, and an out-of-sample stationarity recheck."
+      ],
+      "title": "Pre-trade checks on a stationary spread"
+    }
+  ]
+}

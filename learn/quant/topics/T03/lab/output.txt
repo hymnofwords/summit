@@ -1,0 +1,21 @@
+Study 1 (rehearsal): KITE sealed final block (2025-03-17..2026-02-27, 249 return days)
+Clock: close-only data; decide after close t, fill at close t+1, earn rets[t+1].
+Split: dev 0..749, selection 750..999, sealed 1000..1248
+Vol target: 1.0% daily (20d trailing, cap 2.0x, 252 sessions/yr, additive notional)
+
+Uniform daily vol-sizing comparison:
+Rule            |   Gross | Net@5bp | Net@20bp | Cost@20 |  Exp |   Turn | Sh@20   SE |  DD@20
+slow_daily      |   +7.0% |   +5.5% |    +0.7% |    6.3% | 0.91 |   31.5 | +0.05 1.01 |  24.7%
+fast_reversal   |  -22.0% |  -35.0% |   -74.1% |   52.1% | 0.91 |  260.6 | -4.56 1.03 |  76.6%
+passive_hold    |  -31.6% |  -32.0% |   -33.3% |    1.7% | 0.91 |    8.6 | -2.10 1.01 |  35.7%
+flat_cash       |   +0.0% |   +0.0% |    +0.0% |    0.0% | 0.00 |    0.0 |   n/a  n/a |   0.0%
+
+Isolated sizing variation (rebalanced on signal flip only):
+slow_hold_flip  |   +7.7% |   +6.5% |    +2.8% |    4.8% | 0.90 |   24.2 | +0.18 1.01 |  22.7%
+
+Decision: fast_reversal gross=-22.0% vs net@20bp=-74.1% (REJECTED under next-close execution)
+Smallest revealing clock case (100->110->121->109): PASS (0 on 110->121, -12 on 121->109; early fill +11 rejected)
+Independent ledger reconciliation: PASS (all 5 rules match eval_block to <1e-10)
+Future-price invariance (-30% on final 5 closes): PASS
+Restart dedup check: cash=8827.30, KITE=0, LARK=0, duplicates_ignored=1
+T03 study_lab.py PASS

@@ -1,0 +1,29 @@
+{
+  "id": "G03",
+  "appId": "QT-G03",
+  "version": 1,
+  "title": "Price transformations",
+  "needs": [
+    "G01"
+  ],
+  "skill": "Turn raw prices and company actions into correct returns, without counting a dividend twice or letting later events leak into the past.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

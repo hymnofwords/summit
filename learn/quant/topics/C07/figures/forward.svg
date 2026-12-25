@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 135">
+<title>Two routes to the same amount</title>
+<rect x="20" y="70" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="65" y="95" font-size="14" text-anchor="middle" fill="var(--dg-text)">1 today</text>
+<rect x="250" y="10" width="150" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="325" y="35" font-size="14" text-anchor="middle" fill="var(--dg-text)">1.0417 after year 1</text>
+<rect x="470" y="70" width="130" height="40" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="535" y="95" font-size="14" text-anchor="middle" fill="var(--dg-text)">1.1146</text>
+<line x1="110" y1="80" x2="250" y2="35" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="160" y="45" font-size="12" text-anchor="middle" fill="var(--dg-muted)">spot 4.17%</text>
+<line x1="400" y1="35" x2="470" y2="80" stroke="var(--dg-accent)" stroke-width="2"/>
+<text x="470" y="45" font-size="12" text-anchor="middle" fill="var(--dg-muted)">forward 7.01%</text>
+<line x1="110" y1="100" x2="470" y2="100" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="290" y="124" font-size="12" text-anchor="middle" fill="var(--dg-muted)">two years at spot 5.58%</text>
+</svg>

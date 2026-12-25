@@ -1,0 +1,141 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I06.X1",
+      "prompt": "Adding 2 lags of x to a regression of y on its own past lowers SSR from 530 to 500. The degrees of freedom of the larger model are 120 and the 5% bar is about 3.07. Compute F, decide, and give one reason a pass might not mean x causes y.",
+      "fields": [
+        {
+          "name": "f",
+          "label": "F statistic",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "How much did the errors fall for each lag you added?",
+        "Divide that by the error the larger model still makes per degree of freedom."
+      ]
+    },
+    {
+      "id": "QT-I06.X2",
+      "prompt": "A VAR has y1_t = 0.6 y1 + 0.1 y2 and y2_t = 0.2 y1 + 0.3 y2 (right-hand side at t−1). Start at rest, give y1 a shock of 1, and report (y1, y2) one and two days later.",
+      "fields": [
+        {
+          "name": "a1",
+          "label": "y1 after one day",
+          "type": "number"
+        },
+        {
+          "name": "b1",
+          "label": "y2 after one day",
+          "type": "number"
+        },
+        {
+          "name": "a2",
+          "label": "y1 after two days",
+          "type": "number"
+        },
+        {
+          "name": "b2",
+          "label": "y2 after two days",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Day 1 comes from the shock alone. Day 2 uses both values of day 1.",
+        "Take the two new values at the same time. Do not use the new y1 to calculate the new y2."
+      ]
+    },
+    {
+      "id": "QT-I06.X3",
+      "prompt": "spread = y − 1.5x is now −6. Adjustment speeds are a_y = −0.2 and a_x = 0.1. Give the expected changes in y and x, the expected new spread and the half-life. Ignore intercepts and lags.",
+      "fields": [
+        {
+          "name": "dy",
+          "label": "Expected change in y",
+          "type": "number"
+        },
+        {
+          "name": "dx",
+          "label": "Expected change in x",
+          "type": "number"
+        },
+        {
+          "name": "spread",
+          "label": "Expected new spread",
+          "type": "number"
+        },
+        {
+          "name": "half",
+          "label": "Half-life",
+          "type": "number",
+          "unit": "days"
+        }
+      ],
+      "hints": [
+        "x moves too, and it enters the spread with weight -1.5.",
+        "x enters the spread with weight -1.5, not -1."
+      ]
+    },
+    {
+      "id": "QT-I06.X4",
+      "prompt": "Two series, T = 400, λ = 0.06 and 0.004, 5% critical values 15.4 and 3.8. Find the rank. The test vector for (y, x) is (4, −10): normalise it on y and size the short leg against 80 long units of y.",
+      "fields": [
+        {
+          "name": "rank",
+          "label": "Rank",
+          "type": "integer"
+        },
+        {
+          "name": "coef",
+          "label": "Coefficient on x once y is 1",
+          "type": "number"
+        },
+        {
+          "name": "short",
+          "label": "Units of x to sell short",
+          "type": "number",
+          "unit": "units"
+        }
+      ],
+      "hints": [
+        "Compare each statistic with its own bar, starting with \"no relation at all\".",
+        "Divide the vector by its first number. What does the second one then say about x for each unit of y?"
+      ]
+    },
+    {
+      "id": "QT-I06.X5",
+      "prompt": "Forecasts: total 300, part A 120, part B 150, with error variances 9, 3 and 3. Reconcile and verify the sum.",
+      "fields": [
+        {
+          "name": "total",
+          "label": "Reconciled total",
+          "type": "number"
+        },
+        {
+          "name": "a",
+          "label": "Reconciled part A",
+          "type": "number"
+        },
+        {
+          "name": "b",
+          "label": "Reconciled part B",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "How far are the parts from the total?",
+        "Share out the gap in proportion to the error variances. The least certain number moves most."
+      ]
+    },
+    {
+      "id": "QT-I06.X6",
+      "prompt": "A colleague says: \"These two shares have had a price correlation of 0.95 for three years, so buy the cheap one and short the dear one.\" Explain the gap in the argument and list what you would check, using only information available at the time of each decision.",
+      "hints": [
+        "Two people may walk in the same direction for years without a rope between them. What would the rope be here?",
+        "Write down the date on which each number in your check was known."
+      ]
+    }
+  ]
+}

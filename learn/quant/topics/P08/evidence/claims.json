@@ -1,0 +1,35 @@
+{
+  "topic": "P08",
+  "note": "Explanations, numbers, lab model and figures are original. The imbalance curve and calibration table are illustrations, not measurements. Listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "P08-C1",
+      "claim": "Queue imbalance, weighted mid and fill-conditional valuation are standard microstructure ideas.",
+      "sourceType": "book",
+      "sourceCode": "BK20.12",
+      "disposition": "reference"
+    },
+    {
+      "id": "P08-PBK35_19",
+      "lesson": "QT-P08.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.19",
+      "disposition": "reference",
+      "claim": "QT-P08.02 (\"Microprice and depth features\", section \"Lean the midpoint\") maps to BK35.19 (Chapter 19 Microstructural Features, EPUB 19 (text00003.html#filepos0000963505))."
+    },
+    {
+      "id": "P08-S_BK19_04",
+      "lesson": "QT-P08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.04",
+      "disposition": "link",
+      "destination": "QT-P02",
+      "claim": "Supporting unit BK19.04 (4 Empirical Properties of Limit Order Books, PDF 77) — \"Trades\". Primary teaching lives in QT-P02; P08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ]
+}

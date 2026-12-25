@@ -1,0 +1,68 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P04.X1": {
+      "answer": "0.6; 12.5 per second; with alpha 6 the ratio is 1.2 and no steady rate exists",
+      "working": "3/5; 5/0.4.",
+      "needs": "Refuses a long-run rate when n >= 1.",
+      "fields": {
+        "branching": {
+          "value": 0.6,
+          "tolerance": 0.01
+        },
+        "longRunRate": {
+          "value": 12.5,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "Divide base rate μ by (1 − α/β)."
+            }
+          ]
+        },
+        "alpha6": {
+          "value": "Explosive (ratio 1.2 ≥ 1) — no steady long-run rate exists",
+          "misconceptions": [
+            {
+              "value": "Long-run rate becomes -25 per second",
+              "feedback": "A rate formula μ / (1 − n) is invalid when the branching ratio n reaches or exceeds 1."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P04.X2": {
+      "answer": "6.75",
+      "working": "Mean 4, variance 27.",
+      "needs": "Self-excitation, and a changing background rate or outside event.",
+      "fields": {
+        "vmr": {
+          "value": 6.75,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "Remember to divide the population variance by the mean."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P04.X3": {
+      "answer": "Bursts far exceed Poisson extremes",
+      "working": "Use observed or clustered-model high quantiles, including stressed days.",
+      "needs": "Mentions tail rather than average.",
+      "fields": {
+        "danger": {
+          "value": "Clustered bursts far exceed Poisson tail quantiles",
+          "misconceptions": [
+            {
+              "value": "Poisson overestimates message bursts",
+              "feedback": "Compare variance to mean during real trading bursts."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

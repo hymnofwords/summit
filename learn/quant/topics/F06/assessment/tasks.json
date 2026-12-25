@@ -1,0 +1,94 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F06.X1",
+      "prompt": "A model gives 30 true positives, 20 false positives, 70 false negatives and 880 true negatives. Give accuracy, precision and recall, compare with never flagging, and say which is cheaper if a miss costs 8 and a false alarm costs 2.",
+      "fields": [
+        {
+          "name": "acc",
+          "label": "Accuracy, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "precision",
+          "label": "Precision, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "recall",
+          "label": "Recall, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "model",
+          "label": "Total cost with the model",
+          "type": "number"
+        },
+        {
+          "name": "never",
+          "label": "Total cost if you never flag",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Which is cheaper, and why is accuracy not enough?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "How many real events were there in all? How many alarms were raised?",
+        "Add the cost of the misses and the false alarms. Then do the same for a model that never raises an alarm."
+      ]
+    },
+    {
+      "id": "QT-F06.X2",
+      "prompt": "Forecasts 0.9 and 0.2 are followed by outcomes 1 and 0. Give the Brier score. Then explain how you would check calibration on a thousand forecasts.",
+      "fields": [
+        {
+          "name": "brier",
+          "label": "Brier score (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "How would you check calibration on a thousand forecasts?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For each forecast, take the gap to what happened and square it. Then average.",
+        "Put forecasts of about 0.7 together. How often should the event have happened in that group?"
+      ]
+    },
+    {
+      "id": "QT-F06.X3",
+      "prompt": "An action gains 3 if the event happens and loses 9 if not. Give the threshold probability, the value at p = 0.8, and why accuracy cannot choose the policy.",
+      "fields": [
+        {
+          "name": "threshold",
+          "label": "Threshold probability (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "value",
+          "label": "Value of acting at p = 0.8 (1 decimal, a loss is negative)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why can accuracy not choose the policy?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "At the threshold, acting is worth exactly zero.",
+        "Weigh the 3 and the 9 with their chances. What does accuracy say about the size of a loss?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "topic": "K02",
+  "note": "Data, rules, figures and tasks are our own. Listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "K02-C1",
+      "claim": "Pairs trading, cointegration screening, Ornstein-Uhlenbeck spread models and triangular relations are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK26.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "K02-C2",
+      "claim": "Lab results -9.6, 3.3, 4.4 from lab/check.mjs with seed 21.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "K02-R_BK26_02",
+      "lesson": "QT-K02.03",
+      "sourceType": "book",
+      "sourceCode": "BK26.02",
+      "disposition": "reference",
+      "claim": "QT-K02.03 (\"Cointegration screening\", opening section \"What you are looking for\") aligns with planned unit BK26.02 (CHAPTER 2 The Basics of Mean Reversion, PDF 57).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K02-R_BK20_11",
+      "lesson": "QT-K02.04",
+      "sourceType": "book",
+      "sourceCode": "BK20.11",
+      "disposition": "reference",
+      "claim": "QT-K02.04 (\"Mean-reverting diffusion and stopping boundaries\", opening section \"A model of a returning spread\") aligns with planned unit BK20.11 (11. Pairs Trading and Statistical Arbitrage Strategies, PDF 290).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K02-R_BK26_05",
+      "lesson": "QT-K02.05",
+      "sourceType": "book",
+      "sourceCode": "BK26.05",
+      "disposition": "reference",
+      "claim": "QT-K02.05 (\"ETF legs, triplets and cross rates\", opening section \"A fund against its contents\") aligns with planned unit BK26.05 (CHAPTER 5 Mean Reversion of Currencies and Futures, PDF 125).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K02-S_BK26_04",
+      "lesson": "QT-K02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK26.04",
+      "disposition": "link",
+      "destination": "QT-K03",
+      "claim": "Supporting unit BK26.04 (CHAPTER 4 Mean Reversion of Stocks and ETFs, PDF 105) — \"Chan 2013 · PDF 105\". Primary teaching lives in QT-K03; K02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Source pages not re-read in full beyond chapter openings",
+    "Lab steps 4 and 5 have no worked numbers",
+    "Human learner trial pending"
+  ],
+  "reviewHistory": [
+    {
+      "date": "2026-12-24",
+      "reviewer": "Antigravity (Gemini)",
+      "scope": "Blind teaching review of frame, 01–05, SVGs (dark & light), lab, and assessment; verified BK26.03 and BK20.11 chapter openings."
+    }
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK26",
+      "sha256Match": true,
+      "pagesRead": [
+        81
+      ],
+      "note": "BK26.03: Verified Ch 3 Implementing Mean Reversion Strategies opening (PDF p81) during independent review."
+    },
+    {
+      "code": "BK20",
+      "sha256Match": true,
+      "pagesRead": [
+        290
+      ],
+      "note": "BK20.11: Verified Ch 11 Pairs Trading and Statistical Arbitrage opening (PDF p290) during independent review."
+    }
+  ]
+}

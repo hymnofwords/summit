@@ -1,0 +1,75 @@
+{
+  "topic": "H01",
+  "note": "Explanations, figures, lab and tasks are original with invented data. Listed book units are reading pointers; their pages were not read.",
+  "claims": [
+    {
+      "id": "H01-C1",
+      "claim": "State an economic reason, fix data, measure, benchmark and trials before testing, and keep a record of all attempts.",
+      "sourceType": "book",
+      "sourceCode": "BK25.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "H01-C2",
+      "claim": "Chance of at least one false pass in 12 independent tests is 46%; best of 12 noise results with standard error 5 averages about 8.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "H01-C3",
+      "claim": "Lesson, lab and assessment arithmetic and the log fingerprints.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "H01-PBK50_03",
+      "lesson": "QT-H01.02",
+      "sourceType": "book",
+      "sourceCode": "BK50.03",
+      "disposition": "reference",
+      "claim": "QT-H01.02 (\"Data entitlement and eligibility\", section \"Two separate questions\") maps to BK50.03 (Chapter 3 Alpha Models: How Quants Make Money, PDF 43)."
+    },
+    {
+      "id": "H01-R_BK11_02",
+      "lesson": "QT-H01.01",
+      "sourceType": "book",
+      "sourceCode": "BK11.02",
+      "disposition": "reference",
+      "claim": "QT-H01.01 (\"Counterparty and mechanism\", opening section \"Someone is on the other side\") aligns with planned unit BK11.02 (Chapter 2 Fishing for Ideas, PDF 35).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "H01-R_BK50_09",
+      "lesson": "QT-H01.04",
+      "sourceType": "book",
+      "sourceCode": "BK50.09",
+      "disposition": "reference",
+      "claim": "QT-H01.04 (\"Trial budget and rejection condition\", opening section \"Count the tries before you make them\") aligns with planned unit BK50.09 (Chapter 9 Research, PDF 181).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "H01-S_BK25_02",
+      "lesson": "QT-H01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.02",
+      "disposition": "link",
+      "destination": "QT-J08",
+      "claim": "Supporting unit BK25.02 (Chapter 2 Evaluating Trading Strategies: Performance Measures, EPUB 2 (12_chapter2.xhtml)) — \"Pedersen · EPUB 2\". Primary teaching lives in QT-J08; H01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.03: Verified Chapter 3 Alpha Models: How Quants Make Money opening (PDF p43) in quality pass.",
+      "pagesRead": [
+        43
+      ]
+    }
+  ]
+}

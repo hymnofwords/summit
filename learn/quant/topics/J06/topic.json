@@ -1,0 +1,33 @@
+{
+  "id": "J06",
+  "appId": "QT-J06",
+  "version": 1,
+  "title": "Tail and liquidity risk",
+  "needs": [
+    "J03",
+    "F05"
+  ],
+  "skill": "Measure how bad bad days can be, say how unsure that measure is, and include the cost of getting out.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "reviewed",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "date": "2026-12-24",
+    "checks": [
+      "independent_read",
+      "hints_and_answers_recounted",
+      "svgs_inspected_dark_light",
+      "source_opening_verified"
+    ],
+    "remainingOpen": "Human beginner read-through (§11.7) remains open."
+  }
+}

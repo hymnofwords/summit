@@ -1,0 +1,67 @@
+{
+  "topic": "J04",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "J04-C1",
+      "claim": "Mean-variance portfolio optimisation as a convex problem.",
+      "sourceType": "book",
+      "sourceCode": "BK31.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "J04-C2",
+      "claim": "Portfolio construction with constraints and costs.",
+      "sourceType": "book",
+      "sourceCode": "BK50.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "J04-C3",
+      "claim": "Hierarchical risk parity.",
+      "sourceType": "book",
+      "sourceCode": "BK35.16",
+      "disposition": "reference"
+    },
+    {
+      "id": "J04-C4",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J04-R_BK31_07",
+      "lesson": "QT-J04.03",
+      "sourceType": "book",
+      "sourceCode": "BK31.07",
+      "disposition": "reference",
+      "claim": "QT-J04.03 (\"Shrinkage and uncertainty\", opening section \"Too many numbers\") aligns with planned unit BK31.07 (Statistical estimation, PDF 365).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J04-S_BK31_05",
+      "lesson": "QT-J04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK31.05",
+      "disposition": "link",
+      "destination": "QT-D09",
+      "claim": "Supporting unit BK31.05 (Duality, PDF 229) — \"Convex Optimization · PDF 229\". Primary teaching lives in QT-D09; J04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J04-S_BK10_17",
+      "lesson": "QT-J04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK10.17",
+      "disposition": "link",
+      "destination": "QT-D09",
+      "claim": "Supporting unit BK10.17 (Constrained least squares applications, PDF 367) — \"Applied linear algebra · PDF 367\". Primary teaching lives in QT-D09; J04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P07.X1",
+      "prompt": "Value is 40 or 60, equally likely. 30% of traders know it; the rest buy or sell by coin flip. Give the break-even bid and ask.",
+      "title": "Glosten-Milgrom break-even quotes",
+      "fields": [
+        {
+          "name": "bid",
+          "label": "Break-even bid",
+          "type": "number"
+        },
+        {
+          "name": "ask",
+          "label": "Break-even ask",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Find the conditional expected value given a buy order and given a sell order.",
+        "Weight the informed and uninformed probabilities by Bayes’ rule."
+      ]
+    },
+    {
+      "id": "QT-P07.X2",
+      "prompt": "Fair value 75, k = 0.002, inventory -150, half-spread 0.10. Give bid and ask and say which fill the dealer now wants.",
+      "title": "Inventory-skewed quotes",
+      "fields": [
+        {
+          "name": "bid",
+          "label": "Skewed bid",
+          "type": "number"
+        },
+        {
+          "name": "ask",
+          "label": "Skewed ask",
+          "type": "number"
+        },
+        {
+          "name": "wants",
+          "label": "Which side does the dealer now want filled?",
+          "type": "choice",
+          "options": [
+            "Bid (to buy back the short)",
+            "Ask (to sell more)"
+          ]
+        }
+      ],
+      "hints": [
+        "Shift the reservation price away from the midpoint opposite the sign of your inventory.",
+        "Place the bid and ask one half-spread on each side of that shifted price."
+      ]
+    },
+    {
+      "id": "QT-P07.X3",
+      "prompt": "Narrow quote: 90 ordinary fills at +2, 20 informed at -8. Wide quote: 30 ordinary at +5, 15 informed at -5. Which earns more?",
+      "title": "Narrow vs wide quote",
+      "fields": [
+        {
+          "name": "narrowTotal",
+          "label": "Narrow quote net total",
+          "type": "number"
+        },
+        {
+          "name": "wideTotal",
+          "label": "Wide quote net total",
+          "type": "number"
+        },
+        {
+          "name": "winner",
+          "label": "Which quote earns more?",
+          "type": "choice",
+          "options": [
+            "Wide quote",
+            "Narrow quote"
+          ]
+        }
+      ],
+      "hints": [
+        "Multiply fill counts by average gain or loss for each trader type in both quotes.",
+        "Compare total net profit across both regimes rather than profit per fill."
+      ]
+    },
+    {
+      "id": "QT-P07.X4",
+      "prompt": "You buy 200 at 49.97 with mid 50.00; later mid 49.99; fee 0.004 per share. Split the profit in total currency.",
+      "title": "Dealer P&L split",
+      "fields": [
+        {
+          "name": "captured",
+          "label": "Spread captured",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "priceMove",
+          "label": "Price move after fill",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "fee",
+          "label": "Fee paid",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "total",
+          "label": "Total profit",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Separate spread captured at entry, subsequent mid-price move on your position, and fees.",
+        "Sum all three signed parts to get total currency P&L."
+      ]
+    },
+    {
+      "id": "QT-P07.X5",
+      "prompt": "In the Kyle-style model the value standard deviation stays 2 but random demand rises to 40. Give the informed order per unit of mispricing and the price impact, and say why impact moved that way.",
+      "title": "Kyle model with more noise",
+      "fields": [
+        {
+          "name": "beta",
+          "label": "Informed order per unit of mispricing",
+          "type": "number"
+        },
+        {
+          "name": "lambda",
+          "label": "Price impact λ",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Explain why impact moved in that direction.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Recall how Kyle’s beta and lambda scale with the ratio of noise volatility to value volatility.",
+        "Think about why more random noise lets informed traders hide better and reduces impact per unit."
+      ]
+    }
+  ]
+}

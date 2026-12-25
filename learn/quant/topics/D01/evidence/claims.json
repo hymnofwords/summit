@@ -1,0 +1,64 @@
+{
+  "topic": "D01",
+  "note": "All explanations, examples, figures and tasks are original. The listed Calculus Volume 1 units and the plan's supporting sources are pointers for further reading; their page text was not read while drafting, so no claim is certified against them.",
+  "claims": [
+    {
+      "id": "D01-C1",
+      "claim": "Composition of functions and its domain.",
+      "sourceType": "book",
+      "sourceCode": "BK04.01",
+      "disposition": "reference"
+    },
+    {
+      "id": "D01-C2",
+      "claim": "Limits, one-sided limits, continuity and the intermediate value property.",
+      "sourceType": "book",
+      "sourceCode": "BK04.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "D01-C3",
+      "claim": "Derivative definition, power, exponential, logarithm, product, quotient, chain, implicit and inverse rules.",
+      "sourceType": "book",
+      "sourceCode": "BK04.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "D01-C4",
+      "claim": "Numerical results in the lessons, lab and assessment, including the double precision step-size table.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "D01-C5",
+      "claim": "Constant-product pool and exponential fill probability are teaching models; the latter is an assumption, not an empirical result.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "D01-PBK04_C",
+      "lesson": "QT-D01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK04.C",
+      "disposition": "exclude",
+      "claim": "BK04.C (Appendix C Review of Pre-Calculus, PDF 681): excluded from D01's core lesson sequence as supplementary background material. Recorded as optional reference beyond D01's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "D01-S_BK16_03",
+      "lesson": "QT-D01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK16.03",
+      "disposition": "link",
+      "destination": "QT-D11",
+      "claim": "Supporting unit BK16.03 (Calculus and matrix questions, PDF 17) — \"Zhou · PDF 17\". Primary teaching lives in QT-D11; D01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read",
+    "In-app rendering not seen",
+    "Figures not viewed in the app theme"
+  ]
+}

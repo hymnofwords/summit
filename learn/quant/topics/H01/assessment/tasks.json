@@ -1,0 +1,123 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-H01.X1",
+      "prompt": "Idea: buy a share the day before it joins a major index. Name a likely payer, why they accept the price, and one result that would show your explanation is wrong.",
+      "title": "Index addition hypothesis",
+      "fields": [
+        {
+          "name": "falsifier",
+          "label": "Which result would disprove the index-tracker explanation?",
+          "type": "choice",
+          "options": [
+            "Similar shares not joining the index rise by the same amount",
+            "Trading volume increases on the addition date"
+          ]
+        },
+        {
+          "name": "explanation",
+          "label": "Name a likely payer and why they accept the price.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask who is forced to buy regardless of price on the index change date.",
+        "Look for a control group of similar shares that did not join the index."
+      ]
+    },
+    {
+      "id": "QT-H01.X2",
+      "prompt": "Rule on day d, using data up to d - 1: at least 500 past sessions and price at least 10. Share K has 510 sessions and price 9.80 on day d - 1, then 14 a month later. Share L has 800 sessions and price 25, and is delisted a year later. Which are eligible on day d?",
+      "title": "Past-only eligibility",
+      "fields": [
+        {
+          "name": "eligible",
+          "label": "Which shares are eligible on day d?",
+          "type": "choice",
+          "options": [
+            "L only",
+            "K and L",
+            "K only",
+            "Neither"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Explain using only data known by day d − 1.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Use only facts known strictly at the close before the trade date.",
+        "Ignore later price moves and future delistings when checking eligibility."
+      ]
+    },
+    {
+      "id": "QT-H01.X3",
+      "prompt": "Fund returns over four days, in percent: +2.0, -1.0, +0.5, +1.0. Rule positions: 1, 0, 0, 1. Cost 0.20% per change, starting in cash, no closing cost. Benchmark: fixed holding equal to the average position, one entry cost. Returns are added. Find D.",
+      "title": "Matched benchmark gap",
+      "fields": [
+        {
+          "name": "d",
+          "label": "Gap D (rule net minus matched benchmark net)",
+          "type": "number",
+          "unit": "points"
+        }
+      ],
+      "hints": [
+        "Count every position change for the rule (entering, exiting, and re-entering) and charge each one.",
+        "Scale the passive benchmark to the rule’s average position and charge its single entry cost."
+      ]
+    },
+    {
+      "id": "QT-H01.X4",
+      "prompt": "You allow 4 lookbacks, 3 thresholds and 2 markets. How many trials is that? If all were worthless, independent and each passed by luck 5% of the time, what is the chance at least one passes?",
+      "title": "Counting the search",
+      "fields": [
+        {
+          "name": "trials",
+          "label": "Total number of trials",
+          "type": "integer"
+        },
+        {
+          "name": "chancePct",
+          "label": "Chance at least one passes by luck",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Multiply the number of options in each independent design choice.",
+        "For at least one false pass, compute the complement of zero passes across all trials."
+      ]
+    },
+    {
+      "id": "QT-H01.X5",
+      "prompt": "Plan: reject if D is 0 or less; pass if D is at least 3% and the worst fall is no more than 20%; otherwise inconclusive. The result is D = 5% with a worst fall of 26%. After seeing it you want to allow 30%. Give the verdict and say what goes in the log.",
+      "title": "Rule change after seeing results",
+      "fields": [
+        {
+          "name": "verdict",
+          "label": "Verdict under the original plan?",
+          "type": "choice",
+          "options": [
+            "Inconclusive under the original plan",
+            "Pass after raising the limit to 30%",
+            "Reject"
+          ]
+        },
+        {
+          "name": "logEntry",
+          "label": "What must go into the research log?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Apply the pre-registered drawdown rule exactly as written before proposing any new rule.",
+        "Record any later rule change as a separate, labelled entry in the trials log."
+      ]
+    }
+  ]
+}

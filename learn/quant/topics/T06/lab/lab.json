@@ -1,0 +1,8 @@
+{
+  "id": "LAB-T06",
+  "topicId": "T06",
+  "title": "Against a frozen market (electronic desk)",
+  "prompt": "Run lab/desk_lab.py on a fixed 10-message order tape to compare pessimistic, proportional, and optimistic queue fills, inject a missing sequence gap, replay a late fill during cancel plus a duplicate fill after restart, and test fixed-policy latency shifts under an inventory cap.",
+  "script": "lab/desk_lab.py",
+  "checkScript": "lab/check.mjs"
+}

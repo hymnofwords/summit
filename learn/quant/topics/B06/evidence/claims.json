@@ -1,0 +1,87 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B06",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML chapters #c5 (numpy-basics) and #c15 (advanced-numpy) verified present."
+    },
+    {
+      "code": "BK10",
+      "sha256Match": true,
+      "pagesRead": [
+        451
+      ],
+      "note": "Appendix B Complexity verified at PDF p451."
+    },
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        223
+      ],
+      "note": "Appendix: A Quick Survey of MATLAB verified at PDF p223."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B06-C1",
+      "lesson": "QT-B06.01",
+      "sourceType": "book",
+      "sourceCode": "BK07.04",
+      "disposition": "teach",
+      "claim": "NumPy fixed-width dtypes, integer overflow, and float32 vs float64 precision (HTML #c5)."
+    },
+    {
+      "id": "B06-C2",
+      "lesson": "QT-B06.02",
+      "sourceType": "book",
+      "sourceCode": "BK07.04",
+      "disposition": "teach",
+      "claim": "Vectorised p[1:]/p[:-1]-1 returns without np.roll wraparound, plus broadcasting shape guards (HTML #c5)."
+    },
+    {
+      "id": "B06-C3",
+      "lesson": "QT-B06.03",
+      "sourceType": "book",
+      "sourceCode": "BK07.04",
+      "disposition": "teach",
+      "claim": "Basic slices return memory views; .copy() and setflags(write=False) prevent mutation bugs (HTML #c5, #c15)."
+    },
+    {
+      "id": "B06-C4",
+      "lesson": "QT-B06.04",
+      "sourceType": "book",
+      "sourceCode": "BK10.B",
+      "disposition": "teach",
+      "claim": "Centred variance avoiding catastrophic cancellation, NaN count tracking, and O(n) vs O(n^2) memory costs (PDF 451)."
+    },
+    {
+      "id": "B06-C5",
+      "lesson": "QT-B06.05",
+      "sourceType": "book",
+      "sourceCode": "BK11.A",
+      "disposition": "teach",
+      "claim": "Translating 1-based inclusive MATLAB/R indexing and matrix multiplication to 0-based Python/NumPy (PDF 223)."
+    },
+    {
+      "id": "B06-PBK07_A",
+      "lesson": "QT-B06.03",
+      "sourceType": "book",
+      "sourceCode": "BK07.A",
+      "disposition": "reference",
+      "claim": "BK07.A (Appendix A — Advanced NumPy, HTML #c15) is referenced as secondary material for B06.03 memory views, strides, and broadcasting semantics."
+    }
+  ],
+  "assumptions": [
+    "NumPy float64 arrays used for return math; integer int64 ticks recommended for exact accounting.",
+    "No multi-dimensional pandas MultiIndex alignment yet; arrives in B07."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

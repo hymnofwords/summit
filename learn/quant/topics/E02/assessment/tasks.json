@@ -1,0 +1,66 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E02.X1",
+      "prompt": "Today 10% of customers are informed and hold bad news. An informed customer sells with probability 0.8, an uninformed one 0.5. Build the joint table for 1,000 customers, then give the chance of informed after one sell and after two sells. State what the second step assumes.",
+      "fields": [
+        {
+          "name": "one",
+          "label": "Chance of informed after one sell, in percent (1 decimal)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "two",
+          "label": "Chance of informed after two sells, in percent (1 decimal)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "The joint table for 1,000 customers, and what the second step assumes",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "How many of the 1,000 are informed? How many of those sell?",
+        "For two sells, multiply by the chance of selling once more in each row."
+      ]
+    },
+    {
+      "id": "QT-E02.X2",
+      "prompt": "Give one pair of market events that are exclusive and one pair you might wrongly treat as independent. For the second pair, name the shared cause.",
+      "hints": [
+        "Exclusive events can never happen on the same day.",
+        "For the second pair, look for one piece of news that would hit both."
+      ]
+    },
+    {
+      "id": "QT-E02.X3",
+      "prompt": "Four doors, one prize. You pick one. A host who knows the prize opens one empty door among the other three, at random among the empty ones. What is the chance for your door, and for each other closed door? How could the answer change if the host opened blindly?",
+      "fields": [
+        {
+          "name": "mine",
+          "label": "Chance for your door, as a decimal (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "other",
+          "label": "Chance for each other closed door (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "How could the answer change if the host opened blindly?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The host knows the prize, so opening a door tells you nothing new about yours.",
+        "The open door now has no chance. Share its chance out."
+      ]
+    }
+  ]
+}

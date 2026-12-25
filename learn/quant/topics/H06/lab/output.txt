@@ -1,0 +1,10 @@
+fixed horizon: test 10, purged 8, embargoed 2, train 30
+  purged [16, 17, 18, 19, 30, 31, 32, 33] embargoed [34, 35]
+row 12 holds longer: test 10, purged 9, embargoed 2, train 29
+  leak if the test is cut at day 29: rows [32, 33]
+rows a live trader could train on before day 20: 16
+5 blocks, 2 tested: splits and paths 10 4
+8 blocks, 2 tested: splits and paths 28 7
+yearly Sharpe 1.57, hit rate needed for 1.0: 0.5804
+standard error 0.0245, chance the true hit rate is too low: 0.21
+H06 validation_lab.py PASS

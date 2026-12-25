@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180">
+<title>Where orders go</title>
+<rect x="10" y="60" width="150" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="85.0" y="84" font-size="14" text-anchor="middle" fill="var(--dg-text)">All orders</text>
+<text x="85.0" y="104" font-size="12" text-anchor="middle" fill="var(--dg-muted)">informed and not</text>
+<rect x="230" y="10" width="160" height="56" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="310.0" y="34" font-size="14" text-anchor="middle" fill="var(--dg-text)">Internaliser</text>
+<text x="310.0" y="54" font-size="12" text-anchor="middle" fill="var(--dg-muted)">keeps easy orders</text>
+<rect x="230" y="110" width="160" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="310.0" y="134" font-size="14" text-anchor="middle" fill="var(--dg-text)">Public exchange</text>
+<text x="310.0" y="154" font-size="12" text-anchor="middle" fill="var(--dg-muted)">receives the rest</text>
+<rect x="450" y="110" width="140" height="56" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="520.0" y="134" font-size="14" text-anchor="middle" fill="var(--dg-text)">Harder mix</text>
+<text x="520.0" y="154" font-size="12" text-anchor="middle" fill="var(--dg-muted)">wider quotes</text>
+<line x1="162" y1="80" x2="228" y2="45" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="228.0,45.0 222.7,52.3 219.0,45.3" fill="var(--dg-edge-hi)"/>
+<line x1="162" y1="96" x2="228" y2="135" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="228.0,135.0 219.0,134.2 223.0,127.5" fill="var(--dg-edge-hi)"/>
+<line x1="392" y1="138" x2="448" y2="138" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="448.0,138.0 439.9,141.9 439.9,134.1" fill="var(--dg-edge-hi)"/>
+</svg>

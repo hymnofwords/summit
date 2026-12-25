@@ -1,0 +1,96 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E03.X1",
+      "prompt": "Two fair dice. Give the mass function of the smaller face and its expected value. Then find the expected value a second way, using the larger face and linearity.",
+      "fields": [
+        {
+          "name": "mean",
+          "label": "Expected value of the smaller face (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "The mass function, and the second way using the larger face",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Make the six by six table. How many cells have 1 as the smaller face? And 2?",
+        "The smaller and the larger face together always make the sum of both dice."
+      ]
+    },
+    {
+      "id": "QT-E03.X2",
+      "prompt": "30 orders were sent today and 6 were cancelled. You check 5 different ones at random. Name the distribution and find the chance that exactly 2 of them were cancelled. Say when a binomial would have been right.",
+      "fields": [
+        {
+          "name": "two",
+          "label": "Chance that exactly 2 of the 5 were cancelled (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Name the distribution and say when a binomial would have been right",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "You check different orders, so you do not put them back. Does each check have the same chance?",
+        "Count the ways to pick 2 of the cancelled ones and 3 of the others, out of all ways to pick 5."
+      ]
+    },
+    {
+      "id": "QT-E03.X3",
+      "prompt": "Messages arrive at 2 per 10 seconds. Under a Poisson model, find the chance of at least one in 30 seconds. Then state one thing you would check in real data before trusting the model.",
+      "fields": [
+        {
+          "name": "atLeast",
+          "label": "Chance of at least one message in 30 seconds (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "One thing you would check in real data first",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "First find the average number of messages in 30 seconds.",
+        "\"At least one\" is everything except none."
+      ]
+    },
+    {
+      "id": "QT-E03.X4",
+      "prompt": "Each attempt succeeds independently with chance 0.1. Find the expected number of attempts to the first success, the chance of needing more than 10, and the expected further wait after 10 failures.",
+      "fields": [
+        {
+          "name": "mean",
+          "label": "Expected attempts to the first success",
+          "type": "number"
+        },
+        {
+          "name": "more",
+          "label": "Chance of needing more than 10 attempts (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "further",
+          "label": "Expected further attempts after 10 failures",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why is the further wait what it is?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "On average, how many tries does one success in ten take?",
+        "Needing more than 10 means that the first 10 all failed. Do past failures change the next try?"
+      ]
+    }
+  ]
+}

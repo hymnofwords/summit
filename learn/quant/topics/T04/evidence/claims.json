@@ -1,0 +1,97 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "T04",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "pagesRead": [
+        503,
+        527
+      ],
+      "note": "Portfolio performance paths & multi-asset attribution verified at PDF p503/p527."
+    },
+    {
+      "code": "BK25",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified for capital constraints/margin framing."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB SHA-256 verified for financing stress framing."
+    }
+  ],
+  "claims": [
+    {
+      "id": "T04-C1",
+      "lesson": "QT-T04.01",
+      "sourceType": "book",
+      "sourceCode": "BK29.28",
+      "disposition": "teach",
+      "claim": "Investable, currency-matched, risk-comparable pre-declared benchmarks (BK29 p503)."
+    },
+    {
+      "id": "T04-C2",
+      "lesson": "QT-T04.02",
+      "sourceType": "book",
+      "sourceCode": "BK29.29",
+      "disposition": "teach",
+      "claim": "Measuring effective independent bets N_eff instead of raw ticker count (BK29 p527)."
+    },
+    {
+      "id": "T04-C3",
+      "lesson": "QT-T04.03",
+      "sourceType": "book",
+      "sourceCode": "BK25.04",
+      "disposition": "teach",
+      "claim": "Point-in-time allocation, executable whole lots, collateral haircuts, and FX conversion (BK25 ch4)."
+    },
+    {
+      "id": "T04-C4",
+      "lesson": "QT-T04.04",
+      "sourceType": "book",
+      "sourceCode": "BK27.T4",
+      "disposition": "teach",
+      "claim": "Stress-testing borrow spikes, funding-rate jumps, and margin haircut hikes (BK27 T4)."
+    },
+    {
+      "id": "T04-C5",
+      "lesson": "QT-T04.05",
+      "sourceType": "book",
+      "sourceCode": "BK29.29",
+      "disposition": "teach",
+      "claim": "Additive multi-asset P&L bridge separating signal, financing, FX translation, and execution costs (BK29 p527)."
+    },
+    {
+      "id": "T04-S_BK27_25",
+      "lesson": "QT-T04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.25",
+      "disposition": "link",
+      "destination": "QT-L07",
+      "claim": "Supporting unit BK27.25 (Strategy twenty-five: Dynamic optimisation (for when you can’t trade the Jumbo portfolio), EPUB 25 (AdvancedFutures_ebook_060423-37.xhtml#_idParaDest-32)) — \"Advanced Futures · EPUB 25\". Primary teaching lives in QT-L07; T04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T04-S_BK27_T1",
+      "lesson": "QT-T04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.T1",
+      "disposition": "link",
+      "destination": "QT-C08",
+      "claim": "Supporting unit BK27.T1 (Tactic one: Contract selection and rolling, EPUB T1 (AdvancedFutures_ebook_060423-49.xhtml#_idParaDest-41)) — \"Advanced Futures · EPUB T1\". Primary teaching lives in QT-C08; T04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic multi-asset desk verifies N_eff collapse under high correlation, whole-lot rounding residual, haircut erosion, rate shock, and exact signal/financing/FX/execution reconciliation."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

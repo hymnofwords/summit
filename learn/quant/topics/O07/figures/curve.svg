@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150">
+<title>Contango and backwardation from the same spot price</title>
+<line x1="30" y1="130" x2="400" y2="130" stroke="var(--dg-node-line)"/>
+<line x1="30" y1="15" x2="30" y2="130" stroke="var(--dg-node-line)"/>
+<path d="M50 75 Q180 50 340 35" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<path d="M50 75 Q180 105 340 115" fill="none" stroke="var(--dg-muted)" stroke-width="2.4"/>
+<circle cx="50" cy="75" r="5" fill="var(--dg-accent)"/>
+<g font-size="12" fill="var(--dg-text)"><text x="250" y="28">contango</text><text x="250" y="105">backwardation</text><text x="56" y="68">spot</text></g>
+<text x="400" y="145" font-size="12" text-anchor="end" fill="var(--dg-muted)">delivery date</text>
+</svg>

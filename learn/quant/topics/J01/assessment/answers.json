@@ -1,0 +1,107 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-J01.X1": {
+      "answer": "9 contracts",
+      "working": "75 x 0.02 = 1.5 points; x 1000 = 1500; x 0.90 = 1350 pounds. Daily budget 2,000,000 x 0.20 / 16 = 25,000. 0.5 x 25,000 / 1350 = 9.26, toward zero 9.",
+      "needs": "Budget, cash volatility, forecast scaling and rounding.",
+      "fields": {
+        "contracts": {
+          "value": 9,
+          "misconceptions": [
+            {
+              "value": 18,
+              "feedback": "Scale by forecast / 10: a forecast of +5 is half size."
+            },
+            {
+              "value": 8,
+              "feedback": "Convert the contract's risk into pounds first."
+            }
+          ]
+        }
+      }
+    },
+    "QT-J01.X2": {
+      "answer": "92 contracts; 12,420 pounds a day against 12,150",
+      "working": "135 per contract; 12,500 / 135 = 92.59. 92 x 135 = 12,420; 9 x 1350 = 12,150; target 12,500.",
+      "needs": "Larger multiplier means fewer contracts; smaller contract lands closer to target.",
+      "fields": {
+        "small": {
+          "value": 92
+        },
+        "risk_small": {
+          "value": 12420,
+          "tolerance": 1
+        },
+        "risk_big": {
+          "value": 12150,
+          "tolerance": 1
+        }
+      }
+    },
+    "QT-J01.X3": {
+      "answer": "-7; floor gives -8",
+      "working": "Smallest size is 7.8, toward zero gives -7. floor(-7.8) = -8 exceeds the risk rule.",
+      "needs": "Binding limit and sign-safe rounding.",
+      "fields": {
+        "hold": {
+          "value": -7
+        },
+        "floor": {
+          "value": -8
+        }
+      }
+    },
+    "QT-J01.X4": {
+      "answer": "(a) no risk estimate, check the data; (b) stale FX, fetch a current rate; (c) too small, hold 0 and do not force 1",
+      "working": "Each row stays visible with a reason; existing positions are flagged for review and totals marked incomplete where affected.",
+      "needs": "Three distinct explicit outcomes."
+    },
+    "QT-J01.X5": {
+      "answer": "Gross 350,000 (2.0x); net -50,000 (-0.29x); margin 24,500 (14%)",
+      "working": "150,000 long and 200,000 short; margin 12,000 + 12,500. Net assumes the two markets move together one for one.",
+      "needs": "All three measures and the reason net can mislead.",
+      "fields": {
+        "gross": {
+          "value": 350000,
+          "tolerance": 0.5
+        },
+        "net": {
+          "value": -50000,
+          "tolerance": 0.5
+        },
+        "gx": {
+          "value": 2,
+          "tolerance": 0.005
+        },
+        "nx": {
+          "value": -0.285714,
+          "tolerance": 0.006
+        },
+        "margin": {
+          "value": 14,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-J01.X6": {
+      "answer": "Leverage 2.5; a 10% loss, 8 times the daily target of 1.25%",
+      "working": "0.005 x 16 = 8% a year; 20 / 8 = 2.5; 2.5 x 4% = 10%; 20% / 16 = 1.25%.",
+      "needs": "Leverage and the gap comparison.",
+      "fields": {
+        "lev": {
+          "value": 2.5,
+          "tolerance": 0.005
+        },
+        "loss": {
+          "value": 10,
+          "tolerance": 0.05
+        },
+        "times": {
+          "value": 8,
+          "tolerance": 0.05
+        }
+      }
+    }
+  }
+}

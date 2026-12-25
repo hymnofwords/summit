@@ -1,0 +1,67 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-C07.X1": {
+      "answer": "d1 0.95, d2 about 0.881776, forward about 7.74%",
+      "working": "d2 = (101 - 7 x 0.95) / 107 = 0.881776; f = 0.95 / 0.881776 - 1 = 0.07737. Reprice: 6.65 + 94.35 = 101.",
+      "needs": "Factors, forward and repricing.",
+      "fields": {
+        "d1": {
+          "value": 0.95,
+          "tolerance": 0.00006
+        },
+        "d2": {
+          "value": 0.881775700935,
+          "tolerance": 0.00006,
+          "misconceptions": [
+            {
+              "value": 0.943925233645,
+              "feedback": "Take off the value of the first coupon, 7 × d1, before you divide by 107."
+            }
+          ]
+        },
+        "fwd": {
+          "value": 7.73714891362,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C07.X2": {
+      "answer": "100.77",
+      "working": "2.5 x 120 / 180 = 1.6667; 99.10 + 1.67 = 100.77.",
+      "needs": "Adds accrued to clean.",
+      "fields": {
+        "paid": {
+          "value": 100.766666667,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 99.1,
+              "feedback": "Add the accrued coupon to the clean price."
+            },
+            {
+              "value": 101.6,
+              "feedback": "Only 120 of the 180 days of coupon have built up."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C07.X3": {
+      "answer": "Gain of about 3,600",
+      "working": "2,000,000 x 6 x 0.0003 = 3600.",
+      "needs": "Direction and size.",
+      "fields": {
+        "gain": {
+          "value": 3600,
+          "tolerance": 1
+        }
+      }
+    },
+    "QT-C07.X4": {
+      "answer": "It is the rate implied by today's prices that can be locked in, not a pure forecast",
+      "working": "It may include extra reward for lending longer.",
+      "needs": "Separates locked-in rate from expectation."
+    }
+  }
+}

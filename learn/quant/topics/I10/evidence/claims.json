@@ -1,0 +1,57 @@
+{
+  "topic": "I10",
+  "note": "Explanations, figures, data and tasks are original. Listed book units are reading pointers; pages were not re-read.",
+  "claims": [
+    {
+      "id": "I10-C1",
+      "claim": "Fourier terms for multiple seasonal periods, piecewise linear and logistic trends with changepoints, scaled logit bounds, forecast combination and reconciliation are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK12.12",
+      "disposition": "reference"
+    },
+    {
+      "id": "I10-C2",
+      "claim": "Croston, the Syntetos-Boylan correction, TSB, and the ADI 1.32 / CV squared 0.49 cut-offs are quoted from general knowledge; the original papers were not checked.",
+      "sourceType": "knowledge",
+      "disposition": "reference"
+    },
+    {
+      "id": "I10-C3",
+      "claim": "Lesson, lab and assessment figures.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "I10-R_BK12_13",
+      "lesson": "QT-I10.03",
+      "sourceType": "book",
+      "sourceCode": "BK12.13",
+      "disposition": "reference",
+      "claim": "QT-I10.03 (\"Sparse counts and bounded targets\", opening section \"Mostly nothing\") aligns with planned unit BK12.13 (13 Some practical forecasting issues, HTML #c14).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "I10-R_BK12_11",
+      "lesson": "QT-I10.04",
+      "sourceType": "book",
+      "sourceCode": "BK12.11",
+      "disposition": "reference",
+      "claim": "QT-I10.04 (\"Reconciled groups and forecast combinations\", opening section \"Two ways of adding up\") aligns with planned unit BK12.11 (11 Forecasting hierarchical and grouped time series, HTML #c12).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "I10-R_BK12_04",
+      "lesson": "QT-I10.05",
+      "sourceType": "book",
+      "sourceCode": "BK12.04",
+      "disposition": "reference",
+      "claim": "QT-I10.05 (\"Feature-driven model choice\", opening section \"Too many series to look at\") aligns with planned unit BK12.04 (4 Time series features, HTML #c5).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Original intermittent-demand papers not checked"
+  ]
+}

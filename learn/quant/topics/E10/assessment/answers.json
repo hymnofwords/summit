@@ -1,0 +1,120 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E10.X1": {
+      "answer": "Limits 1 to 4; above 2.5; exactly 3.125",
+      "working": "Larger equals 1, 2, 3, 4 in 1, 3, 5, 7 of 16 cases: (1 + 6 + 15 + 28) / 16 = 50 / 16.",
+      "needs": "The one-spin average as the lower limit, then the exact value.",
+      "fields": {
+        "low": {
+          "value": 1,
+          "tolerance": 0.005
+        },
+        "high": {
+          "value": 4,
+          "tolerance": 0.005
+        },
+        "better": {
+          "value": 2.5,
+          "tolerance": 0.005
+        },
+        "exact": {
+          "value": 3.125,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-E10.X2": {
+      "answer": "Sure amount 700, premium 100; smaller at higher wealth",
+      "working": "Scores 30 and 50 average 40; 40 squared is 1600, minus 900 = 700. Average payout 800.",
+      "needs": "Both figures, and that the curve is nearly straight over a risk that is small relative to wealth.",
+      "fields": {
+        "sure": {
+          "value": 700,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1600,
+              "feedback": "1,600 is your total wealth. Take off the 900 you already have."
+            },
+            {
+              "value": 800,
+              "feedback": "800 is the average payout. Use the square root scores."
+            }
+          ]
+        },
+        "premium": {
+          "value": 100,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-E10.X3": {
+      "answer": "Bid about 27.87, ask about 39.43; chance of 50 after a sell about 0.447",
+      "working": "Know share 0.3: a buy has chance 0.65 if 50 and 0.35 if 10, a sell the reverse. Ask: 0.39 / 0.53 = 0.7358, value 39.43. Bid: 0.21 / 0.47 = 0.4468, value 27.87.",
+      "needs": "Condition separately on a sell and on a buy.",
+      "fields": {
+        "bid": {
+          "value": 27.8723404255,
+          "tolerance": 0.01
+        },
+        "ask": {
+          "value": 39.4339622642,
+          "tolerance": 0.01
+        },
+        "after": {
+          "value": 0.446808510638,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-E10.X4": {
+      "answer": "Bid 116.3, ask 118.9",
+      "working": "Bid 120 - 0.6 x 4.5 - 1 = 116.3; ask 120 - 0.6 x 3.5 + 1 = 118.9.",
+      "needs": "Says the long position makes selling worth giving up some expected value.",
+      "fields": {
+        "bid": {
+          "value": 116.3,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 116.6,
+              "feedback": "Buying one more moves the holding up by a ticket: use holding + ½."
+            }
+          ]
+        },
+        "ask": {
+          "value": 118.9,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 118.6,
+              "feedback": "Selling one uses holding − ½."
+            }
+          ]
+        }
+      }
+    },
+    "QT-E10.X5": {
+      "answer": "Value 4.8",
+      "working": "Rolls with higher die 3: (1,3), (3,1), (2,3), (3,2), (3,3), totals 4, 4, 5, 5, 6, average 24 / 5.",
+      "needs": "Cancel the old quote first, identify new chances, keep the short position and skew up, give the reason.",
+      "fields": {
+        "value": {
+          "value": 4.8,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "That ignores the new information."
+            },
+            {
+              "value": 5.42857142857,
+              "feedback": "That lets the other die be 4. The higher die is 3."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "about": "Invented data. Two stocks over ten sessions, with a split, a dividend, a delisting, a late correction, a missing row, a partial fill and an interrupted session.",
+  "version": 1,
+  "startCash": 10000,
+  "costs": { "halfSpread": 0.05, "feePerFill": 1 },
+  "rule": { "lookback": 2, "budget": 4000 },
+  "sessions": ["2026-03-02", "2026-03-03", "2026-03-04", "2026-03-05", "2026-03-06", "2026-03-09", "2026-03-10", "2026-03-11", "2026-03-12", "2026-03-13"],
+  "prices": {
+    "KITE": [
+      { "day": 1, "open": 99.5, "close": 100 },
+      { "day": 2, "open": 100.5, "close": 102 },
+      { "day": 3, "open": 101.5, "close": 104 },
+      { "day": 4, "open": 101, "close": 103 },
+      { "day": 5, "open": 102.5, "close": 106 },
+      { "day": 6, "open": 53, "close": 54 },
+      { "day": 8, "open": 54, "close": 53 },
+      { "day": 9, "open": 52.5, "close": 55 },
+      { "day": 10, "open": 55, "close": 57 }
+    ],
+    "LARK": [
+      { "day": 1, "open": 40, "close": 40 },
+      { "day": 2, "open": 40.5, "close": 41 },
+      { "day": 3, "open": 41, "close": 42 },
+      { "day": 4, "open": 42.5, "close": 43 },
+      { "day": 5, "open": 43, "close": 44 },
+      { "day": 6, "open": 44.5, "close": 45 }
+    ]
+  },
+  "corrections": [{ "stock": "KITE", "day": 3, "close": 99, "knownBeforeOpenOfDay": 5 }],
+  "dividends": [{ "stock": "KITE", "exDay": 5, "perShare": 1, "payDay": 8 }],
+  "splits": [{ "stock": "KITE", "day": 6, "newForOne": 2 }],
+  "delistings": [{ "stock": "LARK", "day": 7, "payout": 20, "payDay": 9 }],
+  "fills": [
+    { "id": "F1", "day": 4, "stock": "KITE", "quantity": 38 },
+    { "id": "F2", "day": 4, "stock": "LARK", "quantity": 60 },
+    { "id": "F3", "day": 9, "stock": "KITE", "quantity": -40 },
+    { "restart": true, "day": 9 },
+    { "id": "F3", "day": 9, "stock": "KITE", "quantity": -40 },
+    { "id": "F4", "day": 9, "stock": "KITE", "quantity": -36 }
+  ]
+}

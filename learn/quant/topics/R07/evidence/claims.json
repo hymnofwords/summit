@@ -1,0 +1,80 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R07",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK13",
+      "sha256Match": true,
+      "pagesRead": [
+        406
+      ],
+      "note": "Ch 10 Deep Learning verified at PDF p406."
+    },
+    {
+      "code": "BK12",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML chapters #c13, #c15, and #c16 verified present."
+    }
+  ],
+  "claims": [
+    {
+      "id": "R07-C1",
+      "lesson": "QT-R07.01",
+      "sourceType": "book",
+      "sourceCode": "BK13.10",
+      "disposition": "teach",
+      "claim": "Neural network backpropagation, vanishing/exploding gradients, skip connections, and clipping (BK13 p406)."
+    },
+    {
+      "id": "R07-C2",
+      "lesson": "QT-R07.02",
+      "sourceType": "book",
+      "sourceCode": "BK13.10",
+      "disposition": "teach",
+      "claim": "MLP, causal left-padded 1D CNN, and RNN inductive biases for sequential financial data (BK13 p406)."
+    },
+    {
+      "id": "R07-C3",
+      "lesson": "QT-R07.03",
+      "sourceType": "book",
+      "sourceCode": "BK12.14",
+      "disposition": "teach",
+      "claim": "Self-attention causal -inf masking pre-softmax and automated future-perturbation testing (BK12 #c15)."
+    },
+    {
+      "id": "R07-C4",
+      "lesson": "QT-R07.04",
+      "sourceType": "book",
+      "sourceCode": "BK12.15",
+      "disposition": "teach",
+      "claim": "Pretraining cutoff provenance checks; unknown cutoffs classified as exploratory only (BK12 #c16)."
+    },
+    {
+      "id": "R07-C5",
+      "lesson": "QT-R07.05",
+      "sourceType": "book",
+      "sourceCode": "BK13.10",
+      "disposition": "teach",
+      "claim": "Compute-matched ablations against humble linear/tree baselines including training and inference cost (BK13 p406)."
+    },
+    {
+      "id": "R07-S_BK12_12",
+      "lesson": "QT-R07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK12.12",
+      "disposition": "link",
+      "destination": "QT-I09",
+      "claim": "Supporting unit BK12.12 (12 Advanced forecasting methods, HTML #c13) — \"Forecasting · HTML #c13\". Primary teaching lives in QT-I09; R07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic random sequences verify future-perturbation leakage detection for attention masks and 1D convolutions, provenance labels, and compute-adjusted net value."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

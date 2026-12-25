@@ -1,0 +1,33 @@
+{
+  "id": "R07",
+  "appId": "QT-R07",
+  "area": "R",
+  "title": "Sequence and foundation models",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 25,
+  "requires": [
+    "R04",
+    "I04"
+  ],
+  "summary": "Use sequence models without letting the future in. Follow one learning step by hand, compare three ways of reading time, block later steps in attention and prove it by changing the future, ask what a pretrained model has already seen, and compare large models with humble ones at equal effort and after costs.",
+  "figures": [
+    {
+      "file": "figures/causal-attention-mask.svg",
+      "alt": "Lower-triangular causal attention matrix showing query time steps attending strictly to current and past keys (allowed, green/amber) while upper-triangle future positions are masked to negative infinity before softmax."
+    },
+    {
+      "file": "figures/pretrain-contamination.svg",
+      "alt": "Timeline comparing a pretrained foundation model's unknown or overlapping pretraining window against a research backtest window, flagging contaminated years as exploratory rather than true out-of-sample tests."
+    }
+  ],
+  "exitCheck": "Mask future inputs. If pretraining cutoff is unknown, label the result exploratory. Include training and inference costs.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

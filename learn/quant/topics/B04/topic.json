@@ -1,0 +1,32 @@
+{
+  "id": "B04",
+  "appId": "QT-B04",
+  "area": "B",
+  "title": "Read a messy file",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 6,
+  "requires": [
+    "B03"
+  ],
+  "summary": "Parse real-world vendor files without losing rows silently. Handle encodings, quoted commas, pattern validation, CSV/JSON schema changes, paged responses with recorded fixtures, and reject accounting where valid + rejected always equals total input rows.",
+  "figures": [
+    {
+      "file": "figures/ingestion-accounting.svg",
+      "alt": "Conservation pipeline showing raw input rows splitting into valid parsed rows and explained rejected rows so valid plus rejected always equals total raw rows."
+    },
+    {
+      "file": "figures/pagination-safety.svg",
+      "alt": "Comparison of an unsafe paginated fetch that skips a failed middle page versus a safe fetch that marks the snapshot incomplete and refuses to publish shortened history."
+    }
+  ],
+  "exitCheck": "Valid rows plus explained rejects equal input. A failed page cannot silently shorten history.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

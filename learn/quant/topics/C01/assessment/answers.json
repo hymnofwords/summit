@@ -1,0 +1,54 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-C01.X1": {
+      "answer": "Broker route, cheaper by 11",
+      "working": "800 x 12.02 + 5 = 9621; 800 x 12.04 = 9632.",
+      "needs": "Difference 11; broker route: another seller owns them; dealer route: the dealer.",
+      "fields": {
+        "saving": {
+          "value": 11,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 16,
+              "feedback": "Add the commission of 5 to the broker route."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C01.X2": {
+      "answer": "-37.5%",
+      "working": "100 falls to 85; less loan 60 leaves 25; (25 - 40) / 40 = -0.375.",
+      "needs": "Return on own money, not on the position.",
+      "fields": {
+        "ret": {
+          "value": -37.5,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -15,
+              "feedback": "That is the fall of the investment. The loan is still owed in full, so your own 40 takes the whole loss."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C01.X3": {
+      "answer": "Tuesday; a receivable",
+      "working": "Saturday, Sunday and the holiday are not business days.",
+      "needs": "Both parts."
+    },
+    "QT-C01.X4": {
+      "answer": "A hedge, judged with the cost it protects",
+      "working": "The aim was a known orange cost. The oranges became cheaper by the same market move, leaving the total cost as agreed.",
+      "needs": "States purpose and that the two sides are read together."
+    },
+    "QT-C01.X5": {
+      "answer": "Routing may follow payment rather than price",
+      "working": "For each order record time, size, fill price, venue, and the best prices and sizes available elsewhere at that time.",
+      "needs": "Names the pull and a timed price comparison over many orders."
+    }
+  }
+}

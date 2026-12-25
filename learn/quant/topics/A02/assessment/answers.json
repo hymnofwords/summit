@@ -1,0 +1,91 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-A02.X1": {
+      "answer": "-276.50",
+      "working": "7 x (-1.50) x 25 = -262.50; fees 7 x 2 = 14; total -276.50.",
+      "needs": "Sign and amount both correct; long loses when price falls.",
+      "fields": {
+        "cash": {
+          "value": -276.5,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -262.5,
+              "feedback": "That is the result before fees. Each of the 7 contracts also pays a fee."
+            },
+            {
+              "value": 276.5,
+              "feedback": "The size is right and the direction is wrong. You are long, and the price fell."
+            },
+            {
+              "value": -248.5,
+              "feedback": "The fee makes a loss bigger, not smaller."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A02.X2": {
+      "answer": "Buy 45.60, sell 45.70",
+      "working": "Buy limit rounds down, sell limit rounds up, so neither breaks the stated boundary.",
+      "needs": "Both prices and the reason.",
+      "fields": {
+        "buyLimit": {
+          "value": 45.6,
+          "tolerance": 0.0005,
+          "misconceptions": [
+            {
+              "value": 45.7,
+              "feedback": "That is more than you said you would pay."
+            }
+          ]
+        },
+        "sellLimit": {
+          "value": 45.7,
+          "tolerance": 0.0005,
+          "misconceptions": [
+            {
+              "value": 45.6,
+              "feedback": "That is less than you said you would accept."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A02.X3": {
+      "answer": "About 17.14",
+      "working": "600/12 = 50 units, 600/30 = 20 units; 1200/70 = 17.142857...",
+      "needs": "Total cash divided by total units; the cheaper price bought more units.",
+      "fields": {
+        "average": {
+          "value": 17.142857,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 21,
+              "feedback": "That averages the two prices. You did not buy the same number of units at each price."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A02.X4": {
+      "answer": "-600",
+      "working": "Sign is wrong (short loses on a rise). Contracts and multiplier were left out: -4 x 1.5 x 100 = -600.",
+      "needs": "Sign, missing position and missing multiplier all named.",
+      "fields": {
+        "correct": {
+          "value": -600,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 600,
+              "feedback": "The size is right. Think about who gains when the price rises."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

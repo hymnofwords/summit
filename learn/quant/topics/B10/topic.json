@@ -1,0 +1,33 @@
+{
+  "id": "B10",
+  "appId": "QT-B10",
+  "area": "B",
+  "title": "Research software practice",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 10,
+  "requires": [
+    "B09",
+    "B05"
+  ],
+  "summary": "Turn fragile notebook experiments into dependable offline research scripts: clean project layout keeping raw data out of git, pinned environments, small testable functions, seeded reproducibility, and portable run manifests verified from a different working directory.",
+  "figures": [
+    {
+      "file": "figures/project-layout.svg",
+      "alt": "Folder layout diagram separating version-controlled src, tests, configs, and tiny sample fixtures from gitignored raw data, caches, secrets, and generated run outputs."
+    },
+    {
+      "file": "figures/portable-run-manifest.svg",
+      "alt": "Workflow showing a script invoked from a separate working directory resolving inputs via CLI arguments, using an explicit PRNG seed, and producing a checksummed run_manifest.json matching declared tolerances."
+    }
+  ],
+  "exitCheck": "A clean launch from another working directory produces the declared checksums or documented tolerance. Keep data outside version control.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

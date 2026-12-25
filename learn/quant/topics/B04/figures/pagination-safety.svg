@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 196" role="img">
+<title>Above, a download skips a failed page and publishes 6 of 9 rows. Below, a download stops at the failed page and keeps the old file</title>
+<text x="20" y="24" font-size="14" text-anchor="start" fill="var(--dg-bad)">Skips the failed page</text>
+<rect x="20" y="36" width="112" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-ok)" stroke-width="1.5"/><text x="76" y="55" font-size="13" text-anchor="middle" fill="var(--dg-text)">Page 1</text>
+<text x="76" y="72" font-size="12" text-anchor="middle" fill="var(--dg-ok)">3 rows</text>
+<rect x="146" y="36" width="112" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="1.5"/><text x="202" y="55" font-size="13" text-anchor="middle" fill="var(--dg-text)">Page 2</text>
+<text x="202" y="72" font-size="12" text-anchor="middle" fill="var(--dg-bad)">error</text>
+<rect x="272" y="36" width="112" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-ok)" stroke-width="1.5"/><text x="328" y="55" font-size="13" text-anchor="middle" fill="var(--dg-text)">Page 3</text>
+<text x="328" y="72" font-size="12" text-anchor="middle" fill="var(--dg-ok)">3 rows</text>
+<line x1="388.0" y1="58.0" x2="446.0" y2="58.0" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="446.0" y1="58.0" x2="437.9" y2="54.1" stroke="var(--dg-bad)" stroke-width="2"/>
+<line x1="446.0" y1="58.0" x2="437.9" y2="61.9" stroke="var(--dg-bad)" stroke-width="2"/>
+<rect x="450" y="32" width="230" height="52" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="565" y="54" font-size="14" text-anchor="middle" fill="var(--dg-bad)">Publishes 6 rows of 9</text>
+<text x="565" y="73" font-size="12" text-anchor="middle" fill="var(--dg-muted)">the hole does not show</text>
+<text x="20" y="120" font-size="14" text-anchor="start" fill="var(--dg-ok)">All or nothing</text>
+<rect x="20" y="132" width="112" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-ok)" stroke-width="1.5"/><text x="76" y="151" font-size="13" text-anchor="middle" fill="var(--dg-text)">Page 1</text>
+<text x="76" y="168" font-size="12" text-anchor="middle" fill="var(--dg-ok)">3 rows</text>
+<rect x="146" y="132" width="112" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-bad)" stroke-width="1.5"/><text x="202" y="151" font-size="13" text-anchor="middle" fill="var(--dg-text)">Page 2</text>
+<text x="202" y="168" font-size="12" text-anchor="middle" fill="var(--dg-bad)">error</text>
+<line x1="272.0" y1="154.0" x2="384.0" y2="154.0" stroke="var(--dg-muted)" stroke-width="1.5" stroke-dasharray="5 4"/><text x="328" y="146" font-size="12" text-anchor="middle" fill="var(--dg-muted)">stops here</text>
+<line x1="388.0" y1="154.0" x2="446.0" y2="154.0" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="446.0" y1="154.0" x2="437.9" y2="150.1" stroke="var(--dg-ok)" stroke-width="2"/>
+<line x1="446.0" y1="154.0" x2="437.9" y2="157.9" stroke="var(--dg-ok)" stroke-width="2"/>
+<rect x="450" y="128" width="230" height="52" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="565" y="150" font-size="14" text-anchor="middle" fill="var(--dg-ok)">Keeps yesterday’s file</text>
+<text x="565" y="169" font-size="12" text-anchor="middle" fill="var(--dg-muted)">and reports that today failed</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 195">
+<title>Convergence of spot and futures</title>
+<line x1="60" y1="40" x2="160" y2="58" stroke="var(--dg-muted)" stroke-width="2.5"/>
+<line x1="160" y1="58" x2="260" y2="70" stroke="var(--dg-muted)" stroke-width="2.5"/>
+<line x1="260" y1="70" x2="360" y2="92" stroke="var(--dg-muted)" stroke-width="2.5"/>
+<line x1="360" y1="92" x2="480" y2="110" stroke="var(--dg-muted)" stroke-width="2.5"/>
+<line x1="60" y1="130" x2="160" y2="112" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="160" y1="112" x2="260" y2="122" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="260" y1="122" x2="360" y2="114" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<line x1="360" y1="114" x2="480" y2="110" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<circle cx="480" cy="110" r="5" fill="var(--dg-accent)"/>
+<text x="70" y="30" font-size="13" text-anchor="start" fill="var(--dg-muted)">futures</text>
+<text x="70" y="152" font-size="13" text-anchor="start" fill="var(--dg-accent)">spot</text>
+<text x="480" y="92" font-size="13" text-anchor="middle" fill="var(--dg-text)">expiry</text>
+<line x1="60" y1="170" x2="500" y2="170" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="280" y="188" font-size="12" text-anchor="middle" fill="var(--dg-muted)">time</text>
+</svg>

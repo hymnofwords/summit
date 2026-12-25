@@ -1,0 +1,47 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I02.X1": {
+      "answer": "The average uses 10 future days",
+      "working": "Replace with a trailing average and rerun.",
+      "needs": "Names lookahead and the fix.",
+      "fields": {
+        "future": {
+          "value": 10,
+          "misconceptions": [
+            {
+              "value": 21,
+              "feedback": "Only the days after the current one come from the future."
+            }
+          ]
+        }
+      }
+    },
+    "QT-I02.X2": {
+      "answer": "Median about 162,755; mean about 194,853; use the mean",
+      "working": "exp(12) and exp(12 + 0.18).",
+      "needs": "Normal-error assumption mentioned.",
+      "fields": {
+        "median": {
+          "value": 162754.791419,
+          "tolerance": 100
+        },
+        "mean": {
+          "value": 194852.862218,
+          "tolerance": 100,
+          "misconceptions": [
+            {
+              "value": 162754.791419,
+              "feedback": "That is the median. The mean needs half the residual variance added inside the exponent."
+            }
+          ]
+        }
+      }
+    },
+    "QT-I02.X3": {
+      "answer": "Four weekday flags, a few Fourier pairs for the year, an expiry flag",
+      "working": "Number of pairs chosen by later-period forecast error.",
+      "needs": "No redundant dummy."
+    }
+  }
+}

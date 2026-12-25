@@ -1,0 +1,104 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S01",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB, no page numbers. Passages read by search, not whole chapters: ch 1 faults, percentiles and service objectives; ch 3 column storage, B-trees and logs; ch 4 compatibility, unknown fields and large numbers in JSON; ch 12 reprocessing."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        178,
+        179,
+        180
+      ],
+      "note": "Section 8.5 Storing Data. It covers flat files, indexed files and relational databases. It does not cover conversion checks."
+    }
+  ],
+  "claims": [
+    {
+      "id": "S01-C1",
+      "lesson": "QT-S01.01",
+      "sourceType": "book",
+      "sourceCode": "BK37.01",
+      "disposition": "teach",
+      "claim": "Service objectives are written as measurable targets; a fault in one part need not become a failure of the service."
+    },
+    {
+      "id": "S01-C2",
+      "lesson": "QT-S01.01",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Failure budget arithmetic: 0.5% of 20 days of 23,400 seconds is 39 minutes. Money records get a target of zero unrepaired errors."
+    },
+    {
+      "id": "S01-C3",
+      "lesson": "QT-S01.02",
+      "sourceType": "book",
+      "sourceCode": "BK37.02",
+      "disposition": "teach",
+      "claim": "Storing a fact once and referring to it by ID avoids many copies that must be changed together."
+    },
+    {
+      "id": "S01-C4",
+      "lesson": "QT-S01.03",
+      "sourceType": "book",
+      "sourceCode": "BK37.03",
+      "disposition": "teach",
+      "claim": "Column files read only the needed columns; B-trees reach many records in few steps; append-only logs are simple to write."
+    },
+    {
+      "id": "S01-C5",
+      "lesson": "QT-S01.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.04",
+      "disposition": "teach",
+      "claim": "New code must read old data and old code may meet new data; whole numbers above 2^53 are inexact in double precision, so IDs are sent as text."
+    },
+    {
+      "id": "S01-C6",
+      "lesson": "QT-S01.04",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "JavaScript JSON.parse and pandas 2.3.3 (ID column with an empty cell) both turned 9007199254740993 into 9007199254740992."
+    },
+    {
+      "id": "S01-C7",
+      "lesson": "QT-S01.04",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Unknown fields in the main part of a money record cause it to be set aside. Common formats skip them by design; this stricter rule is our choice."
+    },
+    {
+      "id": "S01-C8",
+      "lesson": "QT-S01.05",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Version-gated conversion into a new file, with record-by-record comparison because equal totals can hide a swap. The first source covers storage only."
+    },
+    {
+      "id": "S01-R_BK50_08",
+      "lesson": "QT-S01.05",
+      "sourceType": "book",
+      "sourceCode": "BK50.08",
+      "disposition": "teach",
+      "claim": "QT-S01.05 (\"Snapshots and reproducible rebuilds\", opening section \"The conversion that ran one and a half times\") aligns with planned unit BK50.08 (Chapter 8 Data, PDF 163).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "All records and prices are invented.",
+    "Layout savings assume equal column widths and no compression.",
+    "The B-tree table assumes 500 entries on each page."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "The lab converts records in memory. It does not test a power failure during writing."
+  ]
+}

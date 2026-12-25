@@ -1,0 +1,81 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A04.X1",
+      "prompt": "A ticket pays one fair eight-sided die (faces 1 to 8). A dealer quotes 3 bid, 6 ask. A customer who sees the roll trades only for a strict gain. State the fair value, the dealer's result for each face, the loss per roll and the loss per fill, and explain the difference between the last two in plain words. Give both losses as positive numbers.",
+      "fields": [
+        {
+          "name": "fair",
+          "label": "Fair value",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "perRoll",
+          "label": "Average loss per roll, as a positive number",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "perFill",
+          "label": "Average loss per fill, as a positive number",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "The dealer's result for each face 1 to 8, and why the two losses differ",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write down all eight faces. On which ones does the customer gain by selling at 3, and on which by buying at 6?",
+        "The total loss is the same for both figures. Only what you divide it by changes."
+      ]
+    },
+    {
+      "id": "QT-A04.X2",
+      "prompt": "Same die and quote. Other customers do not see the roll, always trade, and buy or sell without regard to it. One customer arrives per roll. What share of arrivals can see the roll before the dealer stops breaking even?",
+      "fields": [
+        {
+          "name": "share",
+          "label": "Share of arrivals that can see the roll at break-even, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Show the break-even equation.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What does the dealer earn from one customer who does not know the roll?",
+        "Set the gains from one group equal to the losses to the other."
+      ]
+    },
+    {
+      "id": "QT-A04.X3",
+      "prompt": "Buying now costs 50. A limit bid at 48 fills 4 times in 10, and a miss means paying 52. Which is cheaper on average? Give one reason the real result of waiting could be worse than your figure.",
+      "fields": [
+        {
+          "name": "waitCost",
+          "label": "Average price paid if you wait with the limit bid",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Which is cheaper, and why might waiting turn out worse than this figure?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Take ten evenings. What do you pay in all if you wait?",
+        "When does a waiting order fill: on evenings when the price is about to rise, or to fall?"
+      ]
+    }
+  ]
+}

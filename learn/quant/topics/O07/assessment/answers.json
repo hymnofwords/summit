@@ -1,0 +1,57 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-O07.X1": {
+      "answer": "About 12.2%; stocks look scarce",
+      "working": "0.06 - ln(0.94).",
+      "needs": "Backwardation noted.",
+      "fields": {
+        "conveniencePct": {
+          "value": 12.19,
+          "tolerance": 0.15,
+          "misconceptions": [
+            {
+              "value": -0.19,
+              "feedback": "Check the sign of −ln(94/100) when futures trade below spot."
+            }
+          ]
+        }
+      }
+    },
+    "QT-O07.X2": {
+      "answer": "-9; 53 per unit; 44 per unit",
+      "working": "-3 - 6; 50 - (-3); -9 + 53.",
+      "needs": "Logarithm of a non-positive price is undefined.",
+      "fields": {
+        "localPrice": {
+          "value": -9,
+          "tolerance": 0.01
+        },
+        "hedgeGain": {
+          "value": 53,
+          "tolerance": 0.01
+        },
+        "effectivePrice": {
+          "value": 44,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-O07.X3": {
+      "answer": "Open",
+      "working": "Risk, volume share, instruments, margin funding, combined measure.",
+      "needs": "Long hedge direction, and a cash stress for falling fuel prices.",
+      "fields": {
+        "direction": {
+          "value": "Long fuel hedge, with cash stress for falling fuel prices",
+          "misconceptions": [
+            {
+              "value": "Short fuel hedge, with cash stress for rising fuel prices",
+              "feedback": "A fuel buyer is hurt when fuel rises, so its hedge profits when fuel rises and pays variation margin when fuel falls."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

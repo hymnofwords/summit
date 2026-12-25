@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R04",
+  "topicId": "R04",
+  "title": "Bagging variance cut, random OOB overlap leak & probability calibration",
+  "prompt": "Run lab/ensembles_lab.py to demonstrate variance reduction from bagging decision stumps, reproduce random OOB leakage on overlapping forward-return labels versus honest chronological testing, and verify how Brier score and log-loss penalize overconfident uncalibrated probabilities.",
+  "script": "lab/ensembles_lab.py",
+  "checkScript": "lab/check.mjs"
+}

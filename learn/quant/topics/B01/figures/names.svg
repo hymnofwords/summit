@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190">
+<title>Names point to values; moving quantity does not change total</title>
+<text x="160" y="20" font-size="14" text-anchor="middle" fill="var(--dg-accent)">after total = quantity * price</text>
+<text x="465" y="20" font-size="14" text-anchor="middle" fill="var(--dg-accent)">after quantity = 100</text>
+<rect x="20" y="35" width="100" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="70" y="57" font-size="15" text-anchor="middle" fill="var(--dg-text)">quantity</text>
+<line x1="120" y1="52" x2="208" y2="52" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="208,52 199.9,48.1 199.9,55.9" fill="var(--dg-edge)"/>
+<rect x="210" y="35" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="250" y="57" font-size="15" text-anchor="middle" fill="var(--dg-text)">40</text>
+<rect x="20" y="85" width="100" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="70" y="107" font-size="15" text-anchor="middle" fill="var(--dg-text)">price</text>
+<line x1="120" y1="102" x2="208" y2="102" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="208,102 199.9,98.1 199.9,105.9" fill="var(--dg-edge)"/>
+<rect x="210" y="85" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="250" y="107" font-size="15" text-anchor="middle" fill="var(--dg-text)">12.5</text>
+<rect x="20" y="135" width="100" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="70" y="157" font-size="15" text-anchor="middle" fill="var(--dg-text)">total</text>
+<line x1="120" y1="152" x2="208" y2="152" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="208,152 199.9,148.1 199.9,155.9" fill="var(--dg-edge)"/>
+<rect x="210" y="135" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="250" y="157" font-size="15" text-anchor="middle" fill="var(--dg-text)">500.0</text>
+<rect x="330" y="35" width="100" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="380" y="57" font-size="15" text-anchor="middle" fill="var(--dg-text)">quantity</text>
+<line x1="430" y1="52" x2="518" y2="52" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="518,52 509.9,48.1 509.9,55.9" fill="var(--dg-edge)"/>
+<rect x="520" y="35" width="80" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="560" y="57" font-size="15" text-anchor="middle" fill="var(--dg-text)">100</text>
+<rect x="330" y="85" width="100" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="380" y="107" font-size="15" text-anchor="middle" fill="var(--dg-text)">price</text>
+<line x1="430" y1="102" x2="518" y2="102" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="518,102 509.9,98.1 509.9,105.9" fill="var(--dg-edge)"/>
+<rect x="520" y="85" width="80" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="560" y="107" font-size="15" text-anchor="middle" fill="var(--dg-text)">12.5</text>
+<rect x="330" y="135" width="100" height="34" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="380" y="157" font-size="15" text-anchor="middle" fill="var(--dg-text)">total</text>
+<line x1="430" y1="152" x2="518" y2="152" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="518,152 509.9,148.1 509.9,155.9" fill="var(--dg-edge)"/>
+<rect x="520" y="135" width="80" height="34" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="560" y="157" font-size="15" text-anchor="middle" fill="var(--dg-text)">500.0</text>
+<text x="465" y="186" font-size="13" text-anchor="middle" fill="var(--dg-text)">total has not moved</text>
+</svg>

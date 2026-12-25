@@ -1,0 +1,45 @@
+{
+  "id": "S06",
+  "appId": "QT-S06",
+  "area": "S",
+  "title": "Operations and model governance",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 24,
+  "requires": [
+    "S04",
+    "H07"
+  ],
+  "summary": "Release changes so that they can be undone, notice when data or a model has gone stale, explain a gap line by line, and take a bad day apart.",
+  "figures": [
+    {
+      "file": "figures/shadow.svg",
+      "alt": "Two releases see the same prices; 188 decisions agree, 11 differ for a known reason and one has no explanation."
+    },
+    {
+      "file": "figures/hit-rate.svg",
+      "alt": "The same 47% after 100 trades lies inside the range of luck, and after 400 trades outside it."
+    },
+    {
+      "file": "figures/shortfall.svg",
+      "alt": "Steps down from 18 to 7: delay 3, extra costs 2, missed trades 4 and unexplained 2."
+    },
+    {
+      "file": "figures/clock.svg",
+      "alt": "Our clock shows 10:31:38, the price carries 10:31:40, and the true time is 10:32:08; the price looks new and is 28 seconds old."
+    },
+    {
+      "file": "figures/servers.svg",
+      "alt": "Eight servers, seven confirmed as clean and one still holding the old code."
+    }
+  ],
+  "exitCheck": "Reconstruct one anomalous day from source hashes and logs, explain every unknown, roll back and verify recovery.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

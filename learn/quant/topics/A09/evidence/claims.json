@@ -1,0 +1,54 @@
+{
+  "topic": "A09",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "A09-C1",
+      "claim": "Scalar, subscript and summation notation.",
+      "sourceType": "book",
+      "sourceCode": "BK10.A",
+      "disposition": "reference"
+    },
+    {
+      "id": "A09-C2",
+      "claim": "Trading rules depend on the quality and timing of their data.",
+      "sourceType": "book",
+      "sourceCode": "BK14.A",
+      "disposition": "reference"
+    },
+    {
+      "id": "A09-C3",
+      "claim": "A systematic system can be read as separate signal, position and execution steps.",
+      "sourceType": "book",
+      "sourceCode": "BK50.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "A09-C4",
+      "claim": "The three-day rule, its data and ledger figures are invented and recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "A09-PBK14_G",
+      "lesson": "QT-A09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.G",
+      "disposition": "exclude",
+      "claim": "BK14.G (Glossary, EPUB G (Autopilot_ebook-27.xhtml#_idParaDest-118)): excluded from A09's core lesson sequence as supplementary background material. Recorded as optional reference beyond A09's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.G: Verified EPUB Glossary (OEBPS/Autopilot_ebook-27.xhtml) in quality pass."
+    }
+  ]
+}

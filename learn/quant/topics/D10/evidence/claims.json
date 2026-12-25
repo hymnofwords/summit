@@ -1,0 +1,66 @@
+{
+  "topic": "D10",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "D10-C1",
+      "claim": "Norm, Huber and quantile losses.",
+      "sourceType": "book",
+      "sourceCode": "BK31.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "D10-C2",
+      "claim": "Gradient descent, Newton and backtracking line search.",
+      "sourceType": "book",
+      "sourceCode": "BK31.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "D10-C3",
+      "claim": "Elimination of equality constraints and KKT system.",
+      "sourceType": "book",
+      "sourceCode": "BK31.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "D10-C4",
+      "claim": "Log barrier and m/t gap bound.",
+      "sourceType": "book",
+      "sourceCode": "BK31.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "D10-C5",
+      "claim": "Levenberg-Marquardt as damped least squares.",
+      "sourceType": "book",
+      "sourceCode": "BK10.18",
+      "disposition": "reference"
+    },
+    {
+      "id": "D10-S_BK31_07",
+      "lesson": "QT-D10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK31.07",
+      "disposition": "link",
+      "destination": "QT-F02",
+      "claim": "Supporting unit BK31.07 (Statistical estimation, PDF 365) — \"Convex Optimization · PDF 365\". Primary teaching lives in QT-F02; D10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "D10-S_BK10_19",
+      "lesson": "QT-D10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK10.19",
+      "disposition": "link",
+      "destination": "QT-D07",
+      "claim": "Supporting unit BK10.19 (Constrained nonlinear least squares, PDF 429) — \"Applied linear algebra · PDF 429\". Primary teaching lives in QT-D07; D10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

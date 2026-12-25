@@ -1,0 +1,104 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P08.X1": {
+      "answer": "I = -0.4; weighted price 49.992",
+      "working": "(50.02 x 300 + 49.98 x 700) / 1000.",
+      "needs": "Computes order-book imbalance and cross-weighted microprice.",
+      "fields": {
+        "imbalance": {
+          "value": -0.4,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 0.4,
+              "feedback": "Compute (bid_size − ask_size) / (bid_size + ask_size)."
+            }
+          ]
+        },
+        "weightedPrice": {
+          "value": 49.992,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 50.008,
+              "feedback": "Cross-weight: multiply ask price by bid size and bid price by ask size."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P08.X2": {
+      "answer": "0.9 ignoring fills; about 0.24 ticks given a fill",
+      "working": "Filled and up 0.14, filled and down 0.24; (0.14 - 0.24)/0.38 = -0.263; 0.5 + that = 0.24.",
+      "needs": "Contrasts unconditional value against expected value conditional on receiving a fill.",
+      "fields": {
+        "uncond": {
+          "value": 0.9,
+          "tolerance": 0.01
+        },
+        "givenFill": {
+          "value": 0.237,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 0.9,
+              "feedback": "Weight up and down outcomes by the fill probability in each case."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P08.X3": {
+      "answer": "Look-ahead leak; rebuild features from arrival times and re-test",
+      "working": "The information was not available.",
+      "needs": "Cause and fix.",
+      "fields": {
+        "cause": {
+          "value": "Look-ahead leak — rebuild features strictly from arrival times and re-test",
+          "misconceptions": [
+            {
+              "value": "Keep the feature because it boosts accuracy",
+              "feedback": "Check whether the book snapshot existed when the decision was made."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P08.X4": {
+      "answer": "0.137",
+      "working": "(0.01 + 0.04 + 0.36)/3.",
+      "needs": "Computes the average squared error across the three probability forecasts.",
+      "fields": {
+        "brier": {
+          "value": 0.1367,
+          "tolerance": 0.002
+        }
+      }
+    },
+    "QT-P08.X5": {
+      "answer": "Plain quoting: 50 ticks against 36; per fill ignores how many orders fill",
+      "working": "1,000 x 0.05 = 50; 300 x 0.12 = 36.",
+      "needs": "Both totals and the reason.",
+      "fields": {
+        "plainTotal": {
+          "value": 50,
+          "tolerance": 0.1
+        },
+        "modelTotal": {
+          "value": 36,
+          "tolerance": 0.1
+        },
+        "winner": {
+          "value": "Plain quoting",
+          "misconceptions": [
+            {
+              "value": "Imbalance model",
+              "feedback": "Multiply fill count by profit per fill for both methods."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "H06",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-H06.X1",
+      "title": "Split one hundred rows",
+      "kind": "transfer",
+      "prompt": "You have 100 daily rows, t = 0 to 99. Row t predicts an outcome covering days t to t + 5, both included. The test rows are 40 to 59. After the last test outcome day you leave an embargo of 3 days. Count the purged rows, the embargoed rows and the rows left for training. Then: a history cut into 6 blocks is tested 2 blocks at a time. How many full paths does that give? Finally, explain why such a path is not a record anyone could have earned, and name two things you must state beside a deflated Sharpe ratio.",
+      "fields": [
+        {
+          "name": "purgedCount",
+          "label": "Purged rows",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "embargoCount",
+          "label": "Embargoed rows",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "cleanTrainCount",
+          "label": "Rows left for training",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "cpcvPaths",
+          "label": "Full paths",
+          "type": "integer",
+          "unit": "paths"
+        },
+        {
+          "name": "whyNotLiveAndDsr",
+          "label": "Why is a path not a real record, and what must be stated?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Find the last day that any test outcome covers. It is later than day 59.",
+        "Purging works on both sides of the test. Count each side separately.",
+        "The embargo is counted from the last test outcome day."
+      ],
+      "rubric": [
+        "Rows are purged on both sides of the test",
+        "Says that some blocks are tested by a model trained on later blocks",
+        "Names two of: strategies tried, how much their Sharpe ratios varied, skew, kurtosis, number of returns"
+      ]
+    },
+    {
+      "id": "QT-H06.X2",
+      "title": "Uneven holding times",
+      "kind": "transfer",
+      "prompt": "Eight rows have outcomes covering these days, both ends included: A 1–3, B 3–6, C 5–9, D 9–12, E 8–8, F 10–11, G 11–14, H 12–13. C is the only test row and the embargo is 2 days. Count the purged rows, the embargoed rows and the rows left for training. A colleague then says: \"On our reshuffled paths, 3 of 10 lost money, so our probability of backtest overfitting is 30%.\" Judge that claim.",
+      "fields": [
+        {
+          "name": "purged",
+          "label": "Purged rows",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "embargoed",
+          "label": "Embargoed rows",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "train",
+          "label": "Rows left for training",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "claim",
+          "label": "Is the colleague right? Say why.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out the days C uses, then take each other row in turn.",
+        "Touching at one day still counts as sharing."
+      ],
+      "rubric": [
+        "Rejects the claim: a share of losing paths is a different quantity",
+        "Says overfitting is measured by where the in-sample winner ranks afterwards, against the median",
+        "Notes that all paths could make money and overfitting could still be high, or the reverse"
+      ]
+    }
+  ]
+}

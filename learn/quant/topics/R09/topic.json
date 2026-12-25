@@ -1,0 +1,33 @@
+{
+  "id": "R09",
+  "appId": "QT-R09",
+  "area": "R",
+  "title": "Computation and discrete search",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 27,
+  "requires": [
+    "R08",
+    "J04"
+  ],
+  "summary": "Work within limits of whole numbers and computing time. Check a fast calculation against a slow one you trust, choose package sizes for parallel work, count how many choices your rules really allow, measure how far a quick method falls short of the exact answer, and test hardware claims on the whole job.",
+  "figures": [
+    {
+      "file": "figures/discrete-vs-relaxed.svg",
+      "alt": "Comparison between a continuous relaxed optimum (fractional shares, infeasible for integer lots) and discrete integer optimum, highlighting the exact optimality gap on a small benchmark problem."
+    },
+    {
+      "file": "figures/scaling-vs-overhead.svg",
+      "alt": "Runtime bar comparison showing how naive multiprocessing or GPU launch overhead can actually run slower than lean vectorised CPU code on small jobs, emphasizing measurement over hardware labels."
+    }
+  ],
+  "exitCheck": "Report the exact gap on the small case, elapsed time, memory and coordination costs. Explain why a hardware label is not a speed guarantee.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

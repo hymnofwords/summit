@@ -1,0 +1,24 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R05",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    { "code": "BK35", "sha256Match": true, "pagesRead": [], "note": "EPUB TOC verified: Ch 8.3 Feature Importance with Substitution Effects." },
+    { "code": "BK13", "sha256Match": true, "pagesRead": [509], "note": "Ch 12 Unsupervised Learning verified at PDF p509." },
+    { "code": "BK33", "sha256Match": true, "pagesRead": [487], "note": "Ch 9 Principal Component Analysis and Factor Models verified at PDF p487." }
+  ],
+  "claims": [
+    { "id": "R05-C1", "lesson": "QT-R05.01", "sourceType": "book", "sourceCode": "BK35.08", "disposition": "teach", "claim": "In-sample MDI bias vs purged out-of-sample permutation MDA measuring predictive reliance, not causality (BK35 Ch 8)." },
+    { "id": "R05-C2", "lesson": "QT-R05.02", "sourceType": "book", "sourceCode": "BK35.08", "disposition": "teach", "claim": "Substitution dilution diluting single-feature importance across correlated predictors (BK35 Ch 8.3)." },
+    { "id": "R05-C3", "lesson": "QT-R05.03", "sourceType": "book", "sourceCode": "BK13.12", "disposition": "teach", "claim": "Clustered/grouped simultaneous permutation avoiding unrealistic synthetic points and substitution masking (BK13 p509)." },
+    { "id": "R05-C4", "lesson": "QT-R05.04", "sourceType": "book", "sourceCode": "BK13.12", "disposition": "teach", "claim": "Scaling before PCA/k-means and avoiding naive zero-fill on missing return matrices (BK13 p509)." },
+    { "id": "R05-C5", "lesson": "QT-R05.05", "sourceType": "book", "sourceCode": "BK33.09", "disposition": "teach", "claim": "Deterministic PCA eigenvector sign alignment and cluster ID matching across rolling re-fits (BK33 p487)." }
+  ],
+  "assumptions": [
+    "Synthetic correlated clone dataset demonstrates grouped MDA recovery, PCA sign alignment, swapped cluster ID relabeling, and zero-fill correlation shrinkage."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

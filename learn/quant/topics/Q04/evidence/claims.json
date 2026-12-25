@@ -1,0 +1,39 @@
+{
+  "topic": "Q04",
+  "note": "All explanations, examples, figures and tasks are original. The reservation price and width formulas are the well-known Avellaneda-Stoikov approximations, not necessarily the exact form in the listed book; this needs a source check. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "Q04-C1",
+      "claim": "Market making with inventory control and adverse selection.",
+      "sourceType": "book",
+      "sourceCode": "BK20.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q04-S_BK19_17",
+      "lesson": "QT-Q04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.17",
+      "disposition": "link",
+      "destination": "QT-P07",
+      "claim": "Supporting unit BK19.17 (17 The Profitability of Market-Making, PDF 338) — \"Trades\". Primary teaching lives in QT-P07; Q04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "Q04-S_BK20_05",
+      "lesson": "QT-Q04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK20.05",
+      "disposition": "link",
+      "destination": "QT-M05",
+      "claim": "Supporting unit BK20.05 (5. Stochastic Optimal Control and Stopping, PDF 117) — \"Cartea et al. · PDF 117\". Primary teaching lives in QT-M05; Q04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Formula form to be checked against BK20.10",
+    "In-app rendering not seen"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-P03.X1": {
+      "answer": "0.789",
+      "working": "r = 1.5; (1.5 - 3.375)/(1 - 3.375).",
+      "needs": "Boundary equations or formula.",
+      "fields": {
+        "probEmpty": {
+          "value": 0.7895,
+          "tolerance": 0.002,
+          "misconceptions": [
+            {
+              "value": 0.6667,
+              "feedback": "Account for both boundaries (0 and 3) using r = (1 − p) / p = 1.5."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P03.X2": {
+      "answer": "0.125",
+      "working": "The ask must lose 3 before the bid loses 1: (1/2)^3.",
+      "needs": "Mentions spread, fees, queue position or state dependence.",
+      "fields": {
+        "probUp": {
+          "value": 0.125,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.25,
+              "feedback": "The ask must lose all 3 orders before the bid loses 1."
+            }
+          ]
+        }
+      }
+    },
+    "QT-P03.X3": {
+      "answer": "The constant rates: in data they depend on the queue size",
+      "working": "Cancellations rise as the queue thins.",
+      "needs": "State-dependent rates estimated from data and tested out of sample.",
+      "fields": {
+        "assumption": {
+          "value": "Constant arrival and cancellation rates independent of queue size",
+          "misconceptions": [
+            {
+              "value": "Zero tick size",
+              "feedback": "Look at how cancellation behaviour changes once a queue looks about to clear."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

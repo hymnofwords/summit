@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140">
+<title>Rolling cash flows back to today</title>
+<line x1="40" y1="70" x2="480" y2="70" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<circle cx="40" cy="70" r="5" fill="var(--dg-accent)"/>
+<circle cx="145" cy="70" r="5" fill="var(--dg-accent)"/>
+<circle cx="277" cy="70" r="5" fill="var(--dg-accent)"/>
+<circle cx="480" cy="70" r="5" fill="var(--dg-accent)"/>
+<text x="40" y="95" font-size="13" text-anchor="middle" fill="var(--dg-muted)">day 0</text>
+<text x="145" y="95" font-size="13" text-anchor="middle" fill="var(--dg-muted)">day 90</text>
+<text x="277" y="95" font-size="13" text-anchor="middle" fill="var(--dg-muted)">day 200</text>
+<text x="480" y="95" font-size="13" text-anchor="middle" fill="var(--dg-muted)">day 365</text>
+<text x="145" y="50" font-size="14" text-anchor="middle" fill="var(--dg-text)">+100</text>
+<text x="277" y="50" font-size="14" text-anchor="middle" fill="var(--dg-text)">+100</text>
+<text x="480" y="50" font-size="14" text-anchor="middle" fill="var(--dg-text)">+1,100</text>
+<text x="40" y="50" font-size="14" text-anchor="middle" fill="var(--dg-text)">1,212.51</text>
+<text x="260" y="125" font-size="13" text-anchor="middle" fill="var(--dg-muted)">← walk back, discounting each gap</text>
+</svg>

@@ -1,0 +1,98 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-L03.X1",
+      "prompt": "Prices 50, 51, 53, 52. Give the 2-day and 4-day averages at the last day and the long-only position.",
+      "fields": [
+        {
+          "name": "two",
+          "label": "2-day average",
+          "type": "number"
+        },
+        {
+          "name": "four",
+          "label": "4-day average",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The 2-day average uses only the last two prices.",
+        "Long when the faster one is above the slower one."
+      ]
+    },
+    {
+      "id": "QT-L03.X2",
+      "prompt": "Fast 210, slow 204, daily price volatility 4, scalar 6, cap 20, normal size 5 contracts. Give forecast and position. Give the position before rounding.",
+      "fields": [
+        {
+          "name": "fc",
+          "label": "Forecast",
+          "type": "number"
+        },
+        {
+          "name": "pos",
+          "label": "Position before rounding",
+          "type": "number",
+          "unit": "contracts"
+        }
+      ],
+      "hints": [
+        "The gap divided by the price volatility, then times the scalar.",
+        "A forecast of 10 means the normal size."
+      ]
+    },
+    {
+      "id": "QT-L03.X3",
+      "prompt": "Position goes from +2 to -5. How many contracts trade, and what do they cost at 12 each?",
+      "fields": [
+        {
+          "name": "traded",
+          "label": "Contracts traded",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "cost",
+          "label": "Cost",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "First you have to get to zero.",
+        "Every contract that changes hands pays."
+      ]
+    },
+    {
+      "id": "QT-L03.X4",
+      "prompt": "Rule A: net 9%, average size 1.5. Rule B: net 7%, average size 1.0. Which did better per unit of size?",
+      "fields": [
+        {
+          "name": "a",
+          "label": "Rule A net per unit of size",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "b",
+          "label": "Rule B net per unit of size",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "One rule simply held more. Make both the same size.",
+        "Divide the net result by the average size."
+      ]
+    },
+    {
+      "id": "QT-L03.X5",
+      "prompt": "Why is adding a fifth, very similar speed of little value?",
+      "hints": [
+        "On how many days would the fifth speed disagree with the other four?",
+        "Every extra version is also one more chance to pick a lucky one."
+      ]
+    }
+  ]
+}

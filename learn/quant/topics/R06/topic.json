@@ -1,0 +1,33 @@
+{
+  "id": "R06",
+  "appId": "QT-R06",
+  "area": "R",
+  "title": "Survival and competing outcomes",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 24,
+  "requires": [
+    "R03",
+    "P03"
+  ],
+  "summary": "Work with waiting times that are cut short. Decide who was still waiting at each moment, build a Kaplan–Meier curve, compare two groups with the log-rank test, read a hazard ratio without turning it into a waiting time, and treat cancellation and fill as two endings that exclude each other.",
+  "figures": [
+    {
+      "file": "figures/km-censoring-step.svg",
+      "alt": "Kaplan-Meier step survival curve dropping at each event time while tick marks flag censored observations leaving the risk set without counting as events."
+    },
+    {
+      "file": "figures/competing-risks-order.svg",
+      "alt": "State transition diagram for a resting limit order splitting into two competing outcomes (Filled vs Cancelled) plus right-censoring at end-of-day, showing why treating cancels as independent censoring overstates fill probability."
+    }
+  ],
+  "exitCheck": "A cancelled order is not automatically an independent censored fill. Specify the estimand and risk set.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

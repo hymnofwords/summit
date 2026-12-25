@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200">
+<title>Projection of y onto the line of x with a perpendicular residual</title>
+<line x1="30" y1="170" x2="420" y2="170" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="60" y1="170" x2="300" y2="40" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="60" y1="170" x2="300" y2="170" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="300" y1="170" x2="300" y2="40" stroke="var(--dg-muted)" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M286 170 L286 156 L300 156" fill="none" stroke="var(--dg-muted)" stroke-width="1.4"/>
+<text x="308" y="36" font-size="14" fill="var(--dg-text)">y</text>
+<text x="310" y="110" font-size="13" fill="var(--dg-text)">residual</text>
+<text x="180" y="190" font-size="13" text-anchor="middle" fill="var(--dg-text)">fitted: βx</text>
+<text x="420" y="190" font-size="13" text-anchor="end" fill="var(--dg-muted)">line of x</text>
+</svg>

@@ -1,0 +1,91 @@
+{
+  "topic": "J06",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "J06-C1",
+      "claim": "Value at risk and expected shortfall, historical and model-building methods.",
+      "sourceType": "book",
+      "sourceCode": "BK21.22",
+      "disposition": "reference"
+    },
+    {
+      "id": "J06-C2",
+      "claim": "Extreme-value and peaks-over-threshold methods for value at risk.",
+      "sourceType": "book",
+      "sourceCode": "BK33.07",
+      "disposition": "reference"
+    },
+    {
+      "id": "J06-C3",
+      "claim": "Discrete, t(3) and binomial figures verified in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J06-PBK29_18",
+      "lesson": "QT-J06.05",
+      "sourceType": "book",
+      "sourceCode": "BK29.18",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to J06: BK29.18 (Chapter 18: Liquidity factor and illiquidity premium) supplements the topic's primary source."
+    },
+    {
+      "id": "J06-S_BK29_19",
+      "lesson": "QT-J06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.19",
+      "disposition": "link",
+      "destination": "QT-N11",
+      "claim": "Supporting unit BK29.19 (Chapter 19: Tail risks (volatility, correlation, skewness), PDF 399) — \"Ilmanen · PDF 399\". Primary teaching lives in QT-N11; J06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J06-S_BK50_10",
+      "lesson": "QT-J06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.10",
+      "disposition": "link",
+      "destination": "QT-H07",
+      "claim": "Supporting unit BK50.10 (Chapter 10 Risks Inherent to Quant Strategies, PDF 211) — \"Narang · PDF 211\". Primary teaching lives in QT-H07; J06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Source pages not re-read in full beyond chapter openings",
+    "Human learner trial pending"
+  ],
+  "reviewHistory": [
+    {
+      "date": "2026-12-24",
+      "reviewer": "Antigravity (Gemini)",
+      "scope": "Blind teaching review of frame, 01–05, 3 SVGs (dark & light), lab, and assessment; verified BK21.22 and BK33.07 chapter openings."
+    }
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.18: Spot-checked Ch 18 Liquidity factor and illiquidity premium opening (PDF p383) in Wave 4.",
+      "pagesRead": [
+        383
+      ]
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "pagesRead": [
+        517
+      ],
+      "note": "BK21.22: Verified Ch 22 Value at Risk opening (PDF p517) during independent review."
+    },
+    {
+      "code": "BK33",
+      "sha256Match": true,
+      "pagesRead": [
+        345
+      ],
+      "note": "BK33.07: Verified Ch 7 Extreme Values, Quantiles, and Value at Risk opening (PDF p345) during independent review."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+dollar_bars=[(2, 11070.0), (4, 11320.0)] cusum_events=[3, 5]
+triple_barrier: up={'label': 1, 'label_end': 2, 'reason': 'upper_barrier'} timeout={'label': 0, 'label_end': 2, 'reason': 'vertical_timeout'} ambig_unk=UNKNOWN ambig_con=-1
+data_ends_before_time_limit=UNRESOLVED
+meta_label(short, -1)=1 guard_blocked_before_label_end=True
+R01 labels_lab.py PASS

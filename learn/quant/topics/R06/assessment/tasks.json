@@ -1,0 +1,105 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R06",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R06.X1",
+      "title": "One step, one comparison, two endings",
+      "kind": "transfer",
+      "prompt": "(a) Just before second 4, 12 orders are waiting and the share still waiting is S = 0.90. At second 4, 3 orders fill. At second 6 one order is still open when its session ends, and nothing fills. (b) For a log-rank test, 5 orders of group A and 15 of group B are waiting when 4 orders fill. (c) In another sample the cumulative incidence after one minute is 0.35 for fills and 0.45 for cancellations.",
+      "fields": [
+        {
+          "name": "s4",
+          "label": "S after second 4",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "s6",
+          "label": "S after second 6",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "expA",
+          "label": "Expected fills in group A",
+          "type": "number",
+          "unit": "fills"
+        },
+        {
+          "name": "open",
+          "label": "Share still open after one minute",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "why",
+          "label": "Why may you not treat a cancelled order as if you had simply stopped watching it?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "New S = old S × (1 − fills ÷ waiting).",
+        "Expected in A = fills × share of waiting orders that belong to A.",
+        "Filled, cancelled and open add up to 1."
+      ],
+      "rubric": [
+        "Says that a cancelled order can no longer be filled (a competing ending).",
+        "Says that cancelled orders probably had different chances, for example because the price moved away.",
+        "Says that the share of fills comes out too high."
+      ]
+    },
+    {
+      "id": "QT-R06.X2",
+      "title": "Four times slower?",
+      "kind": "transfer",
+      "prompt": "A study of limit orders finds a hazard ratio of 0.25 for a long queue compared with a short one. In the short queue the fill rate is constant at 0.12 per second. Orders in both queues are cancelled at a constant rate of 0.03 per second. The report says: \"Long-queue orders take four times as long and are filled four times less often.\"",
+      "fields": [
+        {
+          "name": "shortFill",
+          "label": "Short queue: share finally filled",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "longFill",
+          "label": "Long queue: share finally filled",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "wait",
+          "label": "Long queue: average time until the order ends, by fill or cancellation",
+          "type": "number",
+          "unit": "seconds"
+        },
+        {
+          "name": "four",
+          "label": "When would \"four times as long until the fill\" be correct?",
+          "type": "choice",
+          "options": [
+            "Always, with a ratio of 0.25",
+            "With constant fill rates and no cancellations",
+            "Never"
+          ]
+        },
+        {
+          "name": "text",
+          "label": "Rewrite the report's sentence so that it is correct.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Final fill share = fill rate ÷ (fill rate + cancel rate), for constant rates.",
+        "With several constant rates, the average time to the first event is 1 ÷ their sum."
+      ],
+      "rubric": [
+        "Says that the ratio compares rates among orders still waiting.",
+        "Gives both final shares, 80% and 50%, or says they are not in the ratio 4 to 1.",
+        "Mentions that the cancelling rule influences the shares."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-L04.X1",
+      "prompt": "Held 200, contract 0.25 years later 204, volatility 25%. Give annual carry in percent and the carry-to-volatility ratio, and name the curve shape.",
+      "fields": [
+        {
+          "name": "carry",
+          "label": "Annual carry",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "ctv",
+          "label": "Carry-to-volatility ratio",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "What do you lose if the contract you hold ends where the nearer price is? Which of the two is higher?",
+        "The gap covers a quarter of a year. Make it a full year, then divide by the price."
+      ]
+    },
+    {
+      "id": "QT-L04.X2",
+      "prompt": "Trend +8, carry +15, weights 70/30. Give the blend.",
+      "fields": [
+        {
+          "name": "blend",
+          "label": "Blend",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Take 70% of the first forecast and 30% of the second.",
+        "Both point the same way, so the result must lie between them."
+      ]
+    },
+    {
+      "id": "QT-L04.X3",
+      "prompt": "Multiplier 2 - 1.5 x rank with rank 0.8 and trend forecast 15. Give the conditioned forecast.",
+      "fields": [
+        {
+          "name": "cond",
+          "label": "Conditioned forecast",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Find the multiplier first. A high rank should make it smaller.",
+        "Then use it on the trend forecast."
+      ]
+    },
+    {
+      "id": "QT-L04.X4",
+      "prompt": "A winter gas contract is far above the autumn one. Why is that not automatically negative carry worth trading?",
+      "hints": [
+        "Is winter gas dearer every year?",
+        "Which contract could you compare with this one so that the season drops out?"
+      ]
+    },
+    {
+      "id": "QT-L04.X5",
+      "prompt": "Why record the adjusted and unadjusted rule separately?",
+      "hints": [
+        "If you kept only the final version, how would you know what the change did?",
+        "How many ideas did you try? Somebody will ask."
+      ]
+    }
+  ]
+}

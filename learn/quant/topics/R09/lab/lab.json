@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R09",
+  "topicId": "R09",
+  "title": "Vectorised parity, peak memory, exact integer gap & coordination overhead",
+  "prompt": "Run lab/compute_lab.py to verify scalar vs vectorised NumPy parity measuring elapsed wall time and tracemalloc peak memory, solve a small discrete portfolio by exact enumeration versus a greedy heuristic reporting the exact optimality gap, and compare coarse vs fine work partitioning overhead.",
+  "script": "lab/compute_lab.py",
+  "checkScript": "lab/check.mjs"
+}

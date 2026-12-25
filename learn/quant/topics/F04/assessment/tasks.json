@@ -1,0 +1,79 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-F04.X1",
+      "prompt": "Driver x = 1, 2, 3, 4 and response y = 2, 3, 5, 6. Fit the line, give R squared and the leverage of the first point, and say what the slope does and does not tell you.",
+      "fields": [
+        {
+          "name": "slope",
+          "label": "Slope (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "intercept",
+          "label": "Intercept (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "r2",
+          "label": "R squared (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "leverage",
+          "label": "Leverage of the first point (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What the slope does and does not tell you",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Take the averages off x and y, then compare the sum of the products with the sum of the squares of x.",
+        "Leverage depends on how far a point's x is from the average, not on its y."
+      ]
+    },
+    {
+      "id": "QT-F04.X2",
+      "prompt": "A model y = 0.2 + 0.9x + 0.1D + 0.6(D x) uses D = 1 for stress days. Give the beta in each state and the fitted value for x = -3 on a stress day. What must be true about D for the model to be usable?",
+      "fields": [
+        {
+          "name": "calm",
+          "label": "Beta on calm days",
+          "type": "number"
+        },
+        {
+          "name": "stress",
+          "label": "Beta on stress days",
+          "type": "number"
+        },
+        {
+          "name": "fit",
+          "label": "Fitted value for x = −3 on a stress day (1 decimal)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What must be true about D for the model to be usable?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Put D = 0 and then D = 1 into the formula and collect everything that multiplies x.",
+        "When do you learn that today is a stress day?"
+      ]
+    },
+    {
+      "id": "QT-F04.X3",
+      "prompt": "You regress 30 shares over 20 days and report ordinary standard errors on 600 rows. Name the problem, the repair, and why the repair is still limited.",
+      "hints": [
+        "On a day when the whole market falls, are the 30 rows separate pieces of evidence?",
+        "How many groups do you have after you group by day? Is that many?"
+      ]
+    }
+  ]
+}

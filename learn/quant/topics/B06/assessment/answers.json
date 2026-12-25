@@ -1,0 +1,120 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B06",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-B06.X1": {
+      "explanation": "6 prices produce 6 - 1 = 5 aligned consecutive returns. Multiplying shapes (4, 1) and (4,) silently broadcasts to (4, 4), which has 16 elements. Copying 10 float64 values allocates 10 * 8 = 80 bytes. MATLAB's 1-based inclusive slice p(3:6) translates to Python p[2:6], so the start index is 2. np.roll wraps the final price from the end of the array into index 0, fabricating a day-0 return using future data.",
+      "fields": {
+        "returnCount": {
+          "value": 5,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "The first price has nothing before it to compare with."
+            }
+          ]
+        },
+        "broadcastElements": {
+          "value": 16,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "That is what you would get if both shapes were (4,). Here one of them is a column."
+            },
+            {
+              "value": 8,
+              "feedback": "Shapes are not added. Each row value meets each column value."
+            }
+          ]
+        },
+        "copyBytes": {
+          "value": 80,
+          "misconceptions": [
+            {
+              "value": 10,
+              "feedback": "That is the number of values. Each one takes several bytes."
+            },
+            {
+              "value": 640,
+              "feedback": "That is the number of bits."
+            },
+            {
+              "value": 40,
+              "feedback": "That would be right for 4-byte float32 values."
+            }
+          ]
+        },
+        "pythonStartIdx": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "MATLAB counts from 1. Python counts from 0."
+            },
+            {
+              "value": 4,
+              "feedback": "Moving from 1-based to 0-based makes the start smaller, not larger."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B06.X2": {
+      "explanation": "(a) 600,000 × 4,200 = 2,520,000,000 cents. That is above 2,147,483,647, so the int32 result wraps round: 2,520,000,000 − 4,294,967,296 = −1,774,967,296.\n\n(b) 30,000 × 30,000 = 900,000,000 values × 8 bytes = 7,200,000,000 bytes, or 7.2 GB.\n\n(c) The claim is wrong. NumPy does not stop when an integer array overflows, when two shapes broadcast into a large table, or when a slice changes the original data. A finished run only shows that every operation was allowed. For case (a), a simple test such as \"every order value must be above zero\" fails at once. It would not catch every overflow, because a larger product can wrap round to a positive number. Comparing one row with ordinary Python integers, or checking largest price × largest quantity against the limit, is stronger. The repair is to convert both arrays to int64 before the multiplication.",
+      "fields": {
+        "trueValue": {
+          "value": 2520000000,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 25200000,
+              "feedback": "That is the value in whole currency units. The question asks for cents."
+            },
+            {
+              "value": -1774967296,
+              "feedback": "That is what the int32 array shows."
+            }
+          ]
+        },
+        "wrappedValue": {
+          "value": -1774967296,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 2520000000,
+              "feedback": "That does not fit into int32."
+            },
+            {
+              "value": 2147483647,
+              "feedback": "The value does not stop at the limit. It continues from the other end."
+            },
+            {
+              "value": 372516353,
+              "feedback": "That is how far the true value is above the limit. The count continues from the most negative number."
+            }
+          ]
+        },
+        "gigabytes": {
+          "value": 7.2,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 3.6,
+              "feedback": "That would be right for 4-byte values."
+            },
+            {
+              "value": 0.9,
+              "feedback": "That is the number of values in billions. Each one takes 8 bytes."
+            },
+            {
+              "value": 57.6,
+              "feedback": "You counted bits."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

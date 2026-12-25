@@ -1,0 +1,8 @@
+{
+  "id": "LAB-H06",
+  "topicId": "H06",
+  "title": "Split fifty rows without leaking",
+  "prompt": "Split overlapping rows by hand, prove nothing leaks, and see how small a slip misses a target.",
+  "script": "lab/validation_lab.py",
+  "checkScript": "lab/check.mjs"
+}

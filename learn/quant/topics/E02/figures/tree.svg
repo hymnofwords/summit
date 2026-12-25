@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220">
+<title>One thousand customers split by type and action</title>
+<line x1="100" y1="105" x2="200" y2="55" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="100" y1="115" x2="200" y2="165" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="330" y1="50" x2="400" y2="30" stroke="var(--dg-node-line)"/>
+<line x1="330" y1="60" x2="400" y2="80" stroke="var(--dg-node-line)"/>
+<line x1="330" y1="160" x2="400" y2="140" stroke="var(--dg-node-line)"/>
+<line x1="330" y1="170" x2="400" y2="190" stroke="var(--dg-node-line)"/>
+<rect x="10" y="90" width="90" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="55" y="115" font-size="14" text-anchor="middle" fill="var(--dg-text)">1,000</text>
+<rect x="200" y="35" width="130" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="265" y="60" font-size="13" text-anchor="middle" fill="var(--dg-text)">informed: 200</text>
+<rect x="200" y="145" width="130" height="40" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="265" y="170" font-size="13" text-anchor="middle" fill="var(--dg-text)">not informed: 800</text>
+<rect x="400" y="14" width="110" height="30" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)"/>
+<text x="455" y="34" font-size="13" text-anchor="middle" fill="var(--dg-text)">buy: 180</text>
+<text x="455" y="86" font-size="13" text-anchor="middle" fill="var(--dg-muted)">sell: 20</text>
+<rect x="400" y="124" width="110" height="30" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)"/>
+<text x="455" y="144" font-size="13" text-anchor="middle" fill="var(--dg-text)">buy: 400</text>
+<text x="455" y="196" font-size="13" text-anchor="middle" fill="var(--dg-muted)">sell: 400</text>
+</svg>

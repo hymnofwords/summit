@@ -1,0 +1,45 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F01.X1": {
+      "answer": "Mean -2, median 0.5, mean without worst 0.8; first find its cause",
+      "working": "Sum -12 over 6; remaining sum 4 over 5.",
+      "needs": "Numbers and investigation before removal.",
+      "fields": {
+        "mean": {
+          "value": -2,
+          "tolerance": 0.005
+        },
+        "median": {
+          "value": 0.5,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": -0.5,
+              "feedback": "Sort the values before you take the middle."
+            }
+          ]
+        },
+        "trimmed": {
+          "value": 0.8,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-F01.X2": {
+      "answer": "One currency in one month; currencies move together and months are related",
+      "working": "20 x 12 x 50 = 12,000 rows.",
+      "needs": "Unit and a reason for dependence."
+    },
+    "QT-F01.X3": {
+      "answer": "Company size; random assignment or a design that isolates the cause",
+      "working": "Large firms tend to have bigger boards and different earnings.",
+      "needs": "A plausible third factor."
+    },
+    "QT-F01.X4": {
+      "answer": "Survivorship and hindsight selection; too good; use the list as it was at each date",
+      "working": "Coins that collapsed are absent.",
+      "needs": "Name, direction, fix."
+    }
+  }
+}

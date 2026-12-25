@@ -1,0 +1,73 @@
+{
+  "topic": "Q01",
+  "note": "Explanations, data, figures and tasks are original. Listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "Q01-C1",
+      "claim": "Implementation shortfall, TWAP, VWAP and participation schedules are standard execution practice.",
+      "sourceType": "book",
+      "sourceCode": "BK20.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q01-PBK19_21",
+      "lesson": "QT-Q01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.21",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to Q01: BK19.21 (21 Optimal Execution) supplements the topic's primary source."
+    },
+    {
+      "id": "Q01-R_BK06_21",
+      "lesson": "QT-Q01.01",
+      "sourceType": "book",
+      "sourceCode": "BK06.21",
+      "disposition": "reference",
+      "claim": "QT-Q01.01 (\"Arrival and decision prices\", opening section \"Two starting lines\") aligns with planned unit BK06.21 (Trading cost measurement, PDF 433).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "Q01-R_BK35_14",
+      "lesson": "QT-Q01.05",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "reference",
+      "claim": "QT-Q01.05 (\"Completion, opportunity and urgency\", opening section \"The shares you did not buy\") aligns with planned unit BK35.14 (Chapter 14 Backtest Statistics, EPUB 14 (text00002.html#filepos0000682127)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "Q01-S_BK27_T2",
+      "lesson": "QT-Q01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.T2",
+      "disposition": "link",
+      "destination": "QT-G07",
+      "claim": "Supporting unit BK27.T2 (Tactic two: Execution, EPUB T2 (AdvancedFutures_ebook_060423-50.xhtml#_idParaDest-42)) — \"Advanced Futures · EPUB T2\". Primary teaching lives in QT-G07; Q01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "Q01-S_BK50_07",
+      "lesson": "QT-Q01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.07",
+      "disposition": "link",
+      "destination": "QT-S04",
+      "claim": "Supporting unit BK50.07 (Chapter 7 Execution, PDF 147) — \"Narang · PDF 147\". Primary teaching lives in QT-S04; Q01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "note": "BK19.21: Verified 21 Optimal Execution opening (PDF p403) in quality pass.",
+      "pagesRead": [
+        403
+      ]
+    }
+  ]
+}

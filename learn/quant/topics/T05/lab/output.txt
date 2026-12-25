@@ -1,0 +1,16 @@
+﻿Part 1: Unhedged 1-day scenarios (delta=0, gamma=-40, vega=-6000/pt, theta=+900/day)
+  quiet (dS=+2, dv=0): gamma=-80, vega=+0, theta=+900, total=+820
+  gap   (dS=-8, dv=+5): gamma=-1280, vega=-30000, theta=+900, total=-30380
+  margin hike: 50000 -> 85000 (+35000); total cash need = 65380
+
+Part 2: Hedge selection and discrete rounding
+  exact: A=7.143, B=11.429, added_delta=+814.29
+  rounded (7 A + 11 B): res_gamma=-1, res_vega=-200, added_delta=+790 (sell 790 shares)
+  gap day gamma+vega P&L: unhedged=-31280 vs hedged=-1032
+
+Part 3: Full Black-Scholes vs skewed model and vol twist (short 100 30d K=95P, long 100 180d K=100C)
+  flat BS (20%/20%): +503.18
+  skewed  (24%/19%): +443.28, model diff = -59.90
+  skewed Greeks: delta=+74.43, gamma=-1.29, vega=+19.52/pt
+  twist (S=92, put +15pt, call +2pt): full_reprice=-775.22, bucketed_greek=-707.55, parallel_+2pt_greek=-597.85
+T05 vol_book_lab.py PASS

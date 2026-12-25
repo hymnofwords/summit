@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 180">
+<title>Agency and principal trades</title>
+<text x="10" y="38" font-size="14" text-anchor="start" fill="var(--dg-accent)">Agency</text>
+<rect x="110" y="10" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="175" y="38" font-size="14" text-anchor="middle" fill="var(--dg-text)">Seller</text>
+<line x1="242" y1="33" x2="298" y2="33" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="298.0,33.0 289.9,36.9 289.9,29.1" fill="var(--dg-edge-hi)"/>
+<rect x="300" y="10" width="130" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="365" y="38" font-size="14" text-anchor="middle" fill="var(--dg-text)">Broker</text>
+<line x1="432" y1="33" x2="488" y2="33" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="488.0,33.0 479.9,36.9 479.9,29.1" fill="var(--dg-edge-hi)"/>
+<rect x="490" y="10" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="555" y="38" font-size="14" text-anchor="middle" fill="var(--dg-text)">Buyer</text>
+<text x="365" y="76" font-size="12" text-anchor="middle" fill="var(--dg-muted)">passes through; paid a commission; never owns</text>
+<text x="10" y="128" font-size="14" text-anchor="start" fill="var(--dg-accent)">Principal</text>
+<rect x="110" y="100" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="175" y="128" font-size="14" text-anchor="middle" fill="var(--dg-text)">Seller</text>
+<line x1="242" y1="123" x2="298" y2="123" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="298.0,123.0 289.9,126.9 289.9,119.1" fill="var(--dg-edge-hi)"/>
+<rect x="300" y="100" width="130" height="46" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="365" y="128" font-size="14" text-anchor="middle" fill="var(--dg-text)">Dealer</text>
+<line x1="432" y1="123" x2="488" y2="123" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="488.0,123.0 479.9,126.9 479.9,119.1" fill="var(--dg-edge-hi)"/>
+<rect x="490" y="100" width="130" height="46" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="555" y="128" font-size="14" text-anchor="middle" fill="var(--dg-text)">Buyer</text>
+<text x="365" y="166" font-size="12" text-anchor="middle" fill="var(--dg-muted)">owns in between; paid by the price gap; holds the risk</text>
+</svg>

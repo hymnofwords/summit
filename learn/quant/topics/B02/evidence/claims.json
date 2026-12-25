@@ -1,0 +1,23 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B02",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    { "code": "BK05", "sha256Match": true, "pagesRead": [45, 46, 47, 48, 49, 50, 51, 52, 57, 58, 62, 63, 64, 65, 71, 72, 73, 74, 75, 76, 77], "note": "Ch 3 Conditional execution (PDF 45-52; Fig 3.4 Nested If Statements PDF 50, try/except PDF 50-51, short-circuit PDF 52); Ch 4 Functions (PDF 57-65; §4.8 Flow of execution & parameters PDF 63, fruitful vs void PDF 65); Ch 5 Iteration (PDF 71-77; for loops PDF 74, §5.6 Loop patterns PDF 75-77)." }
+  ],
+  "claims": [
+    { "id": "B02-C1", "lesson": "QT-B02.01", "sourceType": "book", "sourceCode": "BK05.03", "disposition": "teach", "claim": "Boolean comparisons, logical operators (and/or/not), chained conditionals, and short-circuit evaluation (PDF 45-49, 52)." },
+    { "id": "B02-C2", "lesson": "QT-B02.02", "sourceType": "book", "sourceCode": "BK05.04", "disposition": "teach", "claim": "Function flow of execution (§4.8, PDF 63), parameters vs arguments, and fruitful functions returning values rather than printing (PDF 63-65)." },
+    { "id": "B02-C3", "lesson": "QT-B02.03", "sourceType": "book", "sourceCode": "BK05.05", "disposition": "teach", "claim": "Variable updates, definite for-loops, and §5.6 Loop patterns / accumulators (PDF 71-76; §5.6 starts PDF 75)." },
+    { "id": "B02-C4", "lesson": "QT-B02.04", "sourceType": "book", "sourceCode": "BK05.03", "disposition": "teach", "claim": "Nested conditionals (Ch 3 Fig 3.4, PDF 50) and catching conversion/runtime errors with try/except instead of crashing blindly (PDF 50-51)." },
+    { "id": "B02-C5", "lesson": "QT-B02.05", "sourceType": "original", "sourceCode": null, "disposition": "original", "claim": "Independent hand-checked assert suite covering empty input, zero quantity, invalid side, repeated prices, zero starting wealth, and chained return agreement with A03." }
+  ],
+  "assumptions": [
+    "Integer minor units (ticks) are used inside B02 lab helpers so rounding noise cannot mask sign or logic bugs.",
+    "No short-sale margin checks, partial fills, or file I/O yet; file parsing arrives in B04."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending before marking certified."
+  ]
+}

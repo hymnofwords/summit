@@ -1,0 +1,109 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S04",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-S04.X1": {
+      "explanation": "In the worst case you own 300 P (18,000), are short 100 R (5,000) and own 160 S (4,000). Gross: 18,000 + 5,000 + 4,000 = 27,000. Net: 18,000 - 5,000 + 4,000 = 17,000. The order for P has 60 shares left, which may still cost 60 each, so 3,600 stays reserved. The broker has not cancelled anything yet. If the 3,600 is freed and spent, the 60 shares can still fill, and the cash falls below zero. Free it only when the broker has confirmed that the order is filled, cancelled or rejected.",
+      "fields": {
+        "gross": {
+          "value": 27000,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 21000,
+              "feedback": "One order is waiting. Could it fill?"
+            },
+            {
+              "value": 17000,
+              "feedback": "Gross adds the short position. It does not take it away."
+            },
+            {
+              "value": 23000,
+              "feedback": "The new order counts too."
+            }
+          ]
+        },
+        "net": {
+          "value": 17000,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 27000,
+              "feedback": "For the net, a short position has a minus sign."
+            },
+            {
+              "value": 11000,
+              "feedback": "One order is waiting. Could it fill?"
+            }
+          ]
+        },
+        "reserved": {
+          "value": 3600,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Has the broker confirmed anything?"
+            },
+            {
+              "value": 6000,
+              "feedback": "Part of the order has already filled and been paid for."
+            },
+            {
+              "value": 3570,
+              "feedback": "Use the most the order may still pay, not the price of the last fill."
+            }
+          ]
+        }
+      }
+    },
+    "QT-S04.X2": {
+      "explanation": "The broker has 1,550 less cash and 50 more shares: 1,550 / 50 = 31 a share. The wealth is 31,000 + 17,900 = 48,900, so the loss is 1,100 and the limit is passed. Buying adds risk. Selling 500 would end 100 short, which is new risk. Selling 100 of the 400 only reduces the position and is allowed. The colleague is wrong. Three things must match, and open orders are one of them. The unknown order can fill a second after you start, and then neither cash nor shares match. It also shows that something was not saved before the crash. Stay halted. Find out which program sent the order, cancel it or book it with its reserve, and wait for the confirmation. Check fresh prices, write down the cause, and let a named person agree.",
+      "fields": {
+        "price": {
+          "value": 31,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 47.71,
+              "feedback": "Compare the two lists. Do not divide the whole cash by the whole position."
+            }
+          ]
+        },
+        "loss": {
+          "value": 1100,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 19000,
+              "feedback": "The shares are worth something too."
+            },
+            {
+              "value": 100,
+              "feedback": "That is how far you are past the limit."
+            }
+          ]
+        },
+        "allowed": {
+          "value": "sell",
+          "misconceptions": [
+            {
+              "value": "buy",
+              "feedback": "Does this add risk or take it away?"
+            },
+            {
+              "value": "flip",
+              "feedback": "Where does the position end?"
+            },
+            {
+              "value": "none",
+              "feedback": "A loss limit should not lock you into a position."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

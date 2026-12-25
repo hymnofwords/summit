@@ -1,0 +1,112 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N04.X1": {
+      "answer": "Buy 0.48 share, borrow 46.15; value 11.45; quote 14.00 is dear: sell the call and buy the copy, keeping 2.55 today",
+      "working": "Payoffs 24 and 0. Delta = 24/50 = 0.48. Cash = -(0.48 x 100)/1.04 = -46.15. Value 57.60 - 46.15 = 11.45.",
+      "needs": "Holdings, value and direction of the trade.",
+      "fields": {
+        "shares": {
+          "value": 0.48,
+          "tolerance": 0.001
+        },
+        "borrow": {
+          "value": 46.153846,
+          "tolerance": 0.05
+        },
+        "value": {
+          "value": 11.446154,
+          "tolerance": 0.05
+        },
+        "keep": {
+          "value": 2.553846,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-N04.X2": {
+      "answer": "Invalid tree (d = 1.04 is above R = 1.03); q = -0.1667; borrow 30 and buy the share",
+      "working": "u = 1.1, d = 1.04. q = (1.03 - 1.04)/(1.1 - 1.04). Repay 30.90, so gain 2.10 or 0.30 with nothing put in.",
+      "needs": "The broken condition, q and the trade.",
+      "fields": {
+        "q": {
+          "value": -0.166667,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-N04.X3": {
+      "answer": "6.73",
+      "working": "q = 0.5. Final puts 0 (129.60), 1.80 (97.20), 26.10 (72.90). Node 108: value 0.86, shares -0.056, cash 6.86. Node 81: value 13.29, shares -1, cash 94.29. Today: value 6.73, shares -0.460, cash 48.16.",
+      "needs": "Value and all three holdings.",
+      "fields": {
+        "value": {
+          "value": 6.734694,
+          "tolerance": 0.01
+        },
+        "d0": {
+          "value": -0.460317,
+          "tolerance": 0.001
+        },
+        "b0": {
+          "value": 48.163265,
+          "tolerance": 0.05
+        },
+        "du": {
+          "value": -0.055556,
+          "tolerance": 0.005
+        },
+        "bu": {
+          "value": 6.857143,
+          "tolerance": 0.01
+        },
+        "dd": {
+          "value": -1,
+          "tolerance": 0.001
+        },
+        "bd": {
+          "value": 94.285714,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-N04.X4": {
+      "answer": "American 4.92, European 4.49, early exercise worth 0.43; exercise at 17.50 only",
+      "working": "q = 17/30. Final puts 0 (42.25), 4.25 (22.75), 14.75 (12.25). Node 32.50: wait 1.77, exercise 0. Node 17.50: wait 8.46, exercise 9.50. Today: wait 4.92, exercise 2.",
+      "needs": "Every node comparison and the premium.",
+      "fields": {
+        "american": {
+          "value": 4.92321,
+          "tolerance": 0.01
+        },
+        "european": {
+          "value": 4.490518,
+          "tolerance": 0.01
+        },
+        "premium": {
+          "value": 0.432692,
+          "tolerance": 0.01
+        },
+        "node": {
+          "value": 17.5,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N04.X5": {
+      "answer": "9.36; exercise at the up node (84) just before the dividend (European 7.22)",
+      "working": "q = 0.525. Up node: ex price 77.28, finals 92.736 and 61.824, wait 13.90, exercise 18. Down node worth 0. Today 0.525 x 18/1.01 = 9.36.",
+      "needs": "Value, exercise node, and one real limit such as more than two outcomes, costs or borrow fees, an uncertain dividend, a wrong volatility or too few steps.",
+      "fields": {
+        "value": {
+          "value": 9.356436,
+          "tolerance": 0.01
+        },
+        "node": {
+          "value": 84,
+          "tolerance": 0.001
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 190" role="img">
+<title>Two-stage meta-labeling flow from primary side to secondary act and size decision</title>
+<rect x="20" y="42" width="175" height="92" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="107" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">1. Primary model</text>
+<text x="107" y="92" font-size="12" text-anchor="middle" fill="var(--dg-accent)">Picks side (+1 or −1)</text>
+<text x="107" y="114" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">High recall, many candidates</text>
+
+<line x1="195" y1="88" x2="246" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="238,82 248,88 238,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="252" y="42" width="196" height="92" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="350" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">2. Secondary model</text>
+<text x="350" y="92" font-size="12" text-anchor="middle" fill="var(--dg-accent)">Meta-label: act (1) or skip (0)</text>
+<text x="350" y="114" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">Calibrated chance p → size</text>
+
+<line x1="448" y1="88" x2="499" y2="88" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="491,82 501,88 491,94" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+
+<rect x="505" y="42" width="175" height="92" rx="10" fill="var(--dg-node)" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<text x="592" y="68" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">3. Final position</text>
+<text x="592" y="92" font-size="12" text-anchor="middle" fill="var(--dg-ok)">side × size</text>
+<text x="592" y="114" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">Only when p is worth costs</text>
+
+<text x="350" y="168" font-size="12" text-anchor="middle" fill="var(--dg-muted)">The second stage can filter or shrink candidates; it never invents a trade the first stage missed.</text>
+</svg>

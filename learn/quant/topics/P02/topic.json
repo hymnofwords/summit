@@ -1,0 +1,30 @@
+{
+  "id": "P02",
+  "appId": "QT-P02",
+  "version": 1,
+  "title": "Intraday market quality",
+  "needs": [
+    "P01",
+    "F05"
+  ],
+  "skill": "Measure how good and how costly a market is during the day without being fooled by the clock, the tick or bid-ask bounce.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

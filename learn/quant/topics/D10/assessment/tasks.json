@@ -1,0 +1,69 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D10.X1",
+      "prompt": "Minimise x - 2 ln x by Newton's method from x = 1. Give two iterates, the true minimum, and one starting value from which the full step is illegal.",
+      "fields": [
+        {
+          "name": "x1",
+          "label": "First iterate (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "x2",
+          "label": "Second iterate (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "min",
+          "label": "True minimiser",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "One starting value from which the full step is illegal, and why",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out the first and second derivative at x = 1. The step is one divided by the other.",
+        "When is the new x zero or less?"
+      ]
+    },
+    {
+      "id": "QT-D10.X2",
+      "prompt": "Minimise x subject to x >= 3 with a log barrier at t = 100. Give the solution and the gap.",
+      "fields": [
+        {
+          "name": "x",
+          "label": "Solution (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "gap",
+          "label": "Gap (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What do the barrier and the gap mean here?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The barrier adds a small cost that grows as x nears 3. Differentiate the sum.",
+        "With one limit, how does the gap depend on t?"
+      ]
+    },
+    {
+      "id": "QT-D10.X3",
+      "prompt": "A nonlinear curve fit 'converged'. List what you would report before anyone relies on it, and say why you cannot call it the best fit.",
+      "hints": [
+        "Would a different starting point end in the same place?",
+        "\"Converged\" says that the steps became small. What does it not say?"
+      ]
+    }
+  ]
+}

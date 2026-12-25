@@ -1,0 +1,11 @@
+G02 pit_panel.py PASS · restatement vintages, exclusion counts & survivorship audit verified
+
+worksheet sessions
+  2026-02-10: eligible ['ALDR', 'BRIX', 'CORA', 'ELMO'] mean -14.50%
+    excluded: {'NOT_IN_INDEX': ['DELF', 'FENN']}
+  2026-03-10: eligible ['ALDR', 'DELF'] mean 2.50%
+    excluded: {'DELISTED': ['CORA'], 'NOT_IN_INDEX': ['FENN'], 'STALE_DATA': ['BRIX'], 'QUARANTINED': ['ELMO']}
+  members of 2026-03-10 used on 2026-02-10: mean 2.25%
+    SURVIVORSHIP_BIAS_DETECTED at 2026-02-10: dropped=['CORA'] added_early=['DELF']
+  ALDR earnings for 2026-02-10 known then: 1.1 | known on 2026-03-10: 0.7
+  CORA from 3.80 to a final 0.95: -75%

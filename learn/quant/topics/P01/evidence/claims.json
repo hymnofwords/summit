@@ -1,0 +1,70 @@
+{
+  "topic": "P01",
+  "note": "Explanations, code, figures and tasks are original. Listed book units are reading pointers; pages were not re-read. Message names are generic, not any venue's specification.",
+  "claims": [
+    {
+      "id": "P01-C1",
+      "claim": "Order book structure, message types and snapshot recovery are common designs.",
+      "sourceType": "book",
+      "sourceCode": "BK20.01",
+      "disposition": "reference"
+    },
+    {
+      "id": "P01-C2",
+      "claim": "Matcher and reader agree after every instruction in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "P01-PBK19_01",
+      "lesson": "QT-P01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to P01: BK19.01 (1 The Ecology of Financial Markets) supplements the topic's primary source."
+    },
+    {
+      "id": "P01-R_BK19_03",
+      "lesson": "QT-P01.01",
+      "sourceType": "book",
+      "sourceCode": "BK19.03",
+      "disposition": "reference",
+      "claim": "QT-P01.01 (\"Participants and order types\", opening section \"What the matcher sees\") aligns with planned unit BK19.03 (3 Limit Order Books, PDF 63).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "P01-S_BK06_05",
+      "lesson": "QT-P01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.05",
+      "disposition": "link",
+      "destination": "QT-C02",
+      "claim": "Supporting unit BK06.05 (Market designs, PDF 102) — \"Harris · PDF 102\". Primary teaching lives in QT-C02; P01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "P01-S_BK06_06",
+      "lesson": "QT-P01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.06",
+      "disposition": "link",
+      "destination": "QT-C02",
+      "claim": "Supporting unit BK06.06 (Matching and priority, PDF 125) — \"Harris · PDF 125\". Primary teaching lives in QT-C02; P01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "note": "BK19.01: Verified 1 The Ecology of Financial Markets opening (PDF p24) in quality pass.",
+      "pagesRead": [
+        24
+      ]
+    }
+  ]
+}

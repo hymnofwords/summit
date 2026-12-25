@@ -1,0 +1,78 @@
+{
+  "topic": "J07",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting.",
+  "claims": [
+    {
+      "id": "J07-C1",
+      "claim": "Stress testing and risk measures.",
+      "sourceType": "book",
+      "sourceCode": "BK21.22",
+      "disposition": "reference"
+    },
+    {
+      "id": "J07-C2",
+      "claim": "Liquidity and funding risk.",
+      "sourceType": "book",
+      "sourceCode": "BK29.20",
+      "disposition": "reference"
+    },
+    {
+      "id": "J07-C3",
+      "claim": "Margin call and forced sale path simulated in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J07-PBK03_20",
+      "lesson": "QT-J07.02",
+      "sourceType": "book",
+      "sourceCode": "BK03.20",
+      "disposition": "reference",
+      "claim": "QT-J07.02 (\"Concentration and wrong-way risk\", section \"Count what is really one bet\") maps to BK03.20 (Chapter 20 Risk Management and the Financial Manager, PDF 599)."
+    },
+    {
+      "id": "J07-R_BK50_10",
+      "lesson": "QT-J07.04",
+      "sourceType": "book",
+      "sourceCode": "BK50.10",
+      "disposition": "reference",
+      "claim": "QT-J07.04 (\"Reverse stress and drawdown limits\", opening section \"Work backwards\") aligns with planned unit BK50.10 (Chapter 10 Risks Inherent to Quant Strategies, PDF 211).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J07-S_BK21_24",
+      "lesson": "QT-J07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.24",
+      "disposition": "link",
+      "destination": "QT-E11",
+      "claim": "Supporting unit BK21.24 (Chapter 24.Credit risk, PDF 567) — \"Hull · PDF 567\". Primary teaching lives in QT-E11; J07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J07-S_BK21_36",
+      "lesson": "QT-J07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.36",
+      "disposition": "link",
+      "destination": "QT-O07",
+      "claim": "Supporting unit BK21.36 (Chapter 36.Derivatives mishaps and what we can learn from them, PDF 829) — \"Hull · PDF 829\". Primary teaching lives in QT-O07; J07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J07-S_BK50_11",
+      "lesson": "QT-J07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.11",
+      "disposition": "link",
+      "destination": "QT-T08",
+      "claim": "Supporting unit BK50.11 (Chapter 11 Criticisms of Quant Trading, PDF 233) — \"Narang · PDF 233\". Primary teaching lives in QT-T08; J07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

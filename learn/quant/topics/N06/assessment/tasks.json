@@ -1,0 +1,70 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N06.X1",
+      "prompt": "You are short 20 contracts of 100 shares each: delta 0.5, gamma 0.04, vega 0.10 per point, theta -0.02 per day, per share. The share rises 3, volatility falls 2 points, one day passes. Explain the profit and give the hedge needed before the move.",
+      "fields": [
+        {
+          "name": "delta",
+          "label": "Profit from delta (minus for a loss)",
+          "type": "number"
+        },
+        {
+          "name": "gamma",
+          "label": "From gamma",
+          "type": "number"
+        },
+        {
+          "name": "vega",
+          "label": "From vega",
+          "type": "number"
+        },
+        {
+          "name": "theta",
+          "label": "From theta",
+          "type": "number"
+        },
+        {
+          "name": "total",
+          "label": "Total",
+          "type": "number"
+        },
+        {
+          "name": "hedge",
+          "label": "Shares to buy as the hedge",
+          "type": "number",
+          "unit": "shares"
+        }
+      ],
+      "hints": [
+        "You are short 20 × 100 options. Put a minus in front of every sensitivity first.",
+        "Delta uses the move, gamma half of the move squared, vega the points, theta the days."
+      ]
+    },
+    {
+      "id": "QT-N06.X2",
+      "prompt": "A report shows vega of 37.5 for one option and a colleague multiplies it by a 2-point change to get 75. Find the error and give the right figure.",
+      "fields": [
+        {
+          "name": "right",
+          "label": "Correct figure",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Vega is quoted for a volatility change of 1.00. How large is one point?",
+        "Check the size: would a move of two points be worth that much on this option?"
+      ]
+    },
+    {
+      "id": "QT-N06.X3",
+      "prompt": "A large market fall leaves a residual bigger than the delta line. Give two reasons and what the desk should do.",
+      "hints": [
+        "The delta line is a straight line. Is the option's price?",
+        "What else usually moves when a market falls a lot? And are all the prices fresh?"
+      ]
+    }
+  ]
+}

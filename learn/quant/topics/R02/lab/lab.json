@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R02",
+  "topicId": "R02",
+  "title": "Concurrency, uniqueness, sequential bootstrap, FFD vs d=1 & append-future guard",
+  "prompt": "Run lab/weights_lab.py to compute bar concurrency c_t and average uniqueness for overlapping labels, verify time decay normalization, compute fixed-width fractional differencing (FFD) compared to plain d=1 differences, check Shannon entropy, and prove that appending future held-out bars never alters past transformed values.",
+  "script": "lab/weights_lab.py",
+  "checkScript": "lab/check.mjs"
+}

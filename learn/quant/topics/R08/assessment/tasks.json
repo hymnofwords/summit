@@ -1,0 +1,97 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R08",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R08.X1",
+      "title": "A size and four limited weights",
+      "kind": "transfer",
+      "prompt": "(a) A calibrated model gives a chance of 0.75. Calculate the size m with z = (p − 0.5) ÷ √(p(1 − p)) and m = 2Φ(z) − 1, then round it to the nearest step of 0.2. (b) The wished weights are A 0.50, B −0.35, C 0.10, D 0.30. No name may exceed 0.30 in size and the gross may not exceed 0.80. Cap first, then scale all weights by the same factor.",
+      "fields": [
+        {
+          "name": "m",
+          "label": "Size m before rounding",
+          "type": "number"
+        },
+        {
+          "name": "step",
+          "label": "Size after rounding",
+          "type": "number"
+        },
+        {
+          "name": "wA",
+          "label": "Final weight of A",
+          "type": "number"
+        },
+        {
+          "name": "net",
+          "label": "Final net exposure",
+          "type": "number"
+        },
+        {
+          "name": "seed",
+          "label": "A parallel job gives another total each time it runs. The workers draw from one shared stream of random numbers. Explain the cause and the repair.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "In a spreadsheet, Φ(z) is NORM.S.DIST(z, TRUE).",
+        "After capping, add up the sizes without their signs and compare with 0.80."
+      ],
+      "rubric": [
+        "Says that the finishing order decides who gets which random number.",
+        "Gives each task its own seed from fixed names or numbers.",
+        "Checks against a single-processor run."
+      ]
+    },
+    {
+      "id": "QT-R08.X2",
+      "title": "The twelfth version",
+      "kind": "transfer",
+      "prompt": "A team tried 12 versions on the same four years of daily data. The best has a yearly Sharpe ratio of 0.80, and the live model has 0.50. For a worthless strategy, the standard error of the yearly Sharpe ratio is about 1 ÷ √(number of years). For 12 independent tries, the best lies on average 1.63 standard errors above the true value. The new version wins 60% of its trades, with an average gain of 1.0 and an average loss of 1.6, before costs. The team wants to release it today.",
+      "fields": [
+        {
+          "name": "se",
+          "label": "Standard error of the yearly Sharpe ratio",
+          "type": "number"
+        },
+        {
+          "name": "luck",
+          "label": "Typical best of 12 worthless versions",
+          "type": "number"
+        },
+        {
+          "name": "ev",
+          "label": "Average result per trade before costs",
+          "type": "number"
+        },
+        {
+          "name": "decision",
+          "label": "What do you decide?",
+          "type": "choice",
+          "options": [
+            "Release today",
+            "No release. Explain the numbers, then test on fresh data",
+            "Release at half size"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Give the team your reasons, and name one contradiction in their figures.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Luck = 1.63 × standard error.",
+        "Average result = 0.6 × gain − 0.4 × loss."
+      ],
+      "rubric": [
+        "Compares 0.80 with the result expected from luck after 12 tries.",
+        "Points out that a negative average trade does not fit a positive Sharpe ratio.",
+        "Asks for a frozen version and fresh data before any release."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "B06",
+  "appId": "QT-B06",
+  "area": "B",
+  "title": "Arrays and numerical fidelity",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 6,
+  "requires": [
+    "B03",
+    "A06"
+  ],
+  "summary": "Move return calculations from Python loops to NumPy arrays without introducing silent bugs: watch dtypes and overflow, broadcast deliberately, keep views separate from copies, use numerically stable reductions, and translate 1-based MATLAB/R formulas to 0-based Python cleanly.",
+  "figures": [
+    {
+      "file": "figures/array-returns-alignment.svg",
+      "alt": "Diagram comparing safe slice-based return calculation p[1:]/p[:-1]-1 yielding n-1 aligned returns against buggy np.roll which wraps the last price into the first slot."
+    },
+    {
+      "file": "figures/view-vs-copy.svg",
+      "alt": "Memory layout diagram showing a NumPy slice view mutating the original price array in place versus calling .copy() to isolate edits in a separate memory block."
+    }
+  ],
+  "exitCheck": "No wraparound, accidental mutation or extra first observation. State time and storage costs.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

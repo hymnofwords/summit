@@ -1,0 +1,32 @@
+{
+  "id": "M06",
+  "appId": "QT-M06",
+  "version": 1,
+  "title": "Calibration and independent model checks",
+  "needs": [
+    "M04",
+    "M05",
+    "D11"
+  ],
+  "skill": "Fit a model to quotes, show what the quotes cannot determine, and test the model where it was not fitted.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

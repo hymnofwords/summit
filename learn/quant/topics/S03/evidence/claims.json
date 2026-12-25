@@ -1,0 +1,106 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S03",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK37",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB, no page numbers. Passages read by search, not whole chapters: ch 11 state from the log, event time and processing time, stragglers, log compaction, checkpoints, idempotence; ch 12 operation identifiers, reprocessing and auditing."
+    }
+  ],
+  "claims": [
+    {
+      "id": "S03-C1",
+      "lesson": "QT-S03.01",
+      "sourceType": "book",
+      "sourceCode": "BK37.11",
+      "disposition": "teach",
+      "claim": "State is derived from an ordered log of events, and the same deterministic function gives the same state again."
+    },
+    {
+      "id": "S03-C2",
+      "lesson": "QT-S03.02",
+      "sourceType": "book",
+      "sourceCode": "BK37.11",
+      "disposition": "teach",
+      "claim": "Windows use event time; a stream can never be sure that a window is complete, so it needs a rule for closing."
+    },
+    {
+      "id": "S03-C3",
+      "lesson": "QT-S03.02",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "The watermark rule used here is the newest event time minus a fixed wait. Other rules exist."
+    },
+    {
+      "id": "S03-C4",
+      "lesson": "QT-S03.03",
+      "sourceType": "book",
+      "sourceCode": "BK37.11",
+      "disposition": "teach",
+      "claim": "Late events are ignored and counted, or a corrected value is published; accountants add entries and do not erase."
+    },
+    {
+      "id": "S03-C5",
+      "lesson": "QT-S03.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.11",
+      "disposition": "teach",
+      "claim": "Checkpoints and idempotence give an effectively-once result inside the system; side effects outside can happen twice."
+    },
+    {
+      "id": "S03-C6",
+      "lesson": "QT-S03.04",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Lab: the same crash gives the right result, a double count or a loss, depending on what is saved first and whether IDs are remembered."
+    },
+    {
+      "id": "S03-C7",
+      "lesson": "QT-S03.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.12",
+      "disposition": "teach",
+      "claim": "Keeping events makes auditing and reprocessing possible. Compaction itself is described in chapter 11."
+    },
+    {
+      "id": "S03-C8",
+      "lesson": "QT-S03.05",
+      "sourceType": "original",
+      "disposition": "original",
+      "claim": "Keeping only the latest fill for each stock turns a position of 7 into minus 8."
+    },
+    {
+      "id": "S03-S_BK37_10",
+      "lesson": "QT-S03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK37.10",
+      "disposition": "link",
+      "destination": "QT-G02",
+      "claim": "Supporting unit BK37.10 (10. Batch Processing, EPUB 10 (ch10.html#ch_batch)) — \"Kleppmann · EPUB 10\". Primary teaching lives in QT-G02; S03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "S03-S_BK11_05",
+      "lesson": "QT-S03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK11.05",
+      "disposition": "link",
+      "destination": "QT-G06",
+      "claim": "Supporting unit BK11.05 (Chapter 5 ExecutionSystems, PDF 117) — \"Chan 2e · PDF 117\". Primary teaching lives in QT-G06; S03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "All fills and arrival times are invented.",
+    "The simulated crash happens once and at a fixed event."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "The crash is simulated inside one program. No real process was killed during a write.",
+    "The duty to keep or delete records is mentioned in general terms only; no law was checked."
+  ]
+}

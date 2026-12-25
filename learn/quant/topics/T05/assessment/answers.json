@@ -1,0 +1,38 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-T05.X1": {
+      "answer": "-8,040",
+      "working": "-540 - 8000 + 500.",
+      "needs": "Large moves, twist or exercise effects.",
+      "fields": {
+        "pnl": {
+          "value": -8040,
+          "tolerance": 1,
+          "misconceptions": [
+            {
+              "value": -8540,
+              "feedback": "Add one day of theta: the book earns 500 as the day passes."
+            }
+          ]
+        }
+      }
+    },
+    "QT-T05.X2": {
+      "answer": "-0.2: arbitrage in the quotes; check and fix inputs before use",
+      "working": "7.0 - 8.8 + 1.6.",
+      "needs": "No quoting from a failing surface.",
+      "fields": {
+        "fly": {
+          "value": -0.2,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-T05.X3": {
+      "answer": "Stop adding risk, hedge only with what trades, meet margin, reconcile and log",
+      "working": "Written stop conditions.",
+      "needs": "All four areas."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B09",
+  "topicId": "B09",
+  "title": "One-command reproducible audit, summary table & honest SVG chart",
+  "prompt": "Run lab/repro_report.py to execute a clean-directory report pipeline producing audit.json, summary.csv, and chart.svg (with units, as-of date, and broken missing-data gap), and prove that shuffling raw input rows yields byte-identical outputs.",
+  "script": "lab/repro_report.py",
+  "checkScript": "lab/check.mjs"
+}

@@ -1,0 +1,121 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-Q01.X1",
+      "prompt": "Sell order: decision 80.50, arrival 80.20, average fill 79.90. Give delay, trading and total cost per share.",
+      "title": "Sell order shortfall",
+      "fields": [
+        {
+          "name": "delay",
+          "label": "Delay cost per share",
+          "type": "number"
+        },
+        {
+          "name": "trading",
+          "label": "Trading cost per share",
+          "type": "number"
+        },
+        {
+          "name": "total",
+          "label": "Total cost per share",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "For a sell order, a lower price than expected is a positive cost.",
+        "Separate decision-to-arrival (delay) from arrival-to-fill (trading), then add them."
+      ]
+    },
+    {
+      "id": "QT-Q01.X2",
+      "prompt": "Volumes 500, 1500 at prices 40, 41. Give TWAP price and market VWAP.",
+      "title": "TWAP vs VWAP",
+      "fields": [
+        {
+          "name": "twap",
+          "label": "TWAP price",
+          "type": "number"
+        },
+        {
+          "name": "vwap",
+          "label": "Market VWAP",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "TWAP averages the prices equally across time intervals.",
+        "VWAP weights each price by its share of total traded volume."
+      ]
+    },
+    {
+      "id": "QT-Q01.X3",
+      "prompt": "Order 5,000 buy, arrival 30. Filled 4,000 at 30.15; rest cancelled at 29.60. Give execution, opportunity and total cost.",
+      "title": "Negative opportunity cost",
+      "fields": [
+        {
+          "name": "execution",
+          "label": "Execution cost",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "opportunity",
+          "label": "Opportunity cost (signed)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "total",
+          "label": "Total shortfall",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Compute execution cost on the filled shares against the arrival price.",
+        "Value unfilled shares against the cancellation price, watching the sign for a buy order."
+      ]
+    },
+    {
+      "id": "QT-Q01.X4",
+      "prompt": "You want 10% of total volume and others trade 27,000. How many shares?",
+      "title": "Participation including own volume",
+      "fields": [
+        {
+          "name": "shares",
+          "label": "Shares to trade",
+          "type": "integer",
+          "unit": "shares"
+        }
+      ],
+      "hints": [
+        "Remember that total market volume includes your own order as well as everyone else’s.",
+        "Set up the ratio of your shares to combined volume equal to the target participation rate."
+      ]
+    },
+    {
+      "id": "QT-Q01.X5",
+      "prompt": "At the start of interval 3 you have 600 shares left. Forecast volumes for intervals 3, 4 and 5 are 1,000, 1,000 and 2,000; the day later shows actual volumes of 5,000, 1,000 and 2,000. How many shares go in interval 3, and why not size it from the actual figures?",
+      "title": "Causal VWAP slicing",
+      "fields": [
+        {
+          "name": "interval3",
+          "label": "Shares scheduled in interval 3",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "whyNotActual",
+          "label": "Why must you not size it from the actual volumes?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Allocate the remaining shares in proportion to the forecast volumes known at the start of the interval.",
+        "Actual end-of-day volumes are not known when you submit the slice."
+      ]
+    }
+  ]
+}

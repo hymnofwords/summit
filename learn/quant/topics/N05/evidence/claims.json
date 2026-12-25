@@ -1,0 +1,66 @@
+{
+  "topic": "N05",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting.",
+  "claims": [
+    {
+      "id": "N05-C1",
+      "claim": "Black-Scholes-Merton replication, formula and implied volatility.",
+      "sourceType": "book",
+      "sourceCode": "BK21.15",
+      "disposition": "reference"
+    },
+    {
+      "id": "N05-C2",
+      "claim": "The pricing model, its assumptions and terms.",
+      "sourceType": "book",
+      "sourceCode": "BK22.18",
+      "disposition": "reference"
+    },
+    {
+      "id": "N05-C3",
+      "claim": "Dividends, carry and forwards in option pricing.",
+      "sourceType": "book",
+      "sourceCode": "BK23.01",
+      "disposition": "reference"
+    },
+    {
+      "id": "N05-PBK22_05",
+      "lesson": "QT-N05.02",
+      "sourceType": "book",
+      "sourceCode": "BK22.05",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N05: BK22.05 (5 Theoretical Pricing Models) supplements the topic's primary source."
+    },
+    {
+      "id": "N05-PBK22_B",
+      "lesson": "QT-N05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.B",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N05: BK22.B (A: Glossary of Option Terminology) supplements the topic's primary source."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.05: Verified 5 Theoretical Pricing Models opening (PDF p69) in quality pass.",
+      "pagesRead": [
+        69
+      ]
+    },
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.B: Verified A: Glossary of Option Terminology opening (PDF p557) in quality pass.",
+      "pagesRead": [
+        557
+      ]
+    }
+  ]
+}

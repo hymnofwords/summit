@@ -1,0 +1,100 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B02",
+  "contentVersion": 1,
+  "version": 3,
+  "tasks": [
+    {
+      "id": "QT-B02.X1",
+      "title": "Trace a guarded fill loop with a fee and a bad row",
+      "kind": "transfer",
+      "prompt": "You start with 200 cash (0 shares, initial mark 10). Your function processes these three raw records in order: (1) BUY 3 shares at 10, fee 2; (2) SELL 1 share at 14, fee 1; (3) BUY 2 shares with side 'BYU' at 14, fee 0. Record 3 is rejected by your side guard and leaves state unchanged. Compute your final cash, final shares, final wealth (marked at 14), and net change in wealth from Start.",
+      "fields": [
+        {
+          "name": "finalCash",
+          "label": "Final cash after record 3 is rejected",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "finalShares",
+          "label": "Final shares held",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "finalWealth",
+          "label": "Final marked wealth (at price 14)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "netWealthChange",
+          "label": "Net change in wealth vs Start (signed)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "whyNotElseSell",
+          "label": "In one sentence, why must 'BYU' raise an error instead of hitting a bare else: branch?",
+          "type": "text",
+          "placeholder": "Explain the silent bug..."
+        }
+      ],
+      "hints": [
+        "Apply each valid BUY or SELL to cash (remembering to subtract the fee in both directions) and shares, then update the mark price.",
+        "Reject any unknown side string explicitly before changing cash, shares, or mark price."
+      ],
+      "rubric": [
+        "Says that a bare else treats every unknown side, including a typo, as a sale.",
+        "Says what goes wrong: cash and position change on a record that should have been refused, with no warning."
+      ]
+    },
+    {
+      "id": "QT-B02.X2",
+      "title": "Find the row that broke the ledger",
+      "kind": "transfer",
+      "prompt": "A colleague's program kept this ledger. Each row is marked at its own fill price. The start is 500 cash, 0 shares, price 20.\n\nRow 1: BUY 4 at 20, fee 3. Reported cash 417, shares 4, wealth 497.\nRow 2: SELL 1 at 23, fee 2. Reported cash 442, shares 3, wealth 511.\nRow 3: BUY 2 at 22, fee 1. Reported cash 397, shares 5, wealth 507.\n\nIn every row the reported wealth equals cash + shares × price, so the colleague says the ledger is fine. Use the shares held before each fill, the price move and the fee to find the first wrong row. Then repair the ledger.",
+      "fields": [
+        {
+          "name": "badRow",
+          "label": "First wrong row (1, 2 or 3)",
+          "type": "integer"
+        },
+        {
+          "name": "row2Change",
+          "label": "Correct change in wealth caused by row 2 (signed)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "finalCash",
+          "label": "Correct cash after row 3",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "finalWealth",
+          "label": "Correct wealth after row 3",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "What was the mistake, and why did the colleague's check not catch it?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For each row compute: shares before the fill × (this price − previous price) − fee. Compare it with the change in reported wealth.",
+        "Row 1: 0 × 0 − 3 = −3, and reported wealth went from 500 to 497. Row 1 agrees.",
+        "A row can agree with the rule and still show wrong totals, because it starts from the total before it."
+      ],
+      "rubric": [
+        "Names the mistake: the fee on the sale was added to cash instead of taken off.",
+        "Explains that reported wealth was calculated from the wrong cash, so comparing it with cash + shares × price repeats the same number and cannot fail.",
+        "Notes that row 3 is processed correctly but starts from the wrong cash."
+      ]
+    }
+  ]
+}

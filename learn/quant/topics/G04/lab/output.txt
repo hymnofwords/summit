@@ -1,0 +1,28 @@
+THE LAB TAPE
+missing messages: [7]
+message 1: mid 80.04, microprice 80.02
+message 5: crossed, not used
+message 8: mid 80.06, microprice 80.07
+trades set aside: [4, 6] | signs: {2: 1, 3: -1, 9: 1, 10: -1}
+shares 550 money 44028.00
+  minute 0: open 80.08 high 80.08 low 80.00 close 80.00 shares 200
+  minute 1: no trades
+  minute 2: no trades
+  minute 3: open 80.08 high 80.08 low 80.04 close 80.04 shares 350
+200-share bars: [([2, 3], 200), ([9], 250)] unfinished: ([10], 100)
+flow: {'net': 0, 'larger_side': 2, 'longest_streak': 1}
+THE LESSON TAPE
+missing messages: none
+message 1: mid 50.02, microprice 50.03
+message 4: crossed, not used
+message 7: mid 50.08, microprice 50.07
+trades set aside: [6, 9] | signs: {2: 1, 3: -1, 5: 1, 8: 1, 10: 1}
+shares 900 money 45058.00
+  minute 0: open 50.04 high 50.04 low 50.00 close 50.00 shares 300
+  minute 1: open 50.04 high 50.04 low 50.04 close 50.04 shares 100
+  minute 2: no trades
+  minute 3: open 50.10 high 50.10 low 50.10 close 50.10 shares 500
+300-share bars: [([2, 3], 300), ([5, 8], 400)] unfinished: ([10], 200)
+flow: {'net': 3, 'larger_side': 4, 'longest_streak': 3}
+link between one price change and the next when nothing moves: -0.49
+G04 tape_bars.py PASS

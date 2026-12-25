@@ -1,0 +1,140 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R03",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R03.X1": {
+      "explanation": "Ridge: 30 ÷ 20 = 1.5 and 4 ÷ 20 = 0.2. Lasso takes 6 off each sum: (30 − 6) ÷ 10 = 2.4, and 4 is less than 6, so input 2 gets exactly 0. Scaler fits: 3 × (4 + 1) = 15. PCR builds its mixes from the inputs alone, so its first mix may have no link with y. PLS also uses y, so its mixes point towards the target and can fit noise in it. Both are calculated from data. If later rows are included, the mixes depend on values that were not available at the time.",
+      "fields": {
+        "ridge2": {
+          "value": 0.2,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.4,
+              "feedback": "That is the least-squares weight, without any charge."
+            },
+            {
+              "value": 0,
+              "feedback": "Ridge divides the sum by a larger number. Does that give zero?"
+            }
+          ]
+        },
+        "lasso1": {
+          "value": 2.4,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 1.8,
+              "feedback": "You took off the whole λ. With plain squared errors, half of it comes off."
+            },
+            {
+              "value": 3,
+              "feedback": "That is the weight without a charge."
+            },
+            {
+              "value": 1.5,
+              "feedback": "That is the ridge weight."
+            }
+          ]
+        },
+        "lasso2": {
+          "value": 0,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": -0.2,
+              "feedback": "The charge can bring a weight down to zero, but not through it."
+            },
+            {
+              "value": 0.4,
+              "feedback": "That is the weight without a charge."
+            }
+          ]
+        },
+        "fits": {
+          "value": 15,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "The inner splits need their own scaler."
+            },
+            {
+              "value": 12,
+              "feedback": "After choosing the setting, each outer period needs one more fit."
+            },
+            {
+              "value": 7,
+              "feedback": "Each outer period has its own set of inner splits."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R03.X2": {
+      "explanation": "Step 3 reads all rows, including the later periods, so the ten inputs were chosen partly because they worked in the test. With 80 noise inputs, about 80 × 0.05 = 4 would pass by luck. Net results: A 9 − 0.8 × 12 = −0.6, B 4 − 0.1 × 12 = +2.8. The authors should move the choice of inputs inside each training period, and inside each inner split, and run the study again. Until then both gains may be too high, so the figures do not show that B makes money. What the figures do show is that costs reverse the order of A and B, so the repeated study must report results after costs.",
+      "fields": {
+        "leak": {
+          "value": "3",
+          "misconceptions": [
+            {
+              "value": "2",
+              "feedback": "This step uses training rows only."
+            },
+            {
+              "value": "4",
+              "feedback": "The inner splits stay inside the training rows. Look for a step that uses more than those."
+            },
+            {
+              "value": "5",
+              "feedback": "Predicting once is the careful way."
+            },
+            {
+              "value": "1",
+              "feedback": "Splitting by date is the right start."
+            }
+          ]
+        },
+        "noise": {
+          "value": 4,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Noise passes a 5% test sometimes."
+            },
+            {
+              "value": 10,
+              "feedback": "That is the number the report keeps."
+            }
+          ]
+        },
+        "netA": {
+          "value": -0.6,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 8.04,
+              "feedback": "Check the units: the cost is already in basis points."
+            },
+            {
+              "value": -3,
+              "feedback": "That charges a full unit. A trades 0.8."
+            }
+          ]
+        },
+        "netB": {
+          "value": 2.8,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": -8,
+              "feedback": "B does not trade a full unit each day."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

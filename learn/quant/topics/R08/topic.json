@@ -1,0 +1,34 @@
+{
+  "id": "R08",
+  "appId": "QT-R08",
+  "area": "R",
+  "title": "From prediction to a decision",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 26,
+  "requires": [
+    "R05",
+    "J04",
+    "H07"
+  ],
+  "summary": "Turn a forecast into a decision that can be repeated and defended. Size positions from calibrated chances, apply limits and check them on the final weights, count every attempt on the same history, run work in parallel with identical results, and let a new model replace the old one only when it passes every gate.",
+  "figures": [
+    {
+      "file": "figures/prob-to-bet-size.svg",
+      "alt": "S-shaped curve mapping calibrated win probability p from 0.5 to 1.0 smoothly into bet size m from 0 to 1, overlaid with a stepped discretised version that suppresses tiny noisy rebalance trades."
+    },
+    {
+      "file": "figures/deterministic-sharding.svg",
+      "alt": "Diagram showing tasks partitioned across parallel shards preserving exact fold boundaries and reduced in canonical sorted key order so parallel output matches serial execution within declared tolerance."
+    }
+  ],
+  "exitCheck": "Sharding must preserve fold membership and results within declared tolerance. A higher model score alone earns no release.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

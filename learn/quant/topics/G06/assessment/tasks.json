@@ -1,0 +1,117 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "G06",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-G06.X1",
+      "title": "A fill meets a cancel",
+      "kind": "transfer",
+      "prompt": "You start with 10,000 in cash. You send an order to buy 6 shares at no more than 1,000, and it is accepted. You send a cancel. Before any reply, fill E9 arrives: 2 shares at 990. The line drops and E9 arrives again with the same details. Then the exchange confirms that 4 shares are cancelled. Give the reserved cash right after you sent the cancel, the shares filled, the reserved cash after the first E9, and the final cash. Then explain what the second E9 should change, and why.",
+      "fields": [
+        {
+          "name": "reservedAfterCancelReq",
+          "label": "Reserved right after sending the cancel",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "finalFilled",
+          "label": "Shares filled",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "reservedAfterFill",
+          "label": "Reserved after the first E9",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "finalCash",
+          "label": "Final cash",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "repeat",
+          "label": "What should the second E9 change, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask which message proves that the exchange has removed the order.",
+        "A fill changes cash by the price paid and reserved cash by the limit."
+      ],
+      "rubric": [
+        "It changes nothing",
+        "The execution ID is already booked, and the details are the same",
+        "A known ID with different details would be a reason to stop"
+      ]
+    },
+    {
+      "id": "QT-G06.X2",
+      "title": "An order that does not add up",
+      "kind": "transfer",
+      "prompt": "You start with 500 in cash and order 8 shares at no more than 25. You book a fill of 4 shares at 25. You send a cancel and hear \"3 cancelled\". Give the number of unexplained shares and the cash that must stay reserved. Later fill F2 arrives: 1 share at 24. Give the cash after booking it. The next morning F2 comes again, but the price is now 23. Choose what your system does. Finally, a different order has had no reply for ten seconds. A colleague says: \"Mark it rejected and send it again, or we miss the trade.\" Answer them.",
+      "fields": [
+        {
+          "name": "unexplained",
+          "label": "Unexplained shares",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "reserved",
+          "label": "Cash still reserved",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "cash",
+          "label": "Cash after F2",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "conflict",
+          "label": "F2 again, at 23",
+          "type": "choice",
+          "options": [
+            {
+              "value": "book",
+              "label": "Book it as a new trade"
+            },
+            {
+              "value": "ignore",
+              "label": "Ignore it as a repeat"
+            },
+            {
+              "value": "replace",
+              "label": "Change the price to 23"
+            },
+            {
+              "value": "stop",
+              "label": "Stop and ask"
+            }
+          ]
+        },
+        {
+          "name": "silence",
+          "label": "What do you tell your colleague?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Filled, cancelled and working must add up to the order.",
+        "Compare every detail of the repeated message."
+      ],
+      "rubric": [
+        "Silence means unknown: the order may be live or already filled",
+        "Sending again can create two orders",
+        "Ask the exchange by order ID and keep the cash reserved until it answers"
+      ]
+    }
+  ]
+}

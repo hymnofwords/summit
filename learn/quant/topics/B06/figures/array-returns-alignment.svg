@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 334" role="img">
+<title>Dividing 102, 101, 105 by 100, 102, 101 gives three returns. np.roll puts the last price 105 in front of the first and creates a false return of minus 4.76 percent</title>
+<text x="16" y="24" font-size="14" text-anchor="start" fill="var(--dg-ok)">Slices: three returns</text>
+<text x="16" y="58" font-size="13" text-anchor="start" fill="var(--dg-muted)">later price</text>
+<rect x="170" y="36" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="210" y="58" font-size="14" text-anchor="middle" fill="var(--dg-text)">102</text>
+<rect x="262" y="36" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="302" y="58" font-size="14" text-anchor="middle" fill="var(--dg-text)">101</text>
+<rect x="354" y="36" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="394" y="58" font-size="14" text-anchor="middle" fill="var(--dg-text)">105</text>
+<text x="16" y="98" font-size="13" text-anchor="start" fill="var(--dg-muted)">earlier price</text>
+<rect x="170" y="76" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="210" y="98" font-size="14" text-anchor="middle" fill="var(--dg-text)">100</text>
+<rect x="262" y="76" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="302" y="98" font-size="14" text-anchor="middle" fill="var(--dg-text)">102</text>
+<rect x="354" y="76" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="394" y="98" font-size="14" text-anchor="middle" fill="var(--dg-text)">101</text>
+<text x="16" y="138" font-size="13" text-anchor="start" fill="var(--dg-muted)">return</text>
+<rect x="170" y="116" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="210" y="138" font-size="14" text-anchor="middle" fill="var(--dg-text)">+2.00%</text>
+<rect x="262" y="116" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="302" y="138" font-size="14" text-anchor="middle" fill="var(--dg-text)">−0.98%</text>
+<rect x="354" y="116" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="394" y="138" font-size="14" text-anchor="middle" fill="var(--dg-text)">+3.96%</text>
+<line x1="16.0" y1="168.0" x2="684.0" y2="168.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<text x="16" y="194" font-size="14" text-anchor="start" fill="var(--dg-bad)">np.roll: four returns, the first one is false</text>
+<text x="16" y="228" font-size="13" text-anchor="start" fill="var(--dg-muted)">price</text>
+<rect x="170" y="206" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="210" y="228" font-size="14" text-anchor="middle" fill="var(--dg-text)">100</text>
+<rect x="262" y="206" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="302" y="228" font-size="14" text-anchor="middle" fill="var(--dg-text)">102</text>
+<rect x="354" y="206" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="394" y="228" font-size="14" text-anchor="middle" fill="var(--dg-text)">101</text>
+<rect x="446" y="206" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="486" y="228" font-size="14" text-anchor="middle" fill="var(--dg-text)">105</text>
+<text x="16" y="268" font-size="13" text-anchor="start" fill="var(--dg-muted)">rolled price</text>
+<rect x="170" y="246" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="210" y="268" font-size="14" text-anchor="middle" fill="var(--dg-bad)">105</text>
+<rect x="262" y="246" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="302" y="268" font-size="14" text-anchor="middle" fill="var(--dg-text)">100</text>
+<rect x="354" y="246" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="394" y="268" font-size="14" text-anchor="middle" fill="var(--dg-text)">102</text>
+<rect x="446" y="246" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="486" y="268" font-size="14" text-anchor="middle" fill="var(--dg-text)">101</text>
+<text x="16" y="308" font-size="13" text-anchor="start" fill="var(--dg-muted)">return</text>
+<rect x="170" y="286" width="80" height="34" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="210" y="308" font-size="14" text-anchor="middle" fill="var(--dg-bad)">−4.76%</text>
+<rect x="262" y="286" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="302" y="308" font-size="14" text-anchor="middle" fill="var(--dg-text)">+2.00%</text>
+<rect x="354" y="286" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="394" y="308" font-size="14" text-anchor="middle" fill="var(--dg-text)">−0.98%</text>
+<rect x="446" y="286" width="80" height="34" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="486" y="308" font-size="14" text-anchor="middle" fill="var(--dg-text)">+3.96%</text>
+<text x="556" y="262" font-size="13" text-anchor="start" fill="var(--dg-bad)">the last price</text>
+<text x="556" y="280" font-size="13" text-anchor="start" fill="var(--dg-bad)">comes in at the front</text>
+</svg>

@@ -1,0 +1,87 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N01.X1",
+      "prompt": "You write 3 call contracts, strike 75, premium 2.20, multiplier 100. The share ends at 81. Give your profit and break-even.",
+      "fields": [
+        {
+          "name": "pnl",
+          "label": "Your profit (minus for a loss)",
+          "type": "number"
+        },
+        {
+          "name": "be",
+          "label": "Break-even share price",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "What do you pay for one share at the end, and what did you receive at the start?",
+        "At the break-even price those two are equal."
+      ]
+    },
+    {
+      "id": "QT-N01.X2",
+      "prompt": "You buy a put, strike 120, premium 6.50, multiplier 10. Give profit at 100 and at 125, and the maximum loss.",
+      "fields": [
+        {
+          "name": "at100",
+          "label": "Profit at 100",
+          "type": "number"
+        },
+        {
+          "name": "at125",
+          "label": "Profit at 125 (minus for a loss)",
+          "type": "number"
+        },
+        {
+          "name": "maxloss",
+          "label": "Maximum loss (as a positive number)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "A put pays the strike less the price, or nothing.",
+        "The premium is gone in every case. When is it all that you lose?"
+      ]
+    },
+    {
+      "id": "QT-N01.X3",
+      "prompt": "A call with strike 40 costs 3.10 while the share is at 42.25. Split the price. Would exercising now beat selling?",
+      "fields": [
+        {
+          "name": "intr",
+          "label": "Intrinsic value",
+          "type": "number"
+        },
+        {
+          "name": "time",
+          "label": "Time value",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "What would you get by using the call at once?",
+        "What part of the 3.10 would you throw away?"
+      ]
+    },
+    {
+      "id": "QT-N01.X4",
+      "prompt": "You wrote a physically settled call and do not own the shares. The price ends far above the strike. Describe what you must do.",
+      "hints": [
+        "The buyer will use the call. What do you have to hand over?",
+        "List every cash amount from the first day to the last. One of them came at the start."
+      ]
+    },
+    {
+      "id": "QT-N01.X5",
+      "prompt": "A broker asks margin of 500 on a short call. A friend says that is the most you can lose. Reply.",
+      "hints": [
+        "What is a deposit for?",
+        "How high can the share go, and what happens to the deposit when it does?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Q: different dividend
+R: different company ID
+S: B has +1 days
+T: only one delivery has it
+withheld: ['Q', 'R'] | released: ['P', 'S', 'T'] | out of date: ['report 1', 'report 3', 'test 1']
+messages 1 to 2000: 1998 lines, {'repeated': 3, 'missing': 5}
+1% of rows bad, 50 random rows checked: 39% chance of seeing one
+1% of rows bad, 300 random rows checked: 95% chance of seeing one
+G09 vendor_audit.py PASS

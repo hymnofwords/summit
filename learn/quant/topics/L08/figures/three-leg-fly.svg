@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 215" role="img">
+<title>Two-leg spread, three-leg butterfly and calendar spread side by side</title>
+<rect x="16" y="18" width="212" height="178" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="122" y="44" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Two-leg spread</text>
+<line x1="34" y1="56" x2="210" y2="56" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="32" y="80" font-size="12" fill="var(--dg-accent)">+1 A, −n B</text>
+<text x="32" y="104" font-size="11.5" fill="var(--dg-muted)">Targets: relative move</text>
+<text x="32" y="124" font-size="11.5" fill="var(--dg-muted)">Sides: 2 to open</text>
+<text x="32" y="154" font-size="11.5" font-weight="600" fill="var(--dg-text)">Main risk:</text>
+<text x="32" y="174" font-size="11.5" fill="var(--dg-bad)">rounding residual, leg miss</text>
+
+<rect x="244" y="18" width="212" height="178" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="350" y="44" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Three-leg butterfly</text>
+<line x1="262" y1="56" x2="438" y2="56" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="260" y="80" font-size="12" fill="var(--dg-accent)">+1 near, −2 mid, +1 far</text>
+<text x="260" y="104" font-size="11.5" fill="var(--dg-muted)">Targets: curve bend</text>
+<text x="260" y="124" font-size="11.5" fill="var(--dg-muted)">Sides: 4 to open (8 round trip)</text>
+<text x="260" y="154" font-size="11.5" font-weight="600" fill="var(--dg-text)">Main risk:</text>
+<text x="260" y="174" font-size="11.5" fill="var(--dg-bad)">unequal spacing, 8× fee drag</text>
+
+<rect x="472" y="18" width="212" height="178" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="578" y="44" font-size="13" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Calendar spread</text>
+<line x1="490" y1="56" x2="666" y2="56" stroke="var(--dg-edge)" stroke-width="1"/>
+<text x="488" y="80" font-size="12" fill="var(--dg-accent)">+1 front, −1 deferred</text>
+<text x="488" y="104" font-size="11.5" fill="var(--dg-muted)">Targets: carry and roll</text>
+<text x="488" y="124" font-size="11.5" fill="var(--dg-muted)">Sides: 2 to open</text>
+<text x="488" y="154" font-size="11.5" font-weight="600" fill="var(--dg-text)">Main risk:</text>
+<text x="488" y="174" font-size="11.5" fill="var(--dg-bad)">front-month squeeze</text>
+</svg>

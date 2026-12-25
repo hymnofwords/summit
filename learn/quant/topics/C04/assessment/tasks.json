@@ -1,0 +1,106 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C04.X1",
+      "prompt": "An account cancels 97% of its orders over a month. A manager says this proves manipulation. Respond, and say what you would look at next.",
+      "title": "High cancel rate",
+      "fields": [
+        {
+          "name": "proves",
+          "label": "Does a 97% cancel rate alone prove manipulation?",
+          "type": "choice",
+          "options": [
+            "No — quoting strategies cancel constantly",
+            "Yes — high cancels prove spoofing"
+          ]
+        },
+        {
+          "name": "next",
+          "label": "What would you examine next?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Think about what a market maker does every time the best price ticks by one cent.",
+        "Look for patterns tied to fills, layering, or self-trades rather than raw cancel counts."
+      ]
+    },
+    {
+      "id": "QT-C04.X2",
+      "prompt": "Your data for one share shows no updates for 20 minutes during market hours. Give three possible causes and how to tell them apart.",
+      "title": "Twenty quiet minutes",
+      "fields": [
+        {
+          "name": "check",
+          "label": "How do you handle 20 minutes with no updates?",
+          "type": "choice",
+          "options": [
+            "Check halt notices, heartbeats, sequence gaps, and a second feed",
+            "Assume the share simply did not trade"
+          ]
+        },
+        {
+          "name": "causes",
+          "label": "List three possible causes and how to tell them apart.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Check three separate layers: the exchange, the data wire, and the stock itself.",
+        "Compare against venue halt notices and a second independent feed."
+      ]
+    },
+    {
+      "id": "QT-C04.X3",
+      "prompt": "A friend who works at a listed firm tells you results will be far worse than expected, before publication, and you hold the shares. What do you do?",
+      "title": "A tip before results",
+      "fields": [
+        {
+          "name": "sell",
+          "label": "May you sell your shares to avoid the loss?",
+          "type": "choice",
+          "options": [
+            "No — do not trade or pass the information on",
+            "Yes — selling only avoids a loss"
+          ]
+        },
+        {
+          "name": "action",
+          "label": "What should you do instead?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Does trading rules treat avoiding a loss differently from earning a profit?",
+        "Keep the information private and avoid passing it on to anyone else."
+      ]
+    },
+    {
+      "id": "QT-C04.X4",
+      "prompt": "A backtest of a queue-based strategy spans a change from time priority to pro-rata. Why is one combined result misleading?",
+      "title": "Matching rule change",
+      "fields": [
+        {
+          "name": "report",
+          "label": "How should you backtest across a time-priority to pro-rata switch?",
+          "type": "choice",
+          "options": [
+            "Report each rule period separately with its own matching-rule version",
+            "Combine both periods into one longer backtest"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Why is one combined result misleading?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask how a resting order earns a fill under time priority versus pro-rata.",
+        "Keep the two market-rule regimes separate before judging performance."
+      ]
+    }
+  ]
+}

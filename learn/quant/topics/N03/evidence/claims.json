@@ -1,0 +1,73 @@
+{
+  "topic": "N03",
+  "note": "Explanations, examples, figures, lab and tasks are original. Listed book units are reading pointers; the book pages were not read for this draft. Market prices are invented. Lesson 4 and 5 model values use Black-Scholes with zero rate and no dividend, computed by script.",
+  "claims": [
+    {
+      "id": "N03-C1",
+      "claim": "Vertical spreads, their bounded results and call/put equivalence.",
+      "sourceType": "book",
+      "sourceCode": "BK22.12",
+      "disposition": "reference"
+    },
+    {
+      "id": "N03-C2",
+      "claim": "Straddles and strangles, long and short, with bought wings.",
+      "sourceType": "book",
+      "sourceCode": "BK22.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "N03-C3",
+      "claim": "Butterflies, condors, risk reversals and collars.",
+      "sourceType": "book",
+      "sourceCode": "BK22.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "N03-C4",
+      "claim": "Calendar and diagonal spreads need a value for the live leg and depend on volatility.",
+      "sourceType": "book",
+      "sourceCode": "BK22.12",
+      "disposition": "reference"
+    },
+    {
+      "id": "N03-C5",
+      "claim": "Mark-to-market, early assignment, expiry and pin risk can change the realised result.",
+      "sourceType": "book",
+      "sourceCode": "BK22.21",
+      "disposition": "reference"
+    },
+    {
+      "id": "N03-PBK22_13",
+      "lesson": "QT-N03.03",
+      "sourceType": "book",
+      "sourceCode": "BK22.13",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N03: BK22.13 (13 Risk Considerations) supplements the topic's primary source."
+    },
+    {
+      "id": "N03-S_BK21_12",
+      "lesson": "QT-N03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.12",
+      "disposition": "link",
+      "destination": "QT-N01",
+      "claim": "Supporting unit BK21.12 (Chapter 12.Trading strategies involving options, PDF 277) — \"Hull · PDF 277\". Primary teaching lives in QT-N01; N03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.13: Verified 13 Risk Considerations opening (PDF p245) in quality pass.",
+      "pagesRead": [
+        245
+      ]
+    }
+  ]
+}

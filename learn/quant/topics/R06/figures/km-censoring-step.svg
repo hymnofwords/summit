@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" role="img">
+<title>Kaplan-Meier staircase stepping down at fills and staying level at censored time 6</title>
+<line x1="95" y1="175" x2="655" y2="175" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="95" y1="28" x2="95" y2="175" stroke="var(--dg-edge)" stroke-width="1.5"/>
+
+<!-- y-ticks -->
+<text x="85" y="39" font-size="12" text-anchor="end" fill="var(--dg-muted)">1.00</text>
+<text x="85" y="67" font-size="12" text-anchor="end" fill="var(--dg-muted)">0.80</text>
+<text x="85" y="95" font-size="12" text-anchor="end" fill="var(--dg-muted)">0.60</text>
+<text x="85" y="137" font-size="12" text-anchor="end" fill="var(--dg-muted)">0.30</text>
+<text x="85" y="179" font-size="12" text-anchor="end" fill="var(--dg-muted)">0</text>
+
+<!-- Staircase -->
+<polyline points="95,35 205,35 205,63 315,63 315,91 590,91 590,133 645,133" fill="none" stroke="var(--dg-accent)" stroke-width="2.5"/>
+
+<!-- Censoring tick at t=6, S=0.60 -->
+<line x1="425" y1="82" x2="425" y2="100" stroke="var(--dg-ok)" stroke-width="2.5"/>
+<line x1="418" y1="91" x2="432" y2="91" stroke="var(--dg-ok)" stroke-width="2.5"/>
+<text x="425" y="75" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">t = 6 censored (level, n drops 3 → 2)</text>
+<text x="580" y="121" font-size="11.5" text-anchor="end" fill="var(--dg-text)">bigger step: 1/2 of 0.60</text>
+
+<!-- x-ticks and risk set row -->
+<text x="85" y="198" font-size="12" text-anchor="end" fill="var(--dg-muted)">Time (s)</text>
+<text x="95" y="198" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0</text>
+<text x="205" y="198" font-size="12" text-anchor="middle" fill="var(--dg-muted)">2</text>
+<text x="315" y="198" font-size="12" text-anchor="middle" fill="var(--dg-muted)">4</text>
+<text x="425" y="198" font-size="12" text-anchor="middle" fill="var(--dg-ok)">6</text>
+<text x="590" y="198" font-size="12" text-anchor="middle" fill="var(--dg-muted)">9</text>
+
+<text x="85" y="222" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-text)">At risk n</text>
+<text x="95" y="222" font-size="12" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="205" y="222" font-size="12" text-anchor="middle" fill="var(--dg-text)">5</text>
+<text x="315" y="222" font-size="12" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="425" y="222" font-size="12" text-anchor="middle" fill="var(--dg-ok)">3</text>
+<text x="590" y="222" font-size="12" text-anchor="middle" fill="var(--dg-text)">2</text>
+</svg>

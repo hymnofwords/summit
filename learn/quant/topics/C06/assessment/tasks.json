@@ -1,0 +1,174 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C06.X1",
+      "prompt": "A share has just paid a dividend of 1.50. Dividends will grow 5% a year for ever and you require 11%. What is it worth? What happens to the answer if the growth assumption is raised to 11%, and why?",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Value of the share",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "What happens if growth is 11%, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The formula wants the next dividend. You have the last one.",
+        "What does the denominator become when growth equals the required return?"
+      ]
+    },
+    {
+      "id": "QT-C06.X2",
+      "prompt": "You can do only one. G costs 200 today and returns 260 in one year. H costs 900 and returns 1,090 in one year. Money costs 9%. Give each NPV and IRR, choose, and find the discount rate at which you would be indifferent.",
+      "fields": [
+        {
+          "name": "npvG",
+          "label": "NPV of G at 9% (2 decimals)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "npvH",
+          "label": "NPV of H at 9%",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "irrG",
+          "label": "IRR of G, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "irrH",
+          "label": "IRR of H, in percent (1 decimal)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "indiff",
+          "label": "Discount rate at which you are indifferent, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Which do you choose, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare the NPVs in cash. A high percentage on a small amount can still be less money.",
+        "For the point of indifference, look at the difference between the two projects as one project."
+      ]
+    },
+    {
+      "id": "QT-C06.X3",
+      "prompt": "Cash flows are 100 out today, 250 in after one year and 156 out after two. Find all IRRs and say whether to accept at 25%. Explain why the usual rule of accepting when the IRR is above the required rate fails here.",
+      "fields": [
+        {
+          "name": "irrLow",
+          "label": "Lower IRR, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "irrHigh",
+          "label": "Higher IRR, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "npv",
+          "label": "NPV at 25% (2 decimals)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Accept or not, and why does the usual IRR rule fail here?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write 1/(1 + r) as x. You get a quadratic equation.",
+        "Count how often the cash flows change sign. What do you know about the NPV between the two solutions?"
+      ]
+    },
+    {
+      "id": "QT-C06.X4",
+      "prompt": "Equity is worth 900 at a cost of 13%, debt 300 at 7% before tax, tax 20%. Next year's free cash flow is 80 and grows 3% a year for ever. Find the WACC and the business value. Name one reason simply adding more debt would not lower the WACC without limit.",
+      "fields": [
+        {
+          "name": "wacc",
+          "label": "WACC, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "value",
+          "label": "Business value (1 decimal)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Why would more debt not lower the WACC without limit?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Weights come from 900 and 300. Interest lowers the tax bill, so adjust that cost.",
+        "The value is next year's cash flow divided by the cost of money less growth."
+      ]
+    },
+    {
+      "id": "QT-C06.X5",
+      "prompt": "Sales were 400 and grow 10%. Operating margin 12%, tax 25%, depreciation 16, equipment spending 22, working capital 15% of sales. Find next year's free cash flow. Then say how a slowdown should change more than one driver.",
+      "fields": [
+        {
+          "name": "fcf",
+          "label": "Next year's free cash flow (1 decimal)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "How should a slowdown change more than one driver?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Go down in this order: sales, operating profit, tax, then add back depreciation and take off equipment.",
+        "Working capital uses cash only by the amount it grows."
+      ]
+    },
+    {
+      "id": "QT-C06.X6",
+      "prompt": "A supplier offers 1/15, net 45. Your bank lends at 9% a year. Should you take the discount? Separately, a firm's profit is steady while its inventory doubles. What would you check, and what happens to cash?",
+      "fields": [
+        {
+          "name": "cost",
+          "label": "Yearly cost of skipping the discount, compounded, in percent (1 decimal)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Take it or not, and what to check about the inventory",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Pay early and you give up 99 now. Pay late and you give up 100 thirty days later. What yearly rate is that?",
+        "Goods on a shelf were paid for. Does profit show that?"
+      ]
+    }
+  ]
+}

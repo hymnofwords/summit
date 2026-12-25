@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 144">
+<title>Arrival times and the decision</title>
+<line x1="40" y1="70" x2="560" y2="70" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="330" y1="30" x2="330" y2="110" stroke="var(--dg-accent)" stroke-width="3"/>
+<text x="330" y="22" font-size="13" text-anchor="middle" fill="var(--dg-accent)">decision</text>
+<circle cx="120" cy="70" r="6" fill="var(--dg-muted)"/>
+<text x="120" y="100" font-size="12" text-anchor="middle" fill="var(--dg-muted)">used</text>
+<circle cx="220" cy="70" r="6" fill="var(--dg-muted)"/>
+<text x="220" y="100" font-size="12" text-anchor="middle" fill="var(--dg-muted)">used</text>
+<circle cx="440" cy="70" r="6" fill="var(--dg-edge)"/>
+<text x="440" y="100" font-size="12" text-anchor="middle" fill="var(--dg-muted)">not yet arrived</text>
+<text x="300" y="134" font-size="12" text-anchor="middle" fill="var(--dg-muted)">placed by arrival time, not exchange time</text>
+</svg>

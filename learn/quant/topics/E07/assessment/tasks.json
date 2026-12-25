@@ -1,0 +1,81 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E07.X1",
+      "prompt": "A has 0.8 of staying and 0.2 of moving to B. B moves to A with 0.4 and stays with 0.6. Starting in A, find the chance of A after two steps and the long-run shares. Say why the long-run shares do not depend on the start.",
+      "fields": [
+        {
+          "name": "two",
+          "label": "Chance of A after two steps",
+          "type": "number"
+        },
+        {
+          "name": "longA",
+          "label": "Long-run share of A (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "longB",
+          "label": "Long-run share of B (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why do the long-run shares not depend on the start?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "After one step you are in A or in B. Follow both ways back to A.",
+        "In the long run, as many move from A to B as from B to A."
+      ]
+    },
+    {
+      "id": "QT-E07.X2",
+      "prompt": "You start with 1 chip, stop at 0 or 3, and win each round with chance 0.4. Write the equations with their boundary values and find the chance of reaching 3. Also find the chance of ruin within one round.",
+      "fields": [
+        {
+          "name": "reach",
+          "label": "Chance of reaching 3 (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "ruin",
+          "label": "Chance of ruin in the first round",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "The equations and their boundary values",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write the chance of success from 1 chip with the help of the chance from 2 chips, and the other way round.",
+        "What are the chances with 0 and with 3 chips?"
+      ]
+    },
+    {
+      "id": "QT-E07.X3",
+      "prompt": "Roll a fair four-sided die. You may keep the result or discard it and roll once more. Find the best rule and the value of the game.",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Value of the game",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "The best rule",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What is the second roll worth on average, before you roll it?",
+        "Keep a first roll only if it beats that number."
+      ]
+    }
+  ]
+}

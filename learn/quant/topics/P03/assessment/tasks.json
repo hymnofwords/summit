@@ -1,0 +1,68 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P03.X1",
+      "prompt": "With joins at probability 0.4, find the chance a queue of 1 empties before reaching 3.",
+      "title": "Queue emptiness probability",
+      "fields": [
+        {
+          "name": "probEmpty",
+          "label": "Chance queue of 1 empties before reaching 3",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Write the random-walk hitting probability with ratio q / p for a starting state between 0 and 3.",
+        "Verify the boundary values: certainty at 0 and zero chance at 3."
+      ]
+    },
+    {
+      "id": "QT-P03.X2",
+      "prompt": "No arrivals, equal removal rates. The ask has 3 orders and the bid 1. Give the chance the price ticks up, and say why this is not a trading edge yet.",
+      "title": "Depletion without arrivals",
+      "fields": [
+        {
+          "name": "probUp",
+          "label": "Chance the price ticks up",
+          "type": "number"
+        },
+        {
+          "name": "whyNotEdge",
+          "label": "Why is this not a trading edge yet?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "With no arrivals and equal removal rates, the ask must lose all its orders before the bid loses its single order.",
+        "Compare that chance with the cost of crossing the spread and fees."
+      ]
+    },
+    {
+      "id": "QT-P03.X3",
+      "prompt": "Observed depletion is much faster than the model says when queues are short. Name the failed assumption and a fix.",
+      "title": "Failed constant-rate assumption",
+      "fields": [
+        {
+          "name": "assumption",
+          "label": "Which assumption failed when thin queues deplete faster?",
+          "type": "choice",
+          "options": [
+            "Constant arrival and cancellation rates independent of queue size",
+            "Zero tick size"
+          ]
+        },
+        {
+          "name": "fix",
+          "label": "How would you repair the model?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare the observed behaviour on short queues with the constant-rate model assumption.",
+        "Estimate rates conditional on queue size and test the revised model out of sample."
+      ]
+    }
+  ]
+}

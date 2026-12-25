@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" role="img">
+<title>Abandonment tree</title>
+<rect x="40" y="70" width="120" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="100" y="97" font-size="14" text-anchor="middle" fill="var(--dg-text)">now 100</text>
+<rect x="400" y="15" width="160" height="44" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="480" y="42" font-size="14" text-anchor="middle" fill="var(--dg-text)">keep: 150</text>
+<rect x="400" y="125" width="160" height="44" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="480" y="152" font-size="14" text-anchor="middle" fill="var(--dg-text)">scrap: 80, not 60</text>
+<line x1="162.0" y1="92.0" x2="398.0" y2="37.0" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<line x1="162.0" y1="92.0" x2="398.0" y2="147.0" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="270" y="48" font-size="13" text-anchor="middle" fill="var(--dg-muted)">4/9</text>
+<text x="270" y="142" font-size="13" text-anchor="middle" fill="var(--dg-muted)">5/9</text>
+</svg>

@@ -1,0 +1,84 @@
+{
+  "topic": "J08",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "J08-C1",
+      "claim": "Performance attribution and costs.",
+      "sourceType": "book",
+      "sourceCode": "BK29.28",
+      "disposition": "reference"
+    },
+    {
+      "id": "J08-C2",
+      "claim": "Framework for systematic trading and benchmarks.",
+      "sourceType": "book",
+      "sourceCode": "BK14.14",
+      "disposition": "reference"
+    },
+    {
+      "id": "J08-C3",
+      "claim": "Brinson split with interaction is a standard convention; reconciliation verified in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J08-PBK14_15",
+      "lesson": "QT-J08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.15",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to J08: BK14.15 (Chapter Fifteen. Staunch Systems Trader) supplements the topic's primary source."
+    },
+    {
+      "id": "J08-R_BK25_02",
+      "lesson": "QT-J08.03",
+      "sourceType": "book",
+      "sourceCode": "BK25.02",
+      "disposition": "reference",
+      "claim": "QT-J08.03 (\"Factor versus residual performance\", opening section \"Remove what could be bought cheaply\") aligns with planned unit BK25.02 (Chapter 2 Evaluating Trading Strategies: Performance Measures, EPUB 2 (12_chapter2.xhtml)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J08-R_BK50_12",
+      "lesson": "QT-J08.05",
+      "sourceType": "book",
+      "sourceCode": "BK50.12",
+      "disposition": "reference",
+      "claim": "QT-J08.05 (\"Governance and overrides\", opening section \"A system still has people\") aligns with planned unit BK50.12 (Chapter 12 Evaluating Quants and Quant Strategies, PDF 253).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J08-S_BK14_13",
+      "lesson": "QT-J08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.13",
+      "disposition": "link",
+      "destination": "QT-T03",
+      "claim": "Supporting unit BK14.13 (Chapter Thirteen. Semi-automatic Trader, EPUB 13 (Autopilot_ebook-23.xhtml#_idParaDest-99)) — \"Systematic Trading · EPUB 13\". Primary teaching lives in QT-T03; J08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J08-S_BK29_29",
+      "lesson": "QT-J08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.29",
+      "disposition": "link",
+      "destination": "QT-T04",
+      "claim": "Supporting unit BK29.29 (Chapter 29: Takeaways for long-horizon investors, PDF 527) — \"Ilmanen · PDF 527\". Primary teaching lives in QT-T04; J08 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.15: Verified EPUB Chapter Fifteen. Staunch Systems Trader (OEBPS/Autopilot_ebook-25.xhtml) in quality pass."
+    }
+  ]
+}

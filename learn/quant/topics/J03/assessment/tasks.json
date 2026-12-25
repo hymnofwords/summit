@@ -1,0 +1,120 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J03.X1",
+      "prompt": "Volatilities 20% and 20%, correlation 0, weights 75% and 25%. Give the volatility and each risk share.",
+      "fields": [
+        {
+          "name": "vol",
+          "label": "Portfolio volatility",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "s1",
+          "label": "Risk share of the 75% asset",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "s2",
+          "label": "Risk share of the 25% asset",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Weight times volatility gives one number for each asset. Square and add.",
+        "The risk share is one square divided by the sum of both."
+      ]
+    },
+    {
+      "id": "QT-J03.X2",
+      "prompt": "Volatilities 8% and 24%. Give the equal-risk weights for two assets.",
+      "fields": [
+        {
+          "name": "w1",
+          "label": "Weight on the 8% asset",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "w2",
+          "label": "Weight on the 24% asset",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "The calmer asset gets more money. By what factor is it calmer?",
+        "The weights must add up to 100%."
+      ]
+    },
+    {
+      "id": "QT-J03.X3",
+      "prompt": "Three oil shares and one utility get equal budget per name. What is the oil share, and what would group-first give?",
+      "fields": [
+        {
+          "name": "byname",
+          "label": "Oil share with equal budget per name",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "bygroup",
+          "label": "Oil share with group first",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Count names first. How many of the four are oil?",
+        "Then give each group half and share it out inside the group."
+      ]
+    },
+    {
+      "id": "QT-J03.X4",
+      "prompt": "Long 300 with sensitivity 0.8 and short 100 with sensitivity 1.4. Give net and gross factor exposure.",
+      "fields": [
+        {
+          "name": "net",
+          "label": "Net factor exposure",
+          "type": "number"
+        },
+        {
+          "name": "gross",
+          "label": "Gross factor exposure",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Multiply each holding by its sensitivity.",
+        "For net, the short counts as negative. For gross it does not."
+      ]
+    },
+    {
+      "id": "QT-J03.X5",
+      "prompt": "Volatilities 10% and 30%, weights 75% and 25%. Give the portfolio volatility at correlation 0 and at correlation 1, and say why the second number matters.",
+      "fields": [
+        {
+          "name": "v0",
+          "label": "Volatility at correlation 0",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "v1",
+          "label": "Volatility at correlation 1",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Weight times volatility is the same for both assets here.",
+        "At correlation 0 add the squares. At correlation 1 simply add."
+      ]
+    }
+  ]
+}

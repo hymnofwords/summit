@@ -1,0 +1,42 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-M02.X1",
+      "prompt": "For GBM with S0 = 50, mu = 10%, sigma = 40%, T = 1 give the mean and median, and explain the difference to someone who knows only percentages.",
+      "fields": [
+        {
+          "name": "mean",
+          "label": "Mean of S_T",
+          "type": "number"
+        },
+        {
+          "name": "median",
+          "label": "Median of S_T",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The mean grows with mu. The median grows with something smaller.",
+        "Up 40% and then down 40%: where are you?"
+      ]
+    },
+    {
+      "id": "QT-M02.X2",
+      "prompt": "Apply Ito's lemma to f = e^(2W) and state its expected value at time t.",
+      "hints": [
+        "You need the first and the second derivative in W. How large is half of the second?",
+        "Take averages on both sides. The dW part averages to zero."
+      ]
+    },
+    {
+      "id": "QT-M02.X3",
+      "prompt": "A simulation of a share price produces a few negative values. Name the cause, give the fix, and say why reducing the step size is only a partial answer.",
+      "hints": [
+        "In the simple step, how large must a random fall be to take the price below zero?",
+        "A smaller step makes that rarer. Does it make it impossible?"
+      ]
+    }
+  ]
+}

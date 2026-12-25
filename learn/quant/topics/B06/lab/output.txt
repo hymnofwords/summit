@@ -1,0 +1,9 @@
+B06 arrays_lab.py PASS · loop parity, edge shapes, view/copy guard & stable variance verified
+
+worksheet returns, percent
+  slices : [5.0, 0.0, -25.0, 11.111] mean -2.222
+  np.roll: [14.286, 5.0, 0.0, -25.0, 11.111] mean 1.079
+  portfolio return, matching shapes: 0.005
+  shapes (3, 1) and (3,): (3, 3) sum 0.03
+  raw after both edits: [80.0, 84.0, 84.0, 0.0, 70.0]
+  5000 x 400 float64: 16.0 MB; 50000 x 50000: 20.0 GB

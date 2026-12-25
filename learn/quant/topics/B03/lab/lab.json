@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B03",
+  "topicId": "B03",
+  "title": "Order-preserving fill deduplication and rolling mean cross-check",
+  "prompt": "Run lab/collections_lab.py to verify ID-based deduplication (preserving order and distinct orders at the same price while rejecting conflicting duplicates), deterministic tie-break sorting, and fast deque rolling mean vs naive full recomputation.",
+  "script": "lab/collections_lab.py",
+  "checkScript": "lab/check.mjs"
+}

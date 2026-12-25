@@ -1,0 +1,46 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F08.X1": {
+      "answer": "1.4%",
+      "working": "9 - (1.2 x 5 + 0.4 x 4) = 9 - 7.6.",
+      "needs": "For example noise, a missing factor, or many funds tried.",
+      "fields": {
+        "alpha": {
+          "value": 1.4,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Multiply each premium by your exposure to it."
+            }
+          ]
+        }
+      }
+    },
+    "QT-F08.X2": {
+      "answer": "Price 99; 1.061; risk-free 1.053",
+      "working": "0.5(108 + 90) = 99; 105/99. Risk-free 1/0.95.",
+      "needs": "Higher return linked to paying more in good states.",
+      "fields": {
+        "price": {
+          "value": 99,
+          "tolerance": 0.005
+        },
+        "gross": {
+          "value": 1.06060606061,
+          "tolerance": 0.001
+        },
+        "free": {
+          "value": 1.05263157895,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-F08.X3": {
+      "answer": "Betas must differ across portfolios; error flattens the slope; missing risk, mispricing, bad benchmark or bad data",
+      "working": "Errors in variables; joint hypothesis.",
+      "needs": "Uncertainty from estimated loadings mentioned."
+    }
+  }
+}

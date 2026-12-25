@@ -1,0 +1,92 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K03.X1",
+      "prompt": "Accounts for the year to June are published on 20 September. From which date may a value signal use them?",
+      "hints": [
+        "On 30 June, could anyone read the accounts?",
+        "If they come out during the day, which session is safe?"
+      ]
+    },
+    {
+      "id": "QT-K03.X2",
+      "prompt": "Ranks 1 to 5 with 300 a side, weights proportional to rank minus the average. Give all five positions.",
+      "fields": [
+        {
+          "name": "r1",
+          "label": "Position for rank 1",
+          "type": "number"
+        },
+        {
+          "name": "r2",
+          "label": "Position for rank 2",
+          "type": "number"
+        },
+        {
+          "name": "r3",
+          "label": "Position for rank 3",
+          "type": "number"
+        },
+        {
+          "name": "r4",
+          "label": "Position for rank 4",
+          "type": "number"
+        },
+        {
+          "name": "r5",
+          "label": "Position for rank 5",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Take the average rank off each rank.",
+        "The positive ones must add up to 300. What is one step worth?"
+      ]
+    },
+    {
+      "id": "QT-K03.X3",
+      "prompt": "Long 400 with beta 1.25, short 400 with beta 0.85. Give the market exposure and the loss or gain if the market falls 5%.",
+      "fields": [
+        {
+          "name": "expo",
+          "label": "Market exposure (with sign)",
+          "type": "number"
+        },
+        {
+          "name": "pnl",
+          "label": "Gain or loss if the market falls 5% (minus for a loss)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Money times beta for each side.",
+        "You are net long. What does a falling market do to you?"
+      ]
+    },
+    {
+      "id": "QT-K03.X4",
+      "prompt": "Weights change from (+50, +50, -50, -50, 0, 0) to (+50, 0, -50, 0, +50, -50). Give the total absolute change.",
+      "fields": [
+        {
+          "name": "turn",
+          "label": "Total absolute change",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "For each share, take the new weight minus the old one and ignore the sign.",
+        "Two shares do not change at all."
+      ]
+    },
+    {
+      "id": "QT-K03.X5",
+      "prompt": "The short you want cannot be borrowed. What goes into the log?",
+      "hints": [
+        "If you leave the row out, what will the later comparison of plan and account show?",
+        "Write down what you wanted, what you got and why."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-H05.X1",
+      "prompt": "You tried 50 rules and ran 199 shuffles, repeating the whole search each time. 3 shuffles did at least as well as your real best. Give the p-value (to 4 decimals) and its resolution (to 6 decimals), and state the exchangeability assumption you relied on.",
+      "title": "Search-aware shuffle p-value",
+      "fields": [
+        {
+          "name": "pValue",
+          "label": "Empirical p-value",
+          "type": "number"
+        },
+        {
+          "name": "resolution",
+          "label": "Resolution (smallest possible step, to 6 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "assumption",
+          "label": "State the exchangeability assumption you relied on.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Include the real observed run itself in both the numerator and the denominator.",
+        "Ask what property of the return ordering allows shuffling without destroying the null."
+      ]
+    },
+    {
+      "id": "QT-H05.X2",
+      "prompt": "An annualised excess return is 3% with resampled 5th and 95th percentiles of 0.5% and 7%. Give the percentile and basic lower bounds and say what neither accounts for.",
+      "title": "Percentile vs basic bootstrap bound",
+      "fields": [
+        {
+          "name": "pctLower",
+          "label": "Percentile lower bound",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "basicLower",
+          "label": "Basic bootstrap lower bound",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "missing",
+          "label": "What does neither bound account for?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The basic bootstrap lower bound reflects the upper tail distance around the point estimate.",
+        "Think about selection bias across tried rules and future regime shifts."
+      ]
+    },
+    {
+      "id": "QT-H05.X3",
+      "prompt": "For a strategy on five assets held for weeks, describe how you would resample to get a drawdown range, keeping both time and cross-asset structure.",
+      "title": "Keeping time and cross-asset links",
+      "fields": [
+        {
+          "name": "method",
+          "label": "Which resampling preserves both time persistence and co-movement?",
+          "type": "choice",
+          "options": [
+            "Resample blocks of dates across all five assets together",
+            "Resample each asset independently row by row"
+          ]
+        },
+        {
+          "name": "details",
+          "label": "How should block length and horizon be chosen?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Draw contiguous blocks of dates rather than isolated rows so serial dependence survives.",
+        "Keep the same sampled date blocks across all five assets so crash correlations stay intact."
+      ]
+    }
+  ]
+}

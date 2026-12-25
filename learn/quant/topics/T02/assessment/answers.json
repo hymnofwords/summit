@@ -1,0 +1,67 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-T02.X1": {
+      "answer": "Weights 0.8 and 0.2, variance 0.8",
+      "working": "w = 4/(1+4); 0.64 + 4 x 0.04.",
+      "needs": "Derivation and a check.",
+      "fields": {
+        "w1": {
+          "value": 0.8,
+          "tolerance": 0.001
+        },
+        "w2": {
+          "value": 0.2,
+          "tolerance": 0.001
+        },
+        "var": {
+          "value": 0.8,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-T02.X2": {
+      "answer": "About 17%",
+      "working": "0.004 / (0.004 + 0.0199) = 0.167.",
+      "needs": "Base rate used.",
+      "fields": {
+        "post": {
+          "value": 16.736402,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 80,
+              "feedback": "80% is the chance of a flag given a bad order, not the other way round."
+            }
+          ]
+        }
+      }
+    },
+    "QT-T02.X3": {
+      "answer": "14",
+      "working": "A = 1 + A/2 + B/2; B = 1 + A/2 + C/2; C = 1 + A/2.",
+      "needs": "States and value.",
+      "fields": {
+        "tosses": {
+          "value": 14
+        }
+      }
+    },
+    "QT-T02.X4": {
+      "answer": "0.1 x exp(-2r + sigma^2) = 0.0942",
+      "working": "E[1/S_T] = (1/S) exp(-r + sigma^2); discount by exp(-r). Zero volatility gives 0.1 x exp(-0.10).",
+      "needs": "Derivation and limit.",
+      "fields": {
+        "value": {
+          "value": 0.094176,
+          "tolerance": 0.0003
+        }
+      }
+    },
+    "QT-T02.X5": {
+      "answer": "Any sound assumption with consequence and test",
+      "working": "For example a price that can jump near zero makes the payoff very large.",
+      "needs": "All three parts."
+    }
+  }
+}

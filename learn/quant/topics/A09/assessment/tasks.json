@@ -1,0 +1,43 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A09.X1",
+      "prompt": "Rule: m_t = (C_t + C_(t-1)) / 2; wanted position = 5 x 1[C_t < m_t]; order = wanted minus held; fill at the next open. Closes for days 1 to 5: 50, 48, 49, 47, 50. Opens for days 3 to 6: 48.50, 49.50, 46.50, 51.00. Explain the rule in plain words, give the signed ledger with a fee of 0.50 per order, and write pseudocode.",
+      "fields": [
+        {
+          "name": "net",
+          "label": "Final cash result after all fees",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "The rule in plain words, the signed ledger and the pseudocode",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Make one row per day. The first average needs two closes, so nothing can be decided before day 2.",
+        "An order decided after a close fills at the next open. Subtract what you already hold before you order."
+      ]
+    },
+    {
+      "id": "QT-A09.X2",
+      "prompt": "For the same rule, define the first five symbols in a short glossary and sort each number into input, chosen or fitted setting, or future outcome.",
+      "hints": [
+        "For each number ask: could I read it on my screen when I decide?",
+        "Who picked the 2 and the 5, and when?"
+      ]
+    },
+    {
+      "id": "QT-A09.X3",
+      "prompt": "A company figure for the March quarter was published on 5 May and corrected on 20 June. A backtest uses the corrected figure for a decision dated 10 April. Name every problem and say what the decision could have used.",
+      "hints": [
+        "Draw a line with three dates: 10 April, 5 May and 20 June. What was public at the first one?",
+        "There are two separate problems. One is about publishing, the other about correcting."
+      ]
+    }
+  ]
+}

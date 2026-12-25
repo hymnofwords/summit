@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-M03.X1": {
+      "answer": "2.35; 0.4 share, borrow 17.65",
+      "working": "q = 0.6; payoff 4 or 0; 0.6 x 4 / 1.02.",
+      "needs": "Both methods agree.",
+      "fields": {
+        "price": {
+          "value": 2.352941,
+          "tolerance": 0.006,
+          "misconceptions": [
+            {
+              "value": 2.4,
+              "feedback": "Discount the weighted payoff by 1.02."
+            }
+          ]
+        },
+        "shares": {
+          "value": 0.4,
+          "tolerance": 0.001
+        },
+        "borrow": {
+          "value": 17.647059,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 18,
+              "feedback": "18 is what you repay later. Borrow its value today."
+            }
+          ]
+        }
+      }
+    },
+    "QT-M03.X2": {
+      "answer": "A risk-neutral weight, not an observed frequency",
+      "working": "It reflects prices and risk attitudes.",
+      "needs": "Separates P from Q."
+    },
+    "QT-M03.X3": {
+      "answer": "Sell the call, buy 2/3 share, borrow 57.14",
+      "working": "Keep 0.48 today; end surplus is 0, 5, 0.",
+      "needs": "No state loses.",
+      "fields": {
+        "shares": {
+          "value": 0.666667,
+          "tolerance": 0.005
+        },
+        "borrow": {
+          "value": 57.142857,
+          "tolerance": 0.05
+        },
+        "keep": {
+          "value": 0.47619,
+          "tolerance": 0.006
+        }
+      }
+    }
+  }
+}

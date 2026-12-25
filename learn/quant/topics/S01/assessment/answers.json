@@ -1,0 +1,122 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S01",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-S01.X1": {
+      "explanation": "One step of 0.01 is 100 steps of 0.0001, so the price is 1,824,000 steps. The price is 182.40, and 250 x 182.40 = 45,600. A second conversion multiplies by 100 again: the price reads 18,240.00 and the money 4,560,000. The reader should set the fill aside and tell a person. A tax changes the cash. If the field is skipped or taken as zero, the books are wrong and nothing warns you. If the fill is thrown away, the shares are wrong too, because the trade did happen.",
+      "fields": {
+        "newTicks": {
+          "value": 1824000,
+          "misconceptions": [
+            {
+              "value": 182.4,
+              "feedback": "That is the price in money. The question asks for the number of small steps."
+            },
+            {
+              "value": 182400,
+              "feedback": "Compare the two step sizes again."
+            },
+            {
+              "value": 18240,
+              "feedback": "The step has changed size, so the count changes too."
+            }
+          ]
+        },
+        "money": {
+          "value": 45600,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 4560000,
+              "feedback": "Use the size of the step to turn the count into a price."
+            }
+          ]
+        },
+        "twice": {
+          "value": 4560000,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 45600,
+              "feedback": "That is the right amount. What does the second conversion do to the price?"
+            },
+            {
+              "value": 456000000,
+              "feedback": "The first conversion is correct and does not change the money."
+            }
+          ]
+        },
+        "action": {
+          "value": "aside",
+          "misconceptions": [
+            {
+              "value": "skip",
+              "feedback": "Could this field change your cash?"
+            },
+            {
+              "value": "delete",
+              "feedback": "Did the trade happen?"
+            },
+            {
+              "value": "zero",
+              "feedback": "How do you know that the tax was zero?"
+            }
+          ]
+        }
+      }
+    },
+    "QT-S01.X2": {
+      "explanation": "The column file reads 4 million x 2 x 8 bytes = 64 MB. The row file reads all 25 columns: 4 million x 25 x 8 = 800 MB. A month has 480 x 25 = 12,000 minutes, and 0.2% of them is 24. The colleague checked two totals. Prices may have been multiplied by 100 twice, IDs may have been rounded, or two quantities may have been swapped, and both totals would still agree. Compare the number of different IDs and the money, and then every record with its original, matched by ID.",
+      "fields": {
+        "columnMb": {
+          "value": 64,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 32,
+              "feedback": "You need more than one column."
+            },
+            {
+              "value": 8,
+              "feedback": "That is the number of values, in millions. How many bytes does each take?"
+            }
+          ]
+        },
+        "rowMb": {
+          "value": 800,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 64,
+              "feedback": "In a row file the other columns lie in between and are read as well."
+            },
+            {
+              "value": 100,
+              "feedback": "That is the number of values, in millions. How many bytes does each take?"
+            }
+          ]
+        },
+        "budget": {
+          "value": 24,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 0.96,
+              "feedback": "That is one day."
+            },
+            {
+              "value": 240,
+              "feedback": "Check the size of the part that may fail: 100% minus the target."
+            },
+            {
+              "value": 11976,
+              "feedback": "That is the time it must work."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

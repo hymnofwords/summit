@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170">
+<title>Cash profit against size traded</title>
+<line x1="40" y1="130" x2="400" y2="130" stroke="var(--dg-node-line)"/>
+<line x1="40" y1="20" x2="40" y2="130" stroke="var(--dg-node-line)"/>
+<path d="M40 130 C100 50 150 30 190 30 C250 30 310 70 370 130" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<line x1="190" y1="30" x2="190" y2="130" stroke="var(--dg-muted)" stroke-dasharray="4 3"/>
+<text x="190" y="22" font-size="13" text-anchor="middle" fill="var(--dg-text)">most cash</text>
+<text x="370" y="150" font-size="12" text-anchor="middle" fill="var(--dg-text)">net zero</text>
+<text x="210" y="165" font-size="12" text-anchor="middle" fill="var(--dg-muted)">size traded</text>
+<text x="48" y="26" font-size="12" fill="var(--dg-muted)">cash profit</text>
+</svg>

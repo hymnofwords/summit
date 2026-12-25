@@ -1,0 +1,100 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A02.X1",
+      "prompt": "You are long 7 contracts. The multiplier is 25 cash per point per contract. The price moves from 1,204.00 to 1,202.50. Each contract carries a fee of 2. State your cash result with its sign, and explain the direction in one sentence.",
+      "title": "Seven contracts and a falling price",
+      "fields": [
+        {
+          "name": "cash",
+          "label": "Cash result after fees",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Why does it go that way?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Find the price change first, with its sign. You are long, so do you want it to be positive?",
+        "Contracts × points × cash per point gives cash. Then each contract pays its fee."
+      ]
+    },
+    {
+      "id": "QT-A02.X2",
+      "prompt": "The tick is 0.10. You will pay at most 45.67 to buy and accept at least 45.67 to sell. Give the limit price for each case and say why they differ.",
+      "title": "Two limits from one price",
+      "fields": [
+        {
+          "name": "buyLimit",
+          "label": "Buy limit price",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "sellLimit",
+          "label": "Sell limit price",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Why do they differ?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Which prices are allowed on either side of 45.67?",
+        "For each case ask: does the rounded price still keep my promise?"
+      ]
+    },
+    {
+      "id": "QT-A02.X3",
+      "prompt": "You spend 600 at a price of 12 and 600 at a price of 30. What is your average price per unit? Show why it is not 21.",
+      "title": "Same money, two prices",
+      "fields": [
+        {
+          "name": "average",
+          "label": "Average price per unit",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Why is it not 21?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "How many units did each 600 buy?",
+        "The average price is all the money divided by all the units."
+      ]
+    },
+    {
+      "id": "QT-A02.X4",
+      "prompt": "A report says a short position of 4 contracts, multiplier 100, made +1.5 when the price rose 1.5 points. Name every error and give the correct figure before fees.",
+      "title": "Repair the report",
+      "fields": [
+        {
+          "name": "correct",
+          "label": "Correct result before fees",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Every error in the report",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "A short position wants the price to fall. What did it do?",
+        "Points are not money yet. What turns them into money?"
+      ]
+    }
+  ]
+}

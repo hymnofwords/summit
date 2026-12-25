@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-J08.X1": {
+      "answer": "Gap 1.8: allocation -0.2, selection 2.0, interaction 0.0",
+      "working": "Index 5, portfolio 6.8. Allocation (-0.1)(1) + (0.1)(-1) = -0.2. Selection 0.5 x 2 + 0.5 x 2 = 2. Interaction (-0.1)(2) + (0.1)(2) = 0.",
+      "needs": "Reconciliation.",
+      "fields": {
+        "gap": {
+          "value": 1.8,
+          "tolerance": 0.001
+        },
+        "alloc": {
+          "value": -0.2,
+          "tolerance": 0.001
+        },
+        "select": {
+          "value": 2,
+          "tolerance": 0.001
+        },
+        "inter": {
+          "value": 0,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-J08.X2": {
+      "answer": "1%",
+      "working": "7 - 3 - 4 + 1.",
+      "needs": "Short record, missing factors, rare risk.",
+      "fields": {
+        "resid": {
+          "value": 1,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": -1,
+              "feedback": "The momentum loading is negative, so momentum took 1% away. Subtract that contribution with its sign."
+            }
+          ]
+        }
+      }
+    },
+    "QT-J08.X3": {
+      "answer": "All overrides logged in advance with a shadow system result",
+      "working": "Sum of actual minus system over every override on matching dates.",
+      "needs": "No selection of cases."
+    }
+  }
+}

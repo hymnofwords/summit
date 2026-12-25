@@ -1,0 +1,22 @@
+{
+  "id": "QT-A01.LAB",
+  "title": "Interactive Trade-Ticket Simulator",
+  "prompt": "Act out buying shares with counters, watch buying power reserve without moving ownership, execute a partial fill, and cancel the remainder. Change starting cash, limit price, quantity, fill size, or fee—or inject a duplicate fill or limit breach to watch the ledger catch it.",
+  "fixtureId": "DS00",
+  "defaults": {
+    "buyerCash": 100,
+    "sellerUnits": 2,
+    "orderQty": 2,
+    "limitPrice": 7,
+    "fillQty": 1,
+    "fillPrice": 7,
+    "fee": 0,
+    "laterSalePrice": 6.5
+  },
+  "scenarios": [
+    { "id": "partial_cancel", "label": "Pilot: fill 1, cancel rest", "fillQty": 1, "cancelRest": true, "duplicateFill": false, "limitBreach": false },
+    { "id": "full_fill", "label": "Run 2: fill both shares", "fillQty": 2, "cancelRest": false, "duplicateFill": false, "limitBreach": false },
+    { "id": "dup_fill", "label": "Fault: replay duplicate fill", "fillQty": 1, "cancelRest": true, "duplicateFill": true, "limitBreach": false },
+    { "id": "limit_breach", "label": "Fault: fill above buy limit", "fillQty": 1, "cancelRest": false, "duplicateFill": false, "limitBreach": true }
+  ]
+}

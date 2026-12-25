@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-K01.X1": {
+      "answer": "+0.6; 9.6%",
+      "working": "0.4 x 3 - 0.6; 60 x 2 x 0.08%.",
+      "needs": "A flip counts 2 units.",
+      "fields": {
+        "avg": {
+          "value": 0.6,
+          "tolerance": 0.001
+        },
+        "cost": {
+          "value": 9.6,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 4.8,
+              "feedback": "A flip from long to short trades two units, not one."
+            }
+          ]
+        }
+      }
+    },
+    "QT-K01.X2": {
+      "answer": "About 6.6 periods; close after a few half-lives",
+      "working": "ln 0.5 / ln 0.9.",
+      "needs": "A time, loss or event exit fixed in advance.",
+      "fields": {
+        "half": {
+          "value": 6.578813,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 6.931472,
+              "feedback": "That is the continuous-time formula. Here the gap shrinks by a factor of 0.9 each period."
+            }
+          ]
+        }
+      }
+    },
+    "QT-K01.X3": {
+      "answer": "Signal using the same return; full-sample scaling",
+      "working": "Also trading at the signal price with no delay.",
+      "needs": "Identifies two concrete timing or matched-baseline faults to test first."
+    }
+  }
+}

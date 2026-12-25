@@ -1,0 +1,75 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-O02.X1",
+      "prompt": "Price a caplet: notional 2,000,000, period 0.5 year, forward 3%, strike 3%, Black volatility 25%, fixing in 1 year, discount factor to payment 0.96. Give the value and the approximate normal volatility.",
+      "title": "ATM caplet price",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Caplet value",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "normalBp",
+          "label": "Approximate normal volatility",
+          "type": "number",
+          "unit": "bp"
+        }
+      ],
+      "hints": [
+        "Use the fixing time for the option volatility factor and discount from the payment date.",
+        "For an at-the-money caplet, normal volatility is approximated by Black vol times the forward rate."
+      ]
+    },
+    {
+      "id": "QT-O02.X2",
+      "prompt": "A forward rate is -0.1%. Explain what a lognormal pricer must do, one alternative, and what else its quote must carry.",
+      "title": "Negative forward rate",
+      "fields": [
+        {
+          "name": "action",
+          "label": "What must a lognormal (Black) pricer do with F = −0.1%?",
+          "type": "choice",
+          "options": [
+            "Refuse the input and use a normal or shifted lognormal model",
+            "Replace -0.1% with 0.01% inside Black"
+          ]
+        },
+        {
+          "name": "details",
+          "label": "What extra metadata must a volatility quote carry?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Check what the natural logarithm does when given a negative forward rate.",
+        "Name a model that allows zero or negative rates and any shift parameter the quote needs."
+      ]
+    },
+    {
+      "id": "QT-O02.X3",
+      "prompt": "A quanto forward has foreign forward 50, correlation -0.5 between the asset and X (home currency per foreign unit), asset volatility 30%, X volatility 12%, maturity 1 year. Give the value and explain the direction.",
+      "title": "Quanto forward adjustment",
+      "fields": [
+        {
+          "name": "quantoForward",
+          "label": "Quanto forward price",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Explain the sign of the adjustment under this FX quotation.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Watch the sign of the correlation inside the quanto drift adjustment.",
+        "Ask whether the asset pays more in home currency when its foreign price is high or low."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 130">
+<title>Quantity and price go into a script which prints the order value</title>
+<rect x="20" y="14" width="150" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="95" y="40" font-size="15" text-anchor="middle" fill="var(--dg-text)">quantity: 40</text>
+<rect x="20" y="74" width="150" height="42" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="95" y="100" font-size="15" text-anchor="middle" fill="var(--dg-text)">price: 12.50</text>
+<line x1="170" y1="35" x2="238" y2="58" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="238,58 231.6,51.7 229.1,59.1" fill="var(--dg-edge)"/>
+<line x1="170" y1="95" x2="238" y2="72" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="238,72 229.1,70.9 231.6,78.3" fill="var(--dg-edge)"/>
+<rect x="240" y="40" width="130" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="305" y="70" font-size="15" text-anchor="middle" fill="var(--dg-text)">ticket.py</text>
+<line x1="370" y1="65" x2="418" y2="65" stroke="var(--dg-edge)" stroke-width="2"/><polygon points="418,65 409.9,61.1 409.9,68.9" fill="var(--dg-edge)"/>
+<rect x="420" y="40" width="180" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.6"/>
+<text x="510" y="70" font-size="14" text-anchor="middle" fill="var(--dg-text)">Order value: 500.00</text>
+</svg>

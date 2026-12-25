@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J07.X1",
+      "prompt": "Assets 2,000,000, loan 1,700,000 at 85% advance, cash 80,000. Prices fall 4% and then the advance drops to 75%. Give both calls, the shortfall and your own money at the end.",
+      "fields": [
+        {
+          "name": "call1",
+          "label": "First call",
+          "type": "number"
+        },
+        {
+          "name": "call2",
+          "label": "Second call",
+          "type": "number"
+        },
+        {
+          "name": "short",
+          "label": "Shortfall",
+          "type": "number"
+        },
+        {
+          "name": "own",
+          "label": "Your own money at the end",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "After each step ask: how much may the loan be now? The call is what is above that.",
+        "Pay the first call from cash. What is left for the second?"
+      ]
+    },
+    {
+      "id": "QT-J07.X2",
+      "prompt": "For the start of that account, find the price fall that exhausts cash with the advance unchanged at 85%.",
+      "fields": [
+        {
+          "name": "fall",
+          "label": "Price fall that uses up the cash",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "If prices fall by x, the allowed loan falls by 85% of assets times x.",
+        "Set that equal to the cash."
+      ]
+    },
+    {
+      "id": "QT-J07.X3",
+      "prompt": "Write an escalation and restart rule for a breached cash limit, naming who may act, who may approve and what evidence is needed to resume.",
+      "hints": [
+        "Reducing risk should be quick. Taking it again should not. Who may do each?",
+        "Name the evidence that somebody could check, not a feeling that things are better."
+      ]
+    }
+  ]
+}

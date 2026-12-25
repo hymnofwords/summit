@@ -1,0 +1,33 @@
+{
+  "id": "R03",
+  "appId": "QT-R03",
+  "area": "R",
+  "title": "Regularisation and flexible baselines",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 23,
+  "requires": [
+    "R02",
+    "D10"
+  ],
+  "summary": "Hold a noisy regression back before trying anything larger. See why a steady model can beat a flexible one, work out ridge and lasso weights by hand, compare picking inputs with combining them, bend curves gently, and tune inside two time-ordered loops with a comparison after costs.",
+  "figures": [
+    {
+      "file": "figures/ridge-vs-lasso.svg",
+      "alt": "Side-by-side geometry of L2 Ridge circle constraint versus L1 Lasso diamond constraint showing why Lasso drives small noisy weights strictly to zero while Ridge shrinks correlated weights together."
+    },
+    {
+      "file": "figures/bias-variance-nested.svg",
+      "alt": "Bias-variance U-curve plotting training error falling toward zero while out-of-sample error bottoms out at moderate complexity and climbs again from overfitting, with a note to refit scaling, feature selection, and knots strictly inside every training fold."
+    }
+  ],
+  "exitCheck": "Feature selection, scaling and knot choice are refitted inside each fold. Report economic value after cost.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

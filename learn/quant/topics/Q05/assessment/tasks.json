@@ -1,0 +1,88 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-Q05.X1",
+      "prompt": "Venue X offers 20.010 with fee 0.004; venue Y offers 20.012 with rebate 0.001. Which is cheaper for a buyer and what else do you weigh?",
+      "title": "Maker-taker effective price",
+      "fields": [
+        {
+          "name": "cheaper",
+          "label": "Which venue is cheaper for a buyer?",
+          "type": "choice",
+          "options": [
+            "Venue Y",
+            "Venue X"
+          ]
+        },
+        {
+          "name": "effX",
+          "label": "Effective price on venue X",
+          "type": "number"
+        },
+        {
+          "name": "effY",
+          "label": "Effective price on venue Y",
+          "type": "number"
+        },
+        {
+          "name": "otherFactors",
+          "label": "What else must you weigh?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Add fees and subtract rebates from each venue’s quoted ask before comparing.",
+        "Also consider displayed depth, fill chance, and latency risk."
+      ]
+    },
+    {
+      "id": "QT-Q05.X2",
+      "prompt": "Leg 1 has filled 1,000; the hedge ratio is 1.5 shares of leg 2 per share of leg 1 and 600 of leg 1 are hedged. How many leg 2 shares are still needed and what do you do if the hedge venue halts?",
+      "title": "Unhedged leg remainder",
+      "fields": [
+        {
+          "name": "neededLeg2",
+          "label": "Leg 2 shares still needed",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "haltAction",
+          "label": "What do you do if the hedge venue halts?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply total filled leg-1 shares by the hedge ratio to get total leg-2 shares needed.",
+        "Subtract what is already hedged, then state your stop/fallback action if the hedge venue halts."
+      ]
+    },
+    {
+      "id": "QT-Q05.X3",
+      "prompt": "A backtest earns steadily from crossed quotes across two feeds. List three checks.",
+      "title": "Cross-venue arbitrage checks",
+      "fields": [
+        {
+          "name": "checks",
+          "label": "Required checks on crossed-quote backtest profits",
+          "type": "choice",
+          "options": [
+            "Timestamps, latency/delay, displayed size, leg risk, fees, and halts",
+            "Backtest Sharpe ratio alone"
+          ]
+        },
+        {
+          "name": "details",
+          "label": "Describe three checks.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Verify both quote timestamps share one clock and include travel delay.",
+        "Check displayed sizes, leg-fill risk, fees, and venue halts before believing any spread."
+      ]
+    }
+  ]
+}

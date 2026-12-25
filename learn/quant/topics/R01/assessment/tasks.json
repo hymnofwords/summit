@@ -1,0 +1,106 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R01",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R01.X1",
+      "title": "A short trade with uneven barriers",
+      "kind": "transfer",
+      "prompt": "The primary model says SHORT at bar 14, at a price of 80. The volatility known at that moment is 2.5%. The profit multiplier is 2, the stop multiplier is 1 and the time limit is 6 bars. The price then reaches the profit barrier first, during bar 17, and that bar does not touch the stop. Place the barriers for the short trade and complete the row.",
+      "fields": [
+        {
+          "name": "profit",
+          "label": "Profit barrier",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "stop",
+          "label": "Stop barrier",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "limit",
+          "label": "Last bar allowed by the time limit",
+          "type": "integer",
+          "unit": "bar"
+        },
+        {
+          "name": "labelEnd",
+          "label": "First bar at which this label may be used",
+          "type": "integer",
+          "unit": "bar"
+        },
+        {
+          "name": "meta",
+          "label": "Meta-label",
+          "type": "integer",
+          "unit": "0 or 1"
+        },
+        {
+          "name": "policy",
+          "label": "Suppose bar 17 had touched both barriers. What would you record, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "A short trade earns when the price falls, so its profit barrier is below the entry.",
+        "Barrier distance = price × volatility × multiplier.",
+        "The label is known at the first touch, not at the time limit."
+      ],
+      "rubric": [
+        "Says that the high and low of a bar do not reveal their order.",
+        "Records unknown, or a loss under the cautious policy. It does not record a profit.",
+        "Says the policy must be fixed before seeing the results."
+      ]
+    },
+    {
+      "id": "QT-R01.X2",
+      "title": "Find the wrong row in a label table",
+      "kind": "transfer",
+      "prompt": "Four trades start at bar 0 at a price of 50. The barriers are 52 and 48, and the time limit is 3 bars. The highs and lows of each bar are listed as high/low. P (long): 51/49, then 52.5/50. Recorded: won, known at bar 2. Q (long): 51/49.5, then 52.4/47.6. Recorded: won, known at bar 2. R (short): 50.5/49, then 49.5/47.9. Recorded: won, known at bar 2. S (long): 51/49, then 51.5/49.2, then 51/49.5. Recorded: time ran out, known at bar 3. Your policy marks unclear rows as unknown and leaves them out.",
+      "fields": [
+        {
+          "name": "wrong",
+          "label": "Which row was recorded wrongly?",
+          "type": "choice",
+          "options": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ]
+        },
+        {
+          "name": "usable",
+          "label": "After correcting it, how many of the four rows may be used for training at the close of bar 2?",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "metaS",
+          "label": "Meta-label of S at bar 3 (1 only if the profit barrier was reached)",
+          "type": "integer",
+          "unit": "0 or 1"
+        },
+        {
+          "name": "why",
+          "label": "Explain the mistake, and say how you would find out how often it happens in the full table.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For every bar ask two separate questions: is the high at or above 52, and is the low at or below 48?",
+        "A row may be used only if its answer is clear and was known by bar 2."
+      ],
+      "rubric": [
+        "Names the bar of Q that touches both barriers and says the order is not visible.",
+        "Changes the record to unknown and does not switch it to a loss without a policy.",
+        "Gives a count over the whole table, for example high at or above the upper barrier and low at or below the lower one."
+      ]
+    }
+  ]
+}

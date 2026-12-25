@@ -1,0 +1,73 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D04.X1",
+      "prompt": "You hold 4 of P and are short 2 of Q, priced 25 and 40. Give net and gross value, and say whether value plus a fixed account charge is linear in the holdings.",
+      "fields": [
+        {
+          "name": "net",
+          "label": "Net value",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "gross",
+          "label": "Gross value",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Is value plus a fixed account charge linear in the holdings?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For net, a short counts as negative. For gross, ignore the sign.",
+        "Double the holdings. Does the whole amount double, with the fixed charge in it?"
+      ]
+    },
+    {
+      "id": "QT-D04.X2",
+      "prompt": "Find the cosine between (3, 4) and (4, 3). Then explain why rescaling only the first coordinate would change it.",
+      "fields": [
+        {
+          "name": "cosine",
+          "label": "Cosine between the two vectors (2 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why would rescaling only the first coordinate change it?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Multiply matching coordinates and add. Then divide by the two lengths.",
+        "Double the first coordinate of both vectors and compare the new cosine."
+      ]
+    },
+    {
+      "id": "QT-D04.X3",
+      "prompt": "A colleague holds funds with responses (1, 2), (2, 1) and (3, 3) to two drivers and calls this three independent sources of return. Give the rank and prove your answer with one equation.",
+      "fields": [
+        {
+          "name": "rank",
+          "label": "Rank of the three responses",
+          "type": "integer"
+        },
+        {
+          "name": "why",
+          "label": "Prove the rank with one equation",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Can you make one fund out of the other two?",
+        "Rank counts the directions that are really different."
+      ]
+    }
+  ]
+}

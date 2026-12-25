@@ -1,0 +1,34 @@
+{
+  "id": "K01",
+  "appId": "QT-K01",
+  "version": 1,
+  "title": "Momentum versus reversal",
+  "needs": [
+    "H03",
+    "J01",
+    "I03"
+  ],
+  "skill": "State whether a rule bets on moves continuing or undoing, set its horizon and exits, and compare the two fairly after costs.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "reviewed",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "date": "2026-12-24",
+    "checks": [
+      "independent_read",
+      "hints_and_answers_recounted",
+      "svgs_inspected_dark_light",
+      "source_opening_verified"
+    ],
+    "remainingOpen": "Human beginner read-through (§11.7) remains open."
+  }
+}

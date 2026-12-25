@@ -1,0 +1,103 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "L08",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-L08.X1",
+      "title": "Size a spread and find the cash it can demand",
+      "kind": "transfer",
+      "prompt": "You want to buy 1 contract of A and sell a whole number of B. One A has a dollar volatility of 2,400 and a standalone margin of 7,500. One B has a dollar volatility of 700 and a standalone margin of 1,900. The broker currently asks for only 3,000 for the whole spread. Choose the number of B that leaves the smallest amount in a shared shock, then fill in the other figures for that spread.",
+      "fields": [
+        {
+          "name": "contractsB",
+          "label": "Contracts of B to sell",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "residual",
+          "label": "Signed dollar volatility left over",
+          "type": "number",
+          "unit": "USD"
+        },
+        {
+          "name": "missingB",
+          "label": "Dollar volatility held if A fills and B does not",
+          "type": "number",
+          "unit": "USD"
+        },
+        {
+          "name": "margin",
+          "label": "Margin with no offset between the legs",
+          "type": "number",
+          "unit": "USD"
+        },
+        {
+          "name": "why",
+          "label": "Why is 3,000 the wrong figure to plan your cash with?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Divide the dollar volatility of A by that of B, then test the whole numbers on both sides of the result.",
+        "Left over = dollar volatility of A minus the total for the B contracts. Keep the sign.",
+        "Without offsets every contract is charged its own margin."
+      ],
+      "rubric": [
+        "Says that the broker can withdraw the offset, typically when markets are stressed.",
+        "Says that the offset does not apply while a leg is missing.",
+        "Mentions that losses must be paid on top of the margin."
+      ]
+    },
+    {
+      "id": "QT-L08.X2",
+      "title": "Check a colleague's butterfly note",
+      "kind": "transfer",
+      "prompt": "A colleague trades three contracts that expire in 3, 6 and 12 months, with weights +1, −2, +1. The fee is 2.00 per contract per side. The note says: \"Level and slope both cancel, so only curvature is left. Three legs, so fees are 6.00 for the round trip.\" Test the note with two moves: (a) every price rises by 1.5 points; (b) every price rises by 0.10 point per month to expiry. One point is worth 1.",
+      "fields": [
+        {
+          "name": "level",
+          "label": "Result of move (a), before fees",
+          "type": "number",
+          "unit": "points"
+        },
+        {
+          "name": "slope",
+          "label": "Result of move (b), before fees",
+          "type": "number",
+          "unit": "points"
+        },
+        {
+          "name": "fees",
+          "label": "Fees for the round trip",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "near",
+          "label": "To cancel level and slope with 1 contract of the 12-month, how many of the 3-month must you buy?",
+          "type": "integer",
+          "unit": "contracts"
+        },
+        {
+          "name": "verdict",
+          "label": "Which parts of the note are wrong, and what would you write instead?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For move (b) the price changes are 3, 6 and 12 times 0.10.",
+        "Count contracts, not legs. Then count both the opening and the closing trade.",
+        "Let the near wing be a and the belly be b. Level cancels when a + 1 = b. Slope cancels when 3a + 12 = 6b."
+      ],
+      "rubric": [
+        "Says the slope claim is wrong and links it to the unequal spacing (3, 6, 12).",
+        "Says the level claim is right.",
+        "Corrects the fee by counting four contracts, both ways.",
+        "Gives weights that cancel both moves, or explains how to find them."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R09",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R09.X1",
+      "title": "A gap and three running times",
+      "kind": "transfer",
+      "prompt": "(a) For a small portfolio, a calculation that allows fractions gives 21.0, checking every allowed whole-number choice gives 18.5, and a quick method gives 17.2. (b) 240 tasks take 0.25 milliseconds each. Handing over a package costs 3 milliseconds. There are 6 workers, and each handles its own packages.",
+      "fields": [
+        {
+          "name": "gap",
+          "label": "Exact gap of the quick method",
+          "type": "number",
+          "unit": "gain"
+        },
+        {
+          "name": "serial",
+          "label": "One worker, no packages",
+          "type": "number",
+          "unit": "ms"
+        },
+        {
+          "name": "fine",
+          "label": "Six workers, one task per package",
+          "type": "number",
+          "unit": "ms"
+        },
+        {
+          "name": "coarse",
+          "label": "Six workers, 6 packages of 40 tasks",
+          "type": "number",
+          "unit": "ms"
+        },
+        {
+          "name": "why",
+          "label": "A colleague says: \"With 64 processors this will take one millisecond.\" What do you answer?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The gap compares two portfolios that you could really hold.",
+        "Total work = tasks × time per task + packages × overhead. Then divide by the number of workers."
+      ],
+      "rubric": [
+        "Names the overhead: at least 3 ms for each worker's package.",
+        "Concludes that one millisecond is impossible here.",
+        "Asks for a measurement of the whole job."
+      ]
+    },
+    {
+      "id": "QT-R09.X2",
+      "title": "Fifty times faster",
+      "kind": "transfer",
+      "prompt": "A nightly job takes 90 seconds: 30 to load data and 60 to calculate. A supplier's card does the calculation 50 times faster. Moving the data to the card takes 9 seconds, and loading stays the same. On a small case where the best gain is known to be 60.0, the supplier's method finds 57.0, and your present program finds 60.0. The brochure says: \"50 times faster, same results.\"",
+      "fields": [
+        {
+          "name": "total",
+          "label": "Total time with the card",
+          "type": "number",
+          "unit": "s"
+        },
+        {
+          "name": "speed",
+          "label": "Speed-up of the whole job (old time ÷ new time)",
+          "type": "number",
+          "unit": "times"
+        },
+        {
+          "name": "gap",
+          "label": "Gap of the supplier's method on the small case",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "claim",
+          "label": "Which statement do the figures support?",
+          "type": "choice",
+          "options": [
+            "50 times faster, same results",
+            "About twice as fast, with a worse result on the small case",
+            "Slower than before"
+          ]
+        },
+        {
+          "name": "next",
+          "label": "What would you measure next, and where could you save time without the card?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Add load, move and calculate.",
+        "Percent gap = (best − found) ÷ best."
+      ],
+      "rubric": [
+        "Asks for whole-job time at several sizes, with memory and cost.",
+        "Asks for more cases with a known best answer, because one gap is not enough.",
+        "Names loading or moving data as the place where time can be saved."
+      ]
+    }
+  ]
+}

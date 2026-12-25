@@ -1,0 +1,10 @@
+hand_ols: beta=[3.0, 1.5] later_mse=1.417
+hand_ridge4: beta=[1.5, 0.75] later_mse=0.229
+hand_lasso12: beta=[1.5, 0.0] later_mse=0.417
+hand_ridge4_x1_times_10: beta1_in_old_unit=2.970
+hand_model_A: rmse=22.7bp gross=170bp units=11 net=-160bp
+hand_model_B: rmse=30.2bp gross=50bp units=1 net=20bp
+test_mse: OLS=3.160 Ridge=2.394 Lasso=2.181
+zeros: Ridge=0/20 Lasso=15/20 knots_fold_local=[-0.74, 0.01, 0.7]
+after_cost: noisy(rmse=0.0077, turn=0.98, netSR=1.12) vs steady(rmse=0.0096, turn=0.003, netSR=1.24)
+R03 reg_lab.py PASS

@@ -1,0 +1,64 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E11.X1",
+      "prompt": "For x = 1, 2, 3, 4 the values of y are 2, 4, 3, 90. Give Spearman's correlation and Kendall's tau, and say why Pearson's correlation is the odd one out.",
+      "fields": [
+        {
+          "name": "spearman",
+          "label": "Spearman's correlation (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "tau",
+          "label": "Kendall's tau (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Why is the Pearson correlation the odd one out?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Replace the values of y by their ranks.",
+        "For tau, go through all six pairs. How many have the same order in x and y?"
+      ]
+    },
+    {
+      "id": "QT-E11.X2",
+      "prompt": "Two risk models have identical margins and similar correlation. Describe how you would compare their joint exceedances, including the uncertainty, and why a correlation matrix cannot settle the question.",
+      "hints": [
+        "Bring both models to the same scale by using ranks instead of values.",
+        "Count the days on which both are in their worst few percent. How many such days do you have?"
+      ]
+    },
+    {
+      "id": "QT-E11.X3",
+      "prompt": "Model A has 1 parameter and log likelihood -52; model B has 4 and -50. Compare by AIC and name two further checks, given that both models are probably wrong.",
+      "fields": [
+        {
+          "name": "aicA",
+          "label": "AIC of model A",
+          "type": "number"
+        },
+        {
+          "name": "aicB",
+          "label": "AIC of model B",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Two further checks, given that both models are probably wrong",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "AIC charges 2 for each parameter and takes off twice the log likelihood. Lower is better.",
+        "If both are wrong, what would you look at that a single number cannot show?"
+      ]
+    }
+  ]
+}

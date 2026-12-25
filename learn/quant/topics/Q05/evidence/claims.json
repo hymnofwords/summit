@@ -1,0 +1,99 @@
+{
+  "topic": "Q05",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting. Market conduct rules are described generally and differ by jurisdiction. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "Q05-C1",
+      "claim": "Execution of correlated assets.",
+      "sourceType": "book",
+      "sourceCode": "BK20.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q05-C2",
+      "claim": "Execution using order imbalance.",
+      "sourceType": "book",
+      "sourceCode": "BK20.12",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q05-C3",
+      "claim": "Fragmentation and market quality.",
+      "sourceType": "book",
+      "sourceCode": "BK19.22",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q05-C4",
+      "claim": "Latency and execution infrastructure.",
+      "sourceType": "book",
+      "sourceCode": "BK50.14",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q05-PBK50_13",
+      "lesson": "QT-Q05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.13",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to Q05: BK50.13 (Chapter 13 An Introduction to High-Speed and High-Frequency Trading) supplements the topic's primary source."
+    },
+    {
+      "id": "Q05-PBK50_15",
+      "lesson": "QT-Q05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.15",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to Q05: BK50.15 (Chapter 15 High-Frequency Trading) supplements the topic's primary source."
+    },
+    {
+      "id": "Q05-PBK50_16",
+      "lesson": "QT-Q05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.16",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to Q05: BK50.16 (Chapter 16 Looking to the Future of Quant Trading) supplements the topic's primary source."
+    },
+    {
+      "id": "Q05-S_BK50_A",
+      "lesson": "QT-Q05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.A",
+      "disposition": "link",
+      "destination": "QT-C04",
+      "claim": "Supporting unit BK50.A (HFT controversies, PDF 328) — \"Narang · PDF 328\". Primary teaching lives in QT-C04; Q05 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.13: Spot-checked Ch 13 High-Speed and High-Frequency Trading opening (PDF p275) in Wave 4.",
+      "pagesRead": [
+        275
+      ]
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.15: Spot-checked Ch 15 High-Frequency Trading opening (PDF p303) in Wave 4.",
+      "pagesRead": [
+        303
+      ]
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.16: Verified Chapter 16 Looking to the Future of Quant Trading opening (PDF p317) in quality pass.",
+      "pagesRead": [
+        317
+      ]
+    }
+  ]
+}

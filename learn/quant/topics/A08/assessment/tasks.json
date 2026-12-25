@@ -1,0 +1,43 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A08.X1",
+      "prompt": "Turn 'shares usually do well before holidays' into a hypothesis card another person could use to reject it. Include a reason, a rival explanation, known-at times, a benchmark, a horizon, costs and at least two numerical rejection lines.",
+      "hints": [
+        "Begin with who might buy before a holiday, and why. Then name a dull reason that would give the same numbers.",
+        "A rejection line needs a number and a date range. Could a stranger apply yours without asking you anything?"
+      ]
+    },
+    {
+      "id": "QT-A08.X2",
+      "prompt": "A colleague tried 10 unrelated ideas, each with a 5% chance of passing by luck if useless, and reports the one that passed. If all ten are useless, what was the chance of at least one pass, and what should the report also contain?",
+      "fields": [
+        {
+          "name": "atLeast",
+          "label": "Chance of at least one pass by luck, in percent",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "What else should the report contain?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out the chance that one useless idea fails. Then the chance that all ten fail.",
+        "If you only saw the winner, what would you not know about the other nine?"
+      ]
+    },
+    {
+      "id": "QT-A08.X3",
+      "prompt": "A rule was chosen after looking at the chart, then made money the next month. Place it in the process and outcome grid and say what you would do before trusting it.",
+      "hints": [
+        "Judge two things separately: how the rule was chosen, and how the month turned out.",
+        "Which data has this rule not touched yet?"
+      ]
+    }
+  ]
+}

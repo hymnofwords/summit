@@ -1,0 +1,42 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-J09.X1": {
+      "answer": "-2.4%",
+      "working": "z = -2, times 1.2%.",
+      "needs": "For example correlation change or unseen shocks.",
+      "fields": {
+        "scen": {
+          "value": -2.4,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -6.666667,
+              "feedback": "Scale by today's volatility over the volatility then: 1.2 / 2."
+            }
+          ]
+        }
+      }
+    },
+    "QT-J09.X2": {
+      "answer": "Not acceptable: count only slightly high, but clustered and severe",
+      "working": "Expected 2.5.",
+      "needs": "Count, timing and severity each addressed."
+    },
+    "QT-J09.X3": {
+      "answer": "About 6.58 and 8.83 million",
+      "working": "2.326 x sqrt(8) and 2.326 x sqrt(14.4).",
+      "needs": "Tail dependence or concentration scenario.",
+      "fields": {
+        "c0": {
+          "value": 6.579905,
+          "tolerance": 0.02
+        },
+        "c8": {
+          "value": 8.827869,
+          "tolerance": 0.02
+        }
+      }
+    }
+  }
+}

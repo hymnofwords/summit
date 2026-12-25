@@ -1,0 +1,96 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B05",
+  "contentVersion": 1,
+  "version": 3,
+  "tasks": [
+    {
+      "id": "QT-B05.X1",
+      "title": "Check open quantities and atomic rollback state",
+      "kind": "transfer",
+      "prompt": "A SQLite database holds two orders: ORD-A (qty 10) and ORD-B (qty 6). Batch 1 inserts F1 (ORD-A, qty 4) and F2 (ORD-A, qty 3) cleanly and commits. Batch 2 starts a transaction, inserts F3 (ORD-B, qty 2), then crashes before F4 (ORD-B, qty 1), triggering ROLLBACK. Report: (1) filled qty for ORD-A, (2) open qty for ORD-B shown by a LEFT JOIN + COALESCE query, (3) total rows in fills after the crash, and (4) total rows in fills after Batch 2 is retried cleanly twice.",
+      "fields": [
+        {
+          "name": "ordAFilled",
+          "label": "ORD-A filled qty",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "ordBOpenAfterCrash",
+          "label": "ORD-B open qty after Batch 2 rolls back",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "fillsAfterCrash",
+          "label": "Total rows in fills right after rollback",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "fillsAfterDoubleRetry",
+          "label": "Total rows in fills after Batch 2 retries cleanly twice",
+          "type": "number",
+          "unit": "rows"
+        },
+        {
+          "name": "whyLeftJoin",
+          "label": "In one sentence, why must the open-quantity query use LEFT JOIN instead of INNER JOIN?",
+          "type": "text",
+          "placeholder": "Explain what happens to ORD-B..."
+        }
+      ],
+      "hints": [
+        "Only committed transactions survive a crash; sum the fills inside Batch 1 for ORD-A.",
+        "Batch 2 rolled back completely, so none of its uncommitted rows remain in the database after the crash.",
+        "An idempotent retry checks the primary key and payload, so running a clean Batch 2 twice stores each fill only once."
+      ],
+      "rubric": [
+        "Says that ORD-B has no stored fills after the rollback, so INNER JOIN would leave it out of the report.",
+        "Says why that matters: the order is still live and can still fill."
+      ]
+    },
+    {
+      "id": "QT-B05.X2",
+      "title": "A report with too many fills",
+      "kind": "transfer",
+      "prompt": "Order Z-1 is a purchase of 20 shares. It has three fills, of 6, 4 and 5 shares. The `messages` table holds four status messages for the same order.\n\nA colleague writes one query that joins `orders` to `fills` and also to `messages`, groups by order, and calculates `o.qty - SUM(f.qty)` as the open quantity.\n\n(a) How many joined rows does Z-1 have before grouping?\n\n(b) What filled quantity does the query report, and what is the true open quantity?\n\n(c) The colleague suggests `SUM(DISTINCT f.qty)` as the repair. Judge that idea and give a better one.",
+      "fields": [
+        {
+          "name": "joinedRows",
+          "label": "Joined rows for Z-1 before grouping",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "reportedFilled",
+          "label": "Filled quantity the query reports",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "trueOpen",
+          "label": "True open quantity of Z-1",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "repair",
+          "label": "Is SUM(DISTINCT f.qty) a safe repair? What would you do?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Each fill row is paired with each message row of the same order.",
+        "Every fill quantity appears once for each message.",
+        "What would SUM(DISTINCT ...) do with two real fills of the same size?"
+      ],
+      "rubric": [
+        "Says that DISTINCT works on values, not on fills, so two real fills of the same size would be counted once.",
+        "Notes that it gives the right number here only because the three sizes happen to differ.",
+        "Gives a repair that adds up fills per order first, in a subquery or CTE, and then joins the one-row total (or leaves messages out)."
+      ]
+    }
+  ]
+}

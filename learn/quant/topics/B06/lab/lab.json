@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B06",
+  "topicId": "B06",
+  "title": "Vectorised returns, views vs copies, broadcasting guards & stable variance",
+  "prompt": "Run lab/arrays_lab.py to verify loop-to-NumPy return parity, shape-1/empty/zero-price handling, no accidental view mutation, broadcasting shape guard, and centred variance vs naive shortcut.",
+  "script": "lab/arrays_lab.py",
+  "checkScript": "lab/check.mjs"
+}

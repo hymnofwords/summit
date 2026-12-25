@@ -1,0 +1,42 @@
+{
+  "id": "G09",
+  "appId": "QT-G09",
+  "area": "G",
+  "title": "Audit a vendor-style dataset",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 15,
+  "requires": [
+    "G08",
+    "B10",
+    "C04"
+  ],
+  "summary": "Check a data delivery, decide what may be used, and find every earlier result that the decision touches.",
+  "figures": [
+    {
+      "file": "figures/three-comparisons.svg",
+      "alt": "Two deliveries are compared with each other, with the calendar and with the last version."
+    },
+    {
+      "file": "figures/random-checks.svg",
+      "alt": "The chance of finding at least one bad row rises with the number checked: 39% at 50 and 95% at 300."
+    },
+    {
+      "file": "figures/delays.svg",
+      "alt": "Delays through a day: steady, drifting, and one that is negative."
+    },
+    {
+      "file": "figures/follow-links.svg",
+      "alt": "LEO feeds a test, the test feeds a report; both are marked out of date. A second report without LEO is not."
+    }
+  ],
+  "exitCheck": "A withheld series disappears from future builds and affected results are marked stale. No silent vendor blending.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

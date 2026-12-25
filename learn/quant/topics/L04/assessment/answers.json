@@ -1,0 +1,52 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-L04.X1": {
+      "answer": "-8% a year; -0.32; contango",
+      "working": "(200 - 204)/0.25 = -16; /200; /0.25.",
+      "needs": "Sign and shape.",
+      "fields": {
+        "carry": {
+          "value": -8,
+          "tolerance": 0.01
+        },
+        "ctv": {
+          "value": -0.32,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-L04.X2": {
+      "answer": "10.1",
+      "working": "5.6 + 4.5.",
+      "needs": "Value.",
+      "fields": {
+        "blend": {
+          "value": 10.1,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-L04.X3": {
+      "answer": "12",
+      "working": "0.8 x 15.",
+      "needs": "Value.",
+      "fields": {
+        "cond": {
+          "value": 12,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-L04.X4": {
+      "answer": "The gap is seasonal and recurs; compare like months or a full year",
+      "working": "Demand is higher in winter.",
+      "needs": "Season."
+    },
+    "QT-L04.X5": {
+      "answer": "To see what the adjustment changed and to count how many ideas were tried",
+      "working": "One change per record.",
+      "needs": "Both reasons or one well argued."
+    }
+  }
+}

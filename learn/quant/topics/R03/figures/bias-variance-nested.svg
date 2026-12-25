@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 232" role="img">
+<title>Training error falls with flexibility while error on new data forms a U-shape</title>
+<line x1="85" y1="190" x2="635" y2="190" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="85" y1="30" x2="85" y2="190" stroke="var(--dg-edge)" stroke-width="1.5"/>
+
+<line x1="311.8" y1="34" x2="311.8" y2="190" stroke="var(--dg-muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="85.0,101.1 98.5,105.6 112.0,109.9 125.5,113.9 139.0,117.7 152.5,121.1 166.0,124.3 179.5,127.2 193.0,129.8 206.5,132.2 220.0,134.2 233.5,136.0 247.0,137.5 260.5,138.7 274.0,139.6 287.5,140.2 301.0,140.6 314.5,140.7 328.0,140.5 341.5,140.0 355.0,139.3 368.5,138.2 382.0,136.9 395.5,135.3 409.0,133.4 422.5,131.3 436.0,128.8 449.5,126.1 463.0,123.1 476.5,119.8 490.0,116.2 503.5,112.4 517.0,108.2 530.5,103.8 544.0,99.1 557.5,94.2 571.0,88.9 584.5,83.4 598.0,77.6 611.5,71.5 625.0,65.1" fill="none" stroke="var(--dg-accent)" stroke-width="2.5"/>
+<polyline points="85.0,60.9 98.5,69.9 112.0,78.1 125.5,85.8 139.0,92.9 152.5,99.5 166.0,105.6 179.5,111.3 193.0,116.6 206.5,121.4 220.0,126.0 233.5,130.2 247.0,134.1 260.5,137.7 274.0,141.1 287.5,144.2 301.0,147.1 314.5,149.8 328.0,152.2 341.5,154.6 355.0,156.7 368.5,158.7 382.0,160.5 395.5,162.2 409.0,163.8 422.5,165.3 436.0,166.7 449.5,167.9 463.0,169.1 476.5,170.2 490.0,171.2 503.5,172.1 517.0,173.0 530.5,173.8 544.0,174.6 557.5,175.3 571.0,175.9 584.5,176.5 598.0,177.1 611.5,177.6 625.0,178.1" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="311.8" cy="140.7" r="5" fill="var(--dg-accent)"/>
+
+<text x="625" y="48" font-size="12" font-weight="600" text-anchor="end" fill="var(--dg-accent)">Error on new data (bias + variance)</text>
+<text x="625" y="156" font-size="12" text-anchor="end" fill="var(--dg-edge-hi)">Training error (keeps falling)</text>
+<text x="311.8" y="24" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Lowest error on new data</text>
+
+<text x="165" y="212" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Too simple (high bias)</text>
+<text x="520" y="212" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Too flexible (high variance)</text>
+<text x="75" y="42" font-size="11.5" text-anchor="end" fill="var(--dg-muted)">Error</text>
+</svg>

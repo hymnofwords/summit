@@ -1,0 +1,62 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-D09.X1": {
+      "answer": "x = 3, mu = 4; predicted -0.4, actual -0.39",
+      "working": "2(x-5) + mu = 0 at x = 3.",
+      "needs": "Feasible, mu >= 0, tight, stationary.",
+      "fields": {
+        "x": {
+          "value": 3,
+          "tolerance": 0.005
+        },
+        "mu": {
+          "value": 4,
+          "tolerance": 0.005
+        },
+        "predicted": {
+          "value": -0.4,
+          "tolerance": 0.005
+        },
+        "actual": {
+          "value": -0.39,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-D09.X2": {
+      "answer": "(0.4, 0.6); lambda 0.036, cap multiplier 0.03",
+      "working": "Uncapped (0.1, 0.9) breaks the cap; 0.09 x 0.4 = lambda; 0.006 - lambda + mu = 0.",
+      "needs": "Both multipliers with signs stated.",
+      "fields": {
+        "w1": {
+          "value": 0.4,
+          "tolerance": 0.005
+        },
+        "w2": {
+          "value": 0.6,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.9,
+              "feedback": "That is the answer without the cap of 0.6."
+            }
+          ]
+        },
+        "lambda": {
+          "value": 0.036,
+          "tolerance": 0.0005
+        },
+        "mu": {
+          "value": 0.03,
+          "tolerance": 0.0005
+        }
+      }
+    },
+    "QT-D09.X3": {
+      "answer": "Report infeasible",
+      "working": "At most 0.9 can be placed.",
+      "needs": "No portfolio returned as a solution; a person or written fallback decides which rule gives way."
+    }
+  }
+}

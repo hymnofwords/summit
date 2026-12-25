@@ -1,0 +1,78 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "G08",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-G08.X1": {
+      "explanation": "Day 1: buy 1 at 202, fee 2. Cash is 796 and wealth 796 + 204 = 1,000. Day 2: go from +1 to −1, so sell 2 at 207, fee 4. Cash is 796 + 414 − 4 = 1,206. One share is owed at 199, so wealth is 1,007. Fees are 2 + 4 = 6. The stop needs the event engine because wealth depends on the fills and fees so far. The column engine works out all holdings first and has no wealth to look at. After the stop acts, every later order is different.",
+      "fields": {
+        "tradeDay1": {
+          "value": 1
+        },
+        "tradeDay2": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "That only closes the long share. The wanted position is −1."
+            }
+          ]
+        },
+        "totalFees": {
+          "value": 6,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Count the flip again: how many shares changed hands?"
+            },
+            {
+              "value": 8,
+              "feedback": "The order decided after day 2 has not filled yet."
+            }
+          ]
+        },
+        "endingWealth": {
+          "value": 1007,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1003,
+              "feedback": "That fills each order at the close it was decided on. The first chance to trade is the next open."
+            },
+            {
+              "value": 1013,
+              "feedback": "Take off the fees."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G08.X2": {
+      "explanation": "Days 0 and 1 match. Day 2 shows 509 against 506, a difference of 3. That is the fee for one share. The flip from +1 to −1 trades two shares, so the columns charged one share too few. A wrong fee sign would give a bigger gap of 12. After that the gap stays at 3, so day 3 has no new fault. The event log also has no day 4: a row is missing, and comparing only the shared rows would hide it. Agreement on day 1 shows only that both engines did the same thing. If both fill at the closing price the rule needed, both are wrong together. Work a few days by hand to check.",
+      "fields": {
+        "firstDay": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Look one row earlier."
+            },
+            {
+              "value": 4,
+              "feedback": "A missing row is a fault too, but there is an earlier one."
+            }
+          ]
+        },
+        "difference": {
+          "value": 3,
+          "tolerance": 0.005
+        },
+        "cause": {
+          "value": "fee-one"
+        }
+      }
+    }
+  }
+}

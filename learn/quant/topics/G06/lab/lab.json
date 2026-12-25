@@ -1,0 +1,8 @@
+{
+  "id": "LAB-G06",
+  "topicId": "G06",
+  "title": "Run the order desk by hand",
+  "prompt": "Process thirteen messages, including a late fill, a repeat and a conflict, and keep the cash right.",
+  "script": "lab/order_fsm.py",
+  "checkScript": "lab/check.mjs"
+}

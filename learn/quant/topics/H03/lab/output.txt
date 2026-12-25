@@ -1,0 +1,20 @@
+rule known, expanding
+  fit after close 18: train 0-15 (16), dropped 16-17 (2), test 18-23 (6)
+  fit after close 24: train 0-21 (22), dropped 22-23 (2), test 24-29 (6)
+  fit after close 30: train 0-27 (28), dropped 28-29 (2), test 30-35 (6)
+rule known, rolling 8
+  fit after close 18: train 8-15 (8), dropped 16-17 (2), test 18-23 (6)
+  fit after close 24: train 14-21 (8), dropped 22-23 (2), test 24-29 (6)
+  fit after close 30: train 20-27 (8), dropped 28-29 (2), test 30-35 (6)
+rule disjoint, expanding
+  fit after close 18: train 0-14 (15), dropped 15-17 (3), test 18-23 (6)
+  fit after close 24: train 0-20 (21), dropped 21-23 (3), test 24-29 (6)
+  fit after close 30: train 0-26 (27), dropped 27-29 (3), test 30-35 (6)
+rule disjoint, rolling 8
+  fit after close 18: train 7-14 (8), dropped 15-17 (3), test 18-23 (6)
+  fit after close 24: train 13-20 (8), dropped 21-23 (3), test 24-29 (6)
+  fit after close 30: train 19-26 (8), dropped 27-29 (3), test 30-35 (6)
+fit before close 18: last training row 14
+row 0 scaled on its fold -1.30, scaled on everything -0.89
+pure noise, average correlation: shuffled 0.79, forward -0.04
+H03 walkforward_lab.py PASS

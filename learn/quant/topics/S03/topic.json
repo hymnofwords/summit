@@ -1,0 +1,45 @@
+{
+  "id": "S03",
+  "appId": "QT-S03",
+  "area": "S",
+  "title": "Batch and stream parity",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 15,
+  "requires": [
+    "S02",
+    "G08"
+  ],
+  "summary": "Work out positions from one log in two ways, handle late and corrected events, and survive a crash without counting anything twice.",
+  "figures": [
+    {
+      "file": "figures/one-log.svg",
+      "alt": "One log feeds the night run and the live run through the same function, and the two results are compared."
+    },
+    {
+      "file": "figures/two-times.svg",
+      "alt": "Trades drawn by the time they happened and the time they arrived. Two arrive after the end of the bar, one before the bar closes and one after."
+    },
+    {
+      "file": "figures/two-versions.svg",
+      "alt": "The first version of the bar is used by the decision; the corrected version appears later and is used by the report."
+    },
+    {
+      "file": "figures/crash.svg",
+      "alt": "An event is read, the books are saved, the crash comes, and the place in the log is not saved."
+    },
+    {
+      "file": "figures/compaction.svg",
+      "alt": "Four fills, and the two that remain after keeping only the latest for each stock; the position changes from 7 to minus 8."
+    }
+  ],
+  "exitCheck": "After replay there is one economic effect per ID. Show where an external effect still needs reconciliation.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

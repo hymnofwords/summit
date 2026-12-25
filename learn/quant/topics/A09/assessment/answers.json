@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-A09.X1": {
+      "answer": "Hold 5 after a close below the two-day average, otherwise none; final +25.50, no shares",
+      "working": "Buy 5 at 48.50, sell at 49.50, buy at 46.50, sell at 51.00: +27.50 before fees, four fees of 0.50.",
+      "needs": "Signed cash for every order, next-open fills, held position subtracted.",
+      "fields": {
+        "net": {
+          "value": 25.5,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 27.5,
+              "feedback": "That is before the four fees of 0.50."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A09.X2": {
+      "answer": "Inputs: closes, held position. Settings: window 2, size 5. Outcomes: next open, profit.",
+      "working": "The average and the order are computed from inputs and settings.",
+      "needs": "Five defined symbols with units."
+    },
+    "QT-A09.X3": {
+      "answer": "Look-ahead twice: not yet published and not yet corrected",
+      "working": "On 10 April the March quarter figure did not exist publicly; only earlier releases or a labelled forecast could be used.",
+      "needs": "Both the publication date and the revision date named."
+    }
+  }
+}

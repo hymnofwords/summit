@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+<title>Call payoff with a corner at 100</title>
+<line x1="50" y1="20" x2="50" y2="190" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="50" y1="190" x2="450" y2="190" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<path d="M60 188 L250 188 L420 40" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<circle cx="250.0" cy="188.0" r="5" fill="var(--dg-accent)"/>
+<text x="250" y="208" font-size="13" text-anchor="middle" fill="var(--dg-muted)">S = 100</text>
+<text x="150" y="176" font-size="13" text-anchor="middle" fill="var(--dg-text)">slope 0</text>
+<text x="352" y="130" font-size="13" text-anchor="start" fill="var(--dg-text)">slope 1</text>
+<text x="62" y="30" font-size="13" text-anchor="start" fill="var(--dg-muted)">payoff</text>
+</svg>

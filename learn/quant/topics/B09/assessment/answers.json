@@ -1,0 +1,104 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B09",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-B09.X1": {
+      "explanation": "Six prices are observed and two are missing. The mean is (48 + 50 + 49 + 53 + 55 + 54) / 6 = 309 / 6 = 51.5. The line has two pieces: 48 to 50, and 53 to 55 to 54. The price 49 has a gap on both sides, so it is a single dot. If the chart draws only lines, that price disappears.\n\ndatetime.now() returns the moment of the run. Two runs a second apart write different titles, so the files differ although the data and settings are the same. The test can no longer tell a real change from a new time. Pass the as-of date in as a setting: it describes the data, not the moment you pressed the button.",
+      "fields": {
+        "nObs": {
+          "value": 6,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "That is the number of days, with the gaps."
+            }
+          ]
+        },
+        "nMissing": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "There is more than one gap."
+            }
+          ]
+        },
+        "meanObs": {
+          "value": 51.5,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 38.625,
+              "feedback": "You divided by all eight days. A missing price is not a price of zero."
+            },
+            {
+              "value": 309,
+              "feedback": "That is the sum."
+            }
+          ]
+        },
+        "lineSegments": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "One of those stretches has only one price. A single price cannot form a line."
+            },
+            {
+              "value": 1,
+              "feedback": "The line must stop at every gap."
+            }
+          ]
+        },
+        "isolatedDots": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Look for a price with a gap on both sides."
+            },
+            {
+              "value": 2,
+              "feedback": "The gaps themselves are not drawn."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B09.X2": {
+      "explanation": "(a) Morning: Tuesday keeps 52, so the mean is (50 + 52 + 54) / 3 = 52. Evening: Tuesday keeps 58, so the mean is (50 + 58 + 54) / 3 = 54. The same four rows give two reports.\n\n(b) The claim is wrong. \"Stable\" means that rows with equal keys stay in the order in which they arrived. The two Tuesday rows have equal keys, so the input order decides which one is kept. Sorting removes the effect of order only when each key appears once. The report should check for repeated keys before anything else and stop with both rows in the message, because 52 and 58 cannot both be Tuesday's close. A rule such as \"take the later correction\" is fine if the rows carry a time that shows which one is later, and if the rule is written down.",
+      "fields": {
+        "meanMorning": {
+          "value": 52,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 53.5,
+              "feedback": "You used all four rows. The report keeps one row per date."
+            },
+            {
+              "value": 54,
+              "feedback": "That uses the other Tuesday row. Which one comes first in this file?"
+            }
+          ]
+        },
+        "meanEvening": {
+          "value": 54,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 53.5,
+              "feedback": "You used all four rows. The report keeps one row per date."
+            },
+            {
+              "value": 52,
+              "feedback": "That uses the other Tuesday row. Which one comes first in this file?"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F04.X1": {
+      "answer": "y = 0.5 + 1.4x; R squared 0.98; leverage 0.7",
+      "working": "Means 2.5 and 4; 7/5; 0.25 + 2.25/5.",
+      "needs": "Co-movement, not cause or forecast.",
+      "fields": {
+        "slope": {
+          "value": 1.4,
+          "tolerance": 0.005
+        },
+        "intercept": {
+          "value": 0.5,
+          "tolerance": 0.005
+        },
+        "r2": {
+          "value": 0.98,
+          "tolerance": 0.005
+        },
+        "leverage": {
+          "value": 0.7,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0.25,
+              "feedback": "Add the part for how far the point is from the mean of x."
+            }
+          ]
+        }
+      }
+    },
+    "QT-F04.X2": {
+      "answer": "0.9 and 1.5; -4.2",
+      "working": "0.3 + 1.5 x (-3).",
+      "needs": "D known when the model is applied.",
+      "fields": {
+        "calm": {
+          "value": 0.9,
+          "tolerance": 0.005
+        },
+        "stress": {
+          "value": 1.5,
+          "tolerance": 0.005
+        },
+        "fit": {
+          "value": -4.2,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-F04.X3": {
+      "answer": "Rows on the same day are related; cluster by day",
+      "working": "Shared market shock.",
+      "needs": "Only 20 clusters, so the robust figure is itself rough."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "A01",
+  "appId": "QT-A01",
+  "area": "A",
+  "title": "What changes hands?",
+  "version": 1,
+  "reviewStatus": "numbers_tested",
+  "wave": 1,
+  "requires": [],
+  "summary": "What moves, and what does not, when someone buys or sells. Balance cash, shares, promises and orders by hand, before any code.",
+  "labFixture": "DS00",
+  "figures": [
+    {
+      "file": "figures/double-entry-flow.svg",
+      "alt": "Seven in cash moves from the buyer to the seller, and one share moves the other way."
+    },
+    {
+      "file": "figures/same-risk.svg",
+      "alt": "Ana's and Ben's results rise and fall together, and Cleo's is the mirror image."
+    },
+    {
+      "file": "figures/roles-map.svg",
+      "alt": "A broker passes the order on without owning shares. A dealer sells from their own stock and carries the risk."
+    },
+    {
+      "file": "figures/trade-lifecycle.svg",
+      "alt": "Decision, order, fill, position. Only the fill changes cash and shares."
+    }
+  ],
+  "exitCheck": "Both shares and cash balance across parties. Explain why sending the order alone creates no holding.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

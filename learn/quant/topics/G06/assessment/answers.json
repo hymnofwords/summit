@@ -1,0 +1,113 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "G06",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-G06.X1": {
+      "explanation": "Sending a cancel releases nothing, so 6 x 1,000 = 6,000 stays reserved. E9 fills 2 shares. Cash falls by 2 x 990 = 1,980, and the 2,000 set aside for them is released, leaving 4,000 reserved. The confirmation releases that. Final cash is 10,000 - 1,980 = 8,020. The second E9 changes nothing: its ID is already on the list with the same details, so it is the same trade told twice. If the details were different, you would stop and find out why.",
+      "fields": {
+        "reservedAfterCancelReq": {
+          "value": 6000,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "You have only asked. Which message proves the order is gone?"
+            }
+          ]
+        },
+        "finalFilled": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Count each execution ID once."
+            },
+            {
+              "value": 0,
+              "feedback": "A fill still counts while a cancel is on its way."
+            }
+          ]
+        },
+        "reservedAfterFill": {
+          "value": 4000,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 4020,
+              "feedback": "Release what you had set aside for the filled shares, not what you paid."
+            },
+            {
+              "value": 0,
+              "feedback": "Four shares may still fill."
+            }
+          ]
+        },
+        "finalCash": {
+          "value": 8020,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 6040,
+              "feedback": "One trade was booked twice."
+            },
+            {
+              "value": 8000,
+              "feedback": "Use the price paid, not the limit."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G06.X2": {
+      "explanation": "8 - 4 - 3 = 1 share is unexplained. It may still fill, so 1 x 25 = 25 stays reserved. Cash after the first fill is 400, and after F2 it is 376. When F2 returns with another price, stop: it is a known ID with different details, so it is neither a repeat nor a new trade. A real correction would come with its own ID. To the colleague: no reply means we do not know. The order may be live, or already filled, and only the reply got lost. Sending again could leave us with twice the position. Ask the exchange about the order ID, and keep its cash reserved until we hear.",
+      "fields": {
+        "unexplained": {
+          "value": 1
+        },
+        "reserved": {
+          "value": 25,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "One share may still fill."
+            },
+            {
+              "value": 100,
+              "feedback": "Three of those shares are confirmed as cancelled."
+            }
+          ]
+        },
+        "cash": {
+          "value": 376,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 375,
+              "feedback": "Use the price of the fill."
+            }
+          ]
+        },
+        "conflict": {
+          "value": "stop",
+          "misconceptions": [
+            {
+              "value": "book",
+              "feedback": "That ID is already booked."
+            },
+            {
+              "value": "ignore",
+              "feedback": "Compare the price with the one you booked."
+            },
+            {
+              "value": "replace",
+              "feedback": "You cannot tell which version is right."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

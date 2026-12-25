@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200">
+<title>Bid, mid and ask on a price ladder</title>
+<line x1="90" y1="20" x2="90" y2="180" stroke="var(--dg-node-line)" stroke-width="2"/>
+<rect x="110" y="25" width="380" height="44" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="65" y="52" font-size="16" text-anchor="middle" fill="var(--dg-text)">4</text>
+<text x="300" y="52" font-size="14" text-anchor="middle" fill="var(--dg-text)">Ask: you buy here</text>
+<line x1="80" y1="100" x2="490" y2="100" stroke="var(--dg-muted)" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="55" y="105" font-size="14" text-anchor="middle" fill="var(--dg-muted)">3.5</text>
+<text x="300" y="94" font-size="13" text-anchor="middle" fill="var(--dg-muted)">Mid: nobody is offering this</text>
+<rect x="110" y="131" width="380" height="44" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="65" y="158" font-size="16" text-anchor="middle" fill="var(--dg-text)">3</text>
+<text x="300" y="158" font-size="14" text-anchor="middle" fill="var(--dg-text)">Bid: you sell here</text>
+</svg>

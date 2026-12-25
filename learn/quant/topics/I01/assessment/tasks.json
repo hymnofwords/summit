@@ -1,0 +1,42 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I01.X1",
+      "prompt": "Training data 10, 14, 12, 15. A model's test errors are 2, -2 and 2. Give the training naive MAE and the model's MASE, and say what it means.",
+      "fields": [
+        {
+          "name": "naive",
+          "label": "Training naive MAE",
+          "type": "number"
+        },
+        {
+          "name": "mase",
+          "label": "MASE",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The naive forecast repeats the last value. How large are the changes in the training data?",
+        "MASE divides the model's average error by the naive one. What does a value under 1 say?"
+      ]
+    },
+    {
+      "id": "QT-I01.X2",
+      "prompt": "A colleague reports a 1% MAPE on an index level and calls it predictive. What baseline and what second measure do you ask for?",
+      "hints": [
+        "How far off is somebody who always says \"the same as today\"?",
+        "A trader is not paid for the level. What are they paid for?"
+      ]
+    },
+    {
+      "id": "QT-I01.X3",
+      "prompt": "Write the override record you would require before changing a volume forecast, and how you will judge overrides after a month.",
+      "hints": [
+        "When must the entry be written so that nobody can improve it later?",
+        "For each override you need two errors: the model's and the person's."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "H04",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-H04.X1",
+      "title": "One winner out of 120",
+      "kind": "transfer",
+      "prompt": "A researcher tests 120 unrelated rules on one year of data and shows you only the best, with a Sharpe ratio of 2.1. Each worthless rule has a 5% chance of passing their test by luck. If all 120 are worthless, how many pass on average? You repeat the whole search on noise 200 times, and in 180 of those runs the winner has 2.1 or more. What percentage of noise winners do at least as well? Next, two rules are scored at five neighbouring settings. Rule A: 0.05, 0.04, 2.00, 0.05, 0.03. Rule B: 0.92, 1.02, 1.10, 1.00, 0.91. Leaving out the best setting, what share of the four neighbours is above 0.5, for A and for B (as a number from 0 to 1)? Finally, what does the 2.1 show, and what would you ask the researcher for?",
+      "fields": [
+        {
+          "name": "luck",
+          "label": "Rules that pass by luck, on average",
+          "type": "number",
+          "unit": "rules"
+        },
+        {
+          "name": "share",
+          "label": "Noise winners at 2.1 or more",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "neighboursA",
+          "label": "Rule A, share above 0.5",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "neighboursB",
+          "label": "Rule B, share above 0.5",
+          "type": "number",
+          "unit": "share"
+        },
+        {
+          "name": "meaning",
+          "label": "What does the 2.1 show, and what would you ask for?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare the winner with other winners, not with zero.",
+        "Leave the best setting out of the count."
+      ],
+      "rubric": [
+        "The 2.1 is what the best of 120 worthless rules usually looks like, so it is no evidence of skill",
+        "Asks for the full list of tries, and how alike they were",
+        "Asks for a test on data that played no part in the search"
+      ]
+    },
+    {
+      "id": "QT-H04.X2",
+      "title": "A search step, a rare flag and a hill",
+      "kind": "transfer",
+      "prompt": "One step of differential evolution: the guesses are A (2, 6), B (4, 1), C (7, 3) and D (3, 5). Mix B with half the difference C minus D, then make a new point from A's first number and the mixed second number. Give both numbers of the mixed point. The error is (x − 5)² + y². What is the error of the new point? Does it replace A? Next, over 200 days, 196 days make 0.05 each and 4 days lose 2 each. What is the total if a flag, known in advance, keeps you out on exactly those 4 days? Finally, a colleague says: \"The flag has low entropy, so drop it. And our other rule has a broad plateau, so it is proven.\" Judge both statements.",
+      "fields": [
+        {
+          "name": "mixX",
+          "label": "Mixed point, first number",
+          "type": "number",
+          "unit": "value"
+        },
+        {
+          "name": "mixY",
+          "label": "Mixed point, second number",
+          "type": "number",
+          "unit": "value"
+        },
+        {
+          "name": "error",
+          "label": "Error of the new point",
+          "type": "number",
+          "unit": "value"
+        },
+        {
+          "name": "replace",
+          "label": "The new point",
+          "type": "choice",
+          "options": [
+            {
+              "value": "yes",
+              "label": "Replaces A"
+            },
+            {
+              "value": "no",
+              "label": "Does not replace A"
+            }
+          ]
+        },
+        {
+          "name": "total",
+          "label": "Total with the flag",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "judge",
+          "label": "Judge both statements",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out C minus D first, one number at a time.",
+        "A smaller error is better."
+      ],
+      "rubric": [
+        "Low entropy only says that the flag is rare; it may still mark the days that matter",
+        "Four events are few, and it must have been known in time",
+        "A plateau can appear in noise because neighbouring settings use nearly the same data"
+      ]
+    }
+  ]
+}

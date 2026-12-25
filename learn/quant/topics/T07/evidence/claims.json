@@ -1,0 +1,136 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "T07",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        181
+      ],
+      "note": "Research process & adversarial review framing verified at PDF p181."
+    },
+    {
+      "code": "BK34",
+      "sha256Match": true,
+      "pagesRead": [
+        43
+      ],
+      "note": "Ch 2 The Predictability of Asset Returns verified at PDF p43."
+    },
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB Ch 11-16 verified via SHA-256 for challenger deflation & drift monitoring."
+    },
+    {
+      "code": "BK33",
+      "sha256Match": true,
+      "pagesRead": [
+        633
+      ],
+      "note": "Supporting reference verified at PDF p633."
+    }
+  ],
+  "claims": [
+    {
+      "id": "T07-C1",
+      "lesson": "QT-T07.01",
+      "sourceType": "book",
+      "sourceCode": "BK50.09",
+      "disposition": "teach",
+      "claim": "Freezing an explicit falsifiable claim contract before running replication trials (BK50 p181)."
+    },
+    {
+      "id": "T07-C2",
+      "lesson": "QT-T07.02",
+      "sourceType": "book",
+      "sourceCode": "BK34.02",
+      "disposition": "teach",
+      "claim": "Minimum clean replication separating implementation error, unavailable sample, underpowered test, and evidence against claim (BK34 p43)."
+    },
+    {
+      "id": "T07-C3",
+      "lesson": "QT-T07.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "teach",
+      "claim": "Independent beta, classic factor, and deflated-Sharpe challenger benchmarks (BK35 Ch 14)."
+    },
+    {
+      "id": "T07-C4",
+      "lesson": "QT-T07.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.15",
+      "disposition": "teach",
+      "claim": "Pre/post-publication drift monitoring relative to expected sampling variance (BK35 Ch 15)."
+    },
+    {
+      "id": "T07-C5",
+      "lesson": "QT-T07.05",
+      "sourceType": "book",
+      "sourceCode": "BK50.09",
+      "disposition": "teach",
+      "claim": "Adversarial red-team stress checks (+1 lag, 2x costs, dropping top days, parameter nudges) (BK50 p181)."
+    },
+    {
+      "id": "T07-S_BK35_11",
+      "lesson": "QT-T07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.11",
+      "disposition": "link",
+      "destination": "QT-H04",
+      "claim": "Supporting unit BK35.11 (Chapter 11 The Dangers of Backtesting, EPUB 11 (text00002.html#filepos0000536917)) — \"López de Prado · EPUB 11\". Primary teaching lives in QT-H04; T07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T07-S_BK35_12",
+      "lesson": "QT-T07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.12",
+      "disposition": "link",
+      "destination": "QT-H06",
+      "claim": "Supporting unit BK35.12 (Chapter 12 Backtesting through Cross-Validation, EPUB 12 (text00002.html#filepos0000576018)) — \"López de Prado · EPUB 12\". Primary teaching lives in QT-H06; T07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T07-S_BK35_13",
+      "lesson": "QT-T07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.13",
+      "disposition": "link",
+      "destination": "QT-H06",
+      "claim": "Supporting unit BK35.13 (Chapter 13 Backtesting on Synthetic Data, EPUB 13 (text00002.html#filepos0000609384)) — \"López de Prado · EPUB 13\". Primary teaching lives in QT-H06; T07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T07-S_BK35_16",
+      "lesson": "QT-T07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.16",
+      "disposition": "link",
+      "destination": "QT-J04",
+      "claim": "Supporting unit BK35.16 (Chapter 16 Machine Learning Asset Allocation, EPUB 16 (text00003.html#filepos0000774986)) — \"López de Prado · EPUB 16\". Primary teaching lives in QT-J04; T07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T07-S_BK33_12",
+      "lesson": "QT-T07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK33.12",
+      "disposition": "link",
+      "destination": "QT-E09",
+      "claim": "Supporting unit BK33.12 (12 Markov Chain Monte Carlo Methods with Applications, PDF 633) — \"Tsay · PDF 633\". Primary teaching lives in QT-E09; T07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Synthetic offline tests verify all four replication verdicts, top-day concentration collapse, 2x cost drag, and zero-alpha challenger comparison."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

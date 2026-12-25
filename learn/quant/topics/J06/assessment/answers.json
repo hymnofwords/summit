@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-J06.X1": {
+      "answer": "VaR 20; ES 92",
+      "working": "(0.02 x 200 + 0.03 x 20) / 0.05.",
+      "needs": "Only 0.03 of the 0.08 lump used.",
+      "fields": {
+        "var": {
+          "value": 20,
+          "tolerance": 0.01
+        },
+        "es": {
+          "value": 92,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 200,
+              "feedback": "The 5% tail holds the 2% at 200 and also 3% at 20."
+            }
+          ]
+        }
+      }
+    },
+    "QT-J06.X2": {
+      "answer": "5; real tails are often heavier than normal",
+      "working": "0.01 x 500.",
+      "needs": "Heavy tails or clustering.",
+      "fields": {
+        "obs": {
+          "value": 5
+        }
+      }
+    },
+    "QT-J06.X3": {
+      "answer": "Inconclusive: a correct model gives none with probability about 0.55",
+      "working": "0.99^60.",
+      "needs": "Longer record, clustering, size of breaches, liquidity and stress.",
+      "fields": {
+        "chance": {
+          "value": 0.547157,
+          "tolerance": 0.006
+        }
+      }
+    }
+  }
+}

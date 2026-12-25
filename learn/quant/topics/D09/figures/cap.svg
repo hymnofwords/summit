@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200">
+<title>The capped optimum sits on the boundary</title>
+<line x1="40" y1="170" x2="450" y2="170" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<path d="M60 40 Q330 260 450 90" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<line x1="260" y1="20" x2="260" y2="170" stroke="var(--dg-muted)" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="260" cy="148" r="6" fill="var(--dg-accent)"/><circle cx="325" cy="157" r="5" fill="var(--dg-muted)"/>
+<g font-size="13" fill="var(--dg-text)"><text x="252" y="190" text-anchor="end">cap 0.7: answer</text><text x="325" y="190">0.8: not allowed</text><text x="268" y="32">limit</text></g>
+</svg>

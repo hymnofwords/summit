@@ -1,0 +1,103 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-C09.X1": {
+      "answer": "180 shares at 49, receivable 180, total 9,000",
+      "working": "Ex-date price 147; 60 x 147 + 180 = 9000; split: 180 x 49 = 8820 + 180.",
+      "needs": "Dividend counted once.",
+      "fields": {
+        "shares": {
+          "value": 180
+        },
+        "price": {
+          "value": 49,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 50,
+              "feedback": "Take the dividend off the price before you divide by three."
+            }
+          ]
+        },
+        "receivable": {
+          "value": 180,
+          "tolerance": 0.005
+        },
+        "total": {
+          "value": 9000,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 8820,
+              "feedback": "Add the dividend you are owed."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C09.X2": {
+      "answer": "NAV 20.50; discount of about 0.73%; buy units, redeem, sell the basket",
+      "working": "8,200,000 / 400,000 = 20.50; 20.35 / 20.50 - 1 = -0.0073.",
+      "needs": "Negative premium and correct direction.",
+      "fields": {
+        "nav": {
+          "value": 20.5,
+          "tolerance": 0.005
+        },
+        "premium": {
+          "value": -0.731707317073,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C09.X3": {
+      "answer": "1.53775 / 1.53846",
+      "working": "1/0.6503 and 1/0.6500.",
+      "needs": "Sides swapped.",
+      "fields": {
+        "bid": {
+          "value": 1.53775180686,
+          "tolerance": 0.00001,
+          "misconceptions": [
+            {
+              "value": 1.53846153846,
+              "feedback": "The new bid is 1 divided by the old ask."
+            }
+          ]
+        },
+        "ask": {
+          "value": 1.53846153846,
+          "tolerance": 0.00001,
+          "misconceptions": [
+            {
+              "value": 1.53775180686,
+              "feedback": "The new ask is 1 divided by the old bid."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C09.X4": {
+      "answer": "-2.8%",
+      "working": "1.08 x 0.90 - 1.",
+      "needs": "Multiplies, does not just subtract.",
+      "fields": {
+        "ret": {
+          "value": -2.8,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": -2,
+              "feedback": "Multiply the two factors. Do not add the percentages."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C09.X5": {
+      "answer": "Availability, fee, recall",
+      "working": "Also dividends owed and the risk of a squeeze.",
+      "needs": "Any three of these."
+    }
+  }
+}

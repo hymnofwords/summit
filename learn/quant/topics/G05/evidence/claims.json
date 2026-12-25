@@ -1,0 +1,57 @@
+{
+  "topic": "G05",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; pages were not re-read.",
+  "claims": [
+    {
+      "id": "G05-C1",
+      "claim": "Trade-date booking, accruals, margin and cost basis methods are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK25.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "G05-C2",
+      "claim": "Every account reconciles both ways; asserted in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "G05-PBK14_06",
+      "lesson": "QT-G05.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.06",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to G05: BK14.06 (Chapter Six. Instruments) supplements the topic's primary source."
+    },
+    {
+      "id": "G05-R_BK27_T3",
+      "lesson": "QT-G05.02",
+      "sourceType": "book",
+      "sourceCode": "BK27.T3",
+      "disposition": "reference",
+      "claim": "QT-G05.02 (\"Average cost and realised gains\", opening section \"Done and not done\") aligns with planned unit BK27.T3 (Tactic three: Cash and compounding, EPUB T3 (AdvancedFutures_ebook_060423-51.xhtml#_idParaDest-43)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "G05-R_BK21_02",
+      "lesson": "QT-G05.05",
+      "sourceType": "book",
+      "sourceCode": "BK21.02",
+      "disposition": "reference",
+      "claim": "QT-G05.05 (\"Variation margin and base currency\", opening section \"A future has no purchase price to pay\") aligns with planned unit BK21.02 (Chapter 2.Mechanics of futures markets, PDF 47).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Tax treatment of cost methods not covered"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.06: Verified EPUB Chapter Six. Instruments (OEBPS/Autopilot_ebook-15.xhtml) in quality pass."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "topic": "N08",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting. Python lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "N08-C1",
+      "claim": "Volatility smiles, coordinates and surfaces.",
+      "sourceType": "book",
+      "sourceCode": "BK21.20",
+      "disposition": "reference"
+    },
+    {
+      "id": "N08-C2",
+      "claim": "Skew, term structure and consistency of option prices.",
+      "sourceType": "book",
+      "sourceCode": "BK22.24",
+      "disposition": "reference"
+    },
+    {
+      "id": "N08-C3",
+      "claim": "Surface dynamics assumptions.",
+      "sourceType": "book",
+      "sourceCode": "BK23.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "N08-PBK22_23",
+      "lesson": "QT-N08.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.23",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N08: BK22.23 (23 Models and the Real World) supplements the topic's primary source."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.23: Verified 23 Models and the Real World opening (PDF p481) in quality pass.",
+      "pagesRead": [
+        481
+      ]
+    }
+  ]
+}

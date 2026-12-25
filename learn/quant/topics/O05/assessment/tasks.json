@@ -1,0 +1,89 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-O05.X1",
+      "prompt": "A spread trade has 5,000,000 of bonds, haircut 3%, income after financing 0.4% a year. Give the return on your money, then the cash needed if the haircut goes to 8% overnight.",
+      "title": "Haircut jump on a leveraged bond spread",
+      "fields": [
+        {
+          "name": "roePct",
+          "label": "Return on posted equity",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "extraCash",
+          "label": "Extra cash needed when haircut jumps to 8%",
+          "type": "number",
+          "unit": "cash"
+        }
+      ],
+      "hints": [
+        "Divide annual net income by the equity you actually posted (the haircut slice), not the full bond notional.",
+        "Extra cash needed is the jump in haircut times the total bond notional."
+      ]
+    },
+    {
+      "id": "QT-O05.X2",
+      "prompt": "A convertible is delta hedged and DV01 hedged. List four risks that remain and give a scenario that hits each.",
+      "title": "Remaining convertible risks",
+      "fields": [
+        {
+          "name": "hedgedEnough",
+          "label": "Are delta and DV01 hedges enough for a convertible bond?",
+          "type": "choice",
+          "options": [
+            "No — default jump, volatility, borrow, and liquidity risks remain",
+            "Yes — delta and DV01 cover all material risks"
+          ]
+        },
+        {
+          "name": "fourRisks",
+          "label": "List four remaining risks with a scenario for each.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Delta and DV01 cover only small moves in stock price and parallel rates.",
+        "Think about credit jumps, volatility changes, borrow costs, and trading liquidity."
+      ]
+    },
+    {
+      "id": "QT-O05.X3",
+      "prompt": "An offer is 80, the share trades at 76 and you estimate 62 if the deal fails. Give the implied probability and the gain and loss. What happens to it if your failure price is 70?",
+      "title": "Merger arbitrage implied probability",
+      "fields": [
+        {
+          "name": "probPct",
+          "label": "Implied deal-completion chance (fail at 62)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "gain",
+          "label": "Gain per share if deal closes",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "loss",
+          "label": "Loss per share if deal fails at 62",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "probAt70Pct",
+          "label": "Implied chance if failure price is 70",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Set the current share price equal to a probability-weighted average of deal-close and deal-fail prices.",
+        "See how raising the estimated downside shifts the implied completion probability."
+      ]
+    }
+  ]
+}

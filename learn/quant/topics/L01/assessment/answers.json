@@ -1,0 +1,92 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-L01.X1": {
+      "answer": "Monday 26 April 2027",
+      "working": "The earliest risk is first notice, 30 April. Count back 29 April (1), skip the holiday, 27 April (2), 26 April (3).",
+      "needs": "Uses first notice and skips the holiday.",
+      "fields": {
+        "day": {
+          "value": 26,
+          "misconceptions": [
+            {
+              "value": 27,
+              "feedback": "28 April is a holiday, so it does not count as a business day."
+            }
+          ]
+        }
+      }
+    },
+    "QT-L01.X2": {
+      "answer": "Roll on Wednesday; on Thursday stay in the new contract",
+      "working": "The crossover is known after Tuesday's close. Wednesday's higher old volume does not reverse a roll.",
+      "needs": "No same-day use of volume and no switching back."
+    },
+    "QT-L01.X3": {
+      "answer": "Difference 47; ratio 47.27; gain 9 per unit; return 18.46%",
+      "working": "Gap -3. Ratio 52/55. (55-50)+(56-52) = 9. (55/50)(56/52)-1 = 0.1846.",
+      "needs": "All four values, gap not counted as gain.",
+      "fields": {
+        "diff": {
+          "value": 47,
+          "tolerance": 0.001
+        },
+        "ratio": {
+          "value": 47.272727,
+          "tolerance": 0.05
+        },
+        "gain": {
+          "value": 9,
+          "tolerance": 0.001
+        },
+        "ret": {
+          "value": 18.461538,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 18,
+              "feedback": "Compound the two legs: after the roll, the percentage is measured on the new contract's price."
+            }
+          ]
+        }
+      }
+    },
+    "QT-L01.X4": {
+      "answer": "Gain of 456",
+      "working": "80 units. Old: (310-301.5) x 80 = 680. New: (305.5-308) x 80 = -200. Fees 3 x 4 x 2 = 24. 680-200-24 = 456.",
+      "needs": "Short signs and three trades of fees.",
+      "fields": {
+        "pnl": {
+          "value": 456,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 480,
+              "feedback": "That is before fees. There are three trades of 4 contracts."
+            }
+          ]
+        }
+      }
+    },
+    "QT-L01.X5": {
+      "answer": "(a) 8 pounds; (b) loss of 1,000 pounds",
+      "working": "0.25 x 40 = 10 USD / 1.25 = 8 GBP. -6 x 40 x 5 = -1,200 USD / 1.20 = -1,000 GBP.",
+      "needs": "Rate the right way round and profit converted, not price levels.",
+      "fields": {
+        "tick": {
+          "value": 8,
+          "tolerance": 0.001
+        },
+        "pnl": {
+          "value": -1000,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-L01.X6": {
+      "answer": "Use it for point changes or a point-based signal; never for fills or order prices, percentage denominators, fixed price thresholds, margin or notional",
+      "working": "Its old levels were never traded and change at each roll.",
+      "needs": "One valid use and two invalid uses with a reason."
+    }
+  }
+}

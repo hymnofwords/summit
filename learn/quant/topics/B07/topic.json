@@ -1,0 +1,33 @@
+{
+  "id": "B07",
+  "appId": "QT-B07",
+  "area": "B",
+  "title": "Tables and transformations",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 7,
+  "requires": [
+    "B04",
+    "B06"
+  ],
+  "summary": "Transform multi-symbol market tables with pandas without letting alignment, missing quotes, or bad joins corrupt your numbers. Master index alignment, honest missingness, wide-vs-long reshaping, merge cardinality validation, and groupby transform vs aggregate.",
+  "figures": [
+    {
+      "file": "figures/merge-cardinality.svg",
+      "alt": "Diagram showing a duplicate key in a reference table silently multiplying 2 daily price rows into 4 rows during an unguarded merge, versus pandas validate='many_to_one' raising MergeError."
+    },
+    {
+      "file": "figures/wide-vs-long.svg",
+      "alt": "Side-by-side table diagram converting long format (date, symbol, close) to wide format (date index with symbol columns) showing missing quote preserved as NaN rather than zero."
+    }
+  ],
+  "exitCheck": "Fail a many-to-many join unless authorised. Do not replace an absent quote with zero.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

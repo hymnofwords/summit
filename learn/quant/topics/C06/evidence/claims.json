@@ -1,0 +1,88 @@
+{
+  "topic": "C06",
+  "note": "Explanations, companies, figures, lab and tasks are original. Listed book units are reading pointers; their pages were not read while drafting.",
+  "claims": [
+    {
+      "id": "C06-C1",
+      "claim": "Dividend growth and free cash flow valuation; NPV and IRR; WACC; driver forecasts; working capital and trade credit.",
+      "sourceType": "book",
+      "sourceCode": "BK03.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "C06-C2",
+      "claim": "Modigliani-Miller irrelevance and the value of the tax shield on permanent debt, under the stated simplifications.",
+      "sourceType": "derivation",
+      "disposition": "teach"
+    },
+    {
+      "id": "C06-C3",
+      "claim": "All numbers are invented and checked by lab/check.mjs.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "C06-PBK03_16",
+      "lesson": "QT-C06.02",
+      "sourceType": "book",
+      "sourceCode": "BK03.16",
+      "disposition": "reference",
+      "claim": "QT-C06.02 (\"NPV, IRR and conflicting projects\", section \"Two numbers for one question\") maps to BK03.16 (Chapter 16 How Companies Think about Investing, PDF 483)."
+    },
+    {
+      "id": "C06-PBK03_17",
+      "lesson": "QT-C06.03",
+      "sourceType": "book",
+      "sourceCode": "BK03.17",
+      "disposition": "reference",
+      "claim": "QT-C06.03 (\"Financing and capital costs\", section \"Money is never free\") maps to BK03.17 (Chapter 17 How Firms Raise Capital, PDF 509)."
+    },
+    {
+      "id": "C06-PBK03_18",
+      "lesson": "QT-C06.04",
+      "sourceType": "book",
+      "sourceCode": "BK03.18",
+      "disposition": "reference",
+      "claim": "QT-C06.04 (\"Forecast statements and scenarios\", section \"Do not guess the cash flow directly\") maps to BK03.18 (Chapter 18 Financial Forecasting, PDF 537)."
+    },
+    {
+      "id": "C06-PBK03_19",
+      "lesson": "QT-C06.05",
+      "sourceType": "book",
+      "sourceCode": "BK03.19",
+      "disposition": "reference",
+      "claim": "QT-C06.05 (\"Trade credit and working capital\", section \"Profitable and short of money\") maps to BK03.19 (Chapter 19 The Importance of Trade Credit and Working Capital in Planning, PDF 567)."
+    },
+    {
+      "id": "C06-PBK06_16",
+      "lesson": "QT-C06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.16",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C06: BK06.16 (Value traders) supplements the topic's primary source."
+    },
+    {
+      "id": "C06-PBK34_07",
+      "lesson": "QT-C06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.07",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C06: BK34.07 (7 Present-value relations) supplements the topic's primary source."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read",
+    "Tax and accounting treatment varies by country"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.16: Verified Value traders opening (PDF p351) in quality pass.",
+      "pagesRead": [
+        351
+      ]
+    }
+  ]
+}

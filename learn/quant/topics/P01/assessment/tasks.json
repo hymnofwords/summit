@@ -1,0 +1,117 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P01.X1",
+      "prompt": "Sells at 55: m 40, n 70, oldest first. At 56: p 100. A buy for 130 at 56 arrives. List the fills and what remains.",
+      "title": "Price-time matching",
+      "fields": [
+        {
+          "name": "at55",
+          "label": "Shares filled at 55",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "at56",
+          "label": "Shares filled at 56",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "remP",
+          "label": "Shares remaining on order p",
+          "type": "integer",
+          "unit": "shares"
+        }
+      ],
+      "hints": [
+        "Fill resting orders at the lowest ask price first, oldest before newest.",
+        "Only move up to the next price level for the shares left unfilled."
+      ]
+    },
+    {
+      "id": "QT-P01.X2",
+      "prompt": "Your level holds x 300 then y 100. Messages: Cancel(x, 100), Replace(y, z, same price, 120). Give the queue.",
+      "title": "Cancel vs replace priority",
+      "fields": [
+        {
+          "name": "sizeX",
+          "label": "Remaining size of x",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "sizeZ",
+          "label": "Size of z",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "order",
+          "label": "Queue order after both messages",
+          "type": "choice",
+          "options": [
+            "x first, then z",
+            "z first, then x"
+          ]
+        }
+      ],
+      "hints": [
+        "A size reduction keeps an order’s place in the queue.",
+        "Increasing size (or replacing to a larger order) sends the modified order to the back."
+      ]
+    },
+    {
+      "id": "QT-P01.X3",
+      "prompt": "Your reader applied up to 7,400, then receives 7,400 again and then 7,403. What do you do with each?",
+      "title": "Duplicate and sequence gap",
+      "fields": [
+        {
+          "name": "missingCount",
+          "label": "Number of missing sequence numbers",
+          "type": "integer"
+        },
+        {
+          "name": "action",
+          "label": "Correct handling of 7,400 then 7,403",
+          "type": "choice",
+          "options": [
+            "Ignore duplicate 7,400; buffer 7,403, request snapshot/replay, and mark the gap",
+            "Apply 7,400 again and continue at 7,403"
+          ]
+        }
+      ],
+      "hints": [
+        "Count how many sequence numbers are missing strictly between the last applied and the new one.",
+        "Ignore duplicates, hold newer messages, and resync before trusting the book again."
+      ]
+    },
+    {
+      "id": "QT-P01.X4",
+      "prompt": "You model queue position from totals by price. State one pessimistic and one optimistic assumption and why both should be run.",
+      "title": "Bounding unknown queue position",
+      "fields": [
+        {
+          "name": "pessimistic",
+          "label": "Which assumption is pessimistic for your queue position?",
+          "type": "choice",
+          "options": [
+            "Cancellations leave from behind you in the queue",
+            "Cancellations leave from ahead of you in the queue"
+          ]
+        },
+        {
+          "name": "why",
+          "label": "Why should both pessimistic and optimistic bounds be run?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask which cancellation assumption leaves the largest queue still ahead of your order.",
+        "Running both extremes brackets the fill uncertainty when queue rank is unobserved."
+      ]
+    }
+  ]
+}

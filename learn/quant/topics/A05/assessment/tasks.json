@@ -1,0 +1,87 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A05.X1",
+      "prompt": "Buy at 25.00, sell at 25.30, cost 0.05 per unit for the whole round trip, flat fee 8, lot size 5. Write the profit formula, find the smallest tradable size that makes a profit, and state which sizes your formula must reject.",
+      "fields": [
+        {
+          "name": "size",
+          "label": "Smallest tradable size that makes a profit",
+          "type": "integer",
+          "unit": "units"
+        },
+        {
+          "name": "profit",
+          "label": "Profit at that size",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Your profit formula, and which sizes it must reject",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "At 32 units the profit is exactly zero, and 32 is not a multiple of 5.",
+        "33 is not a multiple of the lot size."
+      ]
+    },
+    {
+      "id": "QT-A05.X2",
+      "prompt": "Add an extra cost of 0.001 x q per unit. Find both break-even sizes and the best size. Lot size does not apply to the break-even figures.",
+      "fields": [
+        {
+          "name": "low",
+          "label": "Lower break-even size (1 decimal)",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "high",
+          "label": "Higher break-even size (1 decimal)",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "best",
+          "label": "Best size",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "why",
+          "label": "How did you find the break-even sizes and the best size?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The extra cost per unit grows with q, so the whole extra cost contains q squared.",
+        "The best size lies halfway between the two break-even sizes."
+      ]
+    },
+    {
+      "id": "QT-A05.X3",
+      "prompt": "Write the flat fee and per-unit cost as a cost per unit. What value does it approach for huge sizes, and what should a program report for a size of zero? Then explain what would change in the graph if the fee of 8 were charged per started block of 50 units.",
+      "fields": [
+        {
+          "name": "limit",
+          "label": "Value the cost per unit approaches at huge sizes",
+          "type": "number",
+          "unit": "per unit"
+        },
+        {
+          "name": "why",
+          "label": "Cost per unit as a formula, what to report at size zero, and how the graph changes with a fee per block of 50",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The flat fee spreads out, but the 0.05 per unit stays.",
+        "The flat fee is shared over more and more units, so its part shrinks towards zero."
+      ]
+    }
+  ]
+}

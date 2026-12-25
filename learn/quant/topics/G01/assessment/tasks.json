@@ -1,0 +1,95 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "G01",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-G01.X1",
+      "title": "Reconstruct ticker reuse, multiplier P&L, and a bitemporal revision",
+      "kind": "transfer",
+      "prompt": "Venue XSIMA records the close of 2026-12-10 for INS-0002. Revision 1 is 8000 ticks, known from Dec 10 21:00Z to Dec 14 15:00Z. Revision 2 is 8120 ticks, known from Dec 14 15:00Z onward. Intervals include their first moment and leave out their last. Separately, you hold 3 contracts with a multiplier of 50, and the price moves up 2.00. Give: (1) the close known at Dec 11 10:00Z, (2) the close known at Dec 14 15:00Z, (3) the number of rows stored for that trade date after revision 2 arrives, and (4) the profit on the contracts before fees. Then explain why a ticker should not be the primary key of a price table.",
+      "fields": [
+        {
+          "name": "closeDec11",
+          "label": "Close known at Dec 11 10:00Z",
+          "type": "integer",
+          "unit": "ticks"
+        },
+        {
+          "name": "closeDec14",
+          "label": "Close known at Dec 14 15:00Z",
+          "type": "integer",
+          "unit": "ticks"
+        },
+        {
+          "name": "storedRows",
+          "label": "Rows stored after revision 2",
+          "type": "integer",
+          "unit": "rows"
+        },
+        {
+          "name": "multiplierPnl",
+          "label": "Profit on the contracts before fees",
+          "type": "number",
+          "unit": "currency"
+        },
+        {
+          "name": "whyNotTickerKey",
+          "label": "Why should a ticker not be the primary key?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "For each question, find the interval that contains the moment.",
+        "A new revision is added to the table. What happens to the old row?",
+        "Profit = contracts × price move × multiplier."
+      ],
+      "rubric": [
+        "Says that a ticker is a label that can change: a company can rename, so one instrument has two keys.",
+        "Says that a ticker can be given to another company later, so one key would join two instruments.",
+        "Either point is enough if the result is explained: broken or wrongly joined price history."
+      ]
+    },
+    {
+      "id": "QT-G01.X2",
+      "title": "Was the price known in time?",
+      "kind": "transfer",
+      "prompt": "A decision was made at 14:00:00 UTC. Four price records exist for the same instrument (all times UTC).\n\nRecord a: event 13:40:00, published 13:41:00, received 13:41:05, price 52.10\nRecord b: event 13:55:00, published 13:58:00, received 14:00:20, price 52.60\nRecord c: event 13:50:00, published 13:52:00, received 13:59:50, price 52.30\nRecord d: event 14:00:00, published 14:00:01, received 14:00:02, price 52.55\n\n(a) How many of the records could the decision use, and which price is the newest usable one by event time?\n\n(b) How many seconds later would the decision have to be made before record b counts?\n\n(c) A colleague says: \"Record b was published two minutes before the decision, so using it is fair.\" Judge that claim.",
+      "fields": [
+        {
+          "name": "usable",
+          "label": "Records the decision could use",
+          "type": "integer",
+          "unit": "records"
+        },
+        {
+          "name": "price",
+          "label": "Newest usable price",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "wait",
+          "label": "Seconds after 14:00:00 until record b counts",
+          "type": "integer",
+          "unit": "seconds"
+        },
+        {
+          "name": "claim",
+          "label": "Is the colleague right?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Which of the three clocks tells you when your own system had the record?",
+        "First remove the records that had not arrived. Then take the latest event time among the rest."
+      ],
+      "rubric": [
+        "Says the claim is wrong for this system: the record arrived 20 seconds after the decision.",
+        "Says that the receipt time decides, because publication by the vendor is not the same as arrival on your server.",
+        "Adds what to do without a receipt log: publication time plus an honest, written delay."
+      ]
+    }
+  ]
+}

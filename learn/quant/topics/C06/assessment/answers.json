@@ -1,0 +1,133 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-C06.X1": {
+      "answer": "26.25; at 11% growth the value is undefined",
+      "working": "1.50 x 1.05 / (0.11 - 0.05) = 26.25",
+      "needs": "Next dividend used, and the point that g must be below r.",
+      "fields": {
+        "value": {
+          "value": 26.25,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 25,
+              "feedback": "Use next year's dividend, 1.50 × 1.05."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C06.X2": {
+      "answer": "G: NPV 38.53, IRR 30%. H: NPV 100, IRR 21.1%. Choose H. Indifferent at about 18.57%",
+      "working": "Extra cash of H over G: -700 then 830, which has zero NPV at 830/700 - 1.",
+      "needs": "Choice by NPV, assuming the funds are available and the risk is the same.",
+      "fields": {
+        "npvG": {
+          "value": 38.5321100917,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 60,
+              "feedback": "Discount the 260 before you take off the cost."
+            }
+          ]
+        },
+        "npvH": {
+          "value": 100,
+          "tolerance": 0.005
+        },
+        "irrG": {
+          "value": 30,
+          "tolerance": 0.005
+        },
+        "irrH": {
+          "value": 21.1111111111,
+          "tolerance": 0.06
+        },
+        "indiff": {
+          "value": 18.5714285714,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C06.X3": {
+      "answer": "IRRs 20% and 30%; at 25% NPV is +0.16, so accept",
+      "working": "-100 + 250/1.25 - 156/1.5625 = 0.16",
+      "needs": "Two sign changes give two IRRs; decide with NPV.",
+      "fields": {
+        "irrLow": {
+          "value": 20,
+          "tolerance": 0.005
+        },
+        "irrHigh": {
+          "value": 30,
+          "tolerance": 0.005
+        },
+        "npv": {
+          "value": 0.16,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C06.X4": {
+      "answer": "WACC 11.15%, value about 981.6",
+      "working": "0.75 x 13 + 0.25 x 5.6 = 11.15; 80 / (0.1115 - 0.03) = 981.60",
+      "needs": "Debt after tax; equity and lenders require more as debt rises, or distress costs.",
+      "fields": {
+        "wacc": {
+          "value": 11.15,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 11.5,
+              "feedback": "Apply the tax relief to the cost of debt: 7% × (1 − 20%)."
+            }
+          ]
+        },
+        "value": {
+          "value": 981.595092025,
+          "tolerance": 0.1
+        }
+      }
+    },
+    "QT-C06.X5": {
+      "answer": "27.6",
+      "working": "440 x 0.12 x 0.75 = 39.6; 39.6 + 16 - 22 - (66 - 60) = 27.6",
+      "needs": "Only the increase in working capital; a slowdown would normally cut growth and margin together and may raise stock days.",
+      "fields": {
+        "fcf": {
+          "value": 27.6,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 33.6,
+              "feedback": "Also take off the increase in working capital."
+            },
+            {
+              "value": -32.4,
+              "feedback": "Only the change in working capital uses cash, not the whole balance."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C06.X6": {
+      "answer": "Take it: skipping costs about 13% a year; extra inventory absorbs cash",
+      "working": "(1 + 1/99)^(365/30) - 1 = 13.0%",
+      "needs": "Compare with 9%, then inventory against sales, inventory days, possible write-down.",
+      "fields": {
+        "cost": {
+          "value": 13.0069444581,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 12.2895622896,
+              "feedback": "That multiplies the 30 day cost by 365/30. The label asks for the compounded rate."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

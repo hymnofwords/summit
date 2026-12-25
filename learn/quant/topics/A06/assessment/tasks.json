@@ -1,0 +1,89 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A06.X1",
+      "prompt": "Payments of 50 on day 30, 50 on day 120 and 550 on day 300 are discounted at an effective 6% a year, actual/365. Find today's value two ways and show they agree. What is the value at 0%?",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Value today at 6% (2 decimals)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "zero",
+          "label": "Value at 0%",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "The second way of getting the value, and why the two agree",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The rate is a yearly one that compounds. What share of a year is each date?",
+        "At 0% money does not grow. What is a later payment worth then?"
+      ]
+    },
+    {
+      "id": "QT-A06.X2",
+      "prompt": "Which is better to earn: 9% compounded monthly, or 9.3% compounded yearly? Show the effective rates.",
+      "fields": [
+        {
+          "name": "monthly",
+          "label": "Effective yearly rate of 9% compounded monthly, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Which is better to earn, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What does 1 become after twelve steps of 9%/12?",
+        "Compare two yearly figures, not a monthly rate with a yearly one."
+      ]
+    },
+    {
+      "id": "QT-A06.X3",
+      "prompt": "A price goes 100, 120, 90, 99. Give the three log returns, show that their sum matches the whole move, and say what a program should do if one price were -3.",
+      "fields": [
+        {
+          "name": "r1",
+          "label": "First log return, 100 to 120 (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "r2",
+          "label": "Second log return, 120 to 90 (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "r3",
+          "label": "Third log return, 90 to 99 (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "total",
+          "label": "Their sum (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Check against the whole move, and what a program should do with a price of −3",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Take the logarithm of each price divided by the one before it.",
+        "What does the logarithm of a negative number give you?"
+      ]
+    }
+  ]
+}

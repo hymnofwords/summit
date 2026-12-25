@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-A08.X1": {
+      "answer": "Any card meeting every listed item",
+      "working": "Holiday dates are known in advance; compare with the average of all other days; fix the number of days before the holiday.",
+      "needs": "A stranger can apply each rejection line with no further questions."
+    },
+    "QT-A08.X2": {
+      "answer": "About 40%",
+      "working": "1 - 0.95^10 = 0.401.",
+      "needs": "Report all ten attempts and test the winner on unused data.",
+      "fields": {
+        "atLeast": {
+          "value": 40.1263060762,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 50,
+              "feedback": "Ten chances of 5% do not add up. Work out the chance that all ten fail."
+            },
+            {
+              "value": 5,
+              "feedback": "That is the chance for one idea, not for at least one of ten."
+            }
+          ]
+        }
+      }
+    },
+    "QT-A08.X3": {
+      "answer": "Bad process, good outcome",
+      "working": "The month helps little because the choice used earlier chart knowledge and tries were not counted.",
+      "needs": "Write a dated card and test on data not yet seen."
+    }
+  }
+}

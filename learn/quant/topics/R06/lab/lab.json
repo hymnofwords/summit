@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R06",
+  "topicId": "R06",
+  "title": "Kaplan-Meier, log-rank test & competing-risks CIF for limit orders",
+  "prompt": "Run lab/survival_lab.py to compute Kaplan-Meier survival with right-censoring, run a two-group log-rank comparison, and prove why treating order cancellations as independent censoring makes 1 - KM overstate real fill probabilities (and lets summed naive probabilities exceed 100%) compared to the honest Aalen-Johansen Cumulative Incidence Function (CIF).",
+  "script": "lab/survival_lab.py",
+  "checkScript": "lab/check.mjs"
+}

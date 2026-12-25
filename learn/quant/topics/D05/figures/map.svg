@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 130">
+<title>A matrix maps holdings to exposures; solving goes backwards</title>
+<rect x="15" y="40" width="140" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<rect x="200" y="40" width="120" height="50" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<rect x="365" y="40" width="140" height="50" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<g font-size="14" text-anchor="middle" fill="var(--dg-text)"><text x="85" y="70">holdings</text><text x="260" y="70">matrix</text><text x="435" y="70">exposures</text></g>
+<g font-size="18" text-anchor="middle" fill="var(--dg-accent)"><text x="178" y="71">→</text><text x="343" y="71">→</text></g>
+<text x="260" y="26" font-size="13" text-anchor="middle" fill="var(--dg-muted)">multiply: what do I have at risk?</text>
+<text x="260" y="116" font-size="13" text-anchor="middle" fill="var(--dg-muted)">← solve: what should I hold?</text>
+</svg>

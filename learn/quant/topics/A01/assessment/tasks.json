@@ -1,0 +1,175 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "A01",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-A01.X1",
+      "kind": "transfer",
+      "title": "Unseen transfer check · Flip to a sell order with a fee",
+      "prompt": "Now flip the story from the lesson. You start holding 5 shares and 20 in cash (no open orders). The market mark is 12 per share. You submit a LIMIT SELL order for 4 shares at a minimum price of 12. Only 2 shares fill at 12, and you pay a 1-unit broker fee for the fill. You send a cancel request for the remaining 2 shares, and BEFORE the cancel arrives, 1 more share fills at 13 (price improvement above your limit; no extra fee). Then the venue confirms the last 1 share is cancelled. Answer in whole units (no currency symbols).",
+      "fields": [
+        {
+          "name": "sharesAfterSubmit",
+          "label": "Your shares right after submitting the sell order (before any fill)",
+          "type": "integer",
+          "unit": "shares",
+          "hintOnWrong": "Sending an order does not transfer ownership yet."
+        },
+        {
+          "name": "finalShares",
+          "label": "Your final share count after the cancel is confirmed",
+          "type": "integer",
+          "unit": "shares",
+          "hintOnWrong": "Remember the 1 share that filled during the cancel race."
+        },
+        {
+          "name": "finalCash",
+          "label": "Your final cash balance (including the 1-unit fee on the first fill)",
+          "type": "integer",
+          "unit": "units",
+          "hintOnWrong": "Start at 20, add both fills (2 × 12 and 1 × 13), and subtract the 1-unit fee."
+        },
+        {
+          "name": "cancelledQty",
+          "label": "How many shares were actually cancelled?",
+          "type": "integer",
+          "unit": "shares",
+          "hintOnWrong": "Use order qty = filled + cancelled + remaining."
+        },
+        {
+          "name": "whyNoOwnershipOnOrder",
+          "label": "In one short sentence, why didn't sending the sell order immediately reduce your share count?",
+          "type": "text",
+          "placeholder": "Explain what actually changes ownership...",
+          "hintOnWrong": "Mention that only a confirmed fill (or execution/match) changes ownership, not the order instruction itself."
+        }
+      ],
+      "hints": [
+        "Submitting an order reserves shares against double-selling, but ownership changes only on a confirmed fill.",
+        "Apply each fill to shares and cash in order, subtract the broker fee once from cash, and treat price improvement as extra cash received.",
+        "Because a fill arrived before the venue confirmed the cancel, subtract total filled shares from the original order size to find the cancelled quantity."
+      ],
+      "rubric": [
+        "Separates order submission from ownership change",
+        "Handles the cancel/fill race cleanly",
+        "Applies explicit fee once without altering share count",
+        "Balances order quantity: 4 = 3 filled + 1 cancelled + 0 working"
+      ]
+    },
+    {
+      "id": "QT-A01.X2",
+      "kind": "transfer",
+      "title": "Unseen transfer check · Buyer partial fill, fee, and reconciliation",
+      "prompt": "Now reconcile both parties and the venue on a buy order. You (the buyer) start with 70 cash and 0 shares; the seller starts with 0 cash and 5 shares; the venue starts with 0 cash. You submit a LIMIT BUY for 4 shares at a maximum price of 9. Two shares fill at 8.50, you pay a single venue fee of 1 on the fill, and the remaining 2 shares are cancelled before any further fill arrives. The market mark is 9 per share. Answer in whole units (no currency symbols).",
+      "fields": [
+        {
+          "name": "buyerShares",
+          "label": "Buyer final share count",
+          "type": "integer",
+          "unit": "shares",
+          "hintOnWrong": "Only confirmed fills move shares to the buyer."
+        },
+        {
+          "name": "buyerCash",
+          "label": "Buyer final cash balance",
+          "type": "integer",
+          "unit": "units",
+          "hintOnWrong": "Pay only for the filled shares at the fill price, plus the single fee; release reserve for cancelled shares."
+        },
+        {
+          "name": "buyerWealth",
+          "label": "Buyer marked wealth at mark 9",
+          "type": "integer",
+          "unit": "units",
+          "hintOnWrong": "Add final cash and final shares valued at the market mark of 9."
+        },
+        {
+          "name": "sellerCash",
+          "label": "Seller final cash balance",
+          "type": "integer",
+          "unit": "units",
+          "hintOnWrong": "The seller receives the fill proceeds; the buyer pays the venue fee."
+        },
+        {
+          "name": "totalCash",
+          "label": "Total cash across buyer, seller, and venue combined",
+          "type": "integer",
+          "unit": "units",
+          "hintOnWrong": "Fees move cash to the venue instead of destroying it."
+        },
+        {
+          "name": "whyWealthUnchanged",
+          "label": "In one short sentence, why did the buyer's marked wealth stay 70 despite paying a 1-unit fee?",
+          "type": "text",
+          "placeholder": "Compare fill price with the market mark and the fee...",
+          "hintOnWrong": "Compare the price improvement below the 9 mark on the filled shares with the 1-unit fee."
+        }
+      ],
+      "hints": [
+        "Use the actual fill price (not the limit price) to calculate the cash paid for the filled shares, and apply the fee once.",
+        "Reconcile all three cash balances (buyer + seller + venue) and mark the buyer's shares at 9."
+      ],
+      "rubric": [
+        "Reconciles buyer, seller, and venue cash conservation",
+        "Applies price improvement at the fill price rather than the limit price",
+        "Releases reserved cash for the cancelled shares",
+        "Explains why price improvement offsets the 1-unit fee at mark 9"
+      ]
+    },
+    {
+      "id": "QT-A01.X3",
+      "kind": "transfer",
+      "title": "Fresh transfer check · Sell order with cancel confirmed first",
+      "prompt": "Changed side and confirmation order. You start holding 6 shares and 15 in cash (no open orders). The market mark is 11 per share. You submit a LIMIT SELL for 5 shares at a minimum price of 10. Two shares fill at 10, and you pay a 1-unit broker fee on the fill. The venue then confirms cancellation of the remaining 3 shares before any further fill can arrive. Answer in whole units (no currency symbols).",
+      "fields": [
+        {
+          "name": "finalShares",
+          "label": "Your final share count",
+          "type": "integer",
+          "unit": "shares",
+          "hintOnWrong": "Subtract only the confirmed filled shares from your starting shares."
+        },
+        {
+          "name": "finalCash",
+          "label": "Your final cash balance",
+          "type": "integer",
+          "unit": "units",
+          "hintOnWrong": "Add the fill proceeds and subtract the 1-unit broker fee."
+        },
+        {
+          "name": "cancelledQty",
+          "label": "How many shares were cancelled?",
+          "type": "integer",
+          "unit": "shares",
+          "hintOnWrong": "Subtract filled shares from the original order size."
+        },
+        {
+          "name": "finalWealth",
+          "label": "Your marked wealth at mark 11",
+          "type": "integer",
+          "unit": "units",
+          "hintOnWrong": "Add final cash and remaining shares marked at 11."
+        },
+        {
+          "name": "whyNoLateFill",
+          "label": "In one short sentence, why can no more shares fill once the venue confirms the cancel?",
+          "type": "text",
+          "placeholder": "Explain the difference between a cancel request and a confirmation...",
+          "hintOnWrong": "Once the venue removes the resting shares and confirms the cancel, nothing remains working on the book to match."
+        }
+      ],
+      "hints": [
+        "Apply the single confirmed fill and fee before releasing the rest of the reserved shares.",
+        "Mark your remaining shares at the current market mark of 11, not the fill price."
+      ],
+      "rubric": [
+        "Tracks shares reserved, filled, and cancelled with no late fill",
+        "Applies the 1-unit fee once to cash proceeds",
+        "Marks remaining shares at market mark 11",
+        "Distinguishes a confirmed cancel from an in-flight cancel request"
+      ]
+    }
+  ]
+}

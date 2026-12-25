@@ -1,0 +1,76 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E09.X1",
+      "prompt": "Prior Beta(1, 1), data 3 fills and 9 misses. Give the posterior, its mean and the chance that the very next order fills. Then describe how a different prior would be reported.",
+      "fields": [
+        {
+          "name": "alpha",
+          "label": "First posterior parameter",
+          "type": "number"
+        },
+        {
+          "name": "beta",
+          "label": "Second posterior parameter",
+          "type": "number"
+        },
+        {
+          "name": "next",
+          "label": "Chance the next order fills (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "How would a different prior be reported?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Add the fills to the first number and the misses to the second.",
+        "The chance for the next order is the average of your belief."
+      ]
+    },
+    {
+      "id": "QT-E09.X2",
+      "prompt": "A Metropolis chain for that posterior sits at 0.3 and proposes 0.2 with a symmetric step. Compute the acceptance chance and say what is recorded if it is rejected.",
+      "fields": [
+        {
+          "name": "accept",
+          "label": "Acceptance chance (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "What is recorded if the proposal is rejected?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "You only need the ratio of the two heights. The unknown constant cancels.",
+        "A rejected proposal does not mean an empty row. Where is the chain after the step?"
+      ]
+    },
+    {
+      "id": "QT-E09.X3",
+      "prompt": "A chain of 10,000 draws has lag-one correlation 0.9 and a smooth trace. Estimate the effective sample size and list two checks before you trust it.",
+      "fields": [
+        {
+          "name": "ess",
+          "label": "Effective sample size (nearest whole number)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Two checks before you trust the chain",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Neighbouring draws are nearly the same. How much new information does each one bring?",
+        "A smooth trace can also belong to a chain that never left one region. How would you find out?"
+      ]
+    }
+  ]
+}

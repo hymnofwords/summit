@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 180">
+<title>Small steps settle while large steps diverge</title>
+<path d="M30 20 Q125 260 220 20" fill="none" stroke="var(--dg-node-line)" stroke-width="2"/>
+<path d="M280 20 Q375 260 470 20" fill="none" stroke="var(--dg-node-line)" stroke-width="2"/>
+<polyline points="45,55 75,103 98,129 112,138 122,140" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polyline points="355,136 398,135 338,126 424,110 308,84 462,34" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<circle cx="122" cy="140" r="5" fill="var(--dg-accent)"/><circle cx="462" cy="34" r="5" fill="var(--dg-accent)"/>
+<g font-size="13" text-anchor="middle" fill="var(--dg-text)"><text x="125" y="172">step small enough</text><text x="375" y="172">step too large</text></g>
+</svg>

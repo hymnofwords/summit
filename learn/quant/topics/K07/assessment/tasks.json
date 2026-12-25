@@ -1,0 +1,45 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-K07.X1",
+      "prompt": "Spot is 100, financing 4% and income 1% a year, both continuously compounded, with one year to go. A future trades at 105. Give fair value, the trade and two things that can stop you earning the difference.",
+      "fields": [
+        {
+          "name": "fair",
+          "label": "Fair futures value",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Holding the share costs interest and brings income. Take one from the other.",
+        "If the future is too dear, which side of it do you want, and what do you need to own?"
+      ]
+    },
+    {
+      "id": "QT-K07.X2",
+      "prompt": "You hold a position of 100 with capital of 12.5. The price gap is quoted per 100 of position, as in lesson 4: you entered at a gap of 1 and it is now 5. Give the loss as a share of capital and say what you should have decided in advance.",
+      "fields": [
+        {
+          "name": "loss",
+          "label": "Loss as a share of capital",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "By how much did the gap move against you?",
+        "Compare that with 12.5, not with 100."
+      ]
+    },
+    {
+      "id": "QT-K07.X3",
+      "prompt": "Explain how a trade with a correct final view can lose money, using a short leg.",
+      "hints": [
+        "You are right about the end. What has to happen before the end so that you are still there?",
+        "Who can force a short seller to close?"
+      ]
+    }
+  ]
+}

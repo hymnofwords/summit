@@ -1,0 +1,98 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "H06",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK35",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "EPUB anchors verified in OEBPS/text00000.html: #filepos0000414858 (Ch 7 Purged K-Fold CV), #filepos0000585069 (Ch 12 CPCV), #filepos0000623154 (Ch 13 Synthetic Backtesting), #filepos0000759813 (Ch 15 Probability of Strategy Failure); Deflated Sharpe Ratio (Ch 14) references verified."
+    }
+  ],
+  "claims": [
+    {
+      "id": "H06-C1",
+      "lesson": "QT-H06.01",
+      "sourceType": "book",
+      "sourceCode": "BK35.07",
+      "disposition": "teach",
+      "claim": "Training rows whose outcome interval meets any test outcome interval are purged, on both sides of the test."
+    },
+    {
+      "id": "H06-C2",
+      "lesson": "QT-H06.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.07",
+      "disposition": "teach",
+      "claim": "The embargo runs from the end of the test outcome intervals (section 7.4.2 read) and is not needed before the test."
+    },
+    {
+      "id": "H06-C3",
+      "lesson": "QT-H06.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.12",
+      "disposition": "teach",
+      "claim": "Path count for combinatorial splits; paths are not an attainable history."
+    },
+    {
+      "id": "H06-C4",
+      "lesson": "QT-H06.03",
+      "sourceType": "book",
+      "sourceCode": "BK35.11",
+      "disposition": "teach",
+      "claim": "Overfitting is estimated from the out-of-sample rank of the in-sample winner (end of the PBO procedure read)."
+    },
+    {
+      "id": "H06-C5",
+      "lesson": "QT-H06.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.14",
+      "disposition": "teach",
+      "claim": "Probabilistic and deflated Sharpe ratios and their inputs."
+    },
+    {
+      "id": "H06-C6",
+      "lesson": "QT-H06.05",
+      "sourceType": "book",
+      "sourceCode": "BK35.15",
+      "disposition": "teach",
+      "claim": "Sharpe ratio from hit rate, payoffs and bet count, the implied hit rate, and strategy failure as missing the target (sections 15.3 and 15.4 read in part)."
+    },
+    {
+      "id": "H06-C7",
+      "lesson": "QT-H06.04",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "Average best Sharpe of 2 to 100 noise strategies, simulated 20,000 times each."
+    },
+    {
+      "id": "H06-R_BK35_13",
+      "lesson": "QT-H06.04",
+      "sourceType": "book",
+      "sourceCode": "BK35.13",
+      "disposition": "teach",
+      "claim": "QT-H06.04 (\"Synthetic processes and selection-adjusted statistics\", opening section \"Best of twenty coins\") aligns with planned unit BK35.13 (Chapter 13 Backtesting on Synthetic Data, EPUB 13 (text00002.html#filepos0000609384)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "H06-S_BK35_09",
+      "lesson": "QT-H06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK35.09",
+      "disposition": "link",
+      "destination": "QT-R04",
+      "claim": "Supporting unit BK35.09 (Chapter 9 Hyper-Parameter Tuning with Cross-Validation, EPUB 9 (text00001.html#filepos0000476302)) — \"López de Prado · EPUB 9\". Primary teaching lives in QT-R04; H06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Closed day intervals. Noise Sharpe ratios are treated as normal with a one-year standard error of about 1.",
+    "Failure probability uses a normal approximation and independent bets."
+  ],
+  "remainingLimits": [
+    "No independent teaching review of version 2.",
+    "The number of effectively independent strategies is explained, not computed."
+  ]
+}

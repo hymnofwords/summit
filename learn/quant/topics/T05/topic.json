@@ -1,0 +1,38 @@
+{
+  "id": "T05",
+  "appId": "QT-T05",
+  "version": 1,
+  "title": "Volatility and derivatives desk",
+  "needs": [
+    "T03",
+    "N10",
+    "N11",
+    "O03",
+    "O05",
+    "O06",
+    "O07",
+    "M06",
+    "N03"
+  ],
+  "skill": "Run a small options book through a bad day: fit the surface, choose hedges, shock it, fund it, reconcile it and say when to stop quoting.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 268" role="img">
+<title>Bars of cash and share value at four moments. Wealth is 100, then 99 after buying 2 at 7 with a fee of 1, 103 when the price goes to 9, and 102 after selling 1</title>
+<text x="350" y="22" font-size="13" text-anchor="middle" fill="var(--dg-muted)">Wealth = cash + value of the shares</text>
+<rect x="40" y="63.0" width="96" height="155.0" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/><text x="88" y="145.5" font-size="13" text-anchor="middle" fill="var(--dg-text)">cash 100</text>
+<text x="88" y="55.0" font-size="15" text-anchor="middle" fill="var(--dg-accent)">100</text>
+<text x="88" y="238" font-size="13" text-anchor="middle" fill="var(--dg-text)">Start</text>
+<rect x="205" y="86.2" width="96" height="131.8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/><text x="253" y="157.125" font-size="13" text-anchor="middle" fill="var(--dg-text)">cash 85</text>
+<rect x="205" y="64.5" width="96" height="21.7" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/><text x="253" y="79.4" font-size="12" text-anchor="middle" fill="var(--dg-text)">2 × 7 = 14</text>
+<text x="253" y="56.55" font-size="15" text-anchor="middle" fill="var(--dg-accent)">99</text>
+<text x="253" y="238" font-size="13" text-anchor="middle" fill="var(--dg-text)">Buy 2 at 7</text>
+<text x="253" y="257" font-size="13" text-anchor="middle" fill="var(--dg-bad)">−1 fee</text>
+<rect x="370" y="86.2" width="96" height="131.8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/><text x="418" y="157.125" font-size="13" text-anchor="middle" fill="var(--dg-text)">cash 85</text>
+<rect x="370" y="58.3" width="96" height="27.9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/><text x="418" y="76.3" font-size="12" text-anchor="middle" fill="var(--dg-text)">2 × 9 = 18</text>
+<text x="418" y="50.349999999999994" font-size="15" text-anchor="middle" fill="var(--dg-accent)">103</text>
+<text x="418" y="238" font-size="13" text-anchor="middle" fill="var(--dg-text)">Price goes to 9</text>
+<text x="418" y="257" font-size="13" text-anchor="middle" fill="var(--dg-ok)">+4 on 2 shares</text>
+<rect x="535" y="73.8" width="96" height="144.2" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/><text x="583" y="150.925" font-size="13" text-anchor="middle" fill="var(--dg-text)">cash 93</text>
+<rect x="535" y="59.9" width="96" height="14.0" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/><text x="583" y="70.875" font-size="12" text-anchor="middle" fill="var(--dg-text)">1 × 9 = 9</text>
+<text x="583" y="51.89999999999999" font-size="15" text-anchor="middle" fill="var(--dg-accent)">102</text>
+<text x="583" y="238" font-size="13" text-anchor="middle" fill="var(--dg-text)">Sell 1 at 9</text>
+<text x="583" y="257" font-size="13" text-anchor="middle" fill="var(--dg-bad)">−1 fee</text>
+<line x1="30.0" y1="218.0" x2="680.0" y2="218.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+</svg>

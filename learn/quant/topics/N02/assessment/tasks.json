@@ -1,0 +1,84 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N02.X1",
+      "prompt": "A share is 250. A dividend worth 4 today is paid before expiry. D = 0.97. A forward is quoted at 258 with no spread or fees. Find the fair price and say what you would do.",
+      "fields": [
+        {
+          "name": "fair",
+          "label": "Fair forward price",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Take today's dividend value off the share price before you grow it to expiry.",
+        "If the quote is higher than fair, which side of the forward do you want?"
+      ]
+    },
+    {
+      "id": "QT-N02.X2",
+      "prompt": "European options, strike 150, D = 0.96, share 141, no dividend. The put costs 11.50. What should the call cost? If it is quoted at 9.00, name the trade.",
+      "fields": [
+        {
+          "name": "call",
+          "label": "Fair call price",
+          "type": "number"
+        },
+        {
+          "name": "borrow",
+          "label": "Amount borrowed in the trade",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Put and call are tied: call less put equals the share less the strike's value today.",
+        "If the call is quoted above that, sell it. What do you need to own to be safe?"
+      ]
+    },
+    {
+      "id": "QT-N02.X3",
+      "prompt": "Strike 200, D = 0.99. Call 8.40 bid, 8.80 ask. Put 5.10 bid, 5.50 ask. A real forward is 204.20 bid, 204.30 ask. Find the synthetic bid and ask. Is there a trade before fees?",
+      "fields": [
+        {
+          "name": "bid",
+          "label": "Synthetic forward bid",
+          "type": "number"
+        },
+        {
+          "name": "ask",
+          "label": "Synthetic forward ask",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "To build a forward you buy a call and sell a put. Which side of each quote do you get?",
+        "Divide the difference by D and add the strike. Then compare with the real forward."
+      ]
+    },
+    {
+      "id": "QT-N02.X4",
+      "prompt": "Call asks at strikes 70 and 85 are 16.00 and 6.00. The bid at strike 75 is 13.20. Fees are 0.05 per unit per contract. Using weights, is there a trade after fees? Give the profit for each middle call you sell.",
+      "fields": [
+        {
+          "name": "keep",
+          "label": "Profit per middle call after fees",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Mix the outer two calls so that the average strike is 75. How much of each do you need?",
+        "Compare the cost of the mix with what you receive for the middle call. Then count the contracts for the fees."
+      ]
+    },
+    {
+      "id": "QT-N02.X5",
+      "prompt": "An American call, strike 25, has a 0.60 dividend tomorrow. D = 0.992 and the same-strike put is 0.55. Should the holder exercise today? Would your answer change if the put were 0.20? State one assumption.",
+      "hints": [
+        "By exercising early you gain the dividend. What do you give up? Think of interest and of protection.",
+        "The put with the same strike tells you what the protection is worth."
+      ]
+    }
+  ]
+}

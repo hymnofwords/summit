@@ -1,0 +1,42 @@
+{
+  "topic": "K05",
+  "note": "All prices, deals and funds are invented. Listed book pages were not re-read. Auction rules differ by exchange and change; only general behaviour is described.",
+  "claims": [
+    {
+      "id": "K05-C1",
+      "claim": "Daily-reset leveraged and inverse funds trade in the direction of the day's move, in size money x L x (L - 1) x return.",
+      "sourceType": "book",
+      "sourceCode": "BK23.13",
+      "disposition": "reference"
+    },
+    {
+      "id": "K05-C2",
+      "claim": "Merger arbitrage earns a small spread and risks a large loss on failure.",
+      "sourceType": "book",
+      "sourceCode": "BK25.16",
+      "disposition": "reference"
+    },
+    {
+      "id": "K05-R_BK26_04",
+      "lesson": "QT-K05.01",
+      "sourceType": "book",
+      "sourceCode": "BK26.04",
+      "disposition": "reference",
+      "claim": "QT-K05.01 (\"Opening gaps\", opening section \"A jump between close and open\") aligns with planned unit BK26.04 (CHAPTER 4 Mean Reversion of Stocks and ETFs, PDF 105).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K05-R_BK26_07",
+      "lesson": "QT-K05.02",
+      "sourceType": "book",
+      "sourceCode": "BK26.07",
+      "disposition": "reference",
+      "claim": "QT-K05.02 (\"News arrival and reaction\", opening section \"Your clock, not the story's\") aligns with planned unit BK26.07 (CHAPTER 7 Intraday Momentum Strategies, PDF 173).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ]
+}

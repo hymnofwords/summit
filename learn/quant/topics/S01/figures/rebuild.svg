@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 150" role="img">
+<title>Convert into a new file and compare</title>
+<rect x="20.0" y="40.0" width="150.0" height="56.0" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="95" y="64" font-size="14" text-anchor="middle" fill="var(--dg-text)">old file</text>
+<text x="95" y="83" font-size="12" text-anchor="middle" fill="var(--dg-muted)">never changed</text>
+<line x1="174.0" y1="68.0" x2="262.0" y2="68.0" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="262.0" y1="68.0" x2="254.1" y2="72.2" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="262.0" y1="68.0" x2="254.1" y2="63.8" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="218" y="58" font-size="12" text-anchor="middle" fill="var(--dg-muted)">convert</text>
+<rect x="268.0" y="40.0" width="150.0" height="56.0" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="343" y="64" font-size="14" text-anchor="middle" fill="var(--dg-text)">new file</text>
+<text x="343" y="83" font-size="12" text-anchor="middle" fill="var(--dg-muted)">not used yet</text>
+<line x1="422.0" y1="68.0" x2="508.0" y2="68.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="68.0" x2="500.1" y2="72.2" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="508.0" y1="68.0" x2="500.1" y2="63.8" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<text x="465" y="58" font-size="12" text-anchor="middle" fill="var(--dg-accent)">same?</text>
+<rect x="514.0" y="40.0" width="156.0" height="56.0" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="592" y="64" font-size="14" text-anchor="middle" fill="var(--dg-text)">switch over</text>
+<text x="592" y="83" font-size="12" text-anchor="middle" fill="var(--dg-muted)">old file is kept</text>
+<line x1="95.0" y1="96.0" x2="95.0" y2="126.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="95.0" y1="126.0" x2="465.0" y2="126.0" stroke="var(--dg-edge)" stroke-width="1.5"/>
+<line x1="465.0" y1="126.0" x2="465.0" y2="76.0" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="465.0" y1="76.0" x2="469.2" y2="83.9" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="465.0" y1="76.0" x2="460.8" y2="83.9" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="280" y="143" font-size="12" text-anchor="middle" fill="var(--dg-muted)">compare record by record, matched by ID</text>
+</svg>

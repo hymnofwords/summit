@@ -1,0 +1,8 @@
+{
+  "id": "LAB-G02",
+  "topicId": "G02",
+  "title": "Point-in-time universe vintages, survivorship audit & exclusion accounting",
+  "prompt": "Run lab/pit_panel.py to build two vintages of the same universe with a restatement, index change, and bankruptcy—verifying per-session exclusion counts and proving a current-constituent list fails the survivorship audit.",
+  "script": "lab/pit_panel.py",
+  "checkScript": "lab/check.mjs"
+}

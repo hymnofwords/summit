@@ -1,0 +1,60 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-E02.X1": {
+      "answer": "15.1% after one sell, 22.1% after two",
+      "working": "80 informed sellers and 450 uninformed sellers: 80/530. Two sells: 64 against 225: 64/289.",
+      "needs": "Table, both figures, independence given type.",
+      "fields": {
+        "one": {
+          "value": 15.0943396226,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 80,
+              "feedback": "That is the chance an informed customer sells, not the chance a seller is informed."
+            },
+            {
+              "value": 10,
+              "feedback": "That is the chance before the sell. Use the sell to update it."
+            }
+          ]
+        },
+        "two": {
+          "value": 22.1453287197,
+          "tolerance": 0.05
+        }
+      }
+    },
+    "QT-E02.X2": {
+      "answer": "Open",
+      "working": "Exclusive: close up and close down. Falsely independent: losses in two bank shares, shared cause the sector or market.",
+      "needs": "Cannot both happen for the first; a named common cause for the second."
+    },
+    "QT-E02.X3": {
+      "answer": "1/4 for yours, 3/8 for each of the other two",
+      "working": "The other three hold 3/4 together and one is eliminated knowingly. Blind opening that happens to miss: each of the three closed doors is 1/3.",
+      "needs": "Uses the host rule, not only the empty door.",
+      "fields": {
+        "mine": {
+          "value": 0.25,
+          "tolerance": 0.001
+        },
+        "other": {
+          "value": 0.375,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.333333333333,
+              "feedback": "The host knows the prize, so opening a door tells you nothing new about yours."
+            },
+            {
+              "value": 0.25,
+              "feedback": "The open door now has no chance. Share its chance out."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

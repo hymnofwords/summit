@@ -1,0 +1,76 @@
+{
+  "topic": "J03",
+  "note": "Explanations, numbers, figures and tasks are original. Listed book pages were not re-read. Scenario moves are invented.",
+  "claims": [
+    {
+      "id": "J03-C1",
+      "claim": "Euler decomposition of volatility, risk parity, hierarchical budgets and factor limits are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK14.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "J03-C2",
+      "claim": "12.45%, 10.75%, 26/74 and lab figures computed in Python and lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J03-PBK14_11",
+      "lesson": "QT-J03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK14.11",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to J03: BK14.11 (Chapter Eleven. Portfolios) supplements the topic's primary source."
+    },
+    {
+      "id": "J03-PBK14_C",
+      "lesson": "QT-J03.02",
+      "sourceType": "book",
+      "sourceCode": "BK14.C",
+      "disposition": "reference",
+      "claim": "QT-J03.02 (\"Equal capital versus equal risk\", section \"Two plans\") maps to BK14.C (Appendix C. Portfolio Optimisation, EPUB C (Autopilot_ebook-31.xhtml#_idParaDest-129))."
+    },
+    {
+      "id": "J03-PBK50_04",
+      "lesson": "QT-J03.04",
+      "sourceType": "book",
+      "sourceCode": "BK50.04",
+      "disposition": "reference",
+      "claim": "QT-J03.04 (\"Factor and currency limits\", section \"Shared drivers\") maps to BK50.04 (Chapter 4 Risk Models, PDF 91)."
+    },
+    {
+      "id": "J03-R_BK25_04",
+      "lesson": "QT-J03.05",
+      "sourceType": "book",
+      "sourceCode": "BK25.04",
+      "disposition": "reference",
+      "claim": "QT-J03.05 (\"Stress exposures\", opening section \"When the model is kindest\") aligns with planned unit BK25.04 (Chapter 4 Portfolio Construction and Risk Management, EPUB 4 (14_chapter4.xhtml)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.11: Verified EPUB Chapter Eleven. Portfolios (OEBPS/Autopilot_ebook-20.xhtml) in quality pass."
+    },
+    {
+      "code": "BK14",
+      "sha256Match": true,
+      "note": "BK14.C: Verified EPUB Appendix C. Portfolio Optimisation (OEBPS/Autopilot_ebook-31.xhtml) in quality pass."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.04: Verified Chapter 4 Risk Models opening (PDF p91) in quality pass.",
+      "pagesRead": [
+        91
+      ]
+    }
+  ]
+}

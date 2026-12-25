@@ -1,0 +1,144 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I10.X1",
+      "prompt": "A market has 13 half-hour bars a day, 5 days a week. You fit a constant, 2 wave pairs for time of day and 1 wave pair for the week. How many columns is that, what period (in bars) does each clock use, and what is the largest useful number of time-of-day pairs?",
+      "fields": [
+        {
+          "name": "cols",
+          "label": "Number of columns",
+          "type": "integer"
+        },
+        {
+          "name": "day",
+          "label": "Period of the time-of-day clock",
+          "type": "integer",
+          "unit": "bars"
+        },
+        {
+          "name": "week",
+          "label": "Period of the weekly clock",
+          "type": "integer",
+          "unit": "bars"
+        },
+        {
+          "name": "pairs",
+          "label": "Largest useful number of time-of-day pairs",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Each wave pair needs two columns, a sine and a cosine.",
+        "How many bars does one day have, and how many does one week have? With 13 points, how many full pairs fit next to the constant?"
+      ]
+    },
+    {
+      "id": "QT-I10.X2",
+      "prompt": "Trend: start 200, slope 3 per day, one changepoint at day 20 with a slope change of -5. Give the trend at days 30 and 40. A colleague found the changepoint from data up to day 60 and uses it to score forecasts made at day 25. What is wrong?",
+      "fields": [
+        {
+          "name": "d30",
+          "label": "Trend at day 30",
+          "type": "number"
+        },
+        {
+          "name": "d40",
+          "label": "Trend at day 40",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "After day 20 the slope is 3 − 5 a day.",
+        "On day 25, could anybody have seen what happened between day 25 and day 60?"
+      ]
+    },
+    {
+      "id": "QT-I10.X3",
+      "prompt": "Smoothed trade size 20, smoothed gap 4, trade probability 0.25, alpha 0.1. A trade has just happened. The next three periods are 0, 0 and 40. Give the Syntetos-Boylan corrected Croston forecast and the TSB forecast afterwards.",
+      "fields": [
+        {
+          "name": "croston",
+          "label": "Corrected Croston forecast",
+          "type": "number"
+        },
+        {
+          "name": "tsb",
+          "label": "TSB forecast",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Croston changes nothing on the days without a trade. TSB lowers the probability on each of them.",
+        "When the trade of 40 comes, update the size once, with weight 0.1."
+      ]
+    },
+    {
+      "id": "QT-I10.X4",
+      "prompt": "Two forecasts have error standard deviations 8 and 12 with correlation 0.5. Give the error of their equal average and compare it with the better one. Then give the best weight on the first and the resulting error, and say why you might still not use that weight.",
+      "fields": [
+        {
+          "name": "equal",
+          "label": "Error of the equal average",
+          "type": "number"
+        },
+        {
+          "name": "weight",
+          "label": "Best weight on the first",
+          "type": "number"
+        },
+        {
+          "name": "best",
+          "label": "Error at the best weight",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "The variance of the average: a quarter of the sum of both variances plus twice the covariance.",
+        "For the best weight, compare each variance with the covariance. How sure are you of the three inputs?"
+      ]
+    },
+    {
+      "id": "QT-I10.X5",
+      "prompt": "A series reads 0, 5, 0, 0, 45, 0, 0, 0, 10, 0. Compute ADI and CV squared (population standard deviation), name the box, and say how you would confirm the method you shortlist.",
+      "fields": [
+        {
+          "name": "adi",
+          "label": "ADI",
+          "type": "number",
+          "unit": "periods"
+        },
+        {
+          "name": "cv",
+          "label": "CV squared",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "ADI is the number of periods divided by the number of periods with a trade.",
+        "For the second figure use only the three sizes. Leave out the zeros."
+      ]
+    },
+    {
+      "id": "QT-I10.X6",
+      "prompt": "After reconciling, three cells are 40, -6 and 70 and their total is 104. A cell cannot be negative. Repair the table with as little change to the cells as possible, so that it adds up. The level scores (method RMSE over benchmark RMSE) are total 0.70, venues 0.80, cells 1.10. Then write the two or three sentences you would send the desk.",
+      "fields": [
+        {
+          "name": "cell",
+          "label": "Repaired second cell",
+          "type": "number"
+        },
+        {
+          "name": "total",
+          "label": "Repaired total",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Repair the cell that cannot be right, and leave the others alone.",
+        "A score under 1 beats the benchmark. For which levels is that true?"
+      ]
+    }
+  ]
+}

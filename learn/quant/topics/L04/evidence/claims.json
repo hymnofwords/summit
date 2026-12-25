@@ -1,0 +1,118 @@
+{
+  "topic": "L04",
+  "note": "Records 10 to 16 are simplified teaching versions; scalars, weights, the volatility multiplier and seasonal average are our own choices, not those of any book. Listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "L04-C1",
+      "claim": "Carry from the futures curve, blending with trend and family allocation are used in systematic futures design.",
+      "sourceType": "book",
+      "sourceCode": "BK27.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "L04-PBK27_11",
+      "lesson": "QT-L04.02",
+      "sourceType": "book",
+      "sourceCode": "BK27.11",
+      "disposition": "reference",
+      "claim": "QT-L04.02 (\"Combine trend and carry\", section \"Two forecasts, one position\") maps to BK27.11 (Strategy eleven: Combined carry and trend, EPUB 11 (AdvancedFutures_ebook_060423-19.xhtml#_idParaDest-16))."
+    },
+    {
+      "id": "L04-PBK27_12",
+      "lesson": "QT-L04.02",
+      "sourceType": "book",
+      "sourceCode": "BK27.12",
+      "disposition": "teach",
+      "claim": "BK27.12 (Strategy twelve: Adjusted trend) is mapped to L04 strategy/tactic coverage (and tracked as a BK27 variant in T04/P8)."
+    },
+    {
+      "id": "L04-PBK27_13",
+      "lesson": "QT-L04.03",
+      "sourceType": "book",
+      "sourceCode": "BK27.13",
+      "disposition": "reference",
+      "claim": "QT-L04.03 (\"Adjust trend and condition on regimes\", section \"Two kinds of change\") maps to BK27.13 (Strategy thirteen: Trend following and carry in different risk regimes, EPUB 13 (AdvancedFutures_ebook_060423-23.xhtml#_idParaDest-19))."
+    },
+    {
+      "id": "L04-PBK27_14",
+      "lesson": "QT-L04.04",
+      "sourceType": "book",
+      "sourceCode": "BK27.14",
+      "disposition": "reference",
+      "claim": "QT-L04.04 (\"Spot reconstruction and precise carry\", section \"Which two prices?\") maps to BK27.14 (Strategy fourteen: Spot trend, EPUB 14 (AdvancedFutures_ebook_060423-24.xhtml#_idParaDest-20))."
+    },
+    {
+      "id": "L04-PBK27_15",
+      "lesson": "QT-L04.01",
+      "sourceType": "book",
+      "sourceCode": "BK27.15",
+      "disposition": "teach",
+      "claim": "BK27.15 (Strategy fifteen: Accurate carry) is mapped to L04 strategy/tactic coverage (and tracked as a BK27 variant in T04/P8)."
+    },
+    {
+      "id": "L04-PBK27_16",
+      "lesson": "QT-L04.05",
+      "sourceType": "book",
+      "sourceCode": "BK27.16",
+      "disposition": "reference",
+      "claim": "QT-L04.05 (\"Allocate between rule families\", section \"Families first\") maps to BK27.16 (Strategy sixteen: Trend and carry allocation, EPUB 16 (AdvancedFutures_ebook_060423-26.xhtml#_idParaDest-22))."
+    },
+    {
+      "id": "L04-S_BK29_13",
+      "lesson": "QT-L04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.13",
+      "disposition": "link",
+      "destination": "QT-K06",
+      "claim": "Supporting unit BK29.13 (Chapter 13: Currency carry, PDF 295) — \"Ilmanen · PDF 295\". Primary teaching lives in QT-K06; L04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "L04-S_BK29_14",
+      "lesson": "QT-L04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.14",
+      "disposition": "link",
+      "destination": "QT-K06",
+      "claim": "Supporting unit BK29.14 (Chapter 14: Commodity momentum and trend following, PDF 317) — \"Ilmanen · PDF 317\". Primary teaching lives in QT-K06; L04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Lab is a single-date record, not a backtest"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.11: Verified EPUB Strategy eleven: Combined carry and trend (OEBPS/AdvancedFutures_ebook_060423-19.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.12: Verified EPUB Strategy twelve: Adjusted trend (OEBPS/AdvancedFutures_ebook_060423-22.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.13: Verified EPUB Strategy thirteen: Trend following and carry in different risk regimes (OEBPS/AdvancedFutures_ebook_060423-23.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.14: Verified EPUB Strategy fourteen: Spot trend (OEBPS/AdvancedFutures_ebook_060423-24.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.15: Verified EPUB Strategy fifteen: Accurate carry (OEBPS/AdvancedFutures_ebook_060423-25.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.16: Verified EPUB Strategy sixteen: Trend and carry allocation (OEBPS/AdvancedFutures_ebook_060423-26.xhtml) in quality pass."
+    }
+  ]
+}

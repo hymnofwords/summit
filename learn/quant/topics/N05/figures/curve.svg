@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200">
+<title>Call value above its expiry payoff</title>
+<line x1="30" y1="170" x2="420" y2="170" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<path d="M30 170 L220 170 L400 30" fill="none" stroke="var(--dg-muted)" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M30 168 C150 164 220 138 280 95 C330 58 370 34 400 18" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<g font-size="13" fill="var(--dg-text)"><text x="220" y="190" text-anchor="middle">strike</text><text x="150" y="140">value today</text><text x="330" y="125">payoff at expiry</text></g>
+</svg>

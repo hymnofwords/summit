@@ -1,0 +1,117 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B08",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-B08.X1",
+      "title": "Two stocks and a correction",
+      "kind": "transfer",
+      "prompt": "All times are UTC. Stock K publishes 40 at 14:00. Stock M publishes 75 at 14:06. At 14:20 K publishes 42, a correction of its 14:00 number. A signal may be at most 12 minutes old. Give the signal used for a decision on K at 14:08 and its age. Give the signal used for K at 14:22. Choose what K gets at 14:15. Finally, a 5-minute bar covers trades from 14:40:00 up to, but not including, 14:45:00: give the minute that should be stamped on it. Explain your choice for 14:15.",
+      "fields": [
+        {
+          "name": "at1408",
+          "label": "Signal for K at 14:08",
+          "type": "number",
+          "unit": "signal"
+        },
+        {
+          "name": "age1408",
+          "label": "Its age",
+          "type": "number",
+          "unit": "minutes"
+        },
+        {
+          "name": "at1422",
+          "label": "Signal for K at 14:22",
+          "type": "number",
+          "unit": "signal"
+        },
+        {
+          "name": "at1415",
+          "label": "K at 14:15 gets",
+          "type": "choice",
+          "options": [
+            {
+              "value": "40",
+              "label": "40"
+            },
+            {
+              "value": "42",
+              "label": "42"
+            },
+            {
+              "value": "75",
+              "label": "75"
+            },
+            {
+              "value": "nothing",
+              "label": "Nothing"
+            }
+          ]
+        },
+        {
+          "name": "barMinute",
+          "label": "Minute stamped on the bar",
+          "type": "integer",
+          "unit": "minute"
+        },
+        {
+          "name": "why",
+          "label": "Why does K get that at 14:15?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Use three conditions: same stock, already published, not too old.",
+        "A correction can be used only from the moment it is published."
+      ],
+      "rubric": [
+        "K's own signal is 15 minutes old, over the limit",
+        "The correction is not published until 14:20",
+        "M's signal belongs to another stock, however fresh it is"
+      ]
+    },
+    {
+      "id": "QT-B08.X2",
+      "title": "A strange clock and a strange average",
+      "kind": "transfer",
+      "prompt": "Two trades are recorded with New York clock times on 1 November 2026, the day the clocks go back at 02:00. The first says 01:50, before the change. The second says 01:20, after it. How many minutes apart are they really? What is the UTC hour of the second trade? (New York is 4 hours behind UTC before the change and 5 after.) Separately, closes for days 1 to 5 are 20, 22, 27, 23 and 28. What 3-day average may be used before day 5 opens? A colleague's table shows 26 on the row for day 5. Explain what they did, and describe a test that would expose it.",
+      "fields": [
+        {
+          "name": "gap",
+          "label": "Real gap",
+          "type": "number",
+          "unit": "minutes"
+        },
+        {
+          "name": "utcHour",
+          "label": "UTC hour of the second trade",
+          "type": "integer",
+          "unit": "hour"
+        },
+        {
+          "name": "average",
+          "label": "Average known before day 5",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "test",
+          "label": "What did the colleague do, and what test exposes it?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Turn both clock times into UTC first.",
+        "Before day 5 opens, which days are finished?"
+      ],
+      "rubric": [
+        "The average includes day 5 itself: days 3, 4 and 5",
+        "Fix: move the average down one row, or decide only after the close of day 5",
+        "Test: change the close of day 5 and see whether the signal used on day 5 moves"
+      ]
+    }
+  ]
+}

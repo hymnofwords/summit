@@ -1,0 +1,115 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "B07",
+  "contentVersion": 1,
+  "version": 2,
+  "answers": {
+    "QT-B07.X1": {
+      "explanation": "AAPL has 3 rows and 2 matches, which makes 6. MSFT has 2 rows and 1 match, which makes 2. The merge returns 8 rows, 3 more than the price table. With one reference row per symbol, a many_to_one merge returns the original 5 rows. The grouped return is NaN on the first row of each symbol, so there are 2.\n\nA missing quote means that no price is known. Writing 0 claims that the stock became worthless. The return on that day would be −100 percent, and the next day would divide by zero and give infinity. Averages, volatility and drawdown built on those numbers would be useless. Leave the gap as NaN and decide openly how to treat it.",
+      "fields": {
+        "unguardedRows": {
+          "value": 8,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "That is what you would get if every key matched once."
+            },
+            {
+              "value": 9,
+              "feedback": "Only one of the two symbols appears twice in the reference table."
+            },
+            {
+              "value": 10,
+              "feedback": "Only one of the two symbols appears twice in the reference table."
+            }
+          ]
+        },
+        "extraRows": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "That is the total. Compare it with the original table."
+            }
+          ]
+        },
+        "validRows": {
+          "value": 5,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "That is one row per symbol. The price table has several days for each."
+            },
+            {
+              "value": 3,
+              "feedback": "A left join keeps every row of the price table."
+            }
+          ]
+        },
+        "nanReturnCount": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "Each symbol starts again, so count the first row of every symbol."
+            },
+            {
+              "value": 0,
+              "feedback": "A first row has no earlier price in its own group."
+            }
+          ]
+        }
+      }
+    },
+    "QT-B07.X2": {
+      "explanation": "(a) The true total is 120 − 40 + 30 + 60 + 10 − 25 = 155. A has 3 rows × 2 sectors = 6, B keeps 2 and C keeps 1, so the joined table has 9 rows. A's profit of 110 is counted twice, and the total becomes 155 + 110 = 265.\n\n(b) drop_duplicates() does not repair it. The two copies of each A row differ in the sector column, Energy and Transport, so pandas sees no duplicates and the total stays 265. Dropping on fewer columns is risky too: two real days with the same profit would become one. Repair the cause. Decide which sector A belongs to (or split its profit between two sectors with weights that add up to 1), so that each symbol has one row in the sector table. Then join with validate=\"many_to_one\", and check that the row count and the total profit are the same before and after.",
+      "fields": {
+        "trueTotal": {
+          "value": 155,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 205,
+              "feedback": "C made a loss. Take it off."
+            },
+            {
+              "value": 265,
+              "feedback": "That is the total after the join."
+            }
+          ]
+        },
+        "joinedRows": {
+          "value": 9,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "That is the table before the join."
+            },
+            {
+              "value": 12,
+              "feedback": "Only A has two matches in the sector table."
+            },
+            {
+              "value": 7,
+              "feedback": "Every row of A is repeated, not only one."
+            }
+          ]
+        },
+        "joinedTotal": {
+          "value": 265,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 155,
+              "feedback": "That is the true total. The joined table counts some rows more than once."
+            },
+            {
+              "value": 310,
+              "feedback": "Only the rows of A are counted twice."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

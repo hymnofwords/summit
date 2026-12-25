@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180">
+<title>Effective sample size with and without correlation</title>
+<line x1="40" y1="150" x2="410" y2="150" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="40" y1="20" x2="40" y2="150" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<line x1="40" y1="150" x2="330" y2="25" stroke="var(--dg-muted)" stroke-width="2"/>
+<path d="M40 150 C55 132 100 130 410 129" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<text x="300" y="30" font-size="13" text-anchor="end" fill="var(--dg-text)">independent</text>
+<text x="400" y="120" font-size="13" text-anchor="end" fill="var(--dg-text)">correlation 0.2: stuck near 5</text>
+<text x="225" y="170" font-size="13" text-anchor="middle" fill="var(--dg-muted)">rows (sketch, not to scale)</text>
+</svg>

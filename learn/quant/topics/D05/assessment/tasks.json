@@ -1,0 +1,68 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D05.X1",
+      "prompt": "Instrument 1 carries (2, 1) and instrument 2 carries (1, 1). Find the quantities giving exposure (-50, -30), show the residual, and say what changes if instrument 2 carries (4, 2).",
+      "fields": [
+        {
+          "name": "q1",
+          "label": "Quantity of instrument 1 (short is negative)",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "q2",
+          "label": "Quantity of instrument 2 (short is negative)",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "why",
+          "label": "Show the residual, and what changes if instrument 2 carries (4, 2)",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write one equation for each exposure. Subtract one from the other.",
+        "If one instrument is a multiple of the other, which exposures can you reach at all?"
+      ]
+    },
+    {
+      "id": "QT-D05.X2",
+      "prompt": "A corporate action turns each A share into 3 A shares and 1 B share; B is unchanged. Write the matrix and apply it to holdings (40, 10) in the order (A, B).",
+      "fields": [
+        {
+          "name": "a",
+          "label": "A shares after the action",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "b",
+          "label": "B shares after the action",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "why",
+          "label": "Write the matrix",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask what one old A share turns into. That gives you one column.",
+        "Multiply for each new kind of share separately and add."
+      ]
+    },
+    {
+      "id": "QT-D05.X3",
+      "prompt": "A solver returns positions of +80,000 and -79,995 units with a residual of almost zero. Explain why you would not send these orders and what you would test.",
+      "hints": [
+        "The two positions nearly cancel. What does that say about the two instruments?",
+        "Change one input by a tiny amount and solve again. How far do the positions move?"
+      ]
+    }
+  ]
+}

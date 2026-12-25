@@ -1,0 +1,70 @@
+{
+  "topic": "J09",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "J09-C1",
+      "claim": "Historical simulation, volatility scaling and full revaluation.",
+      "sourceType": "book",
+      "sourceCode": "BK21.22",
+      "disposition": "reference"
+    },
+    {
+      "id": "J09-C2",
+      "claim": "Value-at-risk backtesting.",
+      "sourceType": "book",
+      "sourceCode": "BK33.07",
+      "disposition": "reference"
+    },
+    {
+      "id": "J09-C3",
+      "claim": "Repricing values, Kupiec statistic and regime-break comparison verified in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "J09-R_BK33_10",
+      "lesson": "QT-J09.04",
+      "sourceType": "book",
+      "sourceCode": "BK33.10",
+      "disposition": "reference",
+      "claim": "QT-J09.04 (\"Dependence and concentration shocks\", opening section \"Correlation is not constant\") aligns with planned unit BK33.10 (10 Multivariate Volatility Models and Their Applications, PDF 525).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J09-S_BK21_23",
+      "lesson": "QT-J09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.23",
+      "disposition": "link",
+      "destination": "QT-I07",
+      "claim": "Supporting unit BK21.23 (Chapter 23.Estimating volatilities and correlations, PDF 544) — \"Hull · PDF 544\". Primary teaching lives in QT-I07; J09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J09-S_BK21_24",
+      "lesson": "QT-J09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.24",
+      "disposition": "link",
+      "destination": "QT-E11",
+      "claim": "Supporting unit BK21.24 (Chapter 24.Credit risk, PDF 567) — \"Hull · PDF 567\". Primary teaching lives in QT-E11; J09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "J09-S_BK29_19",
+      "lesson": "QT-J09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.19",
+      "disposition": "link",
+      "destination": "QT-N11",
+      "claim": "Supporting unit BK29.19 (Chapter 19: Tail risks (volatility, correlation, skewness), PDF 399) — \"Ilmanen · PDF 399\". Primary teaching lives in QT-N11; J09 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

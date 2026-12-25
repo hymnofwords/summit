@@ -1,0 +1,101 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-C08.X1": {
+      "answer": "-450 then +750; call of 450 on day 1; deposited 1,350; balance 1,650; profit 300",
+      "working": "Short 30 units. 900 - 450 = 450 < 700, top up 450. 900 + 750 = 1650. 1650 - 1350 = 300 = (1200 - 1190) x 30.",
+      "needs": "All items, short sign.",
+      "fields": {
+        "day1": {
+          "value": -450,
+          "tolerance": 0.005
+        },
+        "call": {
+          "value": 450,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 250,
+              "feedback": "A call brings the balance back to the initial 900, not only to 700."
+            }
+          ]
+        },
+        "deposited": {
+          "value": 1350,
+          "tolerance": 0.005
+        },
+        "balance": {
+          "value": 1650,
+          "tolerance": 0.005
+        },
+        "profit": {
+          "value": 300,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C08.X2": {
+      "answer": "65.10",
+      "working": "60 x 1.06 + 1.5 = 65.10. At 67: borrow 60, buy, store, sell forward 67; after a year pay 63.60 and 1.5, keep 1.90.",
+      "needs": "Price and direction of trade.",
+      "fields": {
+        "fair": {
+          "value": 65.1,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 63.6,
+              "feedback": "Add the storage of 1.5 that is paid at the end."
+            }
+          ]
+        },
+        "gain": {
+          "value": 1.9,
+          "tolerance": 0.005
+        }
+      }
+    },
+    "QT-C08.X3": {
+      "answer": "533",
+      "working": "505 + (540 - 512) = 533; basis at close -7.",
+      "needs": "Names basis.",
+      "fields": {
+        "received": {
+          "value": 533,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 540,
+              "feedback": "540 was the futures price at the start. Add the spot sale to the gain on the futures."
+            },
+            {
+              "value": 505,
+              "feedback": "Add the gain on the futures."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C08.X4": {
+      "answer": "30",
+      "working": "h = 0.8 x 5 / 4 = 1.0; 15000 / 500 = 30.",
+      "needs": "Ratio then contracts.",
+      "fields": {
+        "contracts": {
+          "value": 30,
+          "misconceptions": [
+            {
+              "value": 19,
+              "feedback": "Check the hedge ratio: correlation × your move ÷ the move of the future."
+            }
+          ]
+        }
+      }
+    },
+    "QT-C08.X5": {
+      "answer": "The gap is not a gain",
+      "working": "One contract was sold at its price and another bought at its own price; only costs are realised by the switch beyond the old contract's own result.",
+      "needs": "No profit from the price difference."
+    }
+  }
+}

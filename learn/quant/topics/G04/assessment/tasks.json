@@ -1,0 +1,125 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "G04",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-G04.X1",
+      "title": "One bar from a short tape",
+      "kind": "transfer",
+      "prompt": "The best buy order is 500 ticks for 300 shares, and the best sell order is 510 ticks for 100 shares. Inside one bar these trades arrive: 100 shares at 500, 100 at 510, 50 at 504, and a late report of 40 shares at 480 that happened an hour earlier. For the \"price now\" view, give the mid, the microprice, the bar's shares and the bar's money (price times shares). Then: a different bar has a low of 95 and a high of 105. You were long with a stop at 95 and a target at 105. Explain what the bar can and cannot tell you, and what you would do in a backtest.",
+      "fields": [
+        {
+          "name": "midTicks",
+          "label": "Mid",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "microTicks",
+          "label": "Microprice",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "barVolume",
+          "label": "Shares in the bar",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "barNotional",
+          "label": "Money in the bar",
+          "type": "number",
+          "unit": "ticks × shares"
+        },
+        {
+          "name": "order",
+          "label": "What can the bar tell you, and what would you do?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The microprice gives each price the size from the other side.",
+        "Decide first whether the late report belongs in this bar."
+      ],
+      "rubric": [
+        "Both levels were reached, but the order is not recorded",
+        "Uses finer data, or marks the trade as unclear",
+        "Runs the test both ways, or takes the loss, and reports the difference"
+      ]
+    },
+    {
+      "id": "QT-G04.X2",
+      "title": "Counting one-sided trading",
+      "kind": "transfer",
+      "prompt": "Nine trades arrive with these signs: buy, buy, sell, buy, sell, buy, buy, sell, buy. Give the net count, the larger side and the longest streak. Which of the three does a run bar use to decide when to close? Next, seven trades have sizes 60, 30, 50, 20, 100, 10 and 40. You build volume bars of 100 shares and never split a trade. How many bars are finished, and how many shares are left over? Finally, a colleague's backtest on trade prices buys after each small fall and sells after each small rise, and it wins almost every time. Explain what they have probably found.",
+      "fields": [
+        {
+          "name": "net",
+          "label": "Net count",
+          "type": "integer",
+          "unit": "trades"
+        },
+        {
+          "name": "larger",
+          "label": "Larger side",
+          "type": "integer",
+          "unit": "trades"
+        },
+        {
+          "name": "streak",
+          "label": "Longest streak",
+          "type": "integer",
+          "unit": "trades"
+        },
+        {
+          "name": "runBar",
+          "label": "A run bar uses",
+          "type": "choice",
+          "options": [
+            {
+              "value": "net",
+              "label": "The net count"
+            },
+            {
+              "value": "larger",
+              "label": "The larger side"
+            },
+            {
+              "value": "streak",
+              "label": "The longest streak"
+            }
+          ]
+        },
+        {
+          "name": "bars",
+          "label": "Finished bars",
+          "type": "integer",
+          "unit": "bars"
+        },
+        {
+          "name": "left",
+          "label": "Shares left over",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "bounce",
+          "label": "What has the colleague probably found?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Keep one total for buys and one for sells.",
+        "Start a new bar only after a trade reaches the target."
+      ],
+      "rubric": [
+        "Trade prices jump between the buy and sell price even when nothing changes",
+        "The backtest buys at the low side and sells at the high side, which a trader in a hurry cannot do",
+        "Test again with the mid, or with buys at the sell price and sells at the buy price"
+      ]
+    }
+  ]
+}

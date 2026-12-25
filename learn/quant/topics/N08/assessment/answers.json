@@ -1,0 +1,42 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-N08.X1": {
+      "answer": "About 17.7%; forward about 25.6%",
+      "working": "w = 0.0072 and 0.04; midpoint 0.0236.",
+      "needs": "Interpolates w.",
+      "fields": {
+        "interp": {
+          "value": 17.738846,
+          "tolerance": 0.06,
+          "misconceptions": [
+            {
+              "value": 16,
+              "feedback": "Interpolate total variance, volatility squared times time, not volatility."
+            }
+          ]
+        },
+        "fwd": {
+          "value": 25.612497,
+          "tolerance": 0.06
+        }
+      }
+    },
+    "QT-N08.X2": {
+      "answer": "Butterfly is -1: violates convexity",
+      "working": "9 - 13 + 3.",
+      "needs": "Checks bid and ask, timing and forward before acting.",
+      "fields": {
+        "fly": {
+          "value": -1,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-N08.X3": {
+      "answer": "Which surface rule and shocks were assumed",
+      "working": "The model does not fix how volatility moves.",
+      "needs": "Mentions a second rule or volatility shock and the range."
+    }
+  }
+}

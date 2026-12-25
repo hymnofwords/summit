@@ -1,0 +1,30 @@
+{
+  "id": "P01",
+  "appId": "QT-P01",
+  "version": 1,
+  "title": "Matching and reconstruction",
+  "needs": [
+    "G04",
+    "G06"
+  ],
+  "skill": "Build the two sides of a market: a matcher that decides trades and a reader that rebuilds the book from messages, and prove they agree.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "numbers_tested",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

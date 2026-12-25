@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 140" role="img">
+<title>Decision, order, fill, position</title>
+<rect x="14" y="14" width="150" height="92" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="89" y="38" font-size="14" text-anchor="middle" fill="var(--dg-text)">1. Decision</text>
+<text x="89" y="62" font-size="12" text-anchor="middle" fill="var(--dg-muted)">"I want 2"</text>
+<text x="89" y="88" font-size="13" text-anchor="middle" fill="var(--dg-text)">nothing moves</text>
+<line x1="167.0" y1="60.0" x2="181.0" y2="60.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="181.0" y1="60.0" x2="172.9" y2="56.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="181.0" y1="60.0" x2="172.9" y2="63.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="184" y="14" width="150" height="92" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="259" y="38" font-size="14" text-anchor="middle" fill="var(--dg-text)">2. Order</text>
+<text x="259" y="62" font-size="12" text-anchor="middle" fill="var(--dg-muted)">2 at no more than 7</text>
+<text x="259" y="88" font-size="13" text-anchor="middle" fill="var(--dg-text)">14 is reserved</text>
+<line x1="337.0" y1="60.0" x2="351.0" y2="60.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="351.0" y1="60.0" x2="342.9" y2="56.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="351.0" y1="60.0" x2="342.9" y2="63.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="354" y="14" width="150" height="92" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="429" y="38" font-size="14" text-anchor="middle" fill="var(--dg-accent)">3. Fill</text>
+<text x="429" y="62" font-size="12" text-anchor="middle" fill="var(--dg-muted)">1 trades at 7</text>
+<text x="429" y="88" font-size="13" text-anchor="middle" fill="var(--dg-text)">cash −7, share +1</text>
+<line x1="507.0" y1="60.0" x2="521.0" y2="60.0" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="521.0" y1="60.0" x2="512.9" y2="56.1" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<line x1="521.0" y1="60.0" x2="512.9" y2="63.9" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<rect x="524" y="14" width="150" height="92" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="599" y="38" font-size="14" text-anchor="middle" fill="var(--dg-text)">4. Position</text>
+<text x="599" y="62" font-size="12" text-anchor="middle" fill="var(--dg-muted)">all fills added up</text>
+<text x="599" y="88" font-size="13" text-anchor="middle" fill="var(--dg-text)">cash 93, shares 1</text>
+<text x="345" y="130" font-size="13" text-anchor="middle" fill="var(--dg-accent)">Only the fill moves cash and shares</text>
+</svg>

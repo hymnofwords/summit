@@ -1,0 +1,59 @@
+{
+  "topic": "C02",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; their pages were not re-read while drafting. Venue rules vary and are stated as common behaviour only.",
+  "claims": [
+    {
+      "id": "C02-C1",
+      "claim": "Order types, price-time priority, call auctions and pro-rata allocation.",
+      "sourceType": "book",
+      "sourceCode": "BK06.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "C02-C2",
+      "claim": "All books and numbers are invented; matching results checked by lab/check.mjs.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "C02-PBK06_05",
+      "lesson": "QT-C02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.05",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C02: BK06.05 (Market designs) supplements the topic's primary source."
+    },
+    {
+      "id": "C02-R_BK06_04",
+      "lesson": "QT-C02.01",
+      "sourceType": "book",
+      "sourceCode": "BK06.04",
+      "disposition": "reference",
+      "claim": "QT-C02.01 (\"Order words and lifetimes\", opening section \"An order is a set of instructions\") aligns with planned unit BK06.04 (Order instructions, PDF 81).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "C02-R_BK20_01",
+      "lesson": "QT-C02.05",
+      "sourceType": "book",
+      "sourceCode": "BK20.01",
+      "disposition": "reference",
+      "claim": "QT-C02.05 (\"Partial fills, cancels and routing\", opening section \"The remainder\") aligns with planned unit BK20.01 (1. Electronic Markets and the Limit Order Book, PDF 21).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.05: Verified Market designs opening (PDF p102) in quality pass.",
+      "pagesRead": [
+        102
+      ]
+    }
+  ]
+}

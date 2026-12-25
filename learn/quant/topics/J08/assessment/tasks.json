@@ -1,0 +1,64 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J08.X1",
+      "prompt": "Weights 40/60 against index 50/50. Your returns 8% and 6%, index 6% and 4%. Split the gap into allocation, selection and interaction and show it reconciles.",
+      "fields": [
+        {
+          "name": "gap",
+          "label": "Total gap",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "alloc",
+          "label": "Allocation",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "select",
+          "label": "Selection",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "inter",
+          "label": "Interaction",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Allocation uses the weight difference and how each part of the index did against the whole index.",
+        "The three parts must add up to the gap between 6.8 and 5."
+      ]
+    },
+    {
+      "id": "QT-J08.X2",
+      "prompt": "Total 7%, cash 3%, market beta 0.8 with excess 5%, momentum loading -0.2 with momentum return 5%. Find the residual and say what would make you doubt it is skill.",
+      "fields": [
+        {
+          "name": "resid",
+          "label": "Residual",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Take away cash first, then each exposure times its return.",
+        "A negative exposure to a positive return cost something. Which way does that move the residual?"
+      ]
+    },
+    {
+      "id": "QT-J08.X3",
+      "prompt": "A trader reports that two overrides saved money this year. What record and calculation would let you judge overrides fairly?",
+      "hints": [
+        "Two good stories. How many overrides were there in all?",
+        "For every override you need the result of doing nothing."
+      ]
+    }
+  ]
+}

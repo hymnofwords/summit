@@ -1,0 +1,120 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R07",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R07.X1": {
+      "explanation": "Of 25 pairs, 1 + 2 + 3 + 4 + 5 = 15 are allowed, so 10 are blocked. At the second step the weights are 1/2 and 1/2, so the result is 6. A window of width 4 needs 3 values in front and none behind. Money: 18,000 − 23,000 + 1,200 = −3,800, so the linear model is better at these costs. With an unknown data end, write \"exploratory\". The test period may have been part of the pretraining, so a good score could be memory. The result may suggest a next test, for example forecasts frozen from today on, and it may not be used as evidence for trading.",
+      "fields": {
+        "blocked": {
+          "value": 10,
+          "misconceptions": [
+            {
+              "value": 20,
+              "feedback": "Only later steps are blocked, not earlier ones."
+            },
+            {
+              "value": 15,
+              "feedback": "A step may use itself, so those pairs are allowed."
+            }
+          ]
+        },
+        "att": {
+          "value": 6,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 14,
+              "feedback": "The third value lies in the future of the second step."
+            },
+            {
+              "value": 4,
+              "feedback": "The two weights must add up to 1."
+            }
+          ]
+        },
+        "pad": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "The window also contains the current value."
+            },
+            {
+              "value": 2,
+              "feedback": "That would be right for a width of 3."
+            }
+          ]
+        },
+        "net": {
+          "value": -3800,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": -5000,
+              "feedback": "The linear model has a running cost too, which you save."
+            },
+            {
+              "value": -6200,
+              "feedback": "Saving the cost of the linear model is an advantage for the other one."
+            },
+            {
+              "value": 18000,
+              "feedback": "That is before any cost."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R07.X2": {
+      "explanation": "Outputs 7 to 10 may change, because their own inputs or earlier ones were replaced: 4 outputs. Output 6 may only use steps 1 to 6, which were not touched, and it moved from 0.10 to 0.14. So the model looks ahead. Step 5 stayed the same, so it looks one step ahead. A centred window of width 3 does exactly that. Scaling with the full average would have moved every output. Corrected sentence: \"Test failed. Output 6 depends on input 7.\" All earlier backtests of this model used information from one step later and are not valid. Change the window so that it ends at the current step, run the test for several cut points, then train and test again.",
+      "fields": {
+        "first": {
+          "value": 6,
+          "misconceptions": [
+            {
+              "value": 7,
+              "feedback": "Step 7 may use its own input, and that input was changed."
+            }
+          ]
+        },
+        "allowed": {
+          "value": 4,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "One of the five uses an input from its own future."
+            },
+            {
+              "value": 10,
+              "feedback": "Outputs before the changed inputs should stay."
+            }
+          ]
+        },
+        "ahead": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Step 5 did not move. What does that tell you?"
+            }
+          ]
+        },
+        "cause": {
+          "value": "A centred window of width 3",
+          "misconceptions": [
+            {
+              "value": "Scaling with the average of the full series",
+              "feedback": "That would move all outputs, including steps 1 to 5."
+            },
+            {
+              "value": "A correct causal model",
+              "feedback": "Then step 6 would be unchanged."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

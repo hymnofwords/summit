@@ -1,0 +1,47 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I03.X1": {
+      "answer": "2.78; about 3.1 steps",
+      "working": "1/(1 - 0.64); ln 0.5 / ln 0.8.",
+      "needs": "Both.",
+      "fields": {
+        "var": {
+          "value": 2.777778,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "Square the 0.8 first: variance scales with the square of the coefficient."
+            }
+          ]
+        },
+        "half": {
+          "value": 3.106284,
+          "tolerance": 0.06
+        }
+      }
+    },
+    "QT-I03.X2": {
+      "answer": "No",
+      "working": "Failing to reject is weak evidence, especially with a short span and possible persistence or breaks.",
+      "needs": "Mentions power."
+    },
+    "QT-I03.X3": {
+      "answer": "Overlap: only about 20 independent years",
+      "working": "Ordinary errors are too small.",
+      "needs": "Suggests overlap-robust errors, non-overlapping data or block resampling.",
+      "fields": {
+        "independent": {
+          "value": 20,
+          "misconceptions": [
+            {
+              "value": 240,
+              "feedback": "Monthly rows of 12-month returns overlap: neighbouring rows share 11 months."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

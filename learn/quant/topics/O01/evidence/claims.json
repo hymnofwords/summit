@@ -1,0 +1,94 @@
+{
+  "topic": "O01",
+  "note": "Explanations, figures and tasks are original, with annual periods and invented rates. Listed book units are reading pointers; pages were not re-read.",
+  "claims": [
+    {
+      "id": "O01-C1",
+      "claim": "FRA settlement, swap valuation and collateral discounting are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK21.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "O01-C2",
+      "claim": "Swap values and bumps asserted in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "O01-PBK21_07",
+      "lesson": "QT-O01.03",
+      "sourceType": "book",
+      "sourceCode": "BK21.07",
+      "disposition": "reference",
+      "claim": "QT-O01.03 (\"Fixed–floating and currency swaps\", section \"Many periods\") maps to BK21.07 (Chapter 7.Swaps, PDF 175)."
+    },
+    {
+      "id": "O01-PBK21_33",
+      "lesson": "QT-O01.03",
+      "sourceType": "book",
+      "sourceCode": "BK21.33",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to O01: BK21.33 (Chapter 33.Swaps Revisited) supplements the topic's primary source."
+    },
+    {
+      "id": "O01-PBK34_10",
+      "lesson": "QT-O01.05",
+      "sourceType": "book",
+      "sourceCode": "BK34.10",
+      "disposition": "reference",
+      "claim": "QT-O01.05 (\"Bucketed sensitivity and hedging\", section \"One number hides the shape\") maps to BK34.10 (10 Fixed-income securities, PDF 411)."
+    },
+    {
+      "id": "O01-R_BK21_04",
+      "lesson": "QT-O01.01",
+      "sourceType": "book",
+      "sourceCode": "BK21.04",
+      "disposition": "reference",
+      "claim": "QT-O01.01 (\"Curve bootstrap and day count\", opening section \"A rate is not money until you count days\") aligns with planned unit BK21.04 (Chapter 4.Interest rates, PDF 100).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "O01-R_BK21_05",
+      "lesson": "QT-O01.02",
+      "sourceType": "book",
+      "sourceCode": "BK21.05",
+      "disposition": "reference",
+      "claim": "QT-O01.02 (\"FRAs and futures\", opening section \"One future period\") aligns with planned unit BK21.05 (Chapter 5.Determination of forward and futures prices, PDF 127).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "O01-S_BK21_06",
+      "lesson": "QT-O01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.06",
+      "disposition": "link",
+      "destination": "QT-C08",
+      "claim": "Supporting unit BK21.06 (Chapter 6.Interest rate futures, PDF 155) — \"Hull · PDF 155\". Primary teaching lives in QT-C08; O01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "Real market conventions (payment frequency, fixing lags) are simplified to annual"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.07: Verified Chapter 7.Swaps opening (PDF p175) in quality pass.",
+      "pagesRead": [
+        175
+      ]
+    },
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.33: Verified Chapter 33.Swaps Revisited opening (PDF p783) in quality pass.",
+      "pagesRead": [
+        783
+      ]
+    }
+  ]
+}

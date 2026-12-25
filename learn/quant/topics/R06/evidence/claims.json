@@ -1,0 +1,23 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "R06",
+  "contentVersion": 2,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    { "code": "BK13", "sha256Match": true, "pagesRead": [475], "note": "Ch 11 Survival Analysis and Censored Data verified at PDF p475." },
+    { "code": "BK33", "sha256Match": true, "pagesRead": [251], "note": "Ch 5 High-Frequency Data Analysis and Market Microstructure verified at PDF p251." }
+  ],
+  "claims": [
+    { "id": "R06-C1", "lesson": "QT-R06.01", "sourceType": "book", "sourceCode": "BK13.11", "disposition": "teach", "claim": "Right-censoring and explicit risk sets preventing downward fill-time bias (BK13 p475)." },
+    { "id": "R06-C2", "lesson": "QT-R06.02", "sourceType": "book", "sourceCode": "BK13.11", "disposition": "teach", "claim": "Kaplan-Meier step survival curve staying flat on censor-only timestamps under independent censoring (BK13 p475)." },
+    { "id": "R06-C3", "lesson": "QT-R06.03", "sourceType": "book", "sourceCode": "BK13.11", "disposition": "teach", "claim": "Log-rank test aggregating observed minus expected events across the timeline and its crossing-curves blind spot (BK13 p475)." },
+    { "id": "R06-C4", "lesson": "QT-R06.04", "sourceType": "book", "sourceCode": "BK13.11", "disposition": "teach", "claim": "Cox proportional hazards model and time-varying diagnostics (BK13 p475)." },
+    { "id": "R06-C5", "lesson": "QT-R06.05", "sourceType": "book", "sourceCode": "BK33.05", "disposition": "teach", "claim": "Limit-order fills vs cancellations modeled as competing risks via Cumulative Incidence Function rather than independent censoring (BK33 p251)." }
+  ],
+  "assumptions": [
+    "Synthetic resting-order lifetimes demonstrate exact KM censoring invariance, log-rank test Z statistic, and Aalen-Johansen CIF conservation vs naive 1-KM overstatement."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

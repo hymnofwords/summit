@@ -1,0 +1,52 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I02.X1",
+      "prompt": "A backtest buys when price is below its 21-day centred moving average and earns a great deal. Explain the fault and the repair. Also say how many future days each value uses.",
+      "fields": [
+        {
+          "name": "future",
+          "label": "Future days used by each average",
+          "type": "integer",
+          "unit": "days"
+        }
+      ],
+      "hints": [
+        "A centred average of 21 days has the day itself in the middle. How many are on each side?",
+        "Which average could you have calculated on the day?"
+      ]
+    },
+    {
+      "id": "QT-I02.X2",
+      "prompt": "You model log daily volume; forecast 12.0, residual standard deviation 0.6. Give median and mean shares, and say which to use for a capacity plan.",
+      "fields": [
+        {
+          "name": "median",
+          "label": "Median shares",
+          "type": "number",
+          "unit": "shares"
+        },
+        {
+          "name": "mean",
+          "label": "Mean shares",
+          "type": "number",
+          "unit": "shares"
+        }
+      ],
+      "hints": [
+        "Taking e to the power of 12 gives one of the two. Which?",
+        "The other needs half of the squared deviation as well. Which one adds up over many days?"
+      ]
+    },
+    {
+      "id": "QT-I02.X3",
+      "prompt": "Daily data has weekly and yearly patterns and a known expiry calendar. Propose regressors and say how you choose their number.",
+      "hints": [
+        "How many flags do five weekdays need, if one day is the base?",
+        "A smooth yearly pattern can be built from a few waves. Who decides how many, the past or the later test period?"
+      ]
+    }
+  ]
+}

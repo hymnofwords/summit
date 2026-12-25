@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 214" role="img">
+<title>Keeping only the latest fill for each stock</title>
+<text x="150" y="18" font-size="13" text-anchor="middle" fill="var(--dg-muted)">full log</text>
+<text x="500" y="18" font-size="13" text-anchor="middle" fill="var(--dg-muted)">after compaction</text>
+<rect x="60.0" y="28.0" width="180.0" height="30.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="150" y="48" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAA: buy 10</text>
+<text x="500" y="48" font-size="13" text-anchor="middle" fill="var(--dg-muted)">removed</text>
+<rect x="60.0" y="64.0" width="180.0" height="30.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="150" y="84" font-size="13" text-anchor="middle" fill="var(--dg-text)">BBB: buy 4</text>
+<line x1="246.0" y1="79.0" x2="404.0" y2="79.0" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="404.0" y1="79.0" x2="396.1" y2="83.2" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="404.0" y1="79.0" x2="396.1" y2="74.8" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="410.0" y="64.0" width="180.0" height="30.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="500" y="84" font-size="13" text-anchor="middle" fill="var(--dg-text)">BBB: buy 4</text>
+<rect x="60.0" y="100.0" width="180.0" height="30.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="150" y="120" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAA: buy 5</text>
+<text x="500" y="120" font-size="13" text-anchor="middle" fill="var(--dg-muted)">removed</text>
+<rect x="60.0" y="136.0" width="180.0" height="30.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="150" y="156" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAA: sell 8</text>
+<line x1="246.0" y1="151.0" x2="404.0" y2="151.0" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="404.0" y1="151.0" x2="396.1" y2="155.2" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="404.0" y1="151.0" x2="396.1" y2="146.8" stroke="var(--dg-edge)" stroke-width="2"/>
+<rect x="410.0" y="136.0" width="180.0" height="30.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="500" y="156" font-size="13" text-anchor="middle" fill="var(--dg-text)">AAA: sell 8</text>
+<text x="150" y="198" font-size="15" text-anchor="middle" fill="var(--dg-text)">AAA: 7 shares</text>
+<text x="500" y="198" font-size="15" text-anchor="middle" fill="var(--dg-accent)">AAA: minus 8 shares</text>
+</svg>

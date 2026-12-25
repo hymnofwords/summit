@@ -1,0 +1,55 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-I07.X1",
+      "prompt": "Two standardised assets have correlation -0.4. Give both component variances and the direction of the larger one.",
+      "fields": [
+        {
+          "name": "big",
+          "label": "Larger component variance",
+          "type": "number"
+        },
+        {
+          "name": "small",
+          "label": "Smaller component variance",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "For two standardised assets, the variances are 1 plus and 1 minus the correlation.",
+        "If the assets tend to move against each other, in which direction do they vary most?"
+      ]
+    },
+    {
+      "id": "QT-I07.X2",
+      "prompt": "Beta 0.8, market variance 0.09, residual variance 0.01. Give total variance and the share due to the market.",
+      "fields": [
+        {
+          "name": "total",
+          "label": "Total variance",
+          "type": "number"
+        },
+        {
+          "name": "share",
+          "label": "Share due to the market",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "Beta enters squared.",
+        "The rest of the variance has nothing to do with the market."
+      ]
+    },
+    {
+      "id": "QT-I07.X3",
+      "prompt": "An optimiser using two years of data on 200 shares reports 3% annual volatility. Why do you doubt it and what do you do?",
+      "hints": [
+        "With 200 shares, how many different pairs must be estimated? Compare that with the number of days.",
+        "What does an optimiser look for: true low risk, or anything that looks like low risk?"
+      ]
+    }
+  ]
+}

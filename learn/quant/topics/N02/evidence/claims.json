@@ -1,0 +1,56 @@
+{
+  "topic": "N02",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; the book pages were not read for this draft.",
+  "claims": [
+    {
+      "id": "N02-C1",
+      "claim": "Forward pricing by cash-and-carry, with dividends and a no-arbitrage band.",
+      "sourceType": "book",
+      "sourceCode": "BK22.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "N02-C2",
+      "claim": "European put-call parity, single-option bounds and American parity inequalities.",
+      "sourceType": "book",
+      "sourceCode": "BK21.11",
+      "disposition": "reference"
+    },
+    {
+      "id": "N02-C3",
+      "claim": "Synthetics, conversions, reversals, boxes and pin risk.",
+      "sourceType": "book",
+      "sourceCode": "BK22.14",
+      "disposition": "reference"
+    },
+    {
+      "id": "N02-C4",
+      "claim": "Early exercise conditions for calls and puts; the dividend test assumes one remaining dividend.",
+      "sourceType": "book",
+      "sourceCode": "BK22.16",
+      "disposition": "reference"
+    },
+    {
+      "id": "N02-PBK22_15",
+      "lesson": "QT-N02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.15",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N02: BK22.15 (15 Option Arbitrage) supplements the topic's primary source."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.15: Verified 15 Option Arbitrage opening (PDF p282) in quality pass.",
+      "pagesRead": [
+        282
+      ]
+    }
+  ]
+}

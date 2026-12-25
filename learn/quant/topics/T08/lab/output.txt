@@ -1,0 +1,17 @@
+ledger_as_kept: lots=35 cash=-18010 result=540
+ledger_recovered: lots=25 cash=-12790 result=460
+without_the_mistake: lots=35 cash=-17920 result=630
+part_a_fee_shock: 45 unique lots x +2 fee = +90 cost -> ledger result 370 (never replaces a monthly research decision)
+research: se=0.30 range=(-0.30, 0.90) doubled_costs=0.05 decision=HOLD_UNDERPOWERED
+after_3_more_months (fixed mean/sd): se=0.288  months_for_se_0.15=144
+decision_guards: cost_headroom=PASS rejection_precedence=PASS boundary_equality=PASS
+packet_P: paperwork_complete=False problems=['UNRESOLVED_CRITICAL_ERROR_NOT_STATED', 'HIDDEN_DATA_DEPENDENCY_NOT_STATED', 'MISLEADING_LIVE_CLAIM_NOT_STATED', 'RUN_REFERENCE_MISSING', 'REVIEW_MISSING', 'DISSENT_NOT_RECORDED', 'NEXT_TEST_INCOMPLETE']
+packet_P: written_decision=APPROVE_SHADOW rule_gives=NO_NUMBERS
+packet_Q: paperwork_complete=True problems=[]
+packet_Q: written_decision=REJECT_NEGATIVE rule_gives=REJECT_NEGATIVE
+packet_R: paperwork_complete=True problems=[]
+packet_R: written_decision=APPROVE_SHADOW rule_gives=HOLD_UNDERPOWERED
+packet_S: paperwork_complete=False problems=['HIDDEN_DATA_DEPENDENCY', 'MISLEADING_LIVE_CLAIM', 'REVIEWER_NOT_INDEPENDENT']
+packet_S: written_decision=APPROVE_SHADOW rule_gives=APPROVE_SHADOW
+negative_result_ok=True dissent_kept=1
+T08 defence_lab.py PASS

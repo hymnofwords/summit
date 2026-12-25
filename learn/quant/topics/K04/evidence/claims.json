@@ -1,0 +1,213 @@
+{
+  "topic": "K04",
+  "note": "All explanations, examples, figures and tasks are original; figures are invented for teaching. Listed source units were not re-read while drafting. Numpy lab code loads and runs without error (checked once).",
+  "claims": [
+    {
+      "id": "K04-C1",
+      "claim": "Historical returns and their biases.",
+      "sourceType": "book",
+      "sourceCode": "BK29.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "K04-C2",
+      "claim": "Rational and behavioural theories of premia.",
+      "sourceType": "book",
+      "sourceCode": "BK29.05",
+      "disposition": "reference"
+    },
+    {
+      "id": "K04-C3",
+      "claim": "Equity and other premia.",
+      "sourceType": "book",
+      "sourceCode": "BK29.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "K04-C4",
+      "claim": "Underlying risk exposures.",
+      "sourceType": "book",
+      "sourceCode": "BK29.16",
+      "disposition": "reference"
+    },
+    {
+      "id": "K04-PBK25_10",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.10",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K04: BK25.10 (Chapter 10 Introduction to Asset Allocation: The Returns to the Major Asset Classes) supplements the topic's primary source."
+    },
+    {
+      "id": "K04-PBK29_01",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K04: BK29.01 (Chapter 1: Introduction) supplements the topic's primary source."
+    },
+    {
+      "id": "K04-PBK29_02",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.02",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K04: BK29.02 (Chapter 2: Whetting the appetite: Historical averages and forward-looking returns) supplements the topic's primary source."
+    },
+    {
+      "id": "K04-PBK29_04",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.04",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K04: BK29.04 (Chapter 4: Road map to terminology) supplements the topic's primary source."
+    },
+    {
+      "id": "K04-PBK29_17",
+      "lesson": "QT-K04.04",
+      "sourceType": "book",
+      "sourceCode": "BK29.17",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to K04: BK29.17 (Chapter 17: Inflation factor and inflation premium) supplements the topic's primary source."
+    },
+    {
+      "id": "K04-S_BK29_06",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.06",
+      "disposition": "link",
+      "destination": "QT-F08",
+      "claim": "Supporting unit BK29.06 (Chapter 6: Behavioral finance, PDF 111) — \"Ilmanen · PDF 111\". Primary teaching lives in QT-F08; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK29_07",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.07",
+      "disposition": "link",
+      "destination": "QT-F08",
+      "claim": "Supporting unit BK29.07 (Chapter 7: Alternative interpretations for return predictability, PDF 135) — \"Ilmanen · PDF 135\". Primary teaching lives in QT-F08; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK29_11",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.11",
+      "disposition": "link",
+      "destination": "QT-K08",
+      "claim": "Supporting unit BK29.11 (Chapter 11: Alternative asset premia, PDF 231) — \"Ilmanen · PDF 231\". Primary teaching lives in QT-K08; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK29_18",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.18",
+      "disposition": "link",
+      "destination": "QT-J06",
+      "claim": "Supporting unit BK29.18 (Chapter 18: Liquidity factor and illiquidity premium, PDF 383) — \"Ilmanen · PDF 383\". Primary teaching lives in QT-J06; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK29_19",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK29.19",
+      "disposition": "link",
+      "destination": "QT-N11",
+      "claim": "Supporting unit BK29.19 (Chapter 19: Tail risks (volatility, correlation, skewness), PDF 399) — \"Ilmanen · PDF 399\". Primary teaching lives in QT-N11; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK25_09",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK25.09",
+      "disposition": "link",
+      "destination": "QT-K03",
+      "claim": "Supporting unit BK25.09 (Chapter 9 Quantitative Equity Investing, EPUB 9 (20_chapter9.xhtml)) — \"Pedersen · EPUB 9\". Primary teaching lives in QT-K03; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK34_05",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.05",
+      "disposition": "link",
+      "destination": "QT-F08",
+      "claim": "Supporting unit BK34.05 (5 The Capital Asset Pricing Model, PDF 197) — \"Campbell et al. · PDF 197\". Primary teaching lives in QT-F08; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK34_06",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.06",
+      "disposition": "link",
+      "destination": "QT-F08",
+      "claim": "Supporting unit BK34.06 (6 Multifactor pricing models, PDF 235) — \"Campbell et al. · PDF 235\". Primary teaching lives in QT-F08; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK34_07",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.07",
+      "disposition": "link",
+      "destination": "QT-C06",
+      "claim": "Supporting unit BK34.07 (7 Present-value relations, PDF 269) — \"Campbell et al. · PDF 269\". Primary teaching lives in QT-C06; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "K04-S_BK34_08",
+      "lesson": "QT-K04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.08",
+      "disposition": "link",
+      "destination": "QT-F08",
+      "claim": "Supporting unit BK34.08 (8 Intertemporal equilibrium models, PDF 307) — \"Campbell et al. · PDF 307\". Primary teaching lives in QT-F08; K04 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.01: Verified Chapter 1: Introduction opening (PDF p27) in quality pass.",
+      "pagesRead": [
+        27
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.02: Verified Chapter 2: Whetting the appetite: Historical averages and forward-looking returns opening (PDF p47) in quality pass.",
+      "pagesRead": [
+        47
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.04: Verified Chapter 4: Road map to terminology opening (PDF p81) in quality pass.",
+      "pagesRead": [
+        81
+      ]
+    },
+    {
+      "code": "BK29",
+      "sha256Match": true,
+      "note": "BK29.17: Verified Chapter 17: Inflation factor and inflation premium opening (PDF p365) in quality pass.",
+      "pagesRead": [
+        365
+      ]
+    }
+  ]
+}

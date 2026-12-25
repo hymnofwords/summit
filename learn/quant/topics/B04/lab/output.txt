@@ -1,0 +1,11 @@
+B04 parse_vendor.py PASS · 3 valid + 2 explained rejects = 5 rows; pagination guards verified
+
+worksheet file: 7 rows
+  valid: ['G1', 'G2', 'G6'] net quantity 5
+  reject: G3 BAD_TIMESTAMP
+  reject: G4 INVALID_QTY
+  reject: G5 INVALID_SIDE
+  reject: G7 MISSING_PRICE
+  split(',') and skip errors keeps: ['G2', 'G6'] net quantity 2 | lost silently: 5
+  download A: SHORT_HISTORY: expected 10, got 9
+  download B: count 10 matches, different IDs 9

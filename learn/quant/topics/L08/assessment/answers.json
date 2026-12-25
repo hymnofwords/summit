@@ -1,0 +1,136 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "L08",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-L08.X1": {
+      "explanation": "2,400 ÷ 700 = 3.43. Three B leave 2,400 − 2,100 = +300, four leave −400, so sell 3. If B does not fill, you hold one A alone: 2,400. Margin with no offset is 7,500 + 3 × 1,900 = 13,200. The 3,000 is a discount that depends on both legs being filled and on the broker still trusting them to move together. In a stressed market, or after a missed leg, you may be asked for the full 13,200, plus any loss so far.",
+      "fields": {
+        "contractsB": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Work out what is left over with one contract fewer as well, and compare the sizes without their signs."
+            },
+            {
+              "value": 1,
+              "feedback": "Equal contract counts do not give equal risk here. Compare the two dollar volatilities."
+            }
+          ]
+        },
+        "residual": {
+          "value": 300,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": -300,
+              "feedback": "The size is right. Leg A is long. Which leg is larger?"
+            },
+            {
+              "value": -400,
+              "feedback": "That is the amount for one contract of B more than the best choice."
+            },
+            {
+              "value": 1700,
+              "feedback": "That uses a single contract of B."
+            }
+          ]
+        },
+        "missingB": {
+          "value": 2400,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 2100,
+              "feedback": "That is what you hold if A is the missing leg."
+            },
+            {
+              "value": 300,
+              "feedback": "That is with both legs filled."
+            }
+          ]
+        },
+        "margin": {
+          "value": 13200,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 9400,
+              "feedback": "Leg B has more than one contract."
+            },
+            {
+              "value": 3000,
+              "feedback": "That is the figure with the offset, which can be withdrawn."
+            }
+          ]
+        }
+      }
+    },
+    "QT-L08.X2": {
+      "explanation": "Move (a): 1.5 − 3.0 + 1.5 = 0, so level does cancel. Move (b): the changes are 0.3, 0.6 and 1.2, so the result is 0.3 − 1.2 + 1.2 = +0.3. Slope does not cancel, because the middle month is not halfway between the other two. Fees are 4 contracts × 2 sides × 2.00 = 16.00. Weights that cancel both moves satisfy a + 1 = b and 3a + 12 = 6b. That gives a = 2 and b = 3, so +2, −3, +1. A corrected note: \"Level cancels. A steeper curve still makes money for us, so this is partly a slope bet. Use +2, −3, +1 to remove it, and re-count the fees for that size.\"",
+      "fields": {
+        "level": {
+          "value": 0,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "The middle contract is sold, so its two gains count as losses."
+            }
+          ]
+        },
+        "slope": {
+          "value": 0.3,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Write the three price changes first. The contracts are not equally spaced."
+            },
+            {
+              "value": -0.3,
+              "feedback": "The size is right. Check which contracts you are long."
+            },
+            {
+              "value": 2.7,
+              "feedback": "You have added the middle leg instead of subtracting it."
+            }
+          ]
+        },
+        "fees": {
+          "value": 16,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "That counts legs, once. The fee is per contract, and you also have to close."
+            },
+            {
+              "value": 8,
+              "feedback": "That opens the trade. You still have to close it."
+            },
+            {
+              "value": 12,
+              "feedback": "That is three legs, both ways. One leg has more than one contract."
+            }
+          ]
+        },
+        "near": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "With 1 of each wing, move (b) still leaves something over."
+            },
+            {
+              "value": 3,
+              "feedback": "That is the number of middle contracts to sell."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

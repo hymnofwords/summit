@@ -1,0 +1,107 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "R03",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-R03.X1",
+      "title": "Two charges and a count of fits",
+      "kind": "transfer",
+      "prompt": "Two inputs have average zero and do not overlap (their products add up to 0). The squares of each add up to 10. The products with y add up to 30 for input 1 and to 4 for input 2. Ridge minimises squared errors plus 10 × the sum of squared weights. Lasso minimises squared errors plus 12 × the sum of absolute weights. Separately, a study uses 3 outer periods and 4 inner splits, and fits the scaler again wherever it should.",
+      "fields": [
+        {
+          "name": "ridge2",
+          "label": "Ridge weight of input 2",
+          "type": "number",
+          "unit": "weight"
+        },
+        {
+          "name": "lasso1",
+          "label": "Lasso weight of input 1",
+          "type": "number",
+          "unit": "weight"
+        },
+        {
+          "name": "lasso2",
+          "label": "Lasso weight of input 2",
+          "type": "number",
+          "unit": "weight"
+        },
+        {
+          "name": "fits",
+          "label": "How many times is the scaler fitted?",
+          "type": "integer",
+          "unit": "times"
+        },
+        {
+          "name": "pcr",
+          "label": "What is the main difference between PCR and PLS, and why does each still belong inside the training data?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ridge: sum ÷ (squares + λ).",
+        "Lasso: take λ/2 off the size of the sum, stop at zero, then divide by the squares.",
+        "In every outer period, count one fit per inner split and one final fit."
+      ],
+      "rubric": [
+        "Says PCR uses the inputs only and PLS also uses y.",
+        "Says PCR can miss a useful input with little variation, or that PLS can fit noise.",
+        "Says both are fitted steps, so later rows would leak into them."
+      ]
+    },
+    {
+      "id": "QT-R03.X2",
+      "title": "Find the leak and the better model",
+      "kind": "transfer",
+      "prompt": "A report describes five steps. (1) Split the data by date. (2) Fit the scaler on the training rows of each period. (3) Choose the 10 inputs, out of 80, that have the highest correlation with y over all rows. (4) Choose λ with inner splits. (5) Predict each later period once. Results per day: model A gains 9 basis points before costs and trades 0.8 units. Model B gains 4 and trades 0.1 units. Trading costs 12 basis points per unit.",
+      "fields": [
+        {
+          "name": "leak",
+          "label": "Which step lets later data in?",
+          "type": "choice",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "name": "noise",
+          "label": "If all 80 inputs were pure noise, how many would pass a 5% test on average?",
+          "type": "number",
+          "unit": "inputs"
+        },
+        {
+          "name": "netA",
+          "label": "Net gain of A per day",
+          "type": "number",
+          "unit": "bp"
+        },
+        {
+          "name": "netB",
+          "label": "Net gain of B per day",
+          "type": "number",
+          "unit": "bp"
+        },
+        {
+          "name": "advice",
+          "label": "What would you ask the authors to redo, and what can you say about A and B now?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Ask of each step: which rows does it read?",
+        "Net = gain − units traded × cost per unit."
+      ],
+      "rubric": [
+        "Moves the choice of inputs into the training rows, including the inner splits.",
+        "Says the reported gains of both models are unreliable until then.",
+        "Compares after costs and does not claim that B is proven."
+      ]
+    }
+  ]
+}

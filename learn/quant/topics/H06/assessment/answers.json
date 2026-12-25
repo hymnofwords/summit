@@ -1,0 +1,87 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "H06",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-H06.X1": {
+      "explanation": "Row 59 has an outcome running to day 64, so the test uses days 40 to 64. Rows 35 to 39 reach into it from the left: 5 rows. Rows 60 to 64 start inside it: 5 more. That makes 10 purged. The embargo covers days 65, 66 and 67: 3 rows. Training keeps rows 0 to 34 and 68 to 99: 35 + 32 = 67. The groups add up: 20 + 10 + 3 + 67 = 100. Six blocks taken two at a time give 15 splits and 2/6 x 15 = 5 paths. A path is not a real record because some of its early blocks were scored by a model trained on later blocks.",
+      "fields": {
+        "purgedCount": {
+          "value": 10,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "You found one side. Rows on the other side of the test share days with it too."
+            }
+          ]
+        },
+        "embargoCount": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "Some of those rows share days with the test, so they are purged, not embargoed."
+            }
+          ]
+        },
+        "cleanTrainCount": {
+          "value": 67,
+          "misconceptions": [
+            {
+              "value": 72,
+              "feedback": "Two of your training rows share days with a test outcome. The test does not end on day 59."
+            },
+            {
+              "value": 70,
+              "feedback": "Those rows no longer share days with the test, but the embargo has not been taken out."
+            }
+          ]
+        },
+        "cpcvPaths": {
+          "value": 5,
+          "misconceptions": [
+            {
+              "value": 15,
+              "feedback": "That is the number of splits. Several splits join up to make one path."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H06.X2": {
+      "explanation": "C uses days 5 to 9. B (3–6) shares days 5 and 6. D (9–12) shares day 9. E (8–8) sits inside. So B, D and E are purged. The embargo covers days 10 and 11, which removes F and G. A ends before day 5 and H starts on day 12, so both stay. The colleague is wrong. The share of losing paths says how often this strategy lost. Overfitting is about the choice: how often the strategy that looked best on one part of the data ranks in the bottom half on the other part. Every path could make money while the choice of winner still carries nothing over.",
+      "fields": {
+        "purged": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "Check rows that touch the test at a single day."
+            },
+            {
+              "value": 4,
+              "feedback": "One of those rows starts after the last test day."
+            }
+          ]
+        },
+        "embargoed": {
+          "value": 2,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Count the gap from the last test day. One of these starts after the gap."
+            },
+            {
+              "value": 1,
+              "feedback": "The gap includes its last day."
+            }
+          ]
+        },
+        "train": {
+          "value": 2
+        }
+      }
+    }
+  }
+}

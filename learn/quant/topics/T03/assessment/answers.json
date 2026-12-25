@@ -1,0 +1,26 @@
+{
+  "version": 5,
+  "answers": {
+    "QT-T03.X1": {
+      "answer": "Open",
+      "working": "Numeric threshold net of costs, named baseline, drawdown limit, fixed dates including a sealed period.",
+      "needs": "A result that would lead to rejection."
+    },
+    "QT-T03.X2": {
+      "answer": "Weak evidence; constrained paper run with stated triggers, second frozen replay, hold, or reject if the written rule fails",
+      "working": "Standard error about 0.58 before allowing for the search.",
+      "needs": "Both noise and selection addressed."
+    },
+    "QT-T03.X3": {
+      "answer": "14% of capital lost on the gap; block trading, reconcile, verify data, reduce, restart only when cause is fixed and approved",
+      "working": "2 x 7%.",
+      "needs": "Order of actions and restart conditions.",
+      "fields": {
+        "loss": {
+          "value": 14,
+          "tolerance": 0.01
+        }
+      }
+    }
+  }
+}

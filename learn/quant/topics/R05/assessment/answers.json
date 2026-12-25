@@ -1,0 +1,121 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R05",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R05.X1": {
+      "explanation": "Only A shuffled: the forecasts are 6, 4.5, 7.5, the errors −3, 1.5, 1.5, and the average square is 13.5 ÷ 3 = 4.5. Both shuffled: 9, 3, 6, errors −6, 3, 3, average 54 ÷ 3 = 18. The dot product is −0.48 − 0.48 = −0.96, so both signs change and the vector becomes (0.8, 0.6). The manager's sentence fails for two reasons. First, the score belongs to the pair, and the data cannot separate A from B. Second, importance measures how much this model's forecast suffers. Something else may move both A and the market, or A may simply react to the market early. To show a cause you would need a reason and a test, such as an outside change in A.",
+      "fields": {
+        "single": {
+          "value": 4.5,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 18,
+              "feedback": "That is the result when the twin is shuffled as well."
+            },
+            {
+              "value": 13.5,
+              "feedback": "That is the sum over three rows. Take the average."
+            }
+          ]
+        },
+        "group": {
+          "value": 18,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "Adding the two single scores is not enough. Calculate the forecasts again."
+            },
+            {
+              "value": 54,
+              "feedback": "That is the sum over three rows. Take the average."
+            }
+          ]
+        },
+        "dot": {
+          "value": -0.96,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.96,
+              "feedback": "Watch the signs of the new vector."
+            },
+            {
+              "value": -1,
+              "feedback": "The two entries are not equal. Multiply them pair by pair."
+            }
+          ]
+        },
+        "first": {
+          "value": 0.8,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": -0.8,
+              "feedback": "A negative dot product calls for a change of sign."
+            },
+            {
+              "value": 0.6,
+              "feedback": "Keep this month's numbers. Only the sign may change."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R05.X2": {
+      "explanation": "February as shown: −0.6 × 1 − 0.8 × 2 = −2.2%. The dot product of February with January is −1, so the direction is identical and only the sign was turned. After alignment the value is +2.2%. March: 0.8 × 0.6 − 0.6 × 0.8 = 0. The vector stands at a right angle to January, so it is another movement. In March the first share moves against the second. A better sentence: \"February shows the same factor as January. In March the first component is a different one, so its values must not be joined to the earlier series.\" A useful check: align every vector with the reference, then stop and look for the old factor among the other components whenever the size of the dot product falls below a limit fixed in advance, for example 0.9.",
+      "fields": {
+        "raw": {
+          "value": -2.2,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 2.2,
+              "feedback": "That is the value after repairing the sign."
+            }
+          ]
+        },
+        "aligned": {
+          "value": 2.2,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": -2.2,
+              "feedback": "Compare the February vector with January first."
+            },
+            {
+              "value": -1.0,
+              "feedback": "Use both entries of the February vector."
+            }
+          ]
+        },
+        "march": {
+          "value": 0,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.96,
+              "feedback": "One entry of the March vector is negative."
+            }
+          ]
+        },
+        "verdict": {
+          "value": "A different direction",
+          "misconceptions": [
+            {
+              "value": "Same factor, same sign",
+              "feedback": "The first entry is positive again. Does that make the vectors similar?"
+            },
+            {
+              "value": "Same factor, sign turned",
+              "feedback": "Turn the sign and compare again. Does the match improve?"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

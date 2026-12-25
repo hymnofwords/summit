@@ -1,0 +1,46 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-F05.X1": {
+      "answer": "3.1; 0.088 against 0.071",
+      "working": "2 + 2(0.75 x 0.6 + 0.5 x 0.2); sqrt(3.1/400); sqrt(2/400).",
+      "needs": "Weights 0.75 and 0.5.",
+      "fields": {
+        "lrv": {
+          "value": 3.1,
+          "tolerance": 0.005
+        },
+        "se": {
+          "value": 0.0880340843083,
+          "tolerance": 0.001
+        },
+        "naive": {
+          "value": 0.0707106781187,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-F05.X2": {
+      "answer": "About 75",
+      "working": "About 750 days / 10. Split by date with a gap of at least 10 days.",
+      "needs": "Time order and a gap.",
+      "fields": {
+        "independent": {
+          "value": 75,
+          "tolerance": 1,
+          "misconceptions": [
+            {
+              "value": 750,
+              "feedback": "Neighbouring 10-day returns share nine of their ten days."
+            }
+          ]
+        }
+      }
+    },
+    "QT-F05.X3": {
+      "answer": "Compare with sampling noise of about 0.1; check window entries and exits or simulate a constant-correlation world",
+      "working": "(1 - rho^2)/sqrt(60).",
+      "needs": "Two distinct checks."
+    }
+  }
+}

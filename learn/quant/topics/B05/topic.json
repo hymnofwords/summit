@@ -1,0 +1,32 @@
+{
+  "id": "B05",
+  "appId": "QT-B05",
+  "area": "B",
+  "title": "Persistent records",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 7,
+  "requires": [
+    "B04"
+  ],
+  "summary": "Move from temporary Python lists to durable SQLite tables. Model instruments, orders, and fills as clean immutable records, compute open quantity safely with a LEFT JOIN, speed lookups with indexes, and survive crashed imports using transactions and idempotent retries.",
+  "figures": [
+    {
+      "file": "figures/schema-left-join.svg",
+      "alt": "Entity relationship diagram of instruments, orders, and fills comparing INNER JOIN which drops unfilled order ORD-2 against LEFT JOIN with COALESCE which preserves ORD-2 with open quantity 5."
+    },
+    {
+      "file": "figures/transaction-retry.svg",
+      "alt": "Timeline showing an interrupted import inside BEGIN/COMMIT rolling back cleanly on failure and succeeding on retry with zero duplicate fills thanks to primary key constraints."
+    }
+  ],
+  "exitCheck": "An unfilled order remains visible. Interrupt an import and retry without duplicating fills.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

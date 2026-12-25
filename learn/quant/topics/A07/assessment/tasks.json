@@ -1,0 +1,70 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-A07.X1",
+      "prompt": "Day of week repeats every 7 days, with Monday = 0. Write the two features for it, and show with numbers that Sunday is as close to Monday as Tuesday is.",
+      "fields": [
+        {
+          "name": "gap",
+          "label": "Straight-line distance from Monday to Sunday in the two-feature space (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "The two features, and the same distance from Monday to Tuesday",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "One day is one seventh of a full turn. Give each day an angle.",
+        "Work out the straight-line gap for Sunday to Monday and for Monday to Tuesday."
+      ]
+    },
+    {
+      "id": "QT-A07.X2",
+      "prompt": "A model is 50 + 8 cos x + 15 sin x. Give its amplitude, highest and lowest values, and the angle of the peak.",
+      "fields": [
+        {
+          "name": "amp",
+          "label": "Amplitude",
+          "type": "number"
+        },
+        {
+          "name": "high",
+          "label": "Highest value",
+          "type": "number"
+        },
+        {
+          "name": "low",
+          "label": "Lowest value",
+          "type": "number"
+        },
+        {
+          "name": "angle",
+          "label": "Angle of the peak, in degrees (1 decimal)",
+          "type": "number",
+          "unit": "degrees"
+        },
+        {
+          "name": "why",
+          "label": "How did you get the amplitude and the angle?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Square each weight, add, then take the square root.",
+        "The cosine weight 8 and the sine weight 15 are swapped."
+      ]
+    },
+    {
+      "id": "QT-A07.X3",
+      "prompt": "Trading volume peaks at the same time every day. A colleague says this proves returns are predictable at that time. Reply in three sentences and name the test you would need.",
+      "hints": [
+        "What exactly repeats at that hour: how much is traded, or which way the price goes?",
+        "Say which days would be used to choose a rule, and which later days would judge it."
+      ]
+    }
+  ]
+}

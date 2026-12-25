@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180">
+<title>Hedge trades along a price path</title>
+<polyline points="30,100 90,60 150,115 210,70 270,125 330,55 410,95" fill="none" stroke="var(--dg-node-line)" stroke-width="2.4"/>
+<g fill="var(--dg-edge-hi)"><circle cx="90" cy="60" r="6"/><circle cx="210" cy="70" r="6"/><circle cx="330" cy="55" r="6"/></g>
+<g fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.8"><circle cx="150" cy="115" r="6"/><circle cx="270" cy="125" r="6"/></g>
+<g font-size="13" fill="var(--dg-text)"><text x="90" y="40" text-anchor="middle">sell</text><text x="150" y="145" text-anchor="middle">buy</text><text x="330" y="35" text-anchor="middle">sell</text></g>
+</svg>

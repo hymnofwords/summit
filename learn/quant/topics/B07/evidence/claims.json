@@ -1,0 +1,73 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B07",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML chapters #c6 (pandas-basics), #c8 (data-cleaning), #c9 (data-wrangling), #c11 (data-aggregation) verified present."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B07-C1",
+      "lesson": "QT-B07.01",
+      "sourceType": "book",
+      "sourceCode": "BK07.05",
+      "disposition": "teach",
+      "claim": "pandas label-based index alignment and explicit .loc vs .iloc selection (HTML #c6)."
+    },
+    {
+      "id": "B07-C2",
+      "lesson": "QT-B07.02",
+      "sourceType": "book",
+      "sourceCode": "BK07.07",
+      "disposition": "teach",
+      "claim": "Preserving missing quotes as NaN (never 0), fill_method=None, and categorical dtypes (HTML #c8)."
+    },
+    {
+      "id": "B07-C3",
+      "lesson": "QT-B07.03",
+      "sourceType": "book",
+      "sourceCode": "BK07.08",
+      "disposition": "teach",
+      "claim": "Long vs wide reshaping with strict pivot() uniqueness over silent pivot_table averaging (HTML #c9)."
+    },
+    {
+      "id": "B07-C4",
+      "lesson": "QT-B07.04",
+      "sourceType": "book",
+      "sourceCode": "BK07.08",
+      "disposition": "teach",
+      "claim": "Explicit merge cardinality validation via validate='many_to_one' and row-count assertions (HTML #c9)."
+    },
+    {
+      "id": "B07-C5",
+      "lesson": "QT-B07.05",
+      "sourceType": "book",
+      "sourceCode": "BK07.10",
+      "disposition": "teach",
+      "claim": "groupby agg vs transform, preventing cross-symbol bleed, and avoiding full-sample look-ahead (HTML #c11)."
+    },
+    {
+      "id": "B07-S_BK07_06",
+      "lesson": "QT-B07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK07.06",
+      "disposition": "link",
+      "destination": "QT-B04",
+      "claim": "Supporting unit BK07.06 (6 Data Loading, Storage, and File Formats, HTML #c7) — \"McKinney · HTML #c7\". Primary teaching lives in QT-B04; B07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "No multi-timezone clock or trading-session alignment yet; covered next in B08.",
+    "Synthetic 2-symbol panel demonstrates duplicate reference keys and missing quote preservation."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "topic": "F04",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Local substitution: F04.04 uses BK34.A (PDF 550–551, Newey–West) in place of plan BK13.03.",
+  "claims": [
+    {
+      "id": "F04-C1",
+      "claim": "Least squares, residual plots and leverage (firstSource BK13.03 chosen for F04.03 over BK09.08 because ISLR Ch 3 covers full residual diagnostics, leverage, collinearity, and heteroscedasticity; BK09.08 kept as secondary reference).",
+      "sourceType": "book",
+      "sourceCode": "BK13.03",
+      "disposition": "reference"
+    },
+    {
+      "id": "F04-C2",
+      "claim": "Multiple and categorical regression (firstSource BK09.09 kept for F04.05 over plan BK09.08 because multiple regression covers indicator and interaction terms).",
+      "sourceType": "book",
+      "sourceCode": "BK09.09",
+      "disposition": "reference"
+    },
+    {
+      "id": "F04-C3",
+      "claim": "Heteroskedasticity and autocorrelation consistent covariance estimation (firstSource BK34.A kept for F04.04 over plan BK13.03; appendix opens at PDF 543 and Newey-West is at PDF 550–551).",
+      "sourceType": "book",
+      "sourceCode": "BK34.A",
+      "disposition": "reference"
+    },
+    {
+      "id": "F04-C4",
+      "claim": "Secondary linear-regression pointer.",
+      "sourceType": "book",
+      "sourceCode": "BK09.08",
+      "disposition": "reference"
+    },
+    {
+      "id": "F04-C5",
+      "claim": "Numerical examples recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "F04-PBK03_14",
+      "lesson": "QT-F04.01",
+      "sourceType": "book",
+      "sourceCode": "BK03.14",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to F04: BK03.14 (Chapter 14 Regression Analysis in Finance) supplements the topic's primary source."
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

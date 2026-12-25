@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 150">
+<title>Cash flows of a credit default swap</title>
+<rect x="20" y="30" width="170" height="60" rx="8" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="105" y="65" font-size="14" text-anchor="middle" fill="var(--dg-text)">protection buyer</text>
+<rect x="390" y="30" width="170" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="475" y="65" font-size="14" text-anchor="middle" fill="var(--dg-text)">protection seller</text>
+<line x1="192" y1="45" x2="388" y2="45" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="388.0,45.0 379.9,48.9 379.9,41.1" fill="var(--dg-edge-hi)"/>
+<text x="290" y="36" font-size="12" text-anchor="middle" fill="var(--dg-muted)">fee each year while alive</text>
+<line x1="388" y1="75" x2="192" y2="75" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="192.0,75.0 200.1,71.1 200.1,78.9" fill="var(--dg-edge-hi)"/>
+<text x="290" y="96" font-size="12" text-anchor="middle" fill="var(--dg-muted)">(1 − R) × notional on default</text>
+<text x="290" y="132" font-size="13" text-anchor="middle" fill="var(--dg-accent)">both depend on a third party: the named borrower</text>
+</svg>

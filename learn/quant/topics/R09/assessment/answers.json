@@ -1,0 +1,129 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R09",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R09.X1": {
+      "explanation": "Gap: 18.5 − 17.2 = 1.3. One worker: 240 × 0.25 = 60 ms. One task per package: 240 × 3.25 ÷ 6 = 130 ms, slower than a single worker. Six packages: (60 + 6 × 3) ÷ 6 = 13 ms. With 64 workers, each must receive at least one package, which costs 3 ms before any work is done, so one millisecond is impossible with this overhead. The best plan would give each worker 3 or 4 tasks and take about 4 ms, provided that all packages can be handed over at the same time. Loading the data and collecting the results are extra. Only a measurement of the whole job settles it.",
+      "fields": {
+        "gap": {
+          "value": 1.3,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 3.8,
+              "feedback": "The value with fractions is a bound, not something you can hold."
+            },
+            {
+              "value": 2.5,
+              "feedback": "That compares the bound with the exact best."
+            }
+          ]
+        },
+        "serial": {
+          "value": 60,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 780,
+              "feedback": "No packages are handed over here."
+            }
+          ]
+        },
+        "fine": {
+          "value": 130,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 780,
+              "feedback": "That is the total work. Six workers share it."
+            },
+            {
+              "value": 10,
+              "feedback": "The packages cost time too."
+            }
+          ]
+        },
+        "coarse": {
+          "value": 13,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 10,
+              "feedback": "Each worker still receives one package."
+            },
+            {
+              "value": 28,
+              "feedback": "The six packages are handled at the same time, one per worker."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R09.X2": {
+      "explanation": "Total: 30 + 9 + 60 ÷ 50 = 40.2 seconds. The speed-up is 90 ÷ 40.2 = 2.24. The gap is 3 ÷ 60 = 5%. So the job is about twice as fast, and the answer was worse on the one case where the truth is known. Next: test several sizes and several cases, with the time of the whole job, the highest memory use, the gap, the limits checked and the cost per run. Find out whether the 5% comes from the method or from lower precision on the card. Without the card, the 30 seconds of loading are worth a look: store the data in a faster format or load only what changed. With the card, 39 of the 40.2 seconds are loading and moving, so a faster card would not help.",
+      "fields": {
+        "total": {
+          "value": 40.2,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 1.8,
+              "feedback": "The whole job also loads and moves data."
+            },
+            {
+              "value": 31.2,
+              "feedback": "Moving the data to the card takes time as well."
+            },
+            {
+              "value": 1.2,
+              "feedback": "That is the calculation alone."
+            }
+          ]
+        },
+        "speed": {
+          "value": 2.239,
+          "tolerance": 0.02,
+          "misconceptions": [
+            {
+              "value": 50,
+              "feedback": "That is the speed-up of one part."
+            },
+            {
+              "value": 0.4467,
+              "feedback": "That is new divided by old."
+            }
+          ]
+        },
+        "gap": {
+          "value": 5,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "That is in units of gain. Divide by the best gain."
+            },
+            {
+              "value": 5.2632,
+              "feedback": "Divide by the best gain, not by the supplier's."
+            }
+          ]
+        },
+        "claim": {
+          "value": "About twice as fast, with a worse result on the small case",
+          "misconceptions": [
+            {
+              "value": "50 times faster, same results",
+              "feedback": "Check the total time, and then the gain on the small case."
+            },
+            {
+              "value": "Slower than before",
+              "feedback": "Compare the two totals."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

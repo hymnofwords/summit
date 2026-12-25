@@ -1,0 +1,73 @@
+{
+  "topic": "L02",
+  "note": "Contracts, prices, figures and tasks are invented. Benchmark ladder follows the plan; listed book pages were not re-read. The 70/30 blend is a stated design choice.",
+  "claims": [
+    {
+      "id": "L02-C1",
+      "claim": "Risk-based position sizing and a diversification multiplier are used in systematic futures design.",
+      "sourceType": "book",
+      "sourceCode": "BK27.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "L02-C2",
+      "claim": "Lab profits 70, 560, 720, 1140 computed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "L02-PBK27_02",
+      "lesson": "QT-L02.02",
+      "sourceType": "book",
+      "sourceCode": "BK27.02",
+      "disposition": "reference",
+      "claim": "QT-L02.02 (\"Constant risk scaling\", section \"Benchmark 02\") maps to BK27.02 (Strategy two: Buy and hold with risk scaling, EPUB 2 (AdvancedFutures_ebook_060423-10.xhtml#_idParaDest-7))."
+    },
+    {
+      "id": "L02-PBK27_03",
+      "lesson": "QT-L02.03",
+      "sourceType": "book",
+      "sourceCode": "BK27.03",
+      "disposition": "reference",
+      "claim": "QT-L02.03 (\"Changing risk scaling\", section \"Benchmark 03\") maps to BK27.03 (Strategy three: Buy and hold with variable risk scaling, EPUB 3 (AdvancedFutures_ebook_060423-11.xhtml#_idParaDest-8))."
+    },
+    {
+      "id": "L02-PBK27_C",
+      "lesson": "QT-L02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK27.C",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to L02: BK27.C (Appendix C: The Jumbo portfolio) supplements the topic's primary source."
+    },
+    {
+      "id": "L02-R_BK27_01",
+      "lesson": "QT-L02.01",
+      "sourceType": "book",
+      "sourceCode": "BK27.01",
+      "disposition": "reference",
+      "claim": "QT-L02.01 (\"Single-contract hold\", opening section \"Benchmark 01\") aligns with planned unit BK27.01 (Strategy one: Buy and hold, single contract, EPUB 1 (AdvancedFutures_ebook_060423-9.xhtml#_idParaDest-6)).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.02: Verified EPUB Strategy two: Buy and hold with risk scaling (OEBPS/AdvancedFutures_ebook_060423-10.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.03: Verified EPUB Strategy three: Buy and hold with variable risk scaling (OEBPS/AdvancedFutures_ebook_060423-11.xhtml) in quality pass."
+    },
+    {
+      "code": "BK27",
+      "sha256Match": true,
+      "note": "BK27.C: Verified EPUB Appendix C: The Jumbo portfolio (OEBPS/AdvancedFutures_ebook_060423-57.xhtml) in quality pass."
+    }
+  ]
+}

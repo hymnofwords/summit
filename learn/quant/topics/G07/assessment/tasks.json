@@ -1,0 +1,94 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "G07",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-G07.X1",
+      "title": "A partly filled purchase",
+      "kind": "transfer",
+      "prompt": "You decide to buy 50 shares at 200. When the order arrives the price is 201. You buy 30 shares at an average of 203 and pay 10 in fees. The other 20 never fill, and you cancel at 205. Give the gain of the perfect version, the delay cost, the cost of the missed shares and the total shortfall. The fills were at the sellers' real prices. Explain whether the model should also subtract half the spread.",
+      "fields": [
+        {
+          "name": "paperPnl",
+          "label": "Gain of the perfect version",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "delayCost",
+          "label": "Delay cost",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "oppCost",
+          "label": "Cost of missed shares",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "totalShortfall",
+          "label": "Total shortfall",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "spread",
+          "label": "Should half the spread be subtracted too?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The perfect version buys every share at the decision price.",
+        "Work out the total from the two gains first, then check it against the parts."
+      ],
+      "rubric": [
+        "No: the price paid is above the middle price, so it already holds half the spread",
+        "Subtracting it again charges it twice",
+        "It would be added only if fills were simulated at the middle price"
+      ]
+    },
+    {
+      "id": "QT-G07.X2",
+      "title": "Fees, size and a claim",
+      "kind": "transfer",
+      "prompt": "A broker charges 0.01 a share with a minimum of 2.00 per order. You buy 120 shares at 25. Give the fee as a number of basis points of the money traded. Next, use the square-root rule. In one stock, your order grows from 1% to 9% of the daily volume. By what factor does the impact rate per share grow, and by what factor does the impact cost in money grow? Finally, a colleague says: \"Our waiting orders cost only 1 bp on average, measured on the fills. Orders that trade at once cost 6 bp. We should always wait.\" Say what is missing and what you would measure.",
+      "fields": [
+        {
+          "name": "feeBp",
+          "label": "Fee",
+          "type": "number",
+          "unit": "bp"
+        },
+        {
+          "name": "rate",
+          "label": "Growth of the rate",
+          "type": "number",
+          "unit": "times"
+        },
+        {
+          "name": "money",
+          "label": "Growth of the money cost",
+          "type": "number",
+          "unit": "times"
+        },
+        {
+          "name": "claim",
+          "label": "What is missing, and what would you measure?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Check the minimum before turning the fee into basis points.",
+        "The order itself also grows."
+      ],
+      "rubric": [
+        "Orders that never filled are left out, and those are the ones where the price ran away",
+        "Measures from the decision price on all shares wanted",
+        "Compares both methods on similar orders, and enough of them"
+      ]
+    }
+  ]
+}

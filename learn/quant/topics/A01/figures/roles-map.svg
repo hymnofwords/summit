@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 248" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Broker agency trade versus Dealer principal trade</title>
+  <desc id="d2">Top row shows an agency broker forwarding orders between buyer and seller for a fee without holding inventory. Bottom row shows a dealer trading from its own inventory, posting bid and ask prices and carrying price risk until offsetting the position.</desc>
+
+  <!-- Top row: Agency broker -->
+  <text x="20" y="26" font-size="12.5" font-weight="600" fill="var(--dg-text)">A. Broker (agent) — matches you with someone else for a fee</text>
+
+  <rect x="20" y="42" width="136" height="64" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+  <text x="88" y="68" text-anchor="middle" font-size="13" font-weight="600" fill="var(--dg-text)">Buyer</text>
+  <text x="88" y="90" text-anchor="middle" font-size="11.5" fill="var(--dg-muted)">−1,001 cash · +10 sh</text>
+
+  <rect x="262" y="42" width="176" height="64" rx="9" fill="var(--dg-node)" stroke="var(--dg-edge)" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="350" y="68" text-anchor="middle" font-size="13" font-weight="600" fill="var(--dg-text)">Broker (agent)</text>
+  <text x="350" y="90" text-anchor="middle" font-size="11.5" fill="var(--dg-muted)">+1 fee · 0 risk</text>
+
+  <rect x="544" y="42" width="136" height="64" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+  <text x="612" y="68" text-anchor="middle" font-size="13" font-weight="600" fill="var(--dg-text)">Seller</text>
+  <text x="612" y="90" text-anchor="middle" font-size="11.5" fill="var(--dg-muted)">+1,000 cash · −10 sh</text>
+
+  <line x1="156" y1="74" x2="256" y2="74" stroke="var(--dg-edge)" stroke-width="1.8"/>
+  <polyline points="249,69 258,74 249,79" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+  <text x="208" y="64" text-anchor="middle" font-size="11" fill="var(--dg-muted)">order + fee 1</text>
+
+  <line x1="438" y1="74" x2="538" y2="74" stroke="var(--dg-edge)" stroke-width="1.8"/>
+  <polyline points="531,69 540,74 531,79" fill="none" stroke="var(--dg-edge)" stroke-width="1.8"/>
+  <text x="490" y="64" text-anchor="middle" font-size="11" fill="var(--dg-muted)">routes order</text>
+
+  <text x="350" y="126" text-anchor="middle" font-size="11" fill="var(--dg-muted)">10 shares move Seller → Buyer; the broker never owns them</text>
+
+  <line x1="20" y1="142" x2="680" y2="142" stroke="var(--dg-edge)" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Bottom row: Dealer principal -->
+  <text x="20" y="164" font-size="12.5" font-weight="600" fill="var(--dg-accent)">B. Dealer (principal) — trades from own inventory and carries risk</text>
+
+  <rect x="20" y="176" width="136" height="60" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+  <text x="88" y="200" text-anchor="middle" font-size="13" font-weight="600" fill="var(--dg-text)">Buyer (now)</text>
+  <text x="88" y="220" text-anchor="middle" font-size="11.5" fill="var(--dg-muted)">buys @ ask 100.10</text>
+
+  <rect x="258" y="174" width="184" height="64" rx="9" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+  <text x="350" y="199" text-anchor="middle" font-size="13" font-weight="600" fill="var(--dg-accent)">Dealer (principal)</text>
+  <text x="350" y="221" text-anchor="middle" font-size="11.5" fill="var(--dg-text)">short −10 sh until Step 2</text>
+
+  <rect x="544" y="176" width="136" height="60" rx="9" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+  <text x="612" y="200" text-anchor="middle" font-size="13" font-weight="600" fill="var(--dg-text)">Seller (later)</text>
+  <text x="612" y="220" text-anchor="middle" font-size="11.5" fill="var(--dg-muted)">sells @ bid 99.90</text>
+
+  <line x1="258" y1="206" x2="162" y2="206" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+  <polyline points="169,201 160,206 169,211" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+  <text x="208" y="196" text-anchor="middle" font-size="11" fill="var(--dg-accent)">Step 1: 10 sh</text>
+
+  <line x1="544" y1="206" x2="448" y2="206" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+  <polyline points="455,201 446,206 455,211" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+  <text x="494" y="196" text-anchor="middle" font-size="11" fill="var(--dg-accent)">Step 2: 10 sh</text>
+</svg>

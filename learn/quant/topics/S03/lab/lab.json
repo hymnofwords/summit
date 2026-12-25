@@ -1,0 +1,8 @@
+{
+  "id": "LAB-S03",
+  "topicId": "S03",
+  "title": "The same log, twice",
+  "prompt": "Add up a log at night and as it arrives, crash in the middle, and find out which mistakes the fill IDs prevent.",
+  "script": "lab/parity_stream.py",
+  "checkScript": "lab/check.mjs"
+}

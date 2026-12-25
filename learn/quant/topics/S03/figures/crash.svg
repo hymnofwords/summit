@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 176" role="img">
+<title>A crash between two saves</title>
+<rect x="30.0" y="22.0" width="106.0" height="36.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="83" y="45" font-size="13" text-anchor="middle" fill="var(--dg-text)">F1 done</text>
+<rect x="142.0" y="22.0" width="106.0" height="36.0" rx="4" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="195" y="45" font-size="13" text-anchor="middle" fill="var(--dg-text)">F2: buy 2</text>
+<rect x="254.0" y="22.0" width="106.0" height="36.0" rx="4" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="307" y="45" font-size="13" text-anchor="middle" fill="var(--dg-text)">F3</text>
+<text x="390" y="45" font-size="13" text-anchor="start" fill="var(--dg-muted)">the log</text>
+<line x1="136.0" y1="86.0" x2="136.0" y2="62.0" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="136.0" y1="62.0" x2="140.2" y2="69.9" stroke="var(--dg-muted)" stroke-width="2"/>
+<line x1="136.0" y1="62.0" x2="131.8" y2="69.9" stroke="var(--dg-muted)" stroke-width="2"/>
+<text x="140" y="102" font-size="12" text-anchor="start" fill="var(--dg-muted)">saved place: read from here</text>
+<line x1="30.0" y1="138.0" x2="665.0" y2="138.0" stroke="var(--dg-edge)" stroke-width="2"/>
+<circle cx="90.0" cy="138.0" r="6" fill="var(--dg-text)"/>
+<text x="90" y="164" font-size="13" text-anchor="middle" fill="var(--dg-text)">read F2</text>
+<circle cx="250.0" cy="138.0" r="6" fill="var(--dg-text)"/>
+<text x="250" y="164" font-size="13" text-anchor="middle" fill="var(--dg-text)">books saved</text>
+<circle cx="400.0" cy="138.0" r="6" fill="var(--dg-accent)"/>
+<text x="400" y="164" font-size="13" text-anchor="middle" fill="var(--dg-accent)">crash</text>
+<circle cx="560.0" cy="138.0" r="6" fill="var(--dg-muted)"/>
+<text x="560" y="164" font-size="13" text-anchor="middle" fill="var(--dg-muted)">place not saved</text>
+</svg>

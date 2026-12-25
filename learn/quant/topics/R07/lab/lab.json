@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R07",
+  "topicId": "R07",
+  "title": "Causal attention masks, future-perturbation test, provenance & compute cost",
+  "prompt": "Run lab/sequence_lab.py to verify causal -inf attention masking and left-padded 1D convolutions against unmasked/symmetric leaking versions using a future-perturbation unit test, audit pretraining cutoff provenance, and compare a heavy model vs a lean baseline net of compute costs.",
+  "script": "lab/sequence_lab.py",
+  "checkScript": "lab/check.mjs"
+}

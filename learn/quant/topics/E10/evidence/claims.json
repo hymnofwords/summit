@@ -1,0 +1,123 @@
+{
+  "topic": "E10",
+  "note": "Explanations, games, figures and tasks are original. Zhou and Harris units are reading pointers; their pages were not read while drafting. Mosteller problem statements (PDF 9-22) were read to write one original analogue per slot in slot-audit.json; printed solutions were not read.",
+  "claims": [
+    {
+      "id": "E10-C1",
+      "claim": "Dealer quotes and inventory effects (pointer reading).",
+      "sourceType": "book",
+      "sourceCode": "BK06.13",
+      "disposition": "reference"
+    },
+    {
+      "id": "E10-C2",
+      "claim": "Break-even quotes as the value conditional on a buy or a sell; mean-variance reservation price shift of gamma x variance x position. Standard textbook models under stated assumptions.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "E10-C3",
+      "claim": "All games and numbers are invented; lesson and lab numbers checked by lab/check.mjs.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "E10-C4",
+      "claim": "56 problem slots have original analogues (slot-audit.json). Coordination slots 11 and 12 have no unique answer; slot 38 rests on an idealised model.",
+      "sourceType": "book",
+      "sourceCode": "BK15.01",
+      "disposition": "apply"
+    },
+    {
+      "id": "E10-PBK16_04",
+      "lesson": "QT-E10.02",
+      "sourceType": "book",
+      "sourceCode": "BK16.04",
+      "disposition": "reference",
+      "claim": "QT-E10.02 (\"Fair price and utility\", section \"The average is not always your price\") maps to BK16.04 (Probability questions, PDF 30)."
+    },
+    {
+      "id": "E10-R_BK16_02",
+      "lesson": "QT-E10.01",
+      "sourceType": "book",
+      "sourceCode": "BK16.02",
+      "disposition": "reference",
+      "claim": "QT-E10.01 (\"Mental arithmetic and bounds\", opening section \"Range first, number second\") aligns with planned unit BK16.02 (Logic, counting and games, PDF 2).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E10-R_BK06_14",
+      "lesson": "QT-E10.05",
+      "sourceType": "book",
+      "sourceCode": "BK06.14",
+      "disposition": "reference",
+      "claim": "QT-E10.05 (\"Update under a changed rule\", opening section \"The interviewer changes something\") aligns with planned unit BK06.14 (Spread formation, PDF 310).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E10-S_BK15_02",
+      "lesson": "QT-E10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.02",
+      "disposition": "link",
+      "destination": "QT-E02",
+      "claim": "Supporting unit BK15.02 (Problems 11–20, PDF 11) — \"Mosteller · PDF 11\". Primary teaching lives in QT-E02; E10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E10-S_BK15_03",
+      "lesson": "QT-E10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.03",
+      "disposition": "link",
+      "destination": "QT-E03",
+      "claim": "Supporting unit BK15.03 (Problems 21–30, PDF 14) — \"Mosteller · PDF 14\". Primary teaching lives in QT-E03; E10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E10-S_BK15_04",
+      "lesson": "QT-E10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.04",
+      "disposition": "link",
+      "destination": "QT-E05",
+      "claim": "Supporting unit BK15.04 (Problems 31–40, PDF 16) — \"Mosteller · PDF 16\". Primary teaching lives in QT-E05; E10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E10-S_BK15_05",
+      "lesson": "QT-E10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.05",
+      "disposition": "link",
+      "destination": "QT-E06",
+      "claim": "Supporting unit BK15.05 (Problems 41–50, PDF 18) — \"Mosteller · PDF 18\". Primary teaching lives in QT-E06; E10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E10-S_BK15_06",
+      "lesson": "QT-E10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK15.06",
+      "disposition": "link",
+      "destination": "QT-E07",
+      "claim": "Supporting unit BK15.06 (Problems 51–56, PDF 21) — \"Mosteller · PDF 21\". Primary teaching lives in QT-E07; E10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "E10-S_BK16_01",
+      "lesson": "QT-E10.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK16.01",
+      "disposition": "link",
+      "destination": "QT-T01",
+      "claim": "Supporting unit BK16.01 (Interview method, PDF 1) — \"Zhou · PDF 1\". Primary teaching lives in QT-T01; E10 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Zhou and Harris source pages not read",
+    "Slot analogues checked by one script only, not independently reviewed"
+  ]
+}

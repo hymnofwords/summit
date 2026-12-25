@@ -1,0 +1,32 @@
+{
+  "id": "B03",
+  "appId": "QT-B03",
+  "area": "B",
+  "title": "Collections and algorithms",
+  "version": 1,
+  "reviewStatus": "reviewed",
+  "wave": 5,
+  "requires": [
+    "B02"
+  ],
+  "summary": "Pick the right Python container for trading events: strings for raw IDs and slices, lists and tuples for ordered history, dictionaries and sets for safe deduplication, deterministic sorting with explicit tie-breakers, and running sums with queues that match full recomputation.",
+  "figures": [
+    {
+      "file": "figures/dedup-map.svg",
+      "alt": "Diagram showing a stream of fill records filtered by a seen dictionary keyed by fill_id, keeping order preserved, dropping exact repeats, preserving different orders at the same price, and raising an error on conflicting duplicates."
+    },
+    {
+      "file": "figures/sliding-window-sum.svg",
+      "alt": "Visual comparison of naive window re-summing versus an O(n) sliding window using a deque and running sum, highlighting add-right and drop-left operations."
+    }
+  ],
+  "exitCheck": "Different orders at the same price survive. A conflicting duplicate raises a visible error.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R04",
+  "contentVersion": 2,
+  "version": 3,
+  "answers": {
+    "QT-R04.X1": {
+      "explanation": "Row 290 covers days 291 to 300, and row 300 starts at day 301. For the 90% forecasts: 0.7 × 0.01 + 0.3 × 0.81 = 0.25. For a constant 70%: 0.7 × 0.09 + 0.3 × 0.49 = 0.21, so the overconfident forecasts are worse than the base rate. The out-of-bag score is high because each left-out row has neighbours in the training sample whose labels cover nine or eight of the same ten days. The trees have nearly seen the answer. Some of those neighbours also come later in time. The test on later rows removes both advantages, and little remains.",
+      "fields": {
+        "evidence": {
+          "value": "51% on later rows",
+          "misconceptions": [
+            {
+              "value": "84% out-of-bag",
+              "feedback": "Which rows surround an out-of-bag row, and what do their labels cover?"
+            }
+          ]
+        },
+        "lastRow": {
+          "value": 290,
+          "misconceptions": [
+            {
+              "value": 299,
+              "feedback": "Its label runs from day 300 to day 309."
+            },
+            {
+              "value": 289,
+              "feedback": "This one is safe too, but one later row is still safe."
+            },
+            {
+              "value": 300,
+              "feedback": "That is the first test row."
+            }
+          ]
+        },
+        "brier": {
+          "value": 0.25,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.04,
+              "feedback": "You compared the forecast with the share that won. The Brier score compares it with each single outcome."
+            },
+            {
+              "value": 0.73,
+              "feedback": "Check which part wins: 70% of the trades have outcome 1."
+            }
+          ]
+        },
+        "base": {
+          "value": 0.21,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.25,
+              "feedback": "That is the value for a constant 50% when half the trades win."
+            },
+            {
+              "value": 0,
+              "feedback": "A calibrated forecast still misses single outcomes."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R04.X2": {
+      "explanation": "The average is 2. The residuals are 8, 4, −4, −8, so the tree predicts 6 on the left and −6 on the right. With rate 0.25 the forecasts become 3.5 and 0.5. The errors are 6.5, 2.5, −2.5 and −6.5, and their squares add up to 97 (before the round it was 160). The author looks at the training error. In boosting it keeps falling, because each tree is built to reduce it, and it falls for noise as well. The validation error stopped improving after 60 rounds, so rounds 61 to 400 mostly learned accidents of the training rows. Take 60 rounds, then test once on data used neither for training nor for choosing the number of rounds.",
+      "fields": {
+        "start": {
+          "value": 2,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "That is the average of the first two rows only."
+            }
+          ]
+        },
+        "left": {
+          "value": 3.5,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "That adds the whole correction. The learning rate is 0.25."
+            },
+            {
+              "value": 1.5,
+              "feedback": "That is the correction alone. Add it to the starting forecast."
+            }
+          ]
+        },
+        "sse": {
+          "value": 97,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 160,
+              "feedback": "That is the sum before the first round."
+            },
+            {
+              "value": 16,
+              "feedback": "That is what a full correction would leave."
+            }
+          ]
+        },
+        "rounds": {
+          "value": "60",
+          "misconceptions": [
+            {
+              "value": "400",
+              "feedback": "Which error did the author look at, and which one resembles real use?"
+            },
+            {
+              "value": "Whichever is best on the final test",
+              "feedback": "Then the final test has helped to choose, and it is no longer a test."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

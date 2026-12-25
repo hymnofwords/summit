@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 244">
+<title>Value of a 90, 100, 110 call butterfly at expiry</title>
+<line x1="80" y1="190" x2="500" y2="190" stroke="var(--dg-edge)" stroke-width="2"/>
+<line x1="80.0" y1="190" x2="185.0" y2="190" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="185.0" y1="190" x2="290.0" y2="50" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="290.0" y1="50" x2="395.0" y2="190" stroke="var(--dg-accent)" stroke-width="3"/>
+<line x1="395.0" y1="190" x2="500.0" y2="190" stroke="var(--dg-accent)" stroke-width="3"/>
+<text x="80.0" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">80</text>
+<text x="185.0" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">90</text>
+<text x="290.0" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">100</text>
+<text x="395.0" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">110</text>
+<text x="500.0" y="210" font-size="12" text-anchor="middle" fill="var(--dg-muted)">120</text>
+<line x1="290.0" y1="50" x2="290.0" y2="190" stroke="var(--dg-muted)" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="290.0" y="40" font-size="13" text-anchor="middle" fill="var(--dg-text)">10</text>
+<text x="290" y="232" font-size="12" text-anchor="middle" fill="var(--dg-muted)">price at expiry</text>
+</svg>

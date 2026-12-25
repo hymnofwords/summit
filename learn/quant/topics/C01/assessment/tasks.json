@@ -1,0 +1,72 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C01.X1",
+      "prompt": "You buy 800 shares. A broker route fills at 12.02 with a commission of 5. A dealer offers 12.04 with no commission. Which is cheaper and by how much? Who owns the shares just before you in each case?",
+      "fields": [
+        {
+          "name": "saving",
+          "label": "How much cheaper the cheaper choice is",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Which is cheaper, and who owns the shares just before you in each case?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Work out the whole amount paid each way, with the commission.",
+        "One of the two sells you shares from their own stock."
+      ]
+    },
+    {
+      "id": "QT-C01.X2",
+      "prompt": "A fund has 40 of its own money and 60 borrowed, all invested. The investment falls 15%. Ignore interest. What is the owners' return?",
+      "fields": [
+        {
+          "name": "ret",
+          "label": "Owners' return, in percent (a loss is negative)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Show the money before and after",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What is left after the loan has been paid back?",
+        "Compare the loss with the owners' own 40, not with the whole 100."
+      ]
+    },
+    {
+      "id": "QT-C01.X3",
+      "prompt": "In a T+1 market you sell on Friday and Monday is a holiday. On which day does the cash arrive? What do you hold on Saturday?",
+      "hints": [
+        "Count only the days on which the market and the banks are open.",
+        "On Saturday you no longer have the shares, and the money has not come. What do you have?"
+      ]
+    },
+    {
+      "id": "QT-C01.X4",
+      "prompt": "A juice maker will need oranges in six months and fixes the price today. The market price then falls. A colleague calls the agreement a failed bet. Answer them in two or three sentences.",
+      "hints": [
+        "Add up the juice maker's whole cost of oranges, with the agreement and without it.",
+        "What did they want to be sure of on the day they signed?"
+      ]
+    },
+    {
+      "id": "QT-C01.X5",
+      "prompt": "Your broker charges nothing and is paid by one venue for each order sent there. Name the conflict and the data you would collect to test whether it hurts you.",
+      "hints": [
+        "Who pays the broker, and what would the broker have to do to be paid more?",
+        "To see whether you were hurt, you need to know what other venues offered at that same second."
+      ]
+    }
+  ]
+}

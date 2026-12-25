@@ -1,0 +1,113 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "H02",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-H02.X1": {
+      "explanation": "The peak is 125. The deepest fall is 100 / 125 - 1 = -20%. The present one is 110 / 125 - 1 = -12%. To recover it must rise by 125 / 110 - 1 = 13.6%. The average trade gives 0.8 x 2 - 0.2 x 12 = -0.8. A reply: \"Winning four times out of five does not help if one loss takes back six wins. The average trade loses 0.8 before costs, so more trades mean more losses. If you think the sizes are wrong, show me more trades.\"",
+      "fields": {
+        "maxDdPct": {
+          "value": -20,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": -25,
+              "feedback": "Divide by the peak, not by the low."
+            }
+          ]
+        },
+        "currentDdPct": {
+          "value": -12,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": -13.6,
+              "feedback": "Divide by the peak."
+            },
+            {
+              "value": 10,
+              "feedback": "Measure from the peak, not from the low."
+            }
+          ]
+        },
+        "needed": {
+          "value": 13.6,
+          "tolerance": 0.1,
+          "misconceptions": [
+            {
+              "value": 12,
+              "feedback": "The rise starts from the lower number."
+            }
+          ]
+        },
+        "expectancyVal": {
+          "value": -0.8,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": -4,
+              "feedback": "Weight the loss by how often it happens."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H02.X2": {
+      "explanation": "The first part made 5,500 / 5,000 = +10% and the second 9,000 / 10,000 = -10%, so the strategy returned 1.1 x 0.9 - 1 = -1%. The investor paid in 9,500 and has 9,000: a loss of 500. The growth per year is the square root of 1.69, less 1: 30%. The money fund never varies, so there is nothing to divide by and the ratio does not exist. For the loan fund, values that are updated slowly make each month look calm and carry news into the next month. That makes the monthly deviation too small, and the months are linked, so multiplying by the square root of 12 shows too much. Ask how the loans are valued, how strongly one month is linked to the next, and for the swings of full-year returns.",
+      "fields": {
+        "twr": {
+          "value": -1,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 80,
+              "feedback": "That counts the deposit as profit."
+            },
+            {
+              "value": 0,
+              "feedback": "Gains and losses multiply."
+            },
+            {
+              "value": -5.3,
+              "feedback": "That compares the money with what was paid in. The question is about the strategy."
+            }
+          ]
+        },
+        "gain": {
+          "value": -500,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 4000,
+              "feedback": "Take off the money that was paid in later."
+            }
+          ]
+        },
+        "growth": {
+          "value": 30,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 34.5,
+              "feedback": "Growth multiplies. Halving the total is not enough."
+            }
+          ]
+        },
+        "constant": {
+          "value": "none",
+          "misconceptions": [
+            {
+              "value": "zero",
+              "feedback": "Zero would mean no return above cash, and there was one."
+            },
+            {
+              "value": "huge",
+              "feedback": "What is the deviation of ten equal numbers?"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

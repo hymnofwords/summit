@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-L07.X1": {
+      "answer": "About 949, 316 and 949: choose one contract",
+      "working": "Variance of the differences.",
+      "needs": "All three.",
+      "fields": {
+        "te00": {
+          "value": 948.683298,
+          "tolerance": 2
+        },
+        "te10": {
+          "value": 316.227766,
+          "tolerance": 2
+        },
+        "te11": {
+          "value": 948.683298,
+          "tolerance": 2
+        }
+      }
+    },
+    "QT-L07.X2": {
+      "answer": "Queue position and event order unknown",
+      "working": "Require trading through the level on finer data and record unfilled orders.",
+      "needs": "Two faults and a fix."
+    },
+    "QT-L07.X3": {
+      "answer": "Show avoided losses and missed gains, on later data",
+      "working": "Judge risk and return together; beware choosing on those very days.",
+      "needs": "Both sides and an out-of-sample test."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 170">
+<title>Inputs before the decision, outcomes after it</title>
+<line x1="20" y1="90" x2="520" y2="90" stroke="var(--dg-node-line)" stroke-width="1.8"/>
+<line x1="300" y1="35" x2="300" y2="135" stroke="var(--dg-edge-hi)" stroke-width="2.5"/>
+<text x="300" y="24" font-size="14" text-anchor="middle" fill="var(--dg-text)">decision at t</text>
+<rect x="20" y="50" width="120" height="30" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="80" y="70" font-size="13" text-anchor="middle" fill="var(--dg-text)">fit settings</text>
+<rect x="160" y="50" width="125" height="30" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)"/>
+<text x="222" y="70" font-size="13" text-anchor="middle" fill="var(--dg-text)">inputs</text>
+<rect x="320" y="50" width="90" height="30" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="365" y="70" font-size="13" text-anchor="middle" fill="var(--dg-text)">fill</text>
+<rect x="420" y="50" width="100" height="30" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)"/>
+<text x="470" y="70" font-size="13" text-anchor="middle" fill="var(--dg-text)">profit</text>
+<text x="160" y="122" font-size="13" text-anchor="middle" fill="var(--dg-muted)">may be used</text>
+<text x="420" y="122" font-size="13" text-anchor="middle" fill="var(--dg-muted)">must not be used</text>
+</svg>

@@ -1,0 +1,17 @@
+G01 instrument_master.py PASS · ticker reuse, multi-venue closes & bitemporal revisions verified
+
+worksheet lookups
+  KLP on NORD at 2025-02-28: I-07
+  KLP on NORD at 2025-03-01: None
+  KLPX on NORD at 2025-03-01: I-07
+  KLP on NORD at 2025-06-02: I-22
+  KLP on SUDR at 2025-06-02: I-07
+profit: shares -90.0 | futures 625.0
+exposure at the last price: shares 12270.0 | futures -119825.0
+closes of I-07 for 2026-03-10, by time of asking
+  NORD at 2026-03-10T17:00:00Z: None
+  SUDR at 2026-03-10T18:00:00Z: None
+  NORD at 2026-03-11T08:00:00Z: 4090
+  NORD at 2026-03-12T09:30:00Z: 4060
+  SUDR at 2026-03-12T10:00:00Z: 4105
+joined by ticker: 38.00 to 9.50 is -75.0%

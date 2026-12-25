@@ -1,0 +1,53 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-D11.X1",
+      "prompt": "D(2) = 0.89 and D(4) = 0.78. Give D(3) by a straight line in D and by a straight line in ln D, and the continuously compounded forward rate between years 2 and 4.",
+      "fields": [
+        {
+          "name": "linear",
+          "label": "D(3), straight line in D (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "loglinear",
+          "label": "D(3), straight line in ln D (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "fwd",
+          "label": "Forward rate from year 2 to year 4, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "Which rule would you use, and why write it down?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Year 3 is halfway between the two points. Take the middle of D, then the middle of ln D.",
+        "The forward rate is the fall in ln D for each year."
+      ]
+    },
+    {
+      "id": "QT-D11.X2",
+      "prompt": "A one-week forward rate swings by several points every day while the two quotes barely move. Diagnose it, give a test, and propose a remedy.",
+      "hints": [
+        "The forward rate is a small difference between two numbers, scaled up to a year. By about how much is it scaled?",
+        "Nudge one of the two quotes slightly and see how far the rate moves."
+      ]
+    },
+    {
+      "id": "QT-D11.X3",
+      "prompt": "A sensitivity computed by bumping an iterative solver is exactly zero. Explain why and give two fixes.",
+      "hints": [
+        "How large is your bump, and how exactly does the solver stop?",
+        "Compare the two results at full precision. Are they the same number?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "version": 3,
+  "answers": {
+    "QT-H07.X1": {
+      "answer": "4.2%; 15 bp; -0.6%; reject",
+      "working": "9 - 60 x 0.08; 9/60; 9 - 60 x 0.16.",
+      "needs": "Follows the written rule without retuning.",
+      "fields": {
+        "netPct": {
+          "value": 4.2,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 4.8,
+              "feedback": "Subtract turnover times cost from the gross return instead of reporting the cost alone."
+            }
+          ]
+        },
+        "breakEvenBp": {
+          "value": 15,
+          "tolerance": 0.05
+        },
+        "doubleCostNetPct": {
+          "value": -0.6,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 0.6,
+              "feedback": "Check the sign once costs exceed gross return."
+            }
+          ]
+        },
+        "verdict": {
+          "value": "Reject",
+          "misconceptions": [
+            {
+              "value": "Pass",
+              "feedback": "Compare double-cost net return with the required +2%."
+            },
+            {
+              "value": "Retune to lower turnover",
+              "feedback": "Apply the written gate before starting any new design."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H07.X2": {
+      "answer": "3 times per unit; 27 times in cash",
+      "working": "sqrt(9); 9 x 3.",
+      "needs": "Separates per-unit impact growth from total cash impact growth under square-root scaling.",
+      "fields": {
+        "unitFactor": {
+          "value": 3,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "Under square-root impact, rate scales with √(size ratio)."
+            }
+          ]
+        },
+        "cashFactor": {
+          "value": 27,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "Multiply the size ratio by the per-unit impact factor."
+            },
+            {
+              "value": 3,
+              "feedback": "Total cash cost scales with both larger size and higher impact per unit."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H07.X3": {
+      "answer": "Open",
+      "working": "Standard error of a short return record usually exceeds the edge.",
+      "needs": "Concrete, measurable items and faster indicators than returns.",
+      "fields": {
+        "flatYear": {
+          "value": "Does not settle it — one-year standard error usually exceeds the edge",
+          "misconceptions": [
+            {
+              "value": "Proves the strategy has no edge",
+              "feedback": "Compare typical annual volatility with expected annual return."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

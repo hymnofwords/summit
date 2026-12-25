@@ -1,0 +1,126 @@
+{
+  "topic": "N01",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; pages were not re-read.",
+  "claims": [
+    {
+      "id": "N01-C1",
+      "claim": "Option rights, styles, settlement and intrinsic and time value are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK21.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "N01-C2",
+      "claim": "Automatic exercise and contract size rules vary by market.",
+      "sourceType": "external",
+      "disposition": "teach"
+    },
+    {
+      "id": "N01-PBK21_12",
+      "lesson": "QT-N01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.12",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N01: BK21.12 (Chapter 12.Trading strategies involving options) supplements the topic's primary source."
+    },
+    {
+      "id": "N01-PBK22_01",
+      "lesson": "QT-N01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N01: BK22.01 (1 Financial Contracts) supplements the topic's primary source."
+    },
+    {
+      "id": "N01-PBK22_03",
+      "lesson": "QT-N01.05",
+      "sourceType": "book",
+      "sourceCode": "BK22.03",
+      "disposition": "reference",
+      "claim": "QT-N01.05 (\"Intrinsic and time value\", section \"Two parts of a price\") maps to BK22.03 (3 Contract Specifications and Option Terminology, PDF 43)."
+    },
+    {
+      "id": "N01-PBK22_04",
+      "lesson": "QT-N01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.04",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N01: BK22.04 (4 Expiration Profit and Loss) supplements the topic's primary source."
+    },
+    {
+      "id": "N01-PBK22_A",
+      "lesson": "QT-N01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.A",
+      "disposition": "exclude",
+      "claim": "BK22.A (Afterword: A Final Thought, PDF 556): excluded from N01's core lesson sequence as supplementary background material. Recorded as optional reference beyond N01's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "N01-S_BK21_11",
+      "lesson": "QT-N01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK21.11",
+      "disposition": "link",
+      "destination": "QT-N02",
+      "claim": "Supporting unit BK21.11 (Chapter 11.Properties of stock options, PDF 257) — \"Hull · PDF 257\". Primary teaching lives in QT-N02; N01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "N01-S_BK22_02",
+      "lesson": "QT-N01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.02",
+      "disposition": "link",
+      "destination": "QT-N02",
+      "claim": "Supporting unit BK22.02 (2 Forward Pricing, PDF 29) — \"Natenberg · PDF 29\". Primary teaching lives in QT-N02; N01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK21",
+      "sha256Match": true,
+      "note": "BK21.12: Verified Chapter 12.Trading strategies involving options opening (PDF p277) in quality pass.",
+      "pagesRead": [
+        277
+      ]
+    },
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.01: Verified 1 Financial Contracts opening (PDF p18) in quality pass.",
+      "pagesRead": [
+        18
+      ]
+    },
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.03: Verified 3 Contract Specifications and Option Terminology opening (PDF p43) in quality pass.",
+      "pagesRead": [
+        43
+      ]
+    },
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.04: Verified 4 Expiration Profit and Loss opening (PDF p54) in quality pass.",
+      "pagesRead": [
+        54
+      ]
+    },
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.A: Verified Afterword: A Final Thought opening (PDF p556) in quality pass.",
+      "pagesRead": [
+        556
+      ]
+    }
+  ]
+}

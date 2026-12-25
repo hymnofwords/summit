@@ -1,0 +1,88 @@
+{
+  "topic": "P07",
+  "note": "Explanations, figures, lab model and tasks are original. The one-period informed-trader and break-even dealer models are summarised from general knowledge; listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "P07-C1",
+      "claim": "One-period Kyle model: insider intensity sd(u)/sd(v), impact sd(v)/(2 sd(u)), half the variance revealed.",
+      "sourceType": "book",
+      "sourceCode": "BK19.15",
+      "disposition": "reference"
+    },
+    {
+      "id": "P07-C2",
+      "claim": "Break-even bid and ask equal expected value conditional on the order side.",
+      "sourceType": "book",
+      "sourceCode": "BK20.02",
+      "disposition": "reference"
+    },
+    {
+      "id": "P07-PBK19_16",
+      "lesson": "QT-P07.03",
+      "sourceType": "book",
+      "sourceCode": "BK19.16",
+      "disposition": "reference",
+      "claim": "QT-P07.03 (\"Inventory cost\", section \"Holding is risky\") maps to BK19.16 (16 The Determinants of the Bid–Ask Spread, PDF 317)."
+    },
+    {
+      "id": "P07-PBK19_17",
+      "lesson": "QT-P07.04",
+      "sourceType": "book",
+      "sourceCode": "BK19.17",
+      "disposition": "reference",
+      "claim": "QT-P07.04 (\"Spread components and adverse fills\", section \"Three things the spread pays for\") maps to BK19.17 (17 The Profitability of Market-Making, PDF 338)."
+    },
+    {
+      "id": "P07-S_BK06_10",
+      "lesson": "QT-P07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.10",
+      "disposition": "link",
+      "destination": "QT-C03",
+      "claim": "Supporting unit BK06.10 (Informed flow, PDF 235) — \"Harris · PDF 235\". Primary teaching lives in QT-C03; P07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "P07-S_BK06_13",
+      "lesson": "QT-P07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.13",
+      "disposition": "link",
+      "destination": "QT-C03",
+      "claim": "Supporting unit BK06.13 (Dealers, PDF 291) — \"Harris · PDF 291\". Primary teaching lives in QT-C03; P07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "P07-S_BK06_14",
+      "lesson": "QT-P07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.14",
+      "disposition": "link",
+      "destination": "QT-A04",
+      "claim": "Supporting unit BK06.14 (Spread formation, PDF 310) — \"Harris · PDF 310\". Primary teaching lives in QT-A04; P07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "note": "BK19.16: Verified 16 The Determinants of the Bid–Ask Spread opening (PDF p317) in quality pass.",
+      "pagesRead": [
+        317
+      ]
+    },
+    {
+      "code": "BK19",
+      "sha256Match": true,
+      "note": "BK19.17: Verified 17 The Profitability of Market-Making opening (PDF p338) in quality pass.",
+      "pagesRead": [
+        338
+      ]
+    }
+  ]
+}

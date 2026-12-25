@@ -1,0 +1,126 @@
+{
+  "version": 4,
+  "answers": {
+    "QT-I06.X1": {
+      "answer": "F = 3.6, above 3.07: past x helps predict y",
+      "working": "(30/2) / (500/120) = 15 / 4.167 = 3.6.",
+      "needs": "F, the decision, and a valid alternative such as stale prices, different closing times, a common driver or many pairs tried.",
+      "fields": {
+        "f": {
+          "value": 3.6,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 7.2,
+              "feedback": "Divide the drop in SSR by the number of added terms, 2, as well."
+            }
+          ]
+        }
+      }
+    },
+    "QT-I06.X2": {
+      "answer": "Day 1: (0.6, 0.2). Day 2: (0.38, 0.18)",
+      "working": "Day 2: 0.6×0.6 + 0.1×0.2 = 0.38; 0.2×0.6 + 0.3×0.2 = 0.18.",
+      "needs": "Both days, both series.",
+      "fields": {
+        "a1": {
+          "value": 0.6,
+          "tolerance": 0.001
+        },
+        "b1": {
+          "value": 0.2,
+          "tolerance": 0.001
+        },
+        "a2": {
+          "value": 0.38,
+          "tolerance": 0.001
+        },
+        "b2": {
+          "value": 0.18,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-I06.X3": {
+      "answer": "Δy = +1.2, Δx = −0.6, new spread −3.9, half-life about 1.6 days",
+      "working": "−6 + 1.2 − 1.5×(−0.6) = −3.9; factor 0.65; ln 0.5 / ln 0.65 = 1.61.",
+      "needs": "Correct signs.",
+      "fields": {
+        "dy": {
+          "value": 1.2,
+          "tolerance": 0.001
+        },
+        "dx": {
+          "value": -0.6,
+          "tolerance": 0.001
+        },
+        "spread": {
+          "value": -3.9,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": -4.8,
+              "feedback": "x moves too, and it enters the spread with weight -1.5."
+            },
+            {
+              "value": -4.2,
+              "feedback": "x enters the spread with weight -1.5, not -1."
+            }
+          ]
+        },
+        "half": {
+          "value": 1.609041,
+          "tolerance": 0.06
+        }
+      }
+    },
+    "QT-I06.X4": {
+      "answer": "Rank 1; (1, −2.5); short 200 units of x",
+      "working": "trace(0) = −400 (ln 0.94 + ln 0.996) = 26.35 > 15.4; trace(1) = 1.60 < 3.8.",
+      "needs": "Sequential decision and the normalisation.",
+      "fields": {
+        "rank": {
+          "value": 1
+        },
+        "coef": {
+          "value": -2.5,
+          "tolerance": 0.001
+        },
+        "short": {
+          "value": 200,
+          "tolerance": 0.5
+        }
+      }
+    },
+    "QT-I06.X5": {
+      "answer": "Total 282, A 126, B 156",
+      "working": "Gap 30, variance sum 15: total −18, A +6, B +6. 126 + 156 = 282.",
+      "needs": "Weighted shares and the sum check.",
+      "fields": {
+        "total": {
+          "value": 282,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 270,
+              "feedback": "The result sits between the two totals: each forecast moves in proportion to its error variance."
+            }
+          ]
+        },
+        "a": {
+          "value": 126,
+          "tolerance": 0.01
+        },
+        "b": {
+          "value": 156,
+          "tolerance": 0.01
+        }
+      }
+    },
+    "QT-I06.X6": {
+      "answer": "Correlation does not show the gap is pulled back",
+      "working": "Test each price for a unit root; test the spread or rank on training data with the right critical values; freeze the hedge ratio and check later; look at half-life against costs and holding period; count pairs screened; set a rule for when the tie has broken.",
+      "needs": "Names the missing pull and at least three checks done inside the training window."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B04",
+  "topicId": "B04",
+  "title": "Versioned vendor CSV parser and atomic pagination guard",
+  "prompt": "Run lab/parse_vendor.py to parse a mock vendor export containing a UTF-8 BOM, renamed column (trade_px), quoted comma (\"Acme, Inc.\"), and a bad timestamp—checking valid + rejects == total rows and that a failed page halts publication.",
+  "script": "lab/parse_vendor.py",
+  "checkScript": "lab/check.mjs"
+}

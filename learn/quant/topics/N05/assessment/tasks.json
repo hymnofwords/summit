@@ -1,0 +1,59 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N05.X1",
+      "prompt": "S = 50, K = 55, r = 4%, volatility 30%, T = 0.5, no dividends. Price the call, then the put by parity, showing d1 and d2.",
+      "fields": [
+        {
+          "name": "d1",
+          "label": "d1",
+          "type": "number"
+        },
+        {
+          "name": "d2",
+          "label": "d2",
+          "type": "number"
+        },
+        {
+          "name": "call",
+          "label": "Call price",
+          "type": "number"
+        },
+        {
+          "name": "put",
+          "label": "Put price",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "ln(S/K) is negative here. What sign do you expect for d1?",
+        "d2 is d1 less volatility times the root of T. The put follows from parity."
+      ]
+    },
+    {
+      "id": "QT-N05.X2",
+      "prompt": "S = 100, K = 90, r = 5%, T = 1. A call is quoted at 13. Say whether an implied volatility exists and why. Give the lowest price the call could have without arbitrage.",
+      "fields": [
+        {
+          "name": "floor",
+          "label": "Lowest price the call can have",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "What is the lowest price at which nobody can make free money?",
+        "Volatility can only add value to that lowest price."
+      ]
+    },
+    {
+      "id": "QT-N05.X3",
+      "prompt": "Calls and puts at the same strike and expiry give clearly different implied volatilities. Name the two inputs you check first and explain.",
+      "hints": [
+        "The same strike and expiry are tied together by a rule about the forward.",
+        "Which inputs move the forward and not the strike?"
+      ]
+    }
+  ]
+}

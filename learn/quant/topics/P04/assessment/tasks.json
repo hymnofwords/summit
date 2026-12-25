@@ -1,0 +1,83 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-P04.X1",
+      "prompt": "A Hawkes fit gives mu = 5 per second, alpha = 3, beta = 5. Give the branching ratio and long-run rate, and say what changes if alpha is 6.",
+      "title": "Hawkes branching ratio",
+      "fields": [
+        {
+          "name": "branching",
+          "label": "Branching ratio (α / β)",
+          "type": "number"
+        },
+        {
+          "name": "longRunRate",
+          "label": "Long-run event rate",
+          "type": "number",
+          "unit": "events/s"
+        },
+        {
+          "name": "alpha6",
+          "label": "What happens if α becomes 6?",
+          "type": "choice",
+          "options": [
+            "Explosive (ratio 1.2 ≥ 1) — no steady long-run rate exists",
+            "Long-run rate becomes -25 per second"
+          ]
+        }
+      ],
+      "hints": [
+        "The branching ratio is the jump parameter divided by the decay rate.",
+        "Check whether a steady-state rate exists once the branching ratio reaches or exceeds one."
+      ]
+    },
+    {
+      "id": "QT-P04.X2",
+      "prompt": "Counts in four windows are 1, 1, 1 and 13. Compute the variance-to-mean ratio and give two different explanations.",
+      "title": "Overdispersion in counts",
+      "fields": [
+        {
+          "name": "vmr",
+          "label": "Variance-to-mean ratio",
+          "type": "number"
+        },
+        {
+          "name": "explanations",
+          "label": "Give two different explanations for this burstiness.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Find the sample mean and population variance of the four counts first, then take their ratio.",
+        "Think about both self-excitation and a time-varying background arrival rate."
+      ]
+    },
+    {
+      "id": "QT-P04.X3",
+      "prompt": "A risk limit on message rate was set from a Poisson model with the right average. Explain the danger and how to set it better.",
+      "title": "Poisson limit danger",
+      "fields": [
+        {
+          "name": "danger",
+          "label": "Why is a Poisson message-rate limit dangerous?",
+          "type": "choice",
+          "options": [
+            "Clustered bursts far exceed Poisson tail quantiles",
+            "Poisson overestimates message bursts"
+          ]
+        },
+        {
+          "name": "better",
+          "label": "How should the limit be set?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Under a Poisson model, variance equals the mean; real message bursts cluster heavily.",
+        "Check peak tail quantiles rather than setting limits from the average rate."
+      ]
+    }
+  ]
+}

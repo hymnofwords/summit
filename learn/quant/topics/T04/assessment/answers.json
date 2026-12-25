@@ -1,0 +1,142 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "T04",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-T04.X1": {
+      "explanation": "−110,000 ÷ 30,000 = −3.67. Four contracts would be 120,000 in size, above the limit, so −3 with a position of −90,000. Left over: −110,000 − (−90,000) = −20,000. Cover: 80,000 × 0.85 = 68,000. Net: 6.5 − 1.1 − 2.4 − 0.7 = 2.3%. Without the currency loss it is 4.7%. The six strategies mostly rise and fall together. The effective number of bets is 6 ÷ (1 + 5 × 0.7) = 1.33. One common cause can hurt all of them on the same day, so the loss of the portfolio is not softened much. In a crisis the correlation may be even higher.",
+      "fields": {
+        "lots": {
+          "value": -3,
+          "misconceptions": [
+            {
+              "value": -4,
+              "feedback": "That is the nearest whole number. Check its size against the limit."
+            },
+            {
+              "value": 3,
+              "feedback": "The target is a short position."
+            }
+          ]
+        },
+        "left": {
+          "value": -20000,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 10000,
+              "feedback": "That belongs to a position that is larger than the target."
+            },
+            {
+              "value": 20000,
+              "feedback": "The size is right. Take the target minus the position, with signs."
+            }
+          ]
+        },
+        "cover": {
+          "value": 68000,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 12000,
+              "feedback": "That is the part that does not count."
+            },
+            {
+              "value": 80000,
+              "feedback": "The haircut has not been applied."
+            }
+          ]
+        },
+        "net": {
+          "value": 2.3,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 7.1,
+              "feedback": "The currency piece is a loss here."
+            },
+            {
+              "value": 4.7,
+              "feedback": "That leaves the currency out."
+            }
+          ]
+        },
+        "exfx": {
+          "value": 4.7,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": -0.1,
+              "feedback": "You took the currency loss off a second time."
+            },
+            {
+              "value": 2.3,
+              "feedback": "That still contains the currency piece."
+            }
+          ]
+        }
+      }
+    },
+    "QT-T04.X2": {
+      "explanation": "Fair mix: 0.7 × 13.0 + 0.3 × 2.0 = 9.7%. The fund is 2.3 points ahead of it. Of these, 2.1 points came from currencies that the benchmark hedges, so 0.2 points remain for everything else. A fair sentence: \"The fund returned 12.0%. A mix of 70% hedged world shares and 30% cash returned 9.7%. Of the difference of 2.3 points, 2.1 came from unhedged currencies. One year is too short to judge the remaining 0.2.\" If the fund means to take currency risk, it should say so beforehand and use a benchmark that fits.",
+      "fields": {
+        "bench": {
+          "value": 9.7,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 7.5,
+              "feedback": "That gives both parts the same weight."
+            },
+            {
+              "value": 13,
+              "feedback": "The fund does not hold only shares."
+            }
+          ]
+        },
+        "excess": {
+          "value": 2.3,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 10,
+              "feedback": "That is the distance from cash."
+            },
+            {
+              "value": -1,
+              "feedback": "That is the distance from the index alone."
+            }
+          ]
+        },
+        "rest": {
+          "value": 0.2,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 4.4,
+              "feedback": "Take the currency gain off instead of adding it."
+            },
+            {
+              "value": 2.1,
+              "feedback": "That is the currency gain itself."
+            }
+          ]
+        },
+        "judge": {
+          "value": "Nearly all of the difference to the fair mix came from currencies",
+          "misconceptions": [
+            {
+              "value": "The managers added 10 points",
+              "feedback": "Most of that is available to anyone who holds the index."
+            },
+            {
+              "value": "The managers have no skill",
+              "feedback": "One year cannot show that either."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

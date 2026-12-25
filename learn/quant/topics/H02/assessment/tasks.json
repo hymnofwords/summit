@@ -1,0 +1,113 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "H02",
+  "contentVersion": 2,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-H02.X1",
+      "title": "A fall and a win rate",
+      "kind": "transfer",
+      "prompt": "An account with no deposits goes 100, 125, 100, 110, and the record ends. Give the deepest fall and the present fall, both in percent and with a minus sign. By how many percent must it rise from 110 to reach its old peak? Separately, a strategy wins 80% of its trades. A win makes 2 and a loss costs 12. Give the average result of one trade. A friend says: \"Four wins out of five. It is just having a bad month.\" Reply.",
+      "fields": [
+        {
+          "name": "maxDdPct",
+          "label": "Deepest fall",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "currentDdPct",
+          "label": "Present fall",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "needed",
+          "label": "Rise needed to reach the peak",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "expectancyVal",
+          "label": "Average result per trade",
+          "type": "number",
+          "unit": "units"
+        },
+        {
+          "name": "reply",
+          "label": "Your reply",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Measure each fall from the highest point before it.",
+        "Weight each size by how often it happens."
+      ],
+      "rubric": [
+        "The average trade loses, in spite of the high win rate",
+        "More trades make it worse, not better",
+        "Asks about costs, or about whether the sizes were measured on enough trades"
+      ]
+    },
+    {
+      "id": "QT-H02.X2",
+      "title": "A deposit and a smooth fund",
+      "kind": "transfer",
+      "prompt": "An account starts at 5,000 and grows to 5,500. Then 4,500 is paid in, and the account falls to 9,000. Give the strategy's return in percent and the investor's gain in money. Next, 100 becomes 169 in two years: give the growth per year in percent. A money fund returned exactly 0.4% above cash in each of 10 months: choose its Sharpe ratio. Finally, a fund that holds rarely traded loans reports very smooth months and a yearly Sharpe of 3, found by multiplying the monthly figure by √12. Explain why you would not take the 3 at face value, and what you would ask for.",
+      "fields": [
+        {
+          "name": "twr",
+          "label": "Strategy return",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "gain",
+          "label": "Gain in money",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "growth",
+          "label": "Growth per year",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "constant",
+          "label": "Sharpe ratio of the money fund",
+          "type": "choice",
+          "options": [
+            {
+              "value": "zero",
+              "label": "0"
+            },
+            {
+              "value": "huge",
+              "label": "Very large"
+            },
+            {
+              "value": "none",
+              "label": "It does not exist"
+            }
+          ]
+        },
+        {
+          "name": "smooth",
+          "label": "Why doubt the 3, and what would you ask for?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Find the return of each part before and after the deposit.",
+        "What do you divide by when every return is the same?"
+      ],
+      "rubric": [
+        "Slow updates of the values hide swings and link one month to the next",
+        "The √12 rule assumes no link, so it shows too much",
+        "Asks for the link between months, yearly returns, or how the loans are valued"
+      ]
+    }
+  ]
+}

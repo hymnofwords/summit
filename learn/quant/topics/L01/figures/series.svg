@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280">
+<title>Unadjusted, difference adjusted and ratio adjusted versions of the same price history</title>
+<line x1="50" y1="218" x2="590" y2="218" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="80" y="238" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Mon</text>
+<text x="200" y="238" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Tue</text>
+<text x="320" y="238" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Wed</text>
+<text x="440" y="238" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Thu</text>
+<text x="560" y="238" font-size="12" text-anchor="middle" fill="var(--dg-muted)">Fri</text>
+<polyline points="80,184 200,158 320,132 440,93 560,54" fill="none" stroke="var(--dg-muted)" stroke-width="2.4" stroke-dasharray="6 5"/>
+<circle cx="80" cy="184" r="4" fill="var(--dg-muted)"/>
+<circle cx="200" cy="158" r="4" fill="var(--dg-muted)"/>
+<circle cx="320" cy="132" r="4" fill="var(--dg-muted)"/>
+<circle cx="440" cy="93" r="4" fill="var(--dg-muted)"/>
+<circle cx="560" cy="54" r="4" fill="var(--dg-muted)"/>
+<polyline points="80,132 200,106 320,80 440,93 560,54" fill="none" stroke="var(--dg-accent)" stroke-width="2.4"/>
+<circle cx="80" cy="132" r="4" fill="var(--dg-accent)"/>
+<circle cx="200" cy="106" r="4" fill="var(--dg-accent)"/>
+<circle cx="320" cy="80" r="4" fill="var(--dg-accent)"/>
+<circle cx="440" cy="93" r="4" fill="var(--dg-accent)"/>
+<circle cx="560" cy="54" r="4" fill="var(--dg-accent)"/>
+<polyline points="80,134.1 200,107.0 320,80 440,93 560,54" fill="none" stroke="var(--dg-edge-hi)" stroke-width="2.4"/>
+<circle cx="80" cy="134.1" r="4" fill="var(--dg-edge-hi)"/>
+<circle cx="200" cy="107.0" r="4" fill="var(--dg-edge-hi)"/>
+<circle cx="320" cy="80" r="4" fill="var(--dg-edge-hi)"/>
+<circle cx="440" cy="93" r="4" fill="var(--dg-edge-hi)"/>
+<circle cx="560" cy="54" r="4" fill="var(--dg-edge-hi)"/>
+<line x1="70" y1="262" x2="104" y2="262" stroke="var(--dg-muted)" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="112" y="266" font-size="12" text-anchor="start" fill="var(--dg-text)">unadjusted</text>
+<line x1="270" y1="262" x2="304" y2="262" stroke="var(--dg-accent)" stroke-width="3"/>
+<text x="312" y="266" font-size="12" text-anchor="start" fill="var(--dg-text)">difference</text>
+<line x1="470" y1="262" x2="504" y2="262" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<text x="512" y="266" font-size="12" text-anchor="start" fill="var(--dg-text)">ratio</text>
+<text x="80" y="204" font-size="12" text-anchor="middle" fill="var(--dg-text)">96</text>
+<text x="80" y="122" font-size="12" text-anchor="middle" fill="var(--dg-text)">100</text>
+<text x="560" y="44" font-size="12" text-anchor="middle" fill="var(--dg-text)">106</text>
+<line x1="320" y1="30" x2="320" y2="218" stroke="var(--dg-muted)" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="328" y="40" font-size="12" text-anchor="start" fill="var(--dg-muted)">roll</text>
+</svg>

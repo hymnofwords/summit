@@ -1,0 +1,8 @@
+{
+  "id": "LAB-R05",
+  "topicId": "R05",
+  "title": "Substitution dilution, grouped permutation, PCA sign & cluster alignment",
+  "prompt": "Run lab/explain_lab.py to reproduce single-feature permutation importance dilution on correlated clones vs grouped clustered permutation recovery, align flipped PCA eigenvector signs and swapped cluster IDs across re-fits, and show how zero-filling missing returns shrinks correlations.",
+  "script": "lab/explain_lab.py",
+  "checkScript": "lab/check.mjs"
+}

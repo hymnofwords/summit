@@ -1,0 +1,10 @@
+sheet_sizes: exact=[0.162, 0.195, 0.129, 0.178, 0.547, 0.162] steps=[0.25, 0.25, 0.25, 0.25, 0.5, 0.25]
+sheet_turnover: exact=0.903 steps=0.50
+sheet_cap_then_scale: {'A': 0.225, 'B': 0.225, 'C': -0.225, 'D': 0.225} gross=0.90 net=0.45
+sheet_scale_then_cap: {'A': 0.25, 'B': 0.25, 'C': -0.2, 'D': 0.15} gross=0.85 net=0.45
+sheet_shared_stream_F0_first: 130
+sheet_shared_stream_F3_first: 120
+turnover: smooth=0.755 vs discretised=0.500
+sharding_diff=0.00e+00 folds=['F0', 'F1', 'F2', 'F3']
+release_gate: offline_only=REJECTED latency_breach=REJECTED good_chall=PROMOTED
+R08 decision_lab.py PASS

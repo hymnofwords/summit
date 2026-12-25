@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 150">
+<title>The cash conversion cycle</title>
+<line x1="30.0" y1="26.0" x2="30.0" y2="140.0" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="30.0" y="18.0" font-size="12" text-anchor="start" fill="var(--dg-muted)">goods arrive</text>
+<line x1="168.0" y1="26.0" x2="168.0" y2="140.0" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="168.0" y="18.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">you pay</text>
+<line x1="306.0" y1="26.0" x2="306.0" y2="140.0" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="306.0" y="18.0" font-size="12" text-anchor="middle" fill="var(--dg-muted)">goods sold</text>
+<line x1="513.0" y1="26.0" x2="513.0" y2="140.0" stroke="var(--dg-muted)" stroke-width="1"/>
+<text x="513.0" y="18.0" font-size="12" text-anchor="end" fill="var(--dg-muted)">you are paid</text>
+<rect x="30.0" y="40.0" width="276.0" height="34.0" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="168.0" y="62.0" font-size="13" text-anchor="middle" fill="var(--dg-text)">stock held 60 days</text>
+<rect x="306.0" y="40.0" width="207.0" height="34.0" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="409.5" y="62.0" font-size="13" text-anchor="middle" fill="var(--dg-text)">customer owes 45 days</text>
+<rect x="30.0" y="90.0" width="138.0" height="34.0" rx="6" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.6"/>
+<text x="99.0" y="112.0" font-size="13" text-anchor="middle" fill="var(--dg-text)">you owe 30 days</text>
+<rect x="168.0" y="90.0" width="345.0" height="34.0" rx="6" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.6"/>
+<text x="340.5" y="112.0" font-size="13" text-anchor="middle" fill="var(--dg-text)">your own cash is tied up: 75 days</text>
+</svg>

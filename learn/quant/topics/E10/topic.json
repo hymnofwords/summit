@@ -1,0 +1,31 @@
+{
+  "id": "E10",
+  "appId": "QT-E10",
+  "version": 1,
+  "title": "Quote under incomplete information",
+  "needs": [
+    "E05",
+    "C03"
+  ],
+  "skill": "Bound a value fast, quote two prices around it, and revise them aloud when a fill, your inventory or a rule change tells you something new.",
+  "stages": [
+    "frame",
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "lab",
+    "assessment"
+  ],
+  "reviewStatus": "drafted",
+  "review": {
+    "reviewer": null,
+    "reviewedAt": null,
+    "remainingOpen": [
+      "Auto-checked fields/recounts where missing",
+      "Independent blind review",
+      "Human beginner read-through"
+    ]
+  }
+}

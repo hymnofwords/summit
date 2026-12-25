@@ -1,0 +1,8 @@
+B10 research_runner.py PASS · clean-cwd manifests byte-identical, no private paths leaked
+output_sha256: b9e2b2dc86165003
+
+worksheet: n_obs 4 mean_ret 0.004 std_ret 0.00697615 bootstrap_mean 0.004195
+  other folder: changed nothing
+  file renamed: changed ['input_name']
+  seed 12: changed ['seed', 'output_sha256', 'bootstrap_mean', 'bootstrap_seed']
+  0.007 becomes 0.006: changed ['input_sha256', 'output_sha256', 'mean_ret', 'std_ret', 'bootstrap_mean']

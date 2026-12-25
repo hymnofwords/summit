@@ -1,0 +1,37 @@
+{
+  "id": "T07",
+  "appId": "QT-T07",
+  "area": "T",
+  "title": "Research replication desk",
+  "version": 2,
+  "reviewStatus": "reviewed",
+  "wave": 28,
+  "requires": [
+    "T03",
+    "R09",
+    "R07",
+    "I09",
+    "E09",
+    "S06"
+  ],
+  "summary": "Repeat somebody's result and say exactly what your answer means. Fix the claim and its gaps on paper, build the smallest faithful version, judge direction and size separately, compare with a simple alternative, look for the reason when a result fades, and let another person try to break it without knowing the original number.",
+  "figures": [
+    {
+      "file": "figures/replication-verdicts.svg",
+      "alt": "Decision matrix separating four distinct outcomes when a replication does not match a headline paper: implementation error, unavailable sample, underpowered test, and genuine evidence against the claim."
+    },
+    {
+      "file": "figures/adversarial-audit-flow.svg",
+      "alt": "Five-step replication desk pipeline moving from claim audit through minimum replication, independent challenger, drift monitoring, and adversarial review with explicit go/no-go gates."
+    }
+  ],
+  "exitCheck": "Distinguish an implementation error, an unavailable sample, an underpowered result and evidence against a claim.",
+  "sourcesVerifiedAt": "2026-12-24",
+  "review": {
+    "reviewer": "Antigravity (Gemini)",
+    "reviewedAt": "2026-12-24",
+    "remainingOpen": [
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

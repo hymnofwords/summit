@@ -1,0 +1,104 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "H03",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-H03.X1": {
+      "explanation": "Row 16 ends at close 16 + 4 = 20, which is known when you train. Row 17 needs close 21. So the latest known row is 16. Row 16 shares close 20 with test row 20, so the share-nothing rule stops at row 15, which ends at close 19. Under the first rule rows 17, 18 and 19 are left out: 3. Rows 0 to 16 are 17 rows. Scaling with all 30 rows uses a mean and spread that include the test rows and later ones, so the training inputs already carry the future. Work both numbers out on rows 0 to 16 and reuse them for the test.",
+      "fields": {
+        "latestKnown": {
+          "value": 16,
+          "misconceptions": [
+            {
+              "value": 19,
+              "feedback": "Its outcome is not finished when you train."
+            },
+            {
+              "value": 15,
+              "feedback": "That is stricter than this rule asks for."
+            }
+          ]
+        },
+        "latestDisjoint": {
+          "value": 15,
+          "misconceptions": [
+            {
+              "value": 16,
+              "feedback": "Look at the close where its outcome ends and the close where the first test outcome begins."
+            }
+          ]
+        },
+        "leftOut": {
+          "value": 3
+        },
+        "trainRows": {
+          "value": 17,
+          "misconceptions": [
+            {
+              "value": 16,
+              "feedback": "Row 0 counts too."
+            }
+          ]
+        }
+      }
+    },
+    "QT-H03.X2": {
+      "explanation": "The last known row is 50 − 10 = 40. Twenty-five rows ending at 40 start at 16. Each outer fold trains 6 x 3 = 18 models to choose and 1 more for the winner: 19. Four folds make 76. Report 0.5. The 1.4 is the average of the best of six noisy scores, so it holds luck as well as skill, and the luck does not repeat. If 0.5 disappoints, you may drop the idea, or change it and count that as another try. You may not present a rerun on the same outer data as an untouched result: that data has now helped you choose. A final holdout or new data has to judge it.",
+      "fields": {
+        "first": {
+          "value": 16,
+          "misconceptions": [
+            {
+              "value": 15,
+              "feedback": "Count the rows from there to the last one, both included."
+            }
+          ]
+        },
+        "last": {
+          "value": 40,
+          "misconceptions": [
+            {
+              "value": 39,
+              "feedback": "That outcome is known a day earlier than needed."
+            },
+            {
+              "value": 49,
+              "feedback": "Its outcome is far from finished."
+            }
+          ]
+        },
+        "models": {
+          "value": 76,
+          "misconceptions": [
+            {
+              "value": 72,
+              "feedback": "The winner is trained once more in each outer fold."
+            },
+            {
+              "value": 18,
+              "feedback": "That is the choosing step in one outer fold."
+            },
+            {
+              "value": 19,
+              "feedback": "That is one outer fold."
+            }
+          ]
+        },
+        "report": {
+          "value": "outer",
+          "misconceptions": [
+            {
+              "value": "inner",
+              "feedback": "That score was used to make the choice."
+            },
+            {
+              "value": "mean",
+              "feedback": "Mixing in a flattered number still flatters."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

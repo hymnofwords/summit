@@ -1,0 +1,7 @@
+sheet_trades: exact=12.2 (B+C) greedy=10.6 (B+D+E) gap=1.6 bound=12.4
+sheet_subsets: 2^5=32 2^25=33554432 (33.55 s) 2^40=1099511627776 (12.7 days) at 1e6 per second
+parity_ok=True n=100000
+worker_benchmark: parity_ok=True w1_val=16.00 w4_val=16.00
+discrete_gap: exact=16.00 [4, 5] vs greedy=7.20 [0, 1, 2, 3] gap=8.80 bound=16.74
+overhead_ms: serial=50.0 fine_par=137.5 coarse_par=17.5
+R09 compute_lab.py PASS

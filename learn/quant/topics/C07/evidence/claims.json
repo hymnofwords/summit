@@ -1,0 +1,41 @@
+{
+  "topic": "C07",
+  "note": "Explanations, examples, figures and tasks are original. Annual compounding is used throughout. Listed book units are reading pointers; their pages were not re-read while drafting.",
+  "claims": [
+    {
+      "id": "C07-C1",
+      "claim": "Bond pricing, accrued interest, bootstrapping, forward and par rates, duration and convexity are standard.",
+      "sourceType": "book",
+      "sourceCode": "BK21.04",
+      "disposition": "reference"
+    },
+    {
+      "id": "C07-C2",
+      "claim": "All numbers recomputed; main ones asserted in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "C07-PBK03_10",
+      "lesson": "QT-C07.01",
+      "sourceType": "book",
+      "sourceCode": "BK03.10",
+      "disposition": "reference",
+      "claim": "QT-C07.01 (\"Promised payments\", section \"The parts of a bond\") maps to BK03.10 (Chapter 10 Bonds and Bond Valuation, PDF 291)."
+    },
+    {
+      "id": "C07-S_BK34_10",
+      "lesson": "QT-C07.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK34.10",
+      "disposition": "link",
+      "destination": "QT-O01",
+      "claim": "Supporting unit BK34.10 (10 Fixed-income securities, PDF 411) — \"Campbell et al. · PDF 411\". Primary teaching lives in QT-O01; C07 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ]
+}

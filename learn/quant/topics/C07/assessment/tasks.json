@@ -1,0 +1,87 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C07.X1",
+      "prompt": "A one year zero-coupon bond costs 95.00. A two year bond with a 7% annual coupon costs 101.00. Find d1, d2 and the forward rate for year two, then reprice the second bond.",
+      "fields": [
+        {
+          "name": "d1",
+          "label": "One year discount factor (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "d2",
+          "label": "Two year discount factor (4 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "fwd",
+          "label": "Forward rate for year two, in percent (2 decimals)",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "why",
+          "label": "How you got d2, the forward rate and the repricing",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The one year bond gives you d1 directly.",
+        "The second bond pays 7, then 107. Take off the value of the first payment."
+      ]
+    },
+    {
+      "id": "QT-C07.X2",
+      "prompt": "Semiannual coupon 2.5, 120 days into a 180 day period, clean price 99.10. What do you pay?",
+      "fields": [
+        {
+          "name": "paid",
+          "label": "What you pay (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Show the accrued coupon",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "The buyer owes the seller the part of the coupon that has already been earned.",
+        "What share of the 180 days has passed?"
+      ]
+    },
+    {
+      "id": "QT-C07.X3",
+      "prompt": "You hold a bond worth 2,000,000 with modified duration 6. Yields fall by 3 basis points. Gain or loss, and about how much?",
+      "fields": [
+        {
+          "name": "gain",
+          "label": "Gain (positive) or loss (negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Why is it a gain or a loss?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "When yields fall, what do bond prices do?",
+        "A basis point is 0.0001. Multiply value, duration and the change."
+      ]
+    },
+    {
+      "id": "QT-C07.X4",
+      "prompt": "A colleague says: the forward rate is 6%, so the market expects the one year rate to be 6% next year. Correct the statement.",
+      "hints": [
+        "Which two prices of today is the forward rate calculated from?",
+        "Would investors want something extra for lending for longer?"
+      ]
+    }
+  ]
+}

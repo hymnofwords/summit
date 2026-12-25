@@ -1,0 +1,50 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-N11.X1",
+      "prompt": "Variance sold at 25%. Realised comes in at 50%. Give the loss per unit variance notional and the volatility-point equivalent scaled by 1/(2 x 0.25).",
+      "fields": [
+        {
+          "name": "loss",
+          "label": "Loss per unit variance notional (as a positive number)",
+          "type": "number"
+        },
+        {
+          "name": "points",
+          "label": "Loss in volatility points",
+          "type": "number",
+          "unit": "points"
+        }
+      ],
+      "hints": [
+        "Square both volatilities before you subtract.",
+        "Then use the scale that the question gives."
+      ]
+    },
+    {
+      "id": "QT-N11.X2",
+      "prompt": "A manager shows 40 winning months selling index protection. What do you ask for?",
+      "hints": [
+        "How often would you expect a loss from this kind of trade? Is 40 months long?",
+        "Ask for the months that are not in the record: what would they have cost?"
+      ]
+    },
+    {
+      "id": "QT-N11.X3",
+      "prompt": "Capital is 200 and the largest tolerable loss 30. A capped contract can lose 0.15 per unit. Give the notional and name one risk this sizing misses.",
+      "fields": [
+        {
+          "name": "notional",
+          "label": "Notional",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "How many units lose 30 if each one loses 0.15?",
+        "What is not in the figure 0.15? Think of closing early, or of other positions."
+      ]
+    }
+  ]
+}

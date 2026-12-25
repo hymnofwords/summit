@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 206" role="img">
+<title>Whole folds sent to two workers with per-fold seeds and sorted reduction before summing</title>
+<rect x="20" y="56" width="125" height="84" rx="10" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="82" y="88" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Whole folds</text>
+<text x="82" y="110" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">F1, F2, F3, F4</text>
+
+<line x1="145" y1="82" x2="196" y2="54" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="145" y1="114" x2="196" y2="142" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+
+<rect x="200" y="24" width="175" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="287" y="48" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Worker 1: F1, F2</text>
+<text x="287" y="68" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">seed(run, fold_id)</text>
+
+<rect x="200" y="112" width="175" height="60" rx="8" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.5"/>
+<text x="287" y="136" font-size="12" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Worker 2: F3, F4</text>
+<text x="287" y="156" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">seed(run, fold_id)</text>
+
+<line x1="375" y1="54" x2="424" y2="86" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<line x1="375" y1="142" x2="424" y2="110" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+
+<rect x="428" y="56" width="118" height="84" rx="10" fill="var(--dg-node-hi)" stroke="var(--dg-edge-hi)" stroke-width="1.5"/>
+<text x="487" y="88" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-text)">Sort by ID</text>
+<text x="487" y="110" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">F1 → F2 → F3 → F4</text>
+
+<line x1="546" y1="98" x2="574" y2="98" stroke="var(--dg-ok)" stroke-width="2"/>
+<polyline points="566,92 576,98 566,104" fill="none" stroke="var(--dg-ok)" stroke-width="2"/>
+
+<rect x="580" y="56" width="102" height="84" rx="10" fill="var(--dg-node)" stroke="var(--dg-ok)" stroke-width="1.5"/>
+<text x="631" y="88" font-size="12.5" font-weight="600" text-anchor="middle" fill="var(--dg-ok)">Exact sum</text>
+<text x="631" y="110" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">= serial run</text>
+
+<text x="350" y="194" font-size="11.5" text-anchor="middle" fill="var(--dg-muted)">Finish order cannot change the result when seeds and summation order are tied to fold names.</text>
+</svg>

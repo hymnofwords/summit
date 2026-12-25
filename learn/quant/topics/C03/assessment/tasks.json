@@ -1,0 +1,82 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-C03.X1",
+      "prompt": "You buy 300 at 33.95 with the middle at 34.00. Ten minutes later the middle is 33.88. Give spread earned, price move and result.",
+      "fields": [
+        {
+          "name": "spread",
+          "label": "Spread earned (gain is positive)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "move",
+          "label": "Price move (a loss is negative)",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "result",
+          "label": "Result",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "What do the three figures mean together?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Compare your price with the middle at the moment you bought. That is one part.",
+        "The other part is what the middle did afterwards, on all 300."
+      ]
+    },
+    {
+      "id": "QT-C03.X2",
+      "prompt": "Venue G: 200 offered at 12.01, then 1,000 at 12.09. Venue H: 1,000 offered at 12.03. You must buy 800. What is the total on each, and what does this show about spread?",
+      "fields": [
+        {
+          "name": "g",
+          "label": "Total cost on venue G",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "h",
+          "label": "Total cost on venue H",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "What does this show about the spread?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "On G the first 200 are cheap. At which price do you get the other 600?",
+        "The spread describes only the first few shares."
+      ]
+    },
+    {
+      "id": "QT-C03.X3",
+      "prompt": "A dealer long 2,500 shares quotes 6.40 bid, 6.46 ask. It wants to get flat. Give an example of new quotes with the same width and explain the direction.",
+      "hints": [
+        "The dealer wants to sell more than they buy. Should both prices go up or down?",
+        "Keep the gap at 0.06 and move the two prices together."
+      ]
+    },
+    {
+      "id": "QT-C03.X4",
+      "prompt": "A strategy's daily fill count doubled and its total result fell. Give two different explanations and the measurement that would separate them.",
+      "hints": [
+        "One cause could be who is trading with you. Another could be what each trade earns or costs.",
+        "Look at the price a fixed time after each fill, before and after the change."
+      ]
+    }
+  ]
+}

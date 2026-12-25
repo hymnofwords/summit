@@ -1,0 +1,6 @@
+conc=[1, 2, 2, 3, 2, 1, 1, 1, 0, 1, 1] avg_u=[0.583, 0.458, 0.767, 1.0] decayed=[0.776, 0.881, 1.057, 1.286]
+next_draw_after_Q=[0.214, 0.171, 0.274, 0.342]
+ffd_weights_d0.4=[1.0, -0.4, -0.12, -0.064, -0.0416]
+ffd_04: width=11 corr_with_level=0.886 vs d=1 corr=0.053
+append_future_invariant=True entropy_alternating=1.0b entropy_next_step=0.0b entropy_const=0.0b
+R02 weights_lab.py PASS

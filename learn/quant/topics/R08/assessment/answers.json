@@ -1,0 +1,129 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R08",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R08.X1": {
+      "explanation": "z = 0.25 ÷ 0.4330 = 0.577, Φ(z) = 0.718, m = 0.436, and the nearest step is 0.4. Capped weights: 0.30, −0.30, 0.10, 0.30 with a gross of 1.00. Multiply by 0.80: 0.24, −0.24, 0.08, 0.24. The net is 0.32. With a shared stream, the worker that finishes first takes the next random number, and the finishing order changes from run to run. So a fold gets different numbers each time. The repair: give each fold its own seed made from the run number and the fold name, collect results by fold name, sort them and add. Then compare with a run on one processor, within a tolerance fixed in advance.",
+      "fields": {
+        "m": {
+          "value": 0.4363,
+          "tolerance": 0.003,
+          "misconceptions": [
+            {
+              "value": 0.5774,
+              "feedback": "That is z. It still has to go through the normal distribution."
+            },
+            {
+              "value": 0.7181,
+              "feedback": "That is Φ(z). Multiply by 2 and take off 1."
+            },
+            {
+              "value": 0.25,
+              "feedback": "That is p − 0.5."
+            }
+          ]
+        },
+        "step": {
+          "value": 0.4,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.6,
+              "feedback": "Look for the nearest step, not the next higher one."
+            }
+          ]
+        },
+        "wA": {
+          "value": 0.24,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.3,
+              "feedback": "The cap is applied, but the gross is still above its limit."
+            },
+            {
+              "value": 0.32,
+              "feedback": "You scaled first and used the wrong total. Cap first."
+            }
+          ]
+        },
+        "net": {
+          "value": 0.32,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.8,
+              "feedback": "That is the gross exposure. Short positions count negatively in the net."
+            },
+            {
+              "value": 0.4,
+              "feedback": "That is the net before scaling."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R08.X2": {
+      "explanation": "The standard error is 1 ÷ 2 = 0.5, so the best of 12 worthless versions typically shows about 0.815. The reported 0.80 is no better than that. The versions are probably similar to each other, so the true figure for luck is somewhat lower, but 0.80 is still weak evidence. The trade figures give 0.6 × 1.0 − 0.4 × 1.6 = −0.04 per trade before costs. That contradicts a positive Sharpe ratio: either the two results come from different periods, or one is calculated wrongly. First resolve the contradiction. Then freeze one version and run it in shadow on new data, for a length fixed in advance, and compare it with the live model after costs.",
+      "fields": {
+        "se": {
+          "value": 0.5,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.25,
+              "feedback": "Take the square root of the number of years."
+            },
+            {
+              "value": 2,
+              "feedback": "Divide 1 by the root."
+            }
+          ]
+        },
+        "luck": {
+          "value": 0.815,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1.63,
+              "feedback": "That is counted in standard errors. Convert it."
+            },
+            {
+              "value": 0.5,
+              "feedback": "That is one standard error."
+            }
+          ]
+        },
+        "ev": {
+          "value": -0.04,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.04,
+              "feedback": "Compare the two parts again: which is larger?"
+            },
+            {
+              "value": -0.6,
+              "feedback": "Weight gain and loss by how often they occur."
+            }
+          ]
+        },
+        "decision": {
+          "value": "No release. Explain the numbers, then test on fresh data",
+          "misconceptions": [
+            {
+              "value": "Release today",
+              "feedback": "Compare 0.80 with what luck alone would give."
+            },
+            {
+              "value": "Release at half size",
+              "feedback": "Half of a trade with this average result is still a poor trade."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B09",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML #c10 (plotting-and-visualization), #c13 (modeling), #c14 (examples) verified present."
+    },
+    {
+      "code": "BK12",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML #c3 and #c21 verified present."
+    },
+    {
+      "code": "BK05",
+      "sha256Match": true,
+      "pagesRead": [
+        219
+      ],
+      "note": "Ch 16 Visualizing data verified at PDF p219."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B09-C1",
+      "lesson": "QT-B09.01",
+      "sourceType": "book",
+      "sourceCode": "BK07.09",
+      "disposition": "teach",
+      "claim": "Chart-type selection, zero baseline for bars, explicit units, as-of dates, and observation counts (BK07 #c10)."
+    },
+    {
+      "id": "B09-C2",
+      "lesson": "QT-B09.02",
+      "sourceType": "book",
+      "sourceCode": "BK12.02",
+      "disposition": "teach",
+      "claim": "Breaking plotted lines across missing data gaps and showing uncertainty alongside point estimates (BK12 #c3)."
+    },
+    {
+      "id": "B09-C3",
+      "lesson": "QT-B09.03",
+      "sourceType": "book",
+      "sourceCode": "BK05.16",
+      "disposition": "teach",
+      "claim": "Summary tables pairing mean with count, missing count, median, spread, and min/max (BK05 p219)."
+    },
+    {
+      "id": "B09-C4",
+      "lesson": "QT-B09.04",
+      "sourceType": "book",
+      "sourceCode": "BK07.12",
+      "disposition": "teach",
+      "claim": "Separating computation from saved config parameters without hidden wall-clock calls (BK07 #c13)."
+    },
+    {
+      "id": "B09-C5",
+      "lesson": "QT-B09.05",
+      "sourceType": "book",
+      "sourceCode": "BK07.13",
+      "disposition": "teach",
+      "claim": "Clean-directory one-command execution verified order-invariant under shuffled input rows (BK07 #c14)."
+    },
+    {
+      "id": "B09-PBK12_D",
+      "lesson": "QT-B09.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK12.D",
+      "disposition": "exclude",
+      "claim": "BK12.D (Data catalogue, HTML #c21): excluded from B09's core lesson sequence as supplementary background material. Recorded as optional reference beyond B09's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Self-contained SVG writer avoids external matplotlib dependency while proving broken missing-gap rendering."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-E10.X1",
+      "prompt": "A ticket pays the larger of two spins of a fair spinner numbered 1 to 4. Give the hard limits, then a better lower limit without listing cases, then the exact value.",
+      "fields": [
+        {
+          "name": "low",
+          "label": "Hard lower limit",
+          "type": "number"
+        },
+        {
+          "name": "high",
+          "label": "Hard upper limit",
+          "type": "number"
+        },
+        {
+          "name": "better",
+          "label": "Better lower limit, without listing cases",
+          "type": "number"
+        },
+        {
+          "name": "exact",
+          "label": "Exact value (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "How did you get the better lower limit and the exact value?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What is the smallest and the largest value possible? What is one single spin worth?",
+        "Of the 16 cases, how many have 4 as the larger number? And 3?"
+      ]
+    },
+    {
+      "id": "QT-E10.X2",
+      "prompt": "Your utility is the square root of wealth and your wealth is 900. You hold a ticket paying 0 or 1,600 with equal chance. Find the lowest sure amount you would swap it for and the risk premium. Would the premium be larger or smaller if your wealth were 90,000, and why?",
+      "fields": [
+        {
+          "name": "sure",
+          "label": "Lowest sure amount you would take for the ticket",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "premium",
+          "label": "Risk premium",
+          "type": "number",
+          "unit": "cash"
+        },
+        {
+          "name": "why",
+          "label": "Would the premium be larger or smaller at wealth 90,000, and why?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "1,600 is your total wealth. Take off the 900 you already have.",
+        "800 is the average payout. Use the square root scores."
+      ]
+    },
+    {
+      "id": "QT-E10.X3",
+      "prompt": "A ticket is worth 10 or 50. Your own research puts the chance of 50 at 0.6. Three customers in ten know the answer; the rest buy or sell with equal chance; everyone trades. Give your break-even bid and ask, then your new chance of 50 after a customer sells to you.",
+      "fields": [
+        {
+          "name": "bid",
+          "label": "Break-even bid (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "ask",
+          "label": "Break-even ask (2 decimals)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "after",
+          "label": "Chance of 50 after a customer sells to you (3 decimals)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "The two-case table behind the quotes",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Find the chance of a buy if the value is 50, and if it is 10. Those who do not know add the same to both.",
+        "Update the 0.6 after a buy, and again after a sell. The quotes are the average values after each."
+      ]
+    },
+    {
+      "id": "QT-E10.X4",
+      "prompt": "Your value estimate is 120, gamma times variance is 0.6, and you hold 4 tickets long. Use the rule from lesson 4: your reservation price for buying one more is value − 0.6 × (holding + ½), and for selling one it is value − 0.6 × (holding − ½). You want an extra 1.0 beyond each. Give your bid and ask and explain why the ask is below 120.",
+      "fields": [
+        {
+          "name": "bid",
+          "label": "Bid (1 decimal)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "ask",
+          "label": "Ask (1 decimal)",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "why",
+          "label": "Why is the ask below 120?",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Buying one more moves the holding up by a ticket: use holding + ½.",
+        "Selling one uses holding − ½."
+      ]
+    },
+    {
+      "id": "QT-E10.X5",
+      "prompt": "You are quoting the total of two fair four-sided dice and are short 2 tickets. The interviewer then says: the higher of the two dice is a 3. Talk through, step by step, what you do, and give the new value estimate.",
+      "fields": [
+        {
+          "name": "value",
+          "label": "New value estimate (1 decimal)",
+          "type": "number"
+        },
+        {
+          "name": "why",
+          "label": "Talk through the steps",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "That ignores the new information.",
+        "That lets the other die be 4. The higher die is 3."
+      ]
+    }
+  ]
+}

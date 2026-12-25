@@ -1,0 +1,60 @@
+{
+  "version": 3,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-J06.X1",
+      "prompt": "Losses are 0 with probability 0.90, 20 with 0.08 and 200 with 0.02. Give VaR and expected shortfall at 95%, showing the fraction used.",
+      "fields": [
+        {
+          "name": "var",
+          "label": "95% VaR",
+          "type": "number"
+        },
+        {
+          "name": "es",
+          "label": "95% expected shortfall",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Sort losses from worst downward and take exactly 5% of total probability.",
+        "Only use the slice of the threshold lump needed to complete the 5%."
+      ],
+      "title": "VaR and expected shortfall on a discrete book"
+    },
+    {
+      "id": "QT-J06.X2",
+      "prompt": "From 500 daily losses, how many observations form the 99% tail? Why might a normal formula with the same standard deviation understate expected shortfall?",
+      "fields": [
+        {
+          "name": "obs",
+          "label": "Observations in the 99% tail",
+          "type": "integer",
+          "unit": "days"
+        }
+      ],
+      "hints": [
+        "Multiply the tail fraction (1 − 0.99) by the number of daily observations.",
+        "Think about heavy tails and clustered losses relative to a bell curve."
+      ],
+      "title": "Tail sample count and heavy tails"
+    },
+    {
+      "id": "QT-J06.X3",
+      "prompt": "A 99% VaR model had no exceptions in 60 days. A manager calls it validated. Reply, and list what else you would check. How likely is this result if the model is exactly right?",
+      "fields": [
+        {
+          "name": "chance",
+          "label": "Chance of no exception if the model is correct (decimal)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Compute the chance of zero breaches over 60 independent days when each day has probability 0.99 of no breach.",
+        "Compare how much evidence 60 quiet days actually provide against a longer record."
+      ],
+      "title": "Sixty quiet days on a 99% VaR model"
+    }
+  ]
+}

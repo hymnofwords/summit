@@ -1,0 +1,78 @@
+{
+  "topic": "T02",
+  "note": "Questions, numbers, figures and tasks are original; none are copied from interview books. Listed book pages were not re-read.",
+  "claims": [
+    {
+      "id": "T02-C1",
+      "claim": "Values 109.42, tree 109.41, simulation 109.47, expected waits 6, 4 and 14 (Python runs).",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "T02-PBK16_06",
+      "lesson": "QT-T02.05",
+      "sourceType": "book",
+      "sourceCode": "BK16.06",
+      "disposition": "reference",
+      "claim": "QT-T02.05 (\"Explaining model risk\", section \"The closing question\") maps to BK16.06 (Finance and derivatives, PDF 69)."
+    },
+    {
+      "id": "T02-R_BK16_03",
+      "lesson": "QT-T02.01",
+      "sourceType": "book",
+      "sourceCode": "BK16.03",
+      "disposition": "reference",
+      "claim": "QT-T02.01 (\"Linear algebra derivation\", opening section \"A typical question\") aligns with planned unit BK16.03 (Calculus and matrix questions, PDF 17).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T02-R_BK16_04",
+      "lesson": "QT-T02.02",
+      "sourceType": "book",
+      "sourceCode": "BK16.04",
+      "disposition": "reference",
+      "claim": "QT-T02.02 (\"Conditional probability\", opening section \"A typical question\") aligns with planned unit BK16.04 (Probability questions, PDF 30).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T02-R_BK16_05",
+      "lesson": "QT-T02.03",
+      "sourceType": "book",
+      "sourceCode": "BK16.05",
+      "disposition": "reference",
+      "claim": "QT-T02.03 (\"Markov and stochastic reasoning\", opening section \"A typical question\") aligns with planned unit BK16.05 (Stochastic processes and control, PDF 53).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T02-R_BK16_07",
+      "lesson": "QT-T02.04",
+      "sourceType": "book",
+      "sourceCode": "BK16.07",
+      "disposition": "reference",
+      "claim": "QT-T02.04 (\"Pricing and numerical stability\", opening section \"A payoff you have not memorised\") aligns with planned unit BK16.07 (Algorithms and numerical methods, PDF 86).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "T02-S_BK20_05",
+      "lesson": "QT-T02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK20.05",
+      "disposition": "link",
+      "destination": "QT-M05",
+      "claim": "Supporting unit BK20.05 (5. Stochastic Optimal Control and Stopping, PDF 117) — \"Cartea et al. · PDF 117\". Primary teaching lives in QT-M05; T02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Exit check needs a second human assessor"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK16",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "BK16 PDF 53, 69 checked: 0 extractable chars because pages hold 16 and 23 embedded tiled scan images respectively (not blank). PDF 17 visually verified legible."
+    }
+  ]
+}

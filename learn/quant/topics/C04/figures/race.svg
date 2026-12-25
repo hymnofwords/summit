@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 152">
+<title>A race between a buy and a cancel</title>
+<text x="20" y="45" font-size="13" text-anchor="start" fill="var(--dg-accent)">fast buy</text>
+<text x="20" y="95" font-size="13" text-anchor="start" fill="var(--dg-muted)">slow cancel</text>
+<line x1="120" y1="40" x2="260" y2="40" stroke="var(--dg-edge-hi)" stroke-width="2"/>
+<polygon points="260.0,40.0 251.9,43.9 251.9,36.1" fill="var(--dg-edge-hi)"/>
+<line x1="120" y1="90" x2="540" y2="90" stroke="var(--dg-edge)" stroke-width="2"/>
+<polygon points="540.0,90.0 531.9,93.9 531.9,86.1" fill="var(--dg-edge)"/>
+<line x1="120" y1="115" x2="120" y2="125" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="120" y="142" font-size="12" text-anchor="middle" fill="var(--dg-muted)">0 ms</text>
+<line x1="260" y1="115" x2="260" y2="125" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="260" y="142" font-size="12" text-anchor="middle" fill="var(--dg-muted)">1 ms</text>
+<line x1="400" y1="115" x2="400" y2="125" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="400" y="142" font-size="12" text-anchor="middle" fill="var(--dg-muted)">2 ms</text>
+<line x1="540" y1="115" x2="540" y2="125" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="540" y="142" font-size="12" text-anchor="middle" fill="var(--dg-muted)">3 ms</text>
+<line x1="120" y1="120" x2="540" y2="120" stroke="var(--dg-edge)" stroke-width="2"/>
+<text x="270" y="45" font-size="13" text-anchor="start" fill="var(--dg-text)">arrives at 1 ms: trades</text>
+<text x="540" y="75" font-size="13" text-anchor="end" fill="var(--dg-text)">arrives at 3 ms: too late</text>
+</svg>

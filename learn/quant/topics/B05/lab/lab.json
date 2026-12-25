@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B05",
+  "topicId": "B05",
+  "title": "SQLite instruments, orders, fills ledger with LEFT JOIN & rollback retry",
+  "prompt": "Run lab/ledger_sqlite.py to build an in-memory SQLite ledger with foreign keys, CHECK constraints, LEFT JOIN open-quantity reporting, index query plan check, interrupted import rollback, and idempotent retry without duplicates.",
+  "script": "lab/ledger_sqlite.py",
+  "checkScript": "lab/check.mjs"
+}

@@ -1,0 +1,169 @@
+{
+  "topic": "C04",
+  "note": "Explanations, figures and cases are original and fictional. Listed book units are reading pointers; pages were not re-read. Regulatory facts are from model knowledge and need checking against official sources before certification.",
+  "claims": [
+    {
+      "id": "C04-C1",
+      "claim": "NYSE replaced specialists with designated market makers in 2008.",
+      "sourceType": "external",
+      "disposition": "historical"
+    },
+    {
+      "id": "C04-C2",
+      "claim": "US market-wide circuit breakers: 7% and 13% pause 15 minutes before 3:25 pm, 20% closes the day, measured on the S&P 500.",
+      "sourceType": "external",
+      "disposition": "teach"
+    },
+    {
+      "id": "C04-C3",
+      "claim": "Payment for order flow is allowed with disclosure in some jurisdictions and restricted or banned in others.",
+      "sourceType": "external",
+      "disposition": "teach"
+    },
+    {
+      "id": "C04-PBK06_12",
+      "lesson": "QT-C04.05",
+      "sourceType": "book",
+      "sourceCode": "BK06.12",
+      "disposition": "reference",
+      "claim": "QT-C04.05 (\"Manipulation, inside information and escalation\", section \"Conduct to recognise\") maps to BK06.12 (Manipulation and integrity, PDF 272)."
+    },
+    {
+      "id": "C04-PBK06_24",
+      "lesson": "QT-C04.01",
+      "sourceType": "book",
+      "sourceCode": "BK06.24",
+      "disposition": "reference",
+      "claim": "QT-C04.01 (\"From floor to screen\", section \"The old floor\") maps to BK06.24 (Specialist systems, PDF 507)."
+    },
+    {
+      "id": "C04-PBK06_25",
+      "lesson": "QT-C04.02",
+      "sourceType": "book",
+      "sourceCode": "BK06.25",
+      "disposition": "reference",
+      "claim": "QT-C04.02 (\"Many venues\", section \"Fragmentation\") maps to BK06.25 (Internalisation and crossing, PDF 527)."
+    },
+    {
+      "id": "C04-PBK06_26",
+      "lesson": "QT-C04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.26",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C04: BK06.26 (Venue competition) supplements the topic's primary source."
+    },
+    {
+      "id": "C04-PBK06_27",
+      "lesson": "QT-C04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.27",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C04: BK06.27 (Floors and automation) supplements the topic's primary source."
+    },
+    {
+      "id": "C04-PBK06_28",
+      "lesson": "QT-C04.04",
+      "sourceType": "book",
+      "sourceCode": "BK06.28",
+      "disposition": "reference",
+      "claim": "QT-C04.04 (\"Halts and reopenings\", section \"Why stop a market?\") maps to BK06.28 (Crashes and halts, PDF 568)."
+    },
+    {
+      "id": "C04-PBK06_29",
+      "lesson": "QT-C04.05",
+      "sourceType": "book",
+      "sourceCode": "BK06.29",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C04: BK06.29 (Inside information) supplements the topic's primary source."
+    },
+    {
+      "id": "C04-PBK50_A",
+      "lesson": "QT-C04.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK50.A",
+      "disposition": "exclude",
+      "claim": "BK50.A (HFT controversies, PDF 328): excluded from C04's core lesson sequence as supplementary background material. Recorded as optional reference beyond C04's core five lessons.",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "C04-R_BK19_22",
+      "lesson": "QT-C04.03",
+      "sourceType": "book",
+      "sourceCode": "BK19.22",
+      "disposition": "reference",
+      "claim": "QT-C04.03 (\"Priority and fairness\", opening section \"Every queue rule rewards something\") aligns with planned unit BK19.22 (22 Market Fairness and Stability, PDF 425).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Regulatory facts not checked against official pages today",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.12: Verified Manipulation and integrity opening (PDF p272) in quality pass.",
+      "pagesRead": [
+        272
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.24: Verified Specialist systems opening (PDF p507) in quality pass.",
+      "pagesRead": [
+        507
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.25: Verified Internalisation and crossing opening (PDF p527) in quality pass.",
+      "pagesRead": [
+        527
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.26: Verified Venue competition opening (PDF p537) in quality pass.",
+      "pagesRead": [
+        537
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.27: Verified Floors and automation opening (PDF p556) in quality pass.",
+      "pagesRead": [
+        556
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.28: Verified Crashes and halts opening (PDF p568) in quality pass.",
+      "pagesRead": [
+        568
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.29: Verified Inside information opening (PDF p597) in quality pass.",
+      "pagesRead": [
+        597
+      ]
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.A: Verified HFT controversies opening (PDF p328) in quality pass.",
+      "pagesRead": [
+        328
+      ]
+    }
+  ]
+}

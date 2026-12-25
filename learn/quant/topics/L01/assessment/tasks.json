@@ -1,0 +1,105 @@
+{
+  "version": 4,
+  "contentVersion": 1,
+  "tasks": [
+    {
+      "id": "QT-L01.X1",
+      "prompt": "A delivery contract has first notice on Friday 30 April 2027 and last trading on Friday 14 May 2027. Wednesday 28 April is an exchange holiday. Your buffer is 3 business days. What is your exit date, and why?",
+      "fields": [
+        {
+          "name": "day",
+          "label": "Exit date: day of April 2027",
+          "type": "integer"
+        }
+      ],
+      "hints": [
+        "Two dates could hurt you. Which one comes first?",
+        "Count back only days on which the exchange is open. The holiday is not one of them."
+      ]
+    },
+    {
+      "id": "QT-L01.X2",
+      "prompt": "Rule: after each close, if the next contract traded more than the old, roll during the next day. Old and next volumes: Monday 900 and 300, Tuesday 700 and 720, Wednesday 750 and 600, Thursday 400 and 900. On which day do you roll, and what do you do on Thursday?",
+      "hints": [
+        "You learn a day's volume after the close. When can you act on it?",
+        "Once you have changed to the new contract, does the rule send you back?"
+      ]
+    },
+    {
+      "id": "QT-L01.X3",
+      "prompt": "Old contract settles 50, 52, 55. You roll at the third close, when the new one is 52; it then settles 53, 56. Give the first value of the difference and ratio adjusted series, the true gain per unit, and the true percentage return.",
+      "fields": [
+        {
+          "name": "diff",
+          "label": "First value, difference adjusted",
+          "type": "number"
+        },
+        {
+          "name": "ratio",
+          "label": "First value, ratio adjusted",
+          "type": "number"
+        },
+        {
+          "name": "gain",
+          "label": "True gain per unit",
+          "type": "number"
+        },
+        {
+          "name": "ret",
+          "label": "True percentage return",
+          "type": "number",
+          "unit": "%"
+        }
+      ],
+      "hints": [
+        "What did you really earn: on the old contract until the roll, and on the new one after it?",
+        "At the roll the two contracts differ by 3 points, or by a factor of 52/55. Apply that to the first price."
+      ]
+    },
+    {
+      "id": "QT-L01.X4",
+      "prompt": "You are short 4 contracts of 20 units. You sold the old contract at 310 and bought it back at 301.5 on roll day, then sold the new one at 305.5. It now settles at 308. Fee 2 per contract per trade. Ignoring interest, what has the account gained or lost?",
+      "fields": [
+        {
+          "name": "pnl",
+          "label": "Account result (plus gain, minus loss)",
+          "type": "number"
+        }
+      ],
+      "hints": [
+        "Treat it as two separate short trades, old and new. A short gains when it buys back lower.",
+        "Count how many times contracts changed hands for the fees."
+      ]
+    },
+    {
+      "id": "QT-L01.X5",
+      "prompt": "A contract in US dollars has multiplier 40 and tick 0.25. Your account is in pounds. You are long 5 contracts from 800. (a) At 1 GBP = 1.25 USD, what is one tick worth per contract, in pounds? (b) The price settles at 794 when 1 GBP = 1.20 USD. What is the profit or loss in pounds?",
+      "fields": [
+        {
+          "name": "tick",
+          "label": "One tick per contract",
+          "type": "number",
+          "unit": "pounds"
+        },
+        {
+          "name": "pnl",
+          "label": "Profit or loss (minus for a loss)",
+          "type": "number",
+          "unit": "pounds"
+        }
+      ],
+      "hints": [
+        "Find the value of a tick in dollars first.",
+        "How many pounds does one dollar buy at each rate? Use the later rate for the later cash."
+      ]
+    },
+    {
+      "id": "QT-L01.X6",
+      "prompt": "In a short spoken or written answer: name one decision you would make from a difference adjusted series and two you would never make from it.",
+      "hints": [
+        "Changes from day to day survive the adjustment. Do the levels?",
+        "Think of anything that divides by the price, or sends an order at a price."
+      ]
+    }
+  ]
+}

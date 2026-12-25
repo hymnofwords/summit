@@ -1,0 +1,41 @@
+{
+  "topic": "Q02",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units are pointers for further reading; their page text was not re-read while drafting. Figures are schematic.",
+  "claims": [
+    {
+      "id": "Q02-C1",
+      "claim": "Optimal liquidation with temporary and permanent impact, terminal penalty and risk aversion.",
+      "sourceType": "book",
+      "sourceCode": "BK20.06",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q02-C2",
+      "claim": "Execution with changing liquidity and drift.",
+      "sourceType": "book",
+      "sourceCode": "BK20.07",
+      "disposition": "reference"
+    },
+    {
+      "id": "Q02-C3",
+      "claim": "Discrete sinh solution and grid results verified in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "Q02-S_BK19_21",
+      "lesson": "QT-Q02.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK19.21",
+      "disposition": "link",
+      "destination": "QT-Q01",
+      "claim": "Supporting unit BK19.21 (21 Optimal Execution, PDF 403) — \"Trades\". Primary teaching lives in QT-Q01; Q02 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ]
+}

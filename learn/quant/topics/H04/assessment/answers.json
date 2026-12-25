@@ -1,0 +1,99 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "H04",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-H04.X1": {
+      "explanation": "On average 120 x 0.05 = 6 worthless rules pass. 180 of 200 is 90%: most noise searches have a winner this good. None of A's neighbours is above 0.5, so 0. All of B's are, so 1. The 2.1 is an ordinary result for the best of 120 unrelated worthless rules, so it shows no skill. It does not show that there is none either. Ask for all 120 results, what was changed along the way, how alike the rules are, and a test on data that nobody used while searching.",
+      "fields": {
+        "luck": {
+          "value": 6,
+          "tolerance": 0.001
+        },
+        "share": {
+          "value": 90,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 10,
+              "feedback": "That is the share that did worse."
+            },
+            {
+              "value": 0.9,
+              "feedback": "Give a percentage."
+            }
+          ]
+        },
+        "neighboursA": {
+          "value": 0,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.2,
+              "feedback": "That counts the best setting itself."
+            }
+          ]
+        },
+        "neighboursB": {
+          "value": 1,
+          "tolerance": 0.001
+        }
+      }
+    },
+    "QT-H04.X2": {
+      "explanation": "C minus D is (4, -2). Half of it is (2, -1). Added to B this gives (6, 0). The new point takes 2 from A and 0 from the mix: (2, 0), with error 9 + 0 = 9. A has error 9 + 36 = 45, so the new point replaces it. With the flag, the total is 196 x 0.05 = 9.8, against 1.8 without it. The first statement is wrong: entropy says how rare the flag is, not how useful it is. It could still be luck, with only four events, and it must have been known before each day. The second is wrong too: neighbouring settings use almost the same data, so noise makes hills as well. Compare with the same search on noise, and test on fresh data.",
+      "fields": {
+        "mixX": {
+          "value": 6,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 8,
+              "feedback": "Use half the difference."
+            }
+          ]
+        },
+        "mixY": {
+          "value": 0,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "C minus D is negative for the second number."
+            }
+          ]
+        },
+        "error": {
+          "value": 9,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 1,
+              "feedback": "That is the error of the mixed point. The new point keeps A's first number."
+            }
+          ]
+        },
+        "replace": {
+          "value": "yes",
+          "misconceptions": [
+            {
+              "value": "no",
+              "feedback": "Work out the error of A as well."
+            }
+          ]
+        },
+        "total": {
+          "value": 9.8,
+          "tolerance": 0.005,
+          "misconceptions": [
+            {
+              "value": 1.8,
+              "feedback": "That is the total without the flag."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

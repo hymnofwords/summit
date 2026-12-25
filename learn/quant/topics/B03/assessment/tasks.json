@@ -1,0 +1,101 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "B03",
+  "contentVersion": 1,
+  "version": 2,
+  "tasks": [
+    {
+      "id": "QT-B03.X1",
+      "title": "Deduplicate a batch and compute a sliding 3-bar window",
+      "kind": "transfer",
+      "prompt": "A batch arrives in order: (1) F10 BUY 1 @ 500; (2) F11 BUY 1 @ 500; (3) F10 BUY 1 @ 500 (exact resend); (4) F12 BUY 2 @ 560; (5) F13 SELL 1 @ 590. After safe deduplication, how many fills survive? Then compute the 3-fill rolling mean of the surviving prices for the FIRST full window (F10, F11, F12) and the SECOND full window (F11, F12, F13). Finally, explain in one sentence why deduplicating by (price, qty) would be wrong.",
+      "fields": [
+        {
+          "name": "survivingCount",
+          "label": "Number of surviving fills after dedup",
+          "type": "number",
+          "unit": "fills"
+        },
+        {
+          "name": "firstWindowSum",
+          "label": "Sum of first 3-fill window (F10, F11, F12)",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "firstWindowMean",
+          "label": "Mean of first 3-fill window",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "secondWindowSum",
+          "label": "Sum of second 3-fill window (F11, F12, F13)",
+          "type": "number",
+          "unit": "ticks"
+        },
+        {
+          "name": "whyNotPriceQty",
+          "label": "Why is deduplicating by (price, qty) instead of fill_id wrong?",
+          "type": "text",
+          "placeholder": "Mention what gets wrongly deleted..."
+        }
+      ],
+      "hints": [
+        "F10 appears twice with the exact same payload, so only one F10 survives; F11 is a distinct ID at the same price so it MUST survive.",
+        "First window prices are [500, 500, 560].",
+        "Sliding right drops 500 (F10) and adds 590 (F13): new sum = old sum - 500 + 590."
+      ],
+      "rubric": [
+        "Says that different fills can share the same price and quantity.",
+        "Says what would go wrong: F11 would be deleted, so the count, position and averages would be too small or wrong."
+      ]
+    },
+    {
+      "id": "QT-B03.X2",
+      "title": "Check a running sum and its cost",
+      "kind": "transfer",
+      "prompt": "A program keeps the sum of the last 3 prices. For the prices 40, 42, 47, 45, 44, 50 it reports the sums 129, 134, 138, 141.\n\n(a) Which reported sum is the first wrong one, and what should the last sum be?\n\n(b) The program is then used on 20,000 prices with a window of 250. How many price values does the slow method read if it adds up every full window from scratch?\n\n(c) A colleague says: \"If we double the window to 500, the running-sum version will also take about twice as long.\" Judge that claim.",
+      "fields": [
+        {
+          "name": "firstWrong",
+          "label": "Position of the first wrong sum (1 to 4)",
+          "type": "integer"
+        },
+        {
+          "name": "wronglyRemoved",
+          "label": "Which price did the program subtract by mistake at that step?",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "lastSum",
+          "label": "Correct last sum",
+          "type": "number",
+          "unit": "price"
+        },
+        {
+          "name": "slowReads",
+          "label": "Price values read by the slow method in (b)",
+          "type": "integer",
+          "unit": "values"
+        },
+        {
+          "name": "claim",
+          "label": "Is the colleague right? Explain with the work done per new price.",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Write the three prices in each window and add them up.",
+        "New sum = old sum + price that enters − price that leaves. Put in the reported numbers and solve for the price that left.",
+        "The first full window ends at price number 250, so there are 20,000 − 250 + 1 full windows."
+      ],
+      "rubric": [
+        "Says the claim is wrong for the running-sum version.",
+        "Explains that each new price needs one addition and at most one subtraction, whatever the window length.",
+        "Says that the slow version is the one that takes about twice as long. Memory for the stored window also doubles."
+      ]
+    }
+  ]
+}

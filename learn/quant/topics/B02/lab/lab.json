@@ -1,0 +1,8 @@
+{
+  "id": "LAB-B02",
+  "topicId": "B02",
+  "title": "Signed fill cost and running wealth",
+  "prompt": "Run lab/fill_wealth.py to test guarded BUY/SELL cash changes, running wealth invariants, empty input, zero quantity, invalid sides, repeated prices, zero-capital return guards, and chained return agreement with A03.",
+  "script": "lab/fill_wealth.py",
+  "checkScript": "lab/check.mjs"
+}

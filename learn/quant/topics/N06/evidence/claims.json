@@ -1,0 +1,84 @@
+{
+  "topic": "N06",
+  "note": "All explanations, examples, figures and tasks are original. Listed source units were not re-read while drafting.",
+  "claims": [
+    {
+      "id": "N06-C1",
+      "claim": "Delta, gamma, theta, vega, rho and their hedging use.",
+      "sourceType": "book",
+      "sourceCode": "BK21.19",
+      "disposition": "reference"
+    },
+    {
+      "id": "N06-C2",
+      "claim": "Numerical day explanation recomputed in lab/check.mjs.",
+      "sourceType": "run",
+      "disposition": "original"
+    },
+    {
+      "id": "N06-PBK22_07",
+      "lesson": "QT-N06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.07",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N06: BK22.07 (7 Risk Measurement I) supplements the topic's primary source."
+    },
+    {
+      "id": "N06-PBK22_09",
+      "lesson": "QT-N06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.09",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N06: BK22.09 (9 Risk Measurement II) supplements the topic's primary source."
+    },
+    {
+      "id": "N06-PBK22_17",
+      "lesson": "QT-N06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.17",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to N06: BK22.17 (17 Hedging with Options) supplements the topic's primary source."
+    },
+    {
+      "id": "N06-S_BK22_08",
+      "lesson": "QT-N06.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK22.08",
+      "disposition": "link",
+      "destination": "QT-N09",
+      "claim": "Supporting unit BK22.08 (8 Dynamic Hedging, PDF 136) — \"Natenberg · PDF 136\". Primary teaching lives in QT-N09; N06 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read",
+    "In-app rendering not seen"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.07: Verified 7 Risk Measurement I opening (PDF p114) in quality pass.",
+      "pagesRead": [
+        114
+      ]
+    },
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.09: Verified 9 Risk Measurement II opening (PDF p152) in quality pass.",
+      "pagesRead": [
+        152
+      ]
+    },
+    {
+      "code": "BK22",
+      "sha256Match": true,
+      "note": "BK22.17: Verified 17 Hedging with Options opening (PDF p339) in quality pass.",
+      "pagesRead": [
+        339
+      ]
+    }
+  ]
+}

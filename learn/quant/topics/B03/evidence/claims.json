@@ -1,0 +1,112 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "B03",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK05",
+      "sha256Match": true,
+      "pagesRead": [
+        81,
+        105,
+        123,
+        133
+      ],
+      "note": "Ch 6 Strings p81, Ch 8 Lists p105, Ch 9 Dictionaries p123, Ch 10 Tuples p133."
+    },
+    {
+      "code": "BK07",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "HTML chapter #c4 (Built-in Data Structures, Functions, and Files / python-builtin) verified present at index 524276."
+    },
+    {
+      "code": "BK16",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "SHA-256 verified; PDF p85-87 yielded empty text in pypdf (scanned pages). Sorting/queue/complexity lessons written as original Python explanations."
+    },
+    {
+      "code": "BK16",
+      "sha256Match": true,
+      "pagesRead": [],
+      "note": "BK16 PDF 86 checked: 0 extractable chars because page consists of 25 embedded tiled scan images (not blank). Representative BK16 scan PDF 17 visually inspected legible."
+    }
+  ],
+  "claims": [
+    {
+      "id": "B03-C1",
+      "lesson": "QT-B03.01",
+      "sourceType": "book",
+      "sourceCode": "BK05.06",
+      "disposition": "teach",
+      "claim": "Strings are immutable sequences supporting slicing and splitting (PDF 81)."
+    },
+    {
+      "id": "B03-C2",
+      "lesson": "QT-B03.02",
+      "sourceType": "book",
+      "sourceCode": "BK05.08",
+      "disposition": "teach",
+      "claim": "Lists are mutable sequences and tuples are immutable hashable records (BK05 PDF 105, 133)."
+    },
+    {
+      "id": "B03-C3",
+      "lesson": "QT-B03.03",
+      "sourceType": "book",
+      "sourceCode": "BK07.03",
+      "disposition": "teach",
+      "claim": "Dict/set lookup and ID-based fill deduplication with payload conflict detection (BK05 PDF 123, BK07 #c4)."
+    },
+    {
+      "id": "B03-C4",
+      "lesson": "QT-B03.04",
+      "sourceType": "original",
+      "sourceCode": null,
+      "disposition": "original",
+      "claim": "Multi-field deterministic tuple sort keys, UTC ISO-8601 timestamp sorting, and bisect lookup."
+    },
+    {
+      "id": "B03-C5",
+      "lesson": "QT-B03.05",
+      "sourceType": "original",
+      "sourceCode": null,
+      "disposition": "original",
+      "claim": "O(n) deque running-sum rolling mean verified against naive math.fsum oracle, plus catastrophic cancellation drift test."
+    },
+    {
+      "id": "B03-PBK05_09",
+      "lesson": "QT-B03.03",
+      "sourceType": "book",
+      "sourceCode": "BK05.09",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to B03: BK05.09 (Dictionaries) supplements the topic's primary source."
+    },
+    {
+      "id": "B03-PBK05_10",
+      "lesson": "QT-B03.02",
+      "sourceType": "book",
+      "sourceCode": "BK05.10",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to B03: BK05.10 (Tuples) supplements the topic's primary source."
+    },
+    {
+      "id": "B03-R_BK16_07",
+      "lesson": "QT-B03.04",
+      "sourceType": "book",
+      "sourceCode": "BK16.07",
+      "disposition": "teach",
+      "claim": "QT-B03.04 (\"Searching, sorting and ties\", opening section \"Deterministic sorting with a tuple key\") aligns with planned unit BK16.07 (Algorithms and numerical methods, PDF 86).",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Unique execution IDs (fill_id) are non-empty strings assigned by the venue.",
+    "Float drift example uses synthetic spike 1e16 to demonstrate IEEE-754 precision loss."
+  ],
+  "remainingLimits": [
+    "BK16 PDF pages 85-87 are scanned and were not OCR'd; replace/supplement with OCR check if specific interview examples are later referenced.",
+    "Human beginner read-through and browser visual/accessibility audit pending."
+  ]
+}

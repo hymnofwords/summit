@@ -1,0 +1,64 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "G09",
+  "contentVersion": 2,
+  "version": 3,
+  "answers": {
+    "QT-G09.X1": {
+      "explanation": "A and D are released: 2. B and C are held back: 2. R2 uses B and R3 uses C, so both are out of date. R4 rests on R2, so it is out of date as well: 3 in total. At most one of 1.00 and 1.20 is right, and 1.10 is neither, so it would be wrong for certain. Hold B back, say so in the results, and look up the company's own notice. Then release B in a new version, with the source written down.",
+      "fields": {
+        "acceptedCount": {
+          "value": 2
+        },
+        "withheldCount": {
+          "value": 2
+        },
+        "staleReports": {
+          "value": 3,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "One report rests on another report. Follow the link."
+            },
+            {
+              "value": 4,
+              "feedback": "One of them uses only released stocks."
+            }
+          ]
+        }
+      }
+    },
+    "QT-G09.X2": {
+      "explanation": "4,996 - 6 = 4,990 different numbers, so 10 are missing. The chance that all 40 rows are fine is 0.98 to the power 40, or 0.446, so the chance of finding one is 55.4%. The decision is not sound. Even with 2% bad rows, a clean sample turns up almost half the time. The vendors may have bought their dividends from the same place, so their agreement may be one opinion told twice. Check the largest daily moves, splits and dividends against company notices, the first and last days of each stock, and names used by two companies. Find out which 10 messages are missing as well.",
+      "fields": {
+        "missing": {
+          "value": 10,
+          "misconceptions": [
+            {
+              "value": 4,
+              "feedback": "Repeated lines hide part of the gap."
+            },
+            {
+              "value": 16,
+              "feedback": "Take the repeats off the lines you have, not off the total."
+            }
+          ]
+        },
+        "chance": {
+          "value": 55.4,
+          "tolerance": 0.2,
+          "misconceptions": [
+            {
+              "value": 44.6,
+              "feedback": "That is the chance that all 40 are fine."
+            },
+            {
+              "value": 80,
+              "feedback": "Adding 2% forty times counts some cases twice."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "A01",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-24",
+  "sourcesChecked": [
+    {
+      "code": "BK03",
+      "sha256Match": true,
+      "pagesRead": [
+        35,
+        36,
+        37
+      ],
+      "note": "1.5 Markets and Participants starts on PDF 35; Dealers & Brokers continue on PDF 36."
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "pagesRead": [
+        16,
+        24,
+        25,
+        26,
+        45,
+        46,
+        48,
+        49,
+        52,
+        53,
+        54,
+        81,
+        82,
+        86
+      ],
+      "note": "3.3.1 Real Assets p52, 3.3.2 Financial Assets p52, 3.3.3 Derivative Contracts actually begins on p54 (not p52)."
+    },
+    {
+      "code": "BK11",
+      "sha256Match": true,
+      "pagesRead": [
+        28,
+        29,
+        30
+      ],
+      "note": "Ch 1 independent quant trading business overview."
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "pagesRead": [
+        23,
+        33,
+        34,
+        37,
+        38,
+        39,
+        40
+      ],
+      "note": "Ch 2 structure of a systematic trading system (data/research + alpha, risk, cost, portfolio construction, execution)."
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.01: Verified Trading roles opening (PDF p16) in quality pass.",
+      "pagesRead": [
+        16
+      ]
+    },
+    {
+      "code": "BK50",
+      "sha256Match": true,
+      "note": "BK50.01: Verified Chapter 1 Why Does Quant Trading Matter? opening (PDF p23) in quality pass.",
+      "pagesRead": [
+        23
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "A01-C1",
+      "lesson": "QT-A01.01",
+      "sourceType": "original",
+      "sourceCode": null,
+      "disposition": "original",
+      "claim": "Double-entry partial-fill and cancel trade ticket (100 cash, 2 shares @ limit 7, 1 filled, remainder cancelled, later sale @ 6.50)."
+    },
+    {
+      "id": "A01-C2",
+      "lesson": "QT-A01.01",
+      "sourceType": "book",
+      "sourceCode": "BK03.01",
+      "disposition": "teach",
+      "claim": "Primary vs secondary markets: secondary trades move existing securities between investors without direct cash flow to the issuer (PDF 35)."
+    },
+    {
+      "id": "A01-C3",
+      "lesson": "QT-A01.02",
+      "sourceType": "book",
+      "sourceCode": "BK06.03",
+      "disposition": "teach",
+      "claim": "Real assets appear on one side; financial assets and derivative contracts carry matching counterparty/issuer obligations (PDF 52–54)."
+    },
+    {
+      "id": "A01-C4",
+      "lesson": "QT-A01.03",
+      "sourceType": "book",
+      "sourceCode": "BK03.01",
+      "disposition": "teach",
+      "claim": "Dealers trade from their own inventory earning spread while carrying risk; brokers act as agents earning fees (BK03 PDF 36, BK06 PDF 45–48)."
+    },
+    {
+      "id": "A01-C5",
+      "lesson": "QT-A01.04",
+      "sourceType": "book",
+      "sourceCode": "BK06.02",
+      "disposition": "teach",
+      "claim": "Decision, order instruction, confirmed execution/fill, and resulting position are distinct events (BK06.02 PDF 24–27, BK06.04 PDF 81–82)."
+    },
+    {
+      "id": "A01-C6",
+      "lesson": "QT-A01.05",
+      "sourceType": "book",
+      "sourceCode": "BK50.02",
+      "disposition": "teach",
+      "claim": "Systematic trading splits data, research, signal, risk, cost, portfolio construction, and execution/reconciliation (BK50 PDF 37–40, BK11 PDF 28–30)."
+    },
+    {
+      "id": "A01-PBK06_01",
+      "lesson": "QT-A01.05",
+      "sourceType": "book",
+      "sourceCode": "BK06.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to A01: BK06.01 (Trading roles) supplements the topic's primary source."
+    },
+    {
+      "id": "A01-PBK11_01",
+      "lesson": "QT-A01.05",
+      "sourceType": "book",
+      "sourceCode": "BK11.01",
+      "disposition": "teach",
+      "claim": "QT-A01.05 (\"Trading desk versus independent system\", section \"The six jobs inside a systematic trading pipeline\") maps to BK11.01 (Chapter 1 The Whats, Whos, and Whys of Quantitative Trading, PDF 25)."
+    },
+    {
+      "id": "A01-PBK50_01",
+      "lesson": "QT-A01.05",
+      "sourceType": "book",
+      "sourceCode": "BK50.01",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to A01: BK50.01 (Chapter 1 Why Does Quant Trading Matter?) supplements the topic's primary source."
+    },
+    {
+      "id": "A01-S_BK06_04",
+      "lesson": "QT-A01.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.04",
+      "disposition": "link",
+      "destination": "QT-A04",
+      "claim": "Supporting unit BK06.04 (Order instructions, PDF 81) — \"Harris · PDF 81\". Primary teaching lives in QT-A04; A01 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "assumptions": [
+    "Simplified synthetic currency SIM stored in whole minor units (100 = 1.00 SIM).",
+    "No settlement lag, margin yield, or taxes in A01; introduced later in C01 and G05.",
+    "No live broker or network access."
+  ],
+  "remainingLimits": [
+    "Human beginner read-through and accessibility audit pending before marking certified."
+  ]
+}

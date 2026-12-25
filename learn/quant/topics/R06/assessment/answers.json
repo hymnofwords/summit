@@ -1,0 +1,129 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "R06",
+  "contentVersion": 2,
+  "version": 2,
+  "answers": {
+    "QT-R06.X1": {
+      "explanation": "S after second 4 is 0.90 × (1 − 3/12) = 0.675. At second 6 an order leaves without a fill, so S stays at 0.675. Expected fills in A: 4 × 5/20 = 1. Still open: 1 − 0.35 − 0.45 = 0.20. A cancelled order is finished and can no longer fill. Treating it as censored assumes that it would have had the same chances as the orders that stayed. Traders often cancel because the price moves away, so cancelled orders would have been less likely to fill. The calculation would then report too many fills.",
+      "fields": {
+        "s4": {
+          "value": 0.675,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.75,
+              "feedback": "That is the factor of this step alone. Multiply it by the previous value."
+            },
+            {
+              "value": 0.6,
+              "feedback": "Three of twelve filled. That lowers S by a share of itself, not by 0.3."
+            }
+          ]
+        },
+        "s6": {
+          "value": 0.675,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.6,
+              "feedback": "Nothing filled at second 6."
+            },
+            {
+              "value": 0.61875,
+              "feedback": "The order ended without a fill. Does the curve step down?"
+            }
+          ]
+        },
+        "expA": {
+          "value": 1,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "Half would be right for groups of equal size."
+            },
+            {
+              "value": 1.3333,
+              "feedback": "Divide by all waiting orders, not by group B alone."
+            }
+          ]
+        },
+        "open": {
+          "value": 0.2,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.65,
+              "feedback": "Cancelled orders are not open any more."
+            },
+            {
+              "value": 0.3575,
+              "feedback": "The two endings exclude each other, so their shares are added."
+            }
+          ]
+        }
+      }
+    },
+    "QT-R06.X2": {
+      "explanation": "The long queue fills at 0.25 × 0.12 = 0.03 per second. Final fill shares: 0.12 ÷ 0.15 = 0.80 and 0.03 ÷ 0.06 = 0.50. An order in the long queue ends after 1 ÷ 0.06 = 16.7 seconds on average, and one in the short queue after 6.7 seconds. The ratio 0.25 compares the rates of two orders that are both still waiting at the same moment. Only with constant rates and no cancellations does it turn into four times the wait: 8.3 against 33.3 seconds. A correct sentence: \"At any moment, a waiting order in the long queue fills at a quarter of the rate. With our cancelling rule, 50% of long-queue orders are finally filled, against 80% in the short queue.\"",
+      "fields": {
+        "shortFill": {
+          "value": 0.8,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.12,
+              "feedback": "That is a rate per second. Compare it with the sum of both rates."
+            },
+            {
+              "value": 0.25,
+              "feedback": "That is the cancel rate divided by the fill rate."
+            }
+          ]
+        },
+        "longFill": {
+          "value": 0.5,
+          "tolerance": 0.001,
+          "misconceptions": [
+            {
+              "value": 0.2,
+              "feedback": "That is a quarter of the short-queue share. Work it out from the rates."
+            },
+            {
+              "value": 0.03,
+              "feedback": "That is the fill rate of the long queue. One more step."
+            }
+          ]
+        },
+        "wait": {
+          "value": 16.6667,
+          "tolerance": 0.05,
+          "misconceptions": [
+            {
+              "value": 33.3333,
+              "feedback": "That would be the wait for a fill if nobody ever cancelled."
+            },
+            {
+              "value": 6.6667,
+              "feedback": "That is the short queue."
+            }
+          ]
+        },
+        "four": {
+          "value": "With constant fill rates and no cancellations",
+          "misconceptions": [
+            {
+              "value": "Always, with a ratio of 0.25",
+              "feedback": "The ratio compares rates at one moment. What if the rates change over time?"
+            },
+            {
+              "value": "Never",
+              "feedback": "Try constant rates of 0.12 and 0.03 with no cancellations."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

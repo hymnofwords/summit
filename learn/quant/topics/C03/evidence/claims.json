@@ -1,0 +1,133 @@
+{
+  "topic": "C03",
+  "note": "Explanations, examples, figures and tasks are original. Listed book units are reading pointers; their pages were not re-read while drafting.",
+  "claims": [
+    {
+      "id": "C03-C1",
+      "claim": "Informed trading, inventory management, liquidity dimensions and block signalling are standard market-microstructure ideas.",
+      "sourceType": "book",
+      "sourceCode": "BK06.10",
+      "disposition": "reference"
+    },
+    {
+      "id": "C03-C2",
+      "claim": "Signed markout split into spread earned and midpoint move; identity checked against cash in lab/check.mjs.",
+      "sourceType": "derivation",
+      "disposition": "original"
+    },
+    {
+      "id": "C03-PBK06_11",
+      "lesson": "QT-C03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.11",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C03: BK06.11 (Order anticipation) supplements the topic's primary source."
+    },
+    {
+      "id": "C03-PBK06_15",
+      "lesson": "QT-C03.04",
+      "sourceType": "book",
+      "sourceCode": "BK06.15",
+      "disposition": "reference",
+      "claim": "QT-C03.04 (\"Blocks and signalling\", section \"A big order is news\") maps to BK06.15 (Block liquidity, PDF 335)."
+    },
+    {
+      "id": "C03-PBK06_18",
+      "lesson": "QT-C03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.18",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C03: BK06.18 (Buy side) supplements the topic's primary source."
+    },
+    {
+      "id": "C03-PBK06_19",
+      "lesson": "QT-C03.03",
+      "sourceType": "book",
+      "sourceCode": "BK06.19",
+      "disposition": "reference",
+      "claim": "QT-C03.03 (\"Width, depth and resilience\", section \"One number is not enough\") maps to BK06.19 (Liquidity, PDF 407)."
+    },
+    {
+      "id": "C03-PBK06_20",
+      "lesson": "QT-C03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.20",
+      "disposition": "reference",
+      "claim": "Secondary reference mapped to C03: BK06.20 (Volatility) supplements the topic's primary source."
+    },
+    {
+      "id": "C03-R_BK06_13",
+      "lesson": "QT-C03.02",
+      "sourceType": "book",
+      "sourceCode": "BK06.13",
+      "disposition": "reference",
+      "claim": "QT-C03.02 (\"Inventory exposure\", opening section \"The dealer did not want the shares\") aligns with planned unit BK06.13 (Dealers, PDF 291).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "C03-R_BK20_02",
+      "lesson": "QT-C03.05",
+      "sourceType": "book",
+      "sourceCode": "BK20.02",
+      "disposition": "reference",
+      "claim": "QT-C03.05 (\"Adverse selection and markouts\", opening section \"The fills you get are not a fair sample\") aligns with planned unit BK20.02 (2. A Primer on the Microstructure of Financial Markets, PDF 36).",
+      "verifiedBy": "Antigravity (Gemini)"
+    },
+    {
+      "id": "C03-S_BK06_14",
+      "lesson": "QT-C03.FRAME",
+      "sourceType": "book",
+      "sourceCode": "BK06.14",
+      "disposition": "link",
+      "destination": "QT-A04",
+      "claim": "Supporting unit BK06.14 (Spread formation, PDF 310) — \"Harris · PDF 310\". Primary teaching lives in QT-A04; C03 links to it as supporting context.",
+      "verifiedBy": "Antigravity (Gemini)"
+    }
+  ],
+  "open": [
+    "Independent teaching review not done",
+    "Source pages not re-read"
+  ],
+  "sourcesChecked": [
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.11: Verified Order anticipation opening (PDF p258) in quality pass.",
+      "pagesRead": [
+        258
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.15: Verified Block liquidity opening (PDF p335) in quality pass.",
+      "pagesRead": [
+        335
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.18: Verified Buy side opening (PDF p393) in quality pass.",
+      "pagesRead": [
+        393
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.19: Verified Liquidity opening (PDF p407) in quality pass.",
+      "pagesRead": [
+        407
+      ]
+    },
+    {
+      "code": "BK06",
+      "sha256Match": true,
+      "note": "BK06.20: Verified Volatility opening (PDF p423) in quality pass.",
+      "pagesRead": [
+        423
+      ]
+    }
+  ]
+}
