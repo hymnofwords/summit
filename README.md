@@ -240,4 +240,4 @@ See [`SECURITY.md`](SECURITY.md) for the full security model and reporting instr
 
 ## License
 
-Source code and original curriculum content are licensed under the [MIT License](LICENSE). See [LICENSE](LICENSE) for third-party and private release notices.
+Source code and original curriculum content are licensed under the [MIT License](LICENSE). See [NOTICE](NOTICE) for third-party component licenses and private release notices.

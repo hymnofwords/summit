@@ -1,0 +1,20 @@
+Summit 2.0 — Third-Party & Release Notices
+
+1. Source Code & Original Curriculum
+   Original source code, documentation, and curriculum content in this
+   repository are licensed under the MIT License (see LICENSE).
+
+2. Vendored Runtime Components
+   - Mozilla Bergamot translation runtime (src/vendor/bergamot) is licensed
+     under the terms in src/vendor/bergamot/LICENSE.
+
+3. Self-Contained Windows App (Summit.exe)
+   Summit.exe bundles Node.js, Electron, 7-Zip, Mozilla Bergamot, and MSYS2 GCC.
+   All corresponding third-party license texts are included inside the unpacked
+   application directory under licenses/ and toolchain/share/licenses/.
+
+4. Private Release Data Bundles
+   Summit.exe, summit-data-pack.7z, and summit-statement-library.7z contain
+   third-party competitive programming problem statements belonging to their
+   respective online judges. These release bundles are strictly for private,
+   non-public personal use.

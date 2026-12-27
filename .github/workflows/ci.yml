@@ -47,6 +47,7 @@ jobs:
             Write-Host "No release data pack available; running source-only test subset."
             "HAS_CATALOG=false" >> $env:GITHUB_ENV
           }
+          exit 0
 
       - name: Privacy and hygiene check
         shell: pwsh
@@ -57,6 +58,7 @@ jobs:
             exit 1
           }
           Write-Host "Privacy check passed."
+          exit 0
 
       - name: Build Learn database
         run: npm run build-learn
