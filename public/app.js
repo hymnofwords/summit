@@ -87,9 +87,9 @@ function statementHtml(stmt) {
     <div class="card">
       <div class="row-between" style="margin-bottom:8px">
         <h3>Problem statement</h3>
-        <a class="btn btn-sm btn-accent" href="${esc(stmt.pdfUrl)}" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
+        <a class="btn btn-sm btn-accent" href="${esc(stmt.pdfUrl)}${stmt.page > 1 ? `#page=${stmt.page}` : ''}" target="_blank" rel="noopener noreferrer">Open Full PDF ↗</a>
       </div>
-      <iframe src="${esc(stmt.pdfUrl)}#navpanes=0&amp;view=FitH" title="Problem statement" style="width:100%;height:70vh;border:1px solid var(--border);border-radius:10px;background:#fff"></iframe>
+      <iframe src="${esc(stmt.pdfUrl)}#${stmt.page > 1 ? `page=${stmt.page}&amp;` : ''}navpanes=0&amp;view=FitH" title="Problem statement" style="width:100%;height:70vh;border:1px solid var(--border);border-radius:10px;background:#fff"></iframe>
     </div>`;
   return `
     <details class="card" open>
@@ -2901,7 +2901,7 @@ async function renderContests(root) {
     <div class="page-header work">
       <div class="eyebrow">CONTEST ROOM · ${Number(totalOfflineContests).toLocaleString()} COMPLETE OFFLINE CONTESTS + CUSTOM DRILLS</div>
       <h1>Archived Official Replays &amp; Custom Timed Drills</h1>
-      <p>Replay ${Number(totalOfflineContests).toLocaleString()} official Codeforces, AtCoder (ABC/ARC/AGC), and LeetCode contests completely offline in exact slot order, or spin up a blind drill. Tasks stay concealed until Start.</p>
+      <p>Replay ${Number(totalOfflineContests).toLocaleString()} official contests completely offline in exact slot order, or spin up a blind drill. Tasks stay concealed until Start.</p>
     </div>
 
     ${live ? renderContestDetail(active) : ''}
@@ -2921,9 +2921,7 @@ async function renderContests(root) {
               <div><label for="cn-ar-plat">Platform</label>
                 <select id="cn-ar-plat">
                   <option value="">All</option>
-                  <option value="Codeforces">Codeforces</option>
-                  <option value="AtCoder">AtCoder</option>
-                  <option value="LeetCode">LeetCode</option>
+                  ${['Codeforces', 'AtCoder', 'LeetCode', 'CodeChef', 'ICPC', 'Kattis', 'DMOJ', 'oj.uz', 'USACO', 'IOI', 'CSES', 'Other contests'].map((name) => `<option value="${name}">${name}</option>`).join('')}
                 </select>
               </div>
               <div><label for="cn-ar-q">Search contest</label><input id="cn-ar-q" type="text" placeholder="e.g. abc350, 1004, Weekly"></div>
@@ -2986,7 +2984,7 @@ async function renderContests(root) {
   const searchArchives = async () => {
     const plat = root.querySelector('#cn-ar-plat').value;
     const q = root.querySelector('#cn-ar-q').value;
-    const res = await api(`/api/contests/archives?platform=${encodeURIComponent(plat)}&q=${encodeURIComponent(q)}&offlineOnly=0&limit=20000`);
+    const res = await api(`/api/contests/archives?platform=${encodeURIComponent(plat)}&q=${encodeURIComponent(q)}&offlineOnly=0&limit=50000`);
     list.innerHTML = archiveListHtml(res.contests);
     list.scrollTop = 0;
     root.querySelector('#cn-archive-label').textContent = `${plat || q.trim() ? 'Contests found' : 'All contests'} (${Number(res.total).toLocaleString()})`;
@@ -3103,7 +3101,7 @@ function renderContestDetail(c) {
       ${c.frozenScoreboard && c.frozenScoreboard.tasks ? `
         <div class="alert alert-info small" style="margin-top:12px">
           <strong>${esc(c.frozenScoreboard.scoreboardLabel || 'Frozen Result')}:</strong>
-          ${c.frozenScoreboard.solvedCount} / ${c.frozenScoreboard.totalTasks} solved · Total penalty: ${c.frozenScoreboard.totalPenalty} min (${c.frozenScoreboard.penaltyPerWrongMin || 20}m per wrong try).
+          ${c.frozenScoreboard.solvedCount} / ${c.frozenScoreboard.totalTasks} solved · Total penalty: ${c.frozenScoreboard.totalPenalty} min (${c.frozenScoreboard.penaltyPerWrongMin ?? 20}m per wrong try).
           Late upsolve submissions never change this snapshot.
         </div>` : ''}
 

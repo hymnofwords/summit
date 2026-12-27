@@ -44,7 +44,7 @@ function shuffleValue(text) {
 export function createDayPlanner(ladder, catalog, learn) {
   const db = catalog.catalogDb;
   const pools = new Map();
-  const cses = db?.prepare("SELECT id FROM problems WHERE platform = 'CSES' AND title = ? COLLATE NOCASE");
+  const cses = db?.prepare("SELECT id FROM problems WHERE platform = 'CSES' AND contest_id = '' AND title = ? COLLATE NOCASE");
   const problemRow = db?.prepare('SELECT id, platform, code, title, rating_label, has_offline FROM problems WHERE id = ?');
 
   const poolOf = ({ platform, tag, min, max }) => {
@@ -53,6 +53,8 @@ export function createDayPlanner(ladder, catalog, learn) {
       const rows = db ? db.prepare(`
         SELECT id FROM problems
         WHERE platform = ? AND has_offline = 1 AND is_blind_pool = 0 AND rating_num BETWEEN ? AND ?
+          -- Statements added later would shift the problems of every day.
+          AND id NOT IN (SELECT problem_id FROM extra_statements WHERE source LIKE 'Read from %' OR format = 'Same problem')
           AND (? = '' OR ' | ' || tags || ' | ' LIKE '% | ' || ? || ' | %')
       `).all(platform, min, max, tag, tag) : [];
       pools.set(key, rows.map((r) => r.id).sort((a, b) => shuffleValue(key + a) - shuffleValue(key + b) || (a < b ? -1 : 1)));

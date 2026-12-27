@@ -26,7 +26,7 @@ test('a saved statement is shown with limits and samples, for problems without a
   const save = (body) => fetch(`${base}/api/problems/saved-statement`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   try {
     const id = 'CodeChef:INVENTRY';
-    const pdfId = 'oj.uz:IOI07_training';
+    const pdfId = 'oj.uz:COCI19_akvizna';
     assert.equal((await get(`/api/problems/statement?id=${id}`)).available, false);
     assert.equal((await save({ problemId: id, html: '<p> </p>' })).status, 400);
     assert.equal((await save({ problemId: 'LeetCode:1', html: '<p>x</p>' })).status, 400);

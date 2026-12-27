@@ -599,7 +599,7 @@ function attachCatalogMethods(catalog) {
     const total = catalog.catalogDb.prepare(`SELECT COUNT(*) AS c FROM archived_contests ${whereSql}`).get(...params).c;
     const rows = catalog.catalogDb.prepare(
       `SELECT * FROM archived_contests ${whereSql} ORDER BY start_date DESC, key DESC LIMIT ? OFFSET ?`
-    ).all(...params, Math.min(20000, Number(limit || 40)), Math.max(0, Number(offset || 0)));
+    ).all(...params, Math.min(50000, Number(limit || 40)), Math.max(0, Number(offset || 0)));
 
     return {
       total,

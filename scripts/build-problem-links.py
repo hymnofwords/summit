@@ -376,7 +376,11 @@ def main():
     say(len(problems), 'problems')
 
     # ---------- texts ----------
-    statements = dict(cat.execute('SELECT problem_id, content_text FROM extra_statements'))
+    statements = {pid: re.sub(r'src="data:[^"]*"', '', text) for pid, text in cat.execute(
+        "SELECT problem_id, content_text FROM extra_statements WHERE format NOT IN ('PDF', 'Same problem')")}
+    for pid, other in cat.execute("SELECT problem_id, content_text FROM extra_statements WHERE format = 'Same problem'"):
+        if other in statements:
+            statements[pid] = statements[other]
     extra = ROOT / 'data' / 'extra-statements.db'
     if extra.exists():
         for pid, text in sqlite3.connect(f'file:{extra.as_posix()}?mode=ro', uri=True).execute('SELECT problem_id, content_text FROM extra_statements'):

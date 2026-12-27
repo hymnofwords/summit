@@ -35,7 +35,7 @@ test('Problem set: every statement is offline once its texts were fetched', { sk
   const catalog = loadCatalog();
   try {
     const { total, items } = catalog.queryProblems({ platform: 'Problem set', scope: 'offline', pageSize: 200 });
-    assert.equal(total, 501);
+    assert.equal(total, 507);
     for (const p of items) assert.match(catalog.getExtraStatement(p.id).content_text, /Example|Input/, p.id);
   } finally {
     catalog.close();

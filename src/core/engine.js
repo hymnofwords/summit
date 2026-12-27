@@ -1879,7 +1879,7 @@ export class SummitEngine {
       `SELECT * FROM attempts WHERE contest_id = ? AND is_upsolve = 0 AND created_at <= ? ORDER BY created_at ASC`
     ).all(row.id, row.expires_at || frozenAtIso);
 
-    const penaltyPerWrong = (row.scoring_rule === 'atcoder_5m_penalty' || row.scoring_rule === 'leetcode_5m_penalty') ? 5 : 20;
+    const penaltyPerWrong = { atcoder_5m_penalty: 5, leetcode_5m_penalty: 5, no_penalty: 0 }[row.scoring_rule] ?? 20;
     const startMs = row.started_at ? new Date(row.started_at).getTime() : new Date(frozenAtIso).getTime();
 
     const tasks = problemIds.map((pid, idx) => {

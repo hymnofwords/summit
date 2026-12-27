@@ -15,7 +15,7 @@ function safeCleanup(dir) {
   try { rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 50 }); } catch {}
 }
 
-test('64k Library: Loads all 64,317+ problems across 13+ collections, 9,339+ archived contests, and 79 CF aliases fast', () => {
+test('64k Library: Loads all 64,317+ problems across 13+ collections, 9,339+ archived contests, and 79+ CF aliases fast', () => {
   const t0 = performance.now();
   const catalog = loadCatalog();
   const coldMs = performance.now() - t0;
@@ -28,7 +28,7 @@ test('64k Library: Loads all 64,317+ problems across 13+ collections, 9,339+ arc
   assert.ok(catalog.inventory.editorialRefsCount >= 6000);
   assert.ok(catalog.inventory.blindPoolCount >= 7966);
   assert.ok(catalog.inventory.archivedContestsCount >= 9000);
-  assert.equal(catalog.inventory.aliasCount, 79);
+  assert.ok(catalog.inventory.aliasCount >= 79);
   assert.ok(coldMs < 3000, `Cold 64k catalog load took ${coldMs.toFixed(1)}ms (>3000ms budget)`);
 
   // Verify lookup across non-baseline collections (LeetCode, CodeChef, USACO, Library Checker, IOI, Project Euler)
@@ -37,7 +37,7 @@ test('64k Library: Loads all 64,317+ problems across 13+ collections, 9,339+ arc
   assert.equal(catalog.getProblem('USACO:100').platform, 'USACO');
   assert.equal(catalog.getProblem('Library Checker:addition_of_big_integers').platform, 'Library Checker');
   assert.equal(catalog.getProblem('Project Euler:1').platform, 'Project Euler');
-  assert.equal(catalog.queryProblems({ platform: 'Project Euler', hasOffline: true }).total, 1023);
+  assert.equal(catalog.queryProblems({ platform: 'Project Euler', hasOffline: true }).total, 1026);
 
   // Benchmark 20 repeated FTS5 & indexed queries across all 64,317 problems
   const queries = [

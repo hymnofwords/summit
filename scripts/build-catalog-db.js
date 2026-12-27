@@ -10,11 +10,13 @@ const SUMMIT_DATA_PATH = path.join(ROOT, 'data', 'Summit-Data.json');
 const DEFAULT_LIBRARY_DIR = process.env.SUMMIT_LIBRARY_DIR
   || path.resolve(ROOT, '..', 'Summit Library', 'Collection');
 const EXTRA_STMT_DB_PATH = path.join(ROOT, 'data', 'extra-statements.db');
+const SITE_STMT_DB_PATH = path.join(ROOT, 'data', 'site-statements.db');
 const PROJECT_EULER_PATH = path.join(ROOT, 'data', 'project-euler.json');
 const PROBLEM_SET_PATH = path.join(ROOT, 'data', 'problem-set.json');
 const DSA_PATH = path.join(ROOT, 'data', 'dsa.json');
 const PROBLEM_SET_STATEMENTS_PATH = path.join(ROOT, 'data', 'problem-set-statements.json');
 const LEETCODE_STATEMENTS_PATH = path.join(ROOT, 'data', 'leetcode-statements.json');
+const UPDATES_PATH = path.join(ROOT, 'data', 'catalog-updates.json');
 const OUT_DB_PATH = process.env.SUMMIT_CATALOG_OUT
   || path.join(ROOT, 'data', 'catalog.db');
 
@@ -188,7 +190,7 @@ function computeDifficulty(o, { ratingNum, ratingLabel, stage, solves, slot, ser
   }
 
   // 8. CSES (mapped directly from authoritative Summit Stage A..G)
-  if (plat === 'CSES') {
+  if (plat === 'CSES' && !String(o.contest ?? '')) {
     const stMap = { A: 950, B: 1250, C: 1500, D: 1750, E: 1950, F: 2150, G: 2400 };
     const est = stMap[stage] || 1500;
     return { score: est, tier: scoreToTier(est), label: `~${est} · ${scoreToTier(est)}` };
@@ -201,10 +203,13 @@ function computeDifficulty(o, { ratingNum, ratingLabel, stage, solves, slot, ser
     return { score: est, tier: scoreToTier(est), label: `IOI · ${scoreToTier(est)}` };
   }
 
-  // 10. ICPC World Finals
+  // 10. ICPC World Finals and regionals
   if (plat === 'ICPC') {
+    if (!s.startsWith('world finals')) return { score: 1900, tier: 'Hard', label: 'Regional · Hard' };
     return { score: 2400, tier: 'Master', label: 'World Finals · Master' };
   }
+
+  if (plat === 'Other contests') return { score: 1900, tier: 'Hard', label: 'Local contest · Hard' };
 
   // 11. Library Checker (calibrated by algorithmic domain)
   if (plat === 'Library Checker') {
@@ -331,6 +336,11 @@ if (existsSync(learnArticlesDir)) {
   }
 }
 
+// Contests and problems published since the library snapshot (scripts/update-catalog.py)
+const updates = existsSync(UPDATES_PATH)
+  ? JSON.parse(readFileSync(UPDATES_PATH, 'utf8'))
+  : { problems: {}, contests: [], cf_tasks: {}, atcoder_slots: [], leetcode_slots: [], other_contests: [], aliases: {} };
+
 // Load Codeforces aliases (Primary key -> Alternative key)
 const aliasRows = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'Codeforces aliases.csv'), 'utf8'));
 const aliasToPrimary = new Map();
@@ -339,6 +349,7 @@ for (const r of aliasRows) {
   const alt = (r['Alternative key'] || '').trim();
   if (pri && alt) aliasToPrimary.set(alt, pri);
 }
+for (const [alt, pri] of Object.entries(updates.aliases)) aliasToPrimary.set(alt, pri);
 
 // Load Coverage Summary & Provenance
 const coverageSummary = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'Coverage summary.csv'), 'utf8'));
@@ -355,6 +366,16 @@ if (existsSync(EXTRA_STMT_DB_PATH)) {
   }
   extraDb.close();
   console.log(`Loaded ${extraStatementsMap.size} extra public offline statements from ${EXTRA_STMT_DB_PATH}`);
+}
+
+// Statements from the sites that allow it (scripts/fetch-site-statements.py, then build-site-statements.py). Only on this computer.
+if (existsSync(SITE_STMT_DB_PATH)) {
+  const siteDb = new DatabaseSync(SITE_STMT_DB_PATH, { readOnly: true });
+  for (const r of siteDb.prepare('SELECT * FROM extra_statements').all()) {
+    if (extraStatementsMap.has(r.problem_id)) continue;
+    extraStatementsMap.set(r.problem_id, r.format === 'HTML' ? { ...r, content_text: cleanStatement(r.content_text) } : r);
+  }
+  siteDb.close();
 }
 
 // Statements in Summit's own words, written by scripts/write-leetcode-statements.py
@@ -490,6 +511,7 @@ const insCol = db.prepare('INSERT INTO collections (name, judge_records, offline
 for (const c of coverageSummary) {
   insCol.run(c.Collection, Number(c['Judge records'] || 0), Number(c['Distinct offline readings'] || 0), Number(c['Distinct solution references'] || 0), c.Explanation || '');
 }
+insCol.run('Other contests', 0, 0, 0, 'University, provincial and open contests from the ICPC contest archive that are not part of ICPC');
 const insProv = db.prepare('INSERT INTO provenance (source, address, scope) VALUES (?, ?, ?)');
 for (const p of provenanceRows) {
   insProv.run(p.Source || '', p.Address || '', p.Scope || '');
@@ -499,8 +521,16 @@ for (const [alt, pri] of aliasToPrimary.entries()) {
   insAlias.run(alt, pri);
 }
 
-// 2. Insert all 64,317 problems from Questions.jsonl
-const qLines = readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'Questions.jsonl'), 'utf8').split(/\r?\n/);
+// 2. Insert the problems of Questions.jsonl, with newer ratings and solve counts, then those published since
+const questions = readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'Questions.jsonl'), 'utf8').split(/\r?\n/)
+  .filter((line) => line.trim())
+  .map((line) => {
+    const o = JSON.parse(line);
+    const newer = updates.problems[o.id];
+    delete updates.problems[o.id];
+    return { ...o, ...newer };
+  })
+  .concat(Object.values(updates.problems).map((o) => ({ ...o, isNew: true })));
 const insProb = db.prepare(`
   INSERT INTO problems (
     id, platform, code, title, url, series, rating_num, rating_label,
@@ -526,9 +556,7 @@ let offlineCount = 0;
 let reviewCount = 0;
 let blindCount = 0;
 
-for (const line of qLines) {
-  if (!line.trim()) continue;
-  const o = JSON.parse(line);
+for (const o of questions) {
   const id = String(o.id);
   problemIds.add(id);
 
@@ -639,7 +667,7 @@ for (const line of qLines) {
     JSON.stringify(extraPrereqs),
     objective,
     role,
-    basePractice?.sourceCheck || baseCf?.sourceCheck || 'Indexed from Astra 64,317 Library (2026-12-17)',
+    basePractice?.sourceCheck || baseCf?.sourceCheck || (o.isNew ? `Indexed from ${o.source} (${updates.read_at})` : 'Indexed from Astra 64,317 Library (2026-12-17)'),
     basePractice?.solutionReview || ''
   );
   totalInserted++;
@@ -648,6 +676,10 @@ for (const line of qLines) {
     if (!cfTasksByContest.has(contestId)) cfTasksByContest.set(contestId, []);
     cfTasksByContest.get(contestId).push({ slot, id, url: String(o.url || '') });
   }
+}
+// Whole task lists: the snapshot had a task shared by two divisions in only one of them.
+for (const [cid, tasks] of Object.entries(updates.cf_tasks)) {
+  cfTasksByContest.set(cid, tasks.map(([slot, id, url]) => ({ slot, id, url })));
 }
 
 // 2b. Optionally merge Project Euler archive (data/project-euler.json + extra_statements)
@@ -780,7 +812,9 @@ const insContestTask = db.prepare(`
   VALUES (?, ?, ?, ?, ?)
 `);
 
-const contestsCsv = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'Contests.csv'), 'utf8'));
+const contestsCsv = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'Contests.csv'), 'utf8'))
+  .concat(updates.contests.map(([Platform, ID, Contest, date, seconds, Link]) => (
+    { Platform, ID, Contest, 'Start date UTC or year': date, 'Duration seconds': seconds, Link })));
 const atcoderContestMeta = new Map();
 let cfContestCount = 0;
 
@@ -795,7 +829,7 @@ for (const c of contestsCsv) {
 
   if (plat === 'Codeforces') {
     const tasks = cfTasksByContest.get(cid);
-    if (!tasks || tasks.length < 2) continue;
+    if (!tasks) continue;
     tasks.sort((a, b) => compareSlots(a.slot, b.slot));
     const key = `cf:${cid}`;
     let div = 'CF';
@@ -815,7 +849,8 @@ for (const c of contestsCsv) {
 }
 
 // AtCoder contest slots (800+ ABC/ARC/AGC + Educational DP + Library Practice!)
-const acSlotRows = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'AtCoder contest slots.csv'), 'utf8'));
+const acSlotRows = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'AtCoder contest slots.csv'), 'utf8'))
+  .concat(updates.atcoder_slots.map(([Contest, Slot, Key, url]) => ({ Contest, Slot, Key, 'Contest task URL': url })));
 const acTasksByContest = new Map();
 for (const r of acSlotRows) {
   const cid = (r.Contest || '').trim();
@@ -829,7 +864,6 @@ for (const r of acSlotRows) {
 
 let acContestCount = 0;
 for (const [cid, tasks] of acTasksByContest.entries()) {
-  if (tasks.length < 2) continue;
   // Keep numbered ABC, ARC, AGC, Educational DP, Library Practice, and contests present in Contests.csv
   const meta = atcoderContestMeta.get(cid);
   const isNumbered = /^(abc|arc|agc)\d{3}$/i.test(cid);
@@ -853,27 +887,39 @@ for (const [cid, tasks] of acTasksByContest.entries()) {
 }
 
 // LeetCode Weekly & Biweekly contests
-const lcContestRows = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'LeetCode contests.csv'), 'utf8'));
+const lcContestRows = parseCsv(readFileSync(path.join(DEFAULT_LIBRARY_DIR, 'Data', 'LeetCode contests.csv'), 'utf8'))
+  .concat(updates.leetcode_slots.map(([Contest, date, Slot, Number, URL, slug]) => ({ Contest, 'Date UTC': date, Slot, Number, URL, slug })));
 const lcByContest = new Map();
 for (const r of lcContestRows) {
   const cname = (r.Contest || '').trim();
   const num = (r.Number || '').trim();
   const pid = `LeetCode:${num}`;
   if (!cname || !problemIds.has(pid)) continue;
-  if (!lcByContest.has(cname)) lcByContest.set(cname, { date: r['Date UTC'] || '', tasks: [] });
+  if (!lcByContest.has(cname)) lcByContest.set(cname, { date: r['Date UTC'] || '', slug: r.slug, tasks: [] });
   lcByContest.get(cname).tasks.push({ slot: String(r.Slot || ''), id: pid, url: r.URL || '' });
 }
 let lcContestCount = 0;
 for (const [cname, obj] of lcByContest.entries()) {
   if (obj.tasks.length < 2) continue;
   obj.tasks.sort((a, b) => compareSlots(a.slot, b.slot));
-  const slug = cname.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const slug = obj.slug || cname.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const key = `lc:${slug}`;
   const div = cname.startsWith('Biweekly') ? 'Biweekly' : 'Weekly';
   const offCnt = obj.tasks.filter((t) => offlineProblemIds.has(t.id)).length;
   insContest.run(key, 'LeetCode', slug, `LeetCode ${cname}`, div, obj.date, 90, 'leetcode_5m_penalty', `https://leetcode.com/contest/${slug}/`, obj.tasks.length, offCnt);
   obj.tasks.forEach((t, idx) => insContestTask.run(key, idx + 1, `Q${t.slot}`, t.id, t.url));
   lcContestCount++;
+}
+
+// Contests of the other judges
+let otherContestCount = 0;
+for (const c of updates.other_contests) {
+  const tasks = c.tasks.filter(([, pid]) => problemIds.has(pid));
+  if (!tasks.length) continue;
+  const offCnt = tasks.filter(([, pid]) => offlineProblemIds.has(pid)).length;
+  insContest.run(c.key, c.platform, c.contest_id, c.title, c.division, c.date, c.minutes, c.rule, c.url, tasks.length, offCnt);
+  tasks.forEach(([slot, pid, url], idx) => insContestTask.run(c.key, idx + 1, slot, pid, url));
+  otherContestCount++;
 }
 
 // Also preserve the 3 named miniature fixtures from Review 01 for backward test compatibility!
@@ -888,10 +934,11 @@ for (const f of legacyMiniFixtures) {
   f.ids.forEach(([slot, pid], idx) => insContestTask.run(f.key, idx + 1, slot, pid, ''));
 }
 
-// Recompute per-collection offline counts cleanly (Summit Library Papers/IOI + Extra Public Statements)
+// Recompute per-collection counts cleanly (Summit Library Papers/IOI + Extra Public Statements)
 db.exec(`
   UPDATE collections
-  SET offline_readings = COALESCE((
+  SET judge_records = (SELECT COUNT(*) FROM problems WHERE problems.platform = collections.name),
+    offline_readings = COALESCE((
     SELECT SUM(has_offline) FROM problems WHERE problems.platform = collections.name
   ), 0);
 `);
@@ -934,6 +981,7 @@ insMeta.run('blind_pool_count', String(blindCount));
 insMeta.run('cf_contests', String(cfContestCount));
 insMeta.run('atcoder_contests', String(acContestCount));
 insMeta.run('leetcode_contests', String(lcContestCount));
+insMeta.run('other_contests', String(otherContestCount));
 insMeta.run('alias_count', String(aliasToPrimary.size));
 
 const totalCollections = db.prepare('SELECT COUNT(*) AS c FROM collections').get().c;
@@ -946,5 +994,5 @@ console.log(`DONE in ${elapsed}s -> ${OUT_DB_PATH}`);
 console.log(`  Problems: ${totalInserted} (${totalCollections} collections, ${offlineCount} offline [${localLibraryCount} Summit Library + ${extraStmtCount} extra public], ${reviewCount} editorial refs, ${blindCount} blind candidates)`);
 if (peInserted > 0) console.log(`  Project Euler: ${peInserted} added (${peOffline} offline statements)`);
 console.log(`  Problem set: ${problemSet.count} added (${problemSetOffline} offline statements)`);
-console.log(`  Archived contests: ${cfContestCount} Codeforces + ${acContestCount} AtCoder + ${lcContestCount} LeetCode (+ 3 mini fixtures); ${offlineCompleteContests} 100%-offline contests`);
+console.log(`  Archived contests: ${cfContestCount} Codeforces + ${acContestCount} AtCoder + ${lcContestCount} LeetCode + ${otherContestCount} of other judges (+ 3 mini fixtures); ${offlineCompleteContests} 100%-offline contests`);
 console.log(`  Aliases: ${aliasToPrimary.size} Codeforces alias links`);

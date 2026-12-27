@@ -1,6 +1,7 @@
 import http from 'node:http';
 import { Worker } from 'node:worker_threads';
 import { readFileSync, existsSync } from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadCatalog, sanitizeProblemForView, isAllowlistedUrl } from './core/catalog.js';
@@ -74,6 +75,9 @@ const MIME_TYPES = {
 
 const DEFAULT_OFFLINE_LIBRARY_DIR = process.env.SUMMIT_LIBRARY_DIR
   || path.resolve(__dirname, '..', '..', 'Summit Library', 'Collection');
+// Kept outside the project: scripts/build-site-statements.py writes them, on this computer only.
+const STATEMENT_PDF_DIR = process.env.SUMMIT_PDF_DIR
+  || path.join(process.env.LOCALAPPDATA || path.join(os.homedir(), 'AppData', 'Local'), 'Summit2', 'statement-pdfs');
 const DEFAULT_BOOKS_DIR = process.env.SUMMIT_BOOKS_DIR
   || path.resolve(__dirname, '..', '..', 'Books');
 
@@ -271,6 +275,16 @@ export function createSummitApp({
   const bookManager = new BookManager(booksDir);
   const storage = new SummitStorage(dataDir);
   const savedStatements = new SavedStatements(storage.rootDir);
+  // The same problem on two sites is stored once.
+  const storedAs = (problem) => {
+    const extra = problem.localPath ? null : catalog.getExtraStatement(problem.id);
+    return (extra?.format === 'Same problem' && catalog.getProblem(extra.content_text)) || problem;
+  };
+  const statementPdf = (extra) => {
+    const [, name, page] = (extra?.format === 'PDF' && extra.content_text.match(/^([\da-f]+\.pdf)#page=(\d+)$/)) || [];
+    const file = name && path.join(STATEMENT_PDF_DIR, name);
+    return file && existsSync(file) ? { file, page: Number(page) } : null;
+  };
   const translator = new Translator(storage.rootDir);
   const engine = new SummitEngine(storage, catalog, { nowFn, learnTasks: (moduleId) => learn.moduleProblemIds(moduleId) });
   const offlineLibraryDir = libraryDir && existsSync(libraryDir) ? path.resolve(libraryDir) : null;
@@ -1407,9 +1421,11 @@ export function createSummitApp({
 
         const spoilerFree = contestActive || url.searchParams.get('spoilerFree') !== '0';
 
+        const stored = storedAs(problem);
+
         // 1. Prefer rich formatted local Summit Library file (Papers/*.html or IOI/*.pdf)
-        if (offlineLibraryDir && problem.localPath && !problem.localPath.startsWith('Solutions/')) {
-          const [relFile, anchor = ''] = problem.localPath.split('#');
+        if (offlineLibraryDir && stored.localPath && !stored.localPath.startsWith('Solutions/')) {
+          const [relFile, anchor = ''] = stored.localPath.split('#');
           const safePath = resolveSafeSubpath(offlineLibraryDir, relFile);
           if (safePath && existsSync(safePath)) {
             if (relFile.toLowerCase().endsWith('.pdf')) {
@@ -1435,8 +1451,20 @@ export function createSummitApp({
         }
 
         // 2. Fall back to unified catalog.db extra_statements (AtCoder, CodeChef, Kattis, SPOJ, USACO, CF, LC)
-        const extra = catalog.getExtraStatement(problem.id);
-        if (extra && extra.content_text) {
+        const extra = catalog.getExtraStatement(stored.id);
+        const pdf = statementPdf(extra);
+        if (pdf) {
+          return sendJson(res, 200, {
+            available: true,
+            kind: 'pdf',
+            problemId: problem.id,
+            pdfUrl: `/statement-pdf?id=${encodeURIComponent(problem.id)}`,
+            page: pdf.page,
+            format: 'PDF',
+            source: extra.source
+          });
+        }
+        if (extra?.content_text && extra.format !== 'PDF') {
           return sendJson(res, 200, {
             available: true,
             kind: 'html',
@@ -1478,6 +1506,14 @@ export function createSummitApp({
         if (taskLocked(problem.id)) return sendJson(res, 403, { error: 'Only active contest task statements may be opened while Fair Mode is running.' });
         savedStatements.save(problem.id, body, engine.nowIso());
         return sendJson(res, 201, { saved: true });
+      }
+
+      if (method === 'GET' && pathname === '/statement-pdf') {
+        const problem = catalog.getProblem(url.searchParams.get('id') || '');
+        const pdf = problem && statementPdf(catalog.getExtraStatement(storedAs(problem).id));
+        if (!pdf) return sendJson(res, 404, { error: 'No statement file.' });
+        if (taskLocked(problem.id)) return sendJson(res, 403, { error: 'Only active contest task statements may be opened while Fair Mode is running.' });
+        return servePdfWithRange(req, res, pdf.file);
       }
 
       if (method === 'GET' && pathname === '/saved-statement') {
@@ -1563,8 +1599,9 @@ export function createSummitApp({
 
         let samples = [];
         let statement = '';
-        if (offlineLibraryDir && problem.localPath && !problem.localPath.startsWith('Solutions/') && !problem.localPath.startsWith('http') && !problem.localPath.toLowerCase().endsWith('.pdf')) {
-          const [relFile, anchor = ''] = problem.localPath.split('#');
+        const stored = storedAs(problem);
+        if (offlineLibraryDir && stored.localPath && !stored.localPath.startsWith('Solutions/') && !stored.localPath.startsWith('http') && !stored.localPath.toLowerCase().endsWith('.pdf')) {
+          const [relFile, anchor = ''] = stored.localPath.split('#');
           const safePath = resolveSafeSubpath(offlineLibraryDir, relFile);
           if (safePath && existsSync(safePath)) {
             const rawHtml = readFileSync(safePath, 'utf8');
@@ -1577,8 +1614,8 @@ export function createSummitApp({
           }
         }
         if (samples.length === 0) {
-          const extra = catalog.getExtraStatement(problem.id);
-          if (extra?.content_text) {
+          const extra = catalog.getExtraStatement(stored.id);
+          if (extra?.content_text && extra.format !== 'PDF') {
             statement ||= extra.content_text;
             samples = extra.format === 'HTML' ? extractSamplesFromHtml(extra.content_text) : extractSamplesFromText(extra.content_text, { emptyOutput: problem.platform !== 'SPOJ' });
           } else {

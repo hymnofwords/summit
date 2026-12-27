@@ -12,6 +12,7 @@ const SITES = {
   'usaco.org': { find: ['#probtext-text', '.problem-text'] },
   'www.spoj.com': { find: ['#problem-body'] },
   'algoblazer.com': { find: ['div:has(> .problem-description)'], drop: 'nav, div:has(> h1), div:has(> [title^="Time limit"])' },
+  'cses.fi': { find: ['.content > .md'] },
   'leetcode.com': { find: ['[data-track-load="description_content"]'], live: true }
 };
 const WAIT_MS = 25000;
@@ -72,8 +73,9 @@ async function extract({ find, live, drop }) {
     if (DROP.has(name) || (drop && node.matches(drop)) || node.matches('.notranslate, [class*="Accordion"], .problem-statement > .header, .MathJax, .MathJax_Preview')) return '';
     const tex = node.matches('.katex-display, .katex') ? node.querySelector('annotation')?.textContent
       : node.matches('.inline-math, .display-math') ? node.querySelector('img[alt]')?.alt
+        : node.matches('.math-inline, .math-display') ? node.textContent
         : name === 'var' && location.hostname === 'atcoder.jp' && !node.children.length ? node.textContent : null;
-    if (tex) return math(tex, node.matches('.katex-display, .display-math'));
+    if (tex) return math(tex, node.matches('.katex-display, .display-math, .math-display'));
     if (/display\s*:\s*none/.test(node.getAttribute('style') || '')) return '';
 
     if (name === 'pre' && location.hostname === 'atcoder.jp' && node.querySelector('var')) {
