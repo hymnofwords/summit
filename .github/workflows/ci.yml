@@ -23,28 +23,26 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Restore core data pack from latest release (if available)
+      - name: Restore offline data packs from latest release (via setup-data.ps1)
         shell: pwsh
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          $tmp = Join-Path $env:RUNNER_TEMP "summit-data"
-          New-Item -ItemType Directory -Path $tmp -Force | Out-Null
           $ok = $false
           try {
-            gh release download -R "${{ github.repository }}" -p "summit-data-pack.7z" -D $tmp --clobber 2>$null
-            if ($LASTEXITCODE -eq 0 -and (Test-Path (Join-Path $tmp "summit-data-pack.7z"))) {
-              7z x (Join-Path $tmp "summit-data-pack.7z") "-o$PWD" -y -bso0 -bsp0
-              if ($LASTEXITCODE -eq 0) { $ok = $true }
+            & .\scripts\setup-data.ps1 -Repo "${{ github.repository }}"
+            if ($LASTEXITCODE -eq 0 -and (Test-Path "data\catalog.db")) {
+              $ok = $true
             }
           } catch {
+            Write-Host "setup-data.ps1 skipped: $($_.Exception.Message)"
             $ok = $false
           }
           if ($ok) {
-            Write-Host "Restored summit-data-pack.7z from latest release."
+            Write-Host "Restored and verified all offline data packs."
             "HAS_CATALOG=true" >> $env:GITHUB_ENV
           } else {
-            Write-Host "No release data pack available; running source-only test subset."
+            Write-Host "No release data packs available; running source-only test subset."
             "HAS_CATALOG=false" >> $env:GITHUB_ENV
           }
           exit 0
