@@ -68,7 +68,10 @@ jobs:
         shell: pwsh
         run: |
           if ($env:HAS_CATALOG -eq "true") {
-            node --test --test-concurrency=2 test/*.test.js
+            $otherTests = Get-ChildItem test\*.test.js | Where-Object { $_.Name -ne "library-64k.test.js" } | ForEach-Object { $_.FullName }
+            node --test --test-concurrency=2 @otherTests
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            node --test test/library-64k.test.js
           } else {
             node --test test/dsa.test.js test/ide-languages.test.js test/learn-build.test.js test/learn-render.test.js test/leetcode-statements.test.js test/quant-build.test.js test/quant-market.test.js test/saved-statements.test.js test/statement-html.test.js test/translator.test.js
           }

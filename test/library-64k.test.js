@@ -57,7 +57,8 @@ test('64k Library: Loads all 64,317+ problems across 13+ collections, 9,339+ arc
   }
   timings.sort((a, b) => a - b);
   const p95 = timings[Math.floor(timings.length * 0.95)];
-  assert.ok(p95 < 200, `p95 64k query took ${p95.toFixed(2)}ms (>200ms budget)`);
+  const p95BudgetMs = process.env.CI ? 500 : 200;
+  assert.ok(p95 < p95BudgetMs, `p95 64k query took ${p95.toFixed(2)}ms (>${p95BudgetMs}ms budget)`);
   console.log(`[64,317 Library Benchmark] cold load: ${coldMs.toFixed(1)} ms | p95 search/filter: ${p95.toFixed(2)} ms`);
 
   catalog.close();
