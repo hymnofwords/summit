@@ -62,6 +62,8 @@ Summit resolves external data folders automatically, and every location can be o
 
 ## 3. Optional Local Assets (Not Hosted on GitHub)
 
+An optional private companion bundle is hosted externally at [**Summit Files.zip** (Google Drive)](https://drive.google.com/file/d/1XVpThpMhjsiKWejyjfgnLbxfgy62ZKYR/view?usp=drivesdk) for personal setup of optional local files (exceeds GitHub's 2 GiB per-asset release limit; private personal use only).
+
 ### Reference Books (`Books` & `Quant Trading`)
 
 Copyrighted reference textbooks are never committed to Git or uploaded to GitHub Releases. Every Learn, DSA, and Quant Trading lesson works without them.

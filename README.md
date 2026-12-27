@@ -115,6 +115,8 @@ Double-click `Summit.exe`:
 
 ### 3. Optional Local Enhancements
 
+An optional private companion archive is available at [**Summit Files.zip** (Google Drive)](https://drive.google.com/file/d/1XVpThpMhjsiKWejyjfgnLbxfgy62ZKYR/view?usp=drivesdk) for restoring optional local files into `%LOCALAPPDATA%\Summit2` (private personal use only).
+
 | Folder | Purpose | Required? |
 |---|---|---|
 | `%LOCALAPPDATA%\Summit2\Books` | Your own copies of the 25 CP/CS reference books (`learn/books.public.json`) | Optional — all Learn articles work without them |
@@ -164,8 +166,7 @@ Because GitHub enforces a 100 MB limit on regular Git blobs and a 1 GB free Git 
 | `data/catalog.db`, `data/problem-links.db`, `data/site-statements.db`, `data/extra-statements.db`, `data/catalog-updates.json`, `data/problem-set-statements.json`, `public/project-euler/` | Release asset `summit-data-pack.7z` | ~108 MB | Full 113,022-problem catalogue, 281,775 Learn hint links, cached judge statements, and 275 Project Euler assets. Restored by `npm run setup-data` (or `-Only core`). |
 | `..\Summit Library\Collection` (`Papers`, `IOI`, `Solutions`, `Data`, `Index`, `Study`, `Books`) | Release asset `summit-statement-library.7z` | ~278 MB | Offline statement library used at runtime and by `build-catalog` / `build-exe`. Restored by `npm run setup-data` (or `-Only library`). |
 | `data/learn.db` | Built locally from `learn/` | ~103 MB uncompressed | Compiled Learn articles, FTS5 search index, code files, and shelves (`npm run build-learn` or `npm run build-learn:strict`). |
-| `%LOCALAPPDATA%\Summit2\statement-pdfs` | Local only (optional) | ~1.7 GB | 11,785 offline statement PDFs generated locally via `python scripts/build-site-statements.py`; problems open online when absent. |
-| `..\Books` & `..\Quant Trading\Books` | Local only (optional) | User-supplied | Personal copies of reference books listed in `learn/books.public.json` and `learn/quant/sources.public.json`. Verify with `npm run check-books` (or `npm run check-books -- --app`). |
+| `%LOCALAPPDATA%\Summit2\statement-pdfs` & optional local books | External companion archive ([**Summit Files.zip**](https://drive.google.com/file/d/1XVpThpMhjsiKWejyjfgnLbxfgy62ZKYR/view?usp=drivesdk)) | ~2.6 GB (Google Drive) | Optional private companion archive for local `%LOCALAPPDATA%\Summit2` extras (private personal use only; not hosted on GitHub). Verify local books with `npm run check-books` (or `npm run check-books -- --app`). |
 
 ### Environment Variables
 
