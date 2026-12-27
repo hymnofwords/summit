@@ -284,6 +284,15 @@ test('Quant EPUB & HTML local book reader: sanitized read-only chapter HTML, CSP
 
     const rMiss = await fetch(`${base}/api/learn/quant/book/BK97.01`);
     assert.equal(rMiss.status, 404);
+
+    // Summit.exe has no private list of its own: copied books bring it in their folder.
+    const { copyFileSync } = await import('node:fs');
+    copyFileSync(path.join(quantDir, 'sources.private.json'), path.join(booksDir, 'sources.private.json'));
+    rmSync(path.join(quantDir, 'sources.private.json'));
+    const { loadQuant } = await import('../src/core/quant.js');
+    const copied = loadQuant({ quantDir, quantBooksDir: booksDir });
+    assert.equal(copied.resolveSourceAvailability('BK98.01').availableLocally, true);
+    assert.equal(copied.readBookChapter('BK99.01').ok, true);
   } finally {
     await new Promise((r) => app.server.close(r));
     app.storage.close();

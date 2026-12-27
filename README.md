@@ -47,6 +47,7 @@ Download `Summit.exe` from [Releases](https://github.com/hymnofwords/summit/rele
 - A newer `Summit.exe` replaces that folder and keeps your progress.
 - To uninstall, delete `Summit.exe` and `%LOCALAPPDATA%\Summit2`. That folder also holds your progress, so back it up first if you want to keep it.
 - About 34,000 offline problems are inside the app. Another 11,785 are shown from PDF files in `%LOCALAPPDATA%\Summit2\statement-pdfs`, which are not part of the app; without that folder they open online.
+- The reference books are not part of the app either. It opens your own copies from `%LOCALAPPDATA%\Summit2\Books`, and the Quant Trading books from the `Quant` folder inside it. The lessons work without them.
 - The app is not signed, so Windows may show a warning on the first launch.
 - The judge runs code directly on your PC, without a sandbox. Only run code you trust.
 

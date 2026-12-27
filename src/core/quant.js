@@ -18,7 +18,9 @@ import { listZipEntries, readZipEntry, sanitizeBookHtml } from '../../scripts/li
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const DEFAULT_QUANT_DIR = path.resolve(__dirname, '../../learn/quant');
+// Summit.exe sets SUMMIT_BOOKS_DIR. The quant books are in a folder of their own inside it.
 export const DEFAULT_QUANT_BOOKS_DIR = process.env.SUMMIT_QUANT_BOOKS_DIR
+  || (process.env.SUMMIT_BOOKS_DIR && path.join(process.env.SUMMIT_BOOKS_DIR, 'Quant'))
   || path.resolve(__dirname, '..', '..', '..', 'Quant Trading', 'Books');
 
 export const QUANT_TOPIC_ID_RE = /^[A-T]\d{2}$/;
@@ -235,7 +237,9 @@ export function loadQuant({
 } = {}) {
   const curriculum = safeReadJson(path.join(quantDir, 'curriculum.json'));
   const sourcesPublic = safeReadJson(path.join(quantDir, 'sources.public.json'));
-  const sourcesPrivate = safeReadJson(path.join(quantDir, 'sources.private.json'));
+  // The app itself never carries this list. Copied books bring their own.
+  const sourcesPrivate = safeReadJson(path.join(quantDir, 'sources.private.json'))
+    || (quantBooksDir ? safeReadJson(path.join(quantBooksDir, 'sources.private.json')) : null);
   const concepts = safeReadJson(path.join(quantDir, 'concepts.json'), { concepts: [] });
 
   const available = Boolean(curriculum && Array.isArray(curriculum.topics) && sourcesPublic);
