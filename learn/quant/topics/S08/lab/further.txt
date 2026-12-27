@@ -1,0 +1,16 @@
+random steps through memory, ns per step
+      16 KB     1.3
+      64 KB     3.4
+     256 KB     3.6
+    1024 KB     4.6
+    4096 KB    15.4
+   16384 KB    92.0
+   65536 KB    95.6
+  262144 KB   100.9
+
+turn a table of 2,048 x 2,048 numbers (32 MB), ns per number
+  row by row        12.37
+  blocks of   8      1.56
+  blocks of  32      2.99
+  blocks of 128      4.19
+PASS

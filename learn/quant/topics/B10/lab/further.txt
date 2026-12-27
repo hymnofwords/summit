@@ -1,0 +1,17 @@
+version that stores values, test with 20,000 random lists
+  decimal numbers:    no difference
+  whole numbers 0-3:  difference in list 2, 21 values, window 17
+  made smaller:       [3, 3, 0], window 2: fast [3, 0], right [3, 3]
+version that stores positions: no difference in 20,000 lists
+
+seconds when the length doubles, window = length / 10, falling values (best of 5)
+   length      simple   ratio       queue   ratio
+    2,000      0.0023     nan      0.0003     nan
+    4,000      0.0088     3.8      0.0005     1.7
+    8,000      0.0340     3.9      0.0010     1.9
+   16,000      0.1390     4.1      0.0021     2.1
+
+largest extra memory for 200,000 values, window 20,000, result not kept
+  random          2 KB
+  falling       709 KB
+  rising          1 KB

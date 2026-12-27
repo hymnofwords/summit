@@ -1,0 +1,61 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S08",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-27",
+  "sourcesChecked": [],
+  "claims": [
+    {
+      "id": "S08-C1",
+      "lesson": "QT-S08.01",
+      "sourceType": "book",
+      "sourceCode": "BK37.03",
+      "disposition": "reference",
+      "claim": "Further reading: row and column storage in databases. The measurements in this lesson are our own."
+    },
+    {
+      "id": "S08-C2",
+      "lesson": "QT-S08.02",
+      "sourceType": "book",
+      "sourceCode": "BK35.20",
+      "disposition": "reference",
+      "claim": "Further reading: work in blocks and on several processors."
+    },
+    {
+      "id": "S08-C3",
+      "lesson": "QT-S08.03",
+      "sourceType": "book",
+      "sourceCode": "BK05.14",
+      "disposition": "reference",
+      "claim": "Further reading: Python classes, for contrast."
+    },
+    {
+      "id": "S08-C4",
+      "lesson": "QT-S08.04",
+      "sourceType": "book",
+      "sourceCode": "BK50.14",
+      "disposition": "reference",
+      "claim": "Further reading: why speed matters at some firms."
+    },
+    {
+      "id": "S08-C5",
+      "lesson": "QT-S08.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.01",
+      "disposition": "reference",
+      "claim": "Further reading: percentiles instead of averages."
+    },
+    {
+      "id": "S08-C6",
+      "lesson": "QT-S08.LAB",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "All C++ shown was compiled with GCC 15.2 (-std=c++20 -O2 -Wall -Wextra) and run on one Windows desktop computer; times are from that computer."
+    }
+  ],
+  "assumptions": [],
+  "remainingLimits": [
+    "The linked book chapters are further reading; the C++ text is original and was not taken from them.",
+    "Lab program run with the address, undefined-behaviour and leak sanitisers and, separately, the thread sanitiser (GCC 14.2, Debian 13, -O1): no reports. Three planted errors were each reported. The programs run in the lab check only; other inputs are not covered."
+  ]
+}

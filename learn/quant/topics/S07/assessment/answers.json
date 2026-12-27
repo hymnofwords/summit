@@ -1,0 +1,105 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S07",
+  "contentVersion": 1,
+  "version": 1,
+  "answers": {
+    "QT-S07.X1": {
+      "explanation": "412.60 is 4,126,000 ticks. 250,000 x 4,126,000 = 1,031,500,000,000, which is 480 times the largest int (2,147,483,647). The multiplication of two ints takes place in 32 bits, so it overflows, which is undefined behaviour for signed numbers. The long long on the left only receives the result. Repair: std::int64_t{qty} * price, or keep prices as std::int64_t from the start.",
+      "fields": {
+        "product": {
+          "value": 1031500000000,
+          "misconceptions": [
+            {
+              "value": 1031500,
+              "feedback": "Express the price in ticks first."
+            },
+            {
+              "value": 103150000,
+              "feedback": "That is the value in money. Multiply by 10,000 ticks."
+            }
+          ]
+        },
+        "times": {
+          "value": 480.3,
+          "tolerance": 1,
+          "misconceptions": [
+            {
+              "value": 4.8,
+              "feedback": "Compare 1.03 trillion with 2.1 billion."
+            },
+            {
+              "value": 240.2,
+              "feedback": "The largest signed 32-bit value is 2,147,483,647."
+            }
+          ]
+        },
+        "effect": {
+          "value": "ub",
+          "misconceptions": [
+            {
+              "value": "ok",
+              "feedback": "In how many bits does the multiplication itself take place?"
+            },
+            {
+              "value": "double",
+              "feedback": "No double is involved."
+            },
+            {
+              "value": "warn",
+              "feedback": "It compiles; perhaps there is a warning."
+            }
+          ]
+        }
+      }
+    },
+    "QT-S07.X2": {
+      "explanation": "The vector is full, so push_back takes a larger place (16 with doubling), moves the orders and returns the old memory. first still refers to the old place: it is dangling. When an exception leaves the function, only objects already created are destroyed: one. Fifty right outputs prove nothing: the old bytes are still there until somebody reuses the memory. Keep the index or the id, or take the reference after the push_back, and run the test with -fsanitize=address.",
+      "fields": {
+        "error": {
+          "value": "dangling",
+          "misconceptions": [
+            {
+              "value": "none",
+              "feedback": "What does a full vector do when one more element arrives?"
+            },
+            {
+              "value": "copy",
+              "feedback": "The & makes it a reference."
+            },
+            {
+              "value": "const",
+              "feedback": "Only first is const, not the vector."
+            }
+          ]
+        },
+        "room": {
+          "value": 16,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "It grows by a factor, not by one."
+            },
+            {
+              "value": 8,
+              "feedback": "The ninth element did not fit."
+            }
+          ]
+        },
+        "dead": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": 2,
+              "feedback": "The second was never created."
+            },
+            {
+              "value": 0,
+              "feedback": "Destructors also run on an exception."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

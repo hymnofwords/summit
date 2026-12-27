@@ -1,0 +1,108 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S08",
+  "contentVersion": 1,
+  "version": 1,
+  "answers": {
+    "QT-S08.X1": {
+      "explanation": "One line of 64 bytes per quote: 20 million x 64 = 1,280 MB, or 80 ms at 16 GB/s. Three arrays: 20 million x 24 = 480 MB, or 30 ms. Saved: 50 ms. Always columns is wrong: looking up one order with all its fields touches one or two lines in rows, but one line per field in columns. The most frequent access decides.",
+      "fields": {
+        "rows": {
+          "value": 1280,
+          "tolerance": 1,
+          "misconceptions": [
+            {
+              "value": 2560,
+              "feedback": "Only the line that contains the three values is needed."
+            },
+            {
+              "value": 480,
+              "feedback": "Memory is fetched in whole lines of 64 bytes."
+            }
+          ]
+        },
+        "cols": {
+          "value": 480,
+          "tolerance": 1,
+          "misconceptions": [
+            {
+              "value": 1280,
+              "feedback": "Each array holds only 8 bytes per quote."
+            },
+            {
+              "value": 160,
+              "feedback": "There are three arrays."
+            }
+          ]
+        },
+        "saved": {
+          "value": 50,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 80,
+              "feedback": "That is the time for the rows alone."
+            },
+            {
+              "value": 30,
+              "feedback": "That is the time for the columns alone."
+            }
+          ]
+        }
+      }
+    },
+    "QT-S08.X2": {
+      "explanation": "The compiler may delete work whose result is unused, and a clock with steps of 100 ns shows 0 for most single calls. The block must last at least 100 ns / 1% = 10,000 ns, so n = 10,000 / 12 = 833.3, rounded up 834. Wrong guesses: 0.3 x 5 = 1.5 ns. Believe the report only with equal results on many inputs, the compiler, options and processor, realistic data, repeated blocks with their spread, and the tail.",
+      "fields": {
+        "cause": {
+          "value": "unused",
+          "misconceptions": [
+            {
+              "value": "magic",
+              "feedback": "Even one addition takes time."
+            },
+            {
+              "value": "cache",
+              "feedback": "A cold cache makes it slower."
+            },
+            {
+              "value": "branch",
+              "feedback": "Wrong guesses make it slower."
+            }
+          ]
+        },
+        "n": {
+          "value": 834,
+          "misconceptions": [
+            {
+              "value": 9,
+              "feedback": "One step would then be about the whole block."
+            },
+            {
+              "value": 833,
+              "feedback": "Check: 833 x 12 = 9,996 ns, just below 10,000."
+            },
+            {
+              "value": 100,
+              "feedback": "100 x 12 = 1,200 ns; the step would be 8% of that."
+            }
+          ]
+        },
+        "branch": {
+          "value": 1.5,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 5,
+              "feedback": "Only 30% are wrong."
+            },
+            {
+              "value": 3.5,
+              "feedback": "That is the share guessed correctly."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

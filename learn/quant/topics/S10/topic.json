@@ -1,0 +1,30 @@
+{
+  "id": "S10",
+  "appId": "QT-S10",
+  "area": "S",
+  "title": "An order book in C++",
+  "version": 1,
+  "reviewStatus": "numbers_tested",
+  "wave": 19,
+  "requires": [
+    "S09",
+    "P01"
+  ],
+  "summary": "The classic interview task done completely: questions, a simple book, a fast book, a million messages of proof, and honest timing. End of the optional C++ track.",
+  "figures": [
+    {
+      "file": "figures/fastbook.svg",
+      "alt": "Price array with levels, each with a chain of orders in one common array."
+    }
+  ],
+  "exitCheck": "Plant four errors; the comparison must find each one. Defend every data structure by the messages that really arrive.",
+  "sourcesVerifiedAt": "2026-12-27",
+  "review": {
+    "reviewer": "Author (code compiled and run with GCC 15.2)",
+    "reviewedAt": "2026-12-27",
+    "remainingOpen": [
+      "Second reader",
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

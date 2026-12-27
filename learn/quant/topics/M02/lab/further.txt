@@ -1,0 +1,20 @@
+three days, up 10 or down 8, up has chance 0.4; X = price at the end, start 100
+  known U : chance 0.40, average of X there  108.40
+  known D : chance 0.60, average of X there   90.40
+  known UU: chance 0.16, average of X there  119.20
+  known UD: chance 0.24, average of X there  101.20
+  known DU: chance 0.24, average of X there  101.20
+  known DD: chance 0.36, average of X there   83.20
+  known nothing: 97.60
+
+fair walk, stop at +1 or after n steps
+  n =    1: stopped at +1 with chance 0.5000; otherwise on average at   -1.00; mean 0.0000
+  n =   11: stopped at +1 with chance 0.7744; otherwise on average at   -3.43; mean 0.0000
+  n =  101: stopped at +1 with chance 0.9212; otherwise on average at  -11.69; mean 0.0000
+  n = 1001: stopped at +1 with chance 0.9748; otherwise on average at  -38.68; mean 0.0000
+
+sum of W times the next step of W on [0, 1]: mean squared distance between n steps and 2n steps
+  n =   4: 0.06322   formula 1/(4n) = 0.06250   average square of the sum itself: 0.436
+  n =  16: 0.01567   formula 1/(4n) = 0.01562   average square of the sum itself: 0.484
+  n =  64: 0.00391   formula 1/(4n) = 0.00391   average square of the sum itself: 0.496
+  n = 128: 0.00195   formula 1/(4n) = 0.00195   average square of the sum itself: 0.498

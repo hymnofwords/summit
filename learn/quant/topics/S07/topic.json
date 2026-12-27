@@ -1,0 +1,33 @@
+{
+  "id": "S07",
+  "appId": "QT-S07",
+  "area": "S",
+  "title": "C++ for people who know Python",
+  "version": 1,
+  "reviewStatus": "numbers_tested",
+  "wave": 11,
+  "requires": [
+    "B10"
+  ],
+  "summary": "Types with a width, copies and references, lifetimes, classes that protect their data, and a trade report that counts bad rows. Start of the optional C++ track.",
+  "figures": [
+    {
+      "file": "figures/copies.svg",
+      "alt": "A value parameter is a second box; a reference is a second name for the same box."
+    },
+    {
+      "file": "figures/stack-heap.svg",
+      "alt": "A vector: three values on the stack, the elements on the heap."
+    }
+  ],
+  "exitCheck": "Explain the lifetime of every object in the report, and show a test for overflow, for a bad price and for an exception in the middle.",
+  "sourcesVerifiedAt": "2026-12-27",
+  "review": {
+    "reviewer": "Author (code compiled and run with GCC 15.2)",
+    "reviewedAt": "2026-12-27",
+    "remainingOpen": [
+      "Second reader",
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

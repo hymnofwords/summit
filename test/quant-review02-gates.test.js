@@ -269,7 +269,7 @@ print('Q05_CAP_OK')
   assert.match(out, /Q05_CAP_OK/);
 });
 
-test('Gate 13: Concept index covers 169/169 prerequisite topics cleanly and all 576 tasks have non-templated hints', () => {
+test('Gate 13: Concept index covers 173/173 prerequisite topics cleanly and all 584 tasks have non-templated hints', () => {
   const cur = JSON.parse(readFileSync(path.join(QUANT_DIR, 'curriculum.json'), 'utf8'));
   const concepts = JSON.parse(readFileSync(path.join(QUANT_DIR, 'concepts.json'), 'utf8'));
   const byId = new Map(cur.topics.map((t) => [t.id, t]));
@@ -313,5 +313,5 @@ test('Gate 13: Concept index covers 169/169 prerequisite topics cleanly and all 
   for (const [key, topics] of openings) {
     assert.ok(topics.size <= 4, `Hints in ${topics.size} topics open with "${key}" (${[...topics].join(', ')}): write one for each question`);
   }
-  assert.equal(totalTasks, 576);
+  assert.equal(totalTasks, 584);
 });

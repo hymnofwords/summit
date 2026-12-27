@@ -1,0 +1,17 @@
+train to 2015-10-19, choose penalty to 2021-05-03, test from 2021-05-17
+
+log volatility of the next five days, share of variance explained in the test years
+  average of the training years     0.000
+  4 averages of the past            0.365
+  all 64 days                       0.360
+  learned representation alone      0.357   (5 starts: 0.355 to 0.359)
+  random representation alone       0.290   (5 starts: 0.273 to 0.305)
+  all 64 days + learned             0.359   (5 starts: 0.355 to 0.360)
+adding the learned part to the 64 days: mean gain -0.0012, t = -3.5 on 284 dates
+
+direction of the next five days, traded: yearly Sharpe ratio of the test years, cost 0.01% per unit traded
+  4 averages of the past           before costs -0.29   after -0.44
+  all 64 days                      before costs -0.01   after -0.23
+  learned representation alone     before costs -0.38   after -0.57
+  all 64 days + learned            before costs -0.19   after -0.40
+  one standard error of such a ratio: 0.42

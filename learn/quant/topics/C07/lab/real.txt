@@ -1,0 +1,13 @@
+            2y     5y    10y    30y
+2020-08-04   0.11   0.19   0.52   1.19
+2023-10-19   5.14   4.95   4.98   5.11
+
+10-year bond of August 2020: coupon 0.52%, duration 9.73, convexity 101.1
+yield +4.46 points at once: exact -34.8, duration only -43.4, with convexity -33.4
+three years later (7 years left, yield 5.0%): price 73.8
+30-year bond, coupon 1.19%: price at 5.11% with 27 years left 42.9
+
+Bootstrap of 2023-10-19 (yearly payments, a simplification)
+1 years: par 5.44%  discount factor 0.9484  zero 5.44%  forward 5.44%
+2 years: par 5.14%  discount factor 0.9047  zero 5.13%  forward 4.83%
+3 years: par 5.01%  discount factor 0.8639  zero 5.00%  forward 4.73%

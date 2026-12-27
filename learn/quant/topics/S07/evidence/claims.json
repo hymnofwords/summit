@@ -1,0 +1,61 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S07",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-27",
+  "sourcesChecked": [],
+  "claims": [
+    {
+      "id": "S07-C1",
+      "lesson": "QT-S07.01",
+      "sourceType": "book",
+      "sourceCode": "BK05.02",
+      "disposition": "reference",
+      "claim": "Further reading: how variables work in Python, for contrast. The C++ text is original and its examples were compiled and run."
+    },
+    {
+      "id": "S07-C2",
+      "lesson": "QT-S07.02",
+      "sourceType": "book",
+      "sourceCode": "BK05.08",
+      "disposition": "reference",
+      "claim": "Further reading: two names for one Python list, for contrast."
+    },
+    {
+      "id": "S07-C3",
+      "lesson": "QT-S07.03",
+      "sourceType": "book",
+      "sourceCode": "BK05.04",
+      "disposition": "reference",
+      "claim": "Further reading: Python functions."
+    },
+    {
+      "id": "S07-C4",
+      "lesson": "QT-S07.04",
+      "sourceType": "book",
+      "sourceCode": "BK05.14",
+      "disposition": "reference",
+      "claim": "Further reading: Python classes."
+    },
+    {
+      "id": "S07-C5",
+      "lesson": "QT-S07.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.04",
+      "disposition": "reference",
+      "claim": "Further reading: why formats and their changes need care."
+    },
+    {
+      "id": "S07-C6",
+      "lesson": "QT-S07.LAB",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "All C++ shown was compiled with GCC 15.2 (-std=c++20 -O2 -Wall -Wextra) and run on one Windows desktop computer; times are from that computer."
+    }
+  ],
+  "assumptions": [],
+  "remainingLimits": [
+    "The linked book chapters are further reading; the C++ text is original and was not taken from them.",
+    "Lab program run with the address, undefined-behaviour and leak sanitisers and, separately, the thread sanitiser (GCC 14.2, Debian 13, -O1): no reports. Three planted errors were each reported. The programs run in the lab check only; other inputs are not covered."
+  ]
+}

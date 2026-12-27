@@ -1,0 +1,14 @@
+EUR/USD, 1179 weekly forecasts, 2003-11-20 to 2026-11-30
+error of the level                    RMSE in %   against naive     t of the difference
+  naive: last value                      1.222        1.000                 nan
+  drift: last value + average change     1.223        1.001                 1.6
+  average of all values                 13.501       11.047                27.6
+  average of the last 20                 1.826        1.494                12.1
+  AR(1), refitted every time             1.224        1.001                 1.3
+
+average daily move of the week, 1179 forecasts
+  naive: last week                       0.225        1.000                 nan
+  average of all weeks                   0.217        0.965                -1.0
+  average of the last 12 weeks           0.176        0.783                -6.8
+  exponential smoothing 0.15             0.174        0.774                -7.4
+  average of 12 weeks AROUND the date    0.155        0.691   (look-ahead)

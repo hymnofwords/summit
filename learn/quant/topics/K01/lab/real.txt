@@ -1,0 +1,16 @@
+rule                     gross Sharpe   net at 2 bp   net at 5 bp   turnover a year
+trend 20 days                 -0.16         -0.49         -0.99             376x
+trend 60 days                 -0.06         -0.27         -0.58             236x
+trend 250 days                 0.09         -0.03         -0.20             128x
+reversal 1 day                 0.16         -1.46         -3.86            1738x
+reversal 5 days                0.22         -0.41         -1.36             719x
+
+27 years: standard error of a Sharpe ratio about 0.19
+
+trend 60 days, gross Sharpe by period:
+2000-2007: +0.08
+2008-2014: +0.39
+2015-2020: -0.37
+2021-2026: -0.51
+
+result on 15 January 2015: +12.7 sd of a usual day

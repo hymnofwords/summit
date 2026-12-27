@@ -1,0 +1,16 @@
+Real market data used by the "Real data" sheets. Downloaded on 27 December 2026, cut at 30 November 2026.
+
+ecb-fx.csv
+  Euro foreign exchange reference rates, European Central Bank.
+  https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip
+  Units of the currency for one euro, once a day (set around 14:15 Central European Time).
+  Changes made: 20 of the currencies kept, oldest day first, "N/A" written as an empty field.
+  The rates are published for information. They are not prices at which anybody had to trade.
+  Source: ECB statistics, free of charge when the source is named.
+
+treasury-par.csv
+  Daily Treasury Par Yield Curve Rates, US Department of the Treasury.
+  https://home.treasury.gov/resource-center/data-chart-center/interest-rates
+  Percent a year, from 2006. Fitted by the Treasury to closing market quotes, half-yearly interest.
+  Changes made: ten maturities kept, oldest day first, yearly files joined.
+  Work of the US government, in the public domain.

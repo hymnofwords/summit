@@ -791,7 +791,8 @@
         "type error"
       ],
       "consumers": [
-        "QT-B02"
+        "QT-B02",
+        "QT-S07"
       ]
     },
     {
@@ -2759,6 +2760,68 @@
       ],
       "consumers": [
         "QT-N02"
+      ]
+    },
+    {
+      "id": "integer-overflow",
+      "title": "Number width and overflow",
+      "summary": "A C++ integer has a fixed number of bits; a product of two 32-bit values is calculated in 32 bits.",
+      "owner": "QT-S07.01",
+      "aliases": [
+        "int64",
+        "ticks",
+        "undefined behaviour",
+        "C++"
+      ],
+      "consumers": [
+        "QT-S08.04",
+        "QT-S10.01"
+      ]
+    },
+    {
+      "id": "ownership-raii",
+      "title": "Ownership and lifetimes",
+      "summary": "Whoever takes something in the constructor gives it back in the destructor, also after an exception.",
+      "owner": "QT-S07.03",
+      "aliases": [
+        "RAII",
+        "destructor",
+        "unique_ptr",
+        "smart pointer"
+      ],
+      "consumers": [
+        "QT-S08.02",
+        "QT-S09.01"
+      ]
+    },
+    {
+      "id": "cache-line",
+      "title": "Cache lines",
+      "summary": "Memory is fetched in pieces of 64 bytes, so what is used together should lie together.",
+      "owner": "QT-S08.01",
+      "aliases": [
+        "cache",
+        "structure of arrays",
+        "data layout"
+      ],
+      "consumers": [
+        "QT-S09.03",
+        "QT-S10.03"
+      ]
+    },
+    {
+      "id": "release-acquire",
+      "title": "Release and acquire",
+      "summary": "Data written before a release store is visible to whoever sees it with an acquire load.",
+      "owner": "QT-S09.02",
+      "aliases": [
+        "memory order",
+        "atomic",
+        "race",
+        "lock-free"
+      ],
+      "consumers": [
+        "QT-S10.05"
       ]
     }
   ]

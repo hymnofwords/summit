@@ -1,0 +1,30 @@
+{
+  "id": "S08",
+  "appId": "QT-S08",
+  "area": "S",
+  "title": "C++ that is fast",
+  "version": 1,
+  "reviewStatus": "numbers_tested",
+  "wave": 17,
+  "requires": [
+    "S05",
+    "S07"
+  ],
+  "summary": "Why the place in memory matters more than the formula, what a memory request costs, what the compiler can decide in advance, and how to measure without fooling yourself.",
+  "figures": [
+    {
+      "file": "figures/layout.svg",
+      "alt": "Rows: one useful price per cache line. Columns: eight."
+    }
+  ],
+  "exitCheck": "State what limits each measured loop, the step of the clock and the slowest percentiles. No time without a check of the result.",
+  "sourcesVerifiedAt": "2026-12-27",
+  "review": {
+    "reviewer": "Author (code compiled and run with GCC 15.2)",
+    "reviewedAt": "2026-12-27",
+    "remainingOpen": [
+      "Second reader",
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+five steps, one million messages, microseconds
+step         p50     p99
+receive      2.0     8.1
+decode       0.6     1.2
+book         0.9     2.9
+signal       2.5    12.7
+send         1.5     6.0
+added up     7.5    30.9
+measured     8.4    19.9
+
+10 microseconds between messages on average; time from arrival to finish
+work per message    evenly random: p50    p99        in bursts of 100: p50    p99
+     5.0 us                   5.0   21.5                   398.6 2055.3
+     2.5 us                   2.5    6.7                   144.2  549.5
+     1.0 us                   1.0    2.0                    44.2  149.2
+
+4,001 numbered datagrams of 100 bytes while the program is busy, one more afterwards
+  receive buffer     8,192 bytes:    83 arrived, missing: [(82, 4000)]
+  receive buffer    65,536 bytes:   657 arrived, missing: [(656, 4000)]
+  receive buffer 4,000,000 bytes:  4002 arrived, missing: nothing

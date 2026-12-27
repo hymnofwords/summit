@@ -852,11 +852,18 @@ export async function renderQuantTopic(root, topicId, ctx) {
   const jumpLinks = (list) => `<div class="quant-side-list">${list.map((p) => `<button type="button" class="learn-link small dsa-inline" data-quant-jump="${esc(p.topicId)}" data-quant-tab="${esc(p.lessonTab)}">${esc(p.targetId)} · ${esc(p.title)}</button>`).join('')}</div>`;
   const stage = stageOf(topic.area);
 
+  const furtherSources = (sources) => `<h3>Sources</h3>
+    <p class="small muted">These open in your browser and need the internet. The text and exercises above work without them.</p>
+    <ul>${sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a> · ${esc(s.locator)}. ${esc(s.use)} <span class="small muted">Checked ${esc(s.checkedAt)}.</span></li>`).join('')}</ul>`;
+
   // The whole topic is one page. A part is one stretch of it: a lesson, the lab, the questions or the project.
   const buildParts = () => [
     { id: 'frame', label: 'Overview', section: topic.frame },
     ...(topic.lessons || []).map((l) => ({ id: l.lessonId, label: `${l.order}. ${l.title}`, section: l })),
+    ...(topic.practice ? [{ id: 'practice', label: `Practice (${topic.practice.problems})`, html: topic.practice.html }] : []),
     { id: 'lab', label: 'Lab', key: `QT-${topic.id}.LAB`, done: topic.lab.state === 'correct' },
+    ...(topic.realData ? [{ id: 'real', label: 'Real data', html: topic.realData.html }] : []),
+    ...(topic.further ? [{ id: 'further', label: 'Going further', html: topic.further.html + furtherSources(topic.further.sources) }] : []),
     ...(topic.tasks.length ? [{ id: 'check', label: `Questions (${topic.tasks.length})`, done: topic.tasks.every((t) => t.state === 'correct') }] : []),
     ...(topic.projectCode ? [{ id: 'project', label: `Project ${topic.projectCode}`, done: topic.projectVerified }] : [])
   ];
@@ -884,7 +891,7 @@ export async function renderQuantTopic(root, topicId, ctx) {
           <button type="button" class="btn btn-sm ${p.section.readMarked ? 'btn-accent' : ''}" data-mark-read="${esc(p.id)}">${p.section.readMarked ? '✓ Read' : 'Mark as read'}</button>
           ${bookTools(p.section)}
         </div>
-        <div class="learn-section-body">${p.section.html}</div>` : '<div class="quant-part-body"></div>'}
+        <div class="learn-section-body">${p.section.html}</div>` : p.html ? `<div class="learn-section-body">${p.html}</div>` : '<div class="quant-part-body"></div>'}
     </section>`;
 
   const side = [

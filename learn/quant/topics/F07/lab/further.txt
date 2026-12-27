@@ -1,0 +1,16 @@
+average spread in bp      before    after   change
+  with the new rule         8.16     7.99    -0.17
+  without                   5.73     6.72     0.98
+  difference of the changes: -1.16, standard error 0.17 (by share), 0.05 (every week counted separately)
+
+gap treated minus untreated in six-week blocks, last block before the change = 0
+   0.22   0.29   0.18   0.13   0.00 |  -0.99  -1.22  -0.93  -0.96  -0.85
+placebo: pretend the change came in week 15, use only weeks 0 to 29: -0.21, standard error 0.15
+
+same market, but the treated shares were already improving by 0.03 a week: estimate -2.06 (true -0.80), placebo -0.66, error 0.15
+2,000 markets, 95% interval by share: contains the truth in 95.0%
+2,000 markets, 95% interval every week separately: contains the truth in 46.8%
+
+two rule dates, no untreated shares, effect grows by 1 each period (periods 0 to 4; early from 1, late from 3)
+  true average effect -2.17 | regression with share and period effects -0.17
+  weight of each treated period: [ 0.5   0.5  -0.33 -0.33] [0.33 0.33]

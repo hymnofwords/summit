@@ -1,0 +1,20 @@
+181 days: 'half a year' = 0.5, actual days / 365 = 0.495890
+own numbers                       T = 0.5     T = days/365
+  European, formula              8.923052    8.902891
+  European, tree  100 steps      8.937453    8.917418
+  European, tree  101 steps      8.918918    8.898157
+  European, tree 2000 steps      8.923125    8.903074
+  American, tree  100 steps      9.178030    9.155942
+  American, tree  101 steps      9.160783    9.138169
+  American, tree 2000 steps      9.162428    9.140363
+
+QuantLib 1.44.1, days / 365, continuous rates
+  European, formula              8.902891   own minus library -1.6e-14
+  European, with days / 360      8.936618
+  American tree        library   own minus library: exact chance   simple chance   simple, last step missing
+    100 steps         9.155971                          -2.9e-05        +2.0e-13        -4.4e-02
+    101 steps         9.138198                          -2.9e-05        +2.2e-13        -8.8e-03
+   1001 steps         9.140006                          -2.9e-06        +0.0e+00        -1.1e-03
+   2000 steps         9.139269                          +1.1e-03        +1.1e-03        -1.1e-12
+  all step numbers from 100 to 399: {'complete': 251, 'last step missing': 49, 'neither': 0}
+  American, its grid method      9.139848

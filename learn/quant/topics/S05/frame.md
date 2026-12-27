@@ -18,6 +18,8 @@ Speed is worth having only if the answer stays the same. So this topic measures 
 4. **Too many messages.** What a queue does to the age of your prices.
 5. **The slow few.** Why an average hides the worst moments.
 
+The code in this topic is Python. If you want to go further into speed, the optional C++ track begins with (S07).
+
 ### Can you skip this?
 
 > [!pause] Try it

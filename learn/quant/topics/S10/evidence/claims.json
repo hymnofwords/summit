@@ -1,0 +1,61 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S10",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-27",
+  "sourcesChecked": [],
+  "claims": [
+    {
+      "id": "S10-C1",
+      "lesson": "QT-S10.01",
+      "sourceType": "book",
+      "sourceCode": "BK50.14",
+      "disposition": "reference",
+      "claim": "Further reading: priority by price and time. The rules themselves are taught in P01."
+    },
+    {
+      "id": "S10-C2",
+      "lesson": "QT-S10.02",
+      "sourceType": "book",
+      "sourceCode": "BK16.07",
+      "disposition": "reference",
+      "claim": "Further reading: algorithm questions in interviews."
+    },
+    {
+      "id": "S10-C3",
+      "lesson": "QT-S10.03",
+      "sourceType": "book",
+      "sourceCode": "BK50.14",
+      "disposition": "reference",
+      "claim": "Further reading: where time is lost in fast trading."
+    },
+    {
+      "id": "S10-C4",
+      "lesson": "QT-S10.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.12",
+      "disposition": "reference",
+      "claim": "Further reading: checking data end to end."
+    },
+    {
+      "id": "S10-C5",
+      "lesson": "QT-S10.05",
+      "sourceType": "book",
+      "sourceCode": "BK16.01",
+      "disposition": "reference",
+      "claim": "Further reading: how interviews go."
+    },
+    {
+      "id": "S10-C6",
+      "lesson": "QT-S10.LAB",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "All C++ shown was compiled with GCC 15.2 (-std=c++20 -O2 -Wall -Wextra) and run on one Windows desktop computer; times are from that computer."
+    }
+  ],
+  "assumptions": [],
+  "remainingLimits": [
+    "The linked book chapters are further reading; the C++ text is original and was not taken from them.",
+    "Lab program run with the address, undefined-behaviour and leak sanitisers and, separately, the thread sanitiser (GCC 14.2, Debian 13, -O1): no reports. Three planted errors were each reported. The programs run in the lab check only; other inputs are not covered."
+  ]
+}

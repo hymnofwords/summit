@@ -1,0 +1,17 @@
+500 days, rules that say +1 or -1. Best agreement with coins, averaged over 2,000 coin sequences
+rules    unrelated    slowly varied    limit sqrt(2 ln(2m) / n)
+    1        0.036            0.036         0.053
+   10        0.085            0.058         0.109
+  100        0.122            0.072         0.146
+ 1000        0.153            0.077         0.174
+
+linear forecasts with d inputs and weights of total length 1: average best agreement, and sqrt(d / n)
+  d =   1: 0.036   0.045
+  d =  10: 0.141   0.141
+  d =  50: 0.317   0.316
+  d = 200: 0.631   0.632
+
+patches: length 16, step 8
+  96 days: 12 patches, attention table 9,216 -> 144 (64 times smaller)
+  336 days: 42 patches, attention table 112,896 -> 1,764 (64 times smaller)
+  512 days: 64 patches, attention table 262,144 -> 4,096 (64 times smaller)

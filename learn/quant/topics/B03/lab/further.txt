@@ -1,0 +1,13 @@
+rolling maximum, 20,000 values, window 500: values looked at
+  random walk     simple  9,750,500   memory    124,000   queue  39,784
+  always falling  simple  9,750,500   memory  9,770,000   queue  20,000
+
+price levels: 50,000 changes, all three agree after every one; heap held up to 48 entries for at most 41 prices
+
+height of a search tree with 800 prices
+  random order: 18, with rotations 11;  sorted order: 800, with rotations 10
+
+GBP to JPY: (['GBP', 'EUR', 'JPY'], 194.51039999999992) | via USD only: 193.95
+with GBP/USD at 1.2990: None
+
+best trades with hindsight, prices 10 13 12 16 9 14, fee 2: 7.0 | 300 random cases agree with trying all ways

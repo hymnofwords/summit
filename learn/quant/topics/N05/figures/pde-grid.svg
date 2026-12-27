@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230">
+<title>Boundary data around the pricing grid</title>
+<rect x="110" y="30" width="230" height="150" fill="var(--dg-node)" stroke="var(--dg-node-line)" stroke-width="1.4"/>
+<path d="M340 30V180" stroke="var(--dg-edge-hi)" stroke-width="3"/>
+<path d="M110 30H340M110 180H340" stroke="var(--dg-edge)" stroke-width="2.4"/>
+<path d="M322 105H170" stroke="var(--dg-edge-hi)" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M180 99L168 105L180 111" fill="none" stroke="var(--dg-edge-hi)" stroke-width="1.8"/>
+<g font-size="12" fill="var(--dg-text)"><text x="225" y="22" text-anchor="middle">very high share price: S − K e^(−rτ)</text><text x="225" y="198" text-anchor="middle">share price 0: call is worth 0</text><text x="348" y="100">expiry:</text><text x="348" y="116">the payoff</text><text x="102" y="109" text-anchor="end">today</text><text x="225" y="94" text-anchor="middle">solve backwards in time</text><text x="225" y="222" text-anchor="middle">time</text></g>
+</svg>

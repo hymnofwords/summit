@@ -9,6 +9,9 @@ The job is **not** to find a profitable rule. It is to reach a decision that ano
 
 ![Charter, study, sealed test, rerun and committee in a line.](figures/desk.svg)
 
+> [!watch] First two topics on selection
+> If you want to *choose* a rule from several, first study multiple testing (F03) and then winner bias (H04). Neither is required to open this desk, but without them the best of many tries looks better than it is. The sheet "Going further" shows the calculation.
+
 ### The five steps
 
 1. **Charter.** Write the question and the rules first.

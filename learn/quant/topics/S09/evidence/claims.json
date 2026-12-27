@@ -1,0 +1,61 @@
+{
+  "schema": "summit.quant.claims.1",
+  "topicId": "S09",
+  "contentVersion": 1,
+  "verifiedAt": "2026-12-27",
+  "sourcesChecked": [],
+  "claims": [
+    {
+      "id": "S09-C1",
+      "lesson": "QT-S09.01",
+      "sourceType": "book",
+      "sourceCode": "BK37.07",
+      "disposition": "reference",
+      "claim": "Further reading: lost updates in databases, the same error in another place."
+    },
+    {
+      "id": "S09-C2",
+      "lesson": "QT-S09.02",
+      "sourceType": "book",
+      "sourceCode": "BK37.08",
+      "disposition": "reference",
+      "claim": "Further reading: why there is no common clock between computers. Memory order in C++ is original text here."
+    },
+    {
+      "id": "S09-C3",
+      "lesson": "QT-S09.03",
+      "sourceType": "book",
+      "sourceCode": "BK37.11",
+      "disposition": "reference",
+      "claim": "Further reading: producers, consumers and full buffers."
+    },
+    {
+      "id": "S09-C4",
+      "lesson": "QT-S09.04",
+      "sourceType": "book",
+      "sourceCode": "BK37.04",
+      "disposition": "reference",
+      "claim": "Further reading: binary formats and their changes."
+    },
+    {
+      "id": "S09-C5",
+      "lesson": "QT-S09.05",
+      "sourceType": "book",
+      "sourceCode": "BK37.10",
+      "disposition": "reference",
+      "claim": "Further reading: repeatable processing of stored input."
+    },
+    {
+      "id": "S09-C6",
+      "lesson": "QT-S09.LAB",
+      "sourceType": "run",
+      "disposition": "original",
+      "claim": "All C++ shown was compiled with GCC 15.2 (-std=c++20 -O2 -Wall -Wextra) and run on one Windows desktop computer; times are from that computer."
+    }
+  ],
+  "assumptions": [],
+  "remainingLimits": [
+    "The linked book chapters are further reading; the C++ text is original and was not taken from them.",
+    "Lab program run with the address, undefined-behaviour and leak sanitisers and, separately, the thread sanitiser (GCC 14.2, Debian 13, -O1): no reports. Three planted errors were each reported. The programs run in the lab check only; other inputs are not covered."
+  ]
+}

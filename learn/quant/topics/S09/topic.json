@@ -1,0 +1,37 @@
+{
+  "id": "S09",
+  "appId": "QT-S09",
+  "area": "S",
+  "title": "Threads, queues and binary messages",
+  "version": 1,
+  "reviewStatus": "numbers_tested",
+  "wave": 18,
+  "requires": [
+    "S08"
+  ],
+  "summary": "Why updates vanish when two threads share a value, how one thread hands data to another safely, how to read bytes from a feed, and how to test what runs differently each time.",
+  "figures": [
+    {
+      "file": "figures/release.svg",
+      "alt": "Release publishes everything above it; acquire receives it."
+    },
+    {
+      "file": "figures/ring.svg",
+      "alt": "A ring of eight places: head 5, tail 11, six messages waiting."
+    },
+    {
+      "file": "figures/single-writer.svg",
+      "alt": "Several threads bring messages in, one thread decides, others send and store."
+    }
+  ],
+  "exitCheck": "Name for each shared value who writes it and which operation makes it visible. Recover from a gap and a repeated message.",
+  "sourcesVerifiedAt": "2026-12-27",
+  "review": {
+    "reviewer": "Author (code compiled and run with GCC 15.2)",
+    "reviewedAt": "2026-12-27",
+    "remainingOpen": [
+      "Second reader",
+      "Human beginner read-through and browser accessibility audit"
+    ]
+  }
+}

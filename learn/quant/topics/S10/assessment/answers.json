@@ -1,0 +1,105 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S10",
+  "contentVersion": 1,
+  "version": 1,
+  "answers": {
+    "QT-S10.X1": {
+      "explanation": "Message 4 buys 3 from order 2 and 2 from order 3, all at 49. Order 3 has 3 left. Cancel 2 returns false, because order 2 has been filled. Message 5 buys 3 at 49 and 6 at 50: 9 shares for 147 + 300 = 447. The book is then empty. A cancel that comes too late is a normal case, since the cancel and the fill cross on the way.",
+      "fields": {
+        "traded": {
+          "value": 9,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "It also takes shares at 50."
+            },
+            {
+              "value": 6,
+              "feedback": "It first takes what is left at 49."
+            }
+          ]
+        },
+        "paid": {
+          "value": 447,
+          "misconceptions": [
+            {
+              "value": 450,
+              "feedback": "The first shares cost 49."
+            },
+            {
+              "value": 441,
+              "feedback": "Only three shares are left at 49."
+            }
+          ]
+        },
+        "left": {
+          "value": 0,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "Order 3 had 3 left, and message 5 took them."
+            },
+            {
+              "value": 6,
+              "feedback": "Order 1 was filled by message 5."
+            }
+          ]
+        }
+      }
+    },
+    "QT-S10.X2": {
+      "explanation": "Levels: 4,000 x 2 x 16 = 128,000 bytes. Orders: 500,000 x 20 = 10,000,000. Together 10.128 MB. For cancelling: an array by id with links inside the level gives constant time without searching. 0.95^n < 0.01 gives n > 89.8, so 90 runs. Agreement does not protect against a rule misunderstood in both books, nor against cases that the generator never makes. Compare with the rules of the exchange, its examples, or a recorded day.",
+      "fields": {
+        "mb": {
+          "value": 10.128,
+          "tolerance": 0.01,
+          "misconceptions": [
+            {
+              "value": 10.064,
+              "feedback": "There are two sides."
+            },
+            {
+              "value": 10,
+              "feedback": "Add the levels."
+            }
+          ]
+        },
+        "struct": {
+          "value": "list",
+          "misconceptions": [
+            {
+              "value": "vector",
+              "feedback": "Searching and moving up cost time with every cancel."
+            },
+            {
+              "value": "heap",
+              "feedback": "A heap cannot remove from the middle quickly."
+            },
+            {
+              "value": "sort",
+              "feedback": "Finding the id would mean searching."
+            }
+          ]
+        },
+        "runs": {
+          "value": 90,
+          "misconceptions": [
+            {
+              "value": 20,
+              "feedback": "With 20 runs you find it with 64%."
+            },
+            {
+              "value": 89,
+              "feedback": "0.95 to the 89th is 1.04%, just above 1%."
+            },
+            {
+              "value": 99,
+              "feedback": "Solve 0.95^n < 0.01."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

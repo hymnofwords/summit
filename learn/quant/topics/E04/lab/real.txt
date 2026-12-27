@@ -1,0 +1,15 @@
+code   sd %   kurtosis  days beyond 3 sd (expected)  beyond 5 sd  largest in sd  tail exponent
+USD   0.58       6.3        82 (19)                 6           8.2           4.7
+JPY   0.70       8.0        96 (19)                13           8.7           3.9
+GBP   0.48       8.8        85 (19)                12          11.1           3.6
+AUD   0.63      10.0        89 (19)                12          10.1           3.9
+SEK   0.40       6.0        96 (19)                 7           6.9           4.1
+CHF   0.40     361.5        87 (19)                14          39.2           2.7
+
+EUR/USD summed over k days: kurtosis
+  1 days: 6.3  (7146 blocks)
+  5 days: 4.4  (1429 blocks)
+ 21 days: 3.5  (340 blocks)
+ 63 days: 4.4  (113 blocks)
+
+EUR/USD divided by its volatility of the 60 days before: kurtosis 5.0

@@ -1,0 +1,26 @@
+{
+  "schema": "summit.quant.further.1",
+  "sources": [
+    {
+      "title": "Cotter, Uncovering Long Memory in High Frequency UK Futures",
+      "url": "https://arxiv.org/abs/1103.5651",
+      "locator": "Version 1, abstract, page 4 (on Ding, Granger and Engle 1993) and page 13 (strongest power by contract)",
+      "use": "The claim that is tested here on other data. The 1993 paper itself was not read; its result is quoted from here.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "title": "Chen and Zimmermann, Open Source Asset Pricing",
+      "url": "https://www.openassetpricing.com/",
+      "locator": "Website with release news, latest entry 28 October 2026",
+      "use": "Recalculated signals with a comparison to the published t-values.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "title": "Social science data editors, template README",
+      "url": "https://social-science-data-editors.github.io/template_README/",
+      "locator": "Latest release candidate, sections on data availability, computational requirements and instructions",
+      "use": "What a replication package must state.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+}

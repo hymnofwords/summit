@@ -18,6 +18,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseFrontMatter, renderLearnMarkdown } from './lib/learn-markdown.js';
 import { sanitizeSvg } from './lib/svg-sanitize.js';
+import { quantCodeResolver } from './lib/quant-code.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DEFAULT_PLAN = path.join(ROOT, 'QUANT-PLAN.md');
@@ -343,8 +344,8 @@ export function validateQuantData(data) {
   const { areas, topics, lessons, milestones, sourcesPublic } = data;
 
   if (areas.length !== 20) errors.push(`Expected 20 areas, got ${areas.length}`);
-  if (topics.length !== 170) errors.push(`Expected 170 topics, got ${topics.length}`);
-  if (lessons.length !== 850) errors.push(`Expected 850 lessons, got ${lessons.length}`);
+  if (topics.length !== 174) errors.push(`Expected 174 topics, got ${topics.length}`);
+  if (lessons.length !== 870) errors.push(`Expected 870 lessons, got ${lessons.length}`);
   if (sourcesPublic.books.length !== 32) errors.push(`Expected 32 books, got ${sourcesPublic.books.length}`);
   if (sourcesPublic.firmResources.length !== 8) errors.push(`Expected 8 firm resources, got ${sourcesPublic.firmResources.length}`);
   if (sourcesPublic.units.length !== 546) errors.push(`Expected 546 source units, got ${sourcesPublic.units.length}`);
@@ -434,11 +435,11 @@ export function validateQuantData(data) {
   // Milestones closure checks
   const EXPECTED_MILESTONES = {
     A04: 4, B09: 13, G08: 29, T01: 24, K01: 58, T02: 43,
-    T03: 70, T04: 102, T05: 106, T06: 107, T07: 95, T08: 170
+    T03: 70, T04: 102, T05: 106, T06: 107, T07: 95, T08: 170, S10: 41
   };
   if (errors.length === 0) {
-    if (milestones.length !== 12) {
-      errors.push(`Expected 12 milestones, got ${milestones.length}`);
+    if (milestones.length !== 13) {
+      errors.push(`Expected 13 milestones, got ${milestones.length}`);
     }
     const seenMs = new Set();
     for (const ms of milestones) {
@@ -457,7 +458,7 @@ export function validateQuantData(data) {
     }
   }
 
-  // Verify T08 covers all 170 topics
+  // Verify T08 covers all 170 topics of the programme. S07–S10 are an optional C++ track outside it.
   if (errors.length === 0 && topicMap.has('T08')) {
     const full = computeTransitiveClosure('T08', topicMap);
     if (full.length !== 170) {
@@ -566,6 +567,7 @@ export function validateAuthoredTopic(topicDir, topicId, curriculumMap, unitMap)
         lineOffset: bodyLineOffset,
         sectionId: fm.id,
         resolveLink: (t) => ({ exists: true, label: t, kind: 'quant', href: `#${t}` }),
+        resolveCode: quantCodeResolver(topicDir),
         resolveImage: (src) => {
           if (!isSafeRelPath(src)) {
             throw new Error(`Unsafe image path: ${src}`);
@@ -578,6 +580,44 @@ export function validateAuthoredTopic(topicDir, topicId, curriculumMap, unitMap)
             const cleaned = sanitizeSvg(readFileSync(imgPath, 'utf8'), { idPrefix: `${topicId}-${path.basename(src, '.svg')}` });
             return { html: `<figure class="quant-figure">${cleaned.svg}</figure>` };
           }
+          return { html: '' };
+        }
+      });
+    } catch (err) {
+      errors.push(`${topicId}/${name}: ${err.message}`);
+    }
+  }
+
+  // Optional sheets: practice.md (every numbered problem needs an answer), real.md and further.md (its web sources live in further.json)
+  if (existsSync(path.join(topicDir, 'further.md'))) {
+    try {
+      const { sources } = JSON.parse(readFileSync(path.join(topicDir, 'further.json'), 'utf8'));
+      if (!sources?.length) throw new Error('no sources');
+      for (const s of sources) {
+        for (const field of ['title', 'url', 'locator', 'use', 'checkedAt']) if (!s[field]) throw new Error(`source "${s.title}" has no ${field}`);
+        if (!s.url.startsWith('https://')) throw new Error(`source "${s.title}" needs an https address`);
+      }
+    } catch (err) {
+      errors.push(`${topicId}/further.json: ${err.message}`);
+    }
+  }
+  for (const name of ['practice.md', 'real.md', 'further.md']) {
+    const fp = path.join(topicDir, name);
+    if (!existsSync(fp)) continue;
+    const raw = readFileSync(fp, 'utf8').replace(/\r\n/g, '\n');
+    try {
+      if (!/^# .+\n/.test(raw)) throw new Error('must start with a "# " title');
+      const problems = (raw.match(/^\*\*\d+\.\*\*/gm) || []).length;
+      const answers = (raw.match(/^<details class="answer">/gm) || []).length;
+      if (problems !== answers) throw new Error(`${problems} problems but ${answers} answers`);
+      renderLearnMarkdown(raw.slice(raw.indexOf('\n') + 1), {
+        file: `${topicId}/${name}`,
+        lineOffset: 1,
+        sectionId: `QT-${topicId}.${path.basename(name, '.md').toUpperCase()}`,
+        resolveLink: (t) => ({ exists: true, label: t, kind: 'quant', href: `#${t}` }),
+        resolveCode: quantCodeResolver(topicDir),
+        resolveImage: (src) => {
+          if (!isSafeRelPath(src) || !existsSync(path.join(topicDir, src))) throw new Error(`Missing or unsafe image: ${src}`);
           return { html: '' };
         }
       });
@@ -649,6 +689,7 @@ export function validateAuthoredTopic(topicDir, topicId, curriculumMap, unitMap)
           lineOffset: 1,
           sectionId: `QT-${topicId}.LAB`,
           resolveLink: (t) => ({ exists: true, label: t, kind: 'quant', href: `#${t}` }),
+          resolveCode: quantCodeResolver(topicDir),
           resolveImage: (src) => {
             if (!isSafeRelPath(src) || !existsSync(path.join(topicDir, src))) throw new Error(`Missing or unsafe image: ${src}`);
             return { html: '' };

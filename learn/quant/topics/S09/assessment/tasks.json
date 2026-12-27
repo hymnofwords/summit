@@ -1,0 +1,94 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S09",
+  "contentVersion": 1,
+  "version": 1,
+  "tasks": [
+    {
+      "id": "QT-S09.X1",
+      "title": "Ring and bytes",
+      "kind": "transfer",
+      "prompt": "A ring has 16 places. head = 45 and tail = 58. How many messages are waiting? In which place does the producer write next? Then a big-endian price field contains the bytes `00 07 A1 20`, in units of 1/10,000. What is the price? Finally: a colleague moves the line `tail_.store(t + 1, release)` in front of `slots_[...] = x`, \"because it is faster\". What can go wrong, and why might no test show it?",
+      "fields": [
+        {
+          "name": "waiting",
+          "label": "Messages waiting",
+          "type": "integer",
+          "unit": "messages"
+        },
+        {
+          "name": "place",
+          "label": "Next place to write",
+          "type": "integer",
+          "unit": "place"
+        },
+        {
+          "name": "price",
+          "label": "Price",
+          "type": "number",
+          "unit": "money"
+        },
+        {
+          "name": "order",
+          "label": "What can go wrong",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "tail minus head; the remainder by 16.",
+        "07 A1 20 = 7 x 65,536 + 161 x 256 + 32."
+      ],
+      "rubric": [
+        "The consumer can see the new tail and read the place before the message is there: an old message from the round before",
+        "Release only covers what was written before it",
+        "It depends on exact timing and on the processor, so tests can stay green"
+      ]
+    },
+    {
+      "id": "QT-S09.X2",
+      "title": "Gaps and threads",
+      "kind": "transfer",
+      "prompt": "Messages arrive with the sequence numbers 101, 102, 104, 103, 103, 107, 106. You expect 101 first. Which number do you wait for at the end? How many messages can be passed on in order by then? How many were repeats? Next: a lock is held for 300 ns, taking it costs 25 ns, and 2 million times a second somebody needs it. What share of the time is it busy? Is your book valid at the end, and what do you do with open orders?",
+      "fields": [
+        {
+          "name": "next",
+          "label": "Waiting for number",
+          "type": "integer",
+          "unit": ""
+        },
+        {
+          "name": "passed",
+          "label": "Passed on in order",
+          "type": "integer",
+          "unit": "messages"
+        },
+        {
+          "name": "repeats",
+          "label": "Repeats",
+          "type": "integer",
+          "unit": "messages"
+        },
+        {
+          "name": "busy",
+          "label": "Lock busy",
+          "type": "number",
+          "unit": "%"
+        },
+        {
+          "name": "valid",
+          "label": "Book and open orders",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "After 103 arrives, 104 can follow.",
+        "2 million times 325 ns per second."
+      ],
+      "rubric": [
+        "The book is not valid: 105 could be a cancel or a trade",
+        "No new orders until the gap is closed or a snapshot has arrived",
+        "Cancel or protect open quotes after a short time limit; ask for 105 or a snapshot"
+      ]
+    }
+  ]
+}

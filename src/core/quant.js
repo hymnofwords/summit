@@ -13,6 +13,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseFrontMatter, renderLearnMarkdown } from '../../scripts/lib/learn-markdown.js';
 import { sanitizeSvg } from '../../scripts/lib/svg-sanitize.js';
+import { quantCodeResolver } from '../../scripts/lib/quant-code.js';
 import { listZipEntries, readZipEntry, sanitizeBookHtml } from '../../scripts/lib/epub-read.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -666,6 +667,7 @@ export function loadQuant({
       lineOffset,
       sectionId,
       resolveLink: (tgt) => ({ exists: true, label: tgt, kind: 'quant', href: `#quant-${tgt}` }),
+      resolveCode: quantCodeResolver(dir),
       resolveImage: (src, alt) => {
         const safePath = path.resolve(dir, src);
         const rel = path.relative(dir, safePath);
@@ -684,6 +686,25 @@ export function loadQuant({
     if (!existsSync(fp)) return null;
     const { title, body } = splitLabTitle(readFileSync(fp, 'utf8'));
     return { title, html: renderTopicMarkdown(id, body, { file: `${id}/lab/${name}`, lineOffset: 1, sectionId: `QT-${id}.LAB` }).html };
+  }
+
+  /** Optional sheets beside the lessons: practice.md (graded problems), real.md (work with real data) and further.md (deeper study, web sources in further.json). None counts towards finishing the topic. */
+  function renderExtra(id, name) {
+    const fp = path.join(topicsDir, id, name);
+    if (!existsSync(fp)) return null;
+    const { title, body } = splitLabTitle(readFileSync(fp, 'utf8'));
+    const part = { 'practice.md': 'PRACTICE', 'real.md': 'REAL', 'further.md': 'FURTHER' }[name];
+    return {
+      title,
+      problems: (body.match(/^<details class="answer">/gm) || []).length,
+      html: renderTopicMarkdown(id, body, { file: `${id}/${name}`, lineOffset: 1, sectionId: `QT-${id}.${part}` }).html
+    };
+  }
+
+  function loadFurther(id) {
+    const sheet = renderExtra(id, 'further.md');
+    if (!sheet) return null;
+    return { ...sheet, sources: safeReadJson(path.join(topicsDir, id, 'further.json'), { sources: [] }).sources };
   }
 
   /** What the learner sees before attempting the lab. Finished scripts and results are left out on purpose. */
@@ -840,6 +861,9 @@ export function loadQuant({
     const claims = safeReadJson(path.join(dir, 'evidence', 'claims.json'), { claims: [] });
 
     return {
+      practice: renderExtra(id, 'practice.md'),
+      realData: renderExtra(id, 'real.md'),
+      further: loadFurther(id),
       id,
       appId: `QT-${id}`,
       authored: true,

@@ -1,0 +1,12 @@
+99% daily VaR, 500 days back, from 2001
+code   breaches  expected   worst loss / VaR of that day   historical: breaches
+USD        96        66                  3.1                         72
+JPY        91        66                  1.9                         83
+GBP       127        66                  4.0                         92
+AUD       136        66                  4.2                         82
+CHF       124        66                 31.7                         93
+ZAR       129        66                  3.8                         78
+
+14 January 2015, long EUR/CHF, 1,000,000: normal VaR 4,910, historical VaR 6,511, next day -144,047
+
+USD: breaches within 10 days of the one before: 500-day window 28% of 96, EWMA 19% of 125

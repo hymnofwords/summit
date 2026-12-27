@@ -1,0 +1,21 @@
+the recording, without us
+  1 add bid 100 500 A      queue at 100: A:500
+  2 add ask 101 300 B      queue at 100: A:500
+  3 add bid 100 200 C      queue at 100: A:500 C:200
+  4 cancel A 200           queue at 100: A:300 C:200
+  5 sell 350               queue at 100: C:150
+  6 add bid 100 400 D      queue at 100: C:150 D:400
+  7 cancel C 200           queue at 100: D:400
+  8 sell 300               queue at 100: D:100
+  9 buy 100                queue at 100: D:100
+ 10 sell 250               queue at 100: empty
+ 11 add ask 100 200 E      queue at 100: empty
+ 12 add bid 99 600 F       queue at 100: empty
+
+our order: buy 200 at 100, entered just before message ...
+  1: fills [(5, 200)], open at the end 0
+  2: fills [(5, 50), (8, 150)], open at the end 0
+  4: fills [(8, 200)], open at the end 0
+  6: fills [(8, 200)], open at the end 0
+  7: fills [(10, 150), (11, 50)], open at the end 0
+  9: fills [(10, 150), (11, 50)], open at the end 0

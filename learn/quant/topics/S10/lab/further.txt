@@ -1,0 +1,11 @@
+400,000 messages, 110731 fills, both logs byte for byte the same
+ns per message (blocks of 50)   p50    p99    burst of 20,000, one every 60 ns: p99 delay
+book alone, nothing logged       12     16                0.8 us
+before: text per fill            84    220              326.6 us
+after: raw 16 bytes              12     20                1.4 us
+average in the burst with text: 76 ns per message, so 16 ns too slow for each one
+
+burst with message 5001 missing for 300 messages
+  with sequence check: up to 300 messages waited, fills identical to the recording
+  without: first wrong fill is number 849 of 110731; 110738 fills in total
+PASS

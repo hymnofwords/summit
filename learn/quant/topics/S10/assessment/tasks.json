@@ -1,0 +1,105 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S10",
+  "contentVersion": 1,
+  "version": 1,
+  "tasks": [
+    {
+      "id": "QT-S10.X1",
+      "title": "Match by hand",
+      "kind": "transfer",
+      "prompt": "An empty book receives: 1 sells 6 at 50; 2 sells 3 at 49; 3 sells 5 at 49; 4 buys 5 at 49; cancel 2; 5 buys 9 at 50. (Prices in ticks.) Best price first, the oldest first, trades at the price of the waiting order. How many shares does message 5 trade in total? What does it pay in total (price x quantity, added up)? How many shares are left in the whole book afterwards? What does \"cancel 2\" return, and why is that not an error?",
+      "fields": [
+        {
+          "name": "traded",
+          "label": "Shares traded by message 5",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "paid",
+          "label": "Total paid by message 5",
+          "type": "integer",
+          "unit": "ticks"
+        },
+        {
+          "name": "left",
+          "label": "Shares left in the whole book",
+          "type": "integer",
+          "unit": "shares"
+        },
+        {
+          "name": "cancel",
+          "label": "Answer to cancel 2",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "After message 4, order 2 is gone and order 3 has 3 left.",
+        "Start with the cheapest waiting order."
+      ],
+      "rubric": [
+        "It returns false: order 2 was filled completely by message 4",
+        "The cancel and the fill crossed on the way; this happens every day",
+        "The program must continue normally and must not throw"
+      ]
+    },
+    {
+      "id": "QT-S10.X2",
+      "title": "Choose the structure",
+      "kind": "transfer",
+      "prompt": "A market has prices from 1 to 4,000 ticks and up to 500,000 orders a day, with consecutive ids. The fast book uses 16 bytes per level (both sides) and 20 bytes per order. How many megabytes does it need (1 MB = 1,000,000 bytes)? For cancelling, the main question is how an order is found and removed. Which structure do you choose? A planted error is found by one random run with a probability of 5%: how many runs do you need to find it with at least 99%? Finally: both of your books agree on a million messages. What can still be wrong?",
+      "fields": [
+        {
+          "name": "mb",
+          "label": "Memory",
+          "type": "number",
+          "unit": "MB"
+        },
+        {
+          "name": "struct",
+          "label": "Structure for cancelling",
+          "type": "choice",
+          "options": [
+            {
+              "value": "vector",
+              "label": "A vector per level, search for the id"
+            },
+            {
+              "value": "list",
+              "label": "Array by id, orders linked by index within the level"
+            },
+            {
+              "value": "heap",
+              "label": "A heap (priority queue) per side"
+            },
+            {
+              "value": "sort",
+              "label": "One sorted list of all orders"
+            }
+          ]
+        },
+        {
+          "name": "runs",
+          "label": "Runs needed",
+          "type": "integer",
+          "unit": "runs"
+        },
+        {
+          "name": "wrong",
+          "label": "What can still be wrong",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "4,000 levels, two sides, 16 bytes.",
+        "The chance to miss it n times is 0.95 to the power n."
+      ],
+      "rubric": [
+        "Both follow the same misunderstanding of a rule, since one person wrote both",
+        "The generated messages leave out cases, such as edges of the price range or very large orders",
+        "An outside source is needed: rules, example files or recorded days with the fills of the exchange"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "summit.quant.tasks.1",
+  "topicId": "S08",
+  "contentVersion": 1,
+  "version": 1,
+  "tasks": [
+    {
+      "id": "QT-S08.X1",
+      "title": "Bytes through the pipe",
+      "kind": "transfer",
+      "prompt": "20 million quotes with 128 bytes each are stored as rows (array of structures), aligned to cache lines of 64 bytes. A signal reads bid, ask and time (24 bytes), which lie in the same cache line. How many megabytes does the computer fetch? How many, if each of the three has its own array? Memory delivers 16 GB a second. How many milliseconds does the column version save? Your colleague says: \"Then we store everything in columns, always.\" Judge this.",
+      "fields": [
+        {
+          "name": "rows",
+          "label": "Fetched by rows",
+          "type": "number",
+          "unit": "MB"
+        },
+        {
+          "name": "cols",
+          "label": "Fetched by columns",
+          "type": "number",
+          "unit": "MB"
+        },
+        {
+          "name": "saved",
+          "label": "Time saved",
+          "type": "number",
+          "unit": "ms"
+        },
+        {
+          "name": "judge",
+          "label": "Your judgement",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "Memory is fetched line by line.",
+        "Three arrays with 8 bytes per quote."
+      ],
+      "rubric": [
+        "Columns are better when a loop uses few fields of many rows",
+        "Rows are better when everything about one record is needed, for example one order by its id",
+        "Decide by the most frequent access, and measure"
+      ]
+    },
+    {
+      "id": "QT-S08.X2",
+      "title": "A suspicious benchmark",
+      "kind": "transfer",
+      "prompt": "A report says: \"Old 12.0 ns per message, new 0.0 ns.\" The new version was timed one call at a time with a clock whose step is 100 ns, and its result was not used. Name the main cause of the 0.0. Then: with blocks of n calls of about 12 ns, how large must n be at least so that one step of the clock is at most 1% of the measured time? A branch in the loop is guessed wrongly in 30% of cases at 5 ns each: how many ns per message does that cost on average? Finally, list what must be in the report before you believe it.",
+      "fields": [
+        {
+          "name": "cause",
+          "label": "Main cause of 0.0",
+          "type": "choice",
+          "options": [
+            {
+              "value": "magic",
+              "label": "The new version is that fast"
+            },
+            {
+              "value": "unused",
+              "label": "The result is unused and the clock too coarse"
+            },
+            {
+              "value": "cache",
+              "label": "The cache was cold"
+            },
+            {
+              "value": "branch",
+              "label": "Wrong guesses at branches"
+            }
+          ]
+        },
+        {
+          "name": "n",
+          "label": "Calls per block",
+          "type": "integer",
+          "unit": "calls"
+        },
+        {
+          "name": "branch",
+          "label": "Cost of wrong guesses",
+          "type": "number",
+          "unit": "ns"
+        },
+        {
+          "name": "report",
+          "label": "What the report must contain",
+          "type": "text"
+        }
+      ],
+      "hints": [
+        "What may a compiler do with a result that nobody uses?",
+        "1% of the block must be at least 100 ns."
+      ],
+      "rubric": [
+        "Proof that the results are equal on many inputs",
+        "Compiler, options, processor and realistic data",
+        "Blocks with several repetitions and their spread",
+        "p50, p99 and maximum, not only an average"
+      ]
+    }
+  ]
+}

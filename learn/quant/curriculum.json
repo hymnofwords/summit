@@ -4,11 +4,11 @@
   "edition": 1,
   "counts": {
     "areas": 20,
-    "topics": 170,
-    "lessons": 850,
+    "topics": 174,
+    "lessons": 870,
     "waves": 29,
-    "milestones": 12,
-    "authoredTopics": 170
+    "milestones": 13,
+    "authoredTopics": 174
   },
   "areas": [
     {
@@ -314,15 +314,19 @@
     {
       "code": "S",
       "title": "Data systems and paper execution",
-      "plannedTopicCount": 6,
-      "outcome": "Move a strategy from a notebook to a recoverable local process. Fit reliability requirements to the trading horizon.",
+      "plannedTopicCount": 10,
+      "outcome": "Move a strategy from a notebook to a recoverable local process. Fit reliability requirements to the trading horizon. S07–S10 are an optional C++ track for developer and low-latency roles; no other topic depends on them.",
       "topicIds": [
         "S01",
         "S02",
         "S03",
         "S04",
         "S05",
-        "S06"
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
       ]
     },
     {
@@ -5126,6 +5130,88 @@
       ],
       "build": "Run a compressed paper month with a venue outage, regime change, stale model and clock skew.",
       "exitCheck": "Reconstruct one anomalous day from source hashes and logs, explain every unknown, roll back and verify recovery."
+    },
+    {
+      "id": "S07",
+      "appId": "QT-S07",
+      "area": "S",
+      "title": "C++ for people who know Python",
+      "wave": 11,
+      "requires": [
+        "B10"
+      ],
+      "supportingSources": [],
+      "lessonIds": [
+        "S07.01",
+        "S07.02",
+        "S07.03",
+        "S07.04",
+        "S07.05"
+      ],
+      "build": "Read a trade file with bad rows, keep positions in whole ticks, report rejected rows and compile without a warning.",
+      "exitCheck": "Explain the lifetime of every object in the report, and show a test for overflow, for a bad price and for an exception in the middle."
+    },
+    {
+      "id": "S08",
+      "appId": "QT-S08",
+      "area": "S",
+      "title": "C++ that is fast",
+      "wave": 17,
+      "requires": [
+        "S05",
+        "S07"
+      ],
+      "supportingSources": [],
+      "lessonIds": [
+        "S08.01",
+        "S08.02",
+        "S08.03",
+        "S08.04",
+        "S08.05"
+      ],
+      "build": "Measure layout, allocation, dispatch and branches on your own computer, with equal results before and after each change.",
+      "exitCheck": "State what limits each measured loop, the step of the clock and the slowest percentiles. No time without a check of the result."
+    },
+    {
+      "id": "S09",
+      "appId": "QT-S09",
+      "area": "S",
+      "title": "Threads, queues and binary messages",
+      "wave": 18,
+      "requires": [
+        "S08"
+      ],
+      "supportingSources": [],
+      "lessonIds": [
+        "S09.01",
+        "S09.02",
+        "S09.03",
+        "S09.04",
+        "S09.05"
+      ],
+      "build": "Lose updates on purpose, repair them, and send half a million messages through a lock-free queue with an identical fingerprint every time.",
+      "exitCheck": "Name for each shared value who writes it and which operation makes it visible. Recover from a gap and a repeated message."
+    },
+    {
+      "id": "S10",
+      "appId": "QT-S10",
+      "area": "S",
+      "title": "An order book in C++",
+      "wave": 19,
+      "requires": [
+        "S09",
+        "P01"
+      ],
+      "supportingSources": [],
+      "lessonIds": [
+        "S10.01",
+        "S10.02",
+        "S10.03",
+        "S10.04",
+        "S10.05"
+      ],
+      "build": "Write a readable book and a fast one, and compare fills and best prices on a million generated messages.",
+      "exitCheck": "Plant four errors; the comparison must find each one. Defend every data structure by the messages that really arrive."
     },
     {
       "id": "T01",
@@ -13553,6 +13639,206 @@
       "firstSourceLocator": "EPUB 12"
     },
     {
+      "id": "S07.01",
+      "appId": "QT-S07.01",
+      "topicId": "S07",
+      "order": 1,
+      "title": "Compiling, types and overflow",
+      "firstSource": "BK05.02",
+      "firstSourceBook": "Severance",
+      "firstSourceLocator": "PDF 31"
+    },
+    {
+      "id": "S07.02",
+      "appId": "QT-S07.02",
+      "topicId": "S07",
+      "order": 2,
+      "title": "Copies, references and pointers",
+      "firstSource": "BK05.08",
+      "firstSourceBook": "Severance",
+      "firstSourceLocator": "PDF 105"
+    },
+    {
+      "id": "S07.03",
+      "appId": "QT-S07.03",
+      "topicId": "S07",
+      "order": 3,
+      "title": "Lifetimes and ownership",
+      "firstSource": "BK05.04",
+      "firstSourceBook": "Severance",
+      "firstSourceLocator": "PDF 57"
+    },
+    {
+      "id": "S07.04",
+      "appId": "QT-S07.04",
+      "topicId": "S07",
+      "order": 4,
+      "title": "Classes that keep a promise",
+      "firstSource": "BK05.14",
+      "firstSourceBook": "Severance",
+      "firstSourceLocator": "PDF 181"
+    },
+    {
+      "id": "S07.05",
+      "appId": "QT-S07.05",
+      "topicId": "S07",
+      "order": 5,
+      "title": "The standard library and a trade report",
+      "firstSource": "BK37.04",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 4"
+    },
+    {
+      "id": "S08.01",
+      "appId": "QT-S08.01",
+      "topicId": "S08",
+      "order": 1,
+      "title": "Memory and caches",
+      "firstSource": "BK37.03",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 3"
+    },
+    {
+      "id": "S08.02",
+      "appId": "QT-S08.02",
+      "topicId": "S08",
+      "order": 2,
+      "title": "Moves and allocation",
+      "firstSource": "BK35.20",
+      "firstSourceBook": "López de Prado",
+      "firstSourceLocator": "EPUB 20"
+    },
+    {
+      "id": "S08.03",
+      "appId": "QT-S08.03",
+      "topicId": "S08",
+      "order": 3,
+      "title": "Templates and virtual calls",
+      "firstSource": "BK05.14",
+      "firstSourceBook": "Severance",
+      "firstSourceLocator": "PDF 181"
+    },
+    {
+      "id": "S08.04",
+      "appId": "QT-S08.04",
+      "topicId": "S08",
+      "order": 4,
+      "title": "Branches and what the compiler may do",
+      "firstSource": "BK50.14",
+      "firstSourceBook": "Narang",
+      "firstSourceLocator": "PDF 281"
+    },
+    {
+      "id": "S08.05",
+      "appId": "QT-S08.05",
+      "topicId": "S08",
+      "order": 5,
+      "title": "Measuring without fooling yourself",
+      "firstSource": "BK37.01",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 1"
+    },
+    {
+      "id": "S09.01",
+      "appId": "QT-S09.01",
+      "topicId": "S09",
+      "order": 1,
+      "title": "Races and locks",
+      "firstSource": "BK37.07",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 7"
+    },
+    {
+      "id": "S09.02",
+      "appId": "QT-S09.02",
+      "topicId": "S09",
+      "order": 2,
+      "title": "Atomic values and memory order",
+      "firstSource": "BK37.08",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 8"
+    },
+    {
+      "id": "S09.03",
+      "appId": "QT-S09.03",
+      "topicId": "S09",
+      "order": 3,
+      "title": "A queue between two threads",
+      "firstSource": "BK37.11",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 11 (#sec_stream_state_from_log)"
+    },
+    {
+      "id": "S09.04",
+      "appId": "QT-S09.04",
+      "topicId": "S09",
+      "order": 4,
+      "title": "Reading binary messages",
+      "firstSource": "BK37.04",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 4"
+    },
+    {
+      "id": "S09.05",
+      "appId": "QT-S09.05",
+      "topicId": "S09",
+      "order": 5,
+      "title": "Making threads repeatable",
+      "firstSource": "BK37.10",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 10 (#idm140605758062464)"
+    },
+    {
+      "id": "S10.01",
+      "appId": "QT-S10.01",
+      "topicId": "S10",
+      "order": 1,
+      "title": "What the book must do",
+      "firstSource": "BK50.14",
+      "firstSourceBook": "Narang",
+      "firstSourceLocator": "PDF 281"
+    },
+    {
+      "id": "S10.02",
+      "appId": "QT-S10.02",
+      "topicId": "S10",
+      "order": 2,
+      "title": "The simple version",
+      "firstSource": "BK16.07",
+      "firstSourceBook": "Zhou",
+      "firstSourceLocator": "PDF 86"
+    },
+    {
+      "id": "S10.03",
+      "appId": "QT-S10.03",
+      "topicId": "S10",
+      "order": 3,
+      "title": "The fast version",
+      "firstSource": "BK50.14",
+      "firstSourceBook": "Narang",
+      "firstSourceLocator": "PDF 281"
+    },
+    {
+      "id": "S10.04",
+      "appId": "QT-S10.04",
+      "topicId": "S10",
+      "order": 4,
+      "title": "Proof by comparison",
+      "firstSource": "BK37.12",
+      "firstSourceBook": "Kleppmann",
+      "firstSourceLocator": "EPUB 12 (#idm140605754915040)"
+    },
+    {
+      "id": "S10.05",
+      "appId": "QT-S10.05",
+      "topicId": "S10",
+      "order": 5,
+      "title": "Timing, and the interview",
+      "firstSource": "BK16.01",
+      "firstSourceBook": "Zhou",
+      "firstSourceLocator": "PDF 1"
+    },
+    {
       "id": "T01.01",
       "appId": "QT-T01.01",
       "topicId": "T01",
@@ -14070,7 +14356,8 @@
         "G05",
         "M01",
         "S01",
-        "T01"
+        "T01",
+        "S07"
       ]
     },
     {
@@ -14133,14 +14420,16 @@
       "wave": 17,
       "topicIds": [
         "H02",
-        "P08"
+        "P08",
+        "S08"
       ]
     },
     {
       "wave": 18,
       "topicIds": [
         "H03",
-        "J01"
+        "J01",
+        "S09"
       ]
     },
     {
@@ -14152,7 +14441,8 @@
         "J02",
         "J05",
         "L01",
-        "Q01"
+        "Q01",
+        "S10"
       ]
     },
     {
@@ -15186,6 +15476,55 @@
         "S06",
         "T07",
         "T08"
+      ]
+    },
+    {
+      "targetId": "S10",
+      "title": "C++ track (optional)",
+      "expectedCount": 41,
+      "summaryLine": "A01–A06, A08, B01–B10, C01–C03, C05, C07–C09, G01–G08, P01, S01–S03, S05, S07–S10",
+      "topicIds": [
+        "A01",
+        "A02",
+        "B01",
+        "A03",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "A05",
+        "A06",
+        "B06",
+        "B07",
+        "B08",
+        "A04",
+        "C01",
+        "C05",
+        "C02",
+        "C09",
+        "G01",
+        "G02",
+        "S01",
+        "C03",
+        "G04",
+        "G03",
+        "C07",
+        "C08",
+        "G05",
+        "G06",
+        "S02",
+        "G07",
+        "B09",
+        "A08",
+        "G08",
+        "S03",
+        "P01",
+        "S05",
+        "B10",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
       ]
     }
   ]

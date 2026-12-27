@@ -1,0 +1,15 @@
+autocorrelation at lag       (1, 5, 10, 21, 63)
+returns          -0.007 +0.011 -0.032 -0.008 +0.023
+squared returns  +0.172 +0.109 +0.097 +0.068 +0.114 (noise band +-0.023)
+
+GARCH fitted up to 2014: alpha 0.04, beta 0.95, half-life 69 days
+
+from 2015 on, one day ahead       QLIKE    mean forecast vol   real vol
+constant (up to 2014)          -0.3103        0.639          0.489
+last 21 days                   -0.4462        0.490          0.489
+last 250 days                  -0.4471        0.491          0.489
+EWMA 0.94                      -0.5027        0.490          0.489
+GARCH                          -0.5153        0.523          0.489
+GARCH better than 250 days by 0.0682, t from quarterly blocks 2.3
+
+yearly volatility %: 1999:9.2 2000:13.7 2001:11.1 2002:9.6 2003:10.3 2004:9.5 2005:8.6 2006:7.8 2007:6.3 2008:14.2 2009:12.9 2010:11.2 2011:11.2 2012:8.4 2013:7.7 2014:6.0 2015:11.2 2016:9.1 2017:7.3 2018:7.3 2019:5.0 2020:7.7 2021:5.2 2022:10.2 2023:7.7 2024:6.0 2025:7.9 2026:5.6

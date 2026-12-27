@@ -1,0 +1,19 @@
+{
+  "schema": "summit.quant.further.1",
+  "sources": [
+    {
+      "title": "perf stat manual page",
+      "url": "https://man7.org/linux/man-pages/man1/perf-stat.1.html",
+      "locator": "Option -r, repeated runs with average and spread",
+      "use": "For checking the bottleneck with processor counters on Linux. Our timings were taken with a clock on Windows.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "title": "The Linux kernel documentation, Scaling in the Linux Networking Stack",
+      "url": "https://docs.kernel.org/networking/scaling.html",
+      "locator": "Kernel documentation as read on 27 December 2026",
+      "use": "What happens to a packet before your program sees it.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+}

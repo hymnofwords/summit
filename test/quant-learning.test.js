@@ -421,7 +421,7 @@ test('T03 and T08: entering x and covers finishes self-study only, never project
   } finally { await t.close(); }
 });
 
-test('All recorded misconceptions across all 170 topics are rejected and return their feedback (incl. H05.X1 and S01.X1)', async () => {
+test('All recorded misconceptions across all 174 topics are rejected and return their feedback (incl. H05.X1 and S01.X1)', async () => {
   const t = await startTempApp();
   try {
     let checked = 0;

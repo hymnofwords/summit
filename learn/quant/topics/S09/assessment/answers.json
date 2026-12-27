@@ -1,0 +1,115 @@
+{
+  "schema": "summit.quant.answers.1",
+  "topicId": "S09",
+  "contentVersion": 1,
+  "version": 1,
+  "answers": {
+    "QT-S09.X1": {
+      "explanation": "58 - 45 = 13 messages. 58 = 3 x 16 + 10, so place 10. 0x0007A120 = 458,752 + 41,216 + 32 = 500,000, so the price is 50.00. If tail is raised first, the consumer may read the place before the new message is in it and receive an old one. Release only makes visible what was written before it. The window is a few nanoseconds, and x86 processors keep the order of writes, so the tests may be green for years; the compiler or an ARM processor may still swap them.",
+      "fields": {
+        "waiting": {
+          "value": 13,
+          "misconceptions": [
+            {
+              "value": 3,
+              "feedback": "That is the free room."
+            },
+            {
+              "value": 103,
+              "feedback": "Subtract."
+            }
+          ]
+        },
+        "place": {
+          "value": 10,
+          "misconceptions": [
+            {
+              "value": 13,
+              "feedback": "That is the place of head."
+            },
+            {
+              "value": 2,
+              "feedback": "Divide by 16, not by 8 or 14."
+            },
+            {
+              "value": 58,
+              "feedback": "Take the remainder by 16."
+            }
+          ]
+        },
+        "price": {
+          "value": 50,
+          "tolerance": 0.0001,
+          "misconceptions": [
+            {
+              "value": 500000,
+              "feedback": "Divide by 10,000."
+            },
+            {
+              "value": 54742.4,
+              "feedback": "Which byte comes first?"
+            }
+          ]
+        }
+      }
+    },
+    "QT-S09.X2": {
+      "explanation": "After 102 the 104 waits. When 103 arrives, 103 and 104 are passed on; the second 103 is a repeat. 107 and 106 wait, 105 is missing. Passed on: 101, 102, 103, 104 = 4. The lock is busy 2,000,000 x 325 ns = 0.65 s per second, 65%. The book is not valid as long as 105 is missing, since it could be a cancel. Send no new orders, ask for 105 or a snapshot, and withdraw your own quotes after a short time limit.",
+      "fields": {
+        "next": {
+          "value": 105,
+          "misconceptions": [
+            {
+              "value": 107,
+              "feedback": "104 was in order after 103 arrived. What comes after it?"
+            },
+            {
+              "value": 108,
+              "feedback": "Is 105 there?"
+            }
+          ]
+        },
+        "passed": {
+          "value": 4,
+          "misconceptions": [
+            {
+              "value": 6,
+              "feedback": "106 and 107 must wait."
+            },
+            {
+              "value": 3,
+              "feedback": "104 is released as soon as 103 arrives."
+            }
+          ]
+        },
+        "repeats": {
+          "value": 1,
+          "misconceptions": [
+            {
+              "value": 0,
+              "feedback": "Look at 103."
+            },
+            {
+              "value": 2,
+              "feedback": "104 before 103 is out of order, not a repeat."
+            }
+          ]
+        },
+        "busy": {
+          "value": 65,
+          "tolerance": 0.5,
+          "misconceptions": [
+            {
+              "value": 60,
+              "feedback": "Taking the lock counts as well."
+            },
+            {
+              "value": 6.5,
+              "feedback": "2 million x 325 ns."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

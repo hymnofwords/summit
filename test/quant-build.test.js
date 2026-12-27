@@ -9,7 +9,7 @@ import { replayEvents } from '../learn/quant/shared/ledger.mjs';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const QUANT_DIR = path.join(ROOT, 'learn', 'quant');
 
-test('Quant manifest: 20 areas, 170 topics, 850 lessons, 32 books, 546 source units, acyclic DAG', () => {
+test('Quant manifest: 20 areas, 174 topics, 870 lessons, 32 books, 546 source units, acyclic DAG', () => {
   const cur = JSON.parse(readFileSync(path.join(QUANT_DIR, 'curriculum.json'), 'utf8'));
   const sp = JSON.parse(readFileSync(path.join(QUANT_DIR, 'sources.public.json'), 'utf8'));
   const errors = validateQuantData({
@@ -115,7 +115,7 @@ test('Quant source coverage: all 932 planned consumer-level topic-unit pairs are
   const unitSet = new Set(sp.units.map((u) => u.code));
   const lessonMap = new Map(cur.lessons.map((l) => [l.id, l]));
   const ids = readdirSync(topicsDir).filter((d) => existsSync(path.join(topicsDir, d, 'evidence', 'claims.json')));
-  assert.equal(ids.length, 170);
+  assert.equal(ids.length, 174);
 
   const checkConsumerCoverage = (claimsByTopic) => {
     const missingPairs = [];
@@ -172,11 +172,11 @@ test('Quant source coverage: all 932 planned consumer-level topic-unit pairs are
   assert.ok(checkConsumerCoverage(mutated).includes(`A01:${sampleUnit}`), 'consumer coverage check must catch single-consumer loss');
 });
 
-test('Quant milestones: all 12 routes present with exact counts across LF and CRLF', () => {
+test('Quant milestones: all 13 routes present with exact counts across LF and CRLF', () => {
   const cur = JSON.parse(readFileSync(path.join(QUANT_DIR, 'curriculum.json'), 'utf8'));
-  const expected = { A04: 4, B09: 13, G08: 29, T01: 24, K01: 58, T02: 43, T03: 70, T04: 102, T05: 106, T06: 107, T07: 95, T08: 170 };
-  assert.equal(cur.counts.authoredTopics, 170);
-  assert.equal(cur.milestones.length, 12);
+  const expected = { A04: 4, B09: 13, G08: 29, T01: 24, K01: 58, T02: 43, T03: 70, T04: 102, T05: 106, T06: 107, T07: 95, T08: 170, S10: 41 };
+  assert.equal(cur.counts.authoredTopics, 174);
+  assert.equal(cur.milestones.length, 13);
   for (const [id, count] of Object.entries(expected)) {
     const ms = cur.milestones.find((m) => m.targetId === id);
     assert.ok(ms, `Missing milestone ${id}`);
@@ -188,8 +188,8 @@ test('Quant milestones: all 12 routes present with exact counts across LF and CR
   if (existsSync(planPath)) {
     const lf = readFileSync(planPath, 'utf8').replace(/\r\n/g, '\n');
     const crlf = lf.replace(/\n/g, '\r\n');
-    assert.equal(parseQuantPlan(lf).milestones.length, 12);
-    assert.equal(parseQuantPlan(crlf).milestones.length, 12);
+    assert.equal(parseQuantPlan(lf).milestones.length, 13);
+    assert.equal(parseQuantPlan(crlf).milestones.length, 13);
   }
 });
 

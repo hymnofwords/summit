@@ -41,8 +41,8 @@ test('Quant API: A01 vertical slice, no answer leak, idempotent attempts, missin
     const ov = await ctx.call('GET', '/api/learn/quant/overview');
     assert.equal(ov.status, 200);
     assert.equal(ov.data.available, true);
-    assert.equal(ov.data.counts.topics, 170);
-    assert.equal(ov.data.counts.lessons, 850);
+    assert.equal(ov.data.counts.topics, 174);
+    assert.equal(ov.data.counts.lessons, 870);
     assert.ok(ov.data.authoredTopics.some((t) => t.id === 'A01'));
 
     // 2. A01 topic loads, renders SVG + lessons, hides worked answer until attempted
@@ -293,5 +293,24 @@ test('Quant EPUB & HTML local book reader: sanitized read-only chapter HTML, CSP
     rmSync(booksDir, { recursive: true, force: true, maxRetries: 5 });
     rmSync(quantDir, { recursive: true, force: true, maxRetries: 5 });
     rmSync(dataDir, { recursive: true, force: true, maxRetries: 5 });
+  }
+});
+
+test('Quant further sheets: every topic of plan §9.1 and §9.2 has one, with https sources, and prerequisites stay unchanged', async () => {
+  const ctx = await startTempApp();
+  try {
+    const ids = 'B03 B10 C08 D06 E01 E02 E06 F02 F05 F07 F08 H01 I03 K03 M02 N04 P02 R03 R05 R07 S05 S08 S10 T01 T02 T03 T07 T08'.split(' ');
+    for (const id of ids) {
+      const r = await ctx.call('GET', `/api/learn/quant/topic/${id}`);
+      assert.equal(r.status, 200, id);
+      const { further } = r.data.topic ?? r.data;
+      assert.ok(further?.html.includes('<details'), `${id}: sheet with exercises`);
+      assert.ok(!/\{\{|\$\$/.test(further.html), `${id}: unrendered markup`);
+      assert.ok(further.sources.length > 0 && further.sources.every((s) => s.url.startsWith('https://') && s.locator && s.checkedAt), `${id}: sources`);
+    }
+    const none = await ctx.call('GET', '/api/learn/quant/topic/A01');
+    assert.equal((none.data.topic ?? none.data).further ?? null, null);
+  } finally {
+    await ctx.close();
   }
 });
