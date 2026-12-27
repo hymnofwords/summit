@@ -113,9 +113,9 @@ Double-click `Summit.exe`:
 - **SmartScreen notice:** `Summit.exe` is unsigned, so Windows may prompt *"More info → Run anyway"* on first launch.
 - **Uninstall:** Export a JSON backup from Settings first if you want to keep your progress, then delete `Summit.exe` and `%LOCALAPPDATA%\Summit2`.
 
-### 3. Optional Local Enhancements
+### 3. Local files
 
-An optional private companion archive is available at [**Summit Files.zip** (Google Drive)](https://drive.google.com/file/d/1XVpThpMhjsiKWejyjfgnLbxfgy62ZKYR/view?usp=drivesdk) for restoring optional local files into `%LOCALAPPDATA%\Summit2` (private personal use only).
+The entire set of books are available at [**Summit Files.zip** (Google Drive)](https://drive.google.com/file/d/1XVpThpMhjsiKWejyjfgnLbxfgy62ZKYR/view?usp=drivesdk) for the local files into `%LOCALAPPDATA%\Summit2` (private personal use only).
 
 | Folder | Purpose | Required? |
 |---|---|---|
