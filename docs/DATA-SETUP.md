@@ -56,7 +56,7 @@ Summit resolves external data folders automatically, and every location can be o
 | `SUMMIT_PDF_DIR` | `%LOCALAPPDATA%\Summit2\statement-pdfs` | `%LOCALAPPDATA%\Summit2\statement-pdfs` | Optional 11,785 offline statement PDFs |
 | `SUMMIT_BOOKS_DIR` | `..\Books` | `%LOCALAPPDATA%\Summit2\Books` | Optional local copies of CP/CS reference books |
 | `SUMMIT_QUANT_BOOKS_DIR` | `..\Quant Trading\Books` | `%LOCALAPPDATA%\Summit2\Books\Quant` | Optional local copies of Quant Trading reference books |
-| `PORT` | `4780` | Dynamic loopback port | Local HTTP server port |
+| `SUMMIT_PORT` | `4780` | Dynamic loopback port | Local HTTP server port (`127.0.0.1`) |
 
 ---
 
