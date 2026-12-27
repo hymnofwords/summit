@@ -1,0 +1,32 @@
+name: Curriculum / Content Issue
+description: Report an error, typo, broken diagram, or test bug in Learn, Ladder, DSA Map, or Quant Trading
+title: "[Content]: "
+labels: ["content"]
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - Ladder (Zero to 2600+)
+        - Learn (CP Articles & Practice Packs)
+        - Computer Science / Cryptography / Security
+        - Data Structures & Algorithms Map
+        - Quant Trading
+        - Problem Catalogue / Hint Links
+    validations:
+      required: true
+  - type: input
+    id: item_id
+    attributes:
+      label: Article / Topic / Problem ID
+      placeholder: e.g. ADH-01, QT-A04.02, CF:1800A
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue Details
+      description: Explain what is inaccurate, unclear, or broken, and include a suggested fix if possible.
+    validations:
+      required: true

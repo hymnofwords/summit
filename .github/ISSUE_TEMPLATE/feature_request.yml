@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest a new capability, workflow improvement, or curriculum track
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Goal
+      description: What training workflow or developer task would this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the behavior, UI, or CLI interface you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Offline / Zero-Dependency Considerations
+      description: Any notes on offline behavior, Fair Mode, or SQLite schema impact.

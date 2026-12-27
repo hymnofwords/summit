@@ -67,8 +67,8 @@ test('Fair Mode keeps Ladder content and private notes out of every response unt
 test('Service, backups, package and executable carry one version', () => {
   const root = path.resolve(import.meta.dirname, '..');
   const { version } = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8'));
-  assert.equal(version, '2.2.0');
+  assert.equal(version, '2.2.1');
   for (const f of ['src/server.js', 'src/core/storage.js', 'scripts/build-exe.js']) {
-    assert.doesNotMatch(readFileSync(path.join(root, f), 'utf8'), /['"]2\.\d\.0/, `${f} has its own version number`);
+    assert.doesNotMatch(readFileSync(path.join(root, f), 'utf8'), /['"]2\.\d\.\d/, `${f} has its own version number`);
   }
 });

@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Build, Verify C++20 & Test (Windows)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Restore core data pack from latest release (if available)
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $tmp = Join-Path $env:RUNNER_TEMP "summit-data"
+          New-Item -ItemType Directory -Path $tmp -Force | Out-Null
+          $ok = $false
+          try {
+            gh release download -R "${{ github.repository }}" -p "summit-data-pack.7z" -D $tmp --clobber 2>$null
+            if ($LASTEXITCODE -eq 0 -and (Test-Path (Join-Path $tmp "summit-data-pack.7z"))) {
+              7z x (Join-Path $tmp "summit-data-pack.7z") "-o$PWD" -y -bso0 -bsp0
+              if ($LASTEXITCODE -eq 0) { $ok = $true }
+            }
+          } catch {
+            $ok = $false
+          }
+          if ($ok) {
+            Write-Host "Restored summit-data-pack.7z from latest release."
+            "HAS_CATALOG=true" >> $env:GITHUB_ENV
+          } else {
+            Write-Host "No release data pack available; running source-only test subset."
+            "HAS_CATALOG=false" >> $env:GITHUB_ENV
+          }
+
+      - name: Privacy and hygiene check
+        shell: pwsh
+        run: |
+          $hits = git grep -i -l "z-library\|z-lib\.sk\|1lib\.sk" -- ":!scripts/build-exe.js" ":!test/*" ":!.github/workflows/ci.yml"
+          if ($hits) {
+            Write-Error "Forbidden private markers found in tracked files:`n$hits"
+            exit 1
+          }
+          Write-Host "Privacy check passed."
+
+      - name: Build Learn database
+        run: npm run build-learn
+
+      - name: Verify C++20 reference implementations
+        run: npm run verify-cpp
+
+      - name: Run automated test suite
+        shell: pwsh
+        run: |
+          if ($env:HAS_CATALOG -eq "true") {
+            node --test --test-concurrency=2 test/*.test.js
+          } else {
+            node --test test/dsa.test.js test/ide-languages.test.js test/learn-build.test.js test/learn-render.test.js test/leetcode-statements.test.js test/quant-build.test.js test/quant-market.test.js test/saved-statements.test.js test/statement-html.test.js test/translator.test.js
+          }
